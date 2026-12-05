@@ -98,6 +98,11 @@ Simplify `¬(A ∨ B) ∨ (¬A ∧ B)`.
 3. Complement: `¬A ∧ 1`.
 4. Identity: `¬A`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-boolean-algebra--01-simplification-worked-check.webp" width="900" height="630" alt="Four steps simplify NOT (A OR B) OR (NOT A AND B). Step 1, De Morgan: (NOT A AND NOT B) OR (NOT A AND B). Step 2, factorise NOT A: NOT A AND (NOT B OR B). Step 3, complement: NOT A AND 1. Step 4, identity: NOT A." loading="lazy">
+  <figcaption>Simplifying ¬(A ∨ B) ∨ (¬A ∧ B) to ¬A, with the law named at each step.</figcaption>
+</figure>
+
 ## Reading circuits and statements
 
 - Label the output of each gate with its expression, working from the inputs to the output.

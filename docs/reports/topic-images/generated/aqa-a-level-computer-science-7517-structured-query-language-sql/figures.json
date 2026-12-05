@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-structured-query-language-sql--01-join-three-tables.webp",
+  "width": 900,
+  "height": 590,
+  "after": "## Retrieving from several tables: joins",
+  "alt": "Three tables: Member (MemberID, MemberName, Year), Loan (LoanID, MemberID, ISBN, DateOut, DateBack) and Book (ISBN, Title, Genre, CopiesOwned). Arrows join Loan.MemberID to Member.MemberID and Loan.ISBN to Book.ISBN. The query SELECT Member.MemberName, Book.Title FROM Member INNER JOIN Loan ON Member.MemberID = Loan.MemberID INNER JOIN Book ON Loan.ISBN = Book.ISBN WHERE Loan.DateBack IS NULL uses one INNER JOIN per link.",
+  "caption": "A query across Member, Loan and Book: one INNER JOIN ... ON for each foreign key link.",
+  "bytes": 75468
+ }
+]

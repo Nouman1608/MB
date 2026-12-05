@@ -95,6 +95,11 @@ Features:
 
 A programmer may use an interpreter while developing, then compile the finished program for release.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-types-of-program-translator--01-translator-routes.webp" width="900" height="630" alt="Three routes. Compiler: source code is translated as a whole before running into object code that the processor runs; translated once and run many times. Interpreter: source code is translated and run one statement at a time while running, with no object code file. Bytecode: source code goes through a compiler to bytecode, which a virtual machine on each computer runs, so the same bytecode runs on any machine with a virtual machine." loading="lazy">
+  <figcaption>Compiler, interpreter and bytecode routes from source code to a running program.</figcaption>
+</figure>
+
 ## What a compiler does internally
 
 You do not need the detailed stages, but knowing the broad shape helps in explanations. A compiler reads the source code and breaks it into meaningful units such as keywords, names and operators. It checks that the units fit together according to the rules of the language (the syntax, which is often defined using BNF; see the [context-free languages study guide](/resources/aqa-a-level-computer-science-7517-context-free-languages/)). It then generates the object code, often improving it so that it runs faster or uses less memory. Because all of this happens before the program is run, the cost of translation is paid once by the developer and not by every user every time.

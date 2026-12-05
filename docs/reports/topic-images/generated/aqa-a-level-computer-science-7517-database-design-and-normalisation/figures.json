@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-database-design-and-normalisation--01-order-form-3nf.webp",
+  "width": 900,
+  "height": 590,
+  "after": "## Worked example: an order form",
+  "alt": "Four tables. Customer (CustomerID, CustomerName, CustomerAddress). Order (OrderNo, OrderDate, CustomerID). Product (ProductCode, ProductName, UnitPrice). OrderLine (OrderNo, ProductCode, Quantity) with the composite key OrderNo and ProductCode. Arrows run from Order.CustomerID to Customer, from OrderLine.OrderNo to Order and from OrderLine.ProductCode to Product.",
+  "caption": "The order form normalised to 3NF: Customer, Order, Product and OrderLine, with primary and foreign keys marked.",
+  "bytes": 70832
+ }
+]

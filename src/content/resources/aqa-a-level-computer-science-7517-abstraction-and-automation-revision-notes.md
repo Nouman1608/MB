@@ -37,6 +37,11 @@ Condensed recall for **4.4.1 Abstraction and automation**, AQA A-Level Computer 
 
 **Trace check.** Digit sum of 4729: n takes the values 4729, 472, 47, 4, 0; digits added are 9, 2, 7, 4; the total is 22. The loop ends because n shrinks by a factor of ten each time, so it must reach 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-abstraction-and-automation--01-digit-sum-trace.webp" width="900" height="463" alt="Trace table for the digit sum of 4729. n is 4729 and the digit added is 9, total 9; n is 472, digit 2, total 11; n is 47, digit 7, total 18; n is 4, digit 4, total 22; then n is 0 and the loop ends with a total of 22." loading="lazy">
+  <figcaption>Digit sum of 4729: n takes the values 4729, 472, 47, 4, 0 and the total is 22.</figcaption>
+</figure>
+
 ## The forms of abstraction at a glance
 
 | Term | Definition | Example |

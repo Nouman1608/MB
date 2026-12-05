@@ -101,6 +101,11 @@ Trace the input `1011`, with the head on the leftmost symbol:
 
 After step 5 the machine is in S1, which has no outgoing transitions, so it halts. The tape holds `0100`, the bitwise inversion of `1011`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-a-model-of-computation--01-invert-machine.webp" width="900" height="600" alt="State transition diagram of a Turing machine with start state S0 and halting state S1. S0 has a loop for reading 0, writing 1 and moving right, and reading 1, writing 0 and moving right. An arrow from S0 to S1 is labelled blank, blank, move right. A transition table lists the same three rules. The input 1011 produces the output 0100." loading="lazy">
+  <figcaption>The inverting machine as a state transition diagram and a table: input 1011 produces 0100.</figcaption>
+</figure>
+
 ## Worked example 2: adding 1 to a binary number
 
 This machine adds 1 to a binary number. For inputs made only of 1s the number must be written with a spare leading 0, so that there is room for a carry. The head starts on the leftmost bit. It first runs right to the blank, then moves back left, turning each 1 into 0 until it finds a 0, which it changes to 1.

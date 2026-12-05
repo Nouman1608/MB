@@ -154,6 +154,11 @@ ENDWHILE
 CLOSE(file)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-fields-records-and-files--01-fixed-length-record-arithmetic.webp" width="900" height="560" alt="A binary file of fixed-length records numbered from 0. Each record is 4 + 20 + 8 = 32 bytes, so record n starts at byte n × 32: record 0 at byte 0, record 1 at byte 32, up to record 9 at byte 288. With 500 records the file is 16 000 bytes." loading="lazy">
+  <figcaption>Fixed-length records of 4 + 20 + 8 = 32 bytes: record 9 starts at byte 288 and 500 records take 16 000 bytes.</figcaption>
+</figure>
+
 ## Choosing between text and binary
 
 | | Text file | Binary file |

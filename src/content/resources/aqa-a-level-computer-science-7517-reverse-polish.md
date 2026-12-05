@@ -75,6 +75,11 @@ Evaluate `7 2 3 * + 4 -`.
 
 The answer is 9. The equivalent infix expression is 7 + 2 × 3 − 4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-reverse-polish--01-rpn-stack-evaluation.webp" width="900" height="545" alt="Evaluation of the Reverse Polish expression 7 2 3 * + 4 - with a stack. Reading 7, 2, 3 leaves the stack 7, 2, 3. The * gives 7, 6. The + gives 13. Reading 4 gives 13, 4. The - gives 9. The answer is 9 and the infix form is 7 + 2 times 3 minus 4." loading="lazy">
+  <figcaption>Stack contents while evaluating 7 2 3 * + 4 -: the answer is 9.</figcaption>
+</figure>
+
 ### Worked example 2
 
 Evaluate `12 4 1 - / 2 5 * +`.

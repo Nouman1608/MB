@@ -66,6 +66,11 @@ Test with `abb`: S0, then a gives S1, b gives S2, b gives S0. Ending in S0, whic
 
 A string is accepted if the FSM is in an accepting state when the input has been completely read.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-regular-languages--01-fsm-ending-in-ab.webp" width="900" height="720" alt="A finite state machine with start state S0, state S1 and accepting state S2 drawn as a double circle. From S0, input a goes to S1 and input b stays in S0. From S1, input a stays in S1 and input b goes to S2. From S2, input a goes to S1 and input b goes to S0. The input baab ends in S2 so it is accepted; abb ends in S0 so it is rejected." loading="lazy">
+  <figcaption>An FSM accepting strings of a and b that end in ab: baab is accepted, abb is rejected.</figcaption>
+</figure>
+
 ### Worked example 2: a Mealy machine (FSM with output)
 
 A **Mealy machine** produces an **output on each transition**. On a diagram each arrow is labelled `input / output`. In a table each cell holds `next state / output`.

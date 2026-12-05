@@ -67,6 +67,11 @@ Useful patterns: `n MOD 2 = 0` even; `n MOD 10` last digit; `n DIV 10` drops las
 
 Relational: =, ≠, <, >, ≤, ≥. Boolean: NOT, AND, OR, **XOR (true when exactly one input is true)**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-programming--01-operators-div-mod.webp" width="900" height="465" alt="Table of operator examples. 17 / 4 is 4.25, real division. 17 DIV 4 is 4, integer division. 17 MOD 4 is 1, the remainder. 2 ^ 5 is 32, exponentiation. ROUND(5.678, 1) is 5.7, rounding. TRUNC(5.678, 1) is 5.6, truncation where digits are cut off." loading="lazy">
+  <figcaption>Division, integer division, remainder, exponentiation, rounding and truncation on worked values.</figcaption>
+</figure>
+
 ## Constants (4.1.1.6)
 
 - **Variable:** value can change while the program runs.

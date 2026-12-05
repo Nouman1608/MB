@@ -42,6 +42,11 @@ The wider [fundamentals of data representation study guide](/resources/aqa-a-lev
 
 A computer stores every value as a pattern of bits, and the pattern must be chosen to suit the kind of number. A count of items needs a different representation from a temperature, and a value such as √2 cannot be stored exactly in any finite number of bits. Knowing the families of number tells you which data type to use and when a stored value can only be an approximation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-number-systems--01-nested-number-sets.webp" width="900" height="660" alt="Nested sets inside the real numbers. The natural numbers, for example 0, 7 and 400, sit inside the integers, which include for example minus 9, inside the rational numbers, for example 3/4, minus 2/5 and 0.75, inside the real numbers. The irrational numbers, for example the square root of 2 and pi, are real numbers outside the rationals." loading="lazy">
+  <figcaption>The natural numbers sit inside the integers, rationals and reals; irrational numbers are real but not rational.</figcaption>
+</figure>
+
 ## Natural numbers: ℕ
 
 The **natural numbers** are the whole numbers from zero upwards:

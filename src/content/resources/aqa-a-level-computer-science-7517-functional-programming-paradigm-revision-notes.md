@@ -87,6 +87,11 @@ Applying a function to its arguments: `add(3, 4)` = 7.
 
 `addTen = add 10`, then `addTen 5` = 15. `map (add 10) [1, 2, 3]` = [11, 12, 13].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-functional-programming-paradigm--01-partial-application-volume.webp" width="900" height="402" alt="Table of partial application of volume, a function of length, width and height. volume has type integer to integer to integer to integer and is the function. volume 2 has type integer to integer to integer and needs w and h. volume 2 3 has type integer to integer and needs h. volume 2 3 4 has type integer and its value is 24. Each argument supplied removes one type from the front of the type." loading="lazy">
+  <figcaption>Each argument supplied to volume removes one type from the front; volume 2 3 4 is the integer 24.</figcaption>
+</figure>
+
 ## Composition
 
 Given f : A → B and g : B → C:

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-processor-and-its-components--01-fetch-decode-execute.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## The Fetch-Execute cycle",
+  "alt": "Fetch has four steps: 1, MAR gets PC; 2, PC gets PC plus 1; 3, MBR gets memory at MAR, with the address on the address bus, data on the data bus and read on the control bus; 4, CIR gets MBR. Then decode: the control unit reads the opcode in the CIR. Then execute: carry out the operation.",
+  "caption": "The fetch stage as register transfers, followed by decode and execute.",
+  "bytes": 53064
+ }
+]

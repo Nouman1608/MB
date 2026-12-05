@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-relational-databases--01-keys-in-tables.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## Worked example 1: identifying keys",
+  "alt": "Three tables. Teacher (TeacherID primary key, Name, DepartmentID foreign key) refers to Department (DepartmentID primary key, DepartmentName, Room). Enrolment (StudentID, CourseID, Grade) has the composite primary key StudentID and CourseID, because each repeats alone but the pair is unique; each part is also a foreign key.",
+  "caption": "Keys in linked tables: a primary key, a foreign key link, and a composite primary key.",
+  "bytes": 82550
+ }
+]

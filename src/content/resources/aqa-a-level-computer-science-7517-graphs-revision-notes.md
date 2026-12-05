@@ -88,6 +88,11 @@ matrix         P   R   S          list
           S    2   3   –          S: P(2), R(3)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-graphs--01-weighted-graph-matrix-list.webp" width="900" height="615" alt="An undirected weighted graph with three vertices P, R and S and edges P-R weight 6, P-S weight 2 and R-S weight 3. Its adjacency matrix has P row: no edge, 6, 2; R row: 6, no edge, 3; S row: 2, 3, no edge. Its adjacency list is P: R(6), S(2); R: P(6), S(3); S: P(2), R(3)." loading="lazy">
+  <figcaption>The same undirected weighted graph as a drawing, an adjacency matrix and an adjacency list.</figcaption>
+</figure>
+
 ## Comparing the representations
 
 | | Adjacency matrix | Adjacency list |

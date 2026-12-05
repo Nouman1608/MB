@@ -88,6 +88,11 @@ So `ab1` is valid. Now check `1ab`. An identifier must begin with a `<letter>`, 
 
 When checking a string, work from the left, match each symbol to the alternative that allows it, and explain any failure by naming the rule that cannot be satisfied.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-context-free-languages--01-bnf-derivation-407.webp" width="900" height="630" alt="BNF rules: number is defined as a digit, or a digit followed by a number; digit is 0 to 9. The derivation of 407 runs: number; digit number; 4 number; 4 digit number; 4 0 number; 4 0 digit; 4 0 7." loading="lazy">
+  <figcaption>Deriving the number 407: each step replaces a non-terminal until only terminals are left.</figcaption>
+</figure>
+
 ### Worked example 2: nested structure
 
 This BNF describes simple arithmetic expressions with multiplication, addition and brackets:

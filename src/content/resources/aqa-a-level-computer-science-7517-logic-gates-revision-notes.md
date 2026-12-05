@@ -84,6 +84,11 @@ Adds two bits A and B.
 
 Construction: A and B each go to **both** an XOR gate and an AND gate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-logic-gates--01-half-adder.webp" width="900" height="500" alt="Circuit with inputs A and B each going to both an XOR gate and an AND gate. The XOR output is the sum S and the AND output is the carry C. Truth table for A, B, S, C: 0 0 gives 0 0; 0 1 gives 1 0; 1 0 gives 1 0; 1 1 gives 0 1." loading="lazy">
+  <figcaption>The half-adder: sum S = A XOR B and carry C = A AND B.</figcaption>
+</figure>
+
 ## Full-adder
 
 Adds A, B and a **carry in**; gives a sum and a **carry out**.

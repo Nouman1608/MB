@@ -62,6 +62,11 @@ HALT
 
 High-level equivalent: `c = a + b`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-classification-of-programming-languages--01-high-level-to-assembly.webp" width="900" height="570" alt="The high-level statement c = a + b is translated into five assembly instructions: LDR R0, 100 loads the value at address 100 into R0; LDR R1, 101 loads the value at address 101 into R1; ADD R2, R0, R1 sets R2 to R0 plus R1; STR R2, 102 stores R2 at address 102; HALT." loading="lazy">
+  <figcaption>One high-level statement, c = a + b, becomes several assembly instructions.</figcaption>
+</figure>
+
 ## Imperative high-level language
 
 - A program is a **sequence of commands (statements)** carried out in order, changing the **state** (variable values).
