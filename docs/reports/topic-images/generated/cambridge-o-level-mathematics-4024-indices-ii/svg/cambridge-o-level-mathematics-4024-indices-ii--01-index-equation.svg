@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Solving an index equation</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Write both sides as powers of one base</text>
+<rect x="100" y="127" width="460" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="261.88" y="174" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">27</text><text x="296.48" y="161.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">x</text><text x="317.22" y="174" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">=</text><text x="343.62" y="174" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">9</text><text x="361.42" y="161.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">x+2</text>
+<text x="580" y="159" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Start</text>
+<text x="580" y="185" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">equation to solve</text>
+<line x1="330" y1="205" x2="330" y2="252" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="252" width="460" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="236.12" y="299" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">(3</text><text x="264.12" y="286.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">3</text><text x="276.88" y="299" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">)</text><text x="288.08" y="286.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">x</text><text x="308.82" y="299" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">=</text><text x="335.22" y="299" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">(3</text><text x="363.22" y="286.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">2</text><text x="375.98" y="299" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">)</text><text x="387.18" y="286.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">x+2</text>
+<text x="580" y="284" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1. Common base 3</text>
+<text x="580" y="310" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">27 = 3³ and 9 = 3²</text>
+<line x1="330" y1="330" x2="330" y2="377" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="377" width="460" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="253.8" y="424" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">3x = 2x + 4</text>
+<text x="580" y="409" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">2. Equate the indices</text>
+<text x="580" y="435" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">(power of a power: multiply)</text>
+<line x1="330" y1="455" x2="330" y2="502" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="502" width="460" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="296.1" y="549" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">x = 4</text>
+<text x="580" y="534" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">3. Solve</text>
+<text x="580" y="560" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">then check by substitution</text>
+</svg>

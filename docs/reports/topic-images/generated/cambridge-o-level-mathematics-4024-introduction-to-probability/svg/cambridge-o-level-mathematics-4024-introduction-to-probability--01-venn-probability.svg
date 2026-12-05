@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Probability from a Venn diagram</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">30 students: F has 18, T has 12 and 5 are in both</text>
+<rect x="60" y="140" width="780" height="420" rx="8" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="84" y="176" font-size="20" font-weight="700" fill="#4a5568" text-anchor="start">30 students</text>
+<circle cx="340" cy="350" r="150" fill="#dce9e7" fill-opacity="0.8" stroke="#2e6b62" stroke-width="4"/>
+<circle cx="520" cy="350" r="150" fill="#f2e7b8" fill-opacity="0.8" stroke="#8a6d0d" stroke-width="4"/>
+<text x="260" y="188" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">F  (18)</text>
+<text x="600" y="188" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">T  (12)</text>
+<text x="290" y="362" font-size="38" font-weight="700" fill="#1e2a44" text-anchor="middle">13</text>
+<text x="430" y="362" font-size="38" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="570" y="362" font-size="38" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<text x="110" y="520" font-size="38" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="110" y="548" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">neither</text>
+<text x="290" y="390" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">F only</text>
+<text x="430" y="390" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">both</text>
+<text x="570" y="390" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">T only</text>
+<rect x="60" y="580" width="780" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="84" y="620" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Only F = 18 − 5 = 13,  only T = 12 − 5 = 7,  neither = 30 − 25 = 5</text>
+<text x="84" y="658" font-size="23" font-weight="700" fill="#2e6b62" text-anchor="start">P(F or T) = (13 + 5 + 7) ÷ 30 = 25/30 = 5/6</text>
+</svg>

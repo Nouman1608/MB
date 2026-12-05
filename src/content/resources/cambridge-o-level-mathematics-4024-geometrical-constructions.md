@@ -123,6 +123,11 @@ A net is a flat pattern that can be folded to make a solid. A net shows every fa
 
 To test a net, imagine folding it. A row of six squares cannot fold into a cube, because squares would overlap. A net must have the right number of faces, and each fold must bring edges of equal length together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-geometrical-constructions--01-pyramid-heights.webp" width="900" height="560" alt="A triangle showing a cross-section of a square-based pyramid: base b of 8, sloping sides l of 5 and a dashed vertical height h of 3 meeting the base at a right angle. Working: h squared equals 5 squared minus 4 squared, which is 9, so h is 3." loading="lazy">
+  <figcaption>Square-based pyramid with base side b = 8 and slant height l = 5: h² + (b/2)² = l² gives h² = 25 − 16 = 9, so h = 3.</figcaption>
+</figure>
+
 ## Using a net to find surface area
 
 The surface area of a solid is the total area of its faces, so it is the area of the net.

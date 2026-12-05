@@ -118,6 +118,11 @@ For a fraction, turn the fraction upside down and make the index positive.
 1/8 + 1 + 8 = 9 1/8
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-indices-i--01-fractional-negative-index.webp" width="900" height="630" alt="A flow of steps for 27 to the power of minus two thirds. Take the reciprocal to get 1 divided by 27 to the power two thirds, take the cube root of 27 to get 3, then square to get 9, giving 1 over 9." loading="lazy">
+  <figcaption>Evaluating 27^(−2/3): take the reciprocal, take the cube root (∛27 = 3), then raise to the power 2 (3² = 9), giving 1/9.</figcaption>
+</figure>
+
 ## Fractional indices
 
 A fractional index combines a root and a power. The **denominator** is the root and the **numerator** is the power.

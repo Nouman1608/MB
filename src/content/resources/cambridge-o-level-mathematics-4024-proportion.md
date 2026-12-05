@@ -74,6 +74,11 @@ y = 4√x
 
 In (b), square both sides **after** dividing by 4. Squaring first gives 100 = 16x, which also works but is easy to get wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-proportion--01-square-root-proportion.webp" width="900" height="590" alt="A graph of y equals 4 times the square root of x. It passes through (9, 12), the given pair, and through (25, 20) and (6.25, 10), the values found in the example. Dashed lines read across from the y-axis and down to the x-axis." loading="lazy">
+  <figcaption>If y ∝ √x and y = 12 when x = 9, then k = 4 and y = 4√x: x = 25 gives y = 20, and y = 10 gives x = 6.25.</figcaption>
+</figure>
+
 ### Inverse square proportion
 
 **Worked example.** The force F between two magnets is inversely proportional to the square of the distance d between them. When d = 3, F = 20.

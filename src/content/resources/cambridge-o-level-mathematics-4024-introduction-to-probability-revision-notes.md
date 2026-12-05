@@ -114,6 +114,11 @@ P(rain) = 3x, P(no rain) = x + 0.2:  4x + 0.2 = 1,  x = 0.2,  P(rain) = 0.6
 Venn (30 students, F 18, T 12, both 5):  P(F or T) = 25/30 = 5/6
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-introduction-to-probability--01-venn-probability.webp" width="900" height="720" alt="A Venn diagram of 30 students with two overlapping circles F and T. Only F has 13, both has 5, only T has 7 and 5 students are in neither. The probability of F or T is 25 over 30, which is 5 over 6." loading="lazy">
+  <figcaption>Venn diagram for 30 students with F = 18, T = 12 and 5 in both: only F = 13, only T = 7, neither = 5, so P(F or T) = 25/30 = 5/6.</figcaption>
+</figure>
+
 ## Describing probabilities in words
 
 | Probability | Word |

@@ -172,6 +172,11 @@ P(F′) = (7 + 5)/30 = 12/30 = 2/5
 
 Check: P(F) = 18/30 = 3/5, so P(F′) = 1 − 3/5 = 2/5. The two methods agree.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-introduction-to-probability--01-venn-probability.webp" width="900" height="720" alt="A Venn diagram of 30 students with two overlapping circles F and T. Only F has 13, both has 5, only T has 7 and 5 students are in neither. The probability of F or T is 25 over 30, which is 5 over 6." loading="lazy">
+  <figcaption>Venn diagram for 30 students with F = 18, T = 12 and 5 in both: only F = 13, only T = 7, neither = 5, so P(F or T) = 25/30 = 5/6.</figcaption>
+</figure>
+
 ## Probability from a graph or chart
 
 Bar charts and pictograms give frequencies. Read the heights of the bars, add them to find the total, and then use the fraction method. For a pie chart, use the angle of a sector as a fraction of 360°. A sector of 90° represents a probability of 90/360 = 1/4.

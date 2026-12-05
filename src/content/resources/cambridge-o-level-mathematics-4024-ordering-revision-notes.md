@@ -108,6 +108,11 @@ so 4/7 < 7/12
 ascending:  5/9, 0.58, 3/5, 61%
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-ordering--01-ordering-mixed-forms.webp" width="900" height="670" alt="A number line from 0.55 to 0.62 with four points: 5/9 which is 0.5556, 0.58, 3/5 which is 0.6, and 61 percent which is 0.61. In ascending order they are 5/9, 0.58, 3/5, 61 percent." loading="lazy">
+  <figcaption>Converting 3/5, 0.58, 61% and 5/9 to decimals (0.6, 0.58, 0.61, 0.5556) gives the ascending order 5/9, 0.58, 3/5, 61%.</figcaption>
+</figure>
+
 ### Powers
 
 ```

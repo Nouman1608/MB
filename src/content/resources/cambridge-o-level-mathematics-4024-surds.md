@@ -128,6 +128,11 @@ Multiply the numbers outside the roots, and multiply the numbers inside the root
 
 To square a bracket containing surds, remember that (a + b)² has a middle term.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-surds--01-exact-rectangle.webp" width="900" height="700" alt="A rectangle drawn to scale with width square root of 27, which is 3 root 3, and height square root of 12, which is 2 root 3. Its area is root 12 times root 27, which is root 324, which is 18. Its perimeter is 10 root 3." loading="lazy">
+  <figcaption>A rectangle √12 by √27 has area √12 × √27 = √324 = 18 and perimeter 2(2√3 + 3√3) = 10√3.</figcaption>
+</figure>
+
 ## Expanding brackets with surds
 
 Expand as in algebra, with every term in the first bracket multiplied by every term in the second.

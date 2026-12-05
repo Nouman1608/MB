@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Expanding two brackets</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Four pieces of a rectangle give the four products</text>
+<rect x="100" y="190" width="200" height="200" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="200" y="298" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="middle">x²</text>
+<rect x="300" y="190" width="120" height="200" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="360" y="298" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="middle">2x</text>
+<rect x="100" y="390" width="200" height="60" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="200" y="428" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">x</text>
+<rect x="300" y="390" width="120" height="60" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="360" y="428" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="200" y="174" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle" font-style="italic">x</text>
+<text x="360" y="174" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 2</text>
+<text x="80" y="298" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end" font-style="italic">x</text>
+<text x="80" y="428" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end">+ 1</text>
+<rect x="500" y="190" width="340" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="670" y="240" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">(x + 2)(x + 1)</text>
+<text x="670" y="290" font-size="26" font-weight="400" fill="#1e2a44" text-anchor="middle">= x² + x + 2x + 2</text>
+<text x="670" y="340" font-size="30" font-weight="700" fill="#2e6b62" text-anchor="middle">= x² + 3x + 2</text>
+<text x="670" y="400" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Then, for three brackets:</text>
+<text x="670" y="432" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">(x − 3)(x² + 3x + 2)</text>
+<text x="670" y="466" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">= x³ − 7x − 6</text>
+</svg>

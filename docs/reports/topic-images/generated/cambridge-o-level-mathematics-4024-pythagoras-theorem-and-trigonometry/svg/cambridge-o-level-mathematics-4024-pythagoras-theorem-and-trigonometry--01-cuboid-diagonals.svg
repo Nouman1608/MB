@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Diagonals of a cuboid</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Find a right-angled triangle that contains the line or angle</text>
+<polygon points="80,320 320,320 383.64,256.36 143.64,256.36" fill="#e8efee" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="320,470 383.64,406.36 383.64,256.36 320,320" fill="#dce6e4" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="80,470 320,470 320,320 80,320" fill="#dce9e7" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="80" y1="470" x2="143.63961030678928" y2="406.3603896932107" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="143.63961030678928" y1="406.3603896932107" x2="383.6396103067893" y2="406.3603896932107" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="143.63961030678928" y1="406.3603896932107" x2="143.63961030678928" y2="256.3603896932107" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="80" y1="470" x2="383.6396103067893" y2="406.3603896932107" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="80" y1="470" x2="383.6396103067893" y2="256.3603896932107" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<line x1="383.6396103067893" y1="406.3603896932107" x2="383.6396103067893" y2="256.3603896932107" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="200" y="502" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<text x="66" y="403" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">5</text>
+<text x="363.81980515339467" y="464.18019484660533" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">6</text>
+<text x="235.81980515339464" y="466.18019484660533" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">10</text>
+<text x="207.81980515339464" y="353.18019484660533" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="end">11.2</text>
+<polygon points="520,470 800,470 800,330" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="782,470 782,452 800,452" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M520,470 L582,470 A62,62 0 0 0 575.45,442.27 Z" fill="#cfdcf0" stroke="#2b5a9a" stroke-width="2"/>
+<text x="594" y="461" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">26.6°</text>
+<text x="660" y="502" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">10</text>
+<text x="814" y="408" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">5</text>
+<text x="652" y="378" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="end">11.2</text>
+<rect x="60" y="540" width="780" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="84" y="580" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cuboid 8 × 6 × 5   (the solid is not drawn to scale; the triangle is)</text>
+<text x="84" y="618" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Base diagonal = √(8² + 6²) = 10 (red).   Space diagonal = √(8² + 6² + 5²) = 11.2 (blue).</text>
+<text x="84" y="656" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Angle between the space diagonal and the base: tan⁻¹(5 ÷ 10) = 26.6°</text>
+</svg>

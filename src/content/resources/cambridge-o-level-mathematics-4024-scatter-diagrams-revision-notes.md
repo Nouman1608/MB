@@ -80,6 +80,11 @@ for d = 100: 100 = 120 − 4(T − 5), so T = 10 °C
 
 Interpretation: each 1 °C rise in temperature is associated with about 4 fewer hot drinks sold. At 40 °C the line gives 120 − 4 × 35 = −20 drinks, which is impossible: extrapolation fails.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-scatter-diagrams--01-line-of-best-fit.webp" width="900" height="640" alt="A graph of hot drinks sold against temperature with a straight line of best fit through (5, 120) and (25, 40), sloping down. Dashed guides show that at 15 degrees the line gives 80 drinks, and that 100 drinks corresponds to 10 degrees. The gradient is minus 4." loading="lazy">
+  <figcaption>A line of best fit through (5, 120) and (25, 40) has gradient −4: at T = 15 it gives d = 80 drinks, and d = 100 corresponds to T = 10 °C.</figcaption>
+</figure>
+
 ## Describing correlation: model sentences
 
 - "Strong negative correlation: on warmer days the café tended to sell fewer hot drinks."

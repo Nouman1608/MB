@@ -92,6 +92,11 @@ Cyclic quadrilateral angles 95°, 78°:        opposite angles 85°, 102°
 Tangent-chord angle 64°:                     angle in alternate segment = 64°
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-circle-theorems-i--01-angle-in-semicircle.webp" width="900" height="580" alt="A circle with diameter AB and a point C on the circumference. Angle at C is a right angle, angle at A is 36 degrees, and angle at B is 54 degrees." loading="lazy">
+  <figcaption>Angle in a semicircle: with AB a diameter and angle A = 36°, angle C = 90° and angle B = 180° − 90° − 36° = 54°.</figcaption>
+</figure>
+
 ## Reflex angles at the centre
 
 If the angle at the circumference is obtuse, the angle at the centre on the same arc is greater than 180° (reflex). For example, an angle of 130° at the circumference means 260° at the centre, so the angle at the centre on the other side is 360° − 260° = 100°.

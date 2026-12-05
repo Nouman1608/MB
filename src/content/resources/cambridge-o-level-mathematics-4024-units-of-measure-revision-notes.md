@@ -70,6 +70,11 @@ volume factor = (length factor)³
 
 For example, 1 m = 100 cm, so 1 m² = 100² = 10 000 cm² and 1 m³ = 100³ = 1 000 000 cm³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-units-of-measure--01-length-area-volume-factors.webp" width="900" height="700" alt="Three shapes side by side. A line of 1 m is 100 cm, so the factor is 100. A square of 1 m² is 100 squared, 10 000 cm². A cube of 1 m³ is 100 cubed, 1 000 000 cm³. The area factor is the length factor squared and the volume factor is the length factor cubed." loading="lazy">
+  <figcaption>1 m = 100 cm, so 1 m² = 100² = 10 000 cm² and 1 m³ = 100³ = 1 000 000 cm³: the area factor is the length factor squared and the volume factor is the length factor cubed.</figcaption>
+</figure>
+
 ## Method box: converting units
 
 1. Write the conversion factor for the quantity (length, area or volume).

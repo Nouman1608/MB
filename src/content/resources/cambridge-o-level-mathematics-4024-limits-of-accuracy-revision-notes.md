@@ -60,6 +60,11 @@ Subtract and add **half the rounding unit**.
 
 The lower bound is included. The upper bound is not included in the interval, but it is used as the upper bound value in calculations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-limits-of-accuracy--01-bounds-of-a-rounded-value.webp" width="900" height="700" alt="Two number lines. For 7 m to the nearest metre the interval runs from the lower bound 6.5, included, to the upper bound 7.5, not included. For 4.3 kg to 1 decimal place it runs from 4.25, included, to 4.35, not included." loading="lazy">
+  <figcaption>7 m to the nearest metre lies in 6.5 ≤ x &lt; 7.5, and 4.3 kg to 1 decimal place lies in 4.25 ≤ x &lt; 4.35: subtract and add half the rounding unit.</figcaption>
+</figure>
+
 ## Which bounds to use
 
 | Calculation | For the upper bound | For the lower bound |

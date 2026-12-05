@@ -133,6 +133,11 @@ check: 20 + 10 + 12 + 8 = 50
 
 Ten play both and twenty play only football. Always finish by adding all regions to confirm that they total n(ξ).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-sets--01-two-set-venn.webp" width="900" height="520" alt="A Venn diagram of a group of 36 with two overlapping circles. Bike only is 15, both is 6, scooter only is 11, and 4 are outside both circles. The total is 36. Working shows at least one is 36 minus 4, which is 32, and both is 21 plus 17 minus 32, which is 6." loading="lazy">
+  <figcaption>In a group of 36, 21 have a bike, 17 have a scooter and 4 have neither: 32 have at least one, so 21 + 17 − 32 = 6 have both, giving 15 bike only and 11 scooter only.</figcaption>
+</figure>
+
 ## Venn diagrams with three sets
 
 Three overlapping circles give **eight** regions: seven inside the circles and one outside. Fill them from the middle outward.

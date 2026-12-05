@@ -211,6 +211,11 @@ blue, blue: 5/12 × 4/11 = 20/132
 total = 38/132 = 19/66
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-probability-of-combined-events--01-tree-with-replacement.webp" width="900" height="710" alt="A tree diagram for two picks with replacement from 4 red and 6 blue items. Each pick has probability 0.4 for red and 0.6 for blue. The four outcomes are RR 0.16, RB 0.24, BR 0.24 and BB 0.36, which add up to 1." loading="lazy">
+  <figcaption>Tree diagram with replacement (4 red, 6 blue): P(red) = 0.4 and P(blue) = 0.6 on every pick, giving RR 0.16, RB 0.24, BR 0.24 and BB 0.36.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Adding along branches or multiplying between them.

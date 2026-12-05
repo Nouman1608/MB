@@ -110,6 +110,11 @@ Useful powers to know without a calculator:
 
 Recognising 243 = 3⁵ or 256 = 2⁸ on sight saves time in Paper 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-indices-ii--01-index-equation.webp" width="900" height="610" alt="Steps to solve 27 to the power x equals 9 to the power x plus 2. Write 27 as 3 cubed and 9 as 3 squared, equate the indices to get 3x equals 2x plus 4, and solve to get x equals 4." loading="lazy">
+  <figcaption>Solving 27^x = 9^(x+2): use the common base 3, so 3x = 2x + 4 and x = 4.</figcaption>
+</figure>
+
 ## Writing in the form kxⁿ
 
 | Expression | Rewrite | k | n |

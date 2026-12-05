@@ -210,6 +210,11 @@ An alternative is to add the time difference to the departure time first: 22 40 
 
 Sense check: the place that is behind has the earlier time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-time--01-time-zone-timeline.webp" width="900" height="690" alt="A timeline: the flight leaves at 22 40, and after a flight of 9 h 35 min the clock at the departure point reads 08 15 next day. Adding the 5 hour time difference gives a local arrival time of 13 15 next day." loading="lazy">
+  <figcaption>Leaving at 22 40 on a flight of 9 h 35 min to a place 5 h ahead: 22 40 + 9 h 35 min = 08 15 next day, and + 5 h gives 13 15 local time, next day.</figcaption>
+</figure>
+
 ## Time in the speed formula
 
 When you use speed = distance ÷ time, express the time in hours (decimal) if the speed is in km/h. For example, 1 h 45 min = 1.75 h. See the rates guide for more.

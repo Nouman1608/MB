@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Brackets change the value</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Effect of brackets on 2 + 3 × 4 + 5</text>
+<rect x="60" y="170" width="370" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="88" y="220" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">2 + 3 × 4 + 5</text>
+<text x="88" y="260" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">working: 2 + 12 + 5</text>
+<text x="88" y="310" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="start">= 19</text>
+<rect x="470" y="170" width="370" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="498" y="220" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="start">(2 + 3) × 4 + 5</text>
+<text x="498" y="260" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">working: 5 × 4 + 5 = 20 + 5</text>
+<text x="498" y="310" font-size="40" font-weight="700" fill="#2b5a9a" text-anchor="start">= 25</text>
+<rect x="60" y="370" width="370" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="88" y="420" font-size="26" font-weight="700" fill="#b5602e" text-anchor="start">2 + 3 × (4 + 5)</text>
+<text x="88" y="460" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">working: 2 + 3 × 9 = 2 + 27</text>
+<text x="88" y="510" font-size="40" font-weight="700" fill="#b5602e" text-anchor="start">= 29</text>
+<rect x="470" y="370" width="370" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="498" y="420" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">(2 + 3) × (4 + 5)</text>
+<text x="498" y="460" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">working: 5 × 9</text>
+<text x="498" y="510" font-size="40" font-weight="700" fill="#2e6b62" text-anchor="start">= 45</text>
+<text x="450" y="585" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">Same numbers and signs, four different answers: brackets are done first.</text>
+</svg>

@@ -186,6 +186,11 @@ An increase of 20% followed by a decrease of 20% does **not** return to the star
 
 The overall result is a 4% decrease, because the second change is calculated on the bigger amount.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-percentages--01-simple-v-compound.webp" width="900" height="560" alt="A bar chart of interest earned on 2500 dollars at 4 percent for 3 years: simple interest is 300 dollars and compound interest is 312.16 dollars. Beside it the working: simple interest is P times R times T over 100, and the compound amount is 2500 times 1.04 cubed, which is 2812.16." loading="lazy">
+  <figcaption>On $2 500 at 4% for 3 years, simple interest is $300 (total $2 800) and compound interest is $312.16 (amount $2 812.16).</figcaption>
+</figure>
+
 ## Reverse percentages
 
 In a reverse percentage problem you know the amount after the change and need the original. Write the multiplier, then **divide** by it.

@@ -82,6 +82,11 @@ Example: y = 2√x − x gives y = 0, 1, 0 and −3 at x = 0, 1, 4 and 9.
 
 Check a rearrangement by moving everything back to one side: you must recover the original equation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-graphs-of-functions--01-solving-from-a-curve.webp" width="900" height="600" alt="A graph of the curve y equals x plus 4 over x with the horizontal line y equals 5 drawn across it. The line meets the curve at x equals 1 and x equals 4, which are the solutions of x squared minus 5x plus 4 equals 0." loading="lazy">
+  <figcaption>To solve x² − 5x + 4 = 0 from the curve y = x + 4/x: divide by x to get x + 4/x = 5, draw y = 5, and read x = 1 and x = 4 where it meets the curve.</figcaption>
+</figure>
+
 ## Method: gradient from a tangent
 
 1. Draw a tangent touching the curve at the point, with the curve on one side of it near the point.

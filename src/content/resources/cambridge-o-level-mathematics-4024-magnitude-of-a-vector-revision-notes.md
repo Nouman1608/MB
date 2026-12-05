@@ -91,6 +91,11 @@ Examples:
 
 Example: |(3, k)| = |(−1, 5)| gives 9 + k² = 26, so k² = 17 and k = ±√17.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-magnitude-of-a-vector--01-magnitude-from-two-points.webp" width="900" height="620" alt="Points A(2, minus 3) and B(minus 4, 5) on a grid with the vector AB drawn as an arrow. Dashed legs show 6 left and 8 up, so AB is the vector (minus 6, 8) and its magnitude is the square root of 36 plus 64, which is 10." loading="lazy">
+  <figcaption>For A(2, −3) and B(−4, 5), AB = (−6, 8) and |AB| = √(36 + 64) = 10.</figcaption>
+</figure>
+
 ## Simplifying surd magnitudes
 
 Look for the largest square factor under the root.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading a composite (stacked) bar</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A stacked bar with boundaries at 18, 30 and 42</text>
+<line x1="110" y1="520" x2="340" y2="520" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="525" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<line x1="110" y1="472" x2="340" y2="472" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="477" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">6</text>
+<line x1="110" y1="424" x2="340" y2="424" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="429" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">12</text>
+<line x1="110" y1="376" x2="340" y2="376" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="381" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">18</text>
+<line x1="110" y1="328" x2="340" y2="328" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="333" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">24</text>
+<line x1="110" y1="280" x2="340" y2="280" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="285" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<line x1="110" y1="232" x2="340" y2="232" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="237" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">36</text>
+<line x1="110" y1="184" x2="340" y2="184" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="189" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">42</text>
+<line x1="110" y1="520" x2="340" y2="520" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="110" y1="174" x2="110" y2="520" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="150" y="376" width="150" height="144" fill="#2b5a9a" fill-opacity="0.25" stroke="#2b5a9a" stroke-width="3"/>
+<text x="225" y="456" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">18</text>
+<text x="360" y="454" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">18 − 0 = 18</text>
+<rect x="150" y="280" width="150" height="96" fill="#b5602e" fill-opacity="0.25" stroke="#b5602e" stroke-width="3"/>
+<text x="225" y="336" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">12</text>
+<text x="360" y="334" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">30 − 18 = 12</text>
+<rect x="150" y="184" width="150" height="96" fill="#2e6b62" fill-opacity="0.25" stroke="#2e6b62" stroke-width="3"/>
+<text x="225" y="240" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">12</text>
+<text x="360" y="238" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">42 − 30 = 12</text>
+<text x="225" y="552" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">one stacked bar</text>
+<text x="100" y="160" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end" font-style="italic">Frequency</text>
+<rect x="560" y="170" width="310" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="580" y="215" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Composite (stacked) bar</text>
+<text x="580" y="258" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Boundaries at 18, 30 and 42</text>
+<text x="580" y="294" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Section = reading at its top</text>
+<text x="580" y="320" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">− reading at its bottom</text>
+<text x="580" y="372" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Sections: 18, 12 and 12</text>
+<text x="580" y="412" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Total = 42</text>
+</svg>

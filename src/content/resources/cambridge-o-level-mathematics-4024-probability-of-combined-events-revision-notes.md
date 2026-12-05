@@ -90,6 +90,11 @@ Without replacement  (5 red, 3 blue):
     RR 20/56   RB 15/56   BR 15/56   BB 6/56
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-probability-of-combined-events--01-tree-with-replacement.webp" width="900" height="710" alt="A tree diagram for two picks with replacement from 4 red and 6 blue items. Each pick has probability 0.4 for red and 0.6 for blue. The four outcomes are RR 0.16, RB 0.24, BR 0.24 and BB 0.36, which add up to 1." loading="lazy">
+  <figcaption>Tree diagram with replacement (4 red, 6 blue): P(red) = 0.4 and P(blue) = 0.6 on every pick, giving RR 0.16, RB 0.24, BR 0.24 and BB 0.36.</figcaption>
+</figure>
+
 ## Venn diagrams
 
 1. Fill in the overlap A ∩ B first.

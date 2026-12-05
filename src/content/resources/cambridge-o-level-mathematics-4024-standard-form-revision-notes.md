@@ -56,6 +56,11 @@ Condensed notes for subtopic **1.8 Standard form** of Cambridge O Level Mathemat
 
 Rule of thumb: numbers of 10 or more have a positive n; numbers below 1 have a negative n; numbers from 1 up to 10 have n = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-standard-form--01-moving-the-point.webp" width="900" height="680" alt="Two number strips. For 450 000 the decimal point moves 5 places left to sit after the 4, giving 4.5 times 10 to the power 5. For 0.00072 the decimal point moves 4 places right to sit after the 7, giving 7.2 times 10 to the power minus 4." loading="lazy">
+  <figcaption>450 000 = 4.5 × 10⁵ (point after 4, 5 places left) and 0.00072 = 7.2 × 10⁻⁴ (point after 7, 4 places right).</figcaption>
+</figure>
+
 ## Converting out of standard form
 
 | Standard form | Ordinary number |

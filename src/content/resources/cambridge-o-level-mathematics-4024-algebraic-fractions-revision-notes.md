@@ -86,6 +86,11 @@ x/2 + (x + 1)/5          = [5x + 2(x + 1)]/10 = (7x + 2)/10
                          = (x + 2) / [(x − 4)(x + 4)]
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-algebraic-fractions--01-adding-linear-denominators.webp" width="900" height="740" alt="Worked solution: 4 over (x minus 3) plus 1 over (x plus 2) becomes 4(x plus 2) plus (x minus 3) over (x minus 3)(x plus 2), which simplifies to 5(x plus 1) over (x minus 3)(x plus 2). A check at x equals 0 gives minus 5 over 6 both ways." loading="lazy">
+  <figcaption>Adding with linear denominators: 4/(x − 3) + 1/(x + 2) = 5(x + 1)/[(x − 3)(x + 2)], checked at x = 0 (both sides give −5/6).</figcaption>
+</figure>
+
 ## Multiplying and dividing: examples
 
 ```

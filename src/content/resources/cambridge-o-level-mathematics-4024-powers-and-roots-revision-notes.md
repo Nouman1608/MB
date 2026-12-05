@@ -99,6 +99,11 @@ Bracket the number between two perfect squares (or cubes).
 
 If the number is close to the lower square, the root is just above the lower integer. For instance, √50 is a little over 7 (7.07).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-powers-and-roots--01-estimating-a-root.webp" width="900" height="650" alt="A graph of y equals x squared for x from 6 to 9 passing through (7, 49) and (8, 64). A dashed line at y equals 50 meets the curve at x about 7.07, so the square root of 50 is between 7 and 8, a little over 7." loading="lazy">
+  <figcaption>Since 49 &lt; 50 &lt; 64, √50 lies between 7 and 8; on the graph of y = x² the height 50 gives x = 7.07, a little over 7.</figcaption>
+</figure>
+
 ## Order of operations
 
 1. Brackets (including under a root sign).

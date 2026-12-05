@@ -124,6 +124,11 @@ Points to notice:
 - Dividing by ½ is the same as multiplying by 2.
 - In (ix) the fraction line acts as a bracket: the whole of a + b is divided by c.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-introduction-to-algebra--01-substitution-set.webp" width="900" height="704" alt="A table of seven expressions evaluated for p equals minus 2, q equals 5 and r equals minus 1: p squared is 4, 3pq is minus 30, p minus q is minus 7, q squared minus 4pr is 17, pqr is 10, 2p cubed is minus 16 and (q minus p) divided by r is minus 7." loading="lazy">
+  <figcaption>With p = −2, q = 5 and r = −1: p² = 4, 3pq = −30, p − q = −7, q² − 4pr = 17, pqr = 10, 2p³ = −16 and (q − p) ÷ r = −7.</figcaption>
+</figure>
+
 ## Substituting into formulas
 
 A formula connects real quantities, so the answer often has units and may need rounding. On Paper 2, give non-exact answers to 3 significant figures unless the question asks for something else; this is the 4024 convention.
