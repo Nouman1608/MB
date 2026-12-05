@@ -143,6 +143,11 @@ This option deals with the **hidden node problem**: two devices may both be in r
 
 RTS and CTS are short, so a collision on them costs little. The cost is the extra frames for every transmission, which is why RTS/CTS is mainly worth using for large frames or in busy networks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-networking--01-csma-ca-rts-cts.webp" width="900" height="590" alt="Sequence of messages between the sender, the access point and other devices in range. 1: the sender sends Request to Send to the access point. 2: the access point replies Clear to Send, which every device in range hears and so stays quiet. 3: the sender sends the data. 4: the access point sends an ACK. RTS/CTS handles the hidden node problem at the cost of extra frames for each transmission." loading="lazy">
+  <figcaption>With RTS/CTS the sender asks first, the access point clears it and silences nearby devices, then data and ACK follow.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating **physical** and **logical** topology as the same thing.

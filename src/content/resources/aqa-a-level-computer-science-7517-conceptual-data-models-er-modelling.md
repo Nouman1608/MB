@@ -79,6 +79,11 @@ STUDENT 1 ------< ENROLMENT >------ 1 COURSE
 
 The link entity **Enrolment** has one occurrence for each student on each course. Its identifier is usually a **combination** of the two identifiers. It can also hold attributes that belong to the relationship itself, such as the date of enrolment or a grade.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-conceptual-data-models-er-modelling--01-resolve-many-to-many.webp" width="900" height="580" alt="Above, Member and Book are joined by a many-to-many relationship. Below, a named link entity with its own identifier sits between them: Member to the link entity is one-to-many, and Book to the link entity is one-to-many, so two one-to-many relationships replace the many-to-many." loading="lazy">
+  <figcaption>A many-to-many relationship is resolved by adding a named link entity with its own identifier.</figcaption>
+</figure>
+
 ## Method: from requirements to a data model
 
 1. **Read the requirements** and underline the nouns that the system must hold data about. These are candidate entities.

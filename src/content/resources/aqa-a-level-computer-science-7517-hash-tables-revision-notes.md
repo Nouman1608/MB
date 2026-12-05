@@ -94,6 +94,11 @@ Trace to learn: 10 slots, key MOD 10, insert 52, 73, 12, 99, 42, 19.
 Finding 42 takes four probes (2, 3, 4, 5). A search for 62 ends at empty
 slot 6 after five probes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-hash-tables--01-linear-probing-trace.webp" width="900" height="670" alt="A 10-slot hash table using key MOD 10 and linear probing, inserting 52, 73, 12, 99, 42 and 19 in that order. 52 goes to slot 2, 73 to slot 3, 12 tries slots 2, 3 and 4 and is stored in slot 4, 99 goes to slot 9, 42 tries 2, 3, 4 and 5 and is stored in slot 5, 19 tries 9 and then wraps to slot 0. Final slots: 0 holds 19, 2 holds 52, 3 holds 73, 4 holds 12, 5 holds 42, 9 holds 99." loading="lazy">
+  <figcaption>Inserting 52, 73, 12, 99, 42, 19 with key MOD 10 and linear probing: 12, 42 and 19 collide and move on.</figcaption>
+</figure>
+
 ## Uses
 
 - Database and file indexing: go straight to a record from its key.

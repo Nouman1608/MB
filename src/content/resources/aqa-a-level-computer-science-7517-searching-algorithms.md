@@ -150,6 +150,11 @@ The cost is that the data must be sorted first, and the sorting itself takes tim
 
 The same idea can be written recursively: if the part of the list is empty, return not found; otherwise compare with the middle item and call the subroutine on the lower or upper half. The comparisons are the same. A recursive version uses extra memory for its calls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-searching-algorithms--01-binary-search-trace.webp" width="900" height="600" alt="Binary search for 41 in the sorted list 3, 8, 12, 17, 21, 26, 34, 41, 55, 62, 78. Step 1: low 0, high 10, mid 5 holds 26; 26 is less than 41 so low becomes 6. Step 2: low 6, high 10, mid 8 holds 55; 55 is greater than 41 so high becomes 7. Step 3: low 6, high 7, mid 6 holds 34; 34 is less than 41 so low becomes 7. Step 4: low 7, high 7, mid 7 holds 41, found at index 7. Four comparisons; linear search needs eight." loading="lazy">
+  <figcaption>Binary search for 41 finds it at index 7 in four comparisons; linear search needs eight.</figcaption>
+</figure>
+
 ## Binary tree search
 
 A **binary search tree** stores values so that for every node, all values in its **left subtree are smaller** and all values in its **right subtree are larger**. (Trees are covered in the [trees study guide](/resources/aqa-a-level-computer-science-7517-trees/).) A **binary tree search** uses this property in the same way as a binary search.

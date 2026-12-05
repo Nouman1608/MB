@@ -70,6 +70,11 @@ Python it raises a KeyError), which is why code tests membership first
 or uses a default. Other languages provide the same structure under
 different names: C# and VB.NET have `Dictionary`, and Java has `HashMap`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-dictionaries--01-dictionary-trace.webp" width="900" height="444" alt="Trace of dictionary statements. d = {} gives {}. d[&quot;ant&quot;] = 6 gives {ant: 6}. d[&quot;bee&quot;] = 6 gives {ant: 6, bee: 6}, values may repeat. d[&quot;ant&quot;] = 8 gives {ant: 8, bee: 6}, overwritten, still one ant. del d[&quot;bee&quot;] gives {ant: 8}. d.get(&quot;bee&quot;, 0) returns 0 and the dictionary is unchanged. len(d) is now 1." loading="lazy">
+  <figcaption>Dictionary operations traced one statement at a time: keys are unique, so storing under an existing key overwrites.</figcaption>
+</figure>
+
 ## How a dictionary can be implemented
 
 When a language does not provide a dictionary, you can build one:

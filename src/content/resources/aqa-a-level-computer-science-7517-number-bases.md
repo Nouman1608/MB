@@ -135,6 +135,11 @@ Reading from the bottom: **3E8₁₆**. Check: 3 × 256 + 14 × 16 + 8 = 768 + 2
 
 An alternative is to convert to binary first and then to hex, using the shortcut in the next section.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-number-bases--01-decimal-hex-binary-hex.webp" width="900" height="660" alt="Two conversions. 1000 in decimal divided by 16 gives quotient 62 remainder 8; 62 divided by 16 gives quotient 3 remainder 14, which is E; 3 divided by 16 gives quotient 0 remainder 3. Reading the remainders upwards gives 3E8 in hexadecimal. Second: the binary number 10101101 grouped in fours from the right gives 1010 and 1101, which are A and D, so AD in hexadecimal." loading="lazy">
+  <figcaption>1000 in decimal is 3E8 in hexadecimal by repeated division; 10101101 in binary is AD by grouping in fours.</figcaption>
+</figure>
+
 ## Binary and hexadecimal: the shortcut
 
 Because 16 = 2⁴, **one hex digit corresponds exactly to four bits**. A group of four bits is called a **nibble**. This makes conversion between binary and hex direct, with no arithmetic.

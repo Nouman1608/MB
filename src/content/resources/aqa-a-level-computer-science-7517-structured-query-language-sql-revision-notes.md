@@ -74,6 +74,11 @@ WHERE Loan.DateBack IS NULL
 - Follow the chain of foreign keys to decide which tables are needed.
 - Without an ON condition every row pairs with every row.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-structured-query-language-sql--01-join-three-tables.webp" width="900" height="590" alt="Three tables: Member (MemberID, MemberName, Year), Loan (LoanID, MemberID, ISBN, DateOut, DateBack) and Book (ISBN, Title, Genre, CopiesOwned). Arrows join Loan.MemberID to Member.MemberID and Loan.ISBN to Book.ISBN. The query SELECT Member.MemberName, Book.Title FROM Member INNER JOIN Loan ON Member.MemberID = Loan.MemberID INNER JOIN Book ON Loan.ISBN = Book.ISBN WHERE Loan.DateBack IS NULL uses one INNER JOIN per link." loading="lazy">
+  <figcaption>A query across Member, Loan and Book: one INNER JOIN ... ON for each foreign key link.</figcaption>
+</figure>
+
 ## Changing data
 
 ```

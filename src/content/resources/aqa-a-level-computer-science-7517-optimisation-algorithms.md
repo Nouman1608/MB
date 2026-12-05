@@ -111,6 +111,11 @@ A to C (2), C to B (1), B to D (5), D to E (2), E to F (3). Total 2 + 1 + 5 + 2 
 
 The route has five edges. A route with fewer edges, A to B to D to F, costs 4 + 5 + 6 = 15, which is longer. This is the point of the algorithm: fewest edges is not the same as lowest total weight.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-optimisation-algorithms--01-dijkstra-trace.webp" width="900" height="810" alt="A weighted graph with edges A-B 4, A-C 2, B-C 1, B-D 5, C-D 8, C-E 10, D-E 2, D-F 6, E-F 3, and a trace table of tentative distances to A, B, C, D, E, F. Start: 0 and infinity for the rest. Visit A: B 4, C 2. Visit C: B 3, D 10, E 12. Visit B: D 8. Visit D: E 10, F 14. Visit E: F 13. Visit F. The shortest distance from A to F is 13 along A, C, B, D, E, F." loading="lazy">
+  <figcaption>Dijkstra from A: the shortest distance to F is 13, by the route A, C, B, D, E, F.</figcaption>
+</figure>
+
 ## Layout for a trace
 
 Exam questions normally provide a table to complete, with a column for each vertex and a row for each step. Keep these habits:

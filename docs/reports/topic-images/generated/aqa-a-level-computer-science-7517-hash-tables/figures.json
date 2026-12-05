@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-hash-tables--01-linear-probing-trace.webp",
+  "width": 900,
+  "height": 670,
+  "after": "### Worked example: building the table",
+  "alt": "A 10-slot hash table using key MOD 10 and linear probing, inserting 52, 73, 12, 99, 42 and 19 in that order. 52 goes to slot 2, 73 to slot 3, 12 tries slots 2, 3 and 4 and is stored in slot 4, 99 goes to slot 9, 42 tries 2, 3, 4 and 5 and is stored in slot 5, 19 tries 9 and then wraps to slot 0. Final slots: 0 holds 19, 2 holds 52, 3 holds 73, 4 holds 12, 5 holds 42, 9 holds 99.",
+  "caption": "Inserting 52, 73, 12, 99, 42, 19 with key MOD 10 and linear probing: 12, 42 and 19 collide and move on.",
+  "bytes": 63196
+ }
+]

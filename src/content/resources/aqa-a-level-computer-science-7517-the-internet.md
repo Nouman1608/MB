@@ -117,6 +117,11 @@ A **firewall** sits between a network and the Internet and decides which traffic
 - Encrypt the message 4: 4³ = 64; 64 mod 33 = **31**.
 - Decrypt: 31⁷ mod 33 = **4**. The original message is recovered.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-the-internet--01-toy-key-pair.webp" width="900" height="520" alt="With the public key (33, 3) and the private key (33, 7): the message 4 is encrypted with the receiver's public key as 4 to the power 3 mod 33, giving 31, and decrypted with the private key as 31 to the power 7 mod 33, giving 4. To sign, the hash 5 is encrypted with the sender's private key as 5 to the power 7 mod 33, giving 14, and decrypted with the public key as 14 to the power 3 mod 33, giving 5." loading="lazy">
+  <figcaption>Toy keys (33, 3) and (33, 7): message 4 becomes 31 and back to 4; signed hash 5 becomes 14 and back to 5.</figcaption>
+</figure>
+
 ### Digital signatures and certificates
 
 A **digital signature** proves who sent a message and that it has not been changed.

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-number-systems--01-nested-number-sets.webp",
+  "width": 900,
+  "height": 660,
+  "after": "## Why this matters in computer science",
+  "alt": "Nested sets inside the real numbers. The natural numbers, for example 0, 7 and 400, sit inside the integers, which include for example minus 9, inside the rational numbers, for example 3/4, minus 2/5 and 0.75, inside the real numbers. The irrational numbers, for example the square root of 2 and pi, are real numbers outside the rationals.",
+  "caption": "The natural numbers sit inside the integers, rationals and reals; irrational numbers are real but not rational.",
+  "bytes": 65602
+ }
+]

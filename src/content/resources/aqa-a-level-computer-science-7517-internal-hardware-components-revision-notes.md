@@ -44,6 +44,11 @@ A **bus** is a set of parallel wires shared by components. The processor and oth
 - **Data bus width** decides how many bits move in one transfer.
 - **Control bus** makes sure only one component drives the data bus at a time and that both ends agree on read or write.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-internal-hardware-components--01-processor-memory-buses.webp" width="900" height="670" alt="The processor and main memory sit above a shared bus made of three lanes, and an I/O controller below connects the bus to a peripheral device. The address bus carries addresses in one direction only, from the processor to memory and controllers. The data bus carries data and instructions in both directions. The control bus carries read, write, clock, interrupt request, bus request and grant signals." loading="lazy">
+  <figcaption>The processor, main memory and I/O controller share the address, data and control buses.</figcaption>
+</figure>
+
 ## Addressable memory
 
 - Memory is split into locations. Each has a unique **address**.

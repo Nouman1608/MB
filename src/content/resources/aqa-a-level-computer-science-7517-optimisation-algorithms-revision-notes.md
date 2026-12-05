@@ -60,6 +60,11 @@ This is for the graph with edges A-B 4, A-C 2, B-C 1, B-D 5, C-D 8, C-E 10, D-E 
 
 **Why it beats the fewest-edges route:** A, B, D, F has only three edges but costs 4 + 5 + 6 = 15.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-optimisation-algorithms--01-dijkstra-trace.webp" width="900" height="810" alt="A weighted graph with edges A-B 4, A-C 2, B-C 1, B-D 5, C-D 8, C-E 10, D-E 2, D-F 6, E-F 3, and a trace table of tentative distances to A, B, C, D, E, F. Start: 0 and infinity for the rest. Visit A: B 4, C 2. Visit C: B 3, D 10, E 12. Visit B: D 8. Visit D: E 10, F 14. Visit E: F 13. Visit F. The shortest distance from A to F is 13 along A, C, B, D, E, F." loading="lazy">
+  <figcaption>Dijkstra from A: the shortest distance to F is 13, by the route A, C, B, D, E, F.</figcaption>
+</figure>
+
 ## Rules to follow while tracing
 
 - Pick the next vertex by **smallest tentative distance**, not by name or position.

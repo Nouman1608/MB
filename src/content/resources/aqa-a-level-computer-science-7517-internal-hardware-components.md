@@ -96,6 +96,11 @@ For a write, step 2 uses the memory write signal and the processor, not the memo
 
 **Worked example 3: effect of data bus width.** A program of 1,024 bytes is loaded into memory. With an 8-bit data bus, each transfer carries 1 byte, so 1,024 transfers are needed. With a 32-bit data bus, each transfer carries 4 bytes, so 1,024 ÷ 4 = **256 transfers**. With a 64-bit data bus, 1,024 ÷ 8 = **128 transfers**. Fewer transfers means the same data moves in less time, if the clock speed is unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-internal-hardware-components--01-processor-memory-buses.webp" width="900" height="670" alt="The processor and main memory sit above a shared bus made of three lanes, and an I/O controller below connects the bus to a peripheral device. The address bus carries addresses in one direction only, from the processor to memory and controllers. The data bus carries data and instructions in both directions. The control bus carries read, write, clock, interrupt request, bus request and grant signals." loading="lazy">
+  <figcaption>The processor, main memory and I/O controller share the address, data and control buses.</figcaption>
+</figure>
+
 ## I/O controllers
 
 Peripheral devices differ from the processor in speed, data format and electrical signals. A keyboard sends a few characters a second; a disk may send millions of bytes a second. An **I/O controller** (also called an interface or device controller) sits between the processor and a device and deals with these differences. Its jobs include:

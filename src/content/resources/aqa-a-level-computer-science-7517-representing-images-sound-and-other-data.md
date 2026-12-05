@@ -103,6 +103,11 @@ Images and sound files are large, so they are often **compressed** to save **sto
 
 RLE replaces a run of identical values with the **value and the number of times it repeats**. `AAAABBBCCD` becomes (4, A), (3, B), (2, C), (1, D). A row of bits 0000011111100 becomes (5, 0), (6, 1), (2, 0). RLE works well on images with large blocks of one colour, but makes data with few repeats larger.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-representing-images-sound-and-other-data--01-run-length-encoding.webp" width="900" height="630" alt="Run length encoding stores each run as a count and a value. AAAABBBCCD becomes (4, A), (3, B), (2, C), (1, D). The bit row 0000011111100 becomes (5, 0), (6, 1), (2, 0). RLE works well with long runs and badly where few values repeat." loading="lazy">
+  <figcaption>Run length encoding: AAAABBBCCD becomes (4, A), (3, B), (2, C), (1, D); 0000011111100 becomes (5, 0), (6, 1), (2, 0).</figcaption>
+</figure>
+
 ### Dictionary-based methods
 
 These replace repeated sequences with a short **code that refers to an entry in a dictionary**. In the text "the cat and the dog and the bird" the sequence "the " may be stored once in the dictionary and replaced by a code each time it appears. Repeated patterns therefore cost much less space. The dictionary is built from the data or sent with it.

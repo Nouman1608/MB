@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-trees--01-bst-arrays.webp",
+  "width": 900,
+  "height": 545,
+  "after": "### Worked example: building a BST",
+  "alt": "Inserting M, D, R, A, G into an empty binary search tree: M is the root, D is left of M, R is right of M, A is left of D and G is right of D. Stored in arrays: index 0 data M left 1 right 2; index 1 data D left 3 right 4; index 2 data R left and right minus 1; index 3 data A left and right minus 1; index 4 data G left and right minus 1. The root pointer is 0 and the free pointer is 5.",
+  "caption": "The tree built from M, D, R, A, G and the array representation with root pointer 0 and free pointer 5.",
+  "bytes": 60534
+ }
+]

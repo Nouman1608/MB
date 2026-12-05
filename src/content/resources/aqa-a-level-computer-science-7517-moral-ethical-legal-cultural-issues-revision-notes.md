@@ -43,6 +43,11 @@ Condensed recall for **4.8.1 Individual (moral), social (ethical), legal and cul
 | Legal | What do laws require or forbid? | data protection, misuse, copyright, interception |
 | Cultural | How does it fit different communities' values? | privacy norms, language, censorship, customs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-moral-ethical-legal-cultural-issues--01-four-lenses.webp" width="900" height="451" alt="Table of four lenses. Moral (individual): what is right or wrong for a person; honesty, consent, conscience, whistleblowing. Ethical (social): what is fair for groups and society; fairness, bias, access, accountability, jobs. Legal: what do laws require or forbid; data protection, misuse, copyright, interception. Cultural: how does it fit different communities values; privacy norms, language, censorship, customs." loading="lazy">
+  <figcaption>Four lenses for discussing computing issues: moral, ethical, legal and cultural.</figcaption>
+</figure>
+
 ## Opportunities and risks by capability
 
 | Capability | Opportunities | Risks |

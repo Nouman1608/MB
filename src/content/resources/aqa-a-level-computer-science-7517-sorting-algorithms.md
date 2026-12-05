@@ -181,6 +181,11 @@ Here is the last merge in detail. Compare 3 and 1: take 1. Compare 3 and 9: take
 
 The total is 17 comparisons for 8 items. Bubble sort could need up to 28 for the same number of items. The gap grows quickly as n increases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-sorting-algorithms--01-merge-sort-trace.webp" width="900" height="670" alt="Merge sort of 14, 6, 21, 3, 17, 9, 25, 1. Split into 14 6 21 3 and 17 9 25 1, then into pairs 14 6, 21 3, 17 9, 25 1, then single items. Merge pairs: 6 14, 3 21, 9 17, 1 25. Merge fours: 3 6 14 21 and 1 9 17 25. Final merge: 1 3 6 9 14 17 21 25. Comparisons: 4 for the pairs, 3 and 3 for the fours and 7 for the final merge, 17 in all." loading="lazy">
+  <figcaption>Merge sort of eight numbers: split to single items, then merge back up in 17 comparisons.</figcaption>
+</figure>
+
 ### Analysing merge sort
 
 - Halving a list of n items down to single items takes about **log₂ n** levels. For 8 items there are 3 levels of splitting.

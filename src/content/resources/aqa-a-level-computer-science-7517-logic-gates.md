@@ -165,6 +165,11 @@ A **half-adder** adds two single bits, A and B, and produces two outputs: the **
 
 The rows are 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1 and 1 + 1 = 10 in binary (sum 0, carry 1). To construct a half-adder, connect A and B to both an XOR gate and an AND gate. The XOR output is the sum and the AND output is the carry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-logic-gates--01-half-adder.webp" width="900" height="500" alt="Circuit with inputs A and B each going to both an XOR gate and an AND gate. The XOR output is the sum S and the AND output is the carry C. Truth table for A, B, S, C: 0 0 gives 0 0; 0 1 gives 1 0; 1 0 gives 1 0; 1 1 gives 0 1." loading="lazy">
+  <figcaption>The half-adder: sum S = A XOR B and carry C = A AND B.</figcaption>
+</figure>
+
 ## The full-adder
 
 A half-adder cannot add a carry coming in from the previous column. A **full-adder** adds three bits: A, B and the **carry in** (C in), and produces a sum S and a **carry out** (C out).

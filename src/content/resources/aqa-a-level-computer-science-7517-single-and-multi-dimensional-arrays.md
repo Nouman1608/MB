@@ -148,6 +148,11 @@ ENDFOR
 
 **Searching a 2-D array.** To find whether any shop sold more than 20 in a quarter, use nested loops with a flag, and stop both loops when it becomes true (use WHILE loops, or test the flag in both conditions).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-single-and-multi-dimensional-arrays--01-2d-array-totals.webp" width="900" height="540" alt="The two-dimensional array p with 2 rows and 3 columns: row 0 is 4, 1, 6 and row 1 is 2, 5, 3. Row totals are 11 and 10. Column totals are 6, 6 and 9. p[1][2] is 3, and p[2][1] is out of range because the last row index is 1." loading="lazy">
+  <figcaption>p = [[4, 1, 6], [2, 5, 3]]: row totals 11 and 10, column totals 6, 6 and 9, and p[1][2] = 3.</figcaption>
+</figure>
+
 ## n-dimensional arrays and tuples
 
 Extend the idea: a 3-D array needs a tuple of three integers. A cinema chain could store seat status as `seats[screen][row][seat]`. With 3 screens, 10 rows and 12 seats per row, the array holds 3 × 10 × 12 = 360 elements. The tuple (2, 4, 7) identifies one element: screen 2, row 4, seat 7. Processing every element needs three nested loops; processing one screen needs only two, with the screen index fixed.

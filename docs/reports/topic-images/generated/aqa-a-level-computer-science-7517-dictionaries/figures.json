@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-dictionaries--01-dictionary-trace.webp",
+  "width": 900,
+  "height": 444,
+  "after": "## Operations",
+  "alt": "Trace of dictionary statements. d = {} gives {}. d[\"ant\"] = 6 gives {ant: 6}. d[\"bee\"] = 6 gives {ant: 6, bee: 6}, values may repeat. d[\"ant\"] = 8 gives {ant: 8, bee: 6}, overwritten, still one ant. del d[\"bee\"] gives {ant: 8}. d.get(\"bee\", 0) returns 0 and the dictionary is unchanged. len(d) is now 1.",
+  "caption": "Dictionary operations traced one statement at a time: keys are unique, so storing under an existing key overwrites.",
+  "bytes": 59838
+ }
+]

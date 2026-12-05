@@ -104,6 +104,11 @@ Result: **10, 15, 28, 30, 25, 50, 70, 60, 40**.
 
 In every post-order traversal the **root is the last item** output, and in every pre-order traversal it is the **first**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-tree-traversal--01-bst-traversals.webp" width="900" height="665" alt="The binary search tree from inserting 40, 25, 60, 15, 30, 50, 70, 10, 28. 40 has children 25 and 60; 25 has children 15 and 30; 60 has children 50 and 70; 15 has left child 10; 30 has left child 28. Pre-order: 40, 25, 15, 10, 30, 28, 60, 50, 70. In-order: 10, 15, 25, 28, 30, 40, 50, 60, 70. Post-order: 10, 15, 28, 30, 25, 50, 70, 60, 40." loading="lazy">
+  <figcaption>Pre-order, in-order and post-order outputs for the same binary search tree.</figcaption>
+</figure>
+
 ## Worked example 2: an expression tree
 
 An **expression tree** stores an arithmetic expression. Each leaf holds an operand (a number or variable) and each internal node holds an operator whose two children are its operands. The expression (8 + 4) × (9 − 3) gives:

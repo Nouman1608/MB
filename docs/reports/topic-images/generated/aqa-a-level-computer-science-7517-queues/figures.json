@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-queues--01-circular-queue-trace.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## Worked example 1: the same operations, two queues",
+  "alt": "A circular queue of 4 slots after adding A, B and C, removing twice (A, then B) and adding K, L and M. The slots q[0] to q[3] hold L, M, C, K. The front pointer is 2, the rear pointer is 1 and the size is 4, so the queue holds C, K, L, M from the front and a further add is rejected. The same operations on a linear queue fail at L, with only two items held.",
+  "caption": "Circular queue of 4 slots: after the wrap-round, front = 2, rear = 1 and the queue holds C, K, L, M.",
+  "bytes": 57066
+ }
+]

@@ -46,6 +46,11 @@ Condensed recall for **4.5.4 Binary number system**, AQA A-Level Computer Scienc
 - **Subtract:** add the two's complement of the second number and **ignore the carry out**. 52 − 19: 00110100 + 11101101 = (1) 00100001 = 33.
 - **Overflow:** two positives that give a negative (or two negatives that give a positive) signal an overflow. 01100100 + 00111100 = 10100000 = −96, not 160.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-binary-number-system--01-twos-complement-examples.webp" width="900" height="640" alt="Two worked examples. To make −45: write 45 as 00101101, invert the bits to get 11010010, add 1 to get 11010011. To read 10110100: the place values are −128, 64, 32, 16, 8, 4, 2, 1, so the 1 bits give −128 + 32 + 16 + 4 = −76." loading="lazy">
+  <figcaption>Two's complement in 8 bits: −45 is 11010011, and 10110100 is −76.</figcaption>
+</figure>
+
 ## Fractions: fixed point
 
 - The binary point is at a **fixed position**. Example: 4 bits before and 4 after.

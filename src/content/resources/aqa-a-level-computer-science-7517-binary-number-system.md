@@ -86,6 +86,11 @@ In **two's complement** the most significant bit has a **negative** place value.
 
 **Overflow in two's complement.** 100 + 60 = 160 is outside −128 to 127. The sum of 01100100 and 00111100 is 10100000, which reads as −96. Adding two positives and getting a negative signals overflow.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-binary-number-system--01-twos-complement-examples.webp" width="900" height="640" alt="Two worked examples. To make −45: write 45 as 00101101, invert the bits to get 11010010, add 1 to get 11010011. To read 10110100: the place values are −128, 64, 32, 16, 8, 4, 2, 1, so the 1 bits give −128 + 32 + 16 + 4 = −76." loading="lazy">
+  <figcaption>Two's complement in 8 bits: −45 is 11010011, and 10110100 is −76.</figcaption>
+</figure>
+
 ## Numbers with a fractional part
 
 ### Fixed point

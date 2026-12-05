@@ -85,6 +85,11 @@ filter gives `[2, 4, 6, 8, 10]`; map gives `[4, 16, 36, 64, 100]`; fold gives `2
 
 **Count marks above 50 in `[72, 45, 88, 50, 51]`:** `length (filter (\m -> m > 50) marks)` gives 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-writing-functional-programs--01-filter-map-fold-pipeline.webp" width="900" height="596" alt="Pipeline for the sum of squares of the even numbers 1 to 10. Filter even keeps [2, 4, 6, 8, 10]. Map squaring gives [4, 16, 36, 64, 100]. Fold with plus and a starting value 0 gives 220." loading="lazy">
+  <figcaption>Sum of squares of the even numbers 1 to 10: filter gives [2, 4, 6, 8, 10], map gives [4, 16, 36, 64, 100], fold gives 220.</figcaption>
+</figure>
+
 ## Writing functions
 
 ```
