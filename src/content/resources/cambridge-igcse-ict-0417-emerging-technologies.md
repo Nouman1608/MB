@@ -105,6 +105,11 @@ Everyday uses:
 | Typical use | Immersive training, games, virtual visits | Information and objects shown in a real place |
 | Where used | Usually in one safe, cleared space | Can be used while moving around |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-emerging-technologies--01-vr-ar.webp" width="900" height="391" alt="A table comparing virtual reality and augmented reality. Definition: VR is a completely computer-generated environment replacing the real view; AR adds digital images or information to the real view. Hardware: VR uses a headset, motion sensors and hand controllers; AR uses a smartphone or tablet camera and screen, or smart glasses. Everyday uses are listed for each." loading="lazy">
+  <figcaption>Virtual reality replaces the real view; augmented reality adds to it.</figcaption>
+</figure>
+
 ### Positive impacts of extended reality
 
 - **Safe practice** of dangerous or rare situations, with no risk to people or equipment.

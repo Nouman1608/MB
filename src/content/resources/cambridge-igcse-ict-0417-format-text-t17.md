@@ -71,6 +71,11 @@ Each line is typed as: Tab, item, Tab, size, Tab, price, Enter.
 
 With the decimal tab, 2.50, 12.75 and 104.00 line up on their decimal points, so units sit under units. A right tab would line up the last digits instead, which also works here only because every price has two decimal places; with prices such as 3.5 and 12.25 the decimal tab is the one that keeps the points in line. The sizes are centred under the 9 cm position whatever their length. Setting the tab stops on the first line and then pressing Enter carries them to each new line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-format-text-t17--01-four-tabs.webp" width="900" height="336" alt="A table of four tab types. Left: text aligns from the stop rightwards, used for lists of names or items. Right: text ends at the stop, used for text against the right margin and page numbers. Centred: text is centred around the stop, used for short column headings. Decimal: text aligns on the decimal point, used for prices and measurements." loading="lazy">
+  <figcaption>Left, right, centred and decimal tabs: how text aligns and when to use each.</figcaption>
+</figure>
+
 ## Indented and hanging paragraphs
 
 An **indent** moves the edge of a paragraph in from the margin. It is set with the indent markers on the ruler or with exact values in the paragraph dialogue, never with spaces or tabs at the start of every line.

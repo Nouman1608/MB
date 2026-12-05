@@ -52,6 +52,11 @@ These notes condense subtopic 6.2 of Cambridge IGCSE ICT 0417, modelling applica
 | Traffic management | Vehicles per minute, light timings, layout, lanes | Queue lengths, journey times | Try changes before paying for roadworks |
 | Weather forecasting | Temperature, pressure, humidity, wind, rainfall from stations, satellites, balloons, buoys | Forecast maps, chance of rain | Data too large for people; cannot experiment on the atmosphere |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-modelling-applications--01-five-applications.webp" width="900" height="487" alt="A table of five modelling applications with typical inputs, typical outputs and the main reason to model. Personal finance, bridge and building design, flood water management, traffic management and weather forecasting." loading="lazy">
+  <figcaption>Five named modelling applications: inputs, outputs and the main reason to use a model.</figcaption>
+</figure>
+
 ## Using a model: the steps
 
 1. Collect data and identify the variables.

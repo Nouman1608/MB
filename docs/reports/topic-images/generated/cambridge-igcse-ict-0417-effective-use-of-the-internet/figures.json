@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-effective-use-of-the-internet--01-url-parts.webp",
+  "width": 900,
+  "height": 316,
+  "after": "### Worked example: structure of a web address",
+  "alt": "The address https://www.example-library.ac.uk/books/search.html split into parts: protocol https://, domain host www, domain name example-library, domain type .ac, country code .uk, path /books/ and file name search.html. Each part has a label joined to it by a line.",
+  "caption": "The parts of a web address, using https://www.example-library.ac.uk/books/search.html.",
+  "bytes": 34476
+ }
+]

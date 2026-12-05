@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-computers-in-the-retail-industry--01-pos-reorder-chain.webp",
+  "width": 900,
+  "height": 720,
+  "after": "### What happens when an item is scanned",
+  "alt": "Seven numbered steps: barcode scanned; number sent to the store computer and stock file searched; price and description returned and shown and printed on the receipt; number in stock reduced; stock compared with the reorder level; if at or below the reorder level and no order flagged, an order is sent automatically and the flag set; delivery scanned in, stock increased and flag reset. A bracket marks steps 4 to 6 as automatic stock updating and reordering.",
+  "caption": "The POS scan-to-reorder chain. Steps 4 to 6 update stock and reorder automatically.",
+  "bytes": 86148
+ }
+]

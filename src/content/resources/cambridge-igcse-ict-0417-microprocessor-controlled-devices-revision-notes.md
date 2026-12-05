@@ -65,6 +65,11 @@ Memory hook for the five home dimensions: **L**ifestyle, **L**eisure, **F**itnes
 - A **connected** device adds remote control and data collection, and also adds the risk of unauthorised access.
 - Risks rise with weak or default passwords and with software that is never updated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-microprocessor-controlled-devices--01-home-dimensions.webp" width="900" height="465" alt="A table of five home dimensions with a positive and a negative effect each. Lifestyle: chores done automatically versus dependence on devices. Leisure time: time freed for hobbies and family versus freed time often spent on screens. Physical fitness: fitness trackers encourage exercise versus less walking and standing. Security of data: smart alarms and cameras protect the home versus hackers viewing cameras. Social interaction: video calls keep families in contact versus more time alone at home." loading="lazy">
+  <figcaption>Positive and negative effects of microprocessor-controlled devices on five dimensions of home life.</figcaption>
+</figure>
+
 ## Transport: quick recall
 
 **Where microprocessors are used:** engine management, anti-lock brakes, cruise control, parking sensors, airbags, satellite navigation, smart traffic lights, variable speed-limit signs, train signalling, driverless metro trains, aircraft autopilot.

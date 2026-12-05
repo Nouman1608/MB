@@ -56,6 +56,11 @@ These notes condense Cambridge IGCSE ICT 0417 subtopic 21.2 Create a web page: u
 | viewport | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Makes the page display on all devices |
 | Default target | `<base target="_blank">` | All links open in a new window unless stated |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-web-page--01-head-elements.webp" width="900" height="522" alt="A table of eight head elements with an example tag and its function: title shown on the browser tab; stylesheet links attach the presentation layer and later ones take priority; charset defines the character set; description is a summary for search engines; keywords are words for search engines to match; author names the author; viewport makes the page display on all devices; default target makes all links open in a new window unless stated." loading="lazy">
+  <figcaption>Head elements, an example tag for each, and what each does.</figcaption>
+</figure>
+
 ## Tables
 
 - `<table>` contains rows `<tr>`; rows contain header cells `<th>` or data cells `<td>`.

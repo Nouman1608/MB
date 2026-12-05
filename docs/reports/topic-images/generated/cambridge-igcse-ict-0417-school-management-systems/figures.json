@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-school-management-systems--01-card-swipe.webp",
+  "width": 900,
+  "height": 571,
+  "after": "### Methods of recording attendance",
+  "alt": "Five numbered steps: the reader captures the learner ID from the card; the ID and time are sent to the server; the database finds the learner's record and adds an attendance entry; the time is compared with the start time to show on time or late; the register is updated for the tutor with no manual entry needed.",
+  "caption": "Recording attendance with a swiped card: five steps from reader to register.",
+  "bytes": 66250
+ }
+]

@@ -51,6 +51,11 @@ The POS terminal is connected to the store's computer, which holds the **stock f
 
 If a barcode will not scan, the operator types the number in by hand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-computers-in-the-retail-industry--01-pos-reorder-chain.webp" width="900" height="720" alt="Seven numbered steps: barcode scanned; number sent to the store computer and stock file searched; price and description returned and shown and printed on the receipt; number in stock reduced; stock compared with the reorder level; if at or below the reorder level and no order flagged, an order is sent automatically and the flag set; delivery scanned in, stock increased and flag reset. A bracket marks steps 4 to 6 as automatic stock updating and reordering." loading="lazy">
+  <figcaption>The POS scan-to-reorder chain. Steps 4 to 6 update stock and reorder automatically.</figcaption>
+</figure>
+
 ### Worked example: automatic stock updating and reordering
 
 The figures are the invented ones in the table above.

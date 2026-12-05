@@ -74,6 +74,11 @@ Running a model forward over time, for example hour by hour through a storm, is 
 **Outputs:** forecasts for the coming hours and days, often with a likelihood, such as a chance of rain.
 **Why model:** the atmosphere cannot be experimented on, and the volume of data is far too large for people to calculate by hand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-modelling-applications--01-five-applications.webp" width="900" height="487" alt="A table of five modelling applications with typical inputs, typical outputs and the main reason to model. Personal finance, bridge and building design, flood water management, traffic management and weather forecasting." loading="lazy">
+  <figcaption>Five named modelling applications: inputs, outputs and the main reason to use a model.</figcaption>
+</figure>
+
 ## Worked example: a personal finance what-if
 
 The figures are invented for illustration. A young worker builds a monthly budget in a spreadsheet.

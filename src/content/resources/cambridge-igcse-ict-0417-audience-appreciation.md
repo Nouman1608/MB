@@ -40,6 +40,11 @@ The **audience** is who the solution is for. The **purpose** is what it must ach
 
 For example, parents of primary pupils might receive a **persuasive** flyer for a school fair (bright images, a strong headline and the date in large text) and an **instructional** guide to the school's online payment system (numbered steps with screenshots). The audience is the same; the purpose changes the design.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-audience-appreciation--01-purpose-features.webp" width="900" height="330" alt="A table of four purposes with their key features. Inform: clear headings, short sections, tables and charts, neutral tone. Instruct: numbered steps, one action per step, screenshots. Persuade: headline, images, benefits, call to action. Entertain: images, colour, sound or animation, lively style." loading="lazy">
+  <figcaption>Key features for each purpose. The same audience with a different purpose needs a different solution.</figcaption>
+</figure>
+
 ## Analysing the needs of an audience
 
 Analysis means finding out, before designing, what the audience needs. Work through these questions and record the answers.

@@ -71,6 +71,11 @@ Condensed for revision. For the full explanations, use the [networks study guide
 
 **Similarities**: both are wireless, use radio waves, need devices in range and can be secured.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-ict-networks--07-wifi-bluetooth-steps.webp" width="900" height="492" alt="Two rows of steps. Connecting with wi-fi: turn on wi-fi; choose the network name from the list; enter the network password (key); the device receives an address and joins the network. Connecting with Bluetooth: turn on Bluetooth on both devices; make one discoverable; select it on the other device; confirm a pairing code if asked; the devices are paired and connect automatically next time." loading="lazy">
+  <figcaption>The steps to connect a device with wi-fi and to pair two devices with Bluetooth.</figcaption>
+</figure>
+
 ## Cloud computing
 
 - **Characteristics**: data and software are stored on remote **servers** owned by a provider and reached over the internet; storage space can be increased as needed; often paid by subscription.

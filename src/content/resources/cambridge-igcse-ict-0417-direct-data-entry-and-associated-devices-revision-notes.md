@@ -81,6 +81,11 @@ Data is read straight from a card, tag, form or label, with no typing. So it is 
 - Uses: web links on posters and menus, e-tickets and boarding passes, payments, contact details.
 - For: much more data than a bar code, any angle, readable if partly damaged, phones read it. Against: needs a camera device; fake codes can lead to harmful websites; destination unknown before scanning.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-direct-data-entry-and-associated-devices--01-seven-devices.webp" width="900" height="552" alt="A table of seven devices with how each reads data and example uses: magnetic stripe reader, chip and PIN reader, RFID reader, OMR, OCR, bar code reader and QR scanner." loading="lazy">
+  <figcaption>Seven direct data entry devices: how each reads data and where it is used.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

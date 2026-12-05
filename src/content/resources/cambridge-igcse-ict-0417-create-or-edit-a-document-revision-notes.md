@@ -84,6 +84,11 @@ These notes condense section 13.1 of Cambridge IGCSE ICT 0417, "Create or edit a
 
 Square and tight are identical for a rectangular image; tight differs for irregular shapes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-or-edit-a-document--01-text-wrapping.webp" width="900" height="528" alt="Three panels showing grey bars for lines of text around a tan object. Above and below: text above and below the object, none beside it. Square: text flows around a rectangle enclosing the object. Tight: text follows the object's actual outline, shown with a round object. A note says square and tight are identical for a rectangular image." loading="lazy">
+  <figcaption>Above and below, square and tight wrapping. Grey bars stand for lines of text.</figcaption>
+</figure>
+
 ## The same skills in other applications
 
 | Application | Example of a 13.1 skill |

@@ -58,6 +58,11 @@ These notes condense section 13.3 of Cambridge IGCSE ICT 0417, "Headers and foot
 - Consistent = same alignment on **every page and section**.
 - Check in **print preview** that header and footer items line up with the edges of the body text above and below them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-headers-and-footers--01-tab-positions.webp" width="900" height="396" alt="A page with a margin on each side and the text width between them. A header row shows three items: one starting at the left margin, one centred on the centre tab at half the text width, and one ending at the right tab at the full text width." loading="lazy">
+  <figcaption>Aligning header items: centre tab at half the text width, right tab at the full text width.</figcaption>
+</figure>
+
 ## Automated objects
 
 | Object | Shows |

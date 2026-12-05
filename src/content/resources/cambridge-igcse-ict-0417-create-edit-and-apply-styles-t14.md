@@ -40,6 +40,11 @@ For quick recall use the [styles revision notes](/resources/cambridge-igcse-ict-
 
 Styles **ensure consistency** because every paragraph with the same style is formatted from one set of instructions. It is impossible for one heading to be 15 point and another 16 point if both use the same heading style.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-edit-and-apply-styles-t14--01-four-actions.webp" width="900" height="498" alt="Four actions on a style. Create: a new named style with its settings. Apply: give text the style. Modify goes from the style to the text: change the style's settings and all text with that style follows. Update goes from the text to the style: copy the formatting of selected text into the style and all text with that style follows. Updating from a faulty example spreads the fault." loading="lazy">
+  <figcaption>Modify goes style to text; update goes text to style. Updating from a faulty example spreads the fault.</figcaption>
+</figure>
+
 ## Font settings
 
 ### Font face and type

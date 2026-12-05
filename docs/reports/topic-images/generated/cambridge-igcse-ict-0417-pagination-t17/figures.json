@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-pagination-t17--01-decision-rule.webp",
+  "width": 900,
+  "height": 470,
+  "after": "## The purpose of column breaks",
+  "alt": "Three decision rules. If only a new page is needed with the same settings, use a page break. If a page setting changes, such as orientation, columns, margins, headers or numbering, use a section break, either next page or continuous. If text must move to the next column, use a column break.",
+  "caption": "Decision rule: page break, section break or column break.",
+  "bytes": 57328
+ }
+]

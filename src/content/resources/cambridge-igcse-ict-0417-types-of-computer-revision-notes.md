@@ -41,6 +41,11 @@ Condensed for revision. For full explanations and a worked comparison, use the [
 
 Desktop → laptop → tablet → phablet → smartphone: more portable, less expandable, smaller screen, more reliance on touch input and battery power.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-types-of-computer--01-portability-trade-off.webp" width="900" height="332" alt="Five computer types in a row: desktop, laptop, tablet, phablet, smartphone. Moving from desktop to smartphone computers become more portable, less expandable, with a smaller screen and more reliance on touch input and battery power." loading="lazy">
+  <figcaption>From desktop to smartphone: more portable, less expandable, smaller screen, more reliance on touch input and battery power.</figcaption>
+</figure>
+
 ## Desktop
 
 - **Characteristics**: fixed location; separate base unit, monitor, keyboard and mouse (or an all-in-one); mains powered; room for upgrades and cooling.

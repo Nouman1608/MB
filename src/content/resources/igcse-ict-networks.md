@@ -84,6 +84,11 @@ between.
   <figcaption>Wi-fi joins devices to a network over a larger range; Bluetooth links two devices directly over a short range.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-ict-networks--07-wifi-bluetooth-steps.webp" width="900" height="492" alt="Two rows of steps. Connecting with wi-fi: turn on wi-fi; choose the network name from the list; enter the network password (key); the device receives an address and joins the network. Connecting with Bluetooth: turn on Bluetooth on both devices; make one discoverable; select it on the other device; confirm a pairing code if asked; the devices are paired and connect automatically next time." loading="lazy">
+  <figcaption>The steps to connect a device with wi-fi and to pair two devices with Bluetooth.</figcaption>
+</figure>
+
 
 ## Cloud computing
 

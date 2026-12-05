@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-create-a-web-page--01-head-elements.webp",
+  "width": 900,
+  "height": 522,
+  "after": "## The head section in detail",
+  "alt": "A table of eight head elements with an example tag and its function: title shown on the browser tab; stylesheet links attach the presentation layer and later ones take priority; charset defines the character set; description is a summary for search engines; keywords are words for search engines to match; author names the author; viewport makes the page display on all devices; default target makes all links open in a new window unless stated.",
+  "caption": "Head elements, an example tag for each, and what each does.",
+  "bytes": 109414
+ }
+]

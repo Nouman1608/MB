@@ -78,6 +78,11 @@ Some software lets you scale by a percentage. At 50%, a 15 cm by 10 cm image bec
 
 Resizing and cropping change different things: resizing makes the whole picture larger or smaller; cropping changes how much of the picture is shown. If an instruction asks for both, crop first and then resize to the final dimensions, so that the final size is exactly as specified.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-place-and-edit-an-image-t12--01-crop-rotate-flip.webp" width="900" height="455" alt="A table of five edits. Crop: edges removed, the remaining part keeps its scale; crop first then resize. Rotate 90 degrees: the image turns and width and height swap; check margins afterwards. Rotate by other angles: the image tilts; enter the exact angle. Flip horizontally: left and right swap, with a vertical mirror line; text becomes mirror writing. Flip vertically: top and bottom swap, with a horizontal mirror line; left and right stay in place. Rotate 180 degrees equals flip horizontally plus flip vertically." loading="lazy">
+  <figcaption>Crop, rotate and flip: what changes and what to watch for. Rotate 180° = flip horizontally + flip vertically.</figcaption>
+</figure>
+
 ## Rotating
 
 **Rotation** turns an image through an angle, clockwise or anticlockwise, about its centre. Use the rotation setting to enter an exact angle, such as 90° or 15°, rather than dragging the rotation handle.

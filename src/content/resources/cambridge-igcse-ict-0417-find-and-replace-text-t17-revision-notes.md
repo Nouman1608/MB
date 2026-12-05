@@ -56,6 +56,11 @@ These notes cover **find and replace text** in Topic 17 of Cambridge IGCSE ICT 0
 - **Whole words** filters by **word boundaries** (space, punctuation or line end on each side).
 - With **both** on, only exact, separate, same-case words are found.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-find-and-replace-text-t17--01-find-options.webp" width="900" height="330" alt="A table for searching for the word ten. With no options it is found in Ten, ten, TEN, often and tent. With match case it is found in ten, often and tent. With whole words it is found in Ten, ten and TEN. With both match case and whole words it is found only in ten." loading="lazy">
+  <figcaption>Searching for ten: which of Ten, ten, TEN, often and tent each combination of options finds.</figcaption>
+</figure>
+
 ## Counting matches step by step
 
 Original sentence: "Ann and Anne met Joanna at the annual fair; ANN waved to ann." Search for *Ann*.

@@ -90,6 +90,11 @@ Monitors, printers, projectors and servers can be heavy. They can fall if placed
 - **Fix heavy equipment** in place where needed, such as wall-mounted projectors on secure brackets.
 - **Do not stack** heavy devices on top of each other.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-physical-safety--01-hazard-cause-prevention.webp" width="900" height="492" alt="A table of four physical safety hazards with their causes and prevention. Electrocution: drink spilled into equipment, or touching a live cable; prevent with no drinks near computers, replacing damaged cables, not opening cases while connected, a residual current breaker. Fire: overloaded sockets or equipment overheating; prevent by not overloading sockets, not daisy-chaining extension leads, keeping vents clear, ventilation, a CO2 fire extinguisher and smoke detectors. Tripping: cables trailing across floors; prevent with cable ducts or covers and routing cables along walls. Heavy equipment falling: weak or unstable desks, equipment overhanging the edge, stacking; prevent with sturdy desks and equipment well back from the edge." loading="lazy">
+  <figcaption>Electrocution, fire, tripping and falling equipment: the causes and the ways to prevent each.</figcaption>
+</figure>
+
 ## Worked example: inspecting an ICT room
 
 *An office manager finds the following in a room with eight computers. For each, name the hazard and give a prevention strategy.*

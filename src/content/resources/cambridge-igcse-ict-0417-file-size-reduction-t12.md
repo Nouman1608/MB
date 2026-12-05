@@ -87,6 +87,11 @@ The file stores one colour value per pixel. Reducing the colour depth from 24 bi
 
 With fewer colours available, smooth changes in colour, such as a sunset sky or the shading on a face, can no longer be shown accurately. Areas that should blend gradually appear as visible stripes or patches of flat colour, and the image may look unrealistic. Simple images with few colours, such as a logo, a cartoon or a black-and-white diagram, can use a low colour depth with little or no visible change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-file-size-reduction-t12--01-formula-colour-depth.webp" width="900" height="491" alt="The formula: uncompressed size in bytes equals width in pixels times height in pixels times colour depth in bits, divided by 8. Divide by 1 000 000 for megabytes unless the question uses 1 048 576. A table gives the number of colours for each colour depth: 1 bit 2, 4 bits 16, 8 bits 256, 16 bits 65 536, 24 bits 16 777 216. Two rules: halving width and height makes the file a quarter of the size; reducing 24 bits to 8 bits makes it one third." loading="lazy">
+  <figcaption>The uncompressed file size formula, colours available at each colour depth, and the two scale rules.</figcaption>
+</figure>
+
 ## Worked example: comparing the two methods
 
 A photograph is 1 920 x 1 080 pixels with a colour depth of 24 bits.

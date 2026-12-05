@@ -101,6 +101,11 @@ Text wrapping controls how body text flows around an object. The syllabus names 
 
 Square and tight look the same for a rectangular photograph, because its outline already is a rectangle. The difference shows with irregular shapes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-or-edit-a-document--01-text-wrapping.webp" width="900" height="528" alt="Three panels showing grey bars for lines of text around a tan object. Above and below: text above and below the object, none beside it. Square: text flows around a rectangle enclosing the object. Tight: text follows the object's actual outline, shown with a round object. A note says square and tight are identical for a rectangular image." loading="lazy">
+  <figcaption>Above and below, square and tight wrapping. Grey bars stand for lines of text.</figcaption>
+</figure>
+
 ## Worked example: an editing task
 
 *Source text to be entered:* "The museum opened in 1987 and receives 42 650 visitors each year."

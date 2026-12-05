@@ -79,6 +79,11 @@ Order: functions and modules first, whole system last.
 | Presence | Any surname | (not applicable) | Blank |
 | Date within next 90 days | Day 30 | Today and day 90 | Yesterday or day 91 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-development-and-testing--01-test-data-range.webp" width="900" height="464" alt="A number line from 0 to 11. Values 1 to 10 are in the accepted band. Normal test data, 5, is accepted. Extreme test data, 1 and 10, is accepted. Abnormal test data, 0 and 11, is rejected with an error message; the text &quot;five&quot; and a blank are also abnormal. A key colours each kind of test data." loading="lazy">
+  <figcaption>Normal, extreme and abnormal test data for a field that accepts 1 to 10.</figcaption>
+</figure>
+
 ## The test plan
 
 | Column | Completed | Content |

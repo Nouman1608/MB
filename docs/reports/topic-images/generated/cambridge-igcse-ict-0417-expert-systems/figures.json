@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-expert-systems--01-components.webp",
+  "width": 900,
+  "height": 410,
+  "after": "## The five components",
+  "alt": "Five components. The user interface passes the answer to the inference engine, and the inference engine sends back the next question. The inference engine compares answers with the rules base and uses facts in the knowledge base. A separate explanation system shows the reasoning if asked.",
+  "caption": "The five components of an expert system and how a question is processed.",
+  "bytes": 57726
+ }
+]

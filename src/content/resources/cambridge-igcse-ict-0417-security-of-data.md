@@ -74,6 +74,11 @@ The syllabus asks specifically how to **avoid infecting a computer from a downlo
 | **Card cloning** | A skimming device fitted to a card reader copies the data from the card's magnetic stripe, so a duplicate card can be made | Check card readers for anything loose or unusual; use chip-and-PIN or contactless, which are harder to copy |
 | **Key logging** | Software (or a small hardware device) records every key pressed, capturing card numbers and passwords typed in | Anti-spyware software; on-screen keyboards or drop-down menus to select characters, so keys are not typed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-security-of-data--01-threat-prevention.webp" width="900" height="513" alt="A table of nine threats and ways to help prevent each. Hacking: firewall, strong passwords, 2FA, account lock-out, encryption, software updates. Phishing: do not click links in unexpected emails, check sender and URL. Pharming: anti-malware, check address bar, https and certificate. Smishing: do not follow links or call numbers in unexpected texts. Vishing: never give details by phone, call back on the official number. Viruses and malware: up-to-date anti-virus, scan downloads, trusted sources only. Shoulder surfing: shield keypad, be aware of people nearby. Card cloning: check readers for skimmers, use chip or contactless. Key logging: anti-spyware, on-screen keyboard or drop-down selection." loading="lazy">
+  <figcaption>Each threat to data with the main ways to help prevent it.</figcaption>
+</figure>
+
 ## Protection of data
 
 ### Biometrics

@@ -61,6 +61,11 @@ The syllabus says "monitoring and controlling". **Monitoring** means the device 
 
 **Degree of social interaction.** Positive: video calls on smart TVs and speakers help people keep in touch with relatives who live far away. Negative: people may spend more time alone at home, and fewer everyday tasks bring a household together, so face-to-face contact can fall.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-microprocessor-controlled-devices--01-home-dimensions.webp" width="900" height="465" alt="A table of five home dimensions with a positive and a negative effect each. Lifestyle: chores done automatically versus dependence on devices. Leisure time: time freed for hobbies and family versus freed time often spent on screens. Physical fitness: fitness trackers encourage exercise versus less walking and standing. Security of data: smart alarms and cameras protect the home versus hackers viewing cameras. Social interaction: video calls keep families in contact versus more time alone at home." loading="lazy">
+  <figcaption>Positive and negative effects of microprocessor-controlled devices on five dimensions of home life.</figcaption>
+</figure>
+
 ## Devices in transport
 
 Microprocessors are found throughout modern transport:
