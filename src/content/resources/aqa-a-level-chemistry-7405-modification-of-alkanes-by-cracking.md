@@ -105,6 +105,11 @@ The catalyst allows the reaction to run at a lower temperature and a much lower 
 | Main products | High % alkenes | Motor fuels and aromatics |
 | Energy cost | Higher | Lower |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-modification-of-alkanes-by-cracking--01-thermal-vs-catalytic.webp" width="900" height="740" alt="Cracking breaks C-C bonds in long-chain alkanes, for example C10H22 gives C8H18 plus C2H4. Thermal cracking: high pressure about 7000 kPa, high temperature about 700 to 1200 K, no catalyst, a high percentage of alkenes, higher energy use. Catalytic cracking: slight pressure, high temperature about 720 K, zeolite catalyst, motor fuels (branched and cyclic alkanes) and aromatic hydrocarbons, lower energy use." loading="lazy">
+  <figcaption>Thermal and catalytic cracking: conditions, main products and energy use.</figcaption>
+</figure>
+
 ## The economic reasons for cracking
 
 The specification asks you to explain the economic reasons, so give the reasoning clearly.

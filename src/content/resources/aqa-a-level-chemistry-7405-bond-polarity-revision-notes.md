@@ -89,6 +89,11 @@ The C–H bond is treated as essentially non-polar.
 | trans-C₂H₂Cl₂ | Planar | Yes | No | C–Cl pulls oppose |
 | cis-C₂H₂Cl₂ | Planar | Yes | Yes | C–Cl pulls on the same side |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-bond-polarity--01-co2-vs-h2o-dipoles.webp" width="900" height="660" alt="Left: linear CO2 with delta-minus on each oxygen and delta-plus on carbon; the two equal bond pulls point in opposite directions and cancel, so there is no permanent dipole. Right: bent H2O with delta-minus on oxygen and delta-plus on each hydrogen; the pulls do not cancel, so the molecule has a permanent dipole. Electronegativities (Pauling): C 2.5, O 3.5, H 2.1." loading="lazy">
+  <figcaption>CO₂ has polar bonds but no permanent dipole (pulls cancel); bent H₂O has a permanent dipole.</figcaption>
+</figure>
+
 ## Answer structure
 
 **Why is a bond polar?** The atoms differ in electronegativity, so the bonding pair is pulled towards the more electronegative atom. That atom has a partial negative charge and the other has a partial positive charge.

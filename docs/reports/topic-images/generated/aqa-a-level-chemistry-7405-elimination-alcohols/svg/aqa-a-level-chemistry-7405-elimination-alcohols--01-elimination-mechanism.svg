@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Elimination of water from an alcohol</text>
+
+<rect x="50" y="110" width="800" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="146" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Propan-2-ol, heated with concentrated H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">SO</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6"> or H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">PO</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6"> (catalyst)</tspan></text>
+<rect x="80" y="175" width="740" height="108" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="112" cy="205" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text xml:space="preserve" x="260" y="217" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">CH(OH)CH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4"> + H</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan></text>
+<line x1="405" y1="211" x2="450" y2="211" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="217" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">CH(OH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-12" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8">)CH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan></text>
+<text xml:space="preserve" x="450" y="261" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Arrow from the lone pair on O of –OH to H<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">+</tspan></text>
+<rect x="80" y="303" width="740" height="108" rx="12" fill="#f4f6f6" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="112" cy="333" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="340" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text xml:space="preserve" x="260" y="345" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">CH(OH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-12" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8">)CH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan></text>
+<line x1="405" y1="339" x2="450" y2="339" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="345" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">C</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8">HCH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4"> + H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">O</tspan></text>
+<text xml:space="preserve" x="450" y="389" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Arrow from the C–O bond to O</text>
+<rect x="80" y="431" width="740" height="108" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="112" cy="461" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="468" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text xml:space="preserve" x="260" y="473" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">C</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8">HCH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan></text>
+<line x1="405" y1="467" x2="450" y2="467" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="473" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">=CHCH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4"> + H</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="450" y="517" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Arrow from a C–H bond on a β-carbon to the C–C bond to C<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="100" y="568" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Step 2 forms a carbocation; step 3 regenerates H<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">. Propene is the only product.</tspan></text>
+<rect x="50" y="602" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The reaction is acid-catalysed elimination (dehydration). Both methyl groups of propan-2-ol</text>
+<text xml:space="preserve" x="70" y="660" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">are equivalent, so propene is the only alkene formed.</text>
+</svg>

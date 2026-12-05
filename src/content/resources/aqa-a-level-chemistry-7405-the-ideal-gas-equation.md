@@ -82,6 +82,11 @@ p = nRT ÷ V = 0.500 × 8.31 × 298 ÷ 0.0120
 
 The question asked for kPa, so the final conversion is part of the answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-the-ideal-gas-equation--01-worked-pressure.webp" width="900" height="696" alt="Four numbered steps for the pressure of 2.20 g of CO2 (Mr 44.0) in 1.50 dm3 at 50 degrees C. n = 2.20 divided by 44.0 = 0.0500 mol; T = 50 + 273 = 323 K; V = 1.50 x 10^-3 m3; p = nRT over V = 0.0500 x 8.31 x 323 divided by 1.50 x 10^-3 = 8.95 x 10^4 Pa = 89.5 kPa." loading="lazy">
+  <figcaption>Pressure of 0.0500 mol of CO₂ in 1.50 × 10⁻³ m³ at 323 K: 8.95 × 10⁴ Pa = 89.5 kPa.</figcaption>
+</figure>
+
 ## Worked example 2: gas from a reaction
 
 0.500 g of magnesium carbonate is heated until it decomposes completely: MgCO₃ → MgO + CO₂. Calculate the volume of carbon dioxide, in cm³, at 20 °C and 101 kPa. (Mᵣ MgCO₃ = 84.3)

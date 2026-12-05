@@ -116,6 +116,11 @@ S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺         Fe oxidised from +2 
 
 The two steps add to give the overall equation, with Fe²⁺ regenerated. Fe³⁺ would work equally well as the starting catalyst, with the steps in the opposite order. The ability of iron to change between +2 and +3 is the key.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-catalysts-transition-metals--01-iron-catalyst-cycle.webp" width="900" height="606" alt="Catalyst cycle. Step 1: S2O8 2- plus 2Fe2+ gives 2SO4 2- plus 2Fe3+. Step 2: 2Fe3+ plus 2I- gives 2Fe2+ plus I2. The iron ions are regenerated. The overall equation is S2O8 2- plus 2I- gives 2SO4 2- plus I2." loading="lazy">
+  <figcaption>Fe²⁺ catalyses S₂O₈²⁻ + 2I⁻: it reacts in step 1 and is regenerated in step 2.</figcaption>
+</figure>
+
 ### Mn²⁺ autocatalysis in the MnO₄⁻ and C₂O₄²⁻ reaction
 
 The overall reaction between manganate(VII) and ethanedioate is:

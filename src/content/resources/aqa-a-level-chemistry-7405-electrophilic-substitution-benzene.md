@@ -94,6 +94,11 @@ Keeping the temperature below about 55 °C prevents further nitration to dinitro
 - Nitro compounds with several nitro groups are explosives, for example TNT.
 - Nitrobenzene can be reduced (tin and concentrated hydrochloric acid, then alkali) to **phenylamine**, a starting material for **dyes** and other products (see the Amines sub-topics).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-electrophilic-substitution-benzene--01-nitration-mechanism.webp" width="900" height="796" alt="Mechanism of nitration of benzene. The nitronium ion NO2+ forms from HNO3 and H2SO4. Arrow 1 goes from the delocalised ring to NO2+. The intermediate has H and NO2 on the same carbon and a positive charge in a horseshoe over the other five carbons. Arrow 2 goes from the C-H bond into the ring, giving nitrobenzene and H+. H+ with HSO4- regenerates H2SO4." loading="lazy">
+  <figcaption>Nitration of benzene: arrow 1 from the ring to NO₂⁺; arrow 2 from the C–H bond back into the ring, losing H⁺.</figcaption>
+</figure>
+
 ## Friedel–Crafts acylation
 
 **Reagents**: an acyl chloride, such as ethanoyl chloride, and a catalyst of **anhydrous aluminium chloride**, AlCl₃. **Conditions**: heat under reflux, in dry (anhydrous) conditions.

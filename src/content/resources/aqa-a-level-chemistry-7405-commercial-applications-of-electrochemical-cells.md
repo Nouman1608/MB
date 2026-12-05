@@ -149,6 +149,11 @@ How it generates a current: hydrogen is oxidised at the negative electrode and r
 
 Because fuel and oxygen are supplied continuously, the electrode materials are not consumed, so the cell never needs recharging with electricity. It stops only when the supply of fuel stops.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-commercial-applications-of-electrochemical-cells--01-hydrogen-oxygen-fuel-cell.webp" width="900" height="716" alt="Alkaline hydrogen-oxygen fuel cell. Two porous electrodes sit in aqueous potassium hydroxide. At the negative electrode H2 plus 2OH- gives 2H2O plus 2e-. Electrons flow through the external circuit to the positive electrode, where half O2 plus H2O plus 2e- gives 2OH-. Hydroxide ions move through the electrolyte. Overall H2 plus half O2 gives H2O, with an EMF of plus 1.23 V." loading="lazy">
+  <figcaption>Alkaline hydrogen–oxygen fuel cell: electrons go round the external circuit, OH⁻ ions move through the electrolyte; EMF +1.23 V.</figcaption>
+</figure>
+
 ## Benefits and risks to society
 
 The specification asks you to weigh these. Always say what the benefit is and who gets it, then the risk.

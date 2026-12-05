@@ -83,6 +83,11 @@ S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺
 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-catalysts-transition-metals--01-iron-catalyst-cycle.webp" width="900" height="606" alt="Catalyst cycle. Step 1: S2O8 2- plus 2Fe2+ gives 2SO4 2- plus 2Fe3+. Step 2: 2Fe3+ plus 2I- gives 2Fe2+ plus I2. The iron ions are regenerated. The overall equation is S2O8 2- plus 2I- gives 2SO4 2- plus I2." loading="lazy">
+  <figcaption>Fe²⁺ catalyses S₂O₈²⁻ + 2I⁻: it reacts in step 1 and is regenerated in step 2.</figcaption>
+</figure>
+
 ### Mn²⁺ autocatalysis
 
 Overall: 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Polymer links and biodegradability</text>
+
+<rect x="50" y="110" width="800" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Polyalkene</text>
+<text xml:space="preserve" x="70" y="172" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">C–C and C–H bonds only</text>
+<circle cx="110" cy="280" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="110" y="287.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="126.0" y1="280.0" x2="184.0" y2="280.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="110.0" y1="266.0" x2="110.0" y2="246.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="110" cy="218" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="110" y="224.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="110.0" y1="294.0" x2="110.0" y2="314.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="110" cy="342" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="110" y="348.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="200" cy="280" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="200" y="287.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="216.0" y1="280.0" x2="274.0" y2="280.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="200.0" y1="266.0" x2="200.0" y2="246.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="200" cy="218" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="200" y="224.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="200.0" y1="294.0" x2="200.0" y2="314.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="200" cy="342" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="200" y="348.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="290" cy="280" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="287.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="290.0" y1="266.0" x2="290.0" y2="246.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="290" cy="218" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="224.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="290.0" y1="294.0" x2="290.0" y2="314.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="290" cy="342" r="14" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="348.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="62" y1="280" x2="94" y2="280" stroke="#1e2a44" stroke-width="3.5"/><line x1="306" y1="280" x2="338" y2="280" stroke="#1e2a44" stroke-width="3.5"/>
+<text xml:space="preserve" x="200" y="392" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Non-polar bonds: no δ+ atom</text>
+<text xml:space="preserve" x="200" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">for a nucleophile to attack</text>
+<text xml:space="preserve" x="200" y="466" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Not biodegradable</text>
+<line x1="450" y1="130" x2="450" y2="510" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="470" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Polyester or polyamide</text>
+<text xml:space="preserve" x="470" y="172" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">polar link –CO–O– or –CO–NH–</text>
+<circle cx="600" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="600" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="604.5" y1="272.0" x2="604.5" y2="234.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="595.5" y1="272.0" x2="595.5" y2="234.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="600" cy="218" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="600" y="225.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="620" y="224" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">δ−</text>
+<text xml:space="preserve" x="620" y="276" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">δ+</text>
+<line x1="616.0" y1="290.0" x2="658.0" y2="290.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="690" cy="290" r="16" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="690" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<line x1="544" y1="290" x2="582" y2="290" stroke="#1e2a44" stroke-width="3.5"/><line x1="708" y1="290" x2="740" y2="290" stroke="#1e2a44" stroke-width="3.5"/>
+<circle cx="540" cy="385" r="24" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="540" y="392" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">O</tspan></text>
+<circle cx="515" cy="362" r="3.6" fill="#1e2a44"/><circle cx="525" cy="362" r="3.6" fill="#1e2a44"/>
+<path d="M520,354 Q530,318 584,304" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="600" y="440" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">–CO–O– + H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O → –COOH + HO–</tspan></text>
+<text xml:space="preserve" x="600" y="464" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">–CO–NH– + H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O → –COOH + H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">N–</tspan></text>
+<text xml:space="preserve" x="620" y="496" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Hydrolysis: biodegradable</text>
+<rect x="50" y="552" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="584" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Polyesters and polyamides have polar links with a δ+ carbon that nucleophiles such as water</text>
+<text xml:space="preserve" x="70" y="610" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">can attack, whereas polyalkenes have only non-polar C–C and C–H bonds, so there is nothing</text>
+<text xml:space="preserve" x="70" y="636" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">for a nucleophile to attack.</text>
+</svg>

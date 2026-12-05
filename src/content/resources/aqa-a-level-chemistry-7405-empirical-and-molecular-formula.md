@@ -69,6 +69,11 @@ For ionic compounds and giant structures, which have no molecules, only an empir
 
 The rule is: never round 1.5 to 2 or 1.33 to 1. Rounding only the values that are already within a few hundredths of a whole number protects you from experimental scatter without hiding a real fraction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-empirical-and-molecular-formula--01-empirical-method.webp" width="900" height="790" alt="Method table for 82.8 percent carbon and 17.2 percent hydrogen with relative molecular mass 58.0. Dividing by Ar gives 6.90 and 17.2. Dividing by the smallest gives 1 and 2.49. Multiplying by 2 gives 2 and about 5. The empirical formula is C2H5 with mass 29.0, n is 58.0 divided by 29.0 which is 2, and the molecular formula is C4H10." loading="lazy">
+  <figcaption>82.8% C, 17.2% H, Mᵣ 58.0: ratio 1 : 2.49, × 2 gives C₂H₅ (29.0); n = 2, so the molecular formula is C₄H₁₀.</figcaption>
+</figure>
+
 ## Worked example 1: a ratio of 1 : 1.5
 
 An oxide of iron contains 69.9% iron by mass. (Aᵣ: Fe = 55.8, O = 16.0)

@@ -83,6 +83,11 @@ repeating unit: –[NH–C₆H₄–NH–CO–C₆H₄–CO]ₙ–
 
 Uses: bulletproof vests, protective clothing, and as reinforcement in tyres and ropes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-condensation-polymers--01-nylon-66.webp" width="900" height="690" alt="Nylon 6,6 forms from hexanedioic acid, HOOC-(CH2)4-COOH, and 1,6-diaminohexane, H2N-(CH2)6-NH2, with water lost at each link. The repeating unit is -[CO-(CH2)4-CO-NH-(CH2)6-NH]n-, joined by amide links -CO-NH-. The Mr of the repeating unit is 146.0 plus 116.0 minus 2 times 18.0, which is 226.0." loading="lazy">
+  <figcaption>Nylon 6,6: diacid + diamine, losing H₂O to form amide links; repeating unit Mᵣ = 146.0 + 116.0 − 2 × 18.0 = 226.0.</figcaption>
+</figure>
+
 ## Polypeptides from amino acids
 
 An amino acid has an –NH₂ group at one end and a –COOH group at the other, so it can react with itself. For glycine, H₂N–CH₂–COOH:

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Condensation polymerisation: nylon 6,6</text>
+
+<rect x="50" y="110" width="800" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Nylon 6,6: a polyamide</text>
+<rect x="80" y="170" width="330" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="245" y="208.20000000000002" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Hexanedioic acid</text>
+<text xml:space="preserve" x="245" y="231.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">HOOC–(CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">)</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">4</tspan><tspan xml:space="preserve" dy="-3.4">–COOH</tspan></text>
+<text xml:space="preserve" x="450" y="224" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="490" y="170" width="330" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="655" y="208.20000000000002" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1,6-diaminohexane</text>
+<text xml:space="preserve" x="655" y="231.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">N–(CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">)</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">6</tspan><tspan xml:space="preserve" dy="-3.4">–NH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<line x1="450" y1="272" x2="450" y2="320" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="470" y="304" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">condensation: H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O is lost at each link</tspan></text>
+<rect x="130" y="335" width="250" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="255" y="367.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">–CO–(CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">)</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6">–CO–</tspan></text>
+<text xml:space="preserve" x="255" y="392.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">from the diacid</text>
+<rect x="520" y="335" width="250" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="645" y="367.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">–NH–(CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">)</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">6</tspan><tspan xml:space="preserve" dy="-3.6">–NH–</tspan></text>
+<text xml:space="preserve" x="645" y="392.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">from the diamine</text>
+<text xml:space="preserve" x="72" y="383" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="start">–[</text>
+<text xml:space="preserve" x="782" y="383" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="start">]<tspan xml:space="preserve" dy="6.4" font-size="24.96">n</tspan><tspan xml:space="preserve" dy="-6.4">–</tspan></text>
+<text xml:space="preserve" x="450" y="383" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">amide link</text>
+<line x1="450" y1="392" x2="384" y2="392" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="450" y1="392" x2="516" y2="392" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="450" y="440" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Repeating unit: –[CO–(CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">)</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">4</tspan><tspan xml:space="preserve" dy="-3.4">–CO–NH–(CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">)</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">6</tspan><tspan xml:space="preserve" dy="-3.4">–NH]</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">n</tspan><tspan xml:space="preserve" dy="-3.4">–   link: –CO–NH–</tspan></text>
+<text xml:space="preserve" x="450" y="480" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">M<tspan xml:space="preserve" dy="3.4" font-size="13.26">r</tspan><tspan xml:space="preserve" dy="-3.4"> of repeating unit = 146.0 + 116.0 − 2 × 18.0 = 226.0</tspan></text>
+<text xml:space="preserve" x="450" y="516" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Hydrogen bonds between N–H and C=O hold the chains together.</text>
+<rect x="50" y="572" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="604" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each repeating unit contains one unit of each monomer. Two molecules of water are lost per</text>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">repeating unit, so a condensation polymer has an atom economy below 100%.</text>
+</svg>

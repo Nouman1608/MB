@@ -79,6 +79,11 @@ Use the table in your Data Booklet in the exam. The values below are approximate
 4. Check the **C–O** region at 1000 to 1300 cm⁻¹ if you suspect an alcohol, an acid or an ester.
 5. Draw a conclusion about the group, then test it against the formula.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-infrared-spectroscopy--01-absorption-ranges.webp" width="900" height="768" alt="Bars on a wavenumber axis from 4000 down to 500 per centimetre showing approximate infrared absorption ranges: O-H alcohol 3230 to 3550 broad, N-H 3300 to 3500 medium, C-H 2850 to 3100 sharp and strong, O-H carboxylic acid 2500 to 3000 very broad, C triple bond N 2220 to 2260 sharp, C=O 1680 to 1750 strong and sharp, C=C 1620 to 1680 weak to medium, C-O 1000 to 1300 strong. The region below about 1500 is shaded as the fingerprint region." loading="lazy">
+  <figcaption>Approximate infrared absorption ranges (cm⁻¹), with the fingerprint region below about 1500 cm⁻¹ shaded.</figcaption>
+</figure>
+
 ## Telling groups apart
 
 | Features in the spectrum | Likely group |

@@ -62,6 +62,11 @@ These notes condense section **3.1.5.3 Effect of temperature on reaction rate** 
 
 Diagram: two curves, the same area, T₂ to the right and lower, Eₐ marked, areas to the right of Eₐ shaded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-effect-of-temperature-on-reaction-rate--01-temperature-maxwell-boltzmann.webp" width="900" height="782" alt="Two Maxwell-Boltzmann curves with the same area. The curve for the higher temperature T2 is lower and further to the right. A vertical line marks the activation energy. The area to the right of the line is shaded for each curve and is much larger for T2." loading="lazy">
+  <figcaption>At T₂ the curve moves right and is lower; the area beyond Eₐ is much larger, so more collisions are successful.</figcaption>
+</figure>
+
 ## Practical: sodium thiosulfate with hydrochloric acid
 
 Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + SO₂(g) + S(s) + H₂O(l)

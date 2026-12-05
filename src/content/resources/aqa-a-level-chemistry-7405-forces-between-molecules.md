@@ -99,6 +99,11 @@ Ethanol, C₂H₅OH, and methoxymethane, CH₃OCH₃, both have the formula C₂
 
 Ethanol has an O–H bond, so its molecules form hydrogen bonds with each other. Methoxymethane has no hydrogen bonded to oxygen, so it has only permanent dipole–dipole and London forces, which are weaker.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-forces-between-molecules--01-hydrogen-bond-boiling-points.webp" width="900" height="720" alt="Left: two water molecules joined by a hydrogen bond drawn as a dotted line from a delta-plus hydrogen on one molecule to a lone pair on the delta-minus oxygen of the other, with the three atoms in a straight line. Right: bar chart of boiling points in degrees Celsius: HCl minus 85, HF 20, H2S minus 60, H2O 100, with HF and H2O (hydrogen bonding) highlighted." loading="lazy">
+  <figcaption>A hydrogen bond (O–H···O in a straight line) and the boiling points of HCl −85, HF 20, H₂S −60 and H₂O 100 °C.</figcaption>
+</figure>
+
 ## Anomalous boiling points: the hydrides
 
 | Group | 14 | 15 | 16 | 17 |

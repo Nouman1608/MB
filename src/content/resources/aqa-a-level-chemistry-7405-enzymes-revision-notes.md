@@ -57,6 +57,11 @@ These notes condense section **3.3.13.3 Enzymes** of the AQA AS and A-level Chem
 
 Enzymes work under mild conditions and are highly specific.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-enzymes--01-enzyme-and-inhibitor.webp" width="900" height="875" alt="Top: three stages of enzyme action. The substrate fits the active site of the enzyme, an enzyme-substrate complex forms and the reaction occurs with a lower activation energy, then the products leave and the enzyme is unchanged. Bottom: an inhibitor drug with a shape like the substrate binds in the active site, so the substrate cannot bind and the rate falls." loading="lazy">
+  <figcaption>An enzyme binds its substrate in the active site and is unchanged; an inhibitor drug blocks the active site so the substrate cannot bind.</figcaption>
+</figure>
+
 ## Why the active site is specific
 
 - The active site is a pocket lined by amino acid side chains.

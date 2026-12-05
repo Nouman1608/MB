@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 606" width="900" height="606" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="606" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Structure of the double bond</text>
+
+<rect x="50" y="110" width="800" height="330" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Ethene, C<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-4">: one σ bond and one π bond in C=C</tspan></text>
+<ellipse cx="310" cy="248" rx="62" ry="28" fill="#b9cfe9" fill-opacity="0.75" stroke="#2b5a9a" stroke-width="2.5"/>
+<ellipse cx="310" cy="352" rx="62" ry="28" fill="#b9cfe9" fill-opacity="0.75" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="310" y="255" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">π</text>
+<text xml:space="preserve" x="310" y="359" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">π</text>
+<line x1="266.0" y1="300.0" x2="354.0" y2="300.0" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="242.0" y1="286.1" x2="197.0" y2="208.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="190" cy="196" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="201.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="242.0" y1="313.9" x2="197.0" y2="391.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="190" cy="404" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="409.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="378.0" y1="286.1" x2="423.0" y2="208.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="430" cy="196" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="430" y="201.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="378.0" y1="313.9" x2="423.0" y2="391.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="430" cy="404" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="430" y="409.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="250" cy="300" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="250" y="306.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="370" cy="300" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="370" y="306.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="213" y="306" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">120°</text>
+<text xml:space="preserve" x="407" y="306" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">120°</text>
+<text xml:space="preserve" x="520" y="190" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">σ bonds (dark lines)</text>
+<text xml:space="preserve" x="520" y="211.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Five in ethene: four C–H and one</text>
+<text xml:space="preserve" x="520" y="233.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">C–C. Each carbon of the double bond</text>
+<text xml:space="preserve" x="520" y="254.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">has three σ bonds and no lone</text>
+<text xml:space="preserve" x="520" y="276.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">pairs, so it is trigonal planar,</text>
+<text xml:space="preserve" x="520" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">about 120°.</text>
+<text xml:space="preserve" x="520" y="333.6" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">π bond (blue lobes)</text>
+<text xml:space="preserve" x="520" y="355.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sideways overlap of p orbitals. The</text>
+<text xml:space="preserve" x="520" y="376.80000000000007" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electron density lies above and</text>
+<text xml:space="preserve" x="520" y="398.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">below the plane, which holds all</text>
+<text xml:space="preserve" x="520" y="420.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">six atoms.</text>
+<rect x="50" y="462" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="494" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">C=C is one σ bond plus one π bond. The π electrons are above and below the plane, exposed</text>
+<text xml:space="preserve" x="70" y="520" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">and less tightly held, so they attract electrophiles; rotation about C=C would break the π</text>
+<text xml:space="preserve" x="70" y="546" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bond.</text>
+</svg>

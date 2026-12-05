@@ -104,6 +104,11 @@ At T₂ the peak is lower and further right, and the T₂ curve lies above the T
 4. Make sure the two curves cross once after the peak of T₁. Curves must **not** touch the axis or each other at the far right.
 5. Mark Eₐ with a vertical line and shade the areas to the right of it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-maxwell-boltzmann-distribution--01-two-temperatures.webp" width="900" height="686" alt="Maxwell-Boltzmann curves of number of molecules against energy at a lower temperature T1 and a higher temperature T2. Both start at the origin and have a tail that never touches the energy axis. The T2 peak is lower and further right, and the curves cross once after the T1 peak. A vertical line marks the activation energy Ea, and the area to the right of Ea is shaded under each curve; it is larger for T2." loading="lazy">
+  <figcaption>Maxwell–Boltzmann curves at T₁ and a higher T₂: lower, wider peak, same area, and more molecules with energy of at least Eₐ.</figcaption>
+</figure>
+
 ### Worked example 1: interpreting the diagram
 
 On the diagram for T₁ and T₂, which curve represents the higher temperature, and how can you tell?

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Writing ionic formulae: charges must cancel</text>
+
+<rect x="50" y="110" width="800" height="56" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="146" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Compound</text>
+<text xml:space="preserve" x="285" y="146" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Positive ions</text>
+<text xml:space="preserve" x="475" y="146" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Negative ions</text>
+<text xml:space="preserve" x="690" y="146" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Formula</text>
+<rect x="50" y="176" width="800" height="68" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="216" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Calcium nitrate</text>
+<text xml:space="preserve" x="285" y="206" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">1 × Ca<tspan xml:space="preserve" dy="-8" font-size="15.6">2+</tspan></text>
+<text xml:space="preserve" x="285" y="230" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total +2</text>
+<text xml:space="preserve" x="475" y="206" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">2 × NO<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-12" font-size="20.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="475" y="230" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total −2</text>
+<text xml:space="preserve" x="690" y="218" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="start">Ca(NO<tspan xml:space="preserve" dy="4.6" font-size="17.94">3</tspan><tspan xml:space="preserve" dy="-4.6">)</tspan><tspan xml:space="preserve" dy="4.6" font-size="17.94">2</tspan></text>
+<rect x="50" y="254" width="800" height="68" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="294" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Aluminium hydroxide</text>
+<text xml:space="preserve" x="285" y="284" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">1 × Al<tspan xml:space="preserve" dy="-8" font-size="15.6">3+</tspan></text>
+<text xml:space="preserve" x="285" y="308" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total +3</text>
+<text xml:space="preserve" x="475" y="284" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">3 × OH<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="475" y="308" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total −3</text>
+<text xml:space="preserve" x="690" y="296" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="start">Al(OH)<tspan xml:space="preserve" dy="4.6" font-size="17.94">3</tspan></text>
+<rect x="50" y="332" width="800" height="68" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="372" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Ammonium sulfate</text>
+<text xml:space="preserve" x="285" y="362" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">2 × NH<tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-12" font-size="20.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="285" y="386" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total +2</text>
+<text xml:space="preserve" x="475" y="362" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">1 × SO<tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-12" font-size="15.6">2−</tspan></text>
+<text xml:space="preserve" x="475" y="386" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total −2</text>
+<text xml:space="preserve" x="690" y="374" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="start">(NH<tspan xml:space="preserve" dy="4.6" font-size="17.94">4</tspan><tspan xml:space="preserve" dy="-4.6">)</tspan><tspan xml:space="preserve" dy="4.6" font-size="17.94">2</tspan><tspan xml:space="preserve" dy="-4.6">SO</tspan><tspan xml:space="preserve" dy="4.6" font-size="17.94">4</tspan></text>
+<rect x="50" y="410" width="800" height="68" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="450" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Sodium carbonate</text>
+<text xml:space="preserve" x="285" y="440" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">2 × Na<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="285" y="464" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total +2</text>
+<text xml:space="preserve" x="475" y="440" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">1 × CO<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-12" font-size="15.6">2−</tspan></text>
+<text xml:space="preserve" x="475" y="464" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total −2</text>
+<text xml:space="preserve" x="690" y="452" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="start">Na<tspan xml:space="preserve" dy="4.6" font-size="17.94">2</tspan><tspan xml:space="preserve" dy="-4.6">CO</tspan><tspan xml:space="preserve" dy="4.6" font-size="17.94">3</tspan></text>
+<rect x="50" y="488" width="800" height="68" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="70" y="528" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium nitride</text>
+<text xml:space="preserve" x="285" y="518" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">3 × Mg<tspan xml:space="preserve" dy="-8" font-size="15.6">2+</tspan></text>
+<text xml:space="preserve" x="285" y="542" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total +6</text>
+<text xml:space="preserve" x="475" y="518" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">2 × N<tspan xml:space="preserve" dy="-8" font-size="15.6">3−</tspan></text>
+<text xml:space="preserve" x="475" y="542" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">total −6</text>
+<text xml:space="preserve" x="690" y="530" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="start">Mg<tspan xml:space="preserve" dy="4.6" font-size="17.94">3</tspan><tspan xml:space="preserve" dy="-4.6">N</tspan><tspan xml:space="preserve" dy="4.6" font-size="17.94">2</tspan></text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Find the smallest numbers of each ion that make the total positive charge equal the total</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">negative charge. Brackets go round a compound ion only when more than one is needed.</text>
+</svg>

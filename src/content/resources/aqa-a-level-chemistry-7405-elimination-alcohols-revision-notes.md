@@ -66,6 +66,11 @@ CH₃C⁺HCH₃           →  CH₂=CHCH₃ + H⁺
 
 Both methyl groups are equivalent, so propene is the only product. Propan-1-ol gives propene too: the two alcohols are different, but the alkene is the same.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-elimination-alcohols--01-elimination-mechanism.webp" width="900" height="720" alt="Three-step mechanism for elimination of water from propan-2-ol. Step 1: the lone pair on oxygen takes H+ to form CH3CH(OH2+)CH3. Step 2: the C-O bond breaks onto oxygen, giving the carbocation CH3CH+CH3 and H2O. Step 3: a C-H bond on a beta carbon forms the C=C, giving propene and regenerating H+." loading="lazy">
+  <figcaption>Elimination from propan-2-ol in three arrows: protonation, loss of water to a carbocation, then loss of H⁺ to form propene.</figcaption>
+</figure>
+
 ## Counting the alkenes in steps
 
 1. Find the C–OH carbon.

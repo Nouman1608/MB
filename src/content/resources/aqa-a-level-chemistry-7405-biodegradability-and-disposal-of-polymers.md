@@ -72,6 +72,11 @@ Hydrolysis is speeded up by acid or alkali, and in nature by enzymes made by mic
 
 Polyesters and polyamides have **polar** ester or amide links whose carbonyl carbon is δ+, so it can be attacked by nucleophiles such as water. Polyalkenes have only non-polar C–C and C–H bonds, so there is nothing for a nucleophile to attack. This is the reason that they cannot be hydrolysed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-biodegradability-and-disposal-of-polymers--01-polar-link-vs-nonpolar-chain.webp" width="900" height="696" alt="Left: a polyalkene chain of carbon atoms with hydrogens has only non-polar C-C and C-H bonds, so there is no delta-plus atom for a nucleophile to attack and it is not biodegradable. Right: the ester link -CO-O- has a delta-plus carbon, and a curly arrow from water attacks it, so the link is hydrolysed: -CO-O- + H2O gives -COOH + HO-, and -CO-NH- + H2O gives -COOH + H2N-. Polyesters and polyamides are biodegradable." loading="lazy">
+  <figcaption>Polar –CO–O– and –CO–NH– links (δ+ carbon) are attacked by water; non-polar polyalkene chains are not.</figcaption>
+</figure>
+
 ## Methods of disposal
 
 ### 1. Landfill

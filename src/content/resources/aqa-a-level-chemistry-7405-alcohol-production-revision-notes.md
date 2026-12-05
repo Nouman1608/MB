@@ -55,6 +55,11 @@ These notes condense section **3.3.5.1 Alcohol production** of the AQA AS and A-
 | 2 | Lone pair on O of H₂O | C⁺ | R–OH₂⁺ |
 | 3 | O–H bond of R–OH₂⁺ | O | Alcohol + H⁺ (regenerated) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-alcohol-production--01-hydration-three-steps.webp" width="900" height="580" alt="Three steps of alkene hydration. Step 1: an arrow from the C=C bond to H+ forms a carbocation. Step 2: an arrow from a lone pair on the oxygen of water to C+ forms R-OH2+. Step 3: an arrow from the O-H bond of R-OH2+ to oxygen forms the alcohol and regenerates H+." loading="lazy">
+  <figcaption>Hydration of an alkene: C=C to H⁺, lone pair on O of H₂O to C⁺, then O–H bond to O, regenerating H⁺.</figcaption>
+</figure>
+
 ## Hydration: which alcohol?
 
 1. Draw the alkene. If both C=C carbons carry the same groups, there is one product.

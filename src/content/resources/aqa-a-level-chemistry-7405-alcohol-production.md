@@ -72,6 +72,11 @@ minor product:  3-methylbutan-2-ol, (CH₃)₂CHCH(OH)CH₃
 
 **Worked example 2.** Cyclohexene gives one product only, cyclohexanol, because both carbons of its C=C are equivalent. Symmetrical alkenes such as but-2-ene and cyclohexene never give a major/minor pair.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-alcohol-production--01-hydration-three-steps.webp" width="900" height="580" alt="Three steps of alkene hydration. Step 1: an arrow from the C=C bond to H+ forms a carbocation. Step 2: an arrow from a lone pair on the oxygen of water to C+ forms R-OH2+. Step 3: an arrow from the O-H bond of R-OH2+ to oxygen forms the alcohol and regenerates H+." loading="lazy">
+  <figcaption>Hydration of an alkene: C=C to H⁺, lone pair on O of H₂O to C⁺, then O–H bond to O, regenerating H⁺.</figcaption>
+</figure>
+
 ## Two industrial routes compared
 
 | Factor | Hydration of ethene | Fermentation of glucose |

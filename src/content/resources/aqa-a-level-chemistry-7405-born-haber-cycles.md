@@ -115,6 +115,11 @@ x = −2524 kJ mol⁻¹
 
 Mg²⁺ has a higher charge than Na⁺, so the lattice enthalpy is much more exothermic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-born-haber-cycles--01-mgcl2-cycle.webp" width="900" height="820" alt="Energy-level Born-Haber cycle for magnesium chloride. From Mg(s) and Cl2(g) the steps are atomisation of Mg +148, first and second ionisation energies +2189, atomisation of two Cl atoms +244, two first electron affinities -698 to reach Mg2+ and 2Cl-, then lattice formation -2524 to MgCl2(s). The enthalpy of formation is -641 kJ per mole." loading="lazy">
+  <figcaption>Born–Haber cycle for MgCl₂ (kJ mol⁻¹): +148, +2189, +244, −698, then lattice formation −2524, giving ΔfH = −641.</figcaption>
+</figure>
+
 ### Worked example 3: magnesium oxide (second electron affinity)
 
 Data (kJ mol⁻¹): ΔfH(MgO) −602; ΔatH(Mg) +148; IE₁ + IE₂ = +2189; ΔatH(O) = ½ bond enthalpy of O₂ = +249; EA₁(O) −141; EA₂(O) +798.

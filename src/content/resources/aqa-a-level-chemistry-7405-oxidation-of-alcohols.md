@@ -96,6 +96,11 @@ HOCH₂CH₂OH + 4[O] → HOOC–COOH + 2H₂O
 
 Two [O] per primary group, and one H₂O per primary group. The same counting works for any number of –OH groups.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-oxidation-of-alcohols--01-oxidation-routes.webp" width="900" height="690" alt="Three rows. Primary alcohol R-CH2OH has two hydrogens on the C-OH carbon; with one [O] and one H2O formed it gives an aldehyde R-CHO, distilled as it forms; one more [O] with no H2O gives the carboxylic acid R-COOH by reflux. Secondary alcohol, one hydrogen, gives a ketone R-CO-R with one [O] and one H2O. Tertiary alcohol has no hydrogen on the C-OH carbon, is not oxidised and the dichromate stays orange. Orange to green means oxidation happened." loading="lazy">
+  <figcaption>Oxidation of alcohols: primary → aldehyde → acid, secondary → ketone, tertiary unchanged (dichromate stays orange).</figcaption>
+</figure>
+
 ## Choosing the method: aldehyde or carboxylic acid?
 
 The method decides the product because an aldehyde is itself easily oxidised.

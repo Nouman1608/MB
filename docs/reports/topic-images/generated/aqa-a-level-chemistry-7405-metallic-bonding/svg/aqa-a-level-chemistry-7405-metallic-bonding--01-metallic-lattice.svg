@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Metallic bonding: ions in a sea of delocalised electrons</text>
+
+<rect x="50" y="110" width="420" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="144" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">The model, for magnesium</text>
+<circle cx="100" cy="210" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="100" y="217" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="150" cy="200" r="5.5" fill="#2b5a9a"/><circle cx="150" cy="220" r="5.5" fill="#2b5a9a"/>
+<circle cx="195" cy="210" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="217" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="245" cy="200" r="5.5" fill="#2b5a9a"/><circle cx="245" cy="220" r="5.5" fill="#2b5a9a"/>
+<circle cx="290" cy="210" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="217" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="340" cy="200" r="5.5" fill="#2b5a9a"/><circle cx="340" cy="220" r="5.5" fill="#2b5a9a"/>
+<circle cx="385" cy="210" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="385" y="217" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="435" cy="200" r="5.5" fill="#2b5a9a"/><circle cx="435" cy="220" r="5.5" fill="#2b5a9a"/>
+<circle cx="100" cy="288" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="100" y="295" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="150" cy="278" r="5.5" fill="#2b5a9a"/><circle cx="150" cy="298" r="5.5" fill="#2b5a9a"/>
+<circle cx="195" cy="288" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="295" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="245" cy="278" r="5.5" fill="#2b5a9a"/><circle cx="245" cy="298" r="5.5" fill="#2b5a9a"/>
+<circle cx="290" cy="288" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="295" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="340" cy="278" r="5.5" fill="#2b5a9a"/><circle cx="340" cy="298" r="5.5" fill="#2b5a9a"/>
+<circle cx="385" cy="288" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="385" y="295" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="435" cy="278" r="5.5" fill="#2b5a9a"/><circle cx="435" cy="298" r="5.5" fill="#2b5a9a"/>
+<circle cx="100" cy="366" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="100" y="373" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="150" cy="356" r="5.5" fill="#2b5a9a"/><circle cx="150" cy="376" r="5.5" fill="#2b5a9a"/>
+<circle cx="195" cy="366" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="373" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="245" cy="356" r="5.5" fill="#2b5a9a"/><circle cx="245" cy="376" r="5.5" fill="#2b5a9a"/>
+<circle cx="290" cy="366" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="373" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="340" cy="356" r="5.5" fill="#2b5a9a"/><circle cx="340" cy="376" r="5.5" fill="#2b5a9a"/>
+<circle cx="385" cy="366" r="24" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="385" y="373" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2+</text>
+<circle cx="435" cy="356" r="5.5" fill="#2b5a9a"/><circle cx="435" cy="376" r="5.5" fill="#2b5a9a"/>
+<text xml:space="preserve" x="70" y="412" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">12 Mg<tspan xml:space="preserve" dy="-6.2" font-size="12.09">2+</tspan><tspan xml:space="preserve" dy="6.2"> ions (circles) and 24 delocalised</tspan></text>
+<text xml:space="preserve" x="70" y="434" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">electrons (blue dots): 2 per Mg atom</text>
+<text xml:space="preserve" x="70" y="458" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Not to scale; the attraction acts in all directions.</text>
+<rect x="490" y="110" width="360" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="510" y="144" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Melting point / °C</text>
+<rect x="530" y="370.6" width="70" height="29.4" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="565" y="360.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">98</text>
+<text xml:space="preserve" x="565" y="424" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Na<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="565" y="446" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.4"> per atom</tspan></text>
+<rect x="630" y="205" width="70" height="195" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="665" y="195" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">650</text>
+<text xml:space="preserve" x="665" y="424" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg<tspan xml:space="preserve" dy="-7.2" font-size="14.04">2+</tspan></text>
+<text xml:space="preserve" x="665" y="446" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">2 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.4"> per atom</tspan></text>
+<rect x="730" y="202" width="70" height="198" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="765" y="192" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">660</text>
+<text xml:space="preserve" x="765" y="424" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Al<tspan xml:space="preserve" dy="-7.2" font-size="14.04">3+</tspan></text>
+<text xml:space="preserve" x="765" y="446" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">3 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.4"> per atom</tspan></text>
+<rect x="50" y="502" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="534" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Bonding is stronger, and the melting point higher, when the ion has a higher charge and a</text>
+<text xml:space="preserve" x="70" y="560" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">smaller radius (more delocalised electrons per atom, closer to the nuclei).</text>
+</svg>

@@ -90,6 +90,11 @@ S  [Ne] 3s² 3p⁴   (two electrons paired in one 3p orbital)
 
 **Model answer structure for any exception:** (1) state the electron configurations or the sub-level involved; (2) state what is different (higher energy sub-level, or paired electrons); (3) conclude that less energy is needed to remove the electron.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-physical-properties-of-period-3-elements--01-first-ionisation-energy.webp" width="900" height="710" alt="Bar chart of first ionisation energy in kJ per mol across Period 3: Na 496, Mg 738, Al 578, Si 789, P 1012, S 1000, Cl 1251, Ar 1521. The values generally rise. Al and S are drawn in a different colour because each is lower than the element before it: Al because its outer electron is in the higher-energy 3p sub-level, S because two electrons are paired in one 3p orbital." loading="lazy">
+  <figcaption>First ionisation energy across Period 3 rises, with drops at Al (3p electron) and S (paired 3p electrons).</figcaption>
+</figure>
+
 ## Melting point
 
 Melting point depends on the structure and the strength of the forces that must be overcome.
@@ -129,6 +134,11 @@ Argon exists as separate atoms with very weak London forces between them. It has
 ### The shape of the melting-point graph
 
 The melting point rises from sodium to a maximum at silicon, then falls sharply to phosphorus, because the structure changes from giant to simple molecular. It is a clear case of "structure and bonding decide the property".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-physical-properties-of-period-3-elements--02-melting-point.webp" width="900" height="776" alt="Bar chart of melting point in degrees Celsius across Period 3: Na 98, Mg 650, Al 660, Si 1410, P 44, S 115, Cl minus 101, Ar minus 189. A key colours giant metallic Na, Mg and Al, giant covalent Si, simple molecular P, S and Cl, and monatomic Ar. The melting point peaks at silicon and then falls sharply." loading="lazy">
+  <figcaption>Melting point across Period 3: highest for giant covalent Si, then low for simple molecular P, S, Cl and for Ar.</figcaption>
+</figure>
 
 ## Worked examples
 

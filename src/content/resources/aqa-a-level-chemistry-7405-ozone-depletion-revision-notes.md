@@ -85,6 +85,11 @@ Overall:  2O₃ → 3O₂
 - One Cl• can destroy a very large number of ozone molecules.
 - The chain ends only at a termination step where radicals combine.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-ozone-depletion--01-catalytic-cycle.webp" width="900" height="750" alt="Ultraviolet radiation breaks a C-Cl bond in CCl2F2, giving the radical CClF2 and a chlorine atom Cl. Cl reacts with O3 to give ClO and O2 (step 1); ClO reacts with another O3 to give 2 O2 and regenerates Cl (step 2). The overall change is 2 O3 to 3 O2 with Cl regenerated." loading="lazy">
+  <figcaption>The chlorine-atom cycle: Cl• + O₃ → ClO• + O₂, then ClO• + O₃ → 2O₂ + Cl•; overall 2O₃ → 3O₂.</figcaption>
+</figure>
+
 ## Why bond enthalpy matters here
 
 | Bond | Mean bond enthalpy / kJ mol⁻¹ (approx.) | Broken by ultraviolet radiation in the stratosphere? |

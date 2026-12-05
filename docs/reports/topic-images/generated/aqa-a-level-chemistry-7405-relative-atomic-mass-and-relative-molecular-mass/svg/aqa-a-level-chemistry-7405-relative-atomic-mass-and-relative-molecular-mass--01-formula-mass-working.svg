@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Adding up a formula mass</text>
+
+<rect x="50" y="110" width="800" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Relative formula mass of Ca(NO<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">)</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan></text>
+<text xml:space="preserve" x="450" y="190" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Ca(NO<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">)</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan><tspan xml:space="preserve" dy="-4.4"> = Ca + 2 × (N + 3 × O)</tspan></text>
+<text xml:space="preserve" x="450" y="218" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">The 2 outside the bracket multiplies every atom inside it</text>
+<rect x="100" y="250" width="34" height="34" rx="6" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="117" y="275" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Ca</text>
+<text xml:space="preserve" x="160" y="276" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">1 × 40.1</text>
+<text xml:space="preserve" x="300" y="276" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text xml:space="preserve" x="340" y="276" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">40.1</text>
+<rect x="100" y="296" width="34" height="34" rx="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="117" y="321" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<text xml:space="preserve" x="160" y="322" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">2 × 14.0</text>
+<text xml:space="preserve" x="300" y="322" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text xml:space="preserve" x="340" y="322" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">28.0</text>
+<rect x="100" y="342" width="34" height="34" rx="6" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="117" y="367" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="160" y="368" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">6 × 16.0</text>
+<text xml:space="preserve" x="300" y="368" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text xml:space="preserve" x="340" y="368" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">96.0</text>
+<line x1="100" y1="392" x2="420" y2="392" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="100" y="424" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Relative formula mass = 164.1</text>
+<rect x="480" y="262" width="83.08348567946375" height="130" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="521.5417428397319" y="322" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Ca</text>
+<text xml:space="preserve" x="521.5417428397319" y="350" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">40.1</text>
+<rect x="563.0834856794637" y="262" width="58.01340645947593" height="130" rx="0" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="592.0901889092016" y="322" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<text xml:space="preserve" x="592.0901889092016" y="350" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">28.0</text>
+<rect x="621.0968921389397" y="262" width="198.90310786106033" height="130" rx="0" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="720.5484460694698" y="322" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="720.5484460694698" y="350" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">96.0</text>
+<text xml:space="preserve" x="650" y="420" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">bar widths in proportion to the masses</text>
+<text xml:space="preserve" x="650" y="250" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">164.1</text>
+<rect x="50" y="492" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Use Aᵣ from the Periodic Table to one decimal place: multiply each atom count by its Aᵣ and</text>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">add. A ratio of masses has no units; for an ionic compound the name is relative formula</text>
+<text xml:space="preserve" x="70" y="576" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">mass.</text>
+</svg>

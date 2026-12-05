@@ -57,6 +57,11 @@ Elimination here is acid-catalysed, so the first job is to turn –OH, a poor le
 
 Marking points usually rest on: the start and end of each arrow, the + charges on the oxonium ion and the carbocation, and H⁺ shown leaving at the end. An arrow from the H atom itself, rather than from the C–H bond, is a common lost mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-elimination-alcohols--01-elimination-mechanism.webp" width="900" height="720" alt="Three-step mechanism for elimination of water from propan-2-ol. Step 1: the lone pair on oxygen takes H+ to form CH3CH(OH2+)CH3. Step 2: the C-O bond breaks onto oxygen, giving the carbocation CH3CH+CH3 and H2O. Step 3: a C-H bond on a beta carbon forms the C=C, giving propene and regenerating H+." loading="lazy">
+  <figcaption>Elimination from propan-2-ol in three arrows: protonation, loss of water to a carbocation, then loss of H⁺ to form propene.</figcaption>
+</figure>
+
 ## Finding every alkene: a systematic method
 
 1. Find the carbon bonded to –OH (call it Cα).

@@ -119,6 +119,11 @@ Data: O₂ + 2H₂O + 4e⁻ ⇌ 4OH⁻, +0.40 V; 2H₂O + 2e⁻ ⇌ H₂ + 2OH�
 - Hydroxide ions move through the electrolyte to complete the circuit.
 - Only water is made. The cell runs while fuel is supplied.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-commercial-applications-of-electrochemical-cells--01-hydrogen-oxygen-fuel-cell.webp" width="900" height="716" alt="Alkaline hydrogen-oxygen fuel cell. Two porous electrodes sit in aqueous potassium hydroxide. At the negative electrode H2 plus 2OH- gives 2H2O plus 2e-. Electrons flow through the external circuit to the positive electrode, where half O2 plus H2O plus 2e- gives 2OH-. Hydroxide ions move through the electrolyte. Overall H2 plus half O2 gives H2O, with an EMF of plus 1.23 V." loading="lazy">
+  <figcaption>Alkaline hydrogen–oxygen fuel cell: electrons go round the external circuit, OH⁻ ions move through the electrolyte; EMF +1.23 V.</figcaption>
+</figure>
+
 ## Explaining how a current is generated
 
 Use this model answer: (1) oxidation at the negative electrode releases electrons; (2) electrons flow through the external circuit to the positive electrode; (3) reduction at the positive electrode uses them; (4) ions move through the electrolyte to complete the circuit.

@@ -55,6 +55,11 @@ electrons = Z − charge
 
 Reverse check: 20 protons, 22 neutrons, 18 electrons is ⁴²Ca²⁺.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-mass-number-and-isotopes--01-counting-particles.webp" width="900" height="744" alt="The symbol for a sulfide ion, 32 S 2-, with mass number 32 at top left, atomic number 16 at bottom left and charge 2- at top right. Rules: protons equal Z, neutrons equal A minus Z, electrons equal Z minus charge. Table: 32S2- has 16 protons, 16 neutrons, 18 electrons; 65Zn2+ has 30, 35, 28; 127I- has 53, 74, 54; 3H has 1, 2, 1." loading="lazy">
+  <figcaption>Reading a nuclide symbol: protons = Z, neutrons = A − Z, electrons = Z − charge.</figcaption>
+</figure>
+
 ## Why isotopes exist and what differs
 
 - The proton number fixes the element; the neutron number can vary, so one element can have atoms of different mass.

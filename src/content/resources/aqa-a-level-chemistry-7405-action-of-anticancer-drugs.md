@@ -69,6 +69,11 @@ In DNA the bases contain nitrogen atoms with lone pairs. **Guanine** has a nitro
 
 The result is that cisplatin forms a **cross-link** in DNA: the platinum is attached to two nitrogen atoms of guanine bases, linking them. The trans isomer has its chloride ligands on opposite sides of the platinum, so it cannot bond to two nearby bases in the same way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-action-of-anticancer-drugs--01-cisplatin-ligand-replacement.webp" width="900" height="590" alt="Square planar cis-[Pt(NH3)2Cl2] with the two chloride ligands next to each other. On reaction with two nitrogen atoms of guanine both chloride ions leave as Cl- and are replaced by N-guanine, giving [Pt(NH3)2(N-guanine)2]2+ with the two NH3 ligands unchanged." loading="lazy">
+  <figcaption>Cisplatin: both Cl⁻ ligands are replaced by nitrogen atoms of guanine; the NH₃ ligands remain.</figcaption>
+</figure>
+
 ## Why DNA replication is prevented
 
 Before a cell divides, its DNA must be copied. For copying, the two strands of the double helix have to separate and each acts as a template. When cisplatin is bonded to guanine bases:

@@ -103,6 +103,11 @@ neutrons never change the charge
 
 Change the protons and you change the element. Change the neutrons and you change the isotope. Change the electrons and you make an ion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-fundamental-particles--06-notes-charge-counting.webp" width="900" height="770" alt="Two tables. The three particles: proton in the nucleus with relative charge plus 1 and relative mass 1; neutron in the nucleus with charge 0 and mass 1; electron outside the nucleus with charge minus 1 and mass 1 over 1840. Charge counting, overall charge equals protons minus electrons: O2- has 8 protons and 10 electrons, 2-; K+ has 19 and 18, 1+; Br- has 35 and 36, 1-; Cu2+ has 29 and 27, 2+." loading="lazy">
+  <figcaption>Overall charge = protons − electrons: O²⁻ (8, 10), K⁺ (19, 18), Br⁻ (35, 36), Cu²⁺ (29, 27).</figcaption>
+</figure>
+
 ## Mass: where it sits
 
 The nucleus holds over 99.9% of an atom's mass. A quick check with fluorine (9 protons, 10 neutrons, 9 electrons):

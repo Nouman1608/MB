@@ -61,6 +61,11 @@ Reasons for the equivalence pH:
 - Weak acid + strong base: the anion of the weak acid is a base, so the salt solution is alkaline (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻).
 - Strong acid + weak base: the cation is a weak acid, so the salt solution is acidic (NH₄⁺ ⇌ NH₃ + H⁺).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-ph-curves-titrations-and-indicators--01-curves-and-indicators.webp" width="900" height="746" alt="Schematic pH against volume of base added for 25.0 cm3 of 0.100 mol per dm3 acid. The strong acid with strong base curve starts at pH 1, has a vertical section from about 3.7 to 10.3 and equivalence at pH 7. The weak acid with strong base curve starts at about pH 2.9, has a buffer region where half-equivalence is pH = pKa, a vertical section from about 7 to 10, and equivalence at about pH 8.7. Shaded bands mark the indicator ranges: methyl orange pH 3.1 to 4.4 and phenolphthalein pH 8.3 to 10.0." loading="lazy">
+  <figcaption>Titration curves for a strong and a weak acid with a strong base, with the methyl orange and phenolphthalein ranges.</figcaption>
+</figure>
+
 ## Reading a curve
 
 1. Starting pH: strong acid is low (about 1); weak acid is higher (about 3).

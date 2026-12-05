@@ -52,6 +52,11 @@ White light contains all the visible wavelengths (about 400 nm for violet to 700
 
 For example, hexaaquacopper(II) ions absorb in the red and yellow end of the spectrum, so a copper(II) solution looks blue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-formation-of-coloured-ions--01-d-electron-colour.webp" width="900" height="728" alt="Left: an energy-level diagram with a lower d orbital holding the electron (ground state) and a higher d orbital (excited state). A d electron absorbs a photon with energy delta E equal to h nu equal to h c over lambda and moves up. Right: colour absorbed and colour seen pairs: red to blue-green, orange to blue, yellow to violet, green to purple, blue to orange, violet to yellow-green. Bottom: for 600 nm, delta E is 3.32 times 10 to the minus 19 joules per ion, or 200 kilojoules per mole." loading="lazy">
+  <figcaption>A d electron absorbs a photon of energy ΔE = hc/λ; the colour seen is the complement of the colour absorbed (600 nm: 3.32 × 10⁻¹⁹ J per ion, 200 kJ mol⁻¹).</figcaption>
+</figure>
+
 ## The d-electron explanation
 
 In an isolated transition metal ion, the five 3d orbitals have the same energy. When ligands bond to the ion, their lone pairs repel the d electrons. The repulsion is not the same for every d orbital, so the d orbitals split into two groups with a small difference in energy, ΔE.

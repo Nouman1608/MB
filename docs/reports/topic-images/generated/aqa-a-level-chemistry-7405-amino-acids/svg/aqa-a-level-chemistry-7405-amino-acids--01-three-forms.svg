@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amino acids: cation, zwitterion and anion</text>
+
+<rect x="50" y="110" width="800" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Three forms of an amino acid H<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">N–CH(R)–COOH</tspan></text>
+<rect x="70" y="177" width="760" height="96" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="90" y="217" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Cation</text>
+<text xml:space="preserve" x="90" y="245" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">in acid solution</text>
+<text xml:space="preserve" x="330" y="233" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start"><tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">+</tspan><tspan xml:space="preserve" dy="10.4">H</tspan><tspan xml:space="preserve" dy="5.2" font-size="20.28">3</tspan><tspan xml:space="preserve" dy="-5.2">N–CH(R)–COOH</tspan></text>
+<text xml:space="preserve" x="330" y="261" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">overall 1+</text>
+<rect x="70" y="307" width="760" height="96" rx="12" fill="#e3efe2" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="90" y="347" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Zwitterion</text>
+<text xml:space="preserve" x="90" y="375" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">solid, near neutral</text>
+<text xml:space="preserve" x="330" y="363" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start"><tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">+</tspan><tspan xml:space="preserve" dy="10.4">H</tspan><tspan xml:space="preserve" dy="5.2" font-size="20.28">3</tspan><tspan xml:space="preserve" dy="-5.2">N–CH(R)–COO</tspan><tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="330" y="391" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">overall 0 (both + and −)</text>
+<rect x="70" y="437" width="760" height="96" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="90" y="477" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Anion</text>
+<text xml:space="preserve" x="90" y="505" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">in alkaline solution</text>
+<text xml:space="preserve" x="330" y="493" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="5.2" font-size="20.28">2</tspan><tspan xml:space="preserve" dy="-5.2">N–CH(R)–COO</tspan><tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="330" y="521" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">overall 1−</text>
+<line x1="740" y1="307" x2="740" y2="277" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="750" y="270" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<line x1="740" y1="403" x2="740" y2="433" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="655" y="292" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">+ H<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="655" y="422" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">+ OH<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<rect x="50" y="602" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Acid: –COO<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> takes H</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">. Alkali: –NH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> loses H</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> to OH</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6">, forming water. In the</tspan></text>
+<text xml:space="preserve" x="70" y="660" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">zwitterion the –NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> and –COO</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> groups are charged; R carries no charge.</tspan></text>
+</svg>

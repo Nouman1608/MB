@@ -60,6 +60,11 @@ The last row is a deuterium ion, a bare nucleus. Questions like it check that yo
 
 **Working backwards.** An ion has 34 protons, 45 neutrons and 36 electrons. Z = 34, so the element is selenium; A = 34 + 45 = 79; charge = 34 − 36 = 2−. The particle is ⁷⁹Se²⁻.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-mass-number-and-isotopes--01-counting-particles.webp" width="900" height="744" alt="The symbol for a sulfide ion, 32 S 2-, with mass number 32 at top left, atomic number 16 at bottom left and charge 2- at top right. Rules: protons equal Z, neutrons equal A minus Z, electrons equal Z minus charge. Table: 32S2- has 16 protons, 16 neutrons, 18 electrons; 65Zn2+ has 30, 35, 28; 127I- has 53, 74, 54; 3H has 1, 2, 1." loading="lazy">
+  <figcaption>Reading a nuclide symbol: protons = Z, neutrons = A − Z, electrons = Z − charge.</figcaption>
+</figure>
+
 ## Why isotopes exist
 
 **Isotopes** are atoms of the same element with the same number of protons but different numbers of neutrons. To *explain the existence* of isotopes, say that the number of protons fixes the element, but nuclei of that element can hold different numbers of neutrons, giving atoms with different mass numbers.

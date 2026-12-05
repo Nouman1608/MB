@@ -121,6 +121,11 @@ Always do it in two steps: (1) are the bonds polar? (2) is the molecule symmetri
 
 In all of these the key phrase is "the polar bonds are arranged symmetrically, so the dipoles cancel".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-bond-polarity--01-co2-vs-h2o-dipoles.webp" width="900" height="660" alt="Left: linear CO2 with delta-minus on each oxygen and delta-plus on carbon; the two equal bond pulls point in opposite directions and cancel, so there is no permanent dipole. Right: bent H2O with delta-minus on oxygen and delta-plus on each hydrogen; the pulls do not cancel, so the molecule has a permanent dipole. Electronegativities (Pauling): C 2.5, O 3.5, H 2.1." loading="lazy">
+  <figcaption>CO₂ has polar bonds but no permanent dipole (pulls cancel); bent H₂O has a permanent dipole.</figcaption>
+</figure>
+
 ### Worked example 5: comparing CHCl₃ and CCl₄
 
 Explain why trichloromethane has a permanent dipole but tetrachloromethane does not.

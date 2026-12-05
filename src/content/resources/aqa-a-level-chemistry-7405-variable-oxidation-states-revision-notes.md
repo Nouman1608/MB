@@ -67,6 +67,11 @@ Zn → Zn²⁺ + 2e⁻
 Zinc (E = –0.76 V) is more negative than each vanadium couple, so it reduces V(V) all the way to V(II).
 Feasibility: E(cell) = E(oxidising half) – E(reducing half); positive means feasible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-variable-oxidation-states--01-vanadium-oxidation-states.webp" width="900" height="634" alt="Four vanadium ions in order of oxidation state with their colours: +5 VO2+ yellow, +4 VO2+ blue, +3 V3+ green, +2 V2+ violet. Below, the half-equations VO2+ + 2H+ + e- gives VO2+ + H2O; VO2+ + 2H+ + e- gives V3+ + H2O; V3+ + e- gives V2+; and Zn gives Zn2+ + 2e-. Zinc, E = -0.76 V, reduces vanadium(V) all the way to vanadium(II)." loading="lazy">
+  <figcaption>Vanadium: +5 yellow, +4 blue, +3 green, +2 violet. Zinc reduces V(V) step by step to V(II).</figcaption>
+</figure>
+
 ## pH and ligand effects on E
 
 | Couple | E / V | Message |

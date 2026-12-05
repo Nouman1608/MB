@@ -96,6 +96,11 @@ Ammonium carbonate. NH₄⁺ and CO₃²⁻. Two NH₄⁺ (+2) balance one CO₃
 
 A compound has the formula Fe₂(SO₄)₃. Find the charge on iron. Three sulfate ions carry 3 × (−2) = −6, so the two iron ions carry +6 in total, which is +3 each. The compound is iron(III) sulfate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-ionic-bonding--01-balancing-charge.webp" width="900" height="710" alt="Table showing how charges cancel in ionic formulae. Calcium nitrate: one Ca2+ (+2) and two NO3- (-2) give Ca(NO3)2. Aluminium hydroxide: one Al3+ and three OH- give Al(OH)3. Ammonium sulfate: two NH4+ and one SO4 2- give (NH4)2SO4. Sodium carbonate: two Na+ and one CO3 2- give Na2CO3. Magnesium nitride: three Mg2+ (+6) and two N3- (-6) give Mg3N2." loading="lazy">
+  <figcaption>Balancing charge to write formulae: Ca(NO₃)₂, Al(OH)₃, (NH₄)₂SO₄, Na₂CO₃ and Mg₃N₂.</figcaption>
+</figure>
+
 ## Giant lattice structure
 
 In an ionic lattice every ion is held by many strong attractions, in every direction. This explains the usual properties.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Calorimetry: from temperature change to ΔH</text>
+
+<text xml:space="preserve" x="60" y="140" font-size="16.5" font-weight="700" fill="#2e6b62" text-anchor="start">25.0 cm<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of 2.00 mol dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−3</tspan><tspan xml:space="preserve" dy="6.6"> HCl + 25.0 cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of 2.00 mol dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−3</tspan><tspan xml:space="preserve" dy="6.6"> NaOH; temperature rise 13.4 °C</tspan></text>
+<rect x="50" y="165" width="800" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="200" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="207" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text xml:space="preserve" x="120" y="195" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Mass that changes temperature, m</text>
+<text xml:space="preserve" x="120" y="220" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">m = 25.0 + 25.0 = 50.0 g (1 cm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8"> = 1 g)</tspan></text>
+<line x1="88" y1="237" x2="88" y2="255" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="257" width="800" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="292" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="299" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text xml:space="preserve" x="120" y="287" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Temperature change, ΔT</text>
+<text xml:space="preserve" x="120" y="312" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ΔT = 13.4 °C</text>
+<line x1="88" y1="329" x2="88" y2="347" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="349" width="800" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="384" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="391" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text xml:space="preserve" x="120" y="379" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">q = m c ΔT, then ÷ 1000</text>
+<text xml:space="preserve" x="120" y="404" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">q = 50.0 × 4.18 × 13.4 = 2801 J = 2.801 kJ</text>
+<line x1="88" y1="421" x2="88" y2="439" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="441" width="800" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="476" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="483" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text xml:space="preserve" x="120" y="471" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Moles of the limiting reagent</text>
+<text xml:space="preserve" x="120" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">n(HCl) = 2.00 × 0.0250 = 0.0500 mol</text>
+<line x1="88" y1="513" x2="88" y2="531" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="533" width="800" height="70" rx="12" fill="#f6ecd0" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="88" cy="568" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="575" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text xml:space="preserve" x="120" y="563" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">ΔH = ± q ÷ n, sign and unit</text>
+<text xml:space="preserve" x="120" y="588" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Temperature rose, so ΔH is negative: ΔH = −2.801 ÷ 0.0500 = −56.0 kJ mol<tspan xml:space="preserve" dy="-6.8" font-size="13.26">−1</tspan></text>
+<rect x="50" y="652" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="684" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">m is the mass of the water or solution that changes temperature, not the mass of the</text>
+<text xml:space="preserve" x="70" y="710" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">reactants weighed out. A temperature rise means exothermic and a negative ΔH. (c = 4.18 J</text>
+<text xml:space="preserve" x="70" y="736" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">g<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> K</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">.)</tspan></text>
+</svg>

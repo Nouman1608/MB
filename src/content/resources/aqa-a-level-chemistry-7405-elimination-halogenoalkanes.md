@@ -46,6 +46,11 @@ Hydroxide ions have a lone pair of electrons and a negative charge. They can do 
 
 A **base** is a proton acceptor. A **nucleophile** is a lone-pair donor that attacks carbon. The same ion is both, depending on which atom it attacks. Because both can happen, you get a **mixture** of products from one flask, and the proportion depends on conditions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-elimination-halogenoalkanes--01-substitution-vs-elimination.webp" width="900" height="796" alt="Two columns for 2-bromopropane with hydroxide. As a nucleophile, hydroxide donates a lone pair to the delta-plus carbon: substitution, giving propan-2-ol and Br-, with aqueous KOH or NaOH warm or under reflux. As a base, hydroxide takes H+ from an adjacent carbon: elimination, giving propene, water and Br-, with KOH in ethanol heated under reflux." loading="lazy">
+  <figcaption>Hydroxide is both nucleophile (substitution, aqueous) and base (elimination, ethanolic) with 2-bromopropane.</figcaption>
+</figure>
+
 ## Conditions that favour each pathway
 
 | Condition | Favours substitution | Favours elimination |
