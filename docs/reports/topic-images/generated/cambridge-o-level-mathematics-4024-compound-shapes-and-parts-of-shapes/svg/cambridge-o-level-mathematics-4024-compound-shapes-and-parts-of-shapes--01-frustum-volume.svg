@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Frustum: big cone minus small cone</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Cone R = 6, H = 12 with a cone r = 3, h = 6 removed</text>
+<polygon points="290,132 362,276 218,276" fill="#ffffff" stroke="#4a5568" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="218,276 362,276 434,420 146,420" fill="#dce9e7" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<path d="M218,276 L362,276" stroke="#1e2a44" stroke-width="4" fill="none"/>
+<text x="384" y="206" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">small cone</text>
+<text x="384" y="228" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">(removed)</text>
+<text x="290" y="380" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">frustum</text>
+<line x1="290" y1="420" x2="434" y2="420" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="362" y="454" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">R = 6</text>
+<line x1="290" y1="276" x2="362" y2="276" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="326" y="306" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">r = 3</text>
+<line x1="484" y1="132" x2="484" y2="420" stroke="#1e2a44" stroke-width="2.5"/><line x1="476" y1="132" x2="492" y2="132" stroke="#1e2a44" stroke-width="2.5"/><line x1="476" y1="420" x2="492" y2="420" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="498" y="283" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">H = 12</text>
+<line x1="96" y1="132" x2="96" y2="276" stroke="#1e2a44" stroke-width="2.5"/><line x1="88" y1="132" x2="104" y2="132" stroke="#1e2a44" stroke-width="2.5"/><line x1="88" y1="276" x2="104" y2="276" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="84" y="211" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">h = 6</text>
+<rect x="590" y="170" width="290" height="290" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="610" y="215" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Frustum volume</text>
+<text x="610" y="258" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">= big cone − small cone</text>
+<text x="610" y="301" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Big: ⅓π × 6² × 12 = 144π</text>
+<text x="610" y="344" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Small: ⅓π × 3² × 6 = 18π</text>
+<text x="610" y="387" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">V = 144π − 18π = 126π</text>
+<text x="610" y="430" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">≈ 396</text>
+</svg>

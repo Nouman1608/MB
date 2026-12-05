@@ -85,6 +85,11 @@ A squared bracket must be written out as two brackets:
            = 9x² − 12xy + 4y²
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-algebraic-manipulation--01-expanding-two-brackets.webp" width="900" height="560" alt="A rectangle of width x plus 2 and height x plus 1 split into four pieces: x squared, 2x, x and 2. Beside it, (x plus 2)(x plus 1) equals x squared plus 3x plus 2, and multiplying by (x minus 3) gives x cubed minus 7x minus 6." loading="lazy">
+  <figcaption>Box method: (x + 2)(x + 1) = x² + x + 2x + 2 = x² + 3x + 2, and (x − 3)(x² + 3x + 2) = x³ − 7x − 6. The pieces are not drawn to scale.</figcaption>
+</figure>
+
 ### Three brackets
 
 Expand any two brackets first, simplify, then multiply by the third. Choosing a pair that gives a simple product saves work.

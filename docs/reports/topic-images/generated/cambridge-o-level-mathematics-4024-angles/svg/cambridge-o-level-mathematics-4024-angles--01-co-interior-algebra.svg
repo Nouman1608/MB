@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Co-interior angles with algebra</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">AB parallel to CD, with BC as the transversal</text>
+<line x1="160" y1="200" x2="590" y2="200" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="116.58795558326744" y1="446.201938253052" x2="546.5879555832674" y2="446.201938253052" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="528.6824088833465" y1="150.7596123493896" x2="467.90554669992093" y2="495.4423259036624" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<path d="M280,189 L294,200 L280,211 M294,189 L308,200 L294,211" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<path d="M236.58795558326744,435.201938253052 L250.58795558326744,446.201938253052 L236.58795558326744,457.201938253052 M250.58795558326744,435.201938253052 L264.58795558326744,446.201938253052 L250.58795558326744,457.201938253052" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<path d="M520,200 L450,200 A70,70 0 0 0 507.84,268.94 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<path d="M476.59,446.2 L488.74,377.27 A70,70 0 0 0 406.59,446.2 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text x="429.5653334725073" y="273.49269901708664" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">(2x + 10)°</text>
+<text x="399.0952565661808" y="371.7672717255593" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">(3x − 5)°</text>
+<text x="534" y="186" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="490.58795558326744" y="476.201938253052" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<text x="134" y="208" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">A</text>
+<text x="90.58795558326744" y="454.201938253052" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">D</text>
+<rect x="40" y="520" width="820" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="565" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Co-interior angles (same side of the transversal, between the lines) sum to 180°:</text>
+<text x="70" y="603" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="start">(2x + 10) + (3x − 5) = 180,   5x + 5 = 180,   x = 35</text>
+<text x="70" y="637" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">Angle ABC = 80° and angle BCD = 100°</text>
+</svg>

@@ -119,6 +119,11 @@ Dots go over the first and last digits of the repeating block.
 
 Shortcut check: when the repeat starts straight after the point, one repeating digit gives d/9 (so 0.4̇ = 4/9) and a two-digit block gives the block over 99 (so 0.2̇7̇ = 27/99).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-fractions-decimals-and-percentages--01-recurring-to-fraction.webp" width="900" height="690" alt="Working to convert the recurring decimal 0.3555 with a repeating 5 into a fraction: x equals 0.3555, 100x equals 35.5555, 10x equals 3.5555. Subtracting gives 90x equals 32, so x equals 32 over 90, which simplifies to 16 over 45." loading="lazy">
+  <figcaption>The recurring decimal 0.35̇ (0.3555…) as a fraction: 100x − 10x = 35.555… − 3.555… = 32, so 90x = 32 and x = 32/90 = 16/45.</figcaption>
+</figure>
+
 ## Mixed and improper fractions
 
 | Mixed | Improper |

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Converting into standard form</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Move the decimal point so that 1 ⩽ A &lt; 10</text>
+<rect x="70" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="99" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="128" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="157" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="186" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="215" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="244" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="273" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="302" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="331" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="360" y="170" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="389" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<circle cx="418" cy="232" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="128" cy="232" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M412,242 Q273,272 136,244" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="273" y="298" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">point after 4; 5 places left</text>
+<text x="470" y="210" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">=</text>
+<text x="510" y="210" font-size="34" font-weight="700" fill="#b5602e" text-anchor="start">4.5 × 10</text><text x="635.12" y="210" font-size="34" font-weight="700" fill="#b5602e" text-anchor="start"></text><text x="636.12" y="195.72" font-size="26" font-weight="700" fill="#b5602e" text-anchor="start">5</text>
+<rect x="70" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="99" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="128" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="157" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="186" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="215" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="244" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="273" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="302" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="331" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="360" y="380" width="58" height="58" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="389" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<circle cx="128" cy="442" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="360" cy="442" r="8" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M134,452 Q244,482 352,454" fill="none" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="244" y="508" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">point after 7; 4 places right</text>
+<text x="470" y="420" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">=</text>
+<text x="510" y="420" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="start">7.2 × 10</text><text x="635.12" y="420" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="start"></text><text x="636.12" y="405.72" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">−4</text>
+<text x="70" y="160" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">450 000</text>
+<text x="70" y="370" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">0.00072</text>
+<circle cx="620" cy="160" r="0" fill="none"/>
+<rect x="60" y="540" width="780" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="580" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Open circle: where the decimal point starts. Filled circle: where it moves to,</text>
+<text x="90" y="612" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">so that 1 ⩽ A &lt; 10. Numbers of 10 or more have a positive n; numbers below 1 a negative n.</text>
+</svg>

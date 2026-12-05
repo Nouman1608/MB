@@ -101,6 +101,11 @@ n(B ∩ S) = 21 + 17 - 32 = 6
 
 Bike only = 15, scooter only = 11, both = 6, neither = 4, total 36.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-sets--01-two-set-venn.webp" width="900" height="520" alt="A Venn diagram of a group of 36 with two overlapping circles. Bike only is 15, both is 6, scooter only is 11, and 4 are outside both circles. The total is 36. Working shows at least one is 36 minus 4, which is 32, and both is 21 plus 17 minus 32, which is 6." loading="lazy">
+  <figcaption>In a group of 36, 21 have a bike, 17 have a scooter and 4 have neither: 32 have at least one, so 21 + 17 − 32 = 6 have both, giving 15 bike only and 11 scooter only.</figcaption>
+</figure>
+
 ### Worked example, three sets
 
 If the three-set regions are filled from the centre out, the total of the circles is:

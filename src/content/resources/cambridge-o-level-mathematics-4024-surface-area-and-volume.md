@@ -133,6 +133,11 @@ The curved surface area of a cone is 40π cm² and its slant height is 8 cm. Fin
 r = 5 cm
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-surface-area-and-volume--01-cone-slant-height.webp" width="900" height="560" alt="A cone with radius 6 and vertical height 8 marked by dashed lines, and slant height 10. Pythagoras gives l squared equals 36 plus 64, which is 100, so l is 10. The volume is a third of pi times 36 times 8, which is 96 pi, and the total surface area is 60 pi plus 36 pi, which is 96 pi." loading="lazy">
+  <figcaption>A cone with r = 6 and h = 8 has slant height l = 10, volume 96π and total surface area 96π.</figcaption>
+</figure>
+
 ## Spheres and hemispheres
 
 ### Worked example 8

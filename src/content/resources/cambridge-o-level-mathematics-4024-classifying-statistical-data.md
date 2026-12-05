@@ -126,6 +126,11 @@ Music total = 20 + 25 = 45
 
 **Using the table.** Questions then ask for a fraction or percentage. "What fraction of the Drama students are boys?" means 18 out of the Drama total 40, so 18/40 = 9/20. "What fraction of the boys study Drama?" means 18 out of the boys' total 56, so 18/56 = 9/28. The same cell gives two different answers, depending on which total the question refers to.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-classifying-statistical-data--01-two-way-table.webp" width="900" height="800" alt="A completed two-way table of 80 people in a cafe. Adults: coffee 20, tea 19, neither 6, total 45. Children: coffee 10, tea 16, neither 9, total 35. Totals: coffee 30, tea 35, neither 15, overall 80. Numbered cells show the order in which the missing values were found." loading="lazy">
+  <figcaption>Two-way table of 80 people in a café. Given values are white; the numbered shaded cells show the order used to find the rest by subtraction and addition.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Calling shoe size continuous, or calling age discrete because it is given in whole years.

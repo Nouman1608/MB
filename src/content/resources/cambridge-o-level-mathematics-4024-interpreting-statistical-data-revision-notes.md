@@ -71,6 +71,11 @@ When groups have different totals, compare percentages.
 
 Town X has more "yes" answers, but Town Y has a greater proportion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-interpreting-statistical-data--01-counts-v-proportions.webp" width="900" height="700" alt="Two bar charts. On the left, yes answers: Town X 120 and Town Y 90. On the right, the proportion saying yes: Town X 30 percent and Town Y 45 percent, because 120 of 400 is 30 percent and 90 of 200 is 45 percent." loading="lazy">
+  <figcaption>Town X has more &quot;yes&quot; answers (120 against 90), but Town Y has the greater proportion (45% against 30%), because the totals are 400 and 200.</figcaption>
+</figure>
+
 ## Reading diagrams safely
 
 - Read the title, axes, units, scale and key first.

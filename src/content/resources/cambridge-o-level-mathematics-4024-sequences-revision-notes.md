@@ -82,6 +82,11 @@ second difference 2 → n²; remainder 4, 8, 12, 16 → 4n
 Tₙ = n² + 4n
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-sequences--01-quadratic-sequence.webp" width="900" height="760" alt="A difference diagram for the sequence 2, 9, 22, 41, 66. The first differences are 7, 13, 19 and 25, and the second differences are all 6. Half of 6 is 3, so the term includes 3n squared. Subtracting 3n squared leaves minus 1, minus 3, minus 5, minus 7, which is minus 2n plus 1. The nth term is 3n squared minus 2n plus 1." loading="lazy">
+  <figcaption>For 2, 9, 22, 41, 66 the first differences are 7, 13, 19, 25 and the second differences are all 6, so a = 3 and Tₙ = 3n² − 2n + 1.</figcaption>
+</figure>
+
 ## Cubic and exponential: compare with known sequences
 
 ```

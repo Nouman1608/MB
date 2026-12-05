@@ -43,6 +43,11 @@ Everything uses the methods from the right-angled triangle sections: Pythagoras'
 4. If a length is missing, find it from another right-angled triangle, often one lying in the base.
 5. Use Pythagoras or trigonometry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-pythagoras-theorem-and-trigonometry--01-cuboid-diagonals.webp" width="900" height="720" alt="A cuboid 8 by 6 by 5 with its base diagonal of 10 in red and its space diagonal of 11.2 in blue. A flat right-angled triangle beside it has sides 10 and 5 and hypotenuse 11.2, with the angle between the space diagonal and the base marked as 26.6 degrees." loading="lazy">
+  <figcaption>Cuboid 8 × 6 × 5: base diagonal √(8² + 6²) = 10, space diagonal √(8² + 6² + 5²) = 11.2, and the angle between the space diagonal and the base is 26.6°.</figcaption>
+</figure>
+
 ## The angle between a line and a plane
 
 The angle between a line and a plane is the angle between the line and its **projection** on the plane. The projection is the line you get by dropping perpendiculars from points of the line onto the plane. In practice:

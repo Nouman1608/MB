@@ -174,6 +174,11 @@ step 1: €460 → dollars:   460 ÷ 0.92 = $500
 step 2: dollars → pounds: 500 x 0.79 = £395
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-money--01-two-step-conversion.webp" width="900" height="590" alt="A chain from 460 euros to 500 dollars by dividing by 0.92, then to 395 pounds by multiplying by 0.79, given $1 equals 0.92 euros and $1 equals 0.79 pounds." loading="lazy">
+  <figcaption>With $1 = €0.92 and $1 = £0.79: €460 → $500 (÷ 0.92) → £395 (× 0.79).</figcaption>
+</figure>
+
 ## Exchange fees and commission
 
 A bureau may charge a fee, either as a fixed amount or a percentage. Decide whether the fee is taken before or after the exchange, as the question states.

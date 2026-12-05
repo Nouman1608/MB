@@ -106,6 +106,11 @@ This line goes up from left to right.
 
 If the intercepts are far apart or awkward fractions, add a point in the middle as well. For instance, when 5x + 2y = 7, the y-intercept is 3.5 and the x-intercept is 1.4, which are hard to plot accurately, so use integer points such as (1, 1) and (-1, 6).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-drawing-linear-graphs--01-intercept-method.webp" width="900" height="600" alt="A straight line graph of 2x plus 3y equals 12 passing through the y-intercept (0, 4) and the x-intercept (6, 0), with the check point (3, 2) also on the line. Working beside the graph shows setting x to 0 and y to 0 in turn." loading="lazy">
+  <figcaption>The line 2x + 3y = 12 has intercepts (0, 4) and (6, 0); the check point (3, 2) lies on it because 2(3) + 3(2) = 12.</figcaption>
+</figure>
+
 ## Method 3: rearrange to y = mx + c
 
 Rearrange the equation to make y the subject. Then m is the gradient and c is the y-intercept (see the next subtopics). Use c as the starting point and m to step to other points.

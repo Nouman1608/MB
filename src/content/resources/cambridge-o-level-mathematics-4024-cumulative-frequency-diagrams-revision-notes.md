@@ -70,6 +70,11 @@ Points: (0, 0), (10, 4), (20, 16), (30, 44), (40, 68), (50, 80).
 
 Readings from a hand-drawn curve vary slightly; the check column shows the interval each must fall in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-cumulative-frequency-diagrams--01-reading-quartiles.webp" width="900" height="790" alt="A cumulative frequency curve through the points (0, 0), (10, 4), (20, 16), (30, 44), (40, 68) and (50, 80), marked with crosses. Dashed lines read across at heights 20, 40 and 60 and down to the mark axis, giving about 21 for the lower quartile, 29 for the median and 37 for the upper quartile." loading="lazy">
+  <figcaption>Cumulative frequency curve for 80 students: reading across at heights 20, 40 and 60 gives LQ about 21, median about 29 and UQ about 37 marks.</figcaption>
+</figure>
+
 ## Method: counting above or below a value
 
 - **At or below x:** read up from x to the curve, then across.

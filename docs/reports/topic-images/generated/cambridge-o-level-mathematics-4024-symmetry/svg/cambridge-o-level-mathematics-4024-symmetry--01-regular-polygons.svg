@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" width="900" height="800" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="800" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Lines of symmetry and rotational order</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A regular polygon with n sides has n lines of symmetry and order n</text>
+<path d="M230.0,162.0 L162.5,279.0 L297.5,279.0 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<line x1="230.0" y1="146.0" x2="230.0" y2="334.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="148.6" y1="193.0" x2="311.4" y2="287.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="148.6" y1="287.0" x2="311.4" y2="193.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="230" cy="240" r="5" fill="#1e2a44"/>
+<text x="230" y="370" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Equilateral triangle</text>
+<text x="230" y="400" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3 lines, order 3</text>
+<text x="230" y="426" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">smallest turn 360° ÷ 3 = 120°</text>
+<path d="M614.8,184.8 L614.8,295.2 L725.2,295.2 L725.2,184.8 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<line x1="603.5" y1="173.5" x2="736.5" y2="306.5" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="576.0" y1="240.0" x2="764.0" y2="240.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="603.5" y1="306.5" x2="736.5" y2="173.5" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="670.0" y1="334.0" x2="670.0" y2="146.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="670" cy="240" r="5" fill="#1e2a44"/>
+<text x="670" y="370" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Square</text>
+<text x="670" y="400" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">4 lines, order 4</text>
+<text x="670" y="426" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">smallest turn 360° ÷ 4 = 90°</text>
+<path d="M230.0,462.0 L155.8,515.9 L184.2,603.1 L275.8,603.1 L304.2,515.9 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<line x1="230.0" y1="446.0" x2="230.0" y2="634.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="174.7" y1="464.0" x2="285.3" y2="616.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="140.6" y1="511.0" x2="319.4" y2="569.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="140.6" y1="569.0" x2="319.4" y2="511.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="174.7" y1="616.0" x2="285.3" y2="464.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="230" cy="540" r="5" fill="#1e2a44"/>
+<text x="230" y="670" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Regular pentagon</text>
+<text x="230" y="700" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">5 lines, order 5</text>
+<text x="230" y="726" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">smallest turn 360° ÷ 5 = 72°</text>
+<path d="M631.0,472.5 L592.0,540.0 L631.0,607.5 L709.0,607.5 L748.0,540.0 L709.0,472.5 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<line x1="623.0" y1="458.6" x2="717.0" y2="621.4" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="588.6" y1="493.0" x2="751.4" y2="587.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="576.0" y1="540.0" x2="764.0" y2="540.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="588.6" y1="587.0" x2="751.4" y2="493.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="623.0" y1="621.4" x2="717.0" y2="458.6" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="670.0" y1="634.0" x2="670.0" y2="446.0" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="670" cy="540" r="5" fill="#1e2a44"/>
+<text x="670" y="670" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Regular hexagon</text>
+<text x="670" y="700" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">6 lines, order 6</text>
+<text x="670" y="726" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">smallest turn 360° ÷ 6 = 60°</text>
+<line x1="330" y1="765" x2="372" y2="765" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="382" y="771" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">dashed line = line of symmetry</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="760" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Vectors from position vectors</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">OA = a, OB = b, so AB = b − a</text>
+<line x1="130" y1="470" x2="524" y2="411" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="130" y1="470" x2="268" y2="226" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<line x1="530" y1="410" x2="276" y2="224" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<line x1="130" y1="470" x2="400" y2="315" stroke="#8a6d0d" stroke-width="3.5" stroke-dasharray="9 7"/>
+<circle cx="130" cy="470" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="108" y="484" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<circle cx="530" cy="410" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="544" y="420" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<circle cx="270" cy="220" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="262" y="204" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">B</text>
+<circle cx="400" cy="315" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="416" y="303" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">M</text>
+<text x="330" y="474" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">a</text>
+<text x="182" y="345" font-size="26" font-weight="700" fill="#b5602e" text-anchor="end">b</text>
+<text x="444" y="279" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">b − a</text>
+<text x="280" y="328" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">OM</text>
+<rect x="60" y="540" width="780" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="582" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">AB = OB − OA = b − a</text>
+<text x="90" y="620" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">AB = AO + OB = −a + b   (a route through O)</text>
+<text x="90" y="660" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Midpoint M of AB: OM = ½(a + b)</text>
+<text x="90" y="705" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">a and b are the position vectors of A and B. The sketch is not to scale.</text>
+</svg>

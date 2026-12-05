@@ -211,6 +211,11 @@ x = 1
 
 This surprises many students, but the working is exact. It shows that the recurring decimal 0.9̇ is another way of writing 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-fractions-decimals-and-percentages--01-recurring-to-fraction.webp" width="900" height="690" alt="Working to convert the recurring decimal 0.3555 with a repeating 5 into a fraction: x equals 0.3555, 100x equals 35.5555, 10x equals 3.5555. Subtracting gives 90x equals 32, so x equals 32 over 90, which simplifies to 16 over 45." loading="lazy">
+  <figcaption>The recurring decimal 0.35̇ (0.3555…) as a fraction: 100x − 10x = 35.555… − 3.555… = 32, so 90x = 32 and x = 32/90 = 16/45.</figcaption>
+</figure>
+
 ## Fractions, decimals and percentages in context
 
 Real situations use all three forms together. A good habit is to decide which form you need at the end, and convert at the start if it makes the working easier. For example, to find 35% of an amount, it may be easiest to use 0.35, or 7/20. To compare 5/8, 0.6 and 61%, convert all three to decimals: 0.625, 0.6, 0.61.

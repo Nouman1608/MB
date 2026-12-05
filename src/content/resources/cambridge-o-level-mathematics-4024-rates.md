@@ -196,6 +196,11 @@ total distance: 210 km,   total time: 4 hours
 average speed = 210 ÷ 4 = 52.5 km/h
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-rates--01-average-speed.webp" width="900" height="650" alt="A distance-time graph. The first part rises 120 km in 2 hours at 60 km/h. The second part rises 90 km more in 2 hours at 45 km/h, ending at 210 km after 4 hours. A grey line from the origin to the end point shows the average speed of 210 divided by 4, which is 52.5 km/h." loading="lazy">
+  <figcaption>Average speed = total distance ÷ total time: 120 km at 60 km/h takes 2 h and 90 km at 45 km/h takes 2 h, so the average is 210 ÷ 4 = 52.5 km/h.</figcaption>
+</figure>
+
 ### Changing between km/h and m/s
 
 To change km/h to m/s, multiply by 1000 and divide by 3600, which is the same as dividing by 3.6. To go from m/s to km/h, multiply by 3.6.

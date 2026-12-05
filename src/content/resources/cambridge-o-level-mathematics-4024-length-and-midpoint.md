@@ -99,6 +99,11 @@ The surd √13 is already simplified because 13 has no square factor.
 
 If the segment is horizontal or vertical, you do not need Pythagoras. Subtract the coordinates that differ. The distance from (-3, 4) to (5, 4) is 5 - (-3) = 8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-length-and-midpoint--01-length-and-midpoint.webp" width="900" height="610" alt="A line segment from A(1, 2) to B(7, 10) on a grid, with dashed legs showing 6 across and 8 up. By Pythagoras the length is the square root of 100, which is 10. The midpoint is marked at (4, 6)." loading="lazy">
+  <figcaption>The segment from (1, 2) to (7, 10): differences 6 and 8, so the length is √(36 + 64) = 10, and the midpoint is (4, 6).</figcaption>
+</figure>
+
 ## The midpoint of a line segment
 
 The midpoint is halfway along the segment. Its coordinates are the **means** of the endpoint coordinates.

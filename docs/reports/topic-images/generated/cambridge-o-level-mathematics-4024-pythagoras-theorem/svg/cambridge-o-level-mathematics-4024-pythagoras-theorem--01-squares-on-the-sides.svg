@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Squares on the sides of a right-angled triangle</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">The 3, 4, 5 triangle: 9 + 16 = 25</text>
+<polygon points="330,410 474,410 474,554 330,554" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="330,410 330,302 222,302 222,410" fill="#dce9e7" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="330,302 474,410 582,266 438,158" fill="#f0d8c8" stroke="#b5602e" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="330,410 474,410 330,302" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="348,410 348,392 330,392" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="402" y="494" font-size="34" font-weight="700" fill="#8a6d0d" text-anchor="middle">16</text>
+<text x="276" y="368" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="middle">9</text>
+<text x="456" y="296" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">25</text>
+<text x="402" y="398" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="346" y="362" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<text x="408" y="334" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="540" y="560" width="320" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="560" y="600" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Areas of the squares:</text>
+<text x="560" y="640" font-size="30" font-weight="700" fill="#2e6b62" text-anchor="start">9 + 16 = 25</text>
+</svg>

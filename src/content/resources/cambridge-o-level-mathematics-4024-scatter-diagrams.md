@@ -119,6 +119,11 @@ Each extra hour of revision was associated with about **5.5 extra marks** on ave
 
 The line gives 37 + 5.5 × 13 = 108.5 marks, which is more than the test total. This is **extrapolation**: 15 hours is outside the data (2 to 10 hours), and the pattern clearly cannot continue for ever. Predictions within the range of the data (**interpolation**) are far more reliable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-scatter-diagrams--01-line-of-best-fit.webp" width="900" height="640" alt="A graph of hot drinks sold against temperature with a straight line of best fit through (5, 120) and (25, 40), sloping down. Dashed guides show that at 15 degrees the line gives 80 drinks, and that 100 drinks corresponds to 10 degrees. The gradient is minus 4." loading="lazy">
+  <figcaption>A line of best fit through (5, 120) and (25, 40) has gradient −4: at T = 15 it gives d = 80 drinks, and d = 100 corresponds to T = 10 °C.</figcaption>
+</figure>
+
 ## When not to use a line of best fit
 
 - **Zero correlation:** a line would suggest a relationship that is not there.

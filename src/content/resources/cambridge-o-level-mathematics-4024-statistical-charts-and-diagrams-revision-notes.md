@@ -55,6 +55,11 @@ These notes condense section 9.4, Statistical charts and diagrams, of the Cambri
 
 Example: a stacked bar has boundaries at 18, 30 and 42. The sections are 18, 30 − 18 = 12 and 42 − 30 = 12, and the total is 42.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-statistical-charts-and-diagrams--01-stacked-bar.webp" width="900" height="580" alt="A single stacked bar on a frequency scale starting at zero, with three coloured sections whose boundaries are at 18, 30 and 42. The sections are 18, 30 minus 18 which is 12, and 42 minus 30 which is 12, and the total is 42." loading="lazy">
+  <figcaption>In a stacked bar with boundaries at 18, 30 and 42 the sections are 18, 30 − 18 = 12 and 42 − 30 = 12, so the total is 42.</figcaption>
+</figure>
+
 ## Pie chart formulas
 
 ```

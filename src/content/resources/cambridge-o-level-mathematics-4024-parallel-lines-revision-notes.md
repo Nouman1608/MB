@@ -89,6 +89,11 @@ Parallel to 5x − 2y = 9 through (3, −1):
 5x − 2y = 17
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-parallel-lines--01-parallel-line-through-a-point.webp" width="900" height="640" alt="Two parallel straight lines with gradient 4 on a coordinate grid: y equals 4x minus 1 and y equals 4x minus 7. The second passes through the point (1, minus 3). Working: minus 3 equals 4 times 1 plus c, so c is minus 7." loading="lazy">
+  <figcaption>The line parallel to y = 4x − 1 through (1, −3) has the same gradient 4: −3 = 4(1) + c gives c = −7, so y = 4x − 7.</figcaption>
+</figure>
+
 ## Special cases
 
 - Through (a, b), parallel to the x-axis: y = b.

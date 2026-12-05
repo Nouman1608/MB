@@ -75,6 +75,11 @@ r = 6, θ = 250°:   arc = 25π/3,  area = 25π
 sector area 12π, θ = 120°:  r² = 36, r = 6
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-circles-arcs-and-sectors--01-arc-and-sector.webp" width="900" height="620" alt="A circle of radius 10 with a sector of angle 72 degrees shaded. The arc is highlighted. Since 72 over 360 is one fifth, the arc length is one fifth of 20 pi, which is 4 pi, and the sector area is one fifth of 100 pi, which is 20 pi." loading="lazy">
+  <figcaption>A sector of angle 72° in a circle of radius 10 is 1/5 of the circle: arc = 1/5 × 20π = 4π and sector area = 1/5 × 100π = 20π.</figcaption>
+</figure>
+
 ## Values worth knowing
 
 | Fraction of circle | Angle |

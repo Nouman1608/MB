@@ -97,6 +97,11 @@ Angle ABC and angle BCD are co-interior with AB parallel to CD. Angle ABC = (2x 
 x = 35, so the angles are 80° and 100°
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-angles--01-co-interior-algebra.webp" width="900" height="710" alt="Two parallel lines AB and CD marked with arrowheads, cut by the transversal BC. Co-interior angle ABC is (2x + 10) degrees and angle BCD is (3x minus 5) degrees. Solving gives x equals 35, so the angles are 80 and 100 degrees." loading="lazy">
+  <figcaption>AB is parallel to CD, so the co-interior angles add to 180°: (2x + 10) + (3x − 5) = 180 gives x = 35, so ABC = 80° and BCD = 100°.</figcaption>
+</figure>
+
 ## Working with a parallel line drawn through a vertex
 
 A line through a vertex of a triangle parallel to the opposite side creates two alternate angles. The three angles at the vertex then form a straight line, which proves the angle sum of a triangle is 180°.

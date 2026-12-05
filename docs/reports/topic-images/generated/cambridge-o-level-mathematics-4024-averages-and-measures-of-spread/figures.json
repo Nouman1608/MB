@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-averages-and-measures-of-spread--01-grouped-mean.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Estimating the mean of grouped data",
+  "alt": "A bar chart with three classes: 0 to under 10 with frequency 3, 10 to under 20 with frequency 7, and 20 to under 30 with frequency 10, the modal class. A table multiplies each frequency by its midpoint (15, 105, 250), giving a total of 370, so the estimated mean is 370 divided by 20, which is 18.5.",
+  "caption": "Grouped data: midpoints 5, 15, 25 give Σ(f × midpoint) = 15 + 105 + 250 = 370, so the estimated mean = 370 ÷ 20 = 18.5. The modal class is 20 ≤ x < 30.",
+  "bytes": 65180
+ }
+]

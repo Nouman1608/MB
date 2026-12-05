@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-scatter-diagrams--01-line-of-best-fit.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## Drawing the line of best fit",
+  "alt": "A graph of hot drinks sold against temperature with a straight line of best fit through (5, 120) and (25, 40), sloping down. Dashed guides show that at 15 degrees the line gives 80 drinks, and that 100 drinks corresponds to 10 degrees. The gradient is minus 4.",
+  "caption": "A line of best fit through (5, 120) and (25, 40) has gradient −4: at T = 15 it gives d = 80 drinks, and d = 100 corresponds to T = 10 °C.",
+  "bytes": 73088
+ }
+]

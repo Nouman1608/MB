@@ -83,6 +83,11 @@ The sketch is a U-shape with lowest point (−2, −5), crossing the y-axis at (
 
 **Using symmetry.** The point (0, 3) is 2 units right of the line x = −2, so (−4, 3) is also on the curve. Questions often ask for this kind of reflected point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-sketching-curves--01-quadratic-sketch.webp" width="900" height="660" alt="The curve of y equals minus x squared plus 6x minus 5, drawn as an upside-down U. The maximum is at (3, 4) on the dashed line of symmetry x equals 3. It crosses the x-axis at 1 and 5 and the y-axis at minus 5." loading="lazy">
+  <figcaption>y = −x² + 6x − 5 = −(x − 3)² + 4 has a maximum at (3, 4), line of symmetry x = 3, roots 1 and 5 and y-intercept −5.</figcaption>
+</figure>
+
 ## Cubic graphs
 
 For y = ax³ + bx² + cx, every term contains x, so you can take out a factor of x and the curve always passes through the origin.
