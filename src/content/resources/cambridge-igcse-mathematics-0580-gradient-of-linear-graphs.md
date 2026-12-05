@@ -130,7 +130,7 @@ Gradient BC = (8 - 2) / (5 - 2)       = 6 / 3 = 2
 AB and BC have the same gradient and share the point B, so A, B and C lie on one straight line. Both facts belong in your answer: two lines with equal gradients that do not share a point are parallel, not the same line.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-gradient-of-linear-graphs--01-gradient-from-coordinates.webp" width="900" height="520" alt="A line through (−4, 3) and (2, −9) with a gradient triangle showing a run of 6 and a rise of −12. The gradient is (−9 − 3) / (2 − (−4)) = −12 / 6 = −2." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-gradient-of-linear-graphs--01-gradient-from-coordinates.webp" width="900" height="560" alt="A line through (−4, 3) and (2, −9) with a gradient triangle showing a run of 6 and a rise of −12. The gradient is (−9 − 3) / (2 − (−4)) = −12 / 6 = −2." loading="lazy">
   <figcaption>The line through (−4, 3) and (2, −9): m = (−9 − 3) / (2 − (−4)) = −12 / 6 = −2.</figcaption>
 </figure>
 

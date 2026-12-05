@@ -20,7 +20,7 @@ const dim = (x, y1, y2, s) => line(x, y1, x, y2, C.ink, 2.5) + line(x - 6, y1, x
 o.push(dim(cx + R * k + 36, Apex[1], yb, '8 cm'));
 o.push(dim(cx + r * k + 40, Apex[1], L[1], '4 cm'));
 o.push(along(Apex, Rr, 'slant 5', 20, [cx - 40, yb], { fill: C.olive }));
-o.push(along(Apex, A, 'slant 10', 20, [cx + 40, yb], { fill: C.olive }));
+o.push(along(Apex, A, 'big cone: slant 10', 20, [cx + 40, yb], { fill: C.olive }));
 o.push(key(40, 108, [[C.tealLight, 'frustum'], [C.cream, 'small cone removed']], { size: 17 }));
 o.push(steps(480, 150, 390, 'Big cone − small cone', [
   'Big cone: r = 6, h = 8, slant 10', 'Scale factor ½: r = 3, h = 4, slant 5', ['Volume', { weight: 700 }], '(1/3)π(36)(8) − (1/3)π(9)(4)', ['= 96π − 12π = 84π cm³', { weight: 700, fill: C.rust }],

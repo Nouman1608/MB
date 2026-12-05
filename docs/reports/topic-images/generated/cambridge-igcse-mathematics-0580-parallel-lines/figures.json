@@ -6,6 +6,6 @@
   "after": "## Finding the equation of a parallel line",
   "alt": "Two parallel lines with gradient −3: y = −3x + 2 and y = −3x + 7. The second passes through the point (2, 1): substituting gives 1 = −6 + c, so c = 7.",
   "caption": "The line parallel to y = −3x + 2 through (2, 1) has the same gradient −3: 1 = −6 + c, so c = 7 and y = −3x + 7.",
-  "bytes": 47356
+  "bytes": 47586
  }
 ]

@@ -18,7 +18,7 @@ o.push(dot(M1[0], M1[1], C.mustard, 7));
 o.push(halo(A1[0] - 8, A1[1] + 28, 'A', { size: 21, weight: 700, anchor: 'middle' }), halo(B1[0] + 4, B1[1] + 28, 'B', { size: 21, weight: 700, anchor: 'middle' }), halo(C1[0] + 18, C1[1] - 4, 'C', { size: 21, weight: 700, anchor: 'middle' }));
 o.push(halo(M1[0] + 20, M1[1] + 18, 'M', { size: 21, weight: 700, anchor: 'middle' }));
 o.push(t((A1[0] + B1[0]) / 2, B1[1] + 28, '8', { size: 20, weight: 700, anchor: 'middle' }), t(B1[0] + 26, (B1[1] + C1[1]) / 2 + 6, '8', { size: 20, weight: 700, anchor: 'middle' }));
-o.push(along(M1, C1, 'AC = 8√2', 24, B1, { size: 19, fill: C.tealDark }));
+o.push(along(A1, C1, 'AC = 8√2', 24, B1, { size: 19, fill: C.tealDark }));
 // triangle 2: vertical, right angle at M
 const s2 = 24, A2 = [440, 340], M2 = [440 + MA * s2, 340], V2 = [M2[0], 340 - 7 * s2];
 near(angAt(A2, M2, V2), theta, 1e-6);

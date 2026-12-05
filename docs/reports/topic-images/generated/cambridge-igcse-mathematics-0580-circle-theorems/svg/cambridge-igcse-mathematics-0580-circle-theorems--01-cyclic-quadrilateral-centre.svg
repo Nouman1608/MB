@@ -17,7 +17,7 @@
 <path d="M259.11,332.74 A30,30 0 0 0 200.89,332.74" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
 <text x="230" y="258.65" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">104°</text>
 <text x="229.99999999999997" y="420.65" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">76°</text>
-<text x="230" y="284.65" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">152°</text>
+<text x="230" y="306.65" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">152°</text>
 <circle cx="230" cy="340" r="5" fill="#1e2a44"/>
 <text x="234" y="371.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
 <text x="62.45564105860052" y="305.4117156600498" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">A</text>

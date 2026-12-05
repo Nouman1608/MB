@@ -4,7 +4,7 @@ export const slug = 'igcse-mathematics-0580-symmetry';
 export const needles = ['Rhombus', 'Parallelogram', 'Isosceles trapezium'];
 const shapes = [
   { name: 'Rectangle', cx: 110, pts: [[-70, -45], [70, -45], [70, 45], [-70, 45]], lines: [[[-70, 0], [70, 0]], [[0, -45], [0, 45]]], L: 2, R: 2 },
-  { name: 'Rhombus', cx: 330, pts: [[0, -62], [58, 0], [0, 62], [-58, 0]], lines: [[[0, -62], [0, 62]], [[-58, 0], [58, 0]]], L: 2, R: 2 },
+  { name: 'Rhombus', cx: 330, pts: [[0, -72], [38, 0], [0, 72], [-38, 0]], lines: [[[0, -72], [0, 72]], [[-38, 0], [38, 0]]], L: 2, R: 2 },
   { name: 'Parallelogram', cx: 555, pts: [[-40, -45], [80, -45], [40, 45], [-80, 45]], lines: [], L: 0, R: 2 },
   { name: 'Isosceles trapezium', cx: 780, pts: [[-35, -45], [35, -45], [65, 45], [-65, 45]], lines: [[[0, -45], [0, 45]]], L: 1, R: 1 },
 ];

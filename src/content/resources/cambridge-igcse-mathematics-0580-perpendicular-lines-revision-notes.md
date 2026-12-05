@@ -88,7 +88,7 @@ Example: perpendicular to y = 4x – 7 through (8, 1). m = –¼; 1 = –2 + c, 
 Example: A(0, 2), B(4, 6). M = (2, 4); gradient AB = 1; perpendicular gradient –1; 4 = –2 + c, c = 6; **y = –x + 6**.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-perpendicular-lines--01-perpendicular-bisector.webp" width="900" height="520" alt="A grid with A(0, 2) and B(4, 6) joined by a line. The midpoint M(2, 4) is marked, and the perpendicular bisector y = −x + 6 passes through M at a right angle to AB." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-perpendicular-lines--01-perpendicular-bisector.webp" width="900" height="545" alt="A grid with A(0, 2) and B(4, 6) joined by a line. The midpoint M(2, 4) is marked, and the perpendicular bisector y = −x + 6 passes through M at a right angle to AB." loading="lazy">
   <figcaption>Perpendicular bisector of A(0, 2) and B(4, 6): M = (2, 4), gradient AB = 1, perpendicular gradient −1, 4 = −2 + c so c = 6: y = −x + 6.</figcaption>
 </figure>
 
