@@ -66,6 +66,11 @@ These notes condense section 10.2 of Cambridge IGCSE ICT 0417, "Effective use of
 
 protocol `https://` · domain host `www` · domain name `example-library` · domain type `.ac` · country code `.uk` · path `/books/` · file name `search.html`
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-effective-use-of-the-internet--01-url-parts.webp" width="900" height="316" alt="The address https://www.example-library.ac.uk/books/search.html split into parts: protocol https://, domain host www, domain name example-library, domain type .ac, country code .uk, path /books/ and file name search.html. Each part has a label joined to it by a line." loading="lazy">
+  <figcaption>The parts of a web address, using https://www.example-library.ac.uk/books/search.html.</figcaption>
+</figure>
+
 ## Search engines: the four syllabus points
 
 | Point | Strength or weakness |

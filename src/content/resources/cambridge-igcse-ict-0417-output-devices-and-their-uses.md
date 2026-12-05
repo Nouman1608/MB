@@ -112,6 +112,11 @@ Output is either **soft copy**, which is temporary and shown on a screen or play
 | Cost per page or item | Low | High | Very low | High | Varies with material |
 | Best for | High volume documents | Small runs of colour | Multi-part forms | Large technical drawings | Physical objects |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-output-devices-and-their-uses--01-printers.webp" width="900" height="486" alt="A table of five hard copy devices with how each prints, what it is best for, its main advantage and main disadvantage: laser, inkjet, dot matrix, plotter and 3D printer." loading="lazy">
+  <figcaption>Laser, inkjet, dot matrix, plotter and 3D printer: how each works, best use, advantage and disadvantage.</figcaption>
+</figure>
+
 ## Worked example: justifying a printer choice
 
 *An architect's office prints about 2,000 pages of black-and-white letters each week, and occasional large building plans. Recommend printers for these tasks and justify your choices. [4]*

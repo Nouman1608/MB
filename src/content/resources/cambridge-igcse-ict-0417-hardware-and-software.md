@@ -87,6 +87,11 @@ System software "provides the services that the computer requires to operate". T
 
 A useful test: if the software would still be needed even when no user task is being carried out, it is probably system software.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-hardware-and-software--01-software-types.webp" width="900" height="420" alt="Two lists. Applications software solves the user's task: word processing, spreadsheet, database management system, control and measurement software, applets and apps, video, graphics and audio editing, computer aided design. System software lets the computer operate: compiler, linker, device driver, operating system, utilities." loading="lazy">
+  <figcaption>The named examples of applications software and of system software.</figcaption>
+</figure>
+
 ## Analogue and digital data
 
 **Analogue data** varies continuously and can take any value within a range. Temperature, sound and light levels in the real world are analogue. **Digital data** has discrete (separate) values, and inside a computer it is stored as binary, in 0s and 1s.

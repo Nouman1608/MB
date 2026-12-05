@@ -47,6 +47,11 @@ These notes condense the "Create, edit and apply styles" skill in Topic 14 of Ca
 
 **Consistency:** one set of instructions formats every paragraph with that style, so they cannot differ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-edit-and-apply-styles-t14--01-four-actions.webp" width="900" height="498" alt="Four actions on a style. Create: a new named style with its settings. Apply: give text the style. Modify goes from the style to the text: change the style's settings and all text with that style follows. Update goes from the text to the style: copy the formatting of selected text into the style and all text with that style follows. Updating from a faulty example spreads the fault." loading="lazy">
+  <figcaption>Modify goes style to text; update goes text to style. Updating from a faulty example spreads the fault.</figcaption>
+</figure>
+
 ## Font
 
 | Setting | Key facts |

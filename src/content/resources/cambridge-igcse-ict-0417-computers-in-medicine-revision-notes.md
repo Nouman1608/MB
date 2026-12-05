@@ -101,6 +101,11 @@ These notes condense subtopic 6.7 of Cambridge IGCSE ICT 0417, computers in medi
 **For:** customised; fast; often cheaper; easy to change the design; less waste.
 **Against:** printers and materials can be expensive; complex items print slowly; bioprinting is still developing; strict testing needed; skilled staff required.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-computers-in-medicine--01-3d-printing.webp" width="900" height="502" alt="A four-step process: scan the patient, design the item in CAD, print layer by layer, test and fit. Below is a table of four uses with what is printed and the key benefit: prosthetics, tissue engineering, artificial blood vessels and customised medicines." loading="lazy">
+  <figcaption>The 3D printing process in medicine, and what is printed for each named use.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Listing record contents without uses when the question says "describe the uses".

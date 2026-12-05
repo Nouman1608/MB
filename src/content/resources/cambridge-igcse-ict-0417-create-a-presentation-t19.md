@@ -53,6 +53,11 @@ How a level is shown depends on the file type:
 - In a **plain text file** (.txt), the level is set by **tab characters** at the start of the line. A line with no tab is a title; one tab makes a bullet; two tabs make a sub-bullet. Spaces are not the same as tabs, so a line indented with spaces may be read as a title.
 - In a **rich text file** (.rtf) or word-processed file, the level usually comes from **heading styles or outline levels**: text in the Heading 1 style becomes slide titles and Heading 2 becomes bullets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-presentation-t19--01-outline-levels.webp" width="900" height="352" alt="A table of three levels. A line with no tab in a .txt file, or Heading 1 in a .rtf or word-processed file, becomes a new slide with that line as its title. One tab or Heading 2 becomes a first-level bullet. Two tabs or Heading 3 becomes a second-level bullet. The number of slides equals the number of top-level lines." loading="lazy">
+  <figcaption>Top-level lines become slide titles; indented lines become bullets. Slides = top-level lines.</figcaption>
+</figure>
+
 ## The two usual routes
 
 Packages differ in their menus, but there are two common methods:

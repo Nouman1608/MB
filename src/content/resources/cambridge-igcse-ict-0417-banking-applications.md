@@ -39,6 +39,11 @@ An **ATM** is a terminal connected to the bank's computer over a secure network.
 6. The card is returned, and then the cash is dispensed. Returning the card first means the customer is less likely to leave it behind.
 7. A receipt is printed if requested.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-banking-applications--01-atm-withdrawal.webp" width="900" height="658" alt="Seven numbered steps in order: insert card and chip is read; enter PIN, which is checked; choose service and amount; request sent to the bank's computer, which checks the card is not stolen, there are enough funds and the daily limit is not exceeded; authorised and account debited; card returned then cash dispensed; receipt printed if requested. A bracket marks steps 4 and 5 as the bank's computer deciding, not the ATM." loading="lazy">
+  <figcaption>ATM withdrawal in order. The bank's computer, not the ATM, checks the funds.</figcaption>
+</figure>
+
 ### The other named services
 
 | Service | What happens |

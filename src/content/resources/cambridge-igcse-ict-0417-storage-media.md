@@ -84,6 +84,11 @@ Optical discs are thin plastic discs with a reflective layer. Data is stored alo
 
 Optical discs are light, cheap and easy to post. They are not affected by magnetic fields, and read-only discs give strong protection against accidental changes. However, they hold far less than hard disks or tape, access is slower than solid-state media, and they can be damaged by scratches, heat or sunlight.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-storage-media--01-optical-discs.webp" width="900" height="356" alt="A table of three optical discs. CD: red laser, about 700 MB single-layer, music and small data. DVD: red laser with a shorter wavelength than CD, about 4.7 GB, standard-definition films and software. Blu-ray: blue-violet laser, about 25 GB, high-definition films, games and large backups." loading="lazy">
+  <figcaption>Laser, approximate single-layer capacity and typical use of CD, DVD and Blu-ray discs.</figcaption>
+</figure>
+
 ## Solid-state media: memory cards
 
 Memory cards store data in **flash memory**, with no moving parts. They are small removable cards that are read by the device they are placed in, such as a camera, or by a **card reader** attached to a computer. The syllabus names three types.

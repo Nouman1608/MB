@@ -51,6 +51,11 @@ Staff log in with a username and password. **Access levels** control what each p
 
 The OMR and RFID methods are explained further in the [recognition systems study guide](/resources/cambridge-igcse-ict-0417-recognition-systems/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-school-management-systems--01-card-swipe.webp" width="900" height="571" alt="Five numbered steps: the reader captures the learner ID from the card; the ID and time are sent to the server; the database finds the learner's record and adds an attendance entry; the time is compared with the start time to show on time or late; the register is updated for the tutor with no manual entry needed." loading="lazy">
+  <figcaption>Recording attendance with a swiped card: five steps from reader to register.</figcaption>
+</figure>
+
 ### What the system does with attendance data
 
 - **Time-stamping**: each arrival is stored with the exact time, so late arrivals are identified automatically.

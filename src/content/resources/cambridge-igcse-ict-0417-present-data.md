@@ -45,6 +45,11 @@ Most database packages divide a report into the same bands. Knowing what prints 
 
 Two details catch candidates out. First, the report footer appears only on the **last** page, after the final record and above that page's footer, so a total placed there is printed once, for the whole report. The page footer is the wrong place for a whole-report total: it repeats on every page, and many packages will not calculate a summary there at all. Second, labels placed in the report header appear only on page 1; if the report runs to three pages, pages 2 and 3 would have columns of data with no headings. Column labels for a tabular report belong in the page header.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-present-data--01-report-sections.webp" width="900" height="470" alt="A table of six report items, the section each belongs in and why. Report title: report header, needed once at the start. Column headings in a tabular report: page header, must appear above the data on every page. Field values: detail, one line or block per record. Page number: page footer, belongs on every page. Name, candidate number or date if asked: wherever the task states, often page header or footer. Total, average or count for all records: report footer, calculated once over every record." loading="lazy">
+  <figcaption>Report sections happen once, page sections happen on every page, detail happens for every record.</figcaption>
+</figure>
+
 ## Setting the report title
 
 The title goes in the report header. Type it exactly as the task gives it, including capital letters and spaces, and make sure the text box is wide enough to show it in full. If the task asks for the title to be a particular size or to be centred, apply that to the title control only. A report saved under one name can show a different title, so check the title that prints, not the name of the object in the database window.

@@ -71,6 +71,11 @@ Two distinctions matter:
 
 Times are date/time fields too: a booking start time of 18:30 can be displayed in 24-hour format.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-database-structure--01-data-types.webp" width="900" height="471" alt="A table matching eight kinds of data to a data type and format: name or code with letters is text; phone number or postcode is text, keeping leading zeros; count of items is numeric integer with 0 decimal places; weight or distance is numeric decimal; price or fee is numeric currency with a symbol and 2 decimal places; discount rate is numeric percentage; date or time is date/time; a yes/no fact is Boolean/logical." loading="lazy">
+  <figcaption>Choosing the data type and format for each kind of data. Display format changes the look, not the stored value.</figcaption>
+</figure>
+
 ## Primary and foreign keys
 
 ### Characteristics of a primary key

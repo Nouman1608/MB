@@ -135,6 +135,11 @@ Health questions in 0417 are about the user, not the equipment. Electrical hazar
 | Small text | Increase text size or zoom |
 | No breaks | Scheduled breaks to move and look away |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-health-problems--01-prevention-matrix.webp" width="900" height="495" alt="A table showing which preventions help with which of four health problems: RSI, back problems, eye problems and headaches. Regular breaks help all four. Ergonomic keyboard or mouse, wrist rest and voice recognition software help RSI. Adjustable chair and footrest help back problems. Screen at eye level helps back problems and headaches. Anti-glare screen or blinds, adjusting brightness, contrast and text size, and regular eye tests help eye problems and headaches." loading="lazy">
+  <figcaption>Which preventions help which problems. Use it to avoid repeating one prevention when two different ones are asked for.</figcaption>
+</figure>
+
 ## Worked example: an annotated answer
 
 **Question:** A student uses a laptop on her bed for several hours each evening and has started to get neck pain and headaches. Explain **two** causes of her health problems and describe a way to prevent each. **[4]**

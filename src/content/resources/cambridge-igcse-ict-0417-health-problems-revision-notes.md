@@ -83,6 +83,11 @@ These notes condense subtopic 5.2 of Cambridge IGCSE ICT 0417: the four named he
 
 Use this to avoid repeating one prevention when a question asks for two different ones.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-health-problems--01-prevention-matrix.webp" width="900" height="495" alt="A table showing which preventions help with which of four health problems: RSI, back problems, eye problems and headaches. Regular breaks help all four. Ergonomic keyboard or mouse, wrist rest and voice recognition software help RSI. Adjustable chair and footrest help back problems. Screen at eye level helps back problems and headaches. Anti-glare screen or blinds, adjusting brightness, contrast and text size, and regular eye tests help eye problems and headaches." loading="lazy">
+  <figcaption>Which preventions help which problems. Use it to avoid repeating one prevention when two different ones are asked for.</figcaption>
+</figure>
+
 ## Answer pattern
 
 **Cause** (what the user does or what the setting is) **+ problem** (which part of the body) **+ prevention** (what to change) **+ reason** (why it removes the cause).

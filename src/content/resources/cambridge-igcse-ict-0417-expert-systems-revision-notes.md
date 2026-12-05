@@ -65,6 +65,11 @@ Memory hook: **K**nowledge = facts, **R**ules = IF ... THEN, **I**nference = the
 6. Possible solutions displayed, often with probabilities.
 7. Explanation system shows the reasoning if asked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-expert-systems--01-components.webp" width="900" height="410" alt="Five components. The user interface passes the answer to the inference engine, and the inference engine sends back the next question. The inference engine compares answers with the rules base and uses facts in the knowledge base. A separate explanation system shows the reasoning if asked." loading="lazy">
+  <figcaption>The five components of an expert system and how a question is processed.</figcaption>
+</figure>
+
 ## Building an expert system
 
 1. Interview human experts; collect information from manuals and past cases.

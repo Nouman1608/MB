@@ -96,6 +96,11 @@ These notes condense section 11.2 of Cambridge IGCSE ICT 0417: "reduce file size
 
 **Quick example:** 30 MB compresses to 10 MB. Ratio 3 to 1; saving 20 MB; reduction 66.7%. At 8 Mbit/s: original 240 megabits takes 30 s; compressed 80 megabits takes 10 s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-reduce-file-sizes-for-storage-or-transmission--01-compression-formulae.webp" width="900" height="348" alt="A table of five formulae. Compression ratio equals original size divided by compressed size. Saving equals original size minus compressed size. Percentage reduction equals saving divided by original size times 100. Size in megabits equals size in megabytes times 8. Transmission time in seconds equals size in megabits divided by speed in Mbit/s." loading="lazy">
+  <figcaption>The five formulae for compression and transmission time.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

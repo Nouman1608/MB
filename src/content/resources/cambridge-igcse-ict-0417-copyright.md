@@ -101,6 +101,11 @@ Piracy harms producers (lost income, less money for development) and users (no u
 
 Most producers combine several methods, for example a product key, online activation and regular online checks that the licence is still valid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-copyright--01-protection-methods.webp" width="900" height="609" alt="A table of ten protection methods with a one-sentence description of each: licence agreement, product key, online activation, registration, dongle, original media, holograms, encryption, DRM and subscription account." loading="lazy">
+  <figcaption>Ten ways software producers protect copyright, each in one sentence.</figcaption>
+</figure>
+
 ## Worked example: a school computer room
 
 *Scenario.* A school buys a single-user licence for a design program and a technician installs it on all 30 computers in a room.

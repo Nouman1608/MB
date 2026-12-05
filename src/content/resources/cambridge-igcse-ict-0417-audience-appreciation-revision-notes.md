@@ -44,6 +44,11 @@ Section 9.1 of Cambridge IGCSE ICT 0417 asks you to show a clear sense of audien
 
 Same audience + different purpose = different solution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-audience-appreciation--01-purpose-features.webp" width="900" height="330" alt="A table of four purposes with their key features. Inform: clear headings, short sections, tables and charts, neutral tone. Instruct: numbered steps, one action per step, screenshots. Persuade: headline, images, benefits, call to action. Entertain: images, colour, sound or animation, lively style." loading="lazy">
+  <figcaption>Key features for each purpose. The same audience with a different purpose needs a different solution.</figcaption>
+</figure>
+
 ## Six analysis questions
 
 1. **Who?** Age, role, number of people.

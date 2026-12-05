@@ -73,6 +73,11 @@ These notes cover section 15.2 Proofing techniques of Cambridge IGCSE ICT 0417: 
 | Best for | Small amounts of data; reading back to a customer | Large volumes of important data; "confirm password" boxes |
 | Misses | Errors the checker overlooks | The same error made in both entries; errors on the source |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-proofing-techniques--01-verification-methods.webp" width="900" height="344" alt="A table comparing visual checking and double data entry. Who compares: a person, or the computer. Speed and cost: quick and cheap, or about twice the entry time. Best for: small amounts of data and reading back to a customer, or large volumes of important data and confirm password boxes. Misses: errors the checker overlooks, or the same error made in both entries and errors on the source." loading="lazy">
+  <figcaption>Visual checking compared with double data entry.</figcaption>
+</figure>
+
 ## Why both validation and verification
 
 - **Validation** (15.1) rejects data that breaks rules, such as an age of 250 or a blank field.

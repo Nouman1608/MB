@@ -83,6 +83,11 @@ If a user swaps two digits when typing, for example entering 9781915**28**4367, 
 
 Most fields need more than one check. For a field *Postcode* you might use a presence check (it must be entered), a length check (between 6 and 8 characters including the space) and a format check (letters and digits in the expected pattern). A range check would be meaningless here because a postcode is not a number. When a question asks you to choose a check, make sure it suits the data type.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-design--01-validation-checks.webp" width="900" height="449" alt="A table of seven validation checks with a one-line test and a typical field: range, between limits, age 11 to 18; character, only allowed characters, name with no digits; length, right number of characters, PIN of exactly 4 digits; type, right data type, quantity is an integer; format, matches a pattern, ID like AB1234 or date as DD/MM/YYYY; presence, not empty, surname; check digit, final digit matches a calculation on the others, barcode or ISBN." loading="lazy">
+  <figcaption>Seven validation routines. Validation checks data is sensible; it does not prove it is correct.</figcaption>
+</figure>
+
 ## Input formats: data capture forms
 
 A **data capture form** collects data, either on paper (later typed in or read by a machine) or on screen. Good design makes data entry fast and accurate.

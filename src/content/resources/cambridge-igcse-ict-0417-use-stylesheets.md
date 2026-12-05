@@ -166,6 +166,11 @@ Working, property by property:
 
 Result: navy, 16px, Arial. If the order of the two links were reversed, the colour would be black.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-use-stylesheets--01-hierarchy.webp" width="900" height="494" alt="Three levels in order of priority. 1 Inline style: highest. 2 Attached stylesheets: the later link wins over an earlier one for the same selector. 3 Non-conflicting properties from every source combine. An arrow on the left points down from highest priority across the first two levels." loading="lazy">
+  <figcaption>The CSS hierarchy: inline style first, then the later attached stylesheet, with non-conflicting properties combined.</figcaption>
+</figure>
+
 ## Why relative paths for attached stylesheets?
 
 The link must work wherever the site is placed. A relative path such as `href="css/club.css"` describes the route from the page to the stylesheet, so it still works when the whole site folder is copied to a web server or another computer. An absolute path such as `href="C:\Users\Ana\site\css\club.css"` points to a folder on one computer; elsewhere the browser cannot find it, and every page loses its formatting.

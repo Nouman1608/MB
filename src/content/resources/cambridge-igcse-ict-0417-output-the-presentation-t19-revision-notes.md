@@ -62,6 +62,11 @@ These notes cover the "Output the presentation" content row of Cambridge IGCSE I
 - **Notes and handouts have their own header and footer settings**, separate from the slides.
 - Hidden slides may be included or excluded by a print option: check which the task needs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-output-the-presentation-t19--01-print-layouts.webp" width="900" height="323" alt="A table of three print layouts. Full page slides: 1 slide per page, full size, for checking work, display and evidence, typically landscape. Presenter notes: 1 slide with notes beneath, for the speaker, typically portrait. Handouts: several slides per page, commonly 1, 2, 3, 4, 6 or 9, for the audience, typically portrait." loading="lazy">
+  <figcaption>Full page slides, presenter notes and handouts: slides per page, who each is for, and typical orientation.</figcaption>
+</figure>
+
 ## Matching output to purpose
 
 | Purpose (invented examples) | Display | Printout |

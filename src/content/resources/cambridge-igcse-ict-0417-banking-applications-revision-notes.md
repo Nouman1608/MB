@@ -60,6 +60,11 @@ For each: characteristics, uses, advantages and disadvantages.
 
 **Who checks the funds?** The **bank's computer**, not the ATM.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-banking-applications--01-atm-withdrawal.webp" width="900" height="658" alt="Seven numbered steps in order: insert card and chip is read; enter PIN, which is checked; choose service and amount; request sent to the bank's computer, which checks the card is not stolen, there are enough funds and the daily limit is not exceeded; authorised and account debited; card returned then cash dispensed; receipt printed if requested. A bracket marks steps 4 and 5 as the bank's computer deciding, not the ATM." loading="lazy">
+  <figcaption>ATM withdrawal in order. The bank's computer, not the ATM, checks the funds.</figcaption>
+</figure>
+
 ## ATM: other services
 
 - **Deposit**: notes counted or cheque scanned; account credited (cheque funds available after clearing).

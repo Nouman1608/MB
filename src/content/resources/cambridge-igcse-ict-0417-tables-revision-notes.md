@@ -67,6 +67,11 @@ These notes condense section 13.2 of Cambridge IGCSE ICT 0417, "Tables": working
 
 Vertical alignment is only visible when the row is taller than its contents.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-tables--01-cell-alignment.webp" width="900" height="378" alt="A table of usual alignment for table content. Text such as names: left. Numbers and prices: right. Headings: centre, and middle vertically if asked. Long text in a wide cell: fully justified. A note says horizontal alignment can be left, right, centre or fully justified, and vertical alignment top, middle or bottom, and vertical alignment is only visible when the row is taller than its contents." loading="lazy">
+  <figcaption>Usual horizontal alignment for each kind of table content.</figcaption>
+</figure>
+
 ## Other formatting
 
 | Setting | What it does | Why use it |

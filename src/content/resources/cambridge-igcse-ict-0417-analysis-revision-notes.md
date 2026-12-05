@@ -49,6 +49,11 @@ Section 7.1 of Cambridge IGCSE ICT 0417 covers how an analyst researches the cur
 - **Questionnaires** with **closed questions** are easy to analyse, especially online; **open questions** give detail but take longer to analyse.
 - **Documents** feed directly into later design work, because they show field names, data formats and report layouts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-analysis--01-research-methods.webp" width="900" height="402" alt="A table comparing observation, interviews, questionnaires and examining documents. For each it gives when it is best, its key advantage and its key disadvantage, for example observation sees what really happens but people act differently when watched." loading="lazy">
+  <figcaption>The four research methods an analyst uses: when each is best, its key advantage and its key disadvantage.</figcaption>
+</figure>
+
 ## Recording the current system
 
 Five headings:

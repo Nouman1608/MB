@@ -102,6 +102,11 @@ Remember that a touch screen is both an input and an output device. In this sect
 - **Advantages**: readings are taken continuously, day and night, without a person present; more accurate than manual readings; readings can be taken in dangerous places; no human error when recording.
 - **Disadvantages**: sensors can fail or give faulty readings if damaged or dirty; they need a computer or microprocessor to process the data; the analogue signal must be converted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-input-devices-and-their-uses--01-sensors.webp" width="900" height="523" alt="A table of nine sensors with example jobs: temperature for central heating, greenhouse and patient monitoring; light for automatic street lights and greenhouse lighting; pressure for burglar alarm mats and traffic counting; moisture for soil in a greenhouse; humidity for greenhouses, museums and weather stations; pH for water quality and soil acidity; infrared or motion for burglar alarms and automatic doors; gas for pollution monitoring and gas leak detection; sound for noise monitoring and alarms. A note says sensors only measure; the computer or microprocessor compares the reading with a set value and decides what to do." loading="lazy">
+  <figcaption>Sensors and example jobs. Sensors only measure; the computer decides what to do.</figcaption>
+</figure>
+
 ## Light pen
 
 - **Characteristics**: a pen-shaped device with a light-sensitive tip, used directly on a suitable screen to select items or draw.

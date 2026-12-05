@@ -81,6 +81,11 @@ Test data is not only for ranges of numbers:
 - **Presence check** on Surname: normal, *Okafor*; abnormal, the field left empty.
 - **Date range check** that a booking date is today or within the next 90 days: extreme, today's date and the date exactly 90 days ahead; abnormal, yesterday or day 91.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-development-and-testing--01-test-data-range.webp" width="900" height="464" alt="A number line from 0 to 11. Values 1 to 10 are in the accepted band. Normal test data, 5, is accepted. Extreme test data, 1 and 10, is accepted. Abnormal test data, 0 and 11, is rejected with an error message; the text &quot;five&quot; and a blank are also abnormal. A key colours each kind of test data." loading="lazy">
+  <figcaption>Normal, extreme and abnormal test data for a field that accepts 1 to 10.</figcaption>
+</figure>
+
 ## The test plan
 
 A test plan is a table, written **before** testing, that lists every test. After each test is run, the remaining columns are completed. The syllabus names the four elements: **test data**, **expected outcome**, **actual outcome** and **remedial action**.

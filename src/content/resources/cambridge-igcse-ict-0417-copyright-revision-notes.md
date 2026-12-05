@@ -93,6 +93,11 @@ A licence may allow one back-up copy for the purchaser only.
 | DRM | Digital rights management restricts copying, sharing or playing of files |
 | Subscription account | Program works only while the user is signed in to a paid account |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-copyright--01-protection-methods.webp" width="900" height="609" alt="A table of ten protection methods with a one-sentence description of each: licence agreement, product key, online activation, registration, dongle, original media, holograms, encryption, DRM and subscription account." loading="lazy">
+  <figcaption>Ten ways software producers protect copyright, each in one sentence.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

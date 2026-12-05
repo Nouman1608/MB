@@ -59,6 +59,11 @@ Input device → RAM → CPU processes → output device, with backing storage k
 
 Memory hook: **R**AM is **R**ewritable and **R**uns out when the power goes; R**O**M stays **O**n.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-the-main-components-of-computer-systems--01-rom-ram.webp" width="900" height="367" alt="A table comparing ROM and RAM. Volatility: ROM is non-volatile, RAM is volatile. Can contents change: ROM no, it is read only; RAM yes, read and write. Typical contents: ROM holds start-up (boot) instructions; RAM holds the operating system, programs and data in use. Capacity: ROM small, RAM larger. Contents over time: ROM fixed, RAM changes constantly." loading="lazy">
+  <figcaption>ROM compared with RAM on five points.</figcaption>
+</figure>
+
 ## Input versus output devices
 
 | Input devices | Output devices |

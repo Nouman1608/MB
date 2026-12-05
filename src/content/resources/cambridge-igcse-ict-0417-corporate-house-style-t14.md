@@ -67,6 +67,11 @@ In ICT terms, each type of software has its own way of storing the rules, so the
 
 The same idea runs through Topics 14, 19 and 21: define the formatting once, store it centrally and apply it everywhere.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-corporate-house-style-t14--01-where-used.webp" width="900" height="404" alt="Five groups of items that use a corporate house style. Stationery: letterheads, compliment slips, envelopes, business cards. Business documents: letters, invoices, receipts, order forms, reports, memos. Marketing: leaflets, posters, adverts, newsletters, social media posts. On screen: presentations, websites, emails and email signatures. Identity items: staff badges and printed signs." loading="lazy">
+  <figcaption>A corporate house style is applied to stationery, business documents, marketing, on-screen material and identity items.</figcaption>
+</figure>
+
 ## What the rules usually specify
 
 | Element | Example rule (from an invented style guide) |

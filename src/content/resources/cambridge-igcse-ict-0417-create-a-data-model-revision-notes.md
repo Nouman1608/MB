@@ -73,6 +73,11 @@ These notes condense Cambridge IGCSE ICT 0417 subtopic 20.1 Create a data model:
 
 Use an absolute reference or a name for **one fixed input** (rate, fee, total, lookup table). Use relative references for values that change row by row.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-data-model--01-relative-absolute.webp" width="900" height="272" alt="A table showing a formula in F2 and what it becomes when copied to F3 and to G2. The relative formula =E2/B2 becomes =E3/B3 and =F2/C2. The absolute formula =E2*$K$1 stays =E3*$K$1 and =F2*$K$1. The named cell formula =E2*Rate stays =E3*Rate and =F2*Rate." loading="lazy">
+  <figcaption>Copying a formula: relative references shift, absolute references and names stay fixed.</figcaption>
+</figure>
+
 ## Structure changes
 
 | Action | Effect on formulae |

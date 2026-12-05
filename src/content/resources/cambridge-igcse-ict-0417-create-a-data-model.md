@@ -58,6 +58,11 @@ Spreadsheets apply **brackets** first, then **indices**, then **multiplication a
 
 Brackets are the way to **make sure that formulae work**. When in doubt, add them: =(C2+B2*D2)/B2 makes the order clear even though the multiplication inside would happen first anyway.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-data-model--01-relative-absolute.webp" width="900" height="272" alt="A table showing a formula in F2 and what it becomes when copied to F3 and to G2. The relative formula =E2/B2 becomes =E3/B3 and =F2/C2. The absolute formula =E2*$K$1 stays =E3*$K$1 and =F2*$K$1. The named cell formula =E2*Rate stays =E3*Rate and =F2*Rate." loading="lazy">
+  <figcaption>Copying a formula: relative references shift, absolute references and names stay fixed.</figcaption>
+</figure>
+
 ## Worked example: a school trip model
 
 *All figures are invented.* A school compares four trips. Cell K1 holds the admin fee per student, 1.50, and has been given the name **Admin**.

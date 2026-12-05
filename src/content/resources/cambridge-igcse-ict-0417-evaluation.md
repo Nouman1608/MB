@@ -59,6 +59,11 @@ A system can be efficient but hard to use, for example if it needs many unclear 
 
 Appropriateness is about whether the solution **suits the organisation, its users and its purpose**. Is it the right kind of solution for the problem? For example, a complex system needing specialist staff may not be appropriate for a small charity, even if it works. Appropriateness also covers whether the hardware and software fit the working environment and whether outputs meet the users' needs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-evaluation--01-evaluation-elements.webp" width="900" height="509" alt="A table of seven elements of an evaluation with the question each answers and the evidence for it: efficiency, ease of use, appropriateness, requirements comparison, limitations, improvements and users' responses." loading="lazy">
+  <figcaption>The seven elements of an evaluation, the question each answers and the evidence to use.</figcaption>
+</figure>
+
 ## Comparing with the original task requirements
 
 The requirements specification, written during analysis, lists what the new system must do. Evaluation goes through it point by point and records whether each requirement has been **met fully, partly or not at all**. This is the most objective part of the evaluation, because the requirements were agreed before the system was built.

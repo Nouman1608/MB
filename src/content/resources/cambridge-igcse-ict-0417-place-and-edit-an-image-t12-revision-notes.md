@@ -66,6 +66,11 @@ These notes condense the "Place and edit an image" skills in Topic 12 of Cambrid
 
 **Rotate 180° = flip horizontally + flip vertically.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-place-and-edit-an-image-t12--01-crop-rotate-flip.webp" width="900" height="455" alt="A table of five edits. Crop: edges removed, the remaining part keeps its scale; crop first then resize. Rotate 90 degrees: the image turns and width and height swap; check margins afterwards. Rotate by other angles: the image tilts; enter the exact angle. Flip horizontally: left and right swap, with a vertical mirror line; text becomes mirror writing. Flip vertically: top and bottom swap, with a horizontal mirror line; left and right stay in place. Rotate 180 degrees equals flip horizontally plus flip vertically." loading="lazy">
+  <figcaption>Crop, rotate and flip: what changes and what to watch for. Rotate 180° = flip horizontally + flip vertically.</figcaption>
+</figure>
+
 ## Brightness and contrast
 
 | Setting | Increase | Decrease |

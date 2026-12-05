@@ -84,6 +84,11 @@ Internal memory is memory the CPU can access directly. There are two types.
 
 When an exam question says "describe **two** differences", write each difference as a matched pair. "ROM is non-volatile whereas RAM is volatile" is one difference; "RAM is volatile" on its own is only half of it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-the-main-components-of-computer-systems--01-rom-ram.webp" width="900" height="367" alt="A table comparing ROM and RAM. Volatility: ROM is non-volatile, RAM is volatile. Can contents change: ROM no, it is read only; RAM yes, read and write. Typical contents: ROM holds start-up (boot) instructions; RAM holds the operating system, programs and data in use. Capacity: ROM small, RAM larger. Contents over time: ROM fixed, RAM changes constantly." loading="lazy">
+  <figcaption>ROM compared with RAM on five points.</figcaption>
+</figure>
+
 ## Input and output devices
 
 **Input devices** are used to enter data or instructions into the computer, converting them into a form the computer can process. **Output devices** take the results of processing and present them in a form the user can understand or use, such as on screen, on paper or as sound, or use them to make something happen, as an actuator does.

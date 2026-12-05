@@ -56,6 +56,11 @@ The syllabus says "a typical" act, because each country has its own law. The pri
 
 The principles are **duties on the organisation**, not rules for the individual. "Do not share your password" is good eSafety advice but is not a data protection principle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-esafety--01-data-principles.webp" width="900" height="416" alt="Eight numbered principles. 1 Fair: processed fairly and lawfully. 2 Purpose: used only for the stated purpose. 3 Amount: adequate, relevant, not excessive. 4 Accurate: accurate and up to date. 5 Time: not kept longer than necessary. 6 Rights: processed in line with the data subject's rights. 7 Secure: kept secure. 8 Abroad: not transferred to countries without adequate protection." loading="lazy">
+  <figcaption>The eight data protection principles, with the one-word memory aid for each.</figcaption>
+</figure>
+
 ## Personal data and sensitive data
 
 **Personal data** is any data that relates to a living person who can be identified from it, either alone or combined with other data. The syllabus examples, and why each is personal:

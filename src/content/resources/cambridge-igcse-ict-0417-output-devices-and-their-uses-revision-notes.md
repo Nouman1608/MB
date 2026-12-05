@@ -71,6 +71,11 @@ Condensed for revision. For full explanations and a worked printer choice, use t
 | Plotter | Pen or large-format ink | Plans, maps, CAD drawings | Very large, precise output | Expensive, slow, large |
 | 3D printer | Layers of plastic, resin or metal | Prototypes, prosthetics, parts | Custom one-off items without moulds | Slow; costly materials; misuse risks |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-output-devices-and-their-uses--01-printers.webp" width="900" height="486" alt="A table of five hard copy devices with how each prints, what it is best for, its main advantage and main disadvantage: laser, inkjet, dot matrix, plotter and 3D printer." loading="lazy">
+  <figcaption>Laser, inkjet, dot matrix, plotter and 3D printer: how each works, best use, advantage and disadvantage.</figcaption>
+</figure>
+
 ## Actuators
 
 - Motors, pumps, valves, solenoids; heaters switched by the system.
