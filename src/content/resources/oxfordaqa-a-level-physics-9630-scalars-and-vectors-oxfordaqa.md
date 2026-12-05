@@ -75,6 +75,11 @@ Use Pythagoras for the magnitude and trigonometry for the direction.
 2. Angle east of north: tan θ = 35/220, so θ = **9.0°**.
 3. Resultant: 223 m s⁻¹ on a bearing 9.0° east of north.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-scalars-and-vectors-oxfordaqa--01-perpendicular-vectors.webp" width="900" height="590" alt="Two perpendicular vectors a and b drawn tip to tail with their resultant R as the hypotenuse of a right-angled triangle. The magnitude of the resultant is the square root of a squared plus b squared and the direction is given by tan theta equals b over a, with the angle theta measured from the direction of a." loading="lazy">
+  <figcaption>Two perpendicular vectors added tip to tail: R = √(a² + b²) and tan θ = b/a, with θ measured from a stated direction.</figcaption>
+</figure>
+
 ### Vectors at any angle: resolve, add, recombine
 
 The most reliable method for any pair of vectors is to resolve each into perpendicular components, add the components, then recombine.

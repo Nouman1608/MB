@@ -74,6 +74,11 @@ W = 90 × 15 × cos 40° = **1.0 × 10³ J** (1034 J).
 
 **Comment.** The two agree. The work done by gravity depends only on the vertical height change, not on the path.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-work-energy-and-power-oxfordaqa--01-work-angle-and-graph.webp" width="900" height="600" alt="Left, a block on a floor pulled by a force F at angle theta above the direction of motion; the work done is F s cos theta, using the component F cos theta along the displacement s. Right, a graph of force against displacement rising in a straight line then staying constant, with the area under the graph split into a triangle and a rectangle; the work done is the area under the graph." loading="lazy">
+  <figcaption>Work done is Fs cos θ for a force at an angle, and the area under a force–displacement graph when the force varies.</figcaption>
+</figure>
+
 ## Area under a force–displacement graph
 
 When the force varies, W = Fs cannot be used directly. The **area under a force–displacement graph** equals the work done.

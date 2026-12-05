@@ -54,6 +54,11 @@ These notes condense **3.2.8 Conservation of energy** from the OxfordAQA Interna
 | v = √(2gΔh), mass cancels | F = (mgΔh − ½mv²) ÷ s |
 | v² = u² + 2gΔh for a throw | s is the path length, not the height |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-conservation-of-energy--01-energy-account-slope.webp" width="900" height="630" alt="A slope with a start point at the top and an end point at the bottom. The vertical height Δh and the path length s along the slope are marked, and the notes warn that the slope length is not the height. Bars show the start energy mgΔh equal in total height to the end energy, which is made of kinetic energy half m v squared plus the work Fs done against resistive forces. Start energy equals end energy plus work against resistive forces." loading="lazy">
+  <figcaption>Energy conservation with resistive forces: the gravitational energy lost, mgΔh, equals the kinetic energy gained plus Fs, where s is the path length rather than the height.</figcaption>
+</figure>
+
 ## Method: any energy question
 
 1. Choose start and end points.

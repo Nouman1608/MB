@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-resistivity--01-resistance-graphs.webp",
+  "width": 900,
+  "height": 590,
+  "after": "## Finding resistivity by experiment",
+  "alt": "Two graphs. A graph of resistance R against length L for a wire is a straight line with gradient rho over A, and a non-zero intercept means a constant contact resistance that does not affect the gradient. A graph of resistance against temperature shows the resistance of a metal increasing and the resistance of an ntc thermistor decreasing.",
+  "caption": "Resistance against length has gradient ρ/A; as temperature rises the resistance of a metal increases and that of an ntc thermistor decreases.",
+  "bytes": 62674
+ }
+]

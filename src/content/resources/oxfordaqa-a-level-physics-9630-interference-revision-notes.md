@@ -62,6 +62,11 @@ For the full explanations and worked examples, read the [interference study guid
 | One slit covered | Fringes vanish; only the single-slit diffraction pattern remains |
 | Sources made antiphase | Same spacing; pattern shifts by half a fringe |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-interference--01-youngs-slits.webp" width="900" height="610" alt="A laser beam passes through two slits of separation s in a barrier and reaches a screen a distance D away, where equally spaced bright fringes of spacing w form. w = λD/s when D is much larger than s. Increasing D or the wavelength increases w; increasing s decreases w; covering one slit removes the fringes." loading="lazy">
+  <figcaption>Young’s slits: equally spaced bright fringes of spacing w = λD/s, which increases with D and λ and decreases with s.</figcaption>
+</figure>
+
 ## Method: wavelength from Young's slits
 
 1. Measure D with a tape measure from slits to screen.

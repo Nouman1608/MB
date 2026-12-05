@@ -55,6 +55,11 @@ Rearrange the law: G = Fr²/(m₁m₂). Putting in units gives N × m² ÷ kg²,
 
 The law is stated for point masses. A uniform sphere acts on an outside mass as if all its mass were at its centre. So for planets, moons and stars, r is centre to centre. For two touching spheres, r is the sum of their radii, not zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-newtons-gravitational-law--01-inverse-square-gravity.webp" width="900" height="570" alt="Two masses attract each other with equal and opposite forces F, with the distance r measured between their centres, and F equals G m1 m2 over r squared. A graph of F against r falls steeply: at double the distance the force is one quarter, and at three times the distance it is one ninth." loading="lazy">
+  <figcaption>Gravitational forces are equal and opposite, and follow an inverse square law: doubling r divides F by 4 and trebling r divides it by 9.</figcaption>
+</figure>
+
 ## How small G makes gravity
 
 G is tiny, so gravitational forces between everyday objects are negligible, and gravity only becomes large when at least one mass is enormous.

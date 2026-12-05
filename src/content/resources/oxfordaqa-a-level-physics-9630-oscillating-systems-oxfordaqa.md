@@ -96,6 +96,11 @@ At x = 0.030 m: Ep = ½ × 40 × 0.030² = 0.018 J, so Ek = 0.050 − 0.018 = 0.
 
 v = √(2Ek/m) = √(2 × 0.032 / 0.40) = **0.40 m s⁻¹**. The maximum speed, at equilibrium, is √(2 × 0.050 / 0.40) = 0.50 m s⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-oscillating-systems-oxfordaqa--01-energy-displacement.webp" width="900" height="600" alt="A graph of energy against displacement for an undamped oscillation. The total energy is a horizontal line. The kinetic energy is an inverted parabola, maximum at zero displacement and zero at plus and minus A. The potential energy is a parabola, zero at zero displacement and maximum at plus and minus A." loading="lazy">
+  <figcaption>Energy against displacement for an undamped oscillation: kinetic and potential energy are parabolas that add to a constant total.</figcaption>
+</figure>
+
 ## Damping
 
 Damping is the effect of resistive forces (such as air resistance or friction) that transfer energy from the oscillator to the surroundings, so the amplitude decreases.

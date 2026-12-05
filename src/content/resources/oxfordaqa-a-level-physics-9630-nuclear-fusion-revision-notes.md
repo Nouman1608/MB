@@ -49,6 +49,11 @@ These notes condense section 3.12.5, Nuclear fusion, of OxfordAQA International 
 - **Solar hydrogen cycle:** ¹H + ¹H → ²H + e⁺ + ν; ²H + ¹H → ³He + γ; ³He + ³He → ⁴He + 2¹H. Overall 4¹H → ⁴He + 2e⁺ + 2ν, releasing 26.7 MeV including positron annihilation.
 - Step 3 fuses two nuclei of charge +2e, so it has the highest barrier in the cycle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-nuclear-fusion--01-solar-hydrogen-cycle.webp" width="900" height="650" alt="The solar hydrogen cycle in three steps: hydrogen-1 plus hydrogen-1 gives hydrogen-2, a positron and a neutrino; hydrogen-2 plus hydrogen-1 gives helium-3 and a gamma photon; helium-3 plus helium-3 gives helium-4 and two hydrogen-1 nuclei. Overall four hydrogen-1 nuclei become helium-4, two positrons and two neutrinos, releasing 26.7 MeV." loading="lazy">
+  <figcaption>The solar hydrogen cycle in three steps, turning four hydrogen nuclei into one helium-4 nucleus and releasing 26.7 MeV.</figcaption>
+</figure>
+
 ## Problems for a practical reactor
 
 | Problem | Physics behind it |

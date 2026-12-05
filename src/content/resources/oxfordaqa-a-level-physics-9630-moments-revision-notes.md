@@ -72,6 +72,11 @@ These notes condense **3.2.2 Moments** from the OxfordAQA International AS and A
 
 A couple has zero resultant force but a non-zero moment, so it turns an object without moving it bodily.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-moments--01-principle-of-moments.webp" width="900" height="590" alt="A beam on a pivot with a downward force F1 at distance d1 to the left of the pivot, giving an anticlockwise moment, and a downward force F2 at distance d2 to the right, giving a clockwise moment. In equilibrium the resultant moment is zero, so the total clockwise moment equals the total anticlockwise moment, and the resultant force is zero." loading="lazy">
+  <figcaption>The principle of moments: in equilibrium the clockwise moments equal the anticlockwise moments.</figcaption>
+</figure>
+
 ## Centre of mass facts
 
 - Uniform rod: at its midpoint. Uniform cuboid, sphere or cylinder: at its centre.

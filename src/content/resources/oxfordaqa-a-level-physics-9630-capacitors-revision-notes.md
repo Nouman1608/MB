@@ -40,6 +40,11 @@ Constant: ε₀ = 8.85 × 10⁻¹² F m⁻¹.
 
 Prefixes: μF = 10⁻⁶ F, nF = 10⁻⁹ F, pF = 10⁻¹² F. 1 F = 1 C V⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-capacitors--01-q-v-graph-energy.webp" width="900" height="580" alt="Graph of charge Q against potential difference V for a capacitor: a straight line through the origin with gradient C. The triangle under the line, up to a point with charge Q and p.d. V, is shaded and has area one half QV, the energy stored. Side panel: E equals one half QV, equals one half C V squared, equals one half Q squared over C. The supply does work QV; half is stored and the rest is dissipated in the circuit resistance during charging." loading="lazy">
+  <figcaption>The Q–V graph of a capacitor is a straight line with gradient C, and the stored energy is the area of the triangle under it, ½QV.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | What to write |

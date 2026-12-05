@@ -80,6 +80,11 @@ Units: 1 Wb = 1 T m² = 1 kg m² s⁻² A⁻¹. Flux linkage: Wb (often written 
 
 These positions fix the emf in section 3.10.4: zero emf at the peaks of NΦ, largest emf where NΦ crosses zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-magnetic-flux-and-flux-linkage--01-rotating-coil-flux-linkage.webp" width="900" height="650" alt="A graph of flux linkage NΦ against the angle θ between the field and the normal to the coil. It is a cosine curve between plus BAN and minus BAN. At 0 degrees the face of the coil is perpendicular to the field and NΦ is plus BAN, at 90 degrees the plane is along the field and NΦ is zero, at 180 degrees the coil is turned over and NΦ is minus BAN, and at 270 degrees NΦ is zero again." loading="lazy">
+  <figcaption>Flux linkage of a rotating coil follows a cosine curve between plus and minus BAN: zero when the plane of the coil lies along the field.</figcaption>
+</figure>
+
 ## Method box: flux linkage of a tilted coil
 
 1. Convert the area to m² (cm² × 10⁻⁴).

@@ -123,6 +123,11 @@ Total for one helium nucleus = 2 × 1.44 + 2 × 5.49 + 12.86 = **26.7 MeV**, whi
 
 Using atomic masses in step 1 automatically includes 1.02 MeV from the positron annihilating with an electron; the nuclear reaction alone releases about 0.42 MeV. Step 3 fuses two nuclei of charge +2e, so it has the highest barrier of the three steps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-nuclear-fusion--01-solar-hydrogen-cycle.webp" width="900" height="650" alt="The solar hydrogen cycle in three steps: hydrogen-1 plus hydrogen-1 gives hydrogen-2, a positron and a neutrino; hydrogen-2 plus hydrogen-1 gives helium-3 and a gamma photon; helium-3 plus helium-3 gives helium-4 and two hydrogen-1 nuclei. Overall four hydrogen-1 nuclei become helium-4, two positrons and two neutrinos, releasing 26.7 MeV." loading="lazy">
+  <figcaption>The solar hydrogen cycle in three steps, turning four hydrogen nuclei into one helium-4 nucleus and releasing 26.7 MeV.</figcaption>
+</figure>
+
 ## Problems to be overcome for a practical reactor
 
 - **Reaching the temperature.** The plasma must be heated to about 10⁸ K and kept there.

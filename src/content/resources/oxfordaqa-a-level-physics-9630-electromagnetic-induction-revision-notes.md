@@ -67,6 +67,11 @@ These notes condense section 3.10.4, Electromagnetic induction, of OxfordAQA Int
 
 The areas under the two pulses are equal: each equals the total change of flux linkage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electromagnetic-induction--01-magnet-through-coil-emf.webp" width="900" height="570" alt="Graph of induced emf against time as a magnet passes through a coil. While the magnet enters there is a broad pulse in one direction; when it is centred in the coil the emf is zero; as it leaves there is a taller, narrower pulse in the opposite direction because the magnet is moving faster. The areas under the two pulses are equal; each equals the total change of flux linkage." loading="lazy">
+  <figcaption>Emf pulses as a magnet passes through a coil: opposite directions, the second taller and narrower, with equal areas.</figcaption>
+</figure>
+
 ## Method boxes
 
 **Direction from Lenz's law**

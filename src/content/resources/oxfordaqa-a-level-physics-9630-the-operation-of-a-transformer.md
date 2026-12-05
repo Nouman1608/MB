@@ -66,6 +66,11 @@ Ns = Np × Vs/Vp = 1150 × 6.0/230 = **30 turns**.
 
 If the secondary supplies 1.5 A and the transformer is ideal, Ip = IsVs/Vp = 1.5 × 6.0/230 = 0.039 A. The primary current is small because the primary voltage is large.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-the-operation-of-a-transformer--01-transformer-steps.webp" width="900" height="570" alt="Two coils wound on the two sides of a closed soft-iron core. The primary coil has Np turns and the secondary has Ns turns. Alternating flux circulates in the core. Below are four steps: alternating current in the primary, alternating flux in the core, changing flux linkage in the secondary, and an alternating emf induced in the secondary. For an ideal transformer Ns over Np equals Vs over Vp, and IpVp equals IsVs." loading="lazy">
+  <figcaption>A transformer: alternating current in the primary gives alternating flux in the iron core, which induces an alternating emf in the secondary.</figcaption>
+</figure>
+
 ## Efficiency
 
 efficiency = output power / input power = IsVs/IpVp

@@ -56,6 +56,11 @@ V across 6.8 kΩ = 9.0 × 6.8 / (2.2 + 6.8) = **6.8 V**. V across 2.2 kΩ = 9.0 
 
 Kilohms can stay as kΩ, because only the ratio matters. The current is 9.0 V / 9.0 kΩ = 1.0 mA.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-potential-divider-oxfordaqa--01-potential-divider.webp" width="900" height="600" alt="A circuit with a cell supplying an input voltage across two resistors R1 and R2 in series, with the output voltage taken across R2. The output voltage equals the input voltage times R2 over R1 plus R2, and the larger resistance takes the larger share of the potential difference." loading="lazy">
+  <figcaption>A potential divider: two resistors in series across the input, with Vout taken across R2 so Vout = Vin × R2/(R1 + R2).</figcaption>
+</figure>
+
 ## Constant and variable outputs
 
 - **Constant pd:** two fixed resistors give an output that is a fixed fraction of the supply pd.

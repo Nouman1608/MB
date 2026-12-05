@@ -56,6 +56,11 @@ Rated values: a component rated V_rated, P_rated has R = V_rated² / P_rated (as
 | Charge | Current into a junction = current out | Missing branch currents |
 | Energy | Sum of emfs = sum of pds round any loop | Missing pds; parallel branches share a pd |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-circuits--01-series-parallel.webp" width="900" height="570" alt="Two circuit diagrams, each with a cell and two resistors R1 and R2. Series: one loop, the same current I flows through each resistor, the pds add, and RT equals R1 plus R2. Parallel: the current I from the cell splits into I1 and I2 in the two branches, I equals I1 plus I2, the same pd is across each branch, and 1 over RT equals 1 over R1 plus 1 over R2. Conventional current arrows leave the positive (long plate) side of the cell." loading="lazy">
+  <figcaption>Resistors in series share one current and their pds add; resistors in parallel share the same pd and their branch currents add.</figcaption>
+</figure>
+
 ## Cells
 
 | Arrangement | Total emf | Note |

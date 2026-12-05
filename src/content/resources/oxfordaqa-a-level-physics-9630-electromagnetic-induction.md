@@ -56,6 +56,11 @@ Every row is explained by one idea: an emf is induced only while the flux linkag
 
 A magnet dropped through a vertical coil gives an emf–time trace with two pulses of opposite sign. The flux linkage rises as the magnet enters and falls as it leaves, so the emf reverses. The second pulse is taller and narrower, because the magnet is moving faster as it leaves: the same change of flux linkage happens in less time. The areas under the two pulses are equal in size, since each equals the total change in flux linkage, NΔΦ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electromagnetic-induction--01-magnet-through-coil-emf.webp" width="900" height="570" alt="Graph of induced emf against time as a magnet passes through a coil. While the magnet enters there is a broad pulse in one direction; when it is centred in the coil the emf is zero; as it leaves there is a taller, narrower pulse in the opposite direction because the magnet is moving faster. The areas under the two pulses are equal; each equals the total change of flux linkage." loading="lazy">
+  <figcaption>Emf pulses as a magnet passes through a coil: opposite directions, the second taller and narrower, with equal areas.</figcaption>
+</figure>
+
 ## Faraday's law and Lenz's law
 
 **Faraday's law:** the magnitude of the induced emf is directly proportional to (in SI units, equal to) the rate of change of flux linkage:

@@ -72,6 +72,11 @@ Data: G = 6.67 × 10⁻¹¹ N m² kg⁻²; Earth mass 5.97 × 10²⁴ kg, radius
 | Both masses doubled and r doubled | × 1 |
 | Planet with mass k × Earth and radius n × Earth, surface force | × k/n² |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-newtons-gravitational-law--01-inverse-square-gravity.webp" width="900" height="570" alt="Two masses attract each other with equal and opposite forces F, with the distance r measured between their centres, and F equals G m1 m2 over r squared. A graph of F against r falls steeply: at double the distance the force is one quarter, and at three times the distance it is one ninth." loading="lazy">
+  <figcaption>Gravitational forces are equal and opposite, and follow an inverse square law: doubling r divides F by 4 and trebling r divides it by 9.</figcaption>
+</figure>
+
 ## Method: resultant force from two bodies
 
 1. Calculate each force separately with F = Gm₁m₂/r², using the correct centre-to-centre distance for each.

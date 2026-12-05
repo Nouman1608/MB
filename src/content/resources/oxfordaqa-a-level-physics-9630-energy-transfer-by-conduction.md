@@ -59,6 +59,11 @@ A rod that is not lagged loses energy through its sides, so less energy reaches 
 
 Gases are poor conductors because their particles are far apart and collide only occasionally. Still air has a very low k. Fibreglass, foam and woven fabrics work mainly by trapping air in small pockets so it cannot circulate. If the air could move freely, convection would carry energy across the gap, which kAΔθ/L does not describe.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-energy-transfer-by-conduction--01-conduction-lagged-rod.webp" width="900" height="630" alt="A rod with lagging round its sides, hot at the left end and cold at the right end, with energy flowing along it from hot to cold at a rate kAΔθ/L, where L is the length and A is the area at right angles to the flow. Below, a graph of temperature against distance along the rod is a straight line falling from hot to cold in the steady state; the gradient is Δθ/L." loading="lazy">
+  <figcaption>In the steady state a lagged rod or uniform slab has a linear temperature profile, and the rate of conduction is kAΔθ/L.</figcaption>
+</figure>
+
 ## Worked example 1: a lagged rod
 
 A copper rod of length 0.45 m and diameter 2.0 cm is well lagged. One end sits in steam at 100 °C and the other in melting ice at 0 °C. Take k = 390 W m⁻¹ K⁻¹ for copper and the specific latent heat of fusion of ice as 3.34 × 10⁵ J kg⁻¹. Find (a) the rate of energy transfer, (b) the temperature at the midpoint and (c) the mass of ice melted each minute.

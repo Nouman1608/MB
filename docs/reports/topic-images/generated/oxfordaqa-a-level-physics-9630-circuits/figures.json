@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-circuits--01-series-parallel.webp",
+  "width": 900,
+  "height": 570,
+  "after": "## The two conservation laws",
+  "alt": "Two circuit diagrams, each with a cell and two resistors R1 and R2. Series: one loop, the same current I flows through each resistor, the pds add, and RT equals R1 plus R2. Parallel: the current I from the cell splits into I1 and I2 in the two branches, I equals I1 plus I2, the same pd is across each branch, and 1 over RT equals 1 over R1 plus 1 over R2. Conventional current arrows leave the positive (long plate) side of the cell.",
+  "caption": "Resistors in series share one current and their pds add; resistors in parallel share the same pd and their branch currents add.",
+  "bytes": 43886
+ }
+]

@@ -82,6 +82,11 @@ A ball is dropped, bounces several times and loses some energy at each bounce. T
 
 **Exam check.** Each triangle on the v–t graph above the axis has the same area as the triangle that follows it below the axis, because the ball rises and then falls the same height.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-motion-along-a-straight-line-oxfordaqa--01-bouncing-ball-graphs.webp" width="900" height="570" alt="Two graphs for a bouncing ball with upwards positive. The v–t graph is a series of parallel straight lines of gradient minus g with a sudden jump from negative to positive at each bounce, and each rebound speed is smaller than the impact speed before it. The s–t graph is a run of shrinking arches with zero gradient at the top of each." loading="lazy">
+  <figcaption>Bouncing ball with upwards positive: parallel v–t lines of gradient −g that jump at each bounce, and shrinking s–t arches.</figcaption>
+</figure>
+
 ## The SUVAT equations with signs
 
 The equations apply only when acceleration is **uniform**. Choose a positive direction and give every vector (s, u, v, a) a sign.

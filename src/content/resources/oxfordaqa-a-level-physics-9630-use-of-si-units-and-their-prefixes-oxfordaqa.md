@@ -129,6 +129,11 @@ A prefix belongs to the unit, so when the unit is squared or cubed, the prefix i
 
 **Check.** Water has a density of 1.00 g cm⁻³ = 1000 kg m⁻³, so any density in g cm⁻³ is multiplied by 1000. Dividing by 3.6 converts km h⁻¹ to m s⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-use-of-si-units-and-their-prefixes-oxfordaqa--01-prefix-ladder.webp" width="900" height="610" alt="A row of boxes for the prefixes T, G, M, k, the unit itself, c, m, micro, n, p and f, with powers of ten 12, 9, 6, 3, 0, minus 2, minus 3, minus 6, minus 9, minus 12 and minus 15. Steps from T to k and from m to f are each a factor of 1000, and c is the one prefix off the 1000 steps. Below, conversion factors for squared and cubed units: cm squared to m squared is 10 to the minus 4, mm squared to m squared is 10 to the minus 6, cm cubed to m cubed is 10 to the minus 6, and mm cubed to m cubed is 10 to the minus 9." loading="lazy">
+  <figcaption>The SI prefix ladder from T to f, with the factors for converting squared and cubed units.</figcaption>
+</figure>
+
 ## Converting between units of the same quantity
 
 The specification names two energy conversions. Both come from a definition, so you can rebuild them in the exam.

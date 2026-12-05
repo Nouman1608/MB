@@ -125,6 +125,11 @@ A genuine pair: same type of force, equal size, opposite direction, acting on tw
 
 **Not a pair:** the weight of a box and the normal force on it. They both act on the box, they are different types, and they are equal only when the box is not accelerating vertically.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-newtons-laws-of-motion-oxfordaqa--01-third-law-pairs.webp" width="900" height="590" alt="Three diagrams. The first shows a contact pair: the table pushes the book up and the book pushes the table down. The second shows a gravitational pair: the Earth pulls the book down and the book pulls the Earth up. The third shows the weight of the book and the normal force on the book, which are not a third law pair because they act on the same object and are different types of force." loading="lazy">
+  <figcaption>Third-law pairs act on different objects and are the same type of force; the weight of a book and the normal force on it are not a pair.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using a single force instead of the resultant force in F = ma.

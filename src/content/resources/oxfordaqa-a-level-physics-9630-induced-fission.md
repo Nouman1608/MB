@@ -81,6 +81,11 @@ Control rods must absorb 2.4 − 1.00 − 0.30 − 0.55 − 0.20 = **0.35 neutro
 
 If the rods are raised so they absorb only 0.30, then 1.05 neutrons per fission cause further fissions. The rate rises by 5% in each generation. The operators then lower the rods again to bring the number back to 1.00.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-induced-fission--01-fission-chain.webp" width="900" height="610" alt="A thermal neutron is absorbed by a uranium-235 nucleus, which becomes unstable and splits into two unequal fragments plus 2 or 3 neutrons, releasing about 200 MeV in total, mostly as kinetic energy of the fragments. Below, the chain reaction is critical if on average exactly one neutron per fission causes another fission (steady), supercritical if more than one (growing) and subcritical if fewer than one (dying)." loading="lazy">
+  <figcaption>Induced fission releases 2 or 3 neutrons per fission; whether a chain reaction is critical, supercritical or subcritical depends on how many go on to cause another fission.</figcaption>
+</figure>
+
 ## The three parts of the reactor core
 
 | Part | Function | Why it works |

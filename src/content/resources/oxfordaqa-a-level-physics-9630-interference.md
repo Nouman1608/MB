@@ -73,6 +73,11 @@ w = λD/s holds when D is much larger than s, so the angles are small.
 | Laser made brighter | No change | Intensity changes brightness, not position |
 | One slit covered | Fringes disappear | Only one source remains, so only the single-slit diffraction pattern is left |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-interference--01-youngs-slits.webp" width="900" height="610" alt="A laser beam passes through two slits of separation s in a barrier and reaches a screen a distance D away, where equally spaced bright fringes of spacing w form. w = λD/s when D is much larger than s. Increasing D or the wavelength increases w; increasing s decreases w; covering one slit removes the fringes." loading="lazy">
+  <figcaption>Young’s slits: equally spaced bright fringes of spacing w = λD/s, which increases with D and λ and decreases with s.</figcaption>
+</figure>
+
 ## Required practical 5: a full analysis
 
 Examiners often give data and ask for the wavelength and its uncertainty. The method is to find each percentage uncertainty, add them for a quotient, and identify the largest.

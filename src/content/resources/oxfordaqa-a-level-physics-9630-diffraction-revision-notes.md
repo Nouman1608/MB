@@ -72,6 +72,11 @@ Phrase it as: more spreading when λ is larger compared with the slit width.
 5. Highest order: n ≤ d/λ, rounded down. Number of maxima = 2n(max) + 1.
 6. If d/λ is a whole number, that order would be at 90° and is not seen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-diffraction--01-grating-path-difference.webp" width="900" height="560" alt="Plane waves in phase arrive at normal incidence at two adjacent slits of a diffraction grating, spacing d. Two parallel diffracted rays leave at angle θ to the normal, which is the straight-through direction. A right-angled triangle formed by the two slits and a wavefront shows that the extra path of the lower ray is d sin θ. A maximum occurs when the path difference equals nλ, so d sin θ = nλ, with d = 1/N." loading="lazy">
+  <figcaption>The path difference between waves from adjacent grating slits is d sin θ; a maximum forms when it equals nλ, giving d sin θ = nλ.</figcaption>
+</figure>
+
 ## Derivation points
 
 - Normal incidence, so the waves leave all slits in phase.

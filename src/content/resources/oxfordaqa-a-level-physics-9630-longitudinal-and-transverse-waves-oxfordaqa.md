@@ -40,6 +40,11 @@ Compare two directions: the direction in which the particles (or fields) are dis
 
 "Up and down" is not a definition of transverse. A wave on a horizontal string flicked sideways is still transverse, because the displacement is perpendicular to the direction of travel. Always phrase your answer as a comparison with the direction of energy propagation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-longitudinal-and-transverse-waves-oxfordaqa--01-transverse-longitudinal.webp" width="900" height="610" alt="A transverse wave with the particle oscillation at 90 degrees to the direction of energy travel, above a longitudinal wave drawn as a row of particles bunched into compressions and spread into rarefactions, with the wavelength marked from one compression to the next." loading="lazy">
+  <figcaption>Transverse waves oscillate at 90 degrees to the direction of energy travel; longitudinal waves oscillate along it, giving compressions and rarefactions.</figcaption>
+</figure>
+
 ## Reading a longitudinal wave from a graph
 
 A longitudinal wave is often drawn as a displacement-distance graph, which looks exactly like a transverse wave. The vertical axis is not height: it is the displacement of each particle **along** the direction of travel, with positive meaning displaced forwards.

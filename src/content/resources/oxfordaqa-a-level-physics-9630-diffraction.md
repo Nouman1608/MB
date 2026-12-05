@@ -120,6 +120,11 @@ The higher order spreads the two lines further apart, so they are easier to tell
 
 The largest possible value of sin θ is 1, so n cannot exceed d/λ. Round **down**. If d/λ is exactly a whole number, that order would be at 90°, along the grating surface, and cannot be observed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-diffraction--01-grating-path-difference.webp" width="900" height="560" alt="Plane waves in phase arrive at normal incidence at two adjacent slits of a diffraction grating, spacing d. Two parallel diffracted rays leave at angle θ to the normal, which is the straight-through direction. A right-angled triangle formed by the two slits and a wavefront shows that the extra path of the lower ray is d sin θ. A maximum occurs when the path difference equals nλ, so d sin θ = nλ, with d = 1/N." loading="lazy">
+  <figcaption>The path difference between waves from adjacent grating slits is d sin θ; a maximum forms when it equals nλ, giving d sin θ = nλ.</figcaption>
+</figure>
+
 ## Applications of diffraction gratings
 
 - **Measuring wavelengths** of light precisely, using a source of known or unknown wavelength.
