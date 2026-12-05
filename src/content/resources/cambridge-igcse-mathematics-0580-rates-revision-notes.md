@@ -76,6 +76,11 @@ The unit shows the order: N/m² is newtons ÷ square metres.
 
 Method: convert the top unit, then the bottom unit, one at a time. A bigger unit on the bottom gives a bigger number: 1 g/cm³ is 1 000 000 g/m³, because a cubic metre holds a million cubic centimetres.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-rates--01-speed-units.webp" width="900" height="400" alt="Two boxes, km/h on the left and m/s on the right. An arrow from km/h to m/s is labelled divide by 3.6, for example 54 km/h = 15 m/s. An arrow back from m/s to km/h is labelled multiply by 3.6, for example 25 m/s = 90 km/h." loading="lazy">
+  <figcaption>km/h to m/s: divide by 3.6 (54 km/h = 15 m/s). m/s to km/h: multiply by 3.6 (25 m/s = 90 km/h).</figcaption>
+</figure>
+
 ## Time in rate questions
 
 - Minutes to hours: divide by 60. 2 h 24 min = 2.4 h.

@@ -132,6 +132,11 @@ A bearing is measured **clockwise from north** and written with three figures, s
     bearing of C from A = 030.3°
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-right-angled-triangles--01-bearing-from-p.webp" width="900" height="520" alt="A right-angled triangle with P at the top left, Q 5 km east and 8 km south of P, and the right angle directly east of P above Q. A north arrow at P and an arc show the bearing of Q from P, clockwise from north. The angle below east is tan⁻¹(8/5) = 57.99...°, so the bearing is 90° + 57.99...° = 148.0°." loading="lazy">
+  <figcaption>Q is 5 km east and 8 km south of P: the angle below east is tan⁻¹(8/5) = 57.99...°, so the bearing of Q from P is 90° + 57.99...° = 148.0°.</figcaption>
+</figure>
+
 ## Extended: the shortest distance to a line
 
 The shortest distance from a point to a line is the **perpendicular** distance. Any other route from the point to the line is the hypotenuse of a right-angled triangle, so it is longer.

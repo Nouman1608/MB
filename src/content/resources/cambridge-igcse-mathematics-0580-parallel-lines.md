@@ -74,6 +74,11 @@ y = 5x - 6
 
 Check: 5(2) – 6 = 4. The y-intercept changed from 2 to –6; the gradient did not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-parallel-lines--01-parallel-line-through-a-point.webp" width="900" height="520" alt="Two parallel lines with gradient −3: y = −3x + 2 and y = −3x + 7. The second passes through the point (2, 1): substituting gives 1 = −6 + c, so c = 7." loading="lazy">
+  <figcaption>The line parallel to y = −3x + 2 through (2, 1) has the same gradient −3: 1 = −6 + c, so c = 7 and y = −3x + 7.</figcaption>
+</figure>
+
 ## Lines parallel to the axes
 
 - A line parallel to the **x-axis** is horizontal: y = k. Through (2, –1), it is **y = –1**.

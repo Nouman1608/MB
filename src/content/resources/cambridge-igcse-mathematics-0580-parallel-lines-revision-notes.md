@@ -61,6 +61,11 @@ Parallel to y = -3x + 2 through (2, 1):   1 = -6 + c, c = 7   ->  y = -3x + 7
 Parallel to y = 0.5x through (-4, 3):     3 = -2 + c, c = 5   ->  y = 0.5x + 5
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-parallel-lines--01-parallel-line-through-a-point.webp" width="900" height="520" alt="Two parallel lines with gradient −3: y = −3x + 2 and y = −3x + 7. The second passes through the point (2, 1): substituting gives 1 = −6 + c, so c = 7." loading="lazy">
+  <figcaption>The line parallel to y = −3x + 2 through (2, 1) has the same gradient −3: 1 = −6 + c, so c = 7 and y = −3x + 7.</figcaption>
+</figure>
+
 ## Lines parallel to the axes
 
 | Through the point | Parallel to the x-axis | Parallel to the y-axis |

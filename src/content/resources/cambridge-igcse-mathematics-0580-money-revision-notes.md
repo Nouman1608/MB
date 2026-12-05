@@ -101,6 +101,11 @@ Other shop: 12 × 0.80 = $9.60
 The offer shop is cheaper by $2.80.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-money--01-comparing-offers.webp" width="900" height="610" alt="Two shops selling 12 cans. The offer shop sells cans at $0.85 each with buy 4 get 2 free: 12 cans are 2 groups of 6 with 4 paid and 2 free in each, so 8 are paid for, costing 8 × 0.85 = $6.80. The other shop charges $0.80 each, so 12 × 0.80 = $9.60. The offer shop is cheaper by $2.80." loading="lazy">
+  <figcaption>For 12 cans, the offer shop (buy 4, get 2 free at $0.85) costs 8 × 0.85 = $6.80; the other shop at $0.80 each costs 12 × 0.80 = $9.60. The offer shop is cheaper by $2.80.</figcaption>
+</figure>
+
 ## Exam traps
 
 - $4.5 written instead of $4.50.

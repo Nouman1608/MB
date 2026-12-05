@@ -96,6 +96,11 @@ Reason: north lines are parallel, so the angles at each end are co-interior (the
 
 **Combining due directions**: equal distances due south then due west give 225° from the start; due north then due east, 045°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-scale-drawings--01-reverse-bearing.webp" width="900" height="440" alt="Two points A and B joined by a line, with a north line at each point. The bearing of B from A is 070 degrees, measured clockwise from north at A. The bearing of A from B is 250 degrees, measured clockwise from north at B." loading="lazy">
+  <figcaption>Reverse bearing: the bearing of B from A is 070°, so the bearing of A from B is 070 + 180 = 250°, because the north lines are parallel.</figcaption>
+</figure>
+
 ## Drawing method with bearings
 
 ```

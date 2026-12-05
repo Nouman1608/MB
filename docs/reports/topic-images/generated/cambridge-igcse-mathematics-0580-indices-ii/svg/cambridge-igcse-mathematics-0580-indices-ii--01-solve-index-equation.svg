@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Solving an index equation</text>
+
+<rect x="30" y="100" width="840" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="148" font-size="26" font-weight="700" fill="#2e6b62">Solve 27<tspan dy="-0.42em" font-size="0.8em">x</tspan><tspan dy="0.42em">&#8203;</tspan> = 9<tspan dy="-0.42em" font-size="0.8em">x+1</tspan><tspan dy="0.42em">&#8203;</tspan> (Extended)</text>
+<text x="60" y="200" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">1. Write both sides as powers of the same base</text>
+<text x="110" y="248" font-size="34" font-weight="400" fill="#1e2a44">27 = 3<tspan dy="-0.42em" font-size="0.8em">3</tspan><tspan dy="0.42em">&#8203;</tspan>   and   9 = 3<tspan dy="-0.42em" font-size="0.8em">2</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="60" y="300" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">2. Tidy each side into a single power</text>
+<text x="110" y="348" font-size="34" font-weight="400" fill="#1e2a44">3<tspan dy="-0.42em" font-size="0.8em">3x</tspan><tspan dy="0.42em">&#8203;</tspan> = 3<tspan dy="-0.42em" font-size="0.8em">2x+2</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="60" y="400" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">3. Equate the indices and solve</text>
+<text x="110" y="448" font-size="34" font-weight="700" fill="#b5602e">3x = 2x + 2   →   x = 2</text>
+<text x="60" y="500" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">4. Check by substituting</text>
+<text x="110" y="548" font-size="34" font-weight="400" fill="#1e2a44">27<tspan dy="-0.42em" font-size="0.8em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 729   and   9<tspan dy="-0.42em" font-size="0.8em">3</tspan><tspan dy="0.42em">&#8203;</tspan> = 729</text>
+</svg>

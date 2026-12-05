@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="440" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Counting on from 08 47 to 14 12</text>
+
+<line x1="80" y1="250" x2="830" y2="250" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M110 226 L110 206 L310 206 L310 226" fill="none" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="210" y="192" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">13 min</text>
+<path d="M310 226 L310 206 L610 206 L610 226" fill="none" stroke="#b5602e" stroke-width="3.5"/>
+<text x="460" y="192" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">5 h</text>
+<path d="M610 226 L610 206 L790 206 L790 226" fill="none" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="700" y="192" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">12 min</text>
+<circle cx="110" cy="250" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="110" y="290" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">08 47</text>
+<circle cx="310" cy="250" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="310" y="290" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">09 00</text>
+<circle cx="610" cy="250" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="610" y="290" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">14 00</text>
+<circle cx="790" cy="250" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="790" y="290" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">14 12</text>
+<path d="M110 330 L110 350 L790 350 L790 330" fill="none" stroke="#1e2a44" stroke-width="3.5"/>
+<text x="450" y="384" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">total 5 h 25 min</text>
+</svg>

@@ -111,6 +111,11 @@ You cannot scale here. A 20 km ride costs 33 dollars, not twice the 18 dollars f
   <figcaption>A line with an intercept: gradient is the rate, intercept is the fixed charge, and scaling fails.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-graphs-in-practical-situations--01-celsius-fahrenheit.webp" width="900" height="540" alt="A straight-line conversion graph from Celsius to Fahrenheit through (0, 32) and (100, 212). The gradient is 180 over 100, which is 1.8, so F = 1.8C + 32. Dashed lines show that 25 degrees Celsius is 77 degrees Fahrenheit." loading="lazy">
+  <figcaption>Celsius to Fahrenheit passes through (0, 32) and (100, 212), so the gradient is 180/100 = 1.8 and F = 1.8C + 32: 25 °C is 77 °F. Because it does not pass through the origin, do not scale a reading.</figcaption>
+</figure>
+
 
 ## Travel graphs (distance–time)
 

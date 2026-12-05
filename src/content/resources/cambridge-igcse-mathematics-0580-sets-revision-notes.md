@@ -90,6 +90,11 @@ Formula: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**.
 
 Example: n(ℰ) = 40, n(A) = 23, n(B) = 18, n(A ∪ B)′ = 6. Then n(A ∪ B) = 34, so n(A ∩ B) = 23 + 18 − 34 = 7.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-sets--01-two-set-count.webp" width="900" height="420" alt="A Venn diagram with two overlapping circles A and B inside a rectangle for the universal set. The regions hold 16 in A only, 7 in the overlap, 11 in B only and 6 outside both circles, adding to 40." loading="lazy">
+  <figcaption>With n(ℰ) = 40, n(A) = 23, n(B) = 18 and n(A ∪ B)′ = 6: n(A ∪ B) = 34, so n(A ∩ B) = 23 + 18 − 34 = 7.</figcaption>
+</figure>
+
 ## Three-set diagrams (Extended only)
 
 - Eight regions: three "one set only", three "exactly two sets", the centre, and outside.

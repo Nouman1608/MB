@@ -228,6 +228,11 @@ Notice what happens if you round too early. Rounding the diagonal to 105 m first
   <figcaption>Keep the unrounded diagonal until the final answer.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-pythagoras-theorem--01-isosceles-height.webp" width="900" height="470" alt="An isosceles triangle with equal sides 10 cm and base 12 cm. A height drawn to the base splits it into two right-angled triangles with half-base 6 cm. The height is the square root of 100 − 36, which is 8 cm, and the area is ½ × 12 × 8 = 48 square centimetres." loading="lazy">
+  <figcaption>Isosceles triangle, equal sides 10 cm, base 12 cm: half the base is 6 cm, the height is √(100 − 36) = 8 cm, and the area is ½ × 12 × 8 = 48 cm².</figcaption>
+</figure>
+
 
 ## "Show that" questions
 

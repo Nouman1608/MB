@@ -86,6 +86,11 @@ x = 4:  y = -2(4) + 5 = -8 + 5 = -3
 
 The correct value is –3. If you had plotted –2, the last point would sit off the line, and a ruled line through the other five points would show it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-drawing-linear-graphs--01-table-and-line.webp" width="900" height="540" alt="A table of values for y equals 3x minus 4 with x from −2 to 2 and y values −10, −7, −4, −1 and 2, rising in steps of 3, beside the straight line through those five points." loading="lazy">
+  <figcaption>Table for y = 3x − 4: x = −2, −1, 0, 1, 2 gives y = −10, −7, −4, −1, 2, steps of +3, and the five points lie on one straight line.</figcaption>
+</figure>
+
 ## Lines parallel to the axes
 
 Two kinds of linear equation contain only one letter:

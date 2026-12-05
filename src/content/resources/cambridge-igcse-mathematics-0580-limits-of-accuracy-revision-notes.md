@@ -62,6 +62,11 @@ UB = value + (half the unit)
 
 **Significant figures:** find the place value of the last significant figure first. 6000 to 1 s.f. is rounded to the nearest 1000, so 5500 ⩽ x < 6500.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-limits-of-accuracy--01-half-unit-rule.webp" width="900" height="640" alt="A number line from 850 to 870 for a distance of 860 metres to the nearest 10 metres. A closed circle at 855 is the lower bound, an open circle at 865 is the upper bound, and the line between is the error interval 855 ≤ d &lt; 865, each end 5 from 860." loading="lazy">
+  <figcaption>860 m to the nearest 10 m: half the unit is 5, so the lower bound is 855 (included) and the upper bound is 865 (not included): 855 ⩽ d &lt; 865.</figcaption>
+</figure>
+
 ## Why ⩽ on the left and < on the right
 
 - The lower bound itself rounds **up** to the value, so it is included.

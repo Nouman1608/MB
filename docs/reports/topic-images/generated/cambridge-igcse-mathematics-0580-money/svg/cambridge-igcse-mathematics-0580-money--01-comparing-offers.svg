@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Comparing two offers for 12 cans</text>
+
+<rect x="30" y="110" width="420" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="470" y="110" width="400" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="150" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Offer shop: $0.85 each, buy 4 get 2 free</text>
+<text x="670" y="150" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Other shop: $0.80 each, no offer</text>
+<text x="52" y="194" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">group 1</text>
+<circle cx="78" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="138" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="198" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="258" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="318" cy="230" r="21" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="378" cy="230" r="21" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="52" y="294" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">group 2</text>
+<circle cx="78" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="138" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="198" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="258" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="318" cy="330" r="21" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="378" cy="330" r="21" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="515" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="575" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="635" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="695" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="755" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="815" cy="230" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="515" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="575" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="635" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="695" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="755" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="815" cy="330" r="21" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="240" y="400" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">12 cans = 2 groups of 6, pay for 8</text>
+<text x="240" y="436" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">8 × 0.85 = $6.80</text>
+<text x="670" y="400" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">12 cans, pay for all 12</text>
+<text x="670" y="436" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">12 × 0.80 = $9.60</text>
+<rect x="60" y="496" width="20" height="20" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/><text x="88" y="513" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">paid for</text><rect x="187.36" y="496" width="20" height="20" rx="4" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/><text x="215.36" y="513" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">free</text>
+<text x="450" y="566" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">The offer shop is cheaper by $2.80.</text>
+</svg>

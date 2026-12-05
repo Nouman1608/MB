@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="450" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">PQ is parallel to AB</text>
+
+<polygon points="70,400 420,400 170,125" fill="#ffffff" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="70,400 332.5,400 145,193.75" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="332.5,400 145,193.75" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="420,400 170,125" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="248.64,297.35 236.73,294.66 238.28,306.76" fill="none" stroke="#b5602e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="304.89,262.97 292.98,260.28 294.53,272.39" fill="none" stroke="#b5602e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="70" cy="400" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="420" cy="400" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="170" cy="125" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="332.5" cy="400" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="145" cy="193.75" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="58" y="426" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+<text x="428" y="428" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="184" y="119" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">B</text>
+<text x="336.5" y="428" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P</text>
+<text x="131" y="197.75" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Q</text>
+<text x="201.25" y="428" font-size="20" font-weight="400" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">a</text>
+<text x="96" y="262.5" font-size="20" font-weight="400" fill="#2e6b62" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">b</text>
+<rect x="520" y="110" width="360" height="215" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="540" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">OP : PA = OQ : QB = 3 : 1</text><text x="540" y="173.5" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">OP = ¾a,  OQ = ¾b</text><text x="540" y="204.5" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">PQ = ¾b − ¾a = ¾(b − a)</text><text x="540" y="235.5" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">PQ = ¾ AB: parallel to AB</text><text x="540" y="265.5" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">Similar triangles OPQ, OAB:</text><text x="540" y="296.5" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">lengths 3 : 4, areas 9 : 16</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="570" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ordering a mixed list of numbers</text>
+
+<text x="450" y="132" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Convert to decimals, then compare</text>
+
+<line x1="74" y1="330" x2="826" y2="330" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/><line x1="90" y1="322" x2="90" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="90" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.79</text><line x1="234.00000000000034" y1="322" x2="234.00000000000034" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="234.00000000000034" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.80</text><line x1="378.0000000000007" y1="322" x2="378.0000000000007" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="378.0000000000007" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.81</text><line x1="522.0000000000009" y1="322" x2="522.0000000000009" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="522.0000000000009" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.82</text><line x1="666.0000000000014" y1="322" x2="666.0000000000014" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="666.0000000000014" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.83</text><line x1="810.0000000000016" y1="322" x2="810.0000000000016" y2="338" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="810.0000000000016" y="362" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0.84</text>
+<line x1="234.00000000000034" y1="266" x2="234.00000000000034" y2="321" stroke="#8a6d0d" stroke-width="2.5"/>
+<circle cx="234" cy="330" r="9" fill="#8a6d0d" stroke="#1e2a44" stroke-width="3"/>
+<text x="234.00000000000034" y="230" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.8 and 4/5</text>
+<text x="234.00000000000034" y="256" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">both = 0.800</text>
+<line x1="593.9999999999995" y1="266" x2="593.9999999999995" y2="321" stroke="#8a6d0d" stroke-width="2.5"/>
+<circle cx="594" cy="330" r="9" fill="#8a6d0d" stroke="#1e2a44" stroke-width="3"/>
+<text x="593.9999999999995" y="230" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">82.5%</text>
+<text x="593.9999999999995" y="256" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">= 0.825</text>
+<line x1="665.9999999999997" y1="206" x2="665.9999999999997" y2="321" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="666" cy="330" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="3"/>
+<text x="665.9999999999997" y="170" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">0.83</text>
+<text x="665.9999999999997" y="196" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">= 0.830</text>
+<line x1="714.0000000000008" y1="266" x2="714.0000000000008" y2="321" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="714" cy="330" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="3"/>
+<text x="714.0000000000008" y="230" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">5/6</text>
+<text x="714.0000000000008" y="256" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">= 0.833…</text>
+<rect x="150" y="430" width="600" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="170" y="466" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Largest first</text><text x="170" y="494" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">5/6, 0.83, 82.5%, then 0.8 and 4/5 (equal)</text><text x="170" y="523" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Write the answer with the original forms.</text>
+</svg>

@@ -90,6 +90,11 @@ Show the reading lines on the diagram.
 
 **Small reminder.** A line of best fit passes through (10, 78) and (24, 34). For x = 17, halfway between 10 and 24, the reading is halfway between 78 and 34: **56**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-scatter-diagrams--01-reading-from-the-line.webp" width="900" height="495" alt="A graph with a ruled line of best fit running from the point (10, 78) down to the point (24, 34). A reading line goes up from x = 17 to the line and across to the y-axis at 56." loading="lazy">
+  <figcaption>A line of best fit through (10, 78) and (24, 34): for x = 17, halfway between 10 and 24, the reading is halfway between 78 and 34, which is 56.</figcaption>
+</figure>
+
 ## How reliable is an estimate?
 
 | Situation | Reliability |

@@ -138,6 +138,11 @@ Write the relationship first ("sale price = original × 0.85"), then undo it by 
 
 Reverse percentages also appear with deposits. If a 20% deposit on a car is $3400, the full price is 3400 ÷ 0.2 = $17 000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-percentages--01-repeated-change.webp" width="900" height="470" alt="A flow of three boxes: a 20 percent increase with multiplier 1.2, then a 10 percent decrease with multiplier 0.9, giving an overall multiplier of 1.2 × 0.9 = 1.08, which is an overall 8 percent increase." loading="lazy">
+  <figcaption>A 20% increase then a 10% decrease: 1.2 × 0.9 = 1.08, an overall 8% increase.</figcaption>
+</figure>
+
 ## Earnings
 
 Earnings questions combine percentages with pay. For example, a salary of $28 500 rises by 4%: the new salary is 28 500 × 1.04 = $29 640. A salesperson paid 3% commission on sales of $46 000 earns 46 000 × 0.03 = $1380 commission.

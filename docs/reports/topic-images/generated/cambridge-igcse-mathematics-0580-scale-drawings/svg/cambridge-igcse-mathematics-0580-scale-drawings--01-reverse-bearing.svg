@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="440" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reverse bearings differ by 180°</text>
+
+<line x1="100" y1="425" x2="100" y2="235" stroke="#4a5568" stroke-width="3" stroke-linecap="round"/>
+<line x1="419.49549106720883" y1="308.7131512692726" x2="419.49549106720883" y2="118.7131512692726" stroke="#4a5568" stroke-width="3" stroke-linecap="round"/>
+<polygon points="100,235 92,253 108,253" fill="#4a5568"/>
+<polygon points="419.49549106720883,118.7131512692726 411.49549106720883,136.7131512692726 427.49549106720883,136.7131512692726" fill="#4a5568"/>
+<text x="100" y="225" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="419.49549106720883" y="108.7131512692726" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
+<line x1="100" y1="385" x2="419.49549106720883" y2="268.7131512692726" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M165.78,361.06 A70,70 0 0 0 100,315" fill="none" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<path d="M366.87,287.87 A56,56 0 1 0 419.5,212.71" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="161.3576436351046" y="307.0847955711008" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">070°</text>
+<text x="399.49549106720883" y="360.7131512692726" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">250°</text>
+<circle cx="100" cy="385" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="419.49549106720883" cy="268.7131512692726" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="413" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="435.49549106720883" y="260.7131512692726" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">B</text>
+<rect x="540" y="120" width="330" height="246" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="560" y="156" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Reverse bearing</text><text x="560" y="183.5" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Bearing of B from A: 070°</text><text x="560" y="214" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">070 &lt; 180, so add 180</text><text x="560" y="245.5" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Bearing of A from B: 250°</text><text x="560" y="275" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">North lines are parallel, so the</text><text x="560" y="306" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">angles at each end are</text><text x="560" y="337" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">co-interior (add to 180°).</text>
+</svg>

@@ -66,6 +66,11 @@ CD   = sqrt(65) = 8.062...  = 8.06 (3 s.f.)
 
 Type the negative change in brackets, (–5.6)², or square the positive value. Typing –5.6² gives –31.36 on many calculators, because the square is done before the minus sign.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-length-and-midpoint--01-length-on-a-grid.webp" width="900" height="565" alt="A right-angled triangle drawn on a grid from A(−2, −1) to B(3, 11). The horizontal side is 5, the vertical side is 12, and the length AB is the square root of 25 plus 144, which is the square root of 169, equal to 13." loading="lazy">
+  <figcaption>The length from (−2, −1) to (3, 11): across 5, up 12, so AB = √(25 + 144) = √169 = 13.</figcaption>
+</figure>
+
 ## Midpoint: the average of the ends
 
 The midpoint is halfway along in both directions, so each of its coordinates is the mean of the corresponding end coordinates:

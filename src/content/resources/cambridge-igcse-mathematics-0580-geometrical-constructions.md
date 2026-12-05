@@ -83,6 +83,11 @@ Check: 5 + 6.5 = 11.5 > 8, so the triangle exists.
 
 The other angles measure about 39° at Q and 87° at R. Their sum is 180°, which is a quick check on all three readings. A common slip is to set the compasses to 5 cm from Q instead of from P: read which side joins which two letters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-geometrical-constructions--01-triangle-from-three-sides.webp" width="900" height="480" alt="A triangle with sides 10 cm, 5 cm and 6 cm, drawn to scale. The base AB is 10 cm. Construction arcs of radius 5 cm from A and 6 cm from B cross at C, and C is joined to A and B." loading="lazy">
+  <figcaption>Constructing a triangle with sides 5, 6 and 10 cm: draw the 10 cm side, then arcs of radius 5 cm and 6 cm from its ends cross at the third vertex. 5 + 6 = 11 > 10, so the triangle exists.</figcaption>
+</figure>
+
 ## Quadrilaterals from two triangles
 
 The syllabus example builds a rhombus from two triangles on a shared diagonal. The same idea constructs any quadrilateral whose sides and one diagonal are known.

@@ -70,6 +70,11 @@ BUILD from them (not given):
 
 **Worked reminder.** Radius 6 cm, angle 120°. Arc = ⅓ × 12π = 4π cm. Area = ⅓ × 36π = 12π cm². Perimeter = (4π + 12) cm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-circles-arcs-and-sectors--01-sector-arc-area-perimeter.webp" width="900" height="470" alt="A sector of a circle with radius 6 centimetres and angle 120 degrees. The arc length is one third of 12 pi, which is 4 pi centimetres; the area is one third of 36 pi, which is 12 pi square centimetres; the perimeter is 4 pi plus 12 centimetres." loading="lazy">
+  <figcaption>Sector with radius 6 cm and angle 120°: arc = ⅓ × 12π = 4π cm, area = ⅓ × 36π = 12π cm², perimeter = (4π + 12) cm.</figcaption>
+</figure>
+
 ## Working backwards
 
 | Given | Find | Method |

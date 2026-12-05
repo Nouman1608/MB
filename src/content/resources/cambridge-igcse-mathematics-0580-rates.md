@@ -158,6 +158,11 @@ m/s -> km/h:   × 3600 ÷ 1000   (the same as × 3.6)      15 m/s = 54 km/h
 
 The shortcut works because 1 km/h = 1000 m ÷ 3600 s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-rates--01-speed-units.webp" width="900" height="400" alt="Two boxes, km/h on the left and m/s on the right. An arrow from km/h to m/s is labelled divide by 3.6, for example 54 km/h = 15 m/s. An arrow back from m/s to km/h is labelled multiply by 3.6, for example 25 m/s = 90 km/h." loading="lazy">
+  <figcaption>km/h to m/s: divide by 3.6 (54 km/h = 15 m/s). m/s to km/h: multiply by 3.6 (25 m/s = 90 km/h).</figcaption>
+</figure>
+
 ### Worked example 7: the average of two speeds (non-calculator)
 
 A driver travels 60 km at 40 km/h and then another 60 km at 60 km/h. Find the average speed for the whole journey.

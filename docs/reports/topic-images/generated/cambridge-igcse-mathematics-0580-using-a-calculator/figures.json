@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-using-a-calculator--01-decimal-hours.webp",
+  "width": 900,
+  "height": 400,
+  "after": "## Interpreting the display (1.14.3)",
+  "alt": "Two rows. A display of 2.85 hours has decimal part 0.85, and 0.85 × 60 = 51 minutes, so it is 2 h 51 min. A display of 4.583333 hours has decimal part 0.583333, and 0.583333 × 60 = 35 minutes, so it is 4 h 35 min.",
+  "caption": "Reading decimal hours: 2.85 h is 2 h 51 min and 4.583333 h is 4 h 35 min (hours = whole part, minutes = decimal part × 60).",
+  "bytes": 48292
+ }
+]

@@ -94,6 +94,11 @@ With f(x) = 4x − 1, g(x) = x² + 2, h(x) = 6/(x + 1):
 
 A mapping diagram shows the domain on the left, the range on the right and an arrow from each input to its output. For f(x) = 4x − 1 with domain {−1, 0, 1, 2}, the arrows go −1 → −5, 0 → −1, 1 → 3 and 2 → 7. Reversing every arrow gives the mapping diagram of f⁻¹. Each input has exactly one arrow leaving it; that is what makes the rule a function.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-functions--01-mapping-diagram.webp" width="900" height="580" alt="A mapping diagram for f(x) = 4x − 1. The domain {−1, 0, 1, 2} on the left maps by arrows to the range {−5, −1, 3, 7} on the right: −1 to −5, 0 to −1, 1 to 3 and 2 to 7." loading="lazy">
+  <figcaption>Mapping diagram for f(x) = 4x − 1 with domain {−1, 0, 1, 2}: the arrows go −1 → −5, 0 → −1, 1 → 3 and 2 → 7.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Order of a composite.** fg(x) means g first. Read it right to left.

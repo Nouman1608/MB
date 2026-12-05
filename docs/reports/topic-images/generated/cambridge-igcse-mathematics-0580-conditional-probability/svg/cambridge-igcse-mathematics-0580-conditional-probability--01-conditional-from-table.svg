@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Conditional probability from a table</text>
+
+<text x="255" y="174" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Cereal</text>
+<text x="385" y="174" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Toast</text>
+<text x="515" y="174" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Total</text>
+<text x="176" y="233" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">Under 18</text>
+<rect x="190" y="190" width="130" height="70" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="255" y="235" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">15</text>
+<rect x="320" y="190" width="130" height="70" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4"/>
+<text x="385" y="235" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">9</text>
+<rect x="450" y="190" width="130" height="70" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="515" y="235" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">24</text>
+<text x="176" y="303" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">18 and over</text>
+<rect x="190" y="260" width="130" height="70" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="255" y="305" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">22</text>
+<rect x="320" y="260" width="130" height="70" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4"/>
+<text x="385" y="305" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">18</text>
+<rect x="450" y="260" width="130" height="70" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="515" y="305" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">40</text>
+<path d="M328,342 L328,356 L442,356 L442,342" fill="none" stroke="#8a6d0d" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="385" y="386" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">toast total = 9 + 18 = 27</text>
+<rect x="40" y="400" width="820" height="126" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="436" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Given that a person chose toast</text><text x="60" y="465" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">P(under 18) = 9 ÷ (9 + 18) = 9/27 = 1/3</text><text x="60" y="496" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">The toast total, 27, is not printed in the table, so add it before dividing.</text>
+<text x="40" y="120" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">64 people were asked about breakfast.</text>
+</svg>

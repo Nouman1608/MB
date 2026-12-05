@@ -288,6 +288,11 @@ Curved SA = π × 6 × 10 = 60π cm²
 
 Dividing both sides by π early keeps the arithmetic simple.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-surface-area-and-volume--01-cone-slant-height.webp" width="900" height="450" alt="A right-angled triangle with vertical height 12, base radius 5 and slant height 13 for a cone, beside the working: slant height 13 cm, volume 100 pi cm cubed, curved area 65 pi cm squared and total area 90 pi cm squared." loading="lazy">
+  <figcaption>Cone with r = 5 cm and h = 12 cm: l = 13 cm, V = 100π cm³, curved area 65π cm², total 90π cm².</figcaption>
+</figure>
+
 ## Solving problems with volume
 
 "Solve problems" in the outcome includes questions where one solid is melted and recast, or a liquid is poured from one container into another. The volume stays the same, so you set two volumes equal or divide one by the other.

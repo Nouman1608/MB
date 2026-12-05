@@ -94,6 +94,11 @@ Example: 2x² + 8x + 1 = 2(x² + 4x) + 1 = 2[(x + 2)² − 4] + 1 = 2(x + 2)² �
 
 What the form tells you: if a > 0, the least value of the expression is q, reached at x = −p. If a < 0, q is the greatest value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-algebraic-manipulation--01-completing-square-minimum.webp" width="900" height="580" alt="Working that turns 2x squared plus 8x plus 1 into 2 times (x plus 2) squared minus 7, beside a U-shaped graph whose lowest point is marked at x equal to minus 2, y equal to minus 7." loading="lazy">
+  <figcaption>Completing the square: 2x² + 8x + 1 = 2(x + 2)² − 7, so the least value is −7, reached at x = −2.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Sign on the second bracket.** −3(x − 5) is −3x + 15. In "show that" work, put the whole second expansion in brackets before subtracting.

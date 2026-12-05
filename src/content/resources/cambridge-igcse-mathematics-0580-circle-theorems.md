@@ -151,6 +151,11 @@ Check: 58° + 64° + 58° = 180°
 Angles at A and C are equal, so triangle ABC is isosceles (BA = BC).
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-circle-theorems--01-cyclic-quadrilateral-centre.webp" width="900" height="560" alt="A circle with centre O and a cyclic quadrilateral ABCD. Angle ADC is 104 degrees, angle ABC is 76 degrees, and the angle AOC at the centre, standing on the same arc as angle ABC, is 152 degrees." loading="lazy">
+  <figcaption>ABCD is cyclic with angle ADC = 104°, so angle ABC = 180° − 104° = 76° and angle AOC = 2 × 76° = 152°.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **"Find" or "calculate"** with **"give reasons"**: write each step with its property in the syllabus wording.

@@ -124,6 +124,11 @@ full portions = 26  (round down: a 27th portion is not complete)
 left over = 2000 − 26 × 75 = 2000 − 1950 = 50 g
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-units-of-measure--01-cuboid-litres.webp" width="900" height="300" alt="A cuboid container drawn in perspective, 1.5 m (150 cm) long, 40 cm deep and 30 cm high. A panel works in centimetres: 150 × 40 × 30 = 180 000 cm³, then divides by 1000 to give 180 litres." loading="lazy">
+  <figcaption>A cuboid 1.5 m by 40 cm by 30 cm: work in cm, 150 × 40 × 30 = 180 000 cm³, and ÷ 1000 gives 180 litres.</figcaption>
+</figure>
+
 ## Comparing quantities in different units
 
 To order or compare, convert everything into **one** unit first.

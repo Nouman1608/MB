@@ -105,6 +105,11 @@ Find the square (or cube) numbers either side.
 ∛100:  64 < 100 < 125  ->  4 < ∛100 < 5   (nearer 5: about 4.6)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-powers-and-roots--01-estimating-roots.webp" width="900" height="520" alt="Two number lines. The first, from 9 to 10, shows that 81 &lt; 90 &lt; 100 so 9 &lt; √90 &lt; 10, with √90 marked at about 9.5. The second, from 4 to 5, shows that 64 &lt; 100 &lt; 125 so 4 &lt; ∛100 &lt; 5, with ∛100 marked at about 4.6." loading="lazy">
+  <figcaption>Estimating roots: 81 &lt; 90 &lt; 100 gives 9 &lt; √90 &lt; 10 (about 9.5); 64 &lt; 100 &lt; 125 gives 4 &lt; ∛100 &lt; 5 (about 4.6).</figcaption>
+</figure>
+
 ## Calculator keys and checks (Papers 3 and 4)
 
 - Square: x² key. Cube: x³ key, or the power key with 3.

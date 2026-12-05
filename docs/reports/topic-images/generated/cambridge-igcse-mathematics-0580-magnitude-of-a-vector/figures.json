@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-magnitude-of-a-vector--01-combination-magnitude.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## Magnitude of a combination",
+  "alt": "Vectors a = (2, 7) and b = (−1, 3) drawn from the origin on a grid, with the vector a − b = (3, 4) drawn from the tip of b to the tip of a. Its magnitude is the square root of 3 squared plus 4 squared, which is 5.",
+  "caption": "With a = (2, 7) and b = (−1, 3): a − b = (3, 4), so |a − b| = √(3² + 4²) = 5. This is not |a| − |b| = √53 − √10.",
+  "bytes": 40802
+ }
+]

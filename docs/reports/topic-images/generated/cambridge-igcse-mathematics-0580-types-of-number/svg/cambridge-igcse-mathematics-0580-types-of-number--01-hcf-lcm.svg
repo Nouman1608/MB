@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="500" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HCF and LCM from prime factors</text>
+
+<rect x="305" y="120" width="110" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="360" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">prime 2</text>
+<rect x="415" y="120" width="110" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="470" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">prime 3</text>
+<rect x="525" y="120" width="110" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="580" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">prime 5</text>
+<rect x="635" y="120" width="190" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="730" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">prime Value</text>
+<rect x="75" y="120" width="230" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="190" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Number</text>
+<rect x="635" y="120" width="190" height="48" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="8"/><text x="730" y="153" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Value</text>
+<rect x="75" y="176" width="230" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="89" y="212" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">288</text>
+<rect x="305" y="176" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="360" y="213" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2⁵</text>
+<rect x="415" y="176" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="470" y="213" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3²</text>
+<rect x="525" y="176" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="580" y="213" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">–</text>
+<rect x="635" y="176" width="190" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="730" y="213" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<rect x="75" y="238" width="230" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="89" y="274" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">600</text>
+<rect x="305" y="238" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="360" y="275" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2³</text>
+<rect x="415" y="238" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="470" y="275" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="525" y="238" width="110" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="580" y="275" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">5²</text>
+<rect x="635" y="238" width="190" height="54" rx="2" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="8"/><text x="730" y="275" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<rect x="75" y="300" width="230" height="54" rx="2" fill="#dce9e7" stroke="#c9d6d4" stroke-width="8"/><text x="89" y="336" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">HCF: lowest powers</text>
+<rect x="305" y="300" width="110" height="54" rx="2" fill="#dce9e7" stroke="#c9d6d4" stroke-width="8"/><text x="360" y="337" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2³</text>
+<rect x="415" y="300" width="110" height="54" rx="2" fill="#dce9e7" stroke="#c9d6d4" stroke-width="8"/><text x="470" y="337" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="525" y="300" width="110" height="54" rx="2" fill="#dce9e7" stroke="#c9d6d4" stroke-width="8"/><text x="580" y="337" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">–</text>
+<rect x="635" y="300" width="190" height="54" rx="2" fill="#dce9e7" stroke="#c9d6d4" stroke-width="8"/><text x="730" y="337" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">24</text>
+<rect x="75" y="362" width="230" height="54" rx="2" fill="#f3d9c8" stroke="#c9d6d4" stroke-width="8"/><text x="89" y="398" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">LCM: highest powers</text>
+<rect x="305" y="362" width="110" height="54" rx="2" fill="#f3d9c8" stroke="#c9d6d4" stroke-width="8"/><text x="360" y="399" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2⁵</text>
+<rect x="415" y="362" width="110" height="54" rx="2" fill="#f3d9c8" stroke="#c9d6d4" stroke-width="8"/><text x="470" y="399" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3²</text>
+<rect x="525" y="362" width="110" height="54" rx="2" fill="#f3d9c8" stroke="#c9d6d4" stroke-width="8"/><text x="580" y="399" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">5²</text>
+<rect x="635" y="362" width="190" height="54" rx="2" fill="#f3d9c8" stroke="#c9d6d4" stroke-width="8"/><text x="730" y="399" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">7200</text>
+<text x="450" y="460" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">Check: 24 × 7200 = 172 800 = 288 × 600</text>
+</svg>

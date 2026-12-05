@@ -78,6 +78,11 @@ A too small (e.g. 0.63 × 10⁴): × 10 and n − 1  -> 6.3 × 10³
 
 Example, smallest first: 6 × 10⁻⁵, 2 × 10⁻⁴, 0.0003, 1.5 × 10⁻⁴ → 6 × 10⁻⁵, 1.5 × 10⁻⁴, 2 × 10⁻⁴, 0.0003.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-standard-form--01-ordering-standard-form.webp" width="900" height="560" alt="Four numbers in order from smallest to largest: 6 × 10 to the power minus 5, 1.5 × 10 to the power minus 4, 2 × 10 to the power minus 4, and 0.0003, which is 3 × 10 to the power minus 4 in standard form. Below are the rules: compare the power n first, then A, and convert ordinary numbers first." loading="lazy">
+  <figcaption>Smallest first: 6 × 10⁻⁵, 1.5 × 10⁻⁴, 2 × 10⁻⁴, 0.0003.</figcaption>
+</figure>
+
 ## Calculator (Papers 3 and 4)
 
 - Use the ×10ˣ (EXP) key so each number is entered whole.

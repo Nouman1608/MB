@@ -72,6 +72,11 @@ A constant first difference d means the nth term is dn + c. Find c by asking wha
 
 For a decreasing sequence the coefficient of n is negative. Writing 3n + 23 is a common error; check by substituting n = 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-sequences--01-linear-nth-term.webp" width="900" height="495" alt="A graph of the terms 7, 11, 15 and 19 against their position n. The points lie on a straight line that rises 4 for each step in n and meets the vertical axis at 3, the zero term, giving the nth term 4n + 3." loading="lazy">
+  <figcaption>The sequence 7, 11, 15, 19 has difference 4 and zero term 3, so the nth term is 4n + 3.</figcaption>
+</figure>
+
 ## Simple quadratic and cubic sequences (Core and Extended)
 
 Compare the sequence with the square numbers 1, 4, 9, 16, 25, … or the cube numbers 1, 8, 27, 64, 125, …. Finding a **relationship between two sequences** is exactly what statement 2 asks for.

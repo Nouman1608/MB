@@ -166,6 +166,11 @@ Greatest height: 20 m, after 2 seconds.
 
 Different letters work the same way: dh/dt is the rate of change of h with respect to t.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-differentiation--01-stationary-points-cubic.webp" width="900" height="470" alt="Graph of y equals 2x cubed plus 3x squared minus 12x with a maximum marked at (−2, 20) and a minimum marked at (1, −7), beside the working: dy/dx = 6(x + 2)(x − 1), d2y/dx2 = 12x + 6, which is −18 at x = −2 and 18 at x = 1." loading="lazy">
+  <figcaption>y = 2x³ + 3x² − 12x: dy/dx = 0 at x = −2 and x = 1; the second derivative 12x + 6 gives a maximum at (−2, 20) and a minimum at (1, −7).</figcaption>
+</figure>
+
 ## Connections to quadratics
 
 For a quadratic, the turning point found by differentiation is the same as the one found by completing the square. For y = 2x² − 8x + 11: dy/dx = 4x − 8 = 0 gives x = 2 and y = 3, matching 2(x − 2)² + 3. Use whichever the question asks for; where it says "by completing the square", that method is required.

@@ -157,6 +157,11 @@ A taxi charges $3.50 plus $1.20 for each kilometre.
 
 Part (c) substitutes the known value and then solves a simple equation. A formula in a question must start with the subject and an equals sign: "3.50 + 1.20k" on its own is an expression, not a formula.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-introduction-to-algebra--01-substitution-reminder.webp" width="900" height="510" alt="Two boxes compare 4x squared, which is 4 × (−2) squared = 4 × 4 = 16, with (4x) squared, which is (−8) squared = 64, to show that brackets matter. Below, three more substitutions: xy − y = −15, (y − x) squared = 49 and x cubed + 2y = 2." loading="lazy">
+  <figcaption>With x = −2 and y = 5: 4x² = 16 but (4x)² = 64; xy − y = −15; (y − x)² = 49; x³ + 2y = 2.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing 2x as 25 when x = 5: 2x means 2 × 5 = 10.

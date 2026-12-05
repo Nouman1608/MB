@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A bearing from east and south distances</text>
+
+<polygon points="110,170 280,170 280,442" fill="#eaf2f0" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="264,170 264,186 280,186" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="110" y1="170" x2="110" y2="100" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="110,86 102,104 118,104" fill="#1e2a44"/>
+<text x="110" y="76" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
+<path d="M139.68,217.49 A56,56 0 0 0 110,114" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<text x="176.88349335957952" y="108.60325535798931" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">148.0°</text>
+<path d="M129.08,200.53 A36,36 0 0 0 146,170" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round"/>
+<text x="178" y="204" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">57.99...°</text>
+<circle cx="110" cy="170" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="280" cy="442" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="88" y="192" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P</text>
+<text x="284" y="476" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Q</text>
+<text x="235" y="156" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">5 km east</text>
+<text x="296" y="312" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">8 km south</text>
+<rect x="500" y="140" width="380" height="184" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="520" y="176" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Bearing of Q from P</text><text x="520" y="203.5" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">angle below east = tan⁻¹(8/5)</text><text x="520" y="234.5" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">= 57.99...°</text><text x="520" y="265.5" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">bearing = 90° + 57.99...°</text><text x="520" y="296.5" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">= 148.0°</text>
+</svg>

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-similarity--01-nested-triangles.webp",
+  "width": 900,
+  "height": 490,
+  "after": "### Worked example 2: one triangle inside another",
+  "alt": "A large triangle ABC with a line DE parallel to the base BC, D on AB and E on AC, making a small triangle ADE at the top. AD is 3, the whole side AB is 9 and DE is 4. The scale factor is 9 divided by 3, which is 3, so BC is 4 times 3, which is 12.",
+  "caption": "Nested triangles with DE parallel to BC: AD = 3, AB = 9, DE = 4 give scale factor 9 ÷ 3 = 3, so BC = 4 × 3 = 12.",
+  "bytes": 48186
+ }
+]

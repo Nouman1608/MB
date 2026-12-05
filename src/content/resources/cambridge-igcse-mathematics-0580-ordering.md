@@ -81,6 +81,11 @@ For negatives, order the sizes ignoring the sign (1.06, 1.5, 1.6, 1.666…) and 
 
 **Fractions only.** With fractions, a common denominator avoids decimals. Order 5/6, 7/9, 3/4: the LCM of 6, 9 and 4 is 36, giving 30/36, 28/36 and 27/36, so 3/4 < 7/9 < 5/6.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-ordering--01-mixed-list-on-a-line.webp" width="900" height="570" alt="A number line from 0.79 to 0.84 showing 0.8 and 4/5 together at 0.800, 82.5% at 0.825, 0.83 at 0.830 and 5/6 at 0.833…. Largest first, the order is 5/6, 0.83, 82.5%, then 0.8 and 4/5, which are equal." loading="lazy">
+  <figcaption>Ordering 0.83, 5/6, 82.5%, 0.8 and 4/5 by converting to decimals: 0.830, 0.833…, 0.825, 0.800 and 0.800. Largest first: 5/6, 0.83, 82.5%, then 0.8 and 4/5 (equal).</figcaption>
+</figure>
+
 ## Ordering quantities with units
 
 The syllabus says "quantities", so values can carry units. Convert to one unit first.

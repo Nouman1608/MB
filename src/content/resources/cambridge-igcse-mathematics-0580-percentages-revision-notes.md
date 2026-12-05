@@ -88,6 +88,11 @@ A percentage over 100%: 125% of a value is the value × 1.25. An increase of 150
 - The same percentage up then down always gives an overall decrease.
 - For n equal changes, raise the multiplier to the power n.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-percentages--01-repeated-change.webp" width="900" height="470" alt="A flow of three boxes: a 20 percent increase with multiplier 1.2, then a 10 percent decrease with multiplier 0.9, giving an overall multiplier of 1.2 × 0.9 = 1.08, which is an overall 8 percent increase." loading="lazy">
+  <figcaption>A 20% increase then a 10% decrease: 1.2 × 0.9 = 1.08, an overall 8% increase.</figcaption>
+</figure>
+
 ## (Extended) Reverse percentages
 
 ```

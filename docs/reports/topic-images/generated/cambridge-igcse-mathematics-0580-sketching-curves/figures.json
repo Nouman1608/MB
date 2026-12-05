@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-sketching-curves--01-turning-points.webp",
+  "width": 900,
+  "height": 580,
+  "after": "### Worked example 3 (Extended): turning points by completing the square",
+  "alt": "Two quadratic graphs side by side. The first, y = x² + 8x + 10, is a U shape with its minimum at (−4, −6) and crossing the y-axis at (0, 10). The second, y = −x² + 6x − 2, is an n shape with its maximum at (3, 7) and crossing the y-axis at (0, −2).",
+  "caption": "x² + 8x + 10 = (x + 4)² − 6 has minimum (−4, −6); −x² + 6x − 2 = −(x − 3)² + 7 has maximum (3, 7).",
+  "bytes": 60200
+ }
+]

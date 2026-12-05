@@ -142,6 +142,11 @@ Check: 68 + 68 + 112 + 112 = 360°
   <figcaption>If a shape has any lines, its order equals its number of lines; the parallelogram is the exception with order 2.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-symmetry--01-quadrilateral-symmetry.webp" width="900" height="480" alt="Four shapes. A rectangle has 2 lines of symmetry and rotational order 2. A rhombus has 2 lines of symmetry along its diagonals and order 2. A parallelogram has no lines of symmetry and order 2. An isosceles trapezium has 1 line of symmetry and order 1." loading="lazy">
+  <figcaption>Rectangle 2 lines, order 2; rhombus 2 lines (its diagonals), order 2; parallelogram 0 lines, order 2; isosceles trapezium 1 line, order 1.</figcaption>
+</figure>
+
 
 ## Symmetry of regular polygons
 
