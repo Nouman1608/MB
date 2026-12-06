@@ -139,6 +139,11 @@ Archimedes method:
 
 The two methods agree, and the algebra shows why: ρg(h₂ − h₁)A = ρgV. The forces on the vertical sides cancel in pairs. Upthrust does not depend on the depth of the object, only on the volume of fluid it displaces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-density-and-pressure--01-upthrust-pressure-difference.webp" width="900" height="560" alt="A cuboid fully under a liquid surface. A downward force on its top face and a larger upward force on its bottom face are shown, with depths h1 and h2 measured from the surface. Horizontal forces on the sides are equal and opposite." loading="lazy">
+  <figcaption>The bottom face is deeper than the top face, so the upward force on it exceeds the downward force on the top; the sides cancel in pairs and the net upward force is ρg(h₂ − h₁)A = ρgV.</figcaption>
+</figure>
+
 ## Archimedes' principle: F = ρgV
 
 **ρ is the density of the fluid, and V is the volume of fluid displaced**, not the object's density and not necessarily its full volume.

@@ -88,6 +88,11 @@ The gravitational potential energy lost by the lift is not "used up": it is
 transferred, through the cable, to the motor and braking system. Asking "what
 does each force do to the energy of the object?" keeps the signs straight.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-energy-conservation--01-work-done-three-angles.webp" width="900" height="540" alt="Three panels each showing a block that moves to the right. In the first the force points right along the motion and W equals Fs. In the second the force points upwards, perpendicular to the motion, and W is zero. In the third the force points left against the motion and W equals minus Fs." loading="lazy">
+  <figcaption>Work done W = Fs cos θ: a force along the motion gives W = Fs, a perpendicular force does no work, and a force against the motion gives W = −Fs.</figcaption>
+</figure>
+
 ## Conservation of energy as an energy account
 
 The **principle of conservation of energy** states that energy cannot be

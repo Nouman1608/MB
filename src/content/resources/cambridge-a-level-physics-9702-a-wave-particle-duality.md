@@ -96,6 +96,11 @@ Examiners expect each of the following steps:
 
 Point 4 is the one most often asked, because it links the observation to λ = h/p. Write it as a chain: p.d. up, kinetic energy up, momentum up, wavelength down, diffraction angle down, ring radius down.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-wave-particle-duality--01-electron-diffraction-tube.webp" width="900" height="600" alt="Schematic of an electron diffraction tube in a vacuum: a heated filament releases electrons that are accelerated through an anode at high potential difference, pass through a thin polycrystalline graphite sheet, and strike a fluorescent screen where a bright central spot surrounded by concentric rings appears." loading="lazy">
+  <figcaption>Electrons accelerated through a high p.d. and passed through thin graphite form a central spot with concentric rings on the screen, a diffraction pattern that shows electrons behave as waves with λ = h/p.</figcaption>
+</figure>
+
 ## The wavelength of an accelerated electron
 
 An electron (charge e, mass mₑ) accelerated from rest through a p.d. V gains kinetic energy eV. Since kinetic energy E_k = p²/(2m), the momentum is:

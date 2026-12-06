@@ -96,6 +96,11 @@ A sketch of x against t must show:
 - a gradient that becomes less steep with time
 - the curve approaching but **never reaching** zero
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-radioactive-decay--01-decay-curve-and-log-graph.webp" width="900" height="600" alt="Left: an exponential decay curve of x against time falling from x0 to x0 over 2 after one half-life, x0 over 4 after two half-lives and x0 over 8 after three, with dashed guide lines. Right: a straight line graph of the natural logarithm of x against time with intercept ln x0 and gradient minus lambda." loading="lazy">
+  <figcaption>The count or activity halves in every half-life, giving a decay curve that approaches zero; a graph of ln x against t is a straight line with gradient –λ and intercept ln x₀.</figcaption>
+</figure>
+
 ### The logarithmic graph
 
 Taking natural logarithms gives ln x = ln x₀ − λt. A graph of **ln x against t is a straight line** with gradient −λ and intercept ln x₀. This is the best way to find λ from experimental data, because a straight line can be checked by eye and averages out scatter.

@@ -95,6 +95,11 @@ strain = 2.4 x 10^-3 / 1.80  = 1.33 x 10^-3
 E      = 3.01 x 10^8 / 1.33 x 10^-3 = 2.3 x 10^11 Pa
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-stress-and-strain--01-wire-extension-young-modulus.webp" width="900" height="580" alt="A wire hanging from a clamp with a load on the end, labelled with its original length, a small extension, and the load. Beside it the stress, strain and Young modulus are worked out from the measurements." loading="lazy">
+  <figcaption>A wire of original length 1.80 m and diameter 0.46 mm extends 2.4 mm under 50 N: stress 3.01 × 10⁸ Pa, strain 1.33 × 10⁻³, Young modulus 2.3 × 10¹¹ Pa.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition to recall |

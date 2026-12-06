@@ -43,6 +43,11 @@ photons per second = P / E
 force from absorbed beam = P/c;   reflected beam = 2P/c
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-energy-and-momentum-of-a-photon--01-photon-energy-and-beam-force.webp" width="900" height="600" alt="Top: the visible spectrum from violet at 400 nanometres to red at 700 nanometres, with photon energies of 3.1 electronvolts for violet and 1.8 electronvolts for red. Bottom: a beam of power P striking an absorbing surface, with force P over c, and a beam reflected from a mirror, with force 2P over c." loading="lazy">
+  <figcaption>A photon has energy E = hc/λ, so violet photons carry more energy than red. A beam of power P gives a force P/c on an absorbing surface and 2P/c on a reflecting one, because each photon has momentum E/c.</figcaption>
+</figure>
+
 ## Unit conversions
 
 | From | To | Do this |

@@ -101,6 +101,11 @@ On a graph of v against d, galaxies lie close to a **straight line through the o
 
 **Getting the data.** v comes from redshift (worked examples above). d comes from **standard candles** in the galaxy (see [Standard candles](/resources/cambridge-a-level-physics-9702-a-standard-candles/)). Hubble's law combines the two subtopics.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-hubbles-law-and-the-big-bang-theory--01-redshift-and-hubble-graph.webp" width="900" height="570" alt="Left: a laboratory spectrum with three lines above the spectrum of a distant galaxy in which every line is shifted to a longer wavelength by the same fraction, with dashed lines joining each line to its shifted position. Right: graph of recession speed v against distance d, a straight line through the origin with gradient H0, so v equals H0 d." loading="lazy">
+  <figcaption>Spectral lines from distant galaxies are shifted to longer wavelengths by the same fraction, and the recession speed v is proportional to distance d (v ≈ H₀d), a straight line through the origin.</figcaption>
+</figure>
+
 ## Worked example 3: distance from redshift
 
 A galaxy's spectrum shows a fractional wavelength shift Δλ/λ = 0.010. Taking H₀ = 2.3 × 10⁻¹⁸ s⁻¹, calculate its distance.

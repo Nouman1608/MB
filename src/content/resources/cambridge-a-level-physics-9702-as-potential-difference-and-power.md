@@ -124,6 +124,11 @@ Resistors of 12 Ω and 4.0 Ω are connected (i) in series and (ii) in parallel t
 
 In series, the 12 Ω resistor dissipates more; in parallel, the 4.0 Ω resistor does. The total power is also much larger in parallel (21 W against 4.0 W), because the combined resistance is smaller, so the supply delivers a larger current.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-potential-difference-and-power--01-series-and-parallel-power.webp" width="900" height="600" alt="A bar chart of power in a 20 ohm and a 30 ohm resistor on 10 volts. In series the powers are 0.80 W and 1.2 W; in parallel they are 5.0 W and 3.3 W." loading="lazy">
+  <figcaption>On 10 V, 20 Ω and 30 Ω in series share I = 0.20 A and the larger resistor gets more power (0.80 W and 1.2 W); in parallel they share the p.d. and the smaller resistor gets more (5.0 W and 3.3 W).</figcaption>
+</figure>
+
 ## Power ratings and maximum values
 
 A component's **power rating** is the maximum power it can dissipate safely. For a resistor of known resistance, the rating sets a maximum current and maximum p.d.:

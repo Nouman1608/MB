@@ -67,6 +67,11 @@ A good thermometric property:
 - **0 K = –273.15 °C**: the lowest possible temperature; no negative kelvin values.
 - Found by extrapolating gas volume (constant pressure) or pressure (constant volume) against θ to zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-temperature-scales--01-kelvin-scale-and-absolute-zero.webp" width="900" height="600" alt="Left: Celsius and kelvin scales side by side joined by dashed lines at absolute zero (minus 273.15 degrees Celsius, 0 K), the ice point (0 degrees Celsius, 273.15 K) and 100 degrees Celsius (373.15 K). Right: graph of gas volume against Celsius temperature with measured points 250 cubic centimetres at 20.0 degrees and 318 at 100.0 degrees, and a dashed extrapolation to zero volume at about minus 274 degrees Celsius." loading="lazy">
+  <figcaption>T / K = θ / °C + 273.15, so absolute zero is –273.15 °C. Extrapolating the gas data (250 cm³ at 20.0 °C, 318 cm³ at 100.0 °C) to zero volume gives about –274 °C.</figcaption>
+</figure>
+
 ## Conversions
 
 ```

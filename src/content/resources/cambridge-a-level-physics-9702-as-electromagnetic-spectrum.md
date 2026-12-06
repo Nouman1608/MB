@@ -110,6 +110,11 @@ other way. Within the visible band, red is at the long-wavelength end (about
 700 nm) and violet at the short end (about 400 nm), which is why the
 neighbouring regions are called *infra*-red and *ultra*-violet.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-electromagnetic-spectrum--01-wavelength-ranges-log-scale.webp" width="900" height="620" alt="Seven horizontal bars on a logarithmic wavelength axis from 10 to the minus 13 metres up to 10 to the 3 metres: radio, microwave, infrared, visible, ultraviolet, X-ray and gamma-ray, each labelled with its approximate range. The X-ray and gamma-ray bars overlap, and the visible bar is very narrow." loading="lazy">
+  <figcaption>Wavelength decreases from radio waves down to γ-rays; the visible band, 400–700 nm, is a very narrow slice, and the X-ray and γ-ray ranges overlap.</figcaption>
+</figure>
+
 ## Moving between wavelength, frequency and region
 
 Every calculation in this subtopic uses c = fλ with c = 3.00 × 10⁸ m s⁻¹.

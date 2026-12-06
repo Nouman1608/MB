@@ -67,6 +67,11 @@ Condensed for the final weeks. For the full explanation and worked examples, use
 - A see-saw pivoted at its centre: a 300 N child sits 1.5 m from the pivot. A 400 N child balances at 300 × 1.5 ÷ 400 = 1.125 m on the other side.
 - A uniform 5.0 m beam of weight 200 N on end supports carries 500 N at 1.5 m from the left. Moments about the left: R_right × 5.0 = 200 × 2.5 + 500 × 1.5, so R_right = 250 N and R_left = 450 N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-equilibrium-of-forces--01-seesaw-principle-of-moments.webp" width="900" height="560" alt="A horizontal plank balanced on a central pivot. A 300 N downward force acts 1.5 m to the left of the pivot and a 400 N downward force acts 1.125 m to the right. Both moments are 450 N m." loading="lazy">
+  <figcaption>A 300 N child 1.5 m from the pivot balances a 400 N child 1.125 m on the other side: the anticlockwise and clockwise moments are both 450 N m.</figcaption>
+</figure>
+
 ## Vector triangle rules
 
 - Three forces in equilibrium, drawn tip to tail, form a **closed triangle**.

@@ -64,6 +64,11 @@ v = E / B               (velocity selector; E = V/d for plates)
 - Path is a circle in the plane perpendicular to B.
 - A velocity component along B is unaffected by the field.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-force-on-a-moving-charge--01-charged-particles-in-a-field.webp" width="900" height="615" alt="Two diagrams with a uniform magnetic field into the page shown by crosses. Left: a positive charge moving to the right at the bottom of a circle has the force F upwards, perpendicular to its velocity, towards the centre, so it moves in an anticlockwise circle of radius r. Right: a negative charge moving to the right at the top of a circle has the force downwards towards the centre, so it moves in a clockwise circle." loading="lazy">
+  <figcaption>In a magnetic field into the page, a positive charge moving right is pushed up and a negative charge moving right is pushed down; the force is always perpendicular to v, giving circular paths.</figcaption>
+</figure>
+
 ## Hall effect in five steps
 
 1. Current flows along a thin slice; B is perpendicular to its face.

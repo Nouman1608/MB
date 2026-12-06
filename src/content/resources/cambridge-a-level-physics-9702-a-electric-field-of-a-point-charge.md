@@ -66,6 +66,11 @@ From 18.3, for points **outside** a charged spherical conductor, its charge acts
 
 This explains why a charged sphere can only hold a limited charge. If the field at its surface exceeds the breakdown field strength of the surrounding air, the air conducts and the charge leaks away in a spark. For a given maximum surface field, a larger sphere can hold more charge, since Q = 4πε₀R²E.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-field-of-a-point-charge--01-sphere-and-e-against-r.webp" width="900" height="580" alt="Left: a charged sphere of radius R with charge plus Q. A point outside at distance r, measured from the centre of the sphere, has field E pointing away from the sphere. Right: graph of E against distance r starting at the surface value at r equals R and falling as 1 over r squared, marked at R, 2R and 3R with values E, E over 4 and E over 9." loading="lazy">
+  <figcaption>Outside a charged sphere the field is that of a point charge at its centre: E starts at its surface value at r = R and falls as 1/r², reaching E/4 at 2R.</figcaption>
+</figure>
+
 ## Combining fields from two charges
 
 Field strength is a vector. The field at a point due to several charges is the **vector sum** of the separate fields.

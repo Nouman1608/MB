@@ -63,6 +63,11 @@ Reverse current or field → force reverses. Reverse both → force unchanged.
 | Up the page | Into page | Left |
 | Into page | Left to right (N on left) | Down the page |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-force-on-a-current-carrying-conductor--01-direction-and-angle-of-force.webp" width="900" height="560" alt="Left: a wire carrying current to the right in a magnetic field into the page, shown by crosses, experiences a force upwards up the page. Right: a wire at three angles to a field drawn left to right: parallel to the field (angle zero) gives no force; at an angle theta gives B I L sin theta; perpendicular to the field gives the maximum force B I L." loading="lazy">
+  <figcaption>The force on a current-carrying wire is F = BIL sin θ, where θ is the angle between the current and the field: zero when parallel and maximum when at 90°.</figcaption>
+</figure>
+
 ## Defining the tesla
 
 **Magnetic flux density** is the force acting per unit current per unit length on a wire placed at right angles to the magnetic field.

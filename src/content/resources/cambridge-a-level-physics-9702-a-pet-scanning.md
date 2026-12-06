@@ -76,6 +76,11 @@ In PET, the positron travels only a very short distance in tissue (around a mill
 - A single photon always carries momentum (p = E/c), so it cannot have zero total momentum.
 - Two photons of **equal energy** travelling in **exactly opposite directions** have momenta that cancel, satisfying conservation of momentum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-pet-scanning--01-annihilation-and-detector-ring.webp" width="900" height="600" alt="A ring of detectors around the body. At a point inside the tissue a positron and an electron annihilate, producing two gamma ray photons of 0.51 megaelectronvolts each that travel in opposite directions to two detectors on opposite sides of the ring." loading="lazy">
+  <figcaption>In PET, a positron annihilates with an electron to give two gamma photons of equal energy (0.51 MeV each) travelling in opposite directions, which are detected by a ring of detectors.</figcaption>
+</figure>
+
 ## Worked example 1: the photon energy
 
 Calculate the energy, wavelength and momentum of each gamma-ray photon produced when an electron and a positron, both effectively at rest, annihilate.

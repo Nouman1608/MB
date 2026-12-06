@@ -93,6 +93,11 @@ Field lines are a map of the field. The rules:
 
 The spreading of radial lines shows the field getting weaker with distance; the even spacing between plates shows a constant field strength. Subtopics 18.2 and 18.4 put numbers to each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-fields-and-field-lines--01-field-patterns.webp" width="900" height="750" alt="Four field-line patterns. An isolated positive charge has radial lines pointing outward. An isolated negative charge has radial lines pointing inward. Equal positive and negative charges have curved lines running from the positive to the negative charge, densest between them. Two equal positive charges have lines that bend away from each other with a neutral point midway between them." loading="lazy">
+  <figcaption>Field lines show the direction of the force on a positive charge: out from + charges, in towards − charges, never crossing, with a neutral point midway between two equal like charges.</figcaption>
+</figure>
+
 ## Combining fields
 
 Because E is a vector, the field at a point due to several charges is the **vector sum** of the separate fields. In a line, add with signs; at right angles, use Pythagoras. A **neutral point** is where the separate fields cancel exactly.

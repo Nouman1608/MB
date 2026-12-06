@@ -42,6 +42,11 @@ two dimensions:  conserve x-momentum and y-momentum separately
 elastic only:    u1 - u2 = v2 - v1                    (approach speed = separation speed)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-linear-momentum-and-its-conservation--01-stick-together-collision.webp" width="900" height="560" alt="Two trolleys of masses m1 and m2 approach each other with velocities u1 and u2 in the top row. In the bottom row they have joined and move together with velocity v. The equation of conservation of momentum is shown below." loading="lazy">
+  <figcaption>When two objects stick together, momentum is conserved: m₁u₁ + m₂u₂ = (m₁ + m₂)v, with signs showing direction; kinetic energy decreases.</figcaption>
+</figure>
+
 ## Collision types
 
 | Type | Momentum | Kinetic energy | Separation |

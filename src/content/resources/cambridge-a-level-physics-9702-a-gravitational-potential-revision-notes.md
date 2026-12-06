@@ -75,6 +75,11 @@ E_K = GMm / 2r        E_P = –GMm / r        E_K = –½E_P
 
 Moving to a higher orbit: E_P increases, E_K decreases by half as much, so energy must be supplied overall.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-potential--01-potential-graph-and-orbit-energies.webp" width="900" height="600" alt="Left: graph of gravitational potential against distance r from the centre, plotted below a horizontal axis at zero. The curve starts at minus 6.25 times ten to the 7 joules per kilogram at r equals R, reaches minus 3.13 times ten to the 7 at 2R, and rises towards zero at large r. Right: bar chart for a circular orbit with kinetic energy GMm over 2r as a positive bar and potential energy minus GMm over r as a negative bar twice as long." loading="lazy">
+  <figcaption>Potential is negative everywhere and rises towards zero at infinity, following ϕ = –GM/r. In a circular orbit E_K = GMm/2r and E_P = –GMm/r, so E_K = –½E_P.</figcaption>
+</figure>
+
 ## Method for any energy-change question
 
 1. Convert every height to a distance from the **centre** (r = R + h).

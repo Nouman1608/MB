@@ -66,6 +66,11 @@ What makes each field stronger:
 - Force per unit length on wire 2 = (field of wire 1 at wire 2) × I₂.
 - Turns of a solenoid carry current in the same direction → they attract → a loose coil shortens.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-magnetic-fields-due-to-currents--01-forces-between-parallel-wires.webp" width="900" height="600" alt="Two pairs of long straight wires seen end-on, each with circular field lines. Left: two wires with currents in the same direction, both out of the page, whose fields oppose between the wires and which attract each other. Right: two wires with currents in opposite directions, one out of the page and one into it, whose fields add between them and which repel. The forces on the two wires are equal and opposite." loading="lazy">
+  <figcaption>Parallel currents in the same direction attract and currents in opposite directions repel, with equal and opposite forces on the two wires.</figcaption>
+</figure>
+
 ## Direction method
 
 1. Right-hand grip on wire 1 → field direction at wire 2.

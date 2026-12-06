@@ -67,6 +67,11 @@ The uniform field is a close-up of the radial field: over a small height the lin
 
 **Two masses**: lines curve into both bodies; there is a point on the line between them, **closer to the smaller mass**, where the resultant field is zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-field--01-gravitational-field-patterns.webp" width="900" height="600" alt="Three field-line patterns. Left: radial field around an isolated sphere, with straight lines pointing inward to the centre. Middle: uniform field near a planet surface, with parallel equally spaced lines pointing down and perpendicular to the surface. Right: two masses, one larger than the other, with lines curving into both bodies and a point between them, closer to the smaller mass, where the resultant field is zero." loading="lazy">
+  <figcaption>Gravitational field lines always point towards masses: radial around a sphere, uniform near a planet’s surface, and curving into both bodies for two masses, with a zero-field point nearer the smaller mass.</figcaption>
+</figure>
+
 ## Comparing fields of force
 
 | Field | Acts on | Field strength | Can repel? |

@@ -48,6 +48,11 @@ Only about 1 % of the electrons' kinetic energy becomes X-rays; the rest becomes
 
 **Tube current and power.** With a tube current of 5.0 mA, the number of electrons striking the target each second is 5.0 × 10⁻³ / 1.60 × 10⁻¹⁹ = 3.1 × 10¹⁶. At 80 kV the power delivered to the target is VI = 80 000 × 5.0 × 10⁻³ = 400 W, nearly all of it as heat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-production-and-use-of-x-rays--01-xray-tube.webp" width="900" height="600" alt="An evacuated X-ray tube: a heated cathode releases electrons that are accelerated by a high potential difference towards a metal target such as tungsten, where they decelerate and X-rays are emitted. The minimum wavelength is hc over eV, depending only on the accelerating potential difference." loading="lazy">
+  <figcaption>Electrons released by a heated cathode are accelerated across a high p.d. in a vacuum and decelerate in a metal target, which emits X-rays; the minimum wavelength is λ_min = hc/(eV).</figcaption>
+</figure>
+
 ## The minimum wavelength
 
 An electron can lose its kinetic energy in one large step or several smaller ones, so the X-rays have a continuous range of photon energies. The **largest** photon energy occurs when an electron loses **all** its kinetic energy in a single interaction, producing one photon:

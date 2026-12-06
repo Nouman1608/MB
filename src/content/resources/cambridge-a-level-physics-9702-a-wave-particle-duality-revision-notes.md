@@ -86,6 +86,11 @@ Proportionalities to remember:
 - higher p.d. → more momentum → shorter λ → smaller angles → **smaller rings**
 - a magnet **shifts** the pattern → it is made by charged particles, not by X-rays or light
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-wave-particle-duality--01-electron-diffraction-tube.webp" width="900" height="600" alt="Schematic of an electron diffraction tube in a vacuum: a heated filament releases electrons that are accelerated through an anode at high potential difference, pass through a thin polycrystalline graphite sheet, and strike a fluorescent screen where a bright central spot surrounded by concentric rings appears." loading="lazy">
+  <figcaption>Electrons accelerated through a high p.d. and passed through thin graphite form a central spot with concentric rings on the screen, a diffraction pattern that shows electrons behave as waves with λ = h/p.</figcaption>
+</figure>
+
 ## Quick calculations
 
 - 4.0 kV electrons: E_k = 6.40 × 10⁻¹⁶ J; p = 3.41 × 10⁻²³ kg m s⁻¹; λ = 1.94 × 10⁻¹¹ m.

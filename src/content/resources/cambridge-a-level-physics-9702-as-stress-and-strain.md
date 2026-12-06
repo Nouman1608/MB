@@ -132,6 +132,11 @@ compression = 4.0 x 10^-4 x 0.50 = 2.0 x 10^-4 m  (0.20 mm)
 Wire Q is twice as long and has twice the diameter of wire P. Since x ∝ L/d²,
 the extension of Q is 2/2² = ½ that of P. No numbers are needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-stress-and-strain--01-wire-extension-young-modulus.webp" width="900" height="580" alt="A wire hanging from a clamp with a load on the end, labelled with its original length, a small extension, and the load. Beside it the stress, strain and Young modulus are worked out from the measurements." loading="lazy">
+  <figcaption>A wire of original length 1.80 m and diameter 0.46 mm extends 2.4 mm under 50 N: stress 3.01 × 10⁸ Pa, strain 1.33 × 10⁻³, Young modulus 2.3 × 10¹¹ Pa.</figcaption>
+</figure>
+
 ## Describing the Young modulus experiment
 
 "Describe an experiment" questions reward a sequence a reader could follow.

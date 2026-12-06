@@ -64,6 +64,11 @@ number of carriers passing = It / q
 
 **Example:** current falls steadily from 40 mA to zero in 8.0 s: Q = ½ × 0.040 × 8.0 = 0.16 C, which is 1.0 × 10¹⁸ electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-electric-current--01-charge-from-it-graph.webp" width="900" height="580" alt="A graph of current in milliamperes against time in seconds. A straight line falls from 40 mA at time zero to zero at 8.0 s. The triangle under the line is shaded and labelled as the charge, 0.16 coulombs." loading="lazy">
+  <figcaption>For a current that falls steadily from 40 mA to zero in 8.0 s, the charge is the area of the triangle: ½ × 0.040 × 8.0 = 0.16 C.</figcaption>
+</figure>
+
 ## I = Anvq
 
 ```

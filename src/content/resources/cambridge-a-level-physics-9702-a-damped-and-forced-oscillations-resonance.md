@@ -62,6 +62,11 @@ A 25% drop in amplitude means a 44% loss of energy, so energy disappears faster 
 
 Two points are worth stating precisely. Critical damping is defined by the shortest time to reach equilibrium **without overshooting**; light damping reaches equilibrium sooner the first time, but then overshoots. Heavy damping does not oscillate at all, yet it is slower than critical damping, because the large resistive force holds the motion back.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-damped-and-forced-oscillations-resonance--01-damping-and-resonance-curves.webp" width="900" height="630" alt="Left: displacement against time for three degrees of damping, all starting at the same displacement from rest. Light damping gives oscillations with the same period and shrinking peaks; critical damping falls to zero in the shortest time without crossing the axis; heavy damping falls more slowly than critical and also never crosses. Right: amplitude against driving frequency. Both curves peak near the natural frequency f0; the heavier damping curve has a lower, broader peak shifted slightly to lower frequency and is smaller at every driving frequency." loading="lazy">
+  <figcaption>Light damping leaves oscillations that shrink; critical damping returns to equilibrium fastest without overshoot. Heavier damping lowers, broadens and slightly shifts the resonance peak below f₀.</figcaption>
+</figure>
+
 ## Sketching damping graphs
 
 All three curves should start at the same displacement at t = 0, with zero gradient (the object is released from rest), and use the same time axis.

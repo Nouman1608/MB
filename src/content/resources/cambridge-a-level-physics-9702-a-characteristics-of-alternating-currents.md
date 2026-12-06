@@ -107,6 +107,11 @@ Three features follow:
 mean power = ½ × peak power = ½ I₀V₀
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-characteristics-of-alternating-currents--01-current-and-power-waveforms.webp" width="900" height="780" alt="Two graphs on the same time axis. Top: current I against time, a sine curve starting at zero and rising, reaching peak I0 at T over 4, zero at T over 2, minus I0 at 3T over 4 and zero at T, with a dashed horizontal line at the r.m.s. value of I0 over root 2, about 0.71 of the peak. Bottom: power in a resistor against time, never below zero, touching zero twice per cycle with peaks P0 equal to I0 squared R at T over 4 and 3T over 4, and a dashed mean power line at P0 over 2. Two power humps fit in one current cycle." loading="lazy">
+  <figcaption>In a resistor the power never goes negative, pulses at twice the current frequency and averages half its peak value, which is why the r.m.s. current is I₀/√2.</figcaption>
+</figure>
+
 ## Where the √2 comes from
 
 The **r.m.s. value** of an alternating current is the value of the steady (direct) current that would dissipate the same mean power in the same resistor. Set the d.c. power equal to the a.c. mean power:

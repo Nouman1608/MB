@@ -66,6 +66,11 @@ M = 4π²r³ / (GT²)       (mass of the central body)
 | T ∝ r^(3/2) | Higher orbit: longer period; r × 4 gives T × 8 |
 | Force points at centre of M | Every orbit is centred on the centre of the central body |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-force-between-point-masses--01-circular-and-geostationary-orbits.webp" width="900" height="600" alt="Left: a satellite on a dashed circular orbit around the Earth, with a red arrow of gravitational force F pointing to the centre of the Earth, a blue arrow of velocity v along the tangent. Right: a geostationary satellite on a dashed circular orbit around the Earth, moving west to east in the same direction as the Earth rotates, with a period of 24 hours and directly above the Equator." loading="lazy">
+  <figcaption>Gravity is the only force on a satellite and provides the centripetal force, so GMm/r² = mv²/r. A geostationary satellite orbits west to east above the Equator with a period of 24 hours.</figcaption>
+</figure>
+
 ## Geostationary orbit
 
 | Condition | Reason |

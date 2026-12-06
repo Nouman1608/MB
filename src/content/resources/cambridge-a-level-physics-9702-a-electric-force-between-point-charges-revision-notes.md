@@ -52,6 +52,11 @@ F = Q₁Q₂ / (4πε₀r²)
 | r × ½ | 4F |
 | Q₁ × 2, r × 3 | 2F/9 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-force-between-point-charges--01-coulomb-forces-and-inverse-square.webp" width="900" height="580" alt="Left: two point charges a distance r apart. When both charges have the same sign, so Q1 times Q2 is positive, the equal and opposite forces point away from each other (repulsion). When the signs are opposite, so Q1 times Q2 is negative, the forces point towards each other (attraction). Right: graph of force F against distance falling as 1 over r squared, marked at r, 2r and 3r with forces F, F over 4 and F over 9." loading="lazy">
+  <figcaption>Coulomb's law: like charges repel and unlike charges attract with equal and opposite forces, and the force falls as 1/r² (F/4 at 2r, F/9 at 3r).</figcaption>
+</figure>
+
 ## Spheres
 
 - Outside a charged conducting sphere: treat the charge as a **point at the centre**.

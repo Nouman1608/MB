@@ -78,6 +78,11 @@ Mass on spring: F = −kx → a = −(k/m)x → SHM with ω² = k/m.
 | a against x | Straight line through origin, negative gradient | Gradient = −ω²; the graphical test for SHM |
 | v against x | Ellipse | v = ±ωx₀ at x = 0; v = 0 at x = ±x₀ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-simple-harmonic-oscillations--01-x-v-a-graphs.webp" width="900" height="760" alt="Three graphs against time on the same axis. Displacement x is a sine curve of amplitude x0 starting at zero. Velocity v is a cosine curve of amplitude v0 equal to omega x0, leading x by pi over 2, and is the gradient of the x graph. Acceleration a equals minus omega squared x is a negative sine curve with maximum omega squared x0, in antiphase with x." loading="lazy">
+  <figcaption>For SHM with x = x₀ sin ωt, the velocity is v₀ cos ωt (leading x by π/2) and the acceleration is −ω²x, in antiphase with the displacement.</figcaption>
+</figure>
+
 ## Reading an x–t graph in four steps
 
 1. **Amplitude:** read the peak height from the time axis, not peak to trough.

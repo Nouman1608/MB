@@ -47,6 +47,11 @@ Both outcomes are tested mainly with "state", "explain" and "suggest" questions,
 
 **"Potential energies"** come from the forces between molecules. Taking the potential energy as zero when molecules are infinitely far apart, molecules that attract each other have **negative** potential energy when they are close. Molecules in a solid sit deep in these potential wells; in a liquid they are slightly further apart; in a gas they are so far apart that the potential energy is close to zero. Pulling molecules apart against their attraction therefore *increases* the potential energy, making it less negative.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-internal-energy--01-molecules-in-each-phase.webp" width="900" height="600" alt="Three panels of molecules. Solid: molecules in a regular grid, vibrating about fixed positions, potential energy most negative. Liquid: molecules close but irregular, moving past one another, potential energy less negative. Gas: widely spaced molecules with long arrows for free fast random motion, potential energy close to zero." loading="lazy">
+  <figcaption>Internal energy is the sum of the random kinetic and potential energies of the molecules: the potential energy is most negative in a solid, less negative in a liquid and close to zero in a gas.</figcaption>
+</figure>
+
 ## Why internal energy is a function of state
 
 The "state" of a system is described by quantities such as its pressure, volume, temperature, phase and amount of substance. Once these are fixed, the arrangement of the molecules and their spread of speeds are fixed too, so the sum of their kinetic and potential energies is fixed. It does not matter how the system got there.

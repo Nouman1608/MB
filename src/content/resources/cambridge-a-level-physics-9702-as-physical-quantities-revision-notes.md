@@ -44,6 +44,11 @@ l / m = 0.45      l / cm = 45      l / mm = 450
 - If the units of an answer do not match the quantity asked for, the method has an error.
 - A **ratio of like quantities** (efficiency, strain, refractive index, a ratio of two lengths) is a pure number: no unit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-physical-quantities--01-number-times-unit.webp" width="900" height="560" alt="A rod of length 45 centimetres is drawn above a ruler marked from 0 to 50 centimetres. Below it the length is written as 0.45 metres, and as the pure numbers 0.45, 45 and 450 when divided by metre, centimetre and millimetre." loading="lazy">
+  <figcaption>A quantity is a number multiplied by a unit: l = 0.45 m means l / m = 0.45, l / cm = 45 and l / mm = 450.</figcaption>
+</figure>
+
 ## Table headings and graph axes
 
 The syllabus practical section asks for column headings that include **both quantity and unit**, following accepted conventions.

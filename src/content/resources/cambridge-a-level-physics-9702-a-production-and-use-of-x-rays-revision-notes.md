@@ -46,6 +46,11 @@ number of electrons per second = I_tube / e
 | Cooling / rotating anode | Removes heat: about 99 % of the electron energy becomes thermal energy |
 | Vacuum | No collisions with gas molecules |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-production-and-use-of-x-rays--01-xray-tube.webp" width="900" height="600" alt="An evacuated X-ray tube: a heated cathode releases electrons that are accelerated by a high potential difference towards a metal target such as tungsten, where they decelerate and X-rays are emitted. The minimum wavelength is hc over eV, depending only on the accelerating potential difference." loading="lazy">
+  <figcaption>Electrons released by a heated cathode are accelerated across a high p.d. in a vacuum and decelerate in a metal target, which emits X-rays; the minimum wavelength is λ_min = hc/(eV).</figcaption>
+</figure>
+
 ## Minimum wavelength: the reasoning
 
 - Electrons lose energy in one or many interactions, so photon energies form a continuous range.

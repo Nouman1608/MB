@@ -169,6 +169,11 @@ A graph of transmitted intensity against θ follows cos²θ: maximum at 0° and
 of a cosine graph, because turning a filter through 180° leaves its axis
 along the same line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-polarisation--01-malus-cos-squared-graph.webp" width="900" height="580" alt="A graph of I divided by I zero against angle theta from 0 to 90 degrees. The curve falls from 1 at 0 degrees through 0.75 at 30, 0.50 at 45 and 0.25 at 60 to zero at 90 degrees." loading="lazy">
+  <figcaption>Malus’s law: I = I₀ cos²θ. The transmitted fraction falls from 1 at 0° through 0.75, 0.50 and 0.25 at 30°, 45° and 60° to zero at 90°.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Explain why sound cannot be polarised**: sound is longitudinal; its

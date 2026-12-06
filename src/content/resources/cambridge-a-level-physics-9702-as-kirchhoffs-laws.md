@@ -96,6 +96,11 @@ Resistors R₁, R₂ and R₃ are connected in parallel across a p.d. V.
 - For exactly two resistors, R = R₁R₂ / (R₁ + R₂) ("product over sum"). This shortcut does not extend to three resistors.
 - Adding another branch in parallel always **decreases** the total resistance, because it provides an extra path for charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-kirchhoffs-laws--01-parallel-resistors-example.webp" width="900" height="560" alt="A cell connected across three parallel branches containing resistors of 10, 20 and 20 ohms, with the supply current I entering the top rail. The working shows the combined resistance is 5.0 ohms." loading="lazy">
+  <figcaption>10 Ω, 20 Ω and 20 Ω in parallel: 1/R = 0.10 + 0.05 + 0.05 = 0.20, so R = 5.0 Ω, smaller than the smallest branch.</figcaption>
+</figure>
+
 ## Worked example 1: a series–parallel network
 
 A 4.0 Ω resistor is in series with a parallel pair of 6.0 Ω and 12.0 Ω resistors, connected to a 12 V supply of negligible internal resistance. Find every current and p.d.

@@ -51,6 +51,11 @@ Condensed for the final weeks. For the full explanation and worked examples, use
 - Precise but inaccurate = small scatter, systematic error present.
 - Accurate but imprecise = mean near the true value, large scatter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-errors-and-uncertainties--01-precision-and-accuracy-readings.webp" width="900" height="560" alt="Two number lines with a dashed vertical line marking the true value. On the first, five readings are tightly grouped well to the right of the true value. On the second, five readings are widely spread around the true value." loading="lazy">
+  <figcaption>Precise but inaccurate: readings close together but shifted from the true value by a systematic error. Accurate but imprecise: the mean is near the true value but the scatter is large.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

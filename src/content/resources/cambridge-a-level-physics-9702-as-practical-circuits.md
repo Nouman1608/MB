@@ -109,6 +109,11 @@ subtract: 0 = 0.45 − 0.90r   →   r = 0.50 Ω
 
 *Annotation.* Two readings give two simultaneous equations in ε and r. In an experiment, many readings plotted as V against I give a straight line of gradient −r and intercept ε, which averages out random errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-practical-circuits--01-terminal-pd-against-current.webp" width="900" height="580" alt="A graph of terminal potential difference V against current I for a cell. A straight line starts at 1.50 volts on the V axis and falls through the points 0.30 A, 1.20 V and 0.75 A, 0.75 V. Its gradient is minus 1.0 ohm." loading="lazy">
+  <figcaption>V = ε − Ir: the line has intercept ε = 1.50 V and gradient −r; readings of 1.20 V at 0.30 A and 0.75 V at 0.75 A give r = 1.0 Ω.</figcaption>
+</figure>
+
 ## Worked example 2: why headlamps dim when a car starts
 
 A car battery has e.m.f. 12.0 V and internal resistance 0.020 Ω. The starter motor draws 150 A.

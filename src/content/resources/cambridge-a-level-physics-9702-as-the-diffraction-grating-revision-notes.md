@@ -38,6 +38,11 @@ n = order: 0, 1, 2, ...
 
 **Origin in one line:** adjacent slits have path difference d sin θ; a maximum needs this to equal nλ, and then every slit reinforces every other.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-the-diffraction-grating--01-grating-orders.webp" width="900" height="580" alt="A grating with closely spaced slits on the left, separated by d, and a screen on the right. Beams travel to a central maximum n equals 0 and to symmetrical first and second order maxima above and below it. The angle theta is marked between the straight-through direction and the first order." loading="lazy">
+  <figcaption>A grating gives sharp maxima at angles where d sin θ = nλ: the n = 0 beam goes straight through and orders n = 1, 2 appear symmetrically either side.</figcaption>
+</figure>
+
 ## Grating spacing from lines per millimetre
 
 ```

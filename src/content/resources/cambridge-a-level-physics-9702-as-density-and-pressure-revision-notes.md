@@ -67,6 +67,11 @@ Condensed for the final weeks. For the full explanation and worked examples, use
 - Forces on vertical sides cancel in pairs.
 - For a cuboid: ρg(h₂ − h₁)A = ρgV, which is Archimedes' principle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-density-and-pressure--01-upthrust-pressure-difference.webp" width="900" height="560" alt="A cuboid fully under a liquid surface. A downward force on its top face and a larger upward force on its bottom face are shown, with depths h1 and h2 measured from the surface. Horizontal forces on the sides are equal and opposite." loading="lazy">
+  <figcaption>The bottom face is deeper than the top face, so the upward force on it exceeds the downward force on the top; the sides cancel in pairs and the net upward force is ρg(h₂ − h₁)A = ρgV.</figcaption>
+</figure>
+
 ## Using F = ρgV correctly
 
 | Symbol | Means | Not |

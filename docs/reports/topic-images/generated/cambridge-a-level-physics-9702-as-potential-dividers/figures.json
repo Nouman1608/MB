@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-physics-9702-as-potential-dividers--01-divider-example.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## The principle of a potential divider",
+  "alt": "A 6.0 volt cell connected across two resistors in series, 3.3 kilohms above 1.2 kilohms. The output is taken across the lower resistor and is 1.6 volts.",
+  "caption": "A 6.0 V supply across 3.3 kΩ and 1.2 kΩ in series: the output across the 1.2 kΩ resistor is 6.0 × 1.2 ÷ 4.5 = 1.6 V.",
+  "bytes": 29994
+ }
+]
