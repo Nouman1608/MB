@@ -56,6 +56,11 @@ point charge only:  E = V/r
 | Combining charges | Add with signs | Add as vectors |
 | Doubling r | Halves | Quarters |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-potential--01-v-and-e-against-r.webp" width="900" height="615" alt="Two graphs for a point charge. Left: potential V against distance falls as 1 over r, so doubling r from r to 2r halves V from V to V over 2. Right: field strength E against distance falls as 1 over r squared, so doubling r quarters E from E to E over 4. Both curves are marked at r and 2r with dashed guide lines." loading="lazy">
+  <figcaption>For a point charge, V falls as 1/r and E as 1/r²: doubling the distance halves the potential but quarters the field strength.</figcaption>
+</figure>
+
 ## Gradient relationship
 
 - |E| = gradient of the V–x (or V–r) graph; on a curve, use a **tangent**.

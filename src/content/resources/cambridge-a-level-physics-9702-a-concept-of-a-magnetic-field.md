@@ -90,6 +90,11 @@ From these two meanings follow the drawing rules.
 
 A uniform field into the page is drawn as a regular grid of crosses, evenly spaced. The same symbols are used for currents into and out of the page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-concept-of-a-magnetic-field--01-bar-magnet-and-repelling-poles.webp" width="900" height="575" alt="Two field-line sketches. Left: a single bar magnet with lines leaving the north pole, curving round and entering the south pole outside the magnet, with arrows running north to south outside and south to north inside, the lines crowded near the poles. Right: two identical bar magnets with their north poles facing each other, where the lines curve away from each other and there is a neutral point midway between the poles." loading="lazy">
+  <figcaption>Magnetic field lines run from N to S outside a magnet and form closed loops; two like poles facing each other repel, with a neutral point midway between identical magnets.</figcaption>
+</figure>
+
 ## Worked example 1: an annotated "describe" answer
 
 *Question.* Two identical bar magnets lie in a straight line with their north poles facing each other, 10 cm apart. Describe the magnetic field between them and explain what would happen to a small compass placed exactly halfway between the poles.

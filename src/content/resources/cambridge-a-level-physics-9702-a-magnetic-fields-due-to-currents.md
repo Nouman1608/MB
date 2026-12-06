@@ -101,6 +101,11 @@ The result:
 
 By Newton's third law, the force on each wire is **equal in size and opposite in direction**, even when the two currents are different.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-magnetic-fields-due-to-currents--01-forces-between-parallel-wires.webp" width="900" height="600" alt="Two pairs of long straight wires seen end-on, each with circular field lines. Left: two wires with currents in the same direction, both out of the page, whose fields oppose between the wires and which attract each other. Right: two wires with currents in opposite directions, one out of the page and one into it, whose fields add between them and which repel. The forces on the two wires are equal and opposite." loading="lazy">
+  <figcaption>Parallel currents in the same direction attract and currents in opposite directions repel, with equal and opposite forces on the two wires.</figcaption>
+</figure>
+
 ## A method for the direction
 
 1. Pick one wire (say B). Use the right-hand grip rule on the other wire (A) to find the direction of A's field **at the position of B**.

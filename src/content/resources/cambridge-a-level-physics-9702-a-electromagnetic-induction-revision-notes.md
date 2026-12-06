@@ -63,6 +63,11 @@ E = BLv                (rod of length L moving at v ⊥ B)
 | Steeper | Larger |
 | Area under E–t graph | Change in flux linkage |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electromagnetic-induction--01-flux-linkage-and-emf-graphs.webp" width="900" height="760" alt="Two graphs on one time axis. Top: flux linkage N phi rising in a straight line, then flat, then falling in a steeper straight line. Bottom: the induced e.m.f. E equals minus the rate of change of flux linkage: a constant value of one sign while the flux linkage rises, zero while it is flat, and a larger constant value of the opposite sign while it falls steeply." loading="lazy">
+  <figcaption>The induced e.m.f. is minus the gradient of the flux-linkage–time graph: constant while it rises, zero when flat, and larger with opposite sign when it falls more steeply.</figcaption>
+</figure>
+
 ## Experiments: what they show
 
 | Observation | Shows |

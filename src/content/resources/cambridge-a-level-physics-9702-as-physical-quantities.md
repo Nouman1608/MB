@@ -59,6 +59,11 @@ A ratio of two quantities of the same kind, such as efficiency, strain or a refr
 
 An answer of "4.2" to "calculate the resistance" is incomplete. Give the unit with every final answer, and carry units through the working of a "show that" question so the evidence is complete.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-physical-quantities--01-number-times-unit.webp" width="900" height="560" alt="A rod of length 45 centimetres is drawn above a ruler marked from 0 to 50 centimetres. Below it the length is written as 0.45 metres, and as the pure numbers 0.45, 45 and 450 when divided by metre, centimetre and millimetre." loading="lazy">
+  <figcaption>A quantity is a number multiplied by a unit: l = 0.45 m means l / m = 0.45, l / cm = 45 and l / mm = 450.</figcaption>
+</figure>
+
 ## Making reasonable estimates
 
 The syllabus asks for estimates of quantities "included within the syllabus". An estimate is a value to one, or at most two, significant figures that is believable for the situation. Two skills are tested: knowing typical values, and combining them in a short calculation.

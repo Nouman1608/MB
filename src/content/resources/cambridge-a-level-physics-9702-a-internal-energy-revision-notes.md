@@ -57,6 +57,11 @@ Five words carry the marks:
 | Gas | Free, fast random motion | Close to zero: molecules far apart |
 | Ideal gas | All the internal energy | Zero: no intermolecular forces between collisions |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-internal-energy--01-molecules-in-each-phase.webp" width="900" height="600" alt="Three panels of molecules. Solid: molecules in a regular grid, vibrating about fixed positions, potential energy most negative. Liquid: molecules close but irregular, moving past one another, potential energy less negative. Gas: widely spaced molecules with long arrows for free fast random motion, potential energy close to zero." loading="lazy">
+  <figcaption>Internal energy is the sum of the random kinetic and potential energies of the molecules: the potential energy is most negative in a solid, less negative in a liquid and close to zero in a gas.</figcaption>
+</figure>
+
 ## Temperature and internal energy
 
 - Thermodynamic temperature is a measure of the **mean** random kinetic energy per molecule.

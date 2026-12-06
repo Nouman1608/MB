@@ -89,6 +89,11 @@ Syllabus example: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H (A: 18 = 18; Z: 9 
 - Fusion (left side) and fission (right side) both move **towards the peak**.
 - Products have higher binding energy per nucleon, so higher total binding energy, so less mass: the difference is released.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-mass-defect-and-nuclear-binding-energy--01-binding-energy-per-nucleon-curve.webp" width="900" height="600" alt="Schematic graph of binding energy per nucleon in megaelectronvolts against nucleon number A, rising steeply from about 1 for hydrogen-2, with a high point of about 7 for helium-4, a broad maximum of about 8.8 near iron at A of about 56, and a gentle fall to about 7.6 for uranium. An arrow labelled fusion points right on the left side of the curve and an arrow labelled fission points left on the right side, both towards the peak." loading="lazy">
+  <figcaption>Binding energy per nucleon peaks at about 8.8 MeV near iron (A ≈ 56). Fusion of light nuclei and fission of heavy nuclei both move towards the peak, so energy is released.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

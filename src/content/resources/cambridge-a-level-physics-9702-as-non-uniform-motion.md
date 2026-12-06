@@ -73,6 +73,11 @@ Velocity (downwards positive) against time is a curve that:
 
 The **gradient at any instant is the acceleration**, so a decreasing gradient shows the decreasing resultant force. The **area under the curve is the distance fallen**. Without air resistance, the graph would be a straight line of gradient g, lying above the curve at all times after release.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-non-uniform-motion--01-falling-velocity-time-graph.webp" width="900" height="580" alt="Velocity against time. A straight line of gradient g rises steeply for free fall with no drag. A curve starts with the same gradient, then flattens and approaches a horizontal dashed line labelled terminal velocity." loading="lazy">
+  <figcaption>With air resistance the gradient starts at g and decreases to zero as drag rises to equal the weight, giving a constant terminal velocity; with no drag the graph would be a straight line of gradient g.</figcaption>
+</figure>
+
 ### Worked example 1: the parachute opens
 
 The skydiver is at terminal velocity when the parachute opens. At that speed the drag on the open parachute is 1500 N.

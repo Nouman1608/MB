@@ -79,6 +79,11 @@ Random errors are reduced by:
 
 A set of readings 5.44, 5.45, 5.44, 5.45 mm taken with a gauge that has an uncorrected +0.03 mm zero error is **precise but not accurate**. Correcting the zero error improves accuracy but does not change the precision.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-errors-and-uncertainties--01-precision-and-accuracy-readings.webp" width="900" height="560" alt="Two number lines with a dashed vertical line marking the true value. On the first, five readings are tightly grouped well to the right of the true value. On the second, five readings are widely spread around the true value." loading="lazy">
+  <figcaption>Precise but inaccurate: readings close together but shifted from the true value by a systematic error. Accurate but imprecise: the mean is near the true value but the scatter is large.</figcaption>
+</figure>
+
 ## Absolute, fractional and percentage uncertainty
 
 If a length is (0.652 ± 0.002) m, then:

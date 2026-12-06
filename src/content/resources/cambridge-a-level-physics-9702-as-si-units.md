@@ -74,6 +74,11 @@ The volt can also be found from V = W/Q (energy per unit charge):
 
 The same result as from V = P/I, as it must be. Getting the same base units by two routes is a good self-check in an exam.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-si-units--01-volt-from-base-units.webp" width="900" height="580" alt="Two boxes, energy in kg m squared per second squared and charge in ampere seconds, with arrows down to a result box showing the volt as kg m squared s to the minus three A to the minus one." loading="lazy">
+  <figcaption>The volt is joule per coulomb: kg m² s⁻² divided by A s gives kg m² s⁻³ A⁻¹.</figcaption>
+</figure>
+
 ## Checking homogeneity
 
 An equation is **homogeneous** when every term has the same base units. A physically correct equation must be homogeneous, so a non-homogeneous equation is certainly wrong.

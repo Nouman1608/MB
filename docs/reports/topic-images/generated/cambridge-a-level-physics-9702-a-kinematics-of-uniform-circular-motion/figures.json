@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-physics-9702-a-kinematics-of-uniform-circular-motion--01-radian-and-angular-speed.webp",
+  "width": 900,
+  "height": 580,
+  "after": "## The radian",
+  "alt": "Left: a circle of radius r with an arc of length s equal to r marked on it; the angle at the centre that it subtends is one radian, about 57.3 degrees, from theta equals s over r. Right: an object moving anticlockwise on a circle of radius r with angle theta turned through, the velocity v along the tangent, angular speed omega equals delta theta over delta t equals 2 pi over T, and linear speed v equals r omega.",
+  "caption": "One radian is the angle at the centre when the arc equals the radius (θ = s/r); an object in uniform circular motion has ω = Δθ/Δt and a tangential speed v = rω.",
+  "bytes": 55334
+ }
+]

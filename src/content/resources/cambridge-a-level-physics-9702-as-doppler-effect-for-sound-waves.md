@@ -84,6 +84,11 @@ You do not need to reproduce this derivation, but it gives the explanation
 that "explain" questions reward: the **wavelength** reaching the observer
 changes, the **speed** of sound does not, so the **frequency** changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-doppler-effect-for-sound-waves--01-moving-source-wavefronts.webp" width="900" height="560" alt="Four circular wavefronts of different sizes whose centres lie progressively further left. A source dot at the right of the pattern moves to the right with a velocity arrow. The circles are bunched together on the right side and spread out on the left." loading="lazy">
+  <figcaption>The source moves towards the observer between emissions, so the wavefronts ahead are closer together (shorter observed wavelength, higher frequency) and those behind are spread out (longer wavelength, lower frequency).</figcaption>
+</figure>
+
 ## Choosing the sign
 
 | Source motion | Wavefronts | Formula | Observed frequency |

@@ -94,6 +94,11 @@ No diffraction calculations beyond finding a wavelength with v = fλ are needed 
 - Gap about λ: wavefronts close to **semicircles** centred on the gap.
 - Round a single edge: wavefronts curve into the region behind the edge, with smaller amplitude there.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-diffraction--01-wavefronts-wide-and-narrow-gap.webp" width="900" height="560" alt="Two ripple-tank diagrams with straight wavefronts approaching a barrier. On the left the gap is several wavelengths wide and the wavefronts pass through almost straight, curving only at their ends. On the right the gap is about one wavelength and the wavefronts emerge as semicircles. Wavefront spacing is the same on both sides of each gap." loading="lazy">
+  <figcaption>A wide gap lets the wavefronts through almost straight, curving only at the ends; a gap about one wavelength wide makes them spread as semicircles. The wavelength is unchanged.</figcaption>
+</figure>
+
 ## Why it matters next
 
 Diffraction at each slit spreads waves so that waves from two slits (or many grating slits) **overlap** and **interfere**.

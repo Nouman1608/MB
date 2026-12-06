@@ -68,6 +68,11 @@ mass m  <--(× M)--  moles n  <--(÷ N_A)--  particles N
 - 1.00 kg of copper (M = 0.0635 kg mol⁻¹): n = 1.00 ÷ 0.0635 = 15.7 mol; N = 15.7 × 6.02 × 10²³ = 9.48 × 10²⁴ atoms.
 - 0.50 g of helium (M = 4.0 g mol⁻¹): n = 0.125 mol; N = 7.5 × 10²² atoms. The same mass of argon (M = 40 g mol⁻¹) has ten times fewer atoms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-the-mole--01-mass-moles-particles-chain.webp" width="900" height="470" alt="Three boxes in a row: mass m of 1.00 kg, moles n of 15.7 mol, and particles N of 9.48 times ten to the 24 atoms. Arrows labelled divide by M and multiply by Avogadro constant lead to the right, with the reverse operations on arrows leading back to the left." loading="lazy">
+  <figcaption>Divide the mass by the molar mass to get moles, then multiply by the Avogadro constant to get particles: 1.00 kg of copper is 15.7 mol, or 9.48 × 10²⁴ atoms.</figcaption>
+</figure>
+
 ## Atoms or molecules?
 
 | Sample | Particles per mole of the substance |

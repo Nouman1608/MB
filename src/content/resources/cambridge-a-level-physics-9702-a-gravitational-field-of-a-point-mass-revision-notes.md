@@ -59,6 +59,11 @@ test mass cancels:                           g = GM / r²   (towards M)
 - g against r (from r = R): steep fall, then flattens towards zero.
 - g against 1/r²: straight line through the origin, **gradient GM**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-field-of-a-point-mass--01-g-against-r-and-inverse-square.webp" width="900" height="590" alt="Two graphs for the field of a point mass or sphere. Left: g against distance r from the centre starting at the surface value g0 at r equals R and falling as 1 over r squared to g0 over 4 at 2R and g0 over 9 at 3R. Right: g against 1 over r squared, a straight line through the origin with gradient GM." loading="lazy">
+  <figcaption>Outside a sphere g = GM/r²: g falls to g₀/4 at 2R and g₀/9 at 3R, and a graph of g against 1/r² is a straight line through the origin with gradient GM.</figcaption>
+</figure>
+
 ## Near the surface
 
 ```

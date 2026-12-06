@@ -129,6 +129,11 @@ This has the form y = mx + c. A graph of maximum kinetic energy (y-axis) against
 
 The line is only real for f > f₀; below that there is no emission, so the part below the axis is drawn dashed or not at all. Different metals give **parallel** lines, displaced along the frequency axis by their different work functions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-photoelectric-effect--01-maximum-ke-against-frequency.webp" width="900" height="600" alt="Graph of maximum kinetic energy against frequency with two parallel straight lines for metals A and B. Each line meets the frequency axis at its threshold frequency f0 and is extended by a dashed line back to the vertical axis at minus the work function. The gradient is h for both metals." loading="lazy">
+  <figcaption>Maximum kinetic energy against frequency is a straight line with gradient h, intercept f₀ on the frequency axis and intercept –Φ on the energy axis; different metals give parallel lines.</figcaption>
+</figure>
+
 ## Worked example 2: from data
 
 For a metal surface, the maximum kinetic energy of photoelectrons is 1.43 × 10⁻¹⁹ J at 7.0 × 10¹⁴ Hz and 3.42 × 10⁻¹⁹ J at 1.0 × 10¹⁵ Hz. Determine the Planck constant, the work function and the threshold frequency.

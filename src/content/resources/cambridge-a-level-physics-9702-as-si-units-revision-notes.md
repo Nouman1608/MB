@@ -67,6 +67,11 @@ The mole (amount of substance) is added in Topic 15. The kilogram is the only ba
 - Electric field strength = F/Q = kg m s⁻² ÷ A s = kg m s⁻³ A⁻¹ (the same as V m⁻¹).
 - Resistivity = RA/L = Ω m = kg m³ s⁻³ A⁻².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-si-units--01-volt-from-base-units.webp" width="900" height="580" alt="Two boxes, energy in kg m squared per second squared and charge in ampere seconds, with arrows down to a result box showing the volt as kg m squared s to the minus three A to the minus one." loading="lazy">
+  <figcaption>The volt is joule per coulomb: kg m² s⁻² divided by A s gives kg m² s⁻³ A⁻¹.</figcaption>
+</figure>
+
 ## Homogeneity
 
 - **Homogeneous**: every term (each side, and each added or subtracted term) has the same base units.
