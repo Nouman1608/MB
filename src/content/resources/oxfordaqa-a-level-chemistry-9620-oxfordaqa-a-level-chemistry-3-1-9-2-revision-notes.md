@@ -68,6 +68,11 @@ For worked examples of lead–acid, nickel–cadmium, button, lithium and fuel c
 - Reduction at the positive electrode uses the electrons.
 - Ions move through the electrolyte to balance charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-9-2--01-alkaline-fuel-cell.webp" width="900" height="870" alt="Alkaline hydrogen-oxygen fuel cell. Hydrogen enters at the negative electrode on the left and oxygen at the positive electrode on the right, with an alkaline electrolyte between them. Electrons flow from the negative to the positive electrode through an external load, and hydroxide ions move through the electrolyte from the positive to the negative electrode. The negative electrode reaction is H2 plus 2OH minus giving 2H2O plus 2 electrons, the positive is O2 plus 2H2O plus 4 electrons giving 4OH minus, and the overall reaction is 2H2 plus O2 giving 2H2O with an EMF of 1.23 volts." loading="lazy">
+  <figcaption>Alkaline H₂–O₂ fuel cell: electrons flow through the load from negative to positive; OH⁻ moves through the electrolyte from positive to negative.</figcaption>
+</figure>
+
 ## Cells to recognise
 
 | Cell | Type | EMF from given data / V | Overall discharge |

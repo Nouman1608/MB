@@ -96,6 +96,11 @@ Ligand charges: H₂O and NH₃ are 0; Cl⁻ is −1.
 
 Method: remove the 4s electrons first, then 3d electrons, until the charge is reached; then count the 3d electrons. Between 1 and 9 means incomplete.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-1--01-incomplete-d-sublevel.webp" width="900" height="726" alt="Five rows of 3d orbital boxes. Ti4+ has 3d0 (empty), not incomplete, TiO2 is white. Ti3+ has one 3d electron, incomplete, coloured compounds. Fe3+ has five 3d electrons, one in each box, incomplete, coloured complexes. Cu2+ has nine 3d electrons, incomplete, coloured complexes such as blue [Cu(H2O)6]2+. Zn2+ has ten 3d electrons, all boxes full, not incomplete, white compounds, so zinc is not a transition metal." loading="lazy">
+  <figcaption>A transition metal atom or ion has an incomplete 3d sub-level: Ti³⁺, Fe³⁺ and Cu²⁺ do; Ti⁴⁺ and Zn²⁺ do not.</figcaption>
+</figure>
+
 ## Where each property is developed
 
 - Complex formation and ligand exchange: [substitution reactions](/resources/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-2-revision-notes/)

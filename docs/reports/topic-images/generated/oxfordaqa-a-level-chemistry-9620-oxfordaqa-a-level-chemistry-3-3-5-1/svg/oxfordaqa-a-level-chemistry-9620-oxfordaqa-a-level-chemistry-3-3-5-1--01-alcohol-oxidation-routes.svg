@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 731" width="900" height="731" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="731" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Oxidation of alcohols</text>
+
+<rect x="50" y="110" width="800" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Acidified potassium dichromate(VI): what each alcohol gives</text>
+<rect x="60" y="175" width="180" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="203.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary alcohol</text>
+<text xml:space="preserve" x="150" y="224.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">propan-1-ol</text>
+<text xml:space="preserve" x="150" y="244.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">OH</tspan></text>
+<rect x="340" y="175" width="180" height="90" rx="12" fill="#e8efe0" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="430" y="203.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Aldehyde</text>
+<text xml:space="preserve" x="430" y="224.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">propanal</text>
+<text xml:space="preserve" x="430" y="244.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">CHO</tspan></text>
+<rect x="640" y="175" width="180" height="90" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="203.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Carboxylic acid</text>
+<text xml:space="preserve" x="730" y="224.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">propanoic acid</text>
+<text xml:space="preserve" x="730" y="244.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">COOH</tspan></text>
+<rect x="60" y="290" width="180" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="318.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary alcohol</text>
+<text xml:space="preserve" x="150" y="339.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">propan-2-ol</text>
+<text xml:space="preserve" x="150" y="359.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH(OH)CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<rect x="340" y="290" width="180" height="90" rx="12" fill="#e8efe0" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="430" y="318.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Ketone</text>
+<text xml:space="preserve" x="430" y="339.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">propanone</text>
+<text xml:space="preserve" x="430" y="359.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COCH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<rect x="60" y="405" width="180" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="444" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Tertiary alcohol</text>
+<text xml:space="preserve" x="150" y="464.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">2-methylbutan-2-ol</text>
+<rect x="340" y="405" width="180" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="430" y="433.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">No oxidation</text>
+<text xml:space="preserve" x="430" y="454.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">stays orange</text>
+<text xml:space="preserve" x="430" y="474.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle"></text>
+<line x1="260" y1="220" x2="340" y2="220" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="300" y="198" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+ [O]</text>
+<text xml:space="preserve" x="300" y="244" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">distil</text>
+<text xml:space="preserve" x="300" y="260" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">as formed</text>
+<line x1="530" y1="220" x2="630" y2="220" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="580" y="198" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+ [O]</text>
+<text xml:space="preserve" x="580" y="244" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">reflux, excess</text>
+<text xml:space="preserve" x="580" y="260" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">oxidant</text>
+<line x1="260" y1="335" x2="340" y2="335" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="300" y="313" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+ [O]</text>
+<line x1="260" y1="450" x2="340" y2="450" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="300" y="428" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+ [O]</text>
+<text xml:space="preserve" x="450" y="532" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Colour change when oxidation occurs: orange (Cr<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">7</tspan><tspan xml:space="preserve" dy="-9.6" font-size="12.48">2−</tspan><tspan xml:space="preserve" dy="6.4">) to green (Cr</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">3+</tspan><tspan xml:space="preserve" dy="6.4">)</tspan></text>
+<rect x="50" y="587" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="619" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Aldehydes (not ketones) give a red precipitate with warm Fehling's solution and a silver</text>
+<text xml:space="preserve" x="70" y="645" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">mirror with warm Tollens' reagent. Distilling off the aldehyde as it forms stops further</text>
+<text xml:space="preserve" x="70" y="671" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">oxidation to the acid.</text>
+</svg>

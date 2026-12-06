@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-8-2--01-dg-against-t.webp",
+  "width": 900,
+  "height": 810,
+  "after": "## How ∆G varies with temperature: graphs",
+  "alt": "Graph of delta G against temperature showing four straight lines. With delta H negative and delta S positive the line stays below zero, so the reaction is feasible at all temperatures. With delta H positive and delta S negative the line stays above zero, so it is never feasible. With both positive the line slopes down and crosses zero at T equals delta H over delta S, feasible above that temperature. With both negative the line slopes up and crosses zero at the same expression, feasible below that temperature.",
+  "caption": "ΔG against T for the four sign combinations of ΔH and ΔS; crossings with ΔG = 0 mark T = ΔH/ΔS.",
+  "bytes": 79710
+ }
+]

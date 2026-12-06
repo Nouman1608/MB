@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading volumes from a balanced equation</text>
+
+<rect x="50" y="110" width="800" height="70" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="156" font-size="30" font-weight="700" fill="#2e6b62" text-anchor="middle">C<tspan xml:space="preserve" dy="6" font-size="23.4">3</tspan><tspan xml:space="preserve" dy="-6">H</tspan><tspan xml:space="preserve" dy="6" font-size="23.4">8</tspan><tspan xml:space="preserve" dy="-6"> + 5O</tspan><tspan xml:space="preserve" dy="6" font-size="23.4">2</tspan><tspan xml:space="preserve" dy="-6"> → 3CO</tspan><tspan xml:space="preserve" dy="6" font-size="23.4">2</tspan><tspan xml:space="preserve" dy="-6"> + 4H</tspan><tspan xml:space="preserve" dy="6" font-size="23.4">2</tspan><tspan xml:space="preserve" dy="-6">O</tspan></text>
+<rect x="50" y="200" width="800" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="236" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Gases at the same temperature and pressure: volume ratio = mole ratio</text>
+<text xml:space="preserve" x="70" y="296" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">C<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">H</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">8</tspan></text>
+<rect x="170" y="262" width="90" height="48" rx="6" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="274" y="295" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">50 cm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">  (1 part)</tspan></text>
+<text xml:space="preserve" x="70" y="362" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">O<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<rect x="170" y="328" width="90" height="48" rx="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="266" y="328" width="90" height="48" rx="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="362" y="328" width="90" height="48" rx="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="458" y="328" width="90" height="48" rx="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="554" y="328" width="90" height="48" rx="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="658" y="361" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">250 cm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">  (5 parts)</tspan></text>
+<text xml:space="preserve" x="70" y="428" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">CO<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<rect x="170" y="394" width="90" height="48" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="266" y="394" width="90" height="48" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="362" y="394" width="90" height="48" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="466" y="427" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">150 cm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">  (3 parts)</tspan></text>
+<text xml:space="preserve" x="70" y="466" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Each block is 50 cm<tspan xml:space="preserve" dy="-6" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="6">. Water is not drawn as a gas volume.</tspan></text>
+<rect x="50" y="522" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="554" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">50 cm<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of propane needs 5 × 50 = 250 cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> and gives 3 × 50 = 150 cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of CO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">. This</tspan></text>
+<text xml:space="preserve" x="70" y="580" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">shortcut works only for gases.</text>
+</svg>

@@ -84,6 +84,11 @@ The common wrong answer, [Ar] 3d³ 4s², comes from removing 3d electrons first.
 
 The sub-shell that receives the last electron in the filling order names the block: Groups 1 and 2 (with helium) are the s block, Groups 13 to 18 (except helium) the p block, and scandium to zinc in Period 4 the d block. This lets you write any configuration up to Z = 36 by reading across the Periodic Table.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-1-3--01-filling-order-potassium.webp" width="900" height="728" alt="Orbital box diagram, energy increasing upwards, for potassium with 19 electrons. From the bottom: 1s one box with two electrons, 2s one box with two, 2p three boxes each with two, 3s one box with two, 3p three boxes each with two, 4s one box with one electron, 3d five empty boxes, 4p three empty boxes. The 4s sub-shell sits below 3d." loading="lazy">
+  <figcaption>Orbital boxes for potassium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹, with 4s filling before 3d.</figcaption>
+</figure>
+
 ## Ionisation energies
 
 **First ionisation energy** is the energy needed to remove one mole of electrons from one mole of gaseous atoms to form one mole of gaseous 1+ ions.

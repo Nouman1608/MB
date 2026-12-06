@@ -95,6 +95,11 @@ pH = −log₁₀(1.71 × 10⁻⁷) = 6.77
 
 The pH is below 7, yet the water is **neutral**, because [H⁺] = [OH⁻]. At 10 °C, the same method gives pH 7.27, and the water is still neutral.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-3--01-kw-pure-water.webp" width="900" height="790" alt="Graph of the pH of pure water against temperature. At 10 degrees Celsius Kw is 2.92 times 10 to the minus 15 and pH is 7.27. At 25 degrees Kw is 1.00 times 10 to the minus 14 and pH is 7.00. At 40 degrees Kw is 2.92 times 10 to the minus 14 and pH is 6.77. Pure water is neutral at every temperature because hydrogen ion and hydroxide ion concentrations are equal." loading="lazy">
+  <figcaption>Pure water: Kw rises with temperature (2.92 × 10⁻¹⁵, 1.00 × 10⁻¹⁴, 2.92 × 10⁻¹⁴ mol² dm⁻⁶) so pH falls (7.27, 7.00, 6.77) but it stays neutral.</figcaption>
+</figure>
+
 ## pH of a strong base
 
 A strong base is completely dissociated, so [OH⁻] comes straight from its concentration. Kw then gives [H⁺]:

@@ -159,6 +159,11 @@ The three reasons the specification asks for:
 - Cream precipitate, insoluble in dilute but soluble in concentrated ammonia: **AgBr**, so R contains **Br⁻**.
 - Chlorine is a stronger oxidising agent than bromine, so it oxidises Br⁻ to orange Br₂: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-3-1--01-silver-nitrate-test.webp" width="900" height="686" alt="Table of the silver nitrate test after adding dilute nitric acid. Fluoride gives no precipitate because silver fluoride is soluble. Chloride gives white AgCl, which dissolves in dilute and concentrated ammonia. Bromide gives cream AgBr, which stays in dilute ammonia but dissolves in concentrated ammonia. Iodide gives yellow AgI, which stays in both. Ionic equation Ag+(aq) + X-(aq) gives AgX(s). AgCl + 2NH3 gives [Ag(NH3)2]+ + Cl-." loading="lazy">
+  <figcaption>Silver nitrate test: AgCl white, dissolves in dilute NH₃; AgBr cream, dissolves only in concentrated NH₃; AgI yellow, dissolves in neither; fluoride gives no precipitate.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Breaking X–X bonds to explain boiling points.

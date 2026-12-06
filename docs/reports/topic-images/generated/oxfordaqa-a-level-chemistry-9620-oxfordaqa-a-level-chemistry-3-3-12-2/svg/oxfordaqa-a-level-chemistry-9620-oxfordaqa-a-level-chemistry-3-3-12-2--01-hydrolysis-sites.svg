@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why polyesters hydrolyse but polyalkenes do not</text>
+
+<rect x="50" y="110" width="330" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Polyalkene: not hydrolysed</text>
+<rect x="395" y="110" width="455" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="415" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Polyester or polyamide: hydrolysed</text>
+<path d="M85,270 L125,240 L165,270 L205,240 L245,270 L285,240 L325,270" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="215" y="322" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">only C–C and C–H bonds</text>
+<text xml:space="preserve" x="215" y="344" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">non-polar: no δ+ carbon</text>
+<text xml:space="preserve" x="215" y="378" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">no site for a nucleophile</text>
+<line x1="654.5" y1="265.0" x2="654.5" y2="205.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="645.5" y1="265.0" x2="645.5" y2="205.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="650" cy="190" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="650" y="197.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<line x1="637.3" y1="270.9" x2="585.0" y2="295.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="570" y="308" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">R</text>
+<line x1="662.7" y1="270.9" x2="702.3" y2="289.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="728" cy="302" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="728" y="309.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<line x1="740.1" y1="295.0" x2="764.6" y2="281.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="790" y="282" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">R′</text>
+<circle cx="650" cy="265" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="650" y="272.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="698" y="250" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">δ+</text>
+<text xml:space="preserve" x="692" y="192" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">δ−</text>
+<text xml:space="preserve" x="425" y="168" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O or OH</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<path d="M470,178 Q520,230 628,252" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="622" y="385" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">polar C=O: δ+ carbon attacked by H<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">O or OH</tspan><tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan></text>
+<rect x="50" y="430" width="800" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="466" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Terylene hydrolysis products</text>
+<rect x="70" y="480" width="370" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="255" y="514.6" font-size="13.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Hot dilute acid</text>
+<text xml:space="preserve" x="255" y="532.825" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">benzene-1,4-dicarboxylic acid + ethane-1,2-diol</text>
+<rect x="460" y="480" width="370" height="80" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="645" y="514.6" font-size="13.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Hot aqueous NaOH</text>
+<text xml:space="preserve" x="645" y="532.825" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">sodium benzene-1,4-dicarboxylate + ethane-1,2-diol</text>
+<rect x="50" y="632" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">In acid, amines are protonated; in alkali, acids are deprotonated. Polyalkenes are not</text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">biodegradable because they have no δ+ site; polyesters and polyamides are, slowly.</text>
+</svg>

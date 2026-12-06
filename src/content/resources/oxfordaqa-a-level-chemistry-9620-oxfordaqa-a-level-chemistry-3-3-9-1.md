@@ -100,6 +100,11 @@ The acid catalyst speeds up the approach to equilibrium but does not change its 
 
 The titration also measures the sulfuric acid catalyst, which is why a separate blank titration is subtracted. Missing that step makes the acid amount too large and Kc too small.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-9-1--01-ester-formation.webp" width="900" height="766" alt="Esterification of propanoic acid, CH3CH2COOH, with methanol, CH3OH, using concentrated sulfuric acid as catalyst and warming, in equilibrium with the ester methyl propanoate and water. The ester is split into an acid part, CH3CH2CO, and an alcohol part, CH3, joined by an oxygen as the ester link. Below, hydrolysis of CH3COOCH(CH3)2 with dilute acid under reflux is an incomplete equilibrium giving CH3COOH and (CH3)2CHOH, while hydrolysis with NaOH under reflux is complete, giving CH3COONa and (CH3)2CHOH." loading="lazy">
+  <figcaption>Esterification is an equilibrium; alkaline hydrolysis of an ester goes to completion because the carboxylate cannot re-form the ester.</figcaption>
+</figure>
+
 ## Uses of esters
 
 The specification names four uses. Learn one reason for each.

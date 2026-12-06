@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 746" width="900" height="746" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="746" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which bond absorbs where</text>
+
+<rect x="50" y="110" width="800" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Infrared absorption ranges (data booklet)</text>
+<rect x="618.5714285714286" y="160" width="211.42857142857144" height="300" rx="6" fill="#f1f4e6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="724.2857142857142" y="168" font-size="14.5" font-weight="700" fill="#8a6d0d" text-anchor="middle">fingerprint region</text>
+<text xml:space="preserve" x="724.2857142857142" y="186" font-size="13.5" font-weight="400" fill="#8a6d0d" text-anchor="middle">(below about 1500)</text>
+<rect x="185.14285714285714" y="205" width="67.65714285714287" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="262.8" y="221" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">O–H alcohol  3230–3550: broad</text>
+<rect x="195.71428571428572" y="236" width="42.28571428571428" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="248" y="252" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">N–H  3300–3500: medium</text>
+<rect x="238" y="267" width="95.14285714285711" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="343.1428571428571" y="283" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C–H  2850–3300: almost always</text>
+<rect x="301.42857142857144" y="298" width="105.71428571428567" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="417.1428571428571" y="314" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">O–H acid  2500–3000: very broad</text>
+<rect x="457.8857142857143" y="329" width="8.457142857142856" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="476.34285714285716" y="345" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C≡N  2220–2260: sharp</text>
+<rect x="565.7142857142858" y="360" width="14.799999999999955" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="555.7142857142858" y="376" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="end">C=O  1680–1750: strong, sharp</text>
+<rect x="580.5142857142857" y="391" width="12.685714285714312" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="603.2" y="407" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C=C  1620–1680: medium/weak</text>
+<rect x="660.8571428571429" y="422" width="63.42857142857133" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="650.8571428571429" y="438" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="end">C–O  1000–1300: fingerprint region</text>
+<line x1="90" y1="460" x2="830" y2="460" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="460" x2="90" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="90" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4000</text>
+<line x1="195.71428571428572" y1="460" x2="195.71428571428572" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="195.71428571428572" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3500</text>
+<line x1="301.42857142857144" y1="460" x2="301.42857142857144" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="301.42857142857144" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3000</text>
+<line x1="407.1428571428571" y1="460" x2="407.1428571428571" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="407.1428571428571" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2500</text>
+<line x1="512.8571428571429" y1="460" x2="512.8571428571429" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="512.8571428571429" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2000</text>
+<line x1="618.5714285714286" y1="460" x2="618.5714285714286" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="618.5714285714286" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1500</text>
+<line x1="724.2857142857142" y1="460" x2="724.2857142857142" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="724.2857142857142" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1000</text>
+<line x1="830" y1="460" x2="830" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="830" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">500</text>
+<text xml:space="preserve" x="450" y="512" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">wavenumber / cm<tspan xml:space="preserve" dy="-6" font-size="11.7">−1</tspan><tspan xml:space="preserve" dy="6"> (decreasing to the right)</tspan></text>
+<rect x="50" y="602" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A broad O–H band with no C=O suggests an alcohol; C=O with no O–H suggests an aldehyde or</text>
+<text xml:space="preserve" x="70" y="660" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ketone; a very broad O–H plus C=O suggests a carboxylic acid. Use presence and absence of</text>
+<text xml:space="preserve" x="70" y="686" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bands together.</text>
+</svg>

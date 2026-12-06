@@ -66,6 +66,11 @@ In addition polymerisation, the C=C of each monomer opens and the monomers join 
 
 In (a) the methyl groups are **side groups**, one on each backbone carbon. The backbone is only the two carbons that were in C=C, so the repeating unit is –CH(CH₃)–CH(CH₃)–, not a four-carbon chain. This is a common place to lose the mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-3--01-propene-repeating-unit.webp" width="900" height="760" alt="Propene, CH2=CHCH3, with n molecules joining by addition polymerisation to give poly(propene), drawn as a bracketed repeating unit with a two-carbon backbone, a hydrogen on each carbon, and a methyl group on one carbon, with extension bonds through the brackets and the subscript n. A second panel shows that poly(chloroethene) of Mr 1.25 times 10 to the 5 divided by monomer Mr 62.5 gives 2000 repeating units, or 4000 backbone carbons." loading="lazy">
+  <figcaption>Propene to poly(propene): C=C becomes C–C, giving a two-carbon repeating unit; chain length = polymer Mr ÷ monomer Mr.</figcaption>
+</figure>
+
 ## From a section of chain to the repeating unit and monomer
 
 1. Find the shortest two-carbon pattern that repeats along the backbone.

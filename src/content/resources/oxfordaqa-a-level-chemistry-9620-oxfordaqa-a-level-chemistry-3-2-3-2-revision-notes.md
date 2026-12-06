@@ -46,6 +46,11 @@ The [chlorine and chlorate(I) study guide](/resources/oxfordaqa-a-level-chemistr
 | Cl₂ + water in sunlight | 2Cl₂ + 2H₂O → 4H⁺ + 4Cl⁻ + O₂ | 0 → −1; O goes −2 → 0 | redox, not disproportionation |
 | Cl₂ + cold, dilute NaOH | Cl₂ + 2NaOH → NaCl + NaClO + H₂O (ionic: Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O) | 0 → −1 and +1 | disproportionation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-3-2--01-disproportionation.webp" width="900" height="696" alt="Oxidation-state ladder for chlorine: Cl2 at 0 in the middle, chlorate(I) ClO- at +1 above (oxidised, 0 to +1) and chloride Cl- at -1 below (reduced, 0 to -1). Equations: Cl2 + 2OH- gives Cl- + ClO- + H2O with cold dilute NaOH, giving sodium chlorate(I) used as bleach and for disinfecting; and Cl2 + H2O in equilibrium with HCl + HClO, where chloric(I) acid kills bacteria in water treatment." loading="lazy">
+  <figcaption>Chlorine disproportionates: 0 → +1 (ClO⁻, oxidised) and 0 → −1 (Cl⁻, reduced) in the same reaction.</figcaption>
+</figure>
+
 ## Observations and facts
 
 - Chlorine water is pale green and acidic.

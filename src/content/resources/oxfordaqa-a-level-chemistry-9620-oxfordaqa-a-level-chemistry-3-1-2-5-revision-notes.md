@@ -66,6 +66,11 @@ For two reactant quantities, check which is limiting first: divide each amount b
 - From moles: V = nRT ÷ p (SI units).
 - Gases only, at the same T and p: volume ratio = mole ratio. 50 cm³ of propane, C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, needs 250 cm³ of O₂ and gives 150 cm³ of CO₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-5--01-gas-volume-ratio.webp" width="900" height="640" alt="The equation C3H8 + 5O2 gives 3CO2 + 4H2O. Bars of equal blocks, each block 50 cm3, show propane as one block (50 cm3), oxygen as five blocks (250 cm3) and carbon dioxide as three blocks (150 cm3), because for gases at the same temperature and pressure the volume ratio equals the mole ratio." loading="lazy">
+  <figcaption>50 cm³ of propane needs 250 cm³ of oxygen and gives 150 cm³ of carbon dioxide.</figcaption>
+</figure>
+
 ## Yield and atom economy compared
 
 | | Percentage yield | Percentage atom economy |

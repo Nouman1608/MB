@@ -66,6 +66,11 @@ Practice values (Ar: H 1.0, C 12.0, N 14.0, O 16.0, Na 23.0, Al 27.0, P 31.0, S 
 | Na₂CO₃·10H₂O | 2(23.0) + 12.0 + 13(16.0) + 20(1.0) | 286.0 |
 | Fe₂(SO₄)₃ | 2(55.8) + 3(32.1) + 12(16.0) | 399.9 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-1--01-mr-hydrate-bar.webp" width="900" height="580" alt="A bar split into segments adds up the relative formula mass of CuSO4.5H2O: Cu 63.5, S 32.1, four O at 64.0, five O at 80.0 and ten H at 10.0. CuSO4 totals 159.6 and 5H2O totals 90.0. Mr is 63.5 plus 32.1 plus 9 times 16.0 plus 10 times 1.0, which is 249.6, and water is 36.1 percent of the mass." loading="lazy">
+  <figcaption>Mr of CuSO₄·5H₂O = 249.6: the water of crystallisation contributes 90.0, which is 36.1%.</figcaption>
+</figure>
+
 ## Reverse problems
 
 - **Unknown element in a formula:** subtract the known atoms from Mr, divide by the number of unknown atoms. M₂O₃ with Mr 159.6: (159.6 − 48.0) ÷ 2 = 55.8, so M is iron.

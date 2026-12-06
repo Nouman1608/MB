@@ -118,6 +118,11 @@ Replacing one outer atom breaks the symmetry even if the shape barely changes:
 - NF₃ has three bonding pairs and one lone pair, so it is pyramidal [shape].
 - The three N–F dipoles all point down and away from the lone pair, so they do not cancel: NF₃ has a permanent dipole [conclusion linked to shape].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-6--01-bf3-against-nf3.webp" width="900" height="696" alt="Two molecules each with three polar bonds to fluorine and bond dipole arrows pointing from the central atom to each fluorine. BF3 is trigonal planar with no lone pair on boron, so the dipoles cancel and it is non-polar. NF3 is pyramidal with a lone pair on nitrogen, so the dipoles do not cancel and it is polar." loading="lazy">
+  <figcaption>BF₃ is trigonal planar and non-polar; NF₃ is pyramidal and polar, although both have three polar bonds to fluorine.</figcaption>
+</figure>
+
 ## Evidence for a permanent dipole
 
 A thin stream of a polar liquid, such as water or trichloromethane, bends towards a charged rod whichever charge the rod carries: the molecules turn so that their oppositely charged end faces the rod. A stream of a non-polar liquid, such as tetrachloromethane or hexane, is not noticeably deflected.

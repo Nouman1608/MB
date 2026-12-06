@@ -85,6 +85,11 @@ Always identify the limiting reagent from the amounts before sketching a second 
 
 **Reactant concentration against time** falls steeply at first, then more slowly, flattening towards zero (or towards a constant if the reactant is in excess).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-4--01-product-time-graph.webp" width="900" height="750" alt="Graph of amount of product against time with three curves. The original experiment rises steeply to a plateau. Lowering the concentration of a reactant in excess gives a less steep curve that reaches the same final amount. Lowering the concentration of the limiting reactant gives a less steep curve that levels off at a smaller final amount." loading="lazy">
+  <figcaption>Lower concentration: less steep at the start. Final amount unchanged if the reactant is in excess, smaller if it is limiting.</figcaption>
+</figure>
+
 ## Maxwell–Boltzmann and concentration
 
 - For a fixed volume, a more concentrated sample gives a curve **taller at every energy by the same factor**.

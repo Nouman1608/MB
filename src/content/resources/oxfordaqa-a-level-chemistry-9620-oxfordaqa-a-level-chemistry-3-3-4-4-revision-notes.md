@@ -87,6 +87,11 @@ These notes condense **3.3.4.4 Epoxyethane** from section 3.3.4 Alkenes of the O
 
 **Counting units in a surfactant:** n = (Mr product − Mr alcohol) ÷ 44.0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-4--01-epoxyethane-water-mechanism.webp" width="900" height="766" alt="Mechanism of epoxyethane with water in four numbered curly arrows. Arrow 1 goes from a lone pair on the oxygen of water to a delta-plus ring carbon. Arrow 2 goes from the ring C-O bond to the ring oxygen, opening the ring and giving an intermediate with O minus at one end and O plus H2 at the other. Arrow 3 goes from a lone pair on O minus to a hydrogen on O plus, and arrow 4 from the O-H bond to the oxygen, giving ethane-1,2-diol, HOCH2CH2OH." loading="lazy">
+  <figcaption>Epoxyethane + water: arrows 1 and 2 open the strained ring, arrows 3 and 4 transfer a proton to give ethane-1,2-diol.</figcaption>
+</figure>
+
 ## Recall: importance of products
 
 - **Ethane-1,2-diol:** antifreeze (lowers the freezing point of engine coolant); monomer for polyesters. Toxic if swallowed, so careful disposal matters.

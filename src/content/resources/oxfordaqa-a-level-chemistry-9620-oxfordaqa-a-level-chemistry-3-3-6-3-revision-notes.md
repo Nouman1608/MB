@@ -58,6 +58,11 @@ These notes condense **3.3.6.3 Infrared spectroscopy** from section 3.3.6 Organi
 | C=C | 1620–1680 | medium/weak |
 | C–O | 1000–1300 | fingerprint region |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-3--01-ir-ranges.webp" width="900" height="746" alt="Chart of infrared absorption ranges in cm-1 from 4000 on the left to 500 on the right. O-H alcohol 3230 to 3550 broad; N-H 3300 to 3500 medium; C-H 2850 to 3300 almost always seen; O-H acid 2500 to 3000 very broad; C triple bond N 2220 to 2260 sharp; C=O 1680 to 1750 strong and sharp; C=C 1620 to 1680 medium or weak; C-O 1000 to 1300 in the fingerprint region, which is shaded below about 1500." loading="lazy">
+  <figcaption>Infrared absorption ranges for the bonds in the data booklet; the fingerprint region lies below about 1500 cm⁻¹.</figcaption>
+</figure>
+
 ## Recall: reading order
 
 1. Above 3000: alcohol O–H? N–H?

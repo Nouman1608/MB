@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-4--01-hf-bond-enthalpy-levels.webp",
+  "width": 900,
+  "height": 710,
+  "after": "## The calculation",
+  "alt": "Energy level diagram for H2(g) + F2(g) forming 2HF(g). Breaking the H-H bond (436) and the F-F bond (158) takes the reactants up by 594 kilojoules per mole to gaseous atoms 2H + 2F. Forming two H-F bonds releases 2x, taking the atoms down to 2HF, which is 542 below the reactants. So 594 minus 2x equals minus 542, and x, the H-F bond enthalpy, is 568 kilojoules per mole.",
+  "caption": "H₂ + F₂ → 2HF, ΔH = −542: (436 + 158) − 2x = −542 gives x = 568 kJ mol⁻¹ for H–F.",
+  "bytes": 80390
+ }
+]
