@@ -78,6 +78,11 @@ that end in A**.
 
 The tree makes the denominator visible, which is where most errors happen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-13--01-quiz-tree.webp" width="900" height="580" alt="A tree diagram for a quiz contestant. She knows the answer to 60% of questions and then answers correctly; otherwise she guesses with probability 0.25 of being right. The correct branches give 0.6 and 0.1, so P(correct) = 0.7 and P(knew given correct) = 0.6/0.7 = 6/7." loading="lazy">
+  <figcaption>Quiz tree: knew and correct 0.6, guessed and correct 0.1, so P(knew | correct) = 0.6/0.7 = 6/7.</figcaption>
+</figure>
+
 ## Worked example 1: two events
 
 A student takes the bus to school on 70% of days and walks on the rest. When she takes the bus she is

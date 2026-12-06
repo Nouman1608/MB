@@ -61,6 +61,11 @@ These notes condense section 2.9 of the IB *Mathematics: analysis and approaches
 
 **Quick example.** Without a calculator, 3^(−2) = 1/9 < 2^(−2) = 1/4, so for negative x the smaller base gives the higher graph.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-9--01-exp-log-reflection.webp" width="900" height="585" alt="Graphs of y = e^x and y = ln x on equal axes with the dashed line y = x. The two curves are mirror images in that line and never meet. e^x passes through (0, 1) with asymptote y = 0; ln x passes through (1, 0) with asymptote x = 0." loading="lazy">
+  <figcaption>eˣ and ln x are reflections of each other in y = x, so they never meet.</figcaption>
+</figure>
+
 ## Transformed graphs: tracking the asymptote
 
 | Function | Asymptote | Domain or range |

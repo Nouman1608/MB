@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-2-2--01-domain-range.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## Worked example 2: a restricted domain",
+  "alt": "Graph of f(x) = 1 − x² from x = −2 to x = 1 with closed end points (−2, −3) and (1, 0) and the vertex (0, 1). The domain is marked on the x-axis and the range from −3 to 1 on the y-axis.",
+  "caption": "f(x) = 1 − x² on −2 ≤ x ≤ 1: the end values are −3 and 0 and the vertex (0, 1) is inside the domain, so −3 ≤ f(x) ≤ 1.",
+  "bytes": 45996
+ }
+]

@@ -122,6 +122,11 @@ Range: y ≤ 5 − 2√2  or  y ≥ 5 + 2√2
 
 So there is a local maximum value 5 − 2√2 ≈ 2.17 on the left branch and a local minimum value 5 + 2√2 ≈ 7.83 on the right branch. Values strictly between them are never taken.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-13--01-oblique-asymptote.webp" width="900" height="660" alt="Graph of y = (x² − 5x + 2)/(x + 1) on equal axes with the vertical asymptote x = −1 and the oblique asymptote y = x − 6, both dashed. The right-hand branch lies above the oblique asymptote and the left-hand branch below it; the curve never meets either line." loading="lazy">
+  <figcaption>y = (x² − 5x + 2)/(x + 1) = x − 6 + 8/(x + 1): asymptotes x = −1 and y = x − 6; for x > −1 the curve is above the oblique asymptote.</figcaption>
+</figure>
+
 ## A sketching checklist
 
 1. Cancel any common factor.

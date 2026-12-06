@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-4-9--01-normal-tail-and-middle.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## Diagrammatic representation",
+  "alt": "Two normal curves for X ~ N(12.4, 1.8 squared). Left: the area to the right of 15 is shaded, P(X > 15) = 0.0743. Right: the middle 90% lies between 9.44 and 15.4, with area 0.05 in each tail.",
+  "caption": "X ~ N(12.4, 1.8²): P(X > 15) = 0.0743, and the middle 90% runs from 9.44 to 15.4.",
+  "bytes": 51276
+ }
+]

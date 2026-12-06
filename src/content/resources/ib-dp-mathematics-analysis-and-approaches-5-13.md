@@ -115,6 +115,11 @@ Example 2 by series: eˣ − 1 − x = x²/2 + x³/6 + …, so the quotient is 1
 
 **Which method?** Series are usually faster when several applications of l'Hôpital would be needed, or when the numerator is a difference of nearly equal quantities, as in example 5. l'Hôpital's rule is the only option for x → ∞, and is often simplest for a single application. If a question says "using l'Hôpital's rule", you must use it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-13--01-maclaurin-limit.webp" width="900" height="470" alt="Graph of y = (ln(1 + x) − x)/x², which is not defined at x = 0. The curve approaches the value −1/2 from both sides, shown by a dashed line and an open circle at x = 0. A panel shows the series for the numerator, −x²/2 + x³/3 − …, divided by x² to give −1/2 + x/3 − …, so the limit is −1/2." loading="lazy">
+  <figcaption>Series for ln(1 + x) show (ln(1 + x) − x)/x² = −1/2 + x/3 − …, so the limit as x → 0 is −1/2; the graph has a hole at x = 0.</figcaption>
+</figure>
+
 ## Unknown constants
 
 ### Worked example 6

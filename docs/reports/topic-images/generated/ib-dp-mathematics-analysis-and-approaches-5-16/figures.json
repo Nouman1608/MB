@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-16--01-substitution-limits.webp",
+  "width": 900,
+  "height": 530,
+  "after": "### Worked example 3 (calculator-free): an exponential substitution",
+  "alt": "Two graphs with the same shaded area. On the left, y = eˣ/(e²ˣ + 1) from x = 0 to x = ln √3. On the right, after the substitution u = eˣ, y = 1/(u² + 1) from u = 1 to u = √3. Both areas equal π/12, which is π/3 minus π/4.",
+  "caption": "With u = eˣ the limits 0 and ln √3 become 1 and √3, and ∫ 1/(u² + 1) du = π/3 − π/4 = π/12 gives the same area as the original integral.",
+  "bytes": 57328
+ }
+]

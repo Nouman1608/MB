@@ -35,6 +35,11 @@ These notes condense **section 5.8 of IB DP Mathematics: Analysis and Approaches
 - **Cubics:** at most two turning points and exactly one point of inflexion, halfway between the turning points when they exist.
 - **Global versus local:** on a closed interval, compare the values at stationary points with the values at the end points.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-8--01-stationary-points.webp" width="900" height="540" alt="Three sketches of a stationary point with a horizontal tangent. A local maximum where f′ goes from positive to negative; a local minimum where f′ goes from negative to positive, with the note that for f(x) = x⁴ the second derivative is zero at the minimum; and a stationary point of inflexion where f′ is zero but does not change sign." loading="lazy">
+  <figcaption>The first derivative test: f′ going + to − is a maximum, − to + a minimum, and no sign change a stationary point of inflexion.</figcaption>
+</figure>
+
 ## Optimisation checklist
 
 1. Variables defined; diagram if geometric.

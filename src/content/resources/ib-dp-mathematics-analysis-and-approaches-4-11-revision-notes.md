@@ -84,6 +84,11 @@ For a table with rows B and B′ and columns A and A′, writing n(·) for a cou
 | P(B given A) | cell in row B, column A | column total for A |
 | P(A ∩ B) | cell in row B, column A | grand total |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-11--01-independence-tree.webp" width="900" height="540" alt="A tree diagram and a table for a class of 30. Of 12 French students, 4 study Spanish (1/3); of 18 not studying French, 6 study Spanish (1/3). Both equal P(Spanish) = 10/30 = 1/3, so the events are independent." loading="lazy">
+  <figcaption>Class of 30: P(S | F) = 4/12 = 1/3 and P(S | F′) = 6/18 = 1/3, both equal to P(S) = 10/30, so the events are independent.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Trap: the swapped conditional.** "The probability that a late commuter came by car" is

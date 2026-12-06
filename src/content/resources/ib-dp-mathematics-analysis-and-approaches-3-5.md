@@ -48,6 +48,11 @@ Immediate consequences:
 - tan θ is the gradient of OP.
 - On a circle of radius r, the point at angle θ is (r cos θ, r sin θ).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-5--01-unit-circle-exact.webp" width="900" height="585" alt="The unit circle on equal axes with the points at angles pi over 6, pi over 4, pi over 3 and 2 pi over 3 labelled with their exact coordinates, and the letters all, sin, tan and cos marking which ratios are positive in each quadrant." loading="lazy">
+  <figcaption>Points (cos θ, sin θ) on the unit circle: π/6 is (√3/2, 1/2), π/4 is (√2/2, √2/2), π/3 is (1/2, √3/2), 2π/3 is (−1/2, √3/2).</figcaption>
+</figure>
+
 ## The line through the origin
 
 Because tan θ is the gradient of OP, the straight line through the origin making angle θ with the positive x-axis is **y = x tan θ**.

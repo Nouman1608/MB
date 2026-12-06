@@ -75,6 +75,11 @@ z = r^(1/n) cis((θ + 2kπ)/n), k = 0, 1, …, n − 1.
 
 **Rational exponents.** w^(p/q) (lowest terms) has q values: (q-th roots of w) raised to the power p.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-14--01-cube-roots-of-27.webp" width="900" height="580" alt="Argand diagram on equal axes showing the three solutions of z³ = 27 as the corners of a regular triangle on a circle of radius 3: the roots 3, −3/2 + (3√3/2)i and −3/2 − (3√3/2)i. The angle between consecutive roots is 2π/3." loading="lazy">
+  <figcaption>The solutions of z³ = 27 are 3, −3/2 + (3√3/2)i and −3/2 − (3√3/2)i: three points of modulus 3, 2π/3 apart, forming a regular triangle.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

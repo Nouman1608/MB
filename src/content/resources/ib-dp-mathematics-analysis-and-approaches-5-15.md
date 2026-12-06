@@ -148,6 +148,11 @@ Every integral in this section can be checked in a few seconds by differentiatin
 
 ∫ 1/(1 + x²) dx = arctan x + C describes infinitely many curves, all vertical translations of y = arctan x. A point picks one: if f′(x) = 1/(1 + x²) and f(1) = π, then π/4 + C = π, so f(x) = arctan x + 3π/4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-15--01-arctan-family.webp" width="900" height="550" alt="Graphs of y = arctan x (dashed) and y = arctan x + 3π/4, which is the same curve shifted up by 3π/4 so that it passes through (1, π). A panel shows π/4 + C = π giving C = 3π/4." loading="lazy">
+  <figcaption>The antiderivatives of 1/(1 + x²) are arctan x + C; the one through (1, π) has C = 3π/4, so f(x) = arctan x + 3π/4.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Sign errors on the "co-" functions, or on arccos.

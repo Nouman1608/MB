@@ -62,6 +62,11 @@ Compare the signs of v and a.
 
 Same signs: speed increasing. Opposite signs: speed decreasing. A particle with a = −4 and v = −10 is getting faster.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-9--01-kinematics-chain.webp" width="900" height="600" alt="A diagram linking displacement s, velocity v and acceleration a. Differentiating moves from s to v to a; integrating, with a constant each time, moves back. Below, displacement is the integral of v, distance is the integral of the size of v, speed is the size of v, and a particle speeds up when v and a have the same sign." loading="lazy">
+  <figcaption>Differentiate s to get v and a; integrate with a boundary condition to go back. Displacement is ∫ v dt, distance is ∫ |v| dt, and speed is |v|.</figcaption>
+</figure>
+
 ## Worked example 1 (calculator-free): from displacement down the chain
 
 A particle moves so that s(t) = 2t³ − 15t² + 24t + 3 metres, for 0 ≤ t ≤ 5 seconds.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="446" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ordering numbers in the form a × 10<tspan dy="-0.45em" font-size="0.8em">k</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+
+<rect x="70" y="115" rx="12" width="230" height="90" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="185" y="166.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<text x="185" y="158" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">8.9 × 10<tspan dy="-0.45em" font-size="0.8em">−6</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<text x="185" y="190" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">k = −6</text>
+<rect x="335" y="115" rx="12" width="230" height="90" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="166.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<text x="450" y="158" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">1.2 × 10<tspan dy="-0.45em" font-size="0.8em">−5</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<text x="450" y="190" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">k = −5</text>
+<rect x="600" y="115" rx="12" width="230" height="90" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="715" y="166.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<text x="715" y="158" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">3.4 × 10<tspan dy="-0.45em" font-size="0.8em">−5</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<text x="715" y="190" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">k = −5</text>
+<text x="317.5" y="170" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="middle">&lt;</text>
+<text x="582.5" y="170" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="middle">&lt;</text>
+<text x="317" y="236" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Smaller k: smaller number</text>
+<text x="582" y="236" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Same k: compare a (1.2 &lt; 3.4)</text>
+<text x="450" y="292" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">The same three numbers on a scale of powers of 10</text>
+<line x1="50" y1="370" x2="850" y2="370" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="361" x2="70" y2="379" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="70" y="408" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">10<tspan dy="-0.45em" font-size="0.8em">−6</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<line x1="450" y1="361" x2="450" y2="379" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="450" y="408" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">10<tspan dy="-0.45em" font-size="0.8em">−5</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<line x1="830" y1="361" x2="830" y2="379" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="830" y="408" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">10<tspan dy="-0.45em" font-size="0.8em">−4</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<circle cx="430.76820252506667" cy="370" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480.08887349809754" cy="370" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="651.9619884760571" cy="370" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="420.76820252506667" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">8.9 × 10<tspan dy="-0.45em" font-size="0.8em">−6</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<text x="484.08887349809754" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">1.2 × 10<tspan dy="-0.45em" font-size="0.8em">−5</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+<text x="651.9619884760571" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">3.4 × 10<tspan dy="-0.45em" font-size="0.8em">−5</tspan><tspan dy="0.45em">&#8203;</tspan></text>
+</svg>

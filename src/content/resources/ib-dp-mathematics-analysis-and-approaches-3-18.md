@@ -96,6 +96,11 @@ Reflection: t = 2 × (−4/3) = −8/3   →   (7/3, −10/3, 7/3)
 
 Doubling the parameter is quicker than finding F and then adding the vector PF again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-18--01-line-plane-angle.webp" width="900" height="480" alt="Side view of a plane seen edge-on with its normal n pointing straight up and a line crossing it. The line makes an angle φ with the plane, so its direction b makes an angle of 90° − φ with the normal n. This is why the line–plane angle uses sin φ = |b · n| / (|b| |n|)." loading="lazy">
+  <figcaption>The angle between b and n is 90° − φ, so the line–plane formula uses sine: sin φ = |b · n| / (|b| |n|).</figcaption>
+</figure>
+
 ## Two planes
 
 Two planes are either parallel (normals are scalar multiples) or they meet in a line.

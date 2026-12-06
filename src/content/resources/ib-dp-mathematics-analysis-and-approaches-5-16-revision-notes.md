@@ -67,6 +67,11 @@ These notes condense **section 5.16 of IB DP Mathematics: Analysis and Approache
 
 **Cyclic.** For ∫ e^(2x) sin x dx, two applications give I = (1/2)e^(2x) sin x − (1/4)e^(2x) cos x − (1/4)I, so I = (1/5)e^(2x)(2 sin x − cos x) + C.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-16--01-substitution-limits.webp" width="900" height="530" alt="Two graphs with the same shaded area. On the left, y = eˣ/(e²ˣ + 1) from x = 0 to x = ln √3. On the right, after the substitution u = eˣ, y = 1/(u² + 1) from u = 1 to u = √3. Both areas equal π/12, which is π/3 minus π/4." loading="lazy">
+  <figcaption>With u = eˣ the limits 0 and ln √3 become 1 and √3, and ∫ 1/(u² + 1) du = π/3 − π/4 = π/12 gives the same area as the original integral.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

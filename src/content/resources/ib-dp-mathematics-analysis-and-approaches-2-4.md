@@ -48,6 +48,11 @@ The [straight lines, functions, inverses and quadratics guide](/resources/ib-dp-
 
 On a restricted domain, the largest output may occur at an end point, not at a turning point. For f(x) = x³ − 12x on −3 ≤ x ≤ 5, the local maximum is (−2, 16), but f(5) = 65 is the greatest value. The range is −16 ≤ f(x) ≤ 65. Always evaluate the end points as well as the turning points.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-4--01-number-of-solutions.webp" width="900" height="560" alt="Graph of y = x³ − 12x with local maximum (−2, 16) and local minimum (2, −16). Dashed lines at y = 16 and y = −16 bound the values of k, and a horizontal line y = k between them crosses the curve three times." loading="lazy">
+  <figcaption>y = x³ − 12x: the horizontal line y = k meets the curve three times when −16 &lt; k &lt; 16, twice when k = ±16 and once otherwise.</figcaption>
+</figure>
+
 ## Worked example 1: a full feature list
 
 Use technology to describe the key features of f(x) = 4x/(x² + 1).
