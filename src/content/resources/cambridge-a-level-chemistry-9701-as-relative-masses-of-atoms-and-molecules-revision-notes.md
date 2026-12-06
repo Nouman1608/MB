@@ -74,6 +74,11 @@ Example: boron, ¹⁰B and ¹¹B, Ar 10.8: x = 0.20, so 20 % ¹⁰B.
 
 **Sense check:** Ar lies between the lightest and heaviest isotopic masses, nearest the most abundant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-relative-masses-of-atoms-and-molecules--01-mg-ar.webp" width="900" height="638" alt="Bar chart of magnesium isotopes: Mg-24 79.0 per cent, Mg-25 10.0 per cent, Mg-26 11.0 per cent. A dashed line at 24.3 marks the relative atomic mass, the weighted mean." loading="lazy">
+  <figcaption>Ar of magnesium as the weighted mean of its isotopes: (24 × 79.0 + 25 × 10.0 + 26 × 11.0) ÷ 100 = 24.3.</figcaption>
+</figure>
+
 ## Relative molecular and formula masses
 
 | Formula | Working | Result |

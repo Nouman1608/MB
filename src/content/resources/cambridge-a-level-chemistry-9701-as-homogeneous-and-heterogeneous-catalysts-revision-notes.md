@@ -61,6 +61,11 @@ These notes condense subtopic **8.3, Homogeneous and heterogeneous catalysts** (
 
 **Quick example (invented values).** ΔH = −50 kJ mol⁻¹; uncatalysed Eₐ = +180 kJ mol⁻¹; catalysed humps at +95 and +70 kJ mol⁻¹ above the reactants. Catalysed Eₐ = **+95 kJ mol⁻¹**. Reduction = 85 kJ mol⁻¹. Reverse barriers: 230 and 145 kJ mol⁻¹, both lowered by 85 kJ mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-homogeneous-and-heterogeneous-catalysts--01-pathway.webp" width="900" height="666" alt="Reaction pathway diagram of enthalpy against progress of reaction. The uncatalysed route has one high hump at +180 kJ per mole. The catalysed route has two lower humps at +95 and +70 with a trough between. Both end at the same products, 50 kJ per mole below the reactants." loading="lazy">
+  <figcaption>Pathway diagram: the catalysed route has lower humps (activation energy +95 against +180); ΔH is unchanged.</figcaption>
+</figure>
+
 ## The phase test
 
 | Type | Definition | Examples from 9701 |

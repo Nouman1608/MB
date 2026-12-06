@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electrolysis of aqueous solutions</text>
+
+<rect x="50" y="110" width="390" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="148" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="middle">Cathode (negative): reduction</text>
+<text xml:space="preserve" x="245" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">the more positive E⦵ is reduced</text>
+<rect x="70" y="196" width="350" height="84" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="245" y="231.6" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Ag<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> (+0.80 V), Cu</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4"> (+0.34 V)</tspan></text>
+<text xml:space="preserve" x="245" y="253.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the metal is deposited</text>
+<rect x="70" y="296" width="350" height="84" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="245" y="331.59999999999997" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Na<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">, K</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">, Mg</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4">, Al</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6.4"> (very negative E⦵)</tspan></text>
+<text xml:space="preserve" x="245" y="353.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">hydrogen from water</text>
+<rect x="460" y="110" width="390" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="655" y="148" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Anode (positive, inert): oxidation</text>
+<text xml:space="preserve" x="655" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">the less positive E⦵ is oxidised; O<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">/H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O is +1.23 V</tspan></text>
+<rect x="480" y="196" width="350" height="84" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="655" y="231.6" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">I<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> (+0.54 V), Br</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> (+1.07 V)</tspan></text>
+<text xml:space="preserve" x="655" y="253.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">halogen, even when dilute</text>
+<rect x="480" y="296" width="350" height="84" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="655" y="320.8" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Cl<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> (+1.36 V)</tspan></text>
+<text xml:space="preserve" x="655" y="342.40000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">chlorine if concentrated</text>
+<text xml:space="preserve" x="655" y="364" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">oxygen if dilute</text>
+<rect x="480" y="396" width="350" height="84" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="655" y="431.59999999999997" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">SO<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-9.6" font-size="15.6" font-weight="700">2−</tspan><tspan xml:space="preserve" dy="6.4">, NO</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-9.6" font-size="16.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="655" y="453.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">oxygen from water</text>
+<rect x="50" y="542" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Molten binary compound: metal at the cathode, non-metal at the anode. With an active copper</text>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">anode: Cu → Cu<tspan xml:space="preserve" dy="-6.6" font-size="16.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.6"> + 2e</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> and no gas.</tspan></text>
+</svg>

@@ -128,6 +128,11 @@ Across Period 3 the outer electrons are all in the third shell and the inner she
 
 Down a group, each element has one more shell. The rise in nuclear charge is outweighed by the greater distance and extra shielding, so the radius increases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-particles-in-the-atom-and-atomic-radius--01-period3-radius.webp" width="900" height="610" alt="Bar chart of atomic radius across Period 3 in nanometres: Na 0.186, Mg 0.160, Al 0.143, Si 0.117, P 0.110, S 0.104, Cl 0.099, decreasing across the period." loading="lazy">
+  <figcaption>Atomic radius falls across Period 3 as nuclear charge rises with the same shell.</figcaption>
+</figure>
+
 ## Ionic radius and the isoelectronic series
 
 Species with the same number of electrons are **isoelectronic**. Comparing them isolates the effect of nuclear charge, because the electron arrangement is identical.

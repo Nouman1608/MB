@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HBr + propene: major and minor products</text>
+
+<rect x="50" y="215" width="190" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="145" y="241.725" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">propene +</text>
+<text xml:space="preserve" x="145" y="264.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">HBr</text>
+<text xml:space="preserve" x="145" y="287.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">=CHCH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<rect x="330" y="120" width="250" height="90" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="455" y="147.26250000000002" font-size="16.5" font-weight="700" fill="#2b5a9a" text-anchor="middle">secondary carbocation</text>
+<text xml:space="preserve" x="455" y="169.53750000000002" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan></text>
+<text xml:space="preserve" x="455" y="191.81250000000003" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">more stable, favoured</text>
+<rect x="330" y="310" width="250" height="90" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="455" y="337.2625" font-size="16.5" font-weight="700" fill="#b5602e" text-anchor="middle">primary carbocation</text>
+<text xml:space="preserve" x="455" y="359.53749999999997" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="455" y="381.8125" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">less stable</text>
+<rect x="660" y="120" width="190" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="755" y="158.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">MAJOR</text>
+<text xml:space="preserve" x="755" y="181.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2-bromopropane</text>
+<rect x="660" y="310" width="190" height="90" rx="12" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="755" y="348.2" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">minor</text>
+<text xml:space="preserve" x="755" y="371.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1-bromopropane</text>
+<line x1="244" y1="245" x2="326" y2="180" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="244" y1="275" x2="326" y2="340" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="584" y1="165" x2="656" y2="165" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="584" y1="355" x2="656" y2="355" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="150" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">+ Br<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="620" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">+ Br<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<rect x="50" y="442" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="474" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Alkyl groups are electron-donating, so carbocation stability is tertiary &gt; secondary &gt;</text>
+<text xml:space="preserve" x="70" y="500" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">primary. The more stable cation gives the major product (Markovnikov addition).</text>
+</svg>

@@ -137,6 +137,11 @@ atoms, the chances are (3/4)² for two ³⁵Cl, 2 × (3/4)(1/4) for one of each,
 For example, chloroethane, C₂H₅Cl, shows M⁺ at m/e 64 and [M+2]⁺ at 66 in a 3 : 1 ratio; bromomethane,
 CH₃Br, shows peaks at 94 and 96 in a 1 : 1 ratio.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-mass-spectrometry--01-halogen-patterns.webp" width="900" height="580" alt="Four bar charts of peak heights. One chlorine: M to M+2 is 3 to 1. One bromine: 1 to 1. Two chlorines: M, M+2, M+4 is 9 to 6 to 1. Two bromines: 1 to 2 to 1." loading="lazy">
+  <figcaption>Molecular ion patterns for one and two chlorine or bromine atoms.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Dividing by 100 when the abundances do not total 100.** Divide by their sum.

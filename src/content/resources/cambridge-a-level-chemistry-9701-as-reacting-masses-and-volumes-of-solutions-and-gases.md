@@ -114,6 +114,11 @@ The **limiting reagent** is completely used up and decides how much product form
 
 Never decide the limiting reagent by comparing masses. Compare moles, scaled by the equation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-reacting-masses-and-volumes-of-solutions-and-gases--01-limiting-reagent.webp" width="900" height="674" alt="Worked limiting reagent example for 2Al + 3Cl2 giving 2AlCl3 with 3.00 g Al and 10.0 g Cl2. Moles: Al 0.111, Cl2 0.141. Dividing by coefficients gives 0.0556 and 0.0469, so Cl2 is limiting. AlCl3 formed is 0.0939 mol, 12.5 g. Al left is 0.0172 mol, 0.465 g." loading="lazy">
+  <figcaption>Four steps to find the limiting reagent, the product mass and the excess left over.</figcaption>
+</figure>
+
 ## (e) Deducing stoichiometry from data
 
 When the equation is unknown, measure amounts of reactants and products, convert to moles, and find the simplest whole-number ratio.

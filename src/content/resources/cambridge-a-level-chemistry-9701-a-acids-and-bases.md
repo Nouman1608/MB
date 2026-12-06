@@ -151,6 +151,11 @@ After: CH₃COO⁻ + H⁺ → CH₃COOH, so HA = 0.0510 mol and A⁻ = 0.0490 mo
 The pH falls by about 0.02. The same acid added to 1.00 dm³ of pure water would give pH 3.00, a
 fall of 4 units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-acids-and-bases--01-buffer-action.webp" width="900" height="598" alt="Buffer action. Added H+ is removed by A- + H+ giving HA; added OH- is removed by HA + OH- giving A- + H2O. Large reservoirs of HA and A- keep the ratio nearly constant. Example: 0.300 mol per dm3 HA with 0.150 mol per dm3 A-, Ka 2.5 times 10 to the minus 5, gives H+ = 5.0 times 10 to the minus 5 and pH 4.30." loading="lazy">
+  <figcaption>A buffer removes added H⁺ (A⁻ + H⁺ → HA) or OH⁻ (HA + OH⁻ → A⁻ + H₂O); with [HA] : [A⁻] = 2 and Ka = 2.5 × 10⁻⁵, pH = 4.30.</figcaption>
+</figure>
+
 ## Solubility product and precipitation
 
 Ksp is the equilibrium constant for a sparingly soluble ionic solid in contact with its

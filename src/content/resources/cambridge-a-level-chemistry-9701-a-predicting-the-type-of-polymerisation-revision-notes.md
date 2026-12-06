@@ -51,6 +51,11 @@ then test yourself with the [practice questions](/resources/cambridge-a-level-ch
    - Both groups on one molecule → single-monomer condensation polymer
 3. **Neither?** → **no polymer** (or only a small molecule such as a single ester or diester).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-predicting-the-type-of-polymerisation--01-three-questions.webp" width="900" height="590" alt="Flow chart. Question 1: C=C outside a benzene ring? Yes gives addition. If no, question 2: two linkable groups per molecule? Yes gives condensation (OH with COOH or COCl gives a polyester; NH2 with COOH or COCl gives a polyamide; both on one molecule gives a single-monomer polymer). If no, question 3: neither means no polymer." loading="lazy">
+  <figcaption>Three questions in order: C=C outside a ring gives addition; two linkable groups give condensation; otherwise no polymer.</figcaption>
+</figure>
+
 ## From a polymer section: read the backbone
 
 - Backbone **only C atoms** → **addition**. Monomer: two-carbon unit with C=C restored.

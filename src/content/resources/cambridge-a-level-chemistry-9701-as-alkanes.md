@@ -138,6 +138,11 @@ and two on the middle carbon. Monochlorination therefore gives two structural is
 and 2-chloropropane. Count the distinct hydrogen environments to find how many monosubstituted products
 are possible: 2-methylpropane gives two (1-chloro-2-methylpropane and 2-chloro-2-methylpropane).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-alkanes--01-radical-chain.webp" width="900" height="595" alt="Free-radical substitution of ethane with chlorine. Initiation: Cl2 gives 2Cl radicals in UV light. Propagation: Cl radical plus C2H6 gives C2H5 radical plus HCl; C2H5 radical plus Cl2 gives C2H5Cl plus a Cl radical, which restarts step 1." loading="lazy">
+  <figcaption>Free-radical substitution: UV initiation, then a two-step propagation cycle in which Cl• is regenerated.</figcaption>
+</figure>
+
 ## Pollutants from the internal combustion engine
 
 | Pollutant | How it forms in an engine | Environmental consequence |

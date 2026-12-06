@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 558" width="900" height="558" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="558" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Condensation polymerisation: a polyamide</text>
+
+<rect x="50" y="120" width="340" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="220" y="157.4" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">hexane-1,6-diamine</text>
+<text xml:space="preserve" x="220" y="183.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">n H<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">N(CH</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">6</tspan><tspan xml:space="preserve" dy="-3.8">NH</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="450" y="175" font-size="36" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="510" y="120" width="340" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="680" y="157.4" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">hexanedioyl chloride</text>
+<text xml:space="preserve" x="680" y="183.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">n ClOC(CH<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8">COCl</tspan></text>
+<line x1="450" y1="225" x2="450" y2="290" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="472" y="262" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">condensation: 2n HCl lost</text>
+<rect x="100" y="300" width="700" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="337" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">polyamide (nylon-6,6), amide link –CONH–</text>
+<text xml:space="preserve" x="450" y="364" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">–[NH(CH<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">)</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">6</tspan><tspan xml:space="preserve" dy="-4">NHCO(CH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">)</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-4">CO]</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">n</tspan><tspan xml:space="preserve" dy="-4">– + 2n HCl</tspan></text>
+<rect x="50" y="414" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="446" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Two reactive groups on each monomer; a small molecule (HCl here, because a dioyl chloride</text>
+<text xml:space="preserve" x="70" y="472" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">reacts) is lost at every link. Use the same n in front of each monomer and in the bracket</text>
+<text xml:space="preserve" x="70" y="498" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">subscript; the small molecule is 2n for a two-monomer polymer.</text>
+</svg>

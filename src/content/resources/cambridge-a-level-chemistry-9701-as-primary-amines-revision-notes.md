@@ -61,6 +61,11 @@ Classification of amines is not tested at AS Level.
 Primary halogenoalkanes react by S<sub>N</sub>2 (one step, through a transition state); tertiary ones by
 S<sub>N</sub>1 (via a carbocation).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-primary-amines--01-mechanism.webp" width="900" height="516" alt="Step 1: the lone pair on N of NH3 attacks the delta-plus carbon of CH3CH2Cl and Cl- leaves, giving CH3CH2NH3+. Step 2: a second NH3 removes H+, giving CH3CH2NH2 (ethylamine) and NH4+." loading="lazy">
+  <figcaption>The two steps of the reaction of a halogenoalkane with excess ammonia.</figcaption>
+</figure>
+
 ## Equations to practise
 
     CH₃Br + 2NH₃ → CH₃NH₂ + NH₄Br                          (methylamine)

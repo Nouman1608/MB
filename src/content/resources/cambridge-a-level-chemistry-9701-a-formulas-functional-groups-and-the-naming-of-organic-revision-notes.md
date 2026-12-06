@@ -56,6 +56,11 @@ subtopic 29.1 Formulas, functional groups and the naming of organic compounds.
 | amide | –CONH₂, –CONHR, –CONR₂ | CH₃CH₂CONH₂, propanamide |
 | amino acid | –NH₂ and –COOH | H₂NCH₂COOH, 2-aminoethanoic acid |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-formulas-functional-groups-and-the-naming-of-organic--01-new-classes.webp" width="900" height="650" alt="Table of new A Level classes with group and example: arene (benzene ring, C6H6, benzene); halogenoarene (X on the ring, C6H5Cl, chlorobenzene); phenol (-OH on the ring, C6H5OH, phenol); acyl chloride (-COCl, CH3CH2COCl, propanoyl chloride); secondary or tertiary amine (-NHR or -NR2, (CH3)2NH, naming not required); amide (CH3CH2CONH2, propanamide); amino acid (-NH2 and -COOH, H2NCH2COOH, 2-aminoethanoic acid)." loading="lazy">
+  <figcaption>New A Level classes of organic compound, with the functional group, an example and its name.</figcaption>
+</figure>
+
 ## General formulas worth knowing
 
 | Series (saturated, one group) | General formula | Check |

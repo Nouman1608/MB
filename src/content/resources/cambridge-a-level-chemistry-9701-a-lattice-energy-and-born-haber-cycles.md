@@ -96,6 +96,11 @@ steps**. Start from the elements in their standard states, at zero.
 
 By Hess's law: **ΔH<sub>f</sub> = sum of steps 1–4 + ΔH<sub>latt</sub>**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-lattice-energy-and-born-haber-cycles--01-cao-cycle.webp" width="900" height="710" alt="Energy-level Born-Haber cycle for CaO. From Ca(s) and half O2(g): atomisation of Ca +178; IE1 +590; IE2 +1150; atomisation of O +248; first electron affinity of O -141; second electron affinity +798, reaching Ca2+(g) and O2-(g) at +2823; lattice energy -3458 reaches CaO(s) at the enthalpy of formation, -635 kJ per mole." loading="lazy">
+  <figcaption>Born–Haber cycle for CaO: steps +178, +590, +1150, +248, −141, +798 sum to +2823; lattice energy = −635 − 2823 = −3458 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Worked example 1: magnesium chloride (a 2+ cation)
 
 **Question.** Calculate ΔH<sub>latt</sub>(MgCl₂) from the data (kJ mol⁻¹): ΔH<sub>f</sub>(MgCl₂) = −641;

@@ -105,6 +105,11 @@ Condensed for revision. For explanations and worked calculations, read the [rate
 - More concentrated excess reactant: steeper start, **same** final volume.
 - More of the **limiting** reactant: larger final volume.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-rate-of-reaction--01-graph-shapes.webp" width="900" height="650" alt="Volume against time curves. The original experiment rises and levels off. A more concentrated excess reactant gives a steeper start to the same final volume. More of the limiting reactant gives the same initial gradient but a larger final volume." loading="lazy">
+  <figcaption>Volume–time curves: concentration changes the steepness; the limiting reactant sets the final volume.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Write "**more frequent** collisions" or "more collisions **per unit time**", not just "more collisions".

@@ -102,6 +102,11 @@ Rearranged for the other two unknowns:
 Rather than memorising the rearrangements, write the cycle equation first and substitute,
 keeping every sign in brackets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-enthalpies-of-solution-and-hydration--01-cacl2-cycle.webp" width="900" height="660" alt="Enthalpy cycle for calcium chloride. Gaseous ions Ca2+(g) and 2Cl-(g) are at the top. An arrow down to CaCl2(s) is the lattice energy, -2258 kJ per mole. An arrow down to Ca2+(aq) and 2Cl-(aq) is the total hydration enthalpy, -1650 plus 2 times -364 = -2378. The enthalpy of solution from the solid to the aqueous ions is -120 kJ per mole." loading="lazy">
+  <figcaption>CaCl₂: ΔH(solution) = −ΔH(lattice) + ΣΔH(hydration) = +2258 − 2378 = −120 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Worked example 1: a 1:1 salt that dissolves exothermically
 
 *Data supplied for this example (values differ slightly between data sources):*

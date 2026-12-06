@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">New A Level classes of compound</text>
+
+<rect x="40" y="100" width="820" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Class</text>
+<text xml:space="preserve" x="277" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Group</text>
+<text xml:space="preserve" x="497" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Example</text>
+<text xml:space="preserve" x="657" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Name</text>
+<rect x="40" y="146" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="176" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">arene</text>
+<text xml:space="preserve" x="277" y="176" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">benzene ring</text>
+<text xml:space="preserve" x="497" y="176" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="3.1" font-size="12.09">6</tspan><tspan xml:space="preserve" dy="-3.1">H</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">6</tspan></text>
+<text xml:space="preserve" x="657" y="176" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">benzene</text>
+<rect x="40" y="198" width="820" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="228" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">halogenoarene</text>
+<text xml:space="preserve" x="277" y="228" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">X on the ring</text>
+<text xml:space="preserve" x="497" y="228" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="3.1" font-size="12.09">6</tspan><tspan xml:space="preserve" dy="-3.1">H</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">5</tspan><tspan xml:space="preserve" dy="-3.1">Cl</tspan></text>
+<text xml:space="preserve" x="657" y="228" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">chlorobenzene</text>
+<rect x="40" y="250" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="280" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">phenol</text>
+<text xml:space="preserve" x="277" y="280" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">–OH on the ring</text>
+<text xml:space="preserve" x="497" y="280" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="3.1" font-size="12.09">6</tspan><tspan xml:space="preserve" dy="-3.1">H</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">5</tspan><tspan xml:space="preserve" dy="-3.1">OH</tspan></text>
+<text xml:space="preserve" x="657" y="280" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">phenol</text>
+<rect x="40" y="302" width="820" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="332" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">acyl chloride</text>
+<text xml:space="preserve" x="277" y="332" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">–COCl</text>
+<text xml:space="preserve" x="497" y="332" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3.1" font-size="12.09">3</tspan><tspan xml:space="preserve" dy="-3.1">CH</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">COCl</tspan></text>
+<text xml:space="preserve" x="657" y="332" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">propanoyl chloride</text>
+<rect x="40" y="354" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="384" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">secondary / tertiary amine</text>
+<text xml:space="preserve" x="277" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">–NHR / –NR<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan></text>
+<text xml:space="preserve" x="497" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">(CH<tspan xml:space="preserve" dy="3.1" font-size="12.09">3</tspan><tspan xml:space="preserve" dy="-3.1">)</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">NH</tspan></text>
+<text xml:space="preserve" x="657" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">naming not required</text>
+<rect x="40" y="406" width="820" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="436" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">amide</text>
+<text xml:space="preserve" x="277" y="436" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">–CONH<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">, –CONHR, –CONR</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan></text>
+<text xml:space="preserve" x="497" y="436" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3.1" font-size="12.09">3</tspan><tspan xml:space="preserve" dy="-3.1">CH</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">CONH</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan></text>
+<text xml:space="preserve" x="657" y="436" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">propanamide</text>
+<rect x="40" y="458" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="52" y="488" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">amino acid</text>
+<text xml:space="preserve" x="277" y="488" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">–NH<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1"> and –COOH</tspan></text>
+<text xml:space="preserve" x="497" y="488" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">NCH</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">COOH</tspan></text>
+<text xml:space="preserve" x="657" y="488" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">2-aminoethanoic acid</text>
+<rect x="50" y="532" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="564" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each class is recognised by its functional group; classify first, then name. Naming of</text>
+<text xml:space="preserve" x="70" y="590" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">secondary and tertiary amines is not required.</text>
+</svg>

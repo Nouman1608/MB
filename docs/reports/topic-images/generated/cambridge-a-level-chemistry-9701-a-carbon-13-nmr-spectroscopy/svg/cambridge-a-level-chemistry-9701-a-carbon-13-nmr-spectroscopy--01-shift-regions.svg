@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Carbon-13 shift regions</text>
+
+<text xml:space="preserve" x="70" y="128" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">sp<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4"> alkyl carbon, 0–50</tspan></text>
+<rect x="672.7272727272727" y="138" width="177.27272727272725" height="20" rx="5" fill="#2e6b62" stroke="#2e6b62" stroke-width="1"/>
+<text xml:space="preserve" x="70" y="190" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">sp<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4"> C bonded to halogen, next to C=O or bonded to O, 30–70</tspan></text>
+<rect x="601.8181818181818" y="200" width="141.81818181818187" height="20" rx="5" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<text xml:space="preserve" x="70" y="252" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">nitrile carbon C≡N, 100–125</text>
+<rect x="406.81818181818176" y="262" width="88.63636363636368" height="20" rx="5" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="1"/>
+<text xml:space="preserve" x="70" y="314" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">alkene or arene carbon, 110–160</text>
+<rect x="282.72727272727275" y="324" width="177.27272727272725" height="20" rx="5" fill="#2e6b62" stroke="#2e6b62" stroke-width="1"/>
+<text xml:space="preserve" x="70" y="376" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">carboxylic acid or ester C=O, 160–185</text>
+<rect x="194.09090909090912" y="386" width="88.63636363636363" height="20" rx="5" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<text xml:space="preserve" x="70" y="438" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">aldehyde or ketone C=O, 190–220</text>
+<rect x="70" y="448" width="106.36363636363637" height="20" rx="5" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<line x1="850" y1="488" x2="60" y2="488" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="850" y1="482" x2="850" y2="494" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="850" y="516" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<line x1="672.7272727272727" y1="482" x2="672.7272727272727" y2="494" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="672.7272727272727" y="516" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">50</text>
+<line x1="495.45454545454544" y1="482" x2="495.45454545454544" y2="494" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="495.45454545454544" y="516" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">100</text>
+<line x1="318.18181818181824" y1="482" x2="318.18181818181824" y2="494" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="318.18181818181824" y="516" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">150</text>
+<line x1="140.90909090909088" y1="482" x2="140.90909090909088" y2="494" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="140.90909090909088" y="516" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">200</text>
+<text xml:space="preserve" x="450" y="546" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">δ / ppm (relative to TMS = 0)</text>
+<rect x="50" y="572" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="604" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Key split: aldehyde or ketone C=O is 190–220; acid or ester C=O is 160–185. Number of peaks</text>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">= number of carbon environments.</text>
+</svg>

@@ -129,6 +129,11 @@ The position of the second equilibrium depends on the pH of the water. Adding Hâ
 
 The cold-alkali reaction is the water reaction with the acids neutralised: HCl and HOCl react with NaOH to give NaCl and NaClO. In every case one product contains chloride, and the other contains chlorine in a positive oxidation state bonded to oxygen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-reactions-of-chlorine--01-three-disproportionations.webp" width="900" height="584" alt="Chlorine with water gives HCl and HOCl (oxidation numbers 0 to -1 and +1). Chlorine with cold NaOH gives NaCl and NaClO (-1 and +1). Chlorine with hot NaOH gives NaCl and NaClO3 (-1 and +5)." loading="lazy">
+  <figcaption>Chlorine with water, cold alkali and hot alkali: oxidation numbers of the chlorine products.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Giving the same products for hot and cold alkali.** Cold: NaCl + NaClO. Hot: NaCl + NaClOâ‚ƒ.

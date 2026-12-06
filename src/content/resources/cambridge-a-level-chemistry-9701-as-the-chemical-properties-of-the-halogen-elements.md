@@ -115,6 +115,11 @@ The decomposition is the reverse of formation, for example 2HI → H₂ + I₂.
 
 **The polarity trap.** The H–X bond also becomes **less polar** down the group, because the electronegativity of X falls. Polarity is not the explanation the syllabus asks for, and it does not explain the trend: the syllabus links thermal stability to **bond strength**. Use bond energies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-chemical-properties-of-the-halogen-elements--01-hx-stability.webp" width="900" height="641" alt="Bar chart of H-X bond energies in kJ per mole: HF 562 (very stable), HCl 431 (stable), HBr 366 (slight decomposition), HI 299 (decomposes readily)." loading="lazy">
+  <figcaption>H–X bond energy falls down the group, so thermal stability falls from HF to HI.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Mixing up oxidising agent and reducing agent.** Halogens are oxidising agents; the halide ions are the reducing agents (11.3).

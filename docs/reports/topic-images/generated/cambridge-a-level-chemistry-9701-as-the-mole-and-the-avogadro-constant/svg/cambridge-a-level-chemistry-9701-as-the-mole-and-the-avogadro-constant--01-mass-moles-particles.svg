@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="430" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Mass, moles and particles</text>
+
+<rect x="50" y="140" width="210" height="110" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="155" y="187.79999999999998" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">mass m</text>
+<text xml:space="preserve" x="155" y="212.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">9.00 g H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<rect x="345" y="140" width="210" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="187.79999999999998" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">amount n</text>
+<text xml:space="preserve" x="450" y="212.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">0.500 mol</text>
+<rect x="640" y="140" width="210" height="110" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="745" y="188.20000000000002" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">particles N</text>
+<text xml:space="preserve" x="745" y="211.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">3.01 × 10<tspan xml:space="preserve" dy="-6.8" font-size="13.26">23</tspan><tspan xml:space="preserve" dy="6.8"> molecules</tspan></text>
+<line x1="264" y1="195" x2="341" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="302.5" y="185" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">÷ M</text>
+<line x1="559" y1="195" x2="636" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="597.5" y="185" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">× L</text>
+<rect x="50" y="312" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="344" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">n = m ÷ M and N = n × L, with L = 6.022 × 10<tspan xml:space="preserve" dy="-6.6" font-size="12.87">23</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Here M(H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O) = 18.0 g mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">, so 9.00 g</tspan></text>
+<text xml:space="preserve" x="70" y="370" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">is 0.500 mol, which contains 3.01 × 10<tspan xml:space="preserve" dy="-6.6" font-size="12.87">23</tspan><tspan xml:space="preserve" dy="6.6"> molecules (and three times as many atoms).</tspan></text>
+</svg>

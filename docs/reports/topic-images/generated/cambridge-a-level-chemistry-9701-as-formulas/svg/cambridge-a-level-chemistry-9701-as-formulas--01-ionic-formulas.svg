@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 575" width="900" height="575" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="575" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Writing ionic formulas</text>
+
+<rect x="50" y="120" width="270" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="165.22500000000002" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ca<tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="7.6"> and PO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="18.5" font-weight="700">3−</tspan></text>
+<line x1="332" y1="166" x2="570" y2="166" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="136" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LCM of 2 and 3 is 6</text>
+<text xml:space="preserve" x="451" y="154" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">3 Ca<tspan xml:space="preserve" dy="-5.8" font-size="14.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="5.8"> and 2 PO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-8.7" font-size="14.1" font-weight="700">3−</tspan></text>
+<rect x="582" y="120" width="268" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="152.4" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Ca<tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8">(PO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8">)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="716" y="178.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">calcium phosphate</text>
+<rect x="50" y="225" width="270" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="270.225" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.6"> and SO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="18.5" font-weight="700">2−</tspan></text>
+<line x1="332" y1="271" x2="570" y2="271" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="241" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LCM of 1 and 2 is 2</text>
+<text xml:space="preserve" x="451" y="259" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">2 NH<tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-8.7" font-size="14.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="5.8"> and 1 SO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-8.7" font-size="14.1" font-weight="700">2−</tspan></text>
+<rect x="582" y="225" width="268" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="257.4" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">(NH<tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8">)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">SO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan></text>
+<text xml:space="preserve" x="716" y="283.04999999999995" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">ammonium sulfate</text>
+<rect x="50" y="330" width="270" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="375.225" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Zn<tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="7.6"> and NO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">−</tspan></text>
+<line x1="332" y1="376" x2="570" y2="376" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="346" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LCM of 2 and 1 is 2</text>
+<text xml:space="preserve" x="451" y="364" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1 Zn<tspan xml:space="preserve" dy="-5.8" font-size="14.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="5.8"> and 2 NO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-8.7" font-size="14.7" font-weight="700">−</tspan></text>
+<rect x="582" y="330" width="268" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="362.40000000000003" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Zn(NO<tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8">)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="716" y="388.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">zinc nitrate</text>
+<rect x="50" y="457" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="489" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Use enough of each ion to reach the lowest common multiple of the charge sizes, so the total</text>
+<text xml:space="preserve" x="70" y="515" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">charge is zero. Bracket a polyatomic ion if more than one is needed.</text>
+</svg>

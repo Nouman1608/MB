@@ -66,6 +66,11 @@ When you sketch the curve, tick off each feature:
 | Eₐ line | **Does not move** |
 | Area beyond Eₐ | **Much larger** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-effect-of-temperature-on-reaction-rates--01-boltzmann.webp" width="900" height="646" alt="Boltzmann distribution curves for a lower temperature T1 and a higher temperature T2, plotted as number of molecules against energy. The T2 peak is lower, further right and broader. A dashed vertical line marks the activation energy, and the area beyond it under the T2 curve is much larger than under T1." loading="lazy">
+  <figcaption>Boltzmann distributions at T₁ and T₂: the shaded area beyond Eₐ is much larger at the higher temperature.</figcaption>
+</figure>
+
 ## The temperature explanation in order
 
 1. Higher temperature → higher average kinetic energy.

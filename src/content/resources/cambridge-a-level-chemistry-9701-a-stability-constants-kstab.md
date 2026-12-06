@@ -95,6 +95,11 @@ Because the units of Kstab depend on the number of ligands, compare Kstab values
 formed by the **same number of ligand particles**, or use the qualitative idea that the much larger value
 corresponds to the much more stable complex, as the syllabus does.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-stability-constants-kstab--01-lg-kstab.webp" width="900" height="636" alt="Bar chart of illustrative lg Kstab for copper(II) complexes: [CuCl4]2- 5.6, [Cu(NH3)4(H2O)2]2+ 13.1 and [Cu(EDTA)]2- 18.8. A larger lg Kstab means a more stable complex, so EDTA4- displaces NH3 and NH3 displaces H2O." loading="lazy">
+  <figcaption>Illustrative lg Kstab values for copper(II) complexes: a larger value means a more stable complex.</figcaption>
+</figure>
+
 ## Calculation type 1: finding Kstab from equilibrium data
 
 *An equilibrium mixture contains [[Ni(NH₃)₆]²⁺] = 0.050 mol dm⁻³, [NH₃] = 0.50 mol dm⁻³ and

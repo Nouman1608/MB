@@ -83,6 +83,11 @@ them.
 To get a rate from a concentration–time graph, draw a **tangent** at the chosen time and find
 its gradient. The **initial rate** is the gradient of the tangent at t = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-simple-rate-equations-orders-of-reaction-and-rate--01-graph-shapes.webp" width="900" height="660" alt="Six sketch graphs. Concentration against time: zero order is a straight line with negative gradient, first order is a curve with constant half-life, second order is a curve with increasing half-lives. Rate against concentration: zero order is a horizontal line, first order a straight line through the origin, second order an upward curve through the origin." loading="lazy">
+  <figcaption>Graph shapes: [A] against time (top) and rate against [A] (bottom) for zero, first and second order.</figcaption>
+</figure>
+
 ## Worked example 1: the initial-rates method
 
 The acid-catalysed reaction of propanone with iodine:

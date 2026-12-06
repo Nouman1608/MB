@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Units for pV = nRT</text>
+
+<rect x="50" y="108" width="270" height="62" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="132.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">p</text>
+<text xml:space="preserve" x="185" y="155.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">pressure in kPa</text>
+<line x1="332" y1="145" x2="520" y2="145" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="133" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.8" font-size="11.31">3</tspan></text>
+<rect x="532" y="108" width="318" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="143.675" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">pascals (Pa)</text>
+<rect x="50" y="186" width="270" height="62" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="210.20000000000002" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">V</text>
+<text xml:space="preserve" x="185" y="233.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">volume in dm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan></text>
+<line x1="332" y1="223" x2="520" y2="223" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="211" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.8" font-size="11.31">−3</tspan></text>
+<rect x="532" y="186" width="318" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="221.675" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">cubic metres (m<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">)</tspan></text>
+<rect x="50" y="264" width="270" height="62" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="288.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">V</text>
+<text xml:space="preserve" x="185" y="311.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">volume in cm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan></text>
+<line x1="332" y1="301" x2="520" y2="301" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="289" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.8" font-size="11.31">−6</tspan></text>
+<rect x="532" y="264" width="318" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="299.67499999999995" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">cubic metres (m<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">)</tspan></text>
+<rect x="50" y="342" width="270" height="62" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="366.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">T</text>
+<text xml:space="preserve" x="185" y="389.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">temperature in °C</text>
+<line x1="332" y1="379" x2="520" y2="379" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="367" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">+ 273</text>
+<rect x="532" y="342" width="318" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="377.67499999999995" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">kelvin (K)</text>
+<rect x="50" y="420" width="270" height="62" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="444.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">n</text>
+<text xml:space="preserve" x="185" y="467.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">mass in g</text>
+<line x1="332" y1="457" x2="520" y2="457" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="445" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">÷ M</text>
+<rect x="532" y="420" width="318" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="455.67499999999995" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">moles (mol)</text>
+<rect x="50" y="520" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="552" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Convert every quantity before substituting. R = 8.31 J K<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> (data booklet). Mr = mRT ÷</tspan></text>
+<text xml:space="preserve" x="70" y="578" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">pV with m in g.</text>
+</svg>

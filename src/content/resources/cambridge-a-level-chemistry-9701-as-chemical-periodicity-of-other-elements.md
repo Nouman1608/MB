@@ -127,6 +127,11 @@ Then state the group, the likely period, and an identity consistent with all the
 - ZCl₃ gives an acidic solution → small, highly charged Z³⁺ ion polarising water, as for Al³⁺.
 - Z is a metal with amphoteric oxide in Group 13: **aluminium** fits all the data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-chemical-periodicity-of-other-elements--01-evidence.webp" width="900" height="716" alt="Evidence to conclusion: chloride MCl and oxide M2O mean Group 1; MCl2 and MO mean Group 2; MCl3 and M2O3 mean Group 13; XCl4 and XO2 mean Group 14. A basic oxide that reacts with acid only is a metal; an insoluble oxide reacting with acid and NaOH is amphoteric; an acidic oxide reacting with NaOH is a non-metal." loading="lazy">
+  <figcaption>Deducing group and character from the formulas and acid-base behaviour of an element's chloride and oxide.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Predicting without a reason.** Always name the analogy or trend.

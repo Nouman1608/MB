@@ -139,6 +139,11 @@ Each step is between oppositely charged ions, which attract, so both steps are f
 is added instead, step 2 occurs first and step 1 regenerates the Fe³⁺; either oxidation state
 works because iron can switch between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-homogeneous-and-heterogeneous-catalysts--01-catalyst-profiles.webp" width="900" height="666" alt="Energy profile. Reactants and products are at the same levels for both routes. The uncatalysed route has one high peak. The catalysed two-step route has two lower peaks with an intermediate in the dip between them." loading="lazy">
+  <figcaption>A catalyst gives a route with lower peaks; reactant and product levels, and so ΔH, are unchanged.</figcaption>
+</figure>
+
 ## Worked example: could another ion catalyse this reaction?
 
 For an ion pair Mⁿ⁺/M⁽ⁿ⁻¹⁾⁺ to work in the same way, **both** steps must be feasible. That

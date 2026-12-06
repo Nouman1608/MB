@@ -65,6 +65,11 @@ Stronger attraction when:
 
 Use these for explanations in Topic 4 (giant metallic lattices) and Topic 9 (Period 3 elements).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-metallic-bonding--01-melting-points.webp" width="900" height="631" alt="Two bar charts of melting points. Na 98, Mg 650, Al 660 degrees Celsius, with ions 1+, 2+, 3+ and 1, 2, 3 delocalised electrons. Li 181, Na 98, K 63 degrees Celsius, all 1+ with one delocalised electron but increasingly large ions." loading="lazy">
+  <figcaption>Melting points: higher charge and more delocalised electrons strengthen the bond; larger ions weaken it.</figcaption>
+</figure>
+
 ## Conductivity
 
 - Metals conduct in the **solid** and **liquid** states.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="550" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Three outcomes for polymers</text>
+
+<rect x="50" y="115" width="250" height="290" rx="14" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="156" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Poly(alkene)</text>
+<text xml:space="preserve" x="175" y="200" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Breakable site in chain:</text>
+<text xml:space="preserve" x="175" y="230" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">none</text>
+<text xml:space="preserve" x="175" y="260" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Agent: —</text>
+<text xml:space="preserve" x="175" y="290" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Products: —</text>
+<text xml:space="preserve" x="175" y="320" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">inert: C–C and C–H only,</text>
+<text xml:space="preserve" x="175" y="350" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">not biodegradable</text>
+<rect x="325" y="115" width="250" height="290" rx="14" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="156" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Photodegradable</text>
+<text xml:space="preserve" x="450" y="200" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Breakable site in chain:</text>
+<text xml:space="preserve" x="450" y="230" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">light-absorbing groups</text>
+<text xml:space="preserve" x="450" y="260" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">(e.g. C=O)</text>
+<text xml:space="preserve" x="450" y="290" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Agent: light (UV)</text>
+<text xml:space="preserve" x="450" y="320" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Products: shorter fragments</text>
+<rect x="600" y="115" width="250" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="725" y="156" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Polyester / polyamide</text>
+<text xml:space="preserve" x="725" y="200" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Breakable site in chain:</text>
+<text xml:space="preserve" x="725" y="230" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">ester or amide links</text>
+<text xml:space="preserve" x="725" y="260" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Agent: acid or alkali</text>
+<text xml:space="preserve" x="725" y="290" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">with water</text>
+<text xml:space="preserve" x="725" y="320" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Products: monomers or</text>
+<text xml:space="preserve" x="725" y="350" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">their salts</text>
+<rect x="50" y="432" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="464" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Poly(alkenes) have no functional group left and persist; photodegradable polymers fragment</text>
+<text xml:space="preserve" x="70" y="490" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">in UV; polyesters and polyamides hydrolyse at their ester or amide links.</text>
+</svg>

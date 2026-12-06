@@ -82,6 +82,11 @@ The same idea works for other atoms. In a nitrile, the nitrogen of C≡N is sp. 
 the carbon of C=O is sp², so the carbonyl carbon and the three atoms attached to it lie in one plane at
 about 120°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-shapes-of-organic-molecules--01-hybridisation.webp" width="900" height="516" alt="Carbon bonded to 4 atoms is sp3, tetrahedral 109.5 degrees, no spare p orbitals, four sigma bonds. Bonded to 3 atoms is sp2, trigonal planar 120 degrees, one spare p orbital, three sigma and one pi. Bonded to 2 atoms is sp, linear 180 degrees, two spare p orbitals, two sigma and two pi." loading="lazy">
+  <figcaption>sp³, sp² and sp carbon: shape, angle, spare p orbitals and bond types.</figcaption>
+</figure>
+
 ## σ and π bonds
 
 A **σ (sigma) bond** forms by end-on (head-on) overlap of two orbitals, so the electron density lies
