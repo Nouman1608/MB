@@ -17,7 +17,7 @@
 <text xml:space="preserve" x="266" y="354" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">[Cu(EDTA)]<tspan xml:space="preserve" dy="-6.8" font-size="16.6" font-weight="700">2−</tspan></text>
 <rect x="280" y="320" width="394.8" height="52" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="1"/>
 <text xml:space="preserve" x="686.8" y="354" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">lg Kstab = 18.8</text>
-<line x1="280" y1="125" x2="280" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="280" y1="125" x2="280" y2="410" stroke="#1e2a44" stroke-width="3"/>
 <line x1="280" y1="410" x2="850" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <text xml:space="preserve" x="575" y="442" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">lg Kstab (larger = more stable complex)</text>
 <text xml:space="preserve" x="450" y="480" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">EDTA<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">4−</tspan><tspan xml:space="preserve" dy="6.4"> displaces NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2"> from the ammine complex; NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2"> displaces H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O from the aqua ion</tspan></text>

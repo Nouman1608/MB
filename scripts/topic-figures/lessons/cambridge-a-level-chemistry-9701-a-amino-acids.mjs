@@ -9,10 +9,10 @@ function fig() {
     ['high pH (alkali added)', ['H₂NCH(R)COO⁻'], 'overall charge −1', '#d9e4f3', C.blue],
   ];
   cols.forEach((c, i) => {
-    const x = 50 + i * 275;
-    bx(o, x, 130, 250, 150, [c[0], ...c[1], c[2]], { size: 18, fill: c[3], edge: c[4] });
+    const x = 50 + i * 290;
+    bx(o, x, 130, 220, 150, [c[0], ...c[1], c[2]], { size: 18, fill: c[3], edge: c[4] });
   });
-  o.push(arrow(300 + 4, 205, 325 - 0, 205, { w: 3.5 })); o.push(arrow(575 + 4, 205, 600, 205, { w: 3.5 }));
+  o.push(arrow(276, 205, 334, 205, { w: 3.5 })); o.push(arrow(566, 205, 624, 205, { w: 3.5 }));
   o.push(arrow(50, 330, 850, 330, { w: 3.5 }));
   o.push(t(50, 362, 'pH increases', { size: 16, fill: C.muted, weight: 700 }));
   o.push(t(850, 362, 'add OH⁻ (alkali)', { size: 16, fill: C.muted, weight: 700, anchor: 'end' }));

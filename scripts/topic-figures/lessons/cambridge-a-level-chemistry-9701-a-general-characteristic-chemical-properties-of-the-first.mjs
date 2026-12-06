@@ -24,7 +24,7 @@ function fig() {
     o.push(tc(x + 95, 462, p[3].split(', ')[0], { size: 14.5, fill: C.muted }));
     if (p[3].includes(', ')) o.push(tc(x + 95, 484, p[3].split(', ')[1], { size: 14.5, fill: C.muted }));
   });
-  return finish(o, 520, 'Shapes of complex ions', ['M = central metal ion, L = ligand (dative bond from the ligand). Plain lines lie in the plane of the page, wedges come towards you and hashed lines go away.']);
+  return finish(o, 520, 'Shapes of complex ions', ['M = central metal ion, L = ligand; each line is a ligand–metal bond. Plain lines lie in the plane of the page, wedges come towards you and hashed lines go away.']);
 }
 export const figures = [{ name: '01-complex-shapes', after: '## Shapes and bond angles', svg: fig(),
   alt: 'Four complex shapes: linear, coordination number 2, 180 degrees, [Ag(NH3)2]+; square planar, coordination number 4, 90 degrees, [Pt(NH3)2Cl2]; tetrahedral, coordination number 4, 109.5 degrees, [CuCl4]2- and [CoCl4]2-; octahedral, coordination number 6, 90 degrees, [Cu(H2O)6]2+ and [Co(H2O)6]2+.',

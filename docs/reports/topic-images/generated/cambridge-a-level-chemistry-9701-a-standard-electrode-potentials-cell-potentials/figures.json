@@ -6,6 +6,6 @@
   "after": "## Polarity, electron flow and the cell reaction",
   "alt": "Electrochemical cell with an aluminium electrode in 1.00 mol per dm3 Al3+ (negative, oxidation, E = -1.66 V) and a lead electrode in 1.00 mol per dm3 Pb2+ (positive, reduction, E = -0.13 V), joined by a salt bridge and a voltmeter. Electrons flow in the wire from Al to Pb. E cell = -0.13 - (-1.66) = +1.53 V. Overall 2Al + 3Pb2+ gives 2Al3+ + 3Pb.",
   "caption": "Al/Pb cell: Al is the negative electrode, electrons flow from Al to Pb through the wire, and E⦵cell = +1.53 V.",
-  "bytes": 65130
+  "bytes": 65122
  }
 ]

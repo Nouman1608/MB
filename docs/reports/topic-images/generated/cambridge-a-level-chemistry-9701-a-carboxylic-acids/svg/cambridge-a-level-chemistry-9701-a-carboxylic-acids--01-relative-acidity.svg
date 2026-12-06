@@ -18,6 +18,9 @@
 <rect x="255" y="120" width="190" height="70" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
 <text xml:space="preserve" x="350" y="147.79999999999998" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">water</text>
 <text xml:space="preserve" x="350" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion OH<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="350" y="232" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ranks below phenol</text>
+<text xml:space="preserve" x="350" y="254" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">and above alcohol</text>
+<text xml:space="preserve" x="350" y="306" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">in between</text>
 <rect x="460" y="120" width="190" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
 <text xml:space="preserve" x="555" y="147.79999999999998" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">phenol</text>
 <text xml:space="preserve" x="555" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion C<tspan xml:space="preserve" dy="3.6" font-size="14.04">6</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>

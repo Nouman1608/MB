@@ -5,7 +5,7 @@ function fig() {
   const o = [];
   const items = [
     ['alcohol', 'RO⁻', ['charge on one O,', 'intensified by', 'the alkyl group'], 'destabilised', '#f6dccc', C.rust],
-    ['water', 'OH⁻', [], '', '#ffffff', C.ink],
+    ['water', 'OH⁻', ['ranks below phenol', 'and above alcohol'], 'in between', '#ffffff', C.ink],
     ['phenol', 'C₆H₅O⁻', ['charge spread from', 'one O into', 'ring carbons'], 'stabilised, less so', C.tealLight, C.tealDark],
     ['carboxylic acid', 'RCOO⁻', ['charge shared', 'equally by', 'two O atoms'], 'most stabilised', '#d9e4f3', C.blue],
   ];

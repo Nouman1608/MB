@@ -3,7 +3,7 @@ import { C, t, tc, arrow, finish, lvl } from './_cam-chem-helpers.mjs';
 export const slug = 'cambridge-a-level-chemistry-9701-a-lattice-energy-and-born-haber-cycles';
 function fig() {
   const o = [];
-  const k = 330 / 3458, Y = (E) => Math.round(160 + (2823 - E) * k);
+  const k = 400 / 3458, Y = (E) => Math.round(160 + (2823 - E) * k);
   const L = [
     [0, 'Ca(s) +', '½O₂(g)', '', ''], [178, 'Ca(g) +', '½O₂(g)', 'ΔH~at~(Ca)', '+178'], [768, 'Ca⁺(g) +', '½O₂(g) + e⁻', 'IE₁', '+590'],
     [1918, 'Ca²⁺(g) +', '½O₂(g) + 2e⁻', 'IE₂', '+1150'], [2166, 'Ca²⁺(g) +', 'O(g) + 2e⁻', 'ΔH~at~(O)', '+248'], [2025, 'Ca²⁺(g) +', 'O⁻(g) + e⁻', 'EA₁', '−141'],
@@ -17,7 +17,7 @@ function fig() {
       const up = l[0] > L[i - 1][0], col = up ? C.rust : C.blue;
       o.push(tc(cx(i), Y(l[0]) - 36, l[3], { size: 14.5, fill: C.muted })); o.push(tc(cx(i), Y(l[0]) - 14, l[4], { size: 19, weight: 700, fill: col }));
       const xm = cx(i) - 52;
-      o.push(arrow(xm, Y(L[i - 1][0]), xm, Y(l[0]) + (up ? 6 : -6), { color: col, marker: up ? 'ahR' : 'ah', w: 3 }));
+      { const y1 = Y(L[i - 1][0]), y2 = Y(l[0]), d = y2 < y1 ? -1 : 1, hb = y2 - d * 10; o.push(`<line x1="${xm}" y1="${y1}" x2="${xm}" y2="${hb}" stroke="${col}" stroke-width="3"/><polygon points="${xm},${y2} ${xm - 6},${hb} ${xm + 6},${hb}" fill="${col}"/>`); }
     }
   });
   lvl(o, 760, 860, Y(-635), C.tealDark, 6);

@@ -11,10 +11,11 @@ function fig() {
   };
   bar(170, [[1.125, '#d9e4f3', '1.125 g extracted'], [0.375, '#fbf1d2', '0.375 g left']], 'One extraction with 50.0 cm³: 75% extracted');
   bar(310, [[0.90, '#d9e4f3', '0.90 g'], [0.36, '#bcd0ea', '0.36 g'], [0.24, '#fbf1d2', '0.24 g']], 'Two portions of 25.0 cm³: 0.90 + 0.36 = 1.26 g, 84% extracted');
-  o.push(rect(70, 392, 20, 20, '#d9e4f3', C.ink, 2, 3)); o.push(t(98, 408, 'extracted into the organic solvent', { size: 15 }));
-  o.push(rect(430, 392, 20, 20, '#fbf1d2', C.ink, 2, 3)); o.push(t(458, 408, 'still in the water', { size: 15 }));
+  o.push(rect(70, 392, 20, 20, '#d9e4f3', C.ink, 2, 3)); o.push(t(98, 408, 'first extraction', { size: 15 }));
+  o.push(rect(350, 392, 20, 20, '#bcd0ea', C.ink, 2, 3)); o.push(t(378, 408, 'second extraction', { size: 15 }));
+  o.push(rect(560, 392, 20, 20, '#fbf1d2', C.ink, 2, 3)); o.push(t(588, 408, 'still in the water', { size: 15 }));
   o.push(t(70, 120, 'Starting amount in water: 1.50 g in 50.0 cm³; Kpc(org/water) = 3.0', { size: 16.5, fill: C.muted }));
-  return finish(o, 420, 'One large portion or several small ones', ['Several small portions extract more than one large portion of the same total volume (data from the notes: Kpc(org/water) = 3.0).']);
+  return finish(o, 420, 'One large portion or several small ones', ['Several small portions extract more than one large portion of the same total volume (Kpc(org/water) = 3.0).']);
 }
 export const figures = [{ name: '01-extraction-portions', after: '## Calculation 3: two smaller portions', svg: fig(),
   alt: 'Two bars for 1.50 g of solute in 50.0 cm3 of water with Kpc 3.0. One extraction with 50.0 cm3 organic solvent extracts 1.125 g (75 per cent) and leaves 0.375 g. Two portions of 25.0 cm3 extract 0.90 g then 0.36 g, 1.26 g in total (84 per cent), leaving 0.24 g.',

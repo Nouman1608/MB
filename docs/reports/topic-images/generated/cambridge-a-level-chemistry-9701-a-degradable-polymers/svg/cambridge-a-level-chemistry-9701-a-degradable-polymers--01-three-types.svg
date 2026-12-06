@@ -14,8 +14,9 @@
 <text xml:space="preserve" x="175" y="230" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">none</text>
 <text xml:space="preserve" x="175" y="260" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Agent: —</text>
 <text xml:space="preserve" x="175" y="290" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Products: —</text>
-<text xml:space="preserve" x="175" y="320" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">inert: C–C and C–H only,</text>
-<text xml:space="preserve" x="175" y="350" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">not biodegradable</text>
+<text xml:space="preserve" x="175" y="320" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle"></text>
+<text xml:space="preserve" x="175" y="350" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">inert: C–C and C–H only,</text>
+<text xml:space="preserve" x="175" y="380" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">not biodegradable</text>
 <rect x="325" y="115" width="250" height="290" rx="14" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
 <text xml:space="preserve" x="450" y="156" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Photodegradable</text>
 <text xml:space="preserve" x="450" y="200" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Breakable site in chain:</text>
