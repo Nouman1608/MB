@@ -93,6 +93,11 @@ Range:  −4 ≤ f(x) ≤ 5
 
 Using only the end points gives −3 ≤ f(x) ≤ 5, which is wrong. Always check for a turning point inside the domain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-2--01-domain-range.webp" width="900" height="520" alt="Graph of f(x) = 1 − x² from x = −2 to x = 1 with closed end points (−2, −3) and (1, 0) and the vertex (0, 1). The domain is marked on the x-axis and the range from −3 to 1 on the y-axis." loading="lazy">
+  <figcaption>f(x) = 1 − x² on −2 ≤ x ≤ 1: the end values are −3 and 0 and the vertex (0, 1) is inside the domain, so −3 ≤ f(x) ≤ 1.</figcaption>
+</figure>
+
 ## Worked example 3: a function as a model
 
 A rectangle has perimeter 40 cm and width w cm. Its area is A(w) = w(20 − w).

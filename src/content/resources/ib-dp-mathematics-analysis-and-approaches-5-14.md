@@ -119,6 +119,11 @@ When h = 100, θ = π/4 and sec²θ = 2
 
 Angles in calculus are in radians, so the rate is in radians per second.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-14--01-balloon-angle.webp" width="900" height="550" alt="A right-angled triangle with the observer on the ground, the balloon directly above a point 100 m away and 100 m high, so the angle of elevation is π/4. The balloon rises at 3 m per second. From tan θ = h/100, differentiating gives sec²θ dθ/dt = (1/100) dh/dt, so dθ/dt = 0.015 radians per second." loading="lazy">
+  <figcaption>Balloon rising at 3 m s⁻¹, 100 m from the observer: at h = 100, θ = π/4, sec²θ = 2 and dθ/dt = 0.015 rad s⁻¹.</figcaption>
+</figure>
+
 ## Optimisation, including end points
 
 At HL, optimisation questions often restrict the domain. The greatest or least value can then occur at an end point, where the derivative need not be zero. Compare the values at stationary points **and** at the end points.

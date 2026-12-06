@@ -75,6 +75,11 @@ The negative sign in −(15/2)/(2x + 1) is what puts the branches in the top-lef
 
 For a branch next to x = −1/2, test a value just to each side. f(−0.4) = (−7.2)/(0.2) = −36, so just right of the asymptote the graph plunges downwards; f(−0.6) = (−7.8)/(−0.2) = 39, so just left of it the graph shoots upwards. Signs of the numerator and denominator are enough: you do not need the exact values.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-8--01-rational-sketch.webp" width="900" height="560" alt="Graph of y = (x + 6)/(x − 2) with dashed asymptotes x = 2 and y = 1. One branch lies bottom-left through (−6, 0) and (0, −3) and the other lies top-right." loading="lazy">
+  <figcaption>y = (x + 6)/(x − 2): asymptotes x = 2 and y = 1, intercepts (0, −3) and (−6, 0); branches bottom-left and top-right.</figcaption>
+</figure>
+
 ## Worked example 2: finding the function from its features
 
 A graph has asymptotes x = 2 and y = −1 and passes through (0, 1). Find its equation in the form f(x) = (ax + b)/(x + d).

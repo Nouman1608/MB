@@ -77,6 +77,11 @@ Decide the method before writing anything. The reasoning is what to rehearse.
 
 A useful habit is to differentiate every answer mentally. If the derivative does not return the integrand exactly, adjust the constant factor, not the function.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-10--01-reverse-chain-family.webp" width="900" height="450" alt="Three graphs of y = ln(x² + 5) + C for different values of C, each a vertical shift of the others. A panel shows g(x) = x² + 5, g′(x) = 2x, so the integral is ln(x² + 5) + C." loading="lazy">
+  <figcaption>The integrand 2x/(x² + 5) is g′/g with g = x² + 5, so the integral is ln(x² + 5) + C; every value of C shifts the curve vertically.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

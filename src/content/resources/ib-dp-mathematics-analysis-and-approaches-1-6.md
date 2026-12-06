@@ -50,6 +50,11 @@ Start from the more complicated side; there is more to simplify, so the steps ar
 
 **What not to do.** Never write the statement you are proving at the top and then do the same thing to both sides until you get something true, such as 0 = 0. That assumes the result. It can also "prove" false statements: from −3 = 3, squaring both sides gives 9 = 9, which is true, yet −3 = 3 is false.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-6--01-lhs-to-rhs.webp" width="900" height="540" alt="A proof laid out line by line: (n + 4)² − n² becomes n² + 8n + 16 − n², then 8n + 16, then 8(n + 2), which is the right-hand side. Each step has a reason beside it." loading="lazy">
+  <figcaption>Showing (n + 4)² − n² ≡ 8(n + 2): start from the left-hand side, one valid step per line, finish at the right-hand side.</figcaption>
+</figure>
+
 ## Writing integers algebraically
 
 Numerical proofs about integers depend on choosing the right algebraic form.

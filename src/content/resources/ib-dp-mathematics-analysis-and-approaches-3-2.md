@@ -76,6 +76,11 @@ Area = ½ × 3 × 8 × sin 60° = 12 × √3/2 = 6√3 cm²
 
 The answer to the area must be left as 6√3 on Paper 1; 10.4 does not answer "exact".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-2--01-cosine-rule-120.webp" width="900" height="480" alt="A triangle drawn to scale with sides 4 cm and 6 cm meeting at an included angle of 120 degrees. The cosine rule gives the third side c squared equals 76, so c is 2 root 19 cm, and the area is 6 root 3 square centimetres." loading="lazy">
+  <figcaption>Sides 4 cm and 6 cm with included angle 120°: c² = 76, so c = 2√19 cm, and the area is 6√3 cm².</figcaption>
+</figure>
+
 ## Two-step problems
 
 Most exam questions chain two rules. The key habit is to **store the unrounded value** from the first step.

@@ -105,6 +105,11 @@ y = 2(x − 2)²(x + 1) = 2x³ − 6x² + 8
 
 The unknown constant a is the step students forget. Without it, the y-intercept would be 4, not 8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-12--01-multiplicity.webp" width="900" height="450" alt="Three graphs. A single factor (x − r) crosses the x-axis at r. A squared factor (x − r)² touches the axis at r, a turning point on the axis. A cubed factor (x − r)³ crosses the axis at r with a flattening, a point of inflection on the axis." loading="lazy">
+  <figcaption>Single factor: crosses. Squared factor: touches (turning point on the axis). Cubed factor: crosses with a point of inflection.</figcaption>
+</figure>
+
 ## Sum and product of the roots
 
 For aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₀ = 0, counting complex and repeated roots:

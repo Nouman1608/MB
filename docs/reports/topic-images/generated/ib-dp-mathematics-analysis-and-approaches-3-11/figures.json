@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-3-11--01-sin-symmetry.webp",
+  "width": 900,
+  "height": 515,
+  "after": "### Example 3: finding every solution from one",
+  "alt": "Graph of y = sin x from 0 to 4π with the horizontal line y = 0.8. The four solutions are 0.927, 2.21, 7.21 and 8.50, shown as dots with dashed drop lines. The first two are mirror images about the line x = π/2, and the last two are those plus 2π.",
+  "caption": "sin x = 0.8: α = 0.927, then π − α = 2.21; adding 2π gives 7.21 and 8.50.",
+  "bytes": 48916
+ }
+]

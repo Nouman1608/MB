@@ -115,6 +115,11 @@ Three consequences are worth knowing by heart, because they all follow from the 
 
 You can also estimate a logarithm before reaching for technology. 2000 lies between 10³ and 10⁴, so log 2000 is between 3 and 4. A GDC gives 3.30 (3 s.f.), which is consistent. A quick estimate like this catches keying errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-5--01-log-estimate.webp" width="900" height="460" alt="A line of powers of 10 from 10⁻² to 10³. The number 0.03 sits between 10⁻² and 10⁻¹, where log 0.03 = −1.52, and the number 450 sits between 10² and 10³, where log 450 = 2.65." loading="lazy">
+  <figcaption>log 0.03 lies between −2 and −1 (it is −1.52); log 450 lies between 2 and 3 (it is 2.65).</figcaption>
+</figure>
+
 ## Evaluating logarithms with technology
 
 The syllabus expects you to evaluate logarithms numerically with a GDC, so these questions belong on Paper 2. The method is always: isolate the power, convert to logarithmic form, then evaluate.

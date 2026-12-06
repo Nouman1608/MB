@@ -57,6 +57,11 @@ With r = 0.5 the sums rise steadily towards 2. With r = −0.5 they overshoot an
 
 **The gap.** The difference between the limit and a partial sum is S∞ − Sₙ = u₁rⁿ/(1 − r). This tells you how many terms are needed for a given accuracy (Worked example 3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-8--01-partial-sums.webp" width="900" height="460" alt="Two plots of partial sums Sₙ for n = 1 to 8. With first term 4 and ratio 1/2 the sums rise towards S∞ = 8. With first term 12 and ratio −1/3 the sums alternate above and below S∞ = 9, closing in." loading="lazy">
+  <figcaption>Partial sums of 4 + 2 + 1 + … rise towards 8; partial sums with u₁ = 12 and r = −1/3 alternate around 9.</figcaption>
+</figure>
+
 ## Recurring decimals
 
 A recurring decimal is an infinite geometric series in disguise, so S∞ turns it into an exact fraction. If the decimal starts with a non-recurring part, separate it first.

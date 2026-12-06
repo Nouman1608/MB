@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Pascal's triangle, rows 0 to 7</text>
+
+<line x1="299" y1="409" x2="330" y2="419" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<line x1="361" y1="409" x2="330" y2="419" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="330" cy="150" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="330" y="157" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="156" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 0</text>
+<text x="590" y="157" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1 = 2<tspan dy="-0.42em" font-size="0.78em">0</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="299" cy="198" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="299" y="205" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="361" cy="198" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="361" y="205" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="204" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 1</text>
+<text x="590" y="205" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">2 = 2<tspan dy="-0.42em" font-size="0.78em">1</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="268" cy="246" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="268" y="253" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="330" cy="246" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="330" y="253" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<circle cx="392" cy="246" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="392" y="253" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="252" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 2</text>
+<text x="590" y="253" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">4 = 2<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="237" cy="294" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="237" y="301" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="299" cy="294" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="299" y="301" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<circle cx="361" cy="294" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="361" y="301" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<circle cx="423" cy="294" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="423" y="301" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="300" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 3</text>
+<text x="590" y="301" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">8 = 2<tspan dy="-0.42em" font-size="0.78em">3</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="206" cy="342" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="206" y="349" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="268" cy="342" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="268" y="349" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<circle cx="330" cy="342" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="330" y="349" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<circle cx="392" cy="342" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="392" y="349" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<circle cx="454" cy="342" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="454" y="349" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="348" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 4</text>
+<text x="590" y="349" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">16 = 2<tspan dy="-0.42em" font-size="0.78em">4</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="175" cy="390" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="175" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="237" cy="390" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="237" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<circle cx="299" cy="390" r="21" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="299" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">10</text>
+<circle cx="361" cy="390" r="21" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="361" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">10</text>
+<circle cx="423" cy="390" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="423" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<circle cx="485" cy="390" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="485" y="397" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="396" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 5</text>
+<text x="590" y="397" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">32 = 2<tspan dy="-0.42em" font-size="0.78em">5</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="144" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="144" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="206" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="206" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<circle cx="268" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="268" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">15</text>
+<circle cx="330" cy="438" r="21" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="330" y="445" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">20</text>
+<circle cx="392" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="392" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">15</text>
+<circle cx="454" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="454" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<circle cx="516" cy="438" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="516" y="445" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="444" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 6</text>
+<text x="590" y="445" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">64 = 2<tspan dy="-0.42em" font-size="0.78em">6</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<circle cx="113" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="113" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="175" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="175" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<circle cx="237" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="237" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">21</text>
+<circle cx="299" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="299" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">35</text>
+<circle cx="361" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="361" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">35</text>
+<circle cx="423" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="423" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">21</text>
+<circle cx="485" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="485" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<circle cx="547" cy="486" r="21" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="547" y="493" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="64" y="492" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">n = 7</text>
+<text x="590" y="493" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">128 = 2<tspan dy="-0.42em" font-size="0.78em">7</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="590" y="112" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Row sum = 2<tspan dy="-0.42em" font-size="0.78em">n</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<rect x="40" y="520" width="820" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="556" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Pascal's rule: 10 + 10 = 20, that is 5C2 + 5C3 = 6C3</text>
+<circle cx="70" cy="590" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text x="88" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">two entries above</text>
+<circle cx="300" cy="590" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="318" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">their sum below</text>
+<text x="520" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Every row n adds to 2<tspan dy="-0.42em" font-size="0.78em">n</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+</svg>

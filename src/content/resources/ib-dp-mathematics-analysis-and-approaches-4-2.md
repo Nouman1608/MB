@@ -112,6 +112,11 @@ Heavier than 170 g:     CF at 170 ≈ 42 + 22 × 0.5 = 53, so about 80 − 53 = 
 On a smooth curve your readings may differ slightly from these interpolated values. The range cannot be found exactly from grouped data: the best you can say is that it is at most
 220 − 100 = 120 g.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-2--01-interpolated-median.webp" width="900" height="560" alt="Straight line segment of cumulative frequency from (20, 24) to (30, 42) for the class 20 ≤ x &lt; 30. A horizontal dashed line at cumulative frequency 30 meets the segment at x ≈ 23.3, the median of 60 values." loading="lazy">
+  <figcaption>Linear interpolation: 60 values, class 20 ≤ x &lt; 30 with frequency 18 and 24 values before it, so the median is about 20 + (30 − 24)/18 × 10 ≈ 23.3.</figcaption>
+</figure>
+
 ## Box and whisker diagrams
 
 A box and whisker diagram (box plot) shows the five-number summary: minimum, Q₁, median, Q₃, maximum,

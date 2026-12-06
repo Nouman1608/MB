@@ -85,6 +85,11 @@ x² − 3x − 10 < 0
 
 The outside region would be wrong here: the inequality is "< 0" after rearranging.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-7--01-quadratic-inequality.webp" width="900" height="560" alt="Graph of y = 5 − 4x − x² with the region above the x-axis shaded between x = −5 and x = 1. Open circles at −5 and 1 on the x-axis show the solution −5 &lt; x &lt; 1 of 5 − 4x − x² > 0." loading="lazy">
+  <figcaption>5 − 4x − x² > 0 becomes x² + 4x − 5 &lt; 0, so (x + 5)(x − 1) &lt; 0 and −5 &lt; x &lt; 1.</figcaption>
+</figure>
+
 ## Equations that are quadratic in disguise
 
 If an equation contains only x⁴ and x² (or x and √x, or e^(2x) and eˣ), substitute to get a quadratic.

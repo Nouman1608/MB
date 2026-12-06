@@ -51,6 +51,11 @@ is resistant to outliers, so it is the better summary for data with outliers or 
 incomes). The mode is the only one of the three that makes sense for non-numerical categories and is useful
 when the most common value matters (the most popular shoe size to stock).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-3--01-median-frequency-table.webp" width="900" height="450" alt="Twenty-one ordered values drawn as a row of cells: five 0s, eight 1s, six 2s and two 3s, with cumulative frequencies 5, 13, 19 and 21. The 11th value lies in the block of 1s, so the median is 1." loading="lazy">
+  <figcaption>x = 0, 1, 2, 3 with frequencies 5, 8, 6, 2 (n = 21): the 11th value is in the block with cumulative frequency up to 13, so the median is 1.</figcaption>
+</figure>
+
 ## Measures of dispersion
 
 - **Range** = maximum − minimum. Simple, but depends only on the two most extreme values.

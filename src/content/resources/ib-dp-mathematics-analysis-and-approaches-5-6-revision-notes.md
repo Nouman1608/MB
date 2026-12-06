@@ -104,6 +104,11 @@ dy/dx = (2x + 1)³(−e^(−x)) + e^(−x) × 6(2x + 1)²
 | (x³ − x)/x² | none: simplify to x − x⁻¹ | division by a single power of x |
 | 4/(3x − 2)² = 4(3x − 2)⁻² | chain | a constant over a bracket is a power of the bracket |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-6--01-rule-choice.webp" width="900" height="560" alt="Four panels. Chain rule for a function of an inner function, such as sin(eˣ), with result f′(g(x)) × g′(x). Product rule for two functions multiplied, such as eˣ sin x, with result u v′ + v u′. Quotient rule for one function divided by another, such as (ln x)/(x + 1), with result (v u′ − u v′)/v². Simplify first when dividing by a single power of x, such as (x³ − x)/x² = x − x⁻¹." loading="lazy">
+  <figcaption>The last operation decides the rule: chain, product or quotient, or simplify first when dividing by a single power of x.</figcaption>
+</figure>
+
 ## Second mini-example: a quotient
 
 Differentiate y = (x² + 1)/(2x − 1).

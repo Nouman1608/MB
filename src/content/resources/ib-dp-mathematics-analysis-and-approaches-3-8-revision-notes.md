@@ -69,6 +69,11 @@ Special values: sin x = ±1 and cos x = ±1 have only one solution per cycle; si
 
 **Graphical type (Paper 2):** graph y = left side and y = right side in the correct angle mode, zoom to the interval, and read every intersection to 3 s.f. Write down the equation you graphed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-8--01-quadratic-in-sin.webp" width="900" height="650" alt="Graph of y equals sine x from 0 to 2 pi with horizontal lines y equals 1 over 2 and y equals minus 1. The curve meets y equals 1 over 2 at x equals pi over 6 and 5 pi over 6, and touches y equals minus 1 at 3 pi over 2, giving the three solutions of 2 sine squared x plus sine x minus 1 equals 0." loading="lazy">
+  <figcaption>2sin²x + sin x − 1 = 0 factorises as (2 sin x − 1)(sin x + 1) = 0, giving x = π/6, 5π/6 and 3π/2.</figcaption>
+</figure>
+
 ## Counting solutions
 
 Number of solutions of sin(bx) = k, with 0 < |k| < 1, over an interval that covers n complete cycles: 2n. Example: cos 4x = 0.2 on 0 ≤ x ≤ π covers 4x from 0 to 4π, two cycles, so 4 solutions.

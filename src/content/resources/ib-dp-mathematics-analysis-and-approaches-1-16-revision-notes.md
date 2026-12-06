@@ -70,6 +70,11 @@ When a and b contain constants, solve **a = 0 first**. Only the values that make
 - k = 2: 0 = 0, infinitely many solutions.
 - k = −2: 0 = −4, no solution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-16--01-three-outcomes.webp" width="900" height="490" alt="Three graphs of two linear equations in two unknowns on equal axes. Left: the lines 2x + y = 7 and x − 3y = 7 meet at one point, (4, −1). Middle: 2x + 4y = 6 and x + 2y = 3 are the same line, so there are infinitely many solutions. Right: x + 2y = 3 and x + 2y = 5 are parallel, so there is no solution." loading="lazy">
+  <figcaption>A linear system has one solution (lines meet), infinitely many (same line) or none (parallel lines): the three cases in the notes.</figcaption>
+</figure>
+
 ## Writing a general solution
 
 - Let the free variable equal a parameter: z = λ, λ ∈ ℝ.

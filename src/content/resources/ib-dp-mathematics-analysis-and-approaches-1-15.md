@@ -101,6 +101,11 @@ Step:   f⁽ᵏ⁺¹⁾(x) = d/dx [(−1)ᵏ k! x^(−(k+1))]
 
 This is the formula with n = k + 1. Conclude.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-15--01-sum-of-odd-numbers.webp" width="900" height="560" alt="A 5 by 5 grid of squares split into nested L-shaped layers containing 1, 3, 5, 7 and 9 squares. Each layer is the next odd number, and adding layer k + 1 to a k by k square gives a (k + 1) by (k + 1) square." loading="lazy">
+  <figcaption>The statement Σ (r = 1 to n) (2r − 1) = n²: adding the odd number 2(k + 1) − 1 to k² gives (k + 1)², the inductive step.</figcaption>
+</figure>
+
 ## Proof by contradiction
 
 Assume the statement is **false**. Reason correctly until you reach something impossible, such as a number that is both even and odd, or a fraction in lowest terms with a common factor. Since valid reasoning from the assumption led to an impossibility, the assumption is wrong, so the statement is true.

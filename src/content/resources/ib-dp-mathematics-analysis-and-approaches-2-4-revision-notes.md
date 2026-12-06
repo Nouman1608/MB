@@ -78,6 +78,11 @@ Draw the horizontal line y = k across your graph and count the crossings. Use th
 
 **Quick example.** y = x³ − 12x has local maximum (−2, 16) and local minimum (2, −16). For x ∈ ℝ, f(x) = k has three solutions when −16 < k < 16, two when k = ±16, and one otherwise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-4--01-number-of-solutions.webp" width="900" height="560" alt="Graph of y = x³ − 12x with local maximum (−2, 16) and local minimum (2, −16). Dashed lines at y = 16 and y = −16 bound the values of k, and a horizontal line y = k between them crosses the curve three times." loading="lazy">
+  <figcaption>y = x³ − 12x: the horizontal line y = k meets the curve three times when −16 &lt; k &lt; 16, twice when k = ±16 and once otherwise.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Value versus coordinates confused.

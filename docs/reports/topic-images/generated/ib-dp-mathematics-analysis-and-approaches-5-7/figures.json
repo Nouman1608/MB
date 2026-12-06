@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-7--01-concavity.webp",
+  "width": 900,
+  "height": 540,
+  "after": "## What the second derivative measures",
+  "alt": "Two graphs. On the left, y = eˣ is concave-up with three tangents that all lie below the curve. On the right, y = ln x is concave-down with three tangents that all lie above the curve.",
+  "caption": "f″(x) > 0 means concave-up: the gradient increases and tangents lie below the curve (eˣ). f″(x) < 0 means concave-down: the gradient decreases and tangents lie above the curve (ln x).",
+  "bytes": 65168
+ }
+]

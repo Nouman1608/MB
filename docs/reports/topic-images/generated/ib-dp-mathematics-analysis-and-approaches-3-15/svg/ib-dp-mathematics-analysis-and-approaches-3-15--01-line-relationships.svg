@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="556" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two lines: coincident, parallel, intersecting or skew</text>
+
+<rect x="40" y="118" width="400" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="58" y="148" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Coincident</text>
+<text x="58" y="172" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">d = kb and a common point</text>
+<text x="58" y="192" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Points in common: infinitely many</text>
+<line x1="80" y1="288" x2="390" y2="223" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<line x1="80" y1="288" x2="390" y2="223" stroke="#b5602e" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="242" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">1</tspan><tspan dy="-0.25em">&#8203;</tspan> = L<tspan dy="0.25em" font-size="0.8em">2</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<rect x="470" y="118" width="400" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="488" y="148" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Parallel</text>
+<text x="488" y="172" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">d = kb and no common point</text>
+<text x="488" y="192" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Points in common: none</text>
+<line x1="510" y1="296" x2="810" y2="246" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<line x1="510" y1="264" x2="810" y2="214" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="820" y="252" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">1</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<text x="820" y="220" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">2</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<rect x="40" y="333" width="400" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="58" y="363" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Intersecting</text>
+<text x="58" y="387" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">d not a multiple of b, common point</text>
+<text x="58" y="407" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Points in common: exactly one</text>
+<line x1="80" y1="513" x2="380" y2="443" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<line x1="110" y1="433" x2="380" y2="518" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="243.17567567567568" cy="474.9256756756757" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="388" y="447" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">1</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<text x="388" y="523" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">2</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<rect x="470" y="333" width="400" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="488" y="363" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Skew (3D only)</text>
+<text x="488" y="387" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">d not a multiple of b, no common point</text>
+<text x="488" y="407" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Points in common: none</text>
+<line x1="510" y1="493" x2="810" y2="438" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<line x1="703.2823529411764" y1="467.5382352941176" x2="738.4823529411765" y2="441.13823529411764" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+<line x1="640" y1="515" x2="760" y2="425" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="818" y="443" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">1</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<text x="768" y="425" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">2</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+<text x="488" y="445" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">L<tspan dy="0.25em" font-size="0.8em">2</tspan><tspan dy="-0.25em">&#8203;</tspan> passes in front of L<tspan dy="0.25em" font-size="0.8em">1</tspan><tspan dy="-0.25em">&#8203;</tspan></text>
+</svg>

@@ -66,6 +66,11 @@ Common linking equations: circle A = πr²; sphere V = (4/3)πr³, S = 4πr²; c
 
 A balloon rises at 3 m s⁻¹ from a point 100 m from an observer. tan θ = h/100; differentiating, sec²θ dθ/dt = (1/100) dh/dt. At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 0.015 rad s⁻¹. Note the order: equation, differentiate, then substitute.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-14--01-balloon-angle.webp" width="900" height="550" alt="A right-angled triangle with the observer on the ground, the balloon directly above a point 100 m away and 100 m high, so the angle of elevation is π/4. The balloon rises at 3 m per second. From tan θ = h/100, differentiating gives sec²θ dθ/dt = (1/100) dh/dt, so dθ/dt = 0.015 radians per second." loading="lazy">
+  <figcaption>Balloon rising at 3 m s⁻¹, 100 m from the observer: at h = 100, θ = π/4, sec²θ = 2 and dθ/dt = 0.015 rad s⁻¹.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

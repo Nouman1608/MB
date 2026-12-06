@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-2-11--01-inside-shift.webp",
+  "width": 900,
+  "height": 595,
+  "after": "## Why \"inside\" changes act the opposite way",
+  "alt": "A sketched curve y = f(x) and the same curve moved 3 units right as y = f(x − 3). The height f(5) of the first curve at x = 5 appears again on the second curve at x = 8, so every output arrives 3 units later.",
+  "caption": "g(x) = f(x − 3) takes the value f(5) when x = 8, so the graph of f moves 3 units to the right.",
+  "bytes": 84494
+ }
+]

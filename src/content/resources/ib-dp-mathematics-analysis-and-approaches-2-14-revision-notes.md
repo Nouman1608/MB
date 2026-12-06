@@ -80,6 +80,11 @@ These notes condense **section 2.14 (AHL only)** of IB DP Mathematics: Analysis 
 
 - Pick a point (p, q) on f. Then f⁻¹(q) must equal p. This catches a wrong root sign in seconds.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-14--01-restricted-inverse.webp" width="900" height="615" alt="Graph on equal axes of f(x) = x² + 2x for x ≥ −1 with vertex (−1, −1), its inverse f⁻¹(x) = −1 + √(x + 1), and the dashed line y = x. The two curves are reflections in y = x, shown by the points (1, 3) on f and (3, 1) on the inverse." loading="lazy">
+  <figcaption>f(x) = x² + 2x for x ≥ −1 and f⁻¹(x) = −1 + √(x + 1), x ≥ −1: reflections of each other in y = x.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

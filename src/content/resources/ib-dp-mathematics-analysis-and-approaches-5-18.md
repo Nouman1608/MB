@@ -51,6 +51,11 @@ Some equations belong to more than one class. dy/dx = (x + y)/x is homogeneous (
 
 A quick test for homogeneous: replace x by λx and y by λy. If every λ cancels, the right-hand side depends only on y/x.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-18--01-classify-first.webp" width="900" height="634" alt="A decision table for first-order differential equations. Separable, for example dy/dx = xy + x = x(y + 1), is solved by separating variables. Homogeneous, for example dy/dx = (x² − y²)/(xy), uses y = vx. Linear, for example y′ + y/x = x², uses an integrating factor. Anything else, such as dy/dx = (x + y)², is handled numerically by Euler's method." loading="lazy">
+  <figcaption>Classify first: separable, homogeneous or linear equations have an exact method; an equation such as dy/dx = (x + y)² is handled by Euler's method.</figcaption>
+</figure>
+
 ## Euler's method
 
 Euler's method follows the tangent line for a short step h, recalculates the gradient at the new point, and repeats. Each step uses the gradient at the **start** of that step.

@@ -49,6 +49,11 @@ These notes condense **syllabus section 1.15** of IB DP Mathematics: Analysis an
 
 **Starting value.** If a statement is claimed for n ≥ 2, the basis is n = 2 and the conclusion says "for all integers n ≥ 2".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-15--01-sum-of-odd-numbers.webp" width="900" height="560" alt="A 5 by 5 grid of squares split into nested L-shaped layers containing 1, 3, 5, 7 and 9 squares. Each layer is the next odd number, and adding layer k + 1 to a k by k square gives a (k + 1) by (k + 1) square." loading="lazy">
+  <figcaption>The statement Σ (r = 1 to n) (2r − 1) = n²: adding the odd number 2(k + 1) − 1 to k² gives (k + 1)², the inductive step.</figcaption>
+</figure>
+
 ## Condensed recall: contradiction
 
 1. State the assumption that the result is false, precisely.

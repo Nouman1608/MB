@@ -80,6 +80,11 @@ These notes condense section 2.10 of the IB *Mathematics: analysis and approache
 
 **Quick example.** 3ˣ = 4 − x: 3ˣ increases and 4 − x decreases, so there is exactly one solution, and x = 1 works (3 = 3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-10--01-one-solution.webp" width="900" height="490" alt="Two graph panels. Left: y = e^x increasing and y = −x decreasing meet once, at x ≈ −0.567. Right: y = 3^x increasing and y = 4 − x decreasing meet once, at x = 1 where both equal 3." loading="lazy">
+  <figcaption>An increasing graph and a decreasing graph meet at most once: eˣ = −x has one solution (x ≈ −0.567) and 3ˣ = 4 − x has one solution (x = 1).</figcaption>
+</figure>
+
 ## In context
 
 - Set up the equation from the model, such as 20 + 70e^(−0.1t) = 45.

@@ -54,6 +54,11 @@ Always sketch the curve, mark μ on the axis, mark the values in the question an
 sketch tells you whether an answer should be more or less than 0.5 and which side of μ an inverse value
 should lie, which catches most input errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-9--01-normal-tail-and-middle.webp" width="900" height="500" alt="Two normal curves for X ~ N(12.4, 1.8 squared). Left: the area to the right of 15 is shaded, P(X > 15) = 0.0743. Right: the middle 90% lies between 9.44 and 15.4, with area 0.05 in each tail." loading="lazy">
+  <figcaption>X ~ N(12.4, 1.8²): P(X > 15) = 0.0743, and the middle 90% runs from 9.44 to 15.4.</figcaption>
+</figure>
+
 ## Symmetry: probabilities without a calculator
 
 Paper 1 questions can be answered from symmetry and the total area of 1.

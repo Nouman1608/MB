@@ -88,6 +88,11 @@ From both sides the chord gradients approach about 0.693, so the gradient of y =
 approximately 0.693. You do not need to identify this number exactly; the table is the method the
 guide expects.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-1--01-chord-to-tangent.webp" width="900" height="470" alt="Graph of y = √x with the point P(4, 2), a chord to Q with h = 0.5 and the tangent at P with gradient 0.25. A table shows chord gradients 0.2426, 0.2485 and 0.2498 for h = 0.5, 0.1 and 0.01, approaching 0.25." loading="lazy">
+  <figcaption>The chord from P(4, 2) to (4 + h, √(4 + h)) has gradient 0.2426, 0.2485 and 0.2498 for h = 0.5, 0.1, 0.01, so the gradient at P is about 0.25.</figcaption>
+</figure>
+
 ## The derivative as a gradient function
 
 Repeat the chord process at every point and you get a new function: the gradient at each value of

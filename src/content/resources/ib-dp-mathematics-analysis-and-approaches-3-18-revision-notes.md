@@ -55,6 +55,11 @@ Two planes:       cos θ = |n₁ · n₂| / (|n₁| |n₂|)
   perpendicular to the plane (φ = 90°).
 - n₁ · n₂ = 0 means the planes are perpendicular.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-18--01-line-plane-angle.webp" width="900" height="480" alt="Side view of a plane seen edge-on with its normal n pointing straight up and a line crossing it. The line makes an angle φ with the plane, so its direction b makes an angle of 90° − φ with the normal n. This is why the line–plane angle uses sin φ = |b · n| / (|b| |n|)." loading="lazy">
+  <figcaption>The angle between b and n is 90° − φ, so the line–plane formula uses sine: sin φ = |b · n| / (|b| |n|).</figcaption>
+</figure>
+
 ## Two planes
 
 | Normals | Equations | Result |

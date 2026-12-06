@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-5--01-family-of-curves.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Boundary conditions: finding C",
+  "alt": "Graph of the curve y = 2x² − 3x + 3 through the point (2, 5), with two dashed curves of the same shape for other values of C, beside the working that finds C = 3 from dy/dx = 4x − 3.",
+  "caption": "dy/dx = 4x − 3 gives y = 2x² − 3x + C; the curve passes through (2, 5), so 5 = 8 − 6 + C and C = 3.",
+  "bytes": 63988
+ }
+]

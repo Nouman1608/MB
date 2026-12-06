@@ -87,6 +87,11 @@ Shortcut check: h = −b/(2a) = −12/4 = −3, and k = f(−3) = 18 − 36 + 11
 
 **Quick example.** An invented model gives profit P = −3x² + 36x − 60 = −3(x − 2)(x − 10). Zeros at x = 2 and 10 give the axis x = 6, so the maximum profit is P(6) = 48.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-6--01-profit-model.webp" width="900" height="580" alt="Graph of the profit model P = −3x² + 36x − 60. It crosses the x-axis at x = 2 and x = 10, has its axis of symmetry at x = 6, a maximum of 48 at (6, 48) and a y-intercept at (0, −60)." loading="lazy">
+  <figcaption>P = −3(x − 2)(x − 10): zeros at 2 and 10 give the axis x = 6, so the maximum profit is P(6) = 48.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Vertex of a(x + 3)² + k read as (3, k).

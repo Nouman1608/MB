@@ -122,6 +122,11 @@ p = (2, 0, 5) + (1/4)(8, 4, −8) = (2, 0, 5) + (2, 1, −2) = (4, 1, 3)
 
 The midpoint of AB is the special case p = a + (1/2)(b − a) = (a + b)/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-12--01-midpoint-vector.webp" width="900" height="500" alt="Triangle OAB with OA = a and OB = b drawn as arrows from O, and AB = b − a drawn from A to B. M is the midpoint of AB, marked with equal tick marks, and a dashed arrow from O to M shows OM = a + ½(b − a) = ½(a + b)." loading="lazy">
+  <figcaption>In triangle OAB with OA = a and OB = b, the midpoint M of AB has OM = a + ½(b − a) = ½(a + b).</figcaption>
+</figure>
+
 ### Example 6: a vector proof
 
 Prove that the diagonals of a parallelogram bisect each other.

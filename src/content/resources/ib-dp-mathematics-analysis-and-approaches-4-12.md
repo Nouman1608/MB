@@ -136,6 +136,11 @@ Store the unrounded σ before substituting back; rounding it first can move μ i
 significant figure. You can also solve the pair of equations with the GDC's simultaneous equation
 solver. Check the result: with μ = 1.66 and σ = 0.358, normal cdf gives P(X < 1.2) ≈ 0.10.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-12--01-two-unknowns.webp" width="900" height="500" alt="A normal curve with 5% of the area below 20 minutes and 20% of the area above 35 minutes. Using z-values of −1.6449 and 0.8416 gives two equations, so σ = 6.03 minutes and μ = 29.9 minutes." loading="lazy">
+  <figcaption>Times with 5% under 20 minutes and 20% over 35 minutes: z = −1.6449, z = 0.8416, σ = 6.03 minutes, μ = 29.9 minutes.</figcaption>
+</figure>
+
 ## Worked example 5: a symmetric interval
 
 Scores on a reasoning test are N(100, 15²). Find the interval, symmetric about the mean, that contains

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="480" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why the line–plane angle uses sine</text>
+
+<path d="M90,393 L520,393 L520,407 L90,407 Z" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="434" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">plane (seen edge-on)</text>
+<line x1="248.0847955711008" y1="457.35764363510464" x2="506.1176895221332" y2="276.6810661845251" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="330" y1="400" x2="484.00058432633045" y2="292.16762996600335" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="330" y1="400" x2="330" y2="212" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
+<polyline points="330,384 346,384 346,400" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M420,400 A90,90 0 0 0 403.72,348.38" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M436.49,325.44 A130,130 0 0 0 330,270" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="330" cy="400" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="430" y="372" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">φ</text>
+<text x="409.87977811760544" y="254.07826669148454" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">90° − φ</text>
+<text x="497.8304088577984" y="319.2847127297908" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">b</text>
+<text x="316" y="210" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">n</text>
+<text x="238.0847955711008" y="463.35764363510464" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">line</text>
+<rect x="550" y="140" width="330" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="570" y="176" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Line and plane</text><text x="570" y="198.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">φ: angle between line and plane</text><text x="570" y="224.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">b = direction of the line</text><text x="570" y="250.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">n = normal to the plane</text><text x="570" y="276.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Angle between b and n: 90° − φ</text><text x="570" y="303.5" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">sin φ = |b · n| / (|b| |n|)</text>
+</svg>

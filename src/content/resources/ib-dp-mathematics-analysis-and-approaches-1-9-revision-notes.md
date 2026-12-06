@@ -75,6 +75,11 @@ These notes condense **syllabus section 1.9, the binomial theorem**, of IB DP Ma
 
 **Exact-value trick.** (a + b)ⁿ + (a − b)ⁿ keeps only even powers of b (doubled); (a + b)ⁿ − (a − b)ⁿ keeps only odd powers (doubled).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-9--01-pascals-triangle.webp" width="900" height="650" alt="Pascal's triangle for rows n = 0 to 7 with each row's sum beside it: 1, 2, 4, 8, 16, 32, 64, 128, which are the powers of 2. The entries 10 and 10 in row 5 are highlighted and add to the 20 below them in row 6." loading="lazy">
+  <figcaption>Pascal's triangle, rows 0 to 7: each entry is the sum of the two above it (5C2 + 5C3 = 6C3, 10 + 10 = 20) and row n adds to 2ⁿ.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

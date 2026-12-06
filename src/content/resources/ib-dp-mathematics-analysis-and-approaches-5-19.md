@@ -76,6 +76,11 @@ Patterns that help you check: sin x is odd, so it has only odd powers; cos x is 
 
 The "valid for" column matters. Putting x = 2 into the ln(1 + x) series to find ln 3 does not work: the terms grow and the sum does not settle. To approximate ln 3, use a different route, for example ln 3 = ln 2 + ln 1.5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-19--01-ln-series.webp" width="900" height="660" alt="Graph of y = ln(1 + x) with the polynomials x, x − x²/2 and x − x²/2 + x³/3 from its Maclaurin series. They follow the curve closely near x = 0 within the shaded band −1 &lt; x ≤ 1 and move away from it outside the band, for example at x = 3." loading="lazy">
+  <figcaption>The terms of ln(1 + x) = x − x²/2 + x³/3 − … approximate the curve near 0; the series is valid only for −1 &lt; x ≤ 1.</figcaption>
+</figure>
+
 ## Building new series from known ones
 
 ### Substitution

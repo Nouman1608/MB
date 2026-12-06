@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="450" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Median of a frequency table, n = 21</text>
+
+<rect x="72" y="200" width="36" height="46" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="90" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="108" y="200" width="36" height="46" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="126" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="144" y="200" width="36" height="46" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="162" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="180" y="200" width="36" height="46" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="198" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="216" y="200" width="36" height="46" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="234" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="252" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="270" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="288" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="306" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="324" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="342" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="360" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="378" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="396" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="414" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="432" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="450" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="468" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="486" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="504" y="200" width="36" height="46" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="522" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="540" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="558" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="576" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="594" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="612" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="630" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="648" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="666" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="684" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="702" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="720" y="200" width="36" height="46" rx="0" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="738" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="756" y="200" width="36" height="46" rx="0" fill="#d6e1f2" stroke="#1e2a44" stroke-width="2"/>
+<text x="774" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="792" y="200" width="36" height="46" rx="0" fill="#d6e1f2" stroke="#1e2a44" stroke-width="2"/>
+<text x="810" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="432" y="200" width="36" height="46" fill="none" stroke="#b5602e" stroke-width="5"/>
+<line x1="450" y1="140" x2="450" y2="194" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="450" y="126" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">11th value = median = 1</text>
+<path d="M75,258 L75,268 L249,268 L249,258" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="162" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x = 0</text>
+<text x="162" y="320" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">f = 5</text>
+<text x="162" y="344" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CF = 5</text>
+<path d="M255,258 L255,268 L537,268 L537,258" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="396" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x = 1</text>
+<text x="396" y="320" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">f = 8</text>
+<text x="396" y="344" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CF = 13</text>
+<path d="M543,258 L543,268 L753,268 L753,258" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="648" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x = 2</text>
+<text x="648" y="320" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">f = 6</text>
+<text x="648" y="344" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CF = 19</text>
+<path d="M759,258 L759,268 L825,268 L825,258" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="792" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x = 3</text>
+<text x="792" y="320" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">f = 2</text>
+<text x="792" y="344" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CF = 21</text>
+<text x="450" y="420" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Values 6 to 13 in order are all 1, so the 11th value is 1. Always locate the position first.</text>
+</svg>

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-1-10--01-binomial-series.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## Extending the binomial theorem to n ∈ ℚ",
+  "alt": "Graph of y = √(1 + x) with the partial sums 1, 1 + x/2, 1 + x/2 − x²/8 and 1 + x/2 − x²/8 + x³/16 drawn on the interval −1 < x < 1, shaded as the interval of validity. Each extra term follows the curve more closely.",
+  "caption": "The binomial series for (1 + x)^(1/2): 1 + x/2 − x²/8 + x³/16 − …, valid for |x| < 1; more terms hug the curve √(1 + x).",
+  "bytes": 49224
+ }
+]

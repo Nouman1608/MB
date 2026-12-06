@@ -36,6 +36,11 @@ For L₁: r = a + λb and L₂: r = c + μd:
 | no | yes | intersecting | exactly one |
 | no | no | skew (3D only) | none |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-15--01-line-relationships.webp" width="900" height="556" alt="Four panels. Coincident lines are the same line with infinitely many common points. Parallel lines have parallel directions and no common point. Intersecting lines have different directions and meet at exactly one point. Skew lines, possible only in three dimensions, have different directions and never meet, drawn with one line passing in front of the other." loading="lazy">
+  <figcaption>Direction vectors that are multiples give coincident or parallel lines; otherwise the lines intersect or, in 3D, are skew.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

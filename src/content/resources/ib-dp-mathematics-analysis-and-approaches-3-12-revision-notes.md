@@ -61,6 +61,11 @@ These notes condense syllabus section 3.12 of IB DP Mathematics: Analysis and Ap
 - **Going backwards:** BA = −AB.
 - **Scalar multiples:** 2v is twice as long as v in the same direction; −½v is half as long in the opposite direction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-12--01-midpoint-vector.webp" width="900" height="500" alt="Triangle OAB with OA = a and OB = b drawn as arrows from O, and AB = b − a drawn from A to B. M is the midpoint of AB, marked with equal tick marks, and a dashed arrow from O to M shows OM = a + ½(b − a) = ½(a + b)." loading="lazy">
+  <figcaption>In triangle OAB with OA = a and OB = b, the midpoint M of AB has OM = a + ½(b − a) = ½(a + b).</figcaption>
+</figure>
+
 ## Methods
 
 **Find a fourth vertex of a parallelogram ABCD**

@@ -126,6 +126,11 @@ Choose the method from the form of the equation.
 | Different bases that cannot be matched | Take ln (or log) of both sides, then collect the x terms |
 | Terms like e^(2x) and e^x together | Substitute u = e^x and solve a quadratic |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-7--01-hidden-quadratic.webp" width="900" height="520" alt="Graph of y = 4^x − 6 × 2^x + 8, which crosses the x-axis at x = 1 and x = 2. These are the two solutions of 4^x − 6 × 2^x + 8 = 0, found by letting u = 2^x and solving (u − 2)(u − 4) = 0." loading="lazy">
+  <figcaption>The curve y = 4ˣ − 6 × 2ˣ + 8 meets the x-axis at x = 1 and x = 2, the solutions found with u = 2ˣ.</figcaption>
+</figure>
+
 ## Worked example 3 (calculator allowed): unmatched bases
 
 Solve 2^(2x + 1) = 7 × 3^x, giving x exactly and to 3 s.f.

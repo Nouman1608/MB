@@ -149,6 +149,11 @@ The effect of removing it shows why the decision matters: the mean falls from 24
 195/10 = 19.5 minutes, while the median moves only from 21 to 20.5. The median and IQR are resistant to
 outliers; the mean is not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-1--01-outlier-boundaries.webp" width="900" height="430" alt="Number line from −6 to 54. The box runs from Q1 = 18 to Q3 = 30, so the IQR is 12. Outlier boundaries are 0 and 48, each 18 (1.5 times the IQR) from the nearer quartile. The values 47 and 0 lie inside the boundaries, so neither is an outlier." loading="lazy">
+  <figcaption>With Q₁ = 18 and Q₃ = 30 the IQR is 12 and the outlier boundaries are 0 and 48; 47 and 0 are not outliers.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Describing the population as "people" instead of the specific group in the question.

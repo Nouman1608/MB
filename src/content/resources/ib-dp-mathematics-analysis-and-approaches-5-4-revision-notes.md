@@ -82,6 +82,11 @@ normal gradient −1/3
 y − 2 = −(1/3)(x − 1)  →  3y − 6 = −x + 1  →  x + 3y − 7 = 0
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-4--01-tangent-normal.webp" width="900" height="550" alt="Graph of y = 3x² − x³ with the point P(1, 2). The tangent at P has gradient 3 and the normal has gradient −1/3, drawn on equal axes so they look perpendicular. The normal is x + 3y − 7 = 0." loading="lazy">
+  <figcaption>The curve y = 3x² − x³ at P(1, 2): tangent gradient 3, normal gradient −1/3, normal x + 3y − 7 = 0.</figcaption>
+</figure>
+
 ## Mini-example: tangent through an external point
 
 Find the tangents to y = x² + 4 that pass through the origin.

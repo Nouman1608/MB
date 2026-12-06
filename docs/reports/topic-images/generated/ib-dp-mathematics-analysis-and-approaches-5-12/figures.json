@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-12--01-first-principles.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## The derivative from first principles",
+  "alt": "Graph of f(x) = x³ − x with the point P(2, 6), a second point Q at horizontal distance h, the secant PQ and the tangent at P. The gradient of the secant is 11 + 6h + h², which tends to 11 as h tends to 0, so f′(2) = 11.",
+  "caption": "For f(x) = x³ − x at x = 2 the quotient is 11 + 6h + h²; as h → 0 the secant becomes the tangent and f′(2) = 11.",
+  "bytes": 61300
+ }
+]

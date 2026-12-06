@@ -92,6 +92,11 @@ These notes condense **section 3.1** of IB DP Mathematics: Analysis and Approach
 | Space diagonal | Diagonal of a cuboid joining opposite corners through the interior |
 | Composite solid | A solid made by joining two or more simpler solids |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-1--01-cuboid-diagonal.webp" width="900" height="500" alt="A cuboid 3 cm wide, 2 cm deep and 6 cm high. The space diagonal AG is 7 cm and the base diagonal AC is root 13 cm. The right-angled triangle ACG, drawn to scale on the right, shows the angle between the diagonal and the base is 59.0 degrees." loading="lazy">
+  <figcaption>Cuboid 2 cm by 3 cm by 6 cm (height 6 cm): base diagonal √13 cm, space diagonal 7 cm, angle with the base 59.0°.</figcaption>
+</figure>
+
 ## Exam traps
 
 - (2 − (−4))² = 36, not 4.
