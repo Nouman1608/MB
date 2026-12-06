@@ -68,6 +68,11 @@ Method: find |F| = |q|E, then assign the direction from the sign.
 | Charged sphere | Same as point charge at its centre, outside the sphere; lines normal to the surface |
 | Point charge and flat plate | Radial near charge, curving to meet the plate at 90° |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-fields-and-field-lines--01-field-patterns.webp" width="900" height="750" alt="Four field-line patterns. An isolated positive charge has radial lines pointing outward. An isolated negative charge has radial lines pointing inward. Equal positive and negative charges have curved lines running from the positive to the negative charge, densest between them. Two equal positive charges have lines that bend away from each other with a neutral point midway between them." loading="lazy">
+  <figcaption>Field lines show the direction of the force on a positive charge: out from + charges, in towards − charges, never crossing, with a neutral point midway between two equal like charges.</figcaption>
+</figure>
+
 ## Combining fields
 
 - E is a vector: add fields from separate charges as vectors.

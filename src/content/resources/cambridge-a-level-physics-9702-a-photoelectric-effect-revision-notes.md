@@ -81,6 +81,11 @@ photocurrent = (electrons per second) × e
 - Extrapolates to −Φ on the KE-axis.
 - Different metals: parallel lines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-photoelectric-effect--01-maximum-ke-against-frequency.webp" width="900" height="600" alt="Graph of maximum kinetic energy against frequency with two parallel straight lines for metals A and B. Each line meets the frequency axis at its threshold frequency f0 and is extended by a dashed line back to the vertical axis at minus the work function. The gradient is h for both metals." loading="lazy">
+  <figcaption>Maximum kinetic energy against frequency is a straight line with gradient h, intercept f₀ on the frequency axis and intercept –Φ on the energy axis; different metals give parallel lines.</figcaption>
+</figure>
+
 ## One calculation, start to finish
 
 Light of wavelength 450 nm on a surface with Φ = 2.0 eV:

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-physics-9702-a-simple-harmonic-oscillations--01-x-v-a-graphs.webp",
+  "width": 900,
+  "height": 760,
+  "after": "## Reading the graphs",
+  "alt": "Three graphs against time on the same axis. Displacement x is a sine curve of amplitude x0 starting at zero. Velocity v is a cosine curve of amplitude v0 equal to omega x0, leading x by pi over 2, and is the gradient of the x graph. Acceleration a equals minus omega squared x is a negative sine curve with maximum omega squared x0, in antiphase with x.",
+  "caption": "For SHM with x = x₀ sin ωt, the velocity is v₀ cos ωt (leading x by π/2) and the acceleration is −ω²x, in antiphase with the displacement.",
+  "bytes": 60732
+ }
+]

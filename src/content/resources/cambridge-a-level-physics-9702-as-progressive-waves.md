@@ -112,6 +112,11 @@ A phase difference of 270° is the same relationship as one oscillation
 lagging the other by 90°. Either answer is correct if you state which point
 leads.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-progressive-waves--01-phase-difference-quarter-wavelength.webp" width="900" height="580" alt="A sine wave of displacement against distance with wavelength 0.60 m. Point P is at zero displacement and point Q is at the next crest, 0.15 m further along, a quarter of a wavelength. Their phase difference is 90 degrees." loading="lazy">
+  <figcaption>Points 0.15 m apart on a wave of wavelength 0.60 m are a quarter of a cycle apart: a phase difference of 90° (π/2 rad).</figcaption>
+</figure>
+
 ## Using a cathode-ray oscilloscope
 
 A CRO plots voltage (vertically) against time (horizontally).

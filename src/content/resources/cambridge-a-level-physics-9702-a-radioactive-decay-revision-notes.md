@@ -63,6 +63,11 @@ N = (mass / molar mass) × N_A
 | End | Approaches zero, never reaches it |
 | Log plot | ln x against t: straight line, gradient −λ, intercept ln x₀ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-radioactive-decay--01-decay-curve-and-log-graph.webp" width="900" height="600" alt="Left: an exponential decay curve of x against time falling from x0 to x0 over 2 after one half-life, x0 over 4 after two half-lives and x0 over 8 after three, with dashed guide lines. Right: a straight line graph of the natural logarithm of x against time with intercept ln x0 and gradient minus lambda." loading="lazy">
+  <figcaption>The count or activity halves in every half-life, giving a decay curve that approaches zero; a graph of ln x against t is a straight line with gradient –λ and intercept ln x₀.</figcaption>
+</figure>
+
 ## Units checklist
 
 - A in Bq needs λ in s⁻¹ (convert days or hours to seconds).

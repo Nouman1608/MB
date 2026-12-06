@@ -82,6 +82,11 @@ Apply it to the component of the field perpendicular to the wire. Two quick chec
 
 Reversing either the current or the field reverses the force; reversing both leaves it unchanged. Because the rule uses conventional current, a flow of electrons to the right counts as a current to the left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-force-on-a-current-carrying-conductor--01-direction-and-angle-of-force.webp" width="900" height="560" alt="Left: a wire carrying current to the right in a magnetic field into the page, shown by crosses, experiences a force upwards up the page. Right: a wire at three angles to a field drawn left to right: parallel to the field (angle zero) gives no force; at an angle theta gives B I L sin theta; perpendicular to the field gives the maximum force B I L." loading="lazy">
+  <figcaption>The force on a current-carrying wire is F = BIL sin θ, where θ is the angle between the current and the field: zero when parallel and maximum when at 90°.</figcaption>
+</figure>
+
 ## Defining magnetic flux density
 
 Rearranging F = BIL for a wire at right angles to the field:

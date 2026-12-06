@@ -62,6 +62,11 @@ After the filter, the wave is plane-polarised **along the filter's axis**.
 | cos²θ | 1 | 0.75 | 0.50 | 0.25 | 0 |
 | Amplitude fraction cos θ | 1 | 0.87 | 0.71 | 0.50 | 0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-polarisation--01-malus-cos-squared-graph.webp" width="900" height="580" alt="A graph of I divided by I zero against angle theta from 0 to 90 degrees. The curve falls from 1 at 0 degrees through 0.75 at 30, 0.50 at 45 and 0.25 at 60 to zero at 90 degrees." loading="lazy">
+  <figcaption>Malus’s law: I = I₀ cos²θ. The transmitted fraction falls from 1 at 0° through 0.75, 0.50 and 0.25 at 30°, 45° and 60° to zero at 90°.</figcaption>
+</figure>
+
 ## Series of filters: the method
 
 1. Find θ₁ between the incident plane of polarisation and filter 1. I₁ = I₀cos²θ₁.

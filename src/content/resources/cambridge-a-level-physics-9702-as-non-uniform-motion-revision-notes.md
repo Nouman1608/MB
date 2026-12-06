@@ -59,6 +59,11 @@ Condensed for the final weeks. For the full explanation and worked examples, use
 | Area under graph | Distance fallen |
 | Free-fall line (no drag) | Straight, gradient g, above the curve |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-non-uniform-motion--01-falling-velocity-time-graph.webp" width="900" height="580" alt="Velocity against time. A straight line of gradient g rises steeply for free fall with no drag. A curve starts with the same gradient, then flattens and approaches a horizontal dashed line labelled terminal velocity." loading="lazy">
+  <figcaption>With air resistance the gradient starts at g and decreases to zero as drag rises to equal the weight, giving a constant terminal velocity; with no drag the graph would be a straight line of gradient g.</figcaption>
+</figure>
+
 ## Parachute sequence
 
 | Event | Drag vs weight | Acceleration | Velocity |

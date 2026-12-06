@@ -53,6 +53,11 @@ P = F v                     F along the direction of v
 - Work done **against** friction = friction force × distance = energy dissipated.
 - A force that does not move its point of application does no work, however large it is: holding a load stationary transfers no energy to the load.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-energy-conservation--01-work-done-three-angles.webp" width="900" height="540" alt="Three panels each showing a block that moves to the right. In the first the force points right along the motion and W equals Fs. In the second the force points upwards, perpendicular to the motion, and W is zero. In the third the force points left against the motion and W equals minus Fs." loading="lazy">
+  <figcaption>Work done W = Fs cos θ: a force along the motion gives W = Fs, a perpendicular force does no work, and a force against the motion gives W = −Fs.</figcaption>
+</figure>
+
 ## Conservation of energy
 
 > Energy cannot be created or destroyed. It can only be transferred from one form to another, so the total energy of a closed system stays constant.

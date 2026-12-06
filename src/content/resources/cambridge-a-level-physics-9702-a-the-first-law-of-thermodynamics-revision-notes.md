@@ -44,6 +44,11 @@ W = pΔV         (p in Pa, ΔV in m³, W in J)
 | dm³ (litre) → m³ | × 10⁻³ |
 | kPa → Pa | × 10³ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-the-first-law-of-thermodynamics--01-pv-work-and-energy-balance.webp" width="900" height="600" alt="Left: p against V graph with a horizontal line at constant pressure between V1 and V2 and the rectangle beneath it shaded, labelled area equals p delta V, the work done by the gas as it expands. Right: a box labelled system with an arrow q for heating of the system pointing down into it and an arrow W for work done on the system pointing in from the left, with delta U equal to q plus W." loading="lazy">
+  <figcaption>At constant pressure the work done by the gas is pΔV, the area under the line on a p–V graph. The first law is ΔU = q + W, where W is the work done on the system.</figcaption>
+</figure>
+
 ## The first law
 
 ```

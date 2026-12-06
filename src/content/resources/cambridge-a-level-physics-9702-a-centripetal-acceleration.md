@@ -91,6 +91,11 @@ F = mv²/r tells you the **resultant** force needed towards the centre. It is ne
 
 The magnetic and gravitational cases are the clearest examples of the first outcome: the force is perpendicular to the velocity at every instant and has constant magnitude, so the motion is a circle at constant speed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-centripetal-acceleration--01-circular-motion-and-conical-pendulum.webp" width="900" height="580" alt="Left: an object moving in a circle at constant speed at two points. At each point its velocity v is along the tangent and its acceleration a and the resultant force F point along the radius towards the centre, with a equals v squared over r equals r omega squared. Right: a conical pendulum with the string of length L at angle theta to the vertical and the bob moving in a horizontal circle of radius r. The tension T has a vertical component T cos theta that balances the weight mg and a horizontal component T sin theta towards the centre that supplies the centripetal force m r omega squared." loading="lazy">
+  <figcaption>The velocity is tangential while the acceleration and resultant force point to the centre; in a conical pendulum the horizontal component of the tension, T sin θ, supplies the centripetal force.</figcaption>
+</figure>
+
 ## Worked example 1: a spin dryer
 
 The drum of a spin dryer has radius 0.25 m and turns at 1200 revolutions per minute. Calculate the centripetal acceleration of clothing pressed against the drum, and the force the drum exerts on a 0.050 kg sock.

@@ -77,6 +77,11 @@ point source:  intensity = P / (4 pi r^2)   (spreading equally in all directions
 
 **Example.** λ = 0.60 m; points 0.15 m apart: 0.15/0.60 = ¼ cycle = **90°** (π/2 rad).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-progressive-waves--01-phase-difference-quarter-wavelength.webp" width="900" height="580" alt="A sine wave of displacement against distance with wavelength 0.60 m. Point P is at zero displacement and point Q is at the next crest, 0.15 m further along, a quarter of a wavelength. Their phase difference is 90 degrees." loading="lazy">
+  <figcaption>Points 0.15 m apart on a wave of wavelength 0.60 m are a quarter of a cycle apart: a phase difference of 90° (π/2 rad).</figcaption>
+</figure>
+
 ## CRO checklist
 
 1. Count divisions (peak to centre for amplitude, or peak to peak ÷ 2).

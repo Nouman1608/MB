@@ -37,6 +37,11 @@ Subtopic 24.3 of Cambridge International AS & A Level Physics 9702 (2025–2027)
 7. They leave the body and are detected by a **ring of detectors**.
 8. **Arrival times** are processed to locate annihilations and map **tracer concentration**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-pet-scanning--01-annihilation-and-detector-ring.webp" width="900" height="600" alt="A ring of detectors around the body. At a point inside the tissue a positron and an electron annihilate, producing two gamma ray photons of 0.51 megaelectronvolts each that travel in opposite directions to two detectors on opposite sides of the ring." loading="lazy">
+  <figcaption>In PET, a positron annihilates with an electron to give two gamma photons of equal energy (0.51 MeV each) travelling in opposite directions, which are detected by a ring of detectors.</figcaption>
+</figure>
+
 ## Equations
 
 ```

@@ -93,6 +93,11 @@ D = slit-to-screen distance
 
 **Changing two variables at once.** If D is multiplied by 1.5 and a is halved, x is multiplied by 1.5 × 2 = 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-interference--01-double-slit-geometry.webp" width="900" height="580" alt="A barrier with two narrow slits separated by a on the left and a screen on the right at distance D. Two rays from the slits meet at the central bright fringe, and five bright fringes on the screen are separated by the fringe spacing x." loading="lazy">
+  <figcaption>In the double-slit experiment λ = ax / D, where a is the slit separation, x is the fringe spacing and D is the slit-to-screen distance.</figcaption>
+</figure>
+
 ## Special cases to recall
 
 - **White light**: central fringe white (zero path difference for every colour); other fringes coloured, blue edge on the inside, red on the outside; the pattern blurs after a few fringes.

@@ -88,6 +88,11 @@ Plotted against x from −x₀ to +x₀:
 
 The two curves cross where E_K = E_P = E/2, which gives x² = x₀²/2, so **x = ±x₀/√2 ≈ ±0.71x₀**. Notice that at half the amplitude the potential energy is only a quarter of the total: energy is not shared equally at x₀/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-energy-in-simple-harmonic-motion--01-energy-against-displacement.webp" width="900" height="650" alt="Graph of energy against displacement from minus x0 to plus x0. The total energy E is a horizontal line. Potential energy E_P is an upward parabola with minimum zero at x equals 0 reaching E at plus and minus x0. Kinetic energy E_K is an inverted parabola with maximum E at x equals 0 and zero at the extremes. The curves cross at plus and minus x0 over root 2 where each equals E over 2." loading="lazy">
+  <figcaption>Against displacement, E_P is a parabola, E_K an inverted parabola and the total is a horizontal line at E; E_K and E_P cross at x = ±x₀/√2 where each is E/2.</figcaption>
+</figure>
+
 ## Energy against time
 
 With x = x₀ sin ωt and v = v₀ cos ωt:

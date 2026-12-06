@@ -66,6 +66,11 @@ The particles must be specified: atoms for a metal or a monatomic gas such as he
 
 **Molar mass and relative mass.** One unified atomic mass unit, 1 u = 1.66 × 10⁻²⁷ kg, and 1.66 × 10⁻²⁷ kg × 6.02 × 10²³ mol⁻¹ = 1.00 × 10⁻³ kg mol⁻¹. So a particle of mass A u has a molar mass of A grams per mole. A nitrogen molecule (28 u) has M = 28 g mol⁻¹ = 0.028 kg mol⁻¹, and its mass is 28 × 1.66 × 10⁻²⁷ = 4.65 × 10⁻²⁶ kg, the same as M/N_A = 0.028 ÷ 6.02 × 10²³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-the-mole--01-mass-moles-particles-chain.webp" width="900" height="470" alt="Three boxes in a row: mass m of 1.00 kg, moles n of 15.7 mol, and particles N of 9.48 times ten to the 24 atoms. Arrows labelled divide by M and multiply by Avogadro constant lead to the right, with the reverse operations on arrows leading back to the left." loading="lazy">
+  <figcaption>Divide the mass by the molar mass to get moles, then multiply by the Avogadro constant to get particles: 1.00 kg of copper is 15.7 mol, or 9.48 × 10²⁴ atoms.</figcaption>
+</figure>
+
 ## Worked example 1: atoms in a copper block
 
 A copper block has mass 1.00 kg. The molar mass of copper is 63.5 g mol⁻¹. Calculate the amount of copper and the number of atoms.
