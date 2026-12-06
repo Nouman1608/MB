@@ -50,6 +50,11 @@ Then add or subtract whole periods (2π for sin and cos, π for tan) until you h
 
 Step 2 is where most marks are lost. If x runs over 0 ≤ x ≤ 2π and u = 3x, then u runs over 0 ≤ u ≤ 6π, which is three full cycles and so up to six solutions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-8--01-quadratic-in-sin.webp" width="900" height="650" alt="Graph of y equals sine x from 0 to 2 pi with horizontal lines y equals 1 over 2 and y equals minus 1. The curve meets y equals 1 over 2 at x equals pi over 6 and 5 pi over 6, and touches y equals minus 1 at 3 pi over 2, giving the three solutions of 2 sine squared x plus sine x minus 1 equals 0." loading="lazy">
+  <figcaption>2sin²x + sin x − 1 = 0 factorises as (2 sin x − 1)(sin x + 1) = 0, giving x = π/6, 5π/6 and 3π/2.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Example 1: a shifted argument

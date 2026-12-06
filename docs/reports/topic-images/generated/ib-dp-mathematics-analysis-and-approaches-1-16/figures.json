@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-1-16--01-three-outcomes.webp",
+  "width": 900,
+  "height": 490,
+  "after": "## Reading the outcome from the last equation",
+  "alt": "Three graphs of two linear equations in two unknowns on equal axes. Left: the lines 2x + y = 7 and x − 3y = 7 meet at one point, (4, −1). Middle: 2x + 4y = 6 and x + 2y = 3 are the same line, so there are infinitely many solutions. Right: x + 2y = 3 and x + 2y = 5 are parallel, so there is no solution.",
+  "caption": "A linear system has one solution (lines meet), infinitely many (same line) or none (parallel lines): the three cases in the notes.",
+  "bytes": 68760
+ }
+]

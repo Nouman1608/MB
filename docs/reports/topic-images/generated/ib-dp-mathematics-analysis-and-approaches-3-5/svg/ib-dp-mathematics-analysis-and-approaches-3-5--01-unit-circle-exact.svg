@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 585" width="900" height="585" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="585" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The unit circle: exact values</text>
+
+<circle cx="450" cy="320" r="170" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="250" y1="320" x2="650" y2="320" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="450" y1="120" x2="450" y2="520" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="628" y="342" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="272" y="342" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">−1</text>
+<text x="462" y="142" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="462" y="514" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">−1</text>
+<line x1="450" y1="320" x2="597.2243186433545" y2="235" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="597.2243186433545" cy="235" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="611.2243186433545" y="245" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">π/6: (√3/2, 1/2)</text>
+<line x1="450" y1="320" x2="570.2081528017131" y2="199.79184719828692" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="570.2081528017131" cy="199.79184719828692" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="584.2081528017131" y="203.79184719828692" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">π/4: (√2/2, √2/2)</text>
+<line x1="450" y1="320" x2="535" y2="172.77568135664544" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="535" cy="172.77568135664544" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="549" y="170.77568135664544" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">π/3: (1/2, √3/2)</text>
+<line x1="450" y1="320" x2="365.00000000000006" y2="172.7756813566454" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="365.00000000000006" cy="172.7756813566454" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="351.00000000000006" y="170.7756813566454" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">2π/3: (−1/2, √3/2)</text>
+<text x="477.17599973576466" y="224.57778823964782" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">all</text>
+<text x="359.06733260263394" y="273.5" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sin</text>
+<text x="375.7537879754125" y="400.24621202458746" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">tan</text>
+<text x="524.2462120245875" y="400.2462120245875" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">cos</text>
+<text x="450" y="565" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Letters inside the circle: the ratios that are positive in each quadrant (all, sin only, tan only, cos only).</text>
+</svg>

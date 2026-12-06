@@ -43,6 +43,11 @@ Two questions decide the relationship between L₁: r = a + λb and L₂: r = c 
 
 **Skew** lines are not parallel and do not meet. They exist only in three dimensions. In a plane, two lines that are not parallel always intersect, so in two dimensions the only cases are coincident, parallel or intersecting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-15--01-line-relationships.webp" width="900" height="556" alt="Four panels. Coincident lines are the same line with infinitely many common points. Parallel lines have parallel directions and no common point. Intersecting lines have different directions and meet at exactly one point. Skew lines, possible only in three dimensions, have different directions and never meet, drawn with one line passing in front of the other." loading="lazy">
+  <figcaption>Direction vectors that are multiples give coincident or parallel lines; otherwise the lines intersect or, in 3D, are skew.</figcaption>
+</figure>
+
 ## The method
 
 **Step 1: compare directions.** If d = kb, go to Step 2a; otherwise go to Step 2b.

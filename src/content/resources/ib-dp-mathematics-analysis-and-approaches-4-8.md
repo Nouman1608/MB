@@ -100,6 +100,11 @@ P(2 ≤ X ≤ 4) = P(X ≤ 4) − P(X ≤ 1) = 0.684
 E(X) = 12 × 0.25 = 3,   Var(X) = 12 × 0.25 × 0.75 = 2.25
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-8--01-binomial-at-least.webp" width="900" height="500" alt="Bar chart of the binomial distribution B(12, 0.25) for r from 0 to 12. Bars for r = 0 to 4 are teal and total 0.842; bars for r = 5 to 12 are rust and total 0.158, so P(X ≥ 5) = 1 − P(X ≤ 4) = 0.158." loading="lazy">
+  <figcaption>X ~ B(12, 0.25): the bars for r ≥ 5 sum to P(X ≥ 5) = 1 − P(X ≤ 4) = 0.158.</figcaption>
+</figure>
+
 ### Worked example 2: finding n
 
 Each component from a machine is faulty with probability 0.04, independently. Find the smallest number of

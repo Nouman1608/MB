@@ -35,6 +35,11 @@ These notes condense **section 5.7 of IB DP Mathematics: Analysis and Approaches
 - A polynomial of degree n has a second derivative of degree n − 2. So a quadratic has constant concavity, a cubic changes concavity exactly once, and a quartic can change it at most twice.
 - eˣ, (x² + 1)², and any square of a non-zero expression are always positive: use this to read the sign of f″ from its other factors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-7--01-concavity.webp" width="900" height="540" alt="Two graphs. On the left, y = eˣ is concave-up with three tangents that all lie below the curve. On the right, y = ln x is concave-down with three tangents that all lie above the curve." loading="lazy">
+  <figcaption>f″(x) > 0 means concave-up: the gradient increases and tangents lie below the curve (eˣ). f″(x) &lt; 0 means concave-down: the gradient decreases and tangents lie above the curve (ln x).</figcaption>
+</figure>
+
 ## Standard second derivatives worth knowing
 
 | f(x) | f′(x) | f″(x) | Concavity |

@@ -84,6 +84,11 @@ Before you leave a graph, tick off in your head:
 
 **Quick example.** For y = x²e^(−x), 0 ≤ x ≤ 5: start (0, 0), maximum (2, 0.541), end (5, 0.168). The curve never returns to the axis inside the domain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-3--01-gdc-to-paper.webp" width="900" height="480" alt="Graph of y = x² e to the power minus x for x from 0 to 5, starting at (0, 0), rising to a maximum at (2, 0.541) and falling to the end point (5, 0.168). It stays above the x-axis after the origin." loading="lazy">
+  <figcaption>y = x²e^(−x) for 0 ≤ x ≤ 5: start (0, 0), maximum (2, 0.541), end (5, 0.168); the curve does not return to the axis.</figcaption>
+</figure>
+
 ## Sums and differences
 
 - (f + g)(x) at a point: add the two heights. For f(x) = x and g(x) = 1/x, the sum at x = 1 is 2.

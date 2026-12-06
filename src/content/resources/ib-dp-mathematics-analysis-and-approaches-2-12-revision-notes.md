@@ -76,6 +76,11 @@ These notes condense **section 2.12 (AHL only)** of IB DP Mathematics: Analysis 
 3. Factorise the quadratic, or use the discriminant to show it has no real roots.
 4. Check: the sum of your roots should equal −a₂/a₃.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-12--01-multiplicity.webp" width="900" height="450" alt="Three graphs. A single factor (x − r) crosses the x-axis at r. A squared factor (x − r)² touches the axis at r, a turning point on the axis. A cubed factor (x − r)³ crosses the axis at r with a flattening, a point of inflection on the axis." loading="lazy">
+  <figcaption>Single factor: crosses. Squared factor: touches (turning point on the axis). Cubed factor: crosses with a point of inflection.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -120,6 +120,11 @@ Three differences from section 1.9:
 
 For (a + b)ⁿ, take out the factor aⁿ first: (a + b)ⁿ = aⁿ(1 + b/a)ⁿ, valid for |b/a| < 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-10--01-binomial-series.webp" width="900" height="530" alt="Graph of y = √(1 + x) with the partial sums 1, 1 + x/2, 1 + x/2 − x²/8 and 1 + x/2 − x²/8 + x³/16 drawn on the interval −1 &lt; x &lt; 1, shaded as the interval of validity. Each extra term follows the curve more closely." loading="lazy">
+  <figcaption>The binomial series for (1 + x)^(1/2): 1 + x/2 − x²/8 + x³/16 − …, valid for |x| &lt; 1; more terms hug the curve √(1 + x).</figcaption>
+</figure>
+
 ## Worked example 4 (calculator-free): a negative exponent
 
 Expand (2 + x)⁻² in ascending powers of x up to the term in x³, and state the range of validity.

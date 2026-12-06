@@ -119,6 +119,11 @@ Intersections at x = −1.96 and x = 1.06 (3 s.f.)
 
 When two graphs nearly touch, the screen may show one point, two close points or none. Zoom in on the region until you can see clearly whether the curves cross. If they only touch, the equation has a repeated root there, and the zero tool on y = f(x) − g(x) may fail; use the minimum or maximum tool on the difference instead.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-10--01-one-solution.webp" width="900" height="490" alt="Two graph panels. Left: y = e^x increasing and y = −x decreasing meet once, at x ≈ −0.567. Right: y = 3^x increasing and y = 4 − x decreasing meet once, at x = 1 where both equal 3." loading="lazy">
+  <figcaption>An increasing graph and a decreasing graph meet at most once: eˣ = −x has one solution (x ≈ −0.567) and 3ˣ = 4 − x has one solution (x = 1).</figcaption>
+</figure>
+
 ## Real-life applications
 
 Models lead to equations that are sometimes analytic and sometimes not.

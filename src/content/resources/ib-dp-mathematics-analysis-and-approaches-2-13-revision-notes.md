@@ -69,6 +69,11 @@ These notes condense **section 2.13 (AHL only)** of IB DP Mathematics: Analysis 
 - Linear over quadratic with Δ < 0: a closed interval [min, max].
 - Quadratic over linear with two turning points: y ≤ local max or y ≥ local min, with a gap between.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-13--01-oblique-asymptote.webp" width="900" height="660" alt="Graph of y = (x² − 5x + 2)/(x + 1) on equal axes with the vertical asymptote x = −1 and the oblique asymptote y = x − 6, both dashed. The right-hand branch lies above the oblique asymptote and the left-hand branch below it; the curve never meets either line." loading="lazy">
+  <figcaption>y = (x² − 5x + 2)/(x + 1) = x − 6 + 8/(x + 1): asymptotes x = −1 and y = x − 6; for x > −1 the curve is above the oblique asymptote.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

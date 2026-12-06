@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-2-7--01-quadratic-inequality.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Quadratic inequalities",
+  "alt": "Graph of y = 5 − 4x − x² with the region above the x-axis shaded between x = −5 and x = 1. Open circles at −5 and 1 on the x-axis show the solution −5 < x < 1 of 5 − 4x − x² > 0.",
+  "caption": "5 − 4x − x² > 0 becomes x² + 4x − 5 < 0, so (x + 5)(x − 1) < 0 and −5 < x < 1.",
+  "bytes": 45826
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-4-2--01-interpolated-median.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Cumulative frequency",
+  "alt": "Straight line segment of cumulative frequency from (20, 24) to (30, 42) for the class 20 ≤ x < 30. A horizontal dashed line at cumulative frequency 30 meets the segment at x ≈ 23.3, the median of 60 values.",
+  "caption": "Linear interpolation: 60 values, class 20 ≤ x < 30 with frequency 18 and 24 values before it, so the median is about 20 + (30 − 24)/18 × 10 ≈ 23.3.",
+  "bytes": 63952
+ }
+]

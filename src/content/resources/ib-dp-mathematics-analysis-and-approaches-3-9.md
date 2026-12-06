@@ -143,6 +143,11 @@ arccos 2x = π/3  →  2x = cos(π/3) = 1/2  →  x = 1/4
 Check: 2x = 1/2 is in [−1, 1], so the solution is valid.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-9--01-inverse-graphs.webp" width="900" height="765" alt="Three graphs on equal scales. The arcsin graph rises from minus 1, minus pi over 2 to 1, pi over 2. The arccos graph falls from minus 1, pi to 1, 0 through 0, pi over 2. The arctan graph rises between the horizontal asymptotes y equals minus pi over 2 and y equals pi over 2." loading="lazy">
+  <figcaption>arcsin x, arccos x and arctan x: domains −1 ≤ x ≤ 1 for arcsin and arccos, all real x for arctan, and their ranges.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Pairing sec with sin or cosec with cos.

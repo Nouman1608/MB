@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-4-4--01-regression-prediction.webp",
+  "width": 900,
+  "height": 540,
+  "after": "## The regression line of y on x",
+  "alt": "Graph of price in thousand dollars against age in years for the line y = −1.48x + 19.4. The part inside the data range of 1 to 8 years is solid, with a prediction of about 11.3 at 5.5 years. The dashed continuation outside the data range is extrapolation and falls below zero.",
+  "caption": "Used cars: y ≈ −1.48x + 19.4. Predicting at 5.5 years (about 11.3 thousand dollars) is interpolation; continuing the line outside 1 to 8 years is extrapolation.",
+  "bytes": 62598
+ }
+]

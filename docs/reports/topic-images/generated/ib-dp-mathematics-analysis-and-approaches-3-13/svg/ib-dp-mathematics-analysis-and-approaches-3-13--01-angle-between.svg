@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The angle between v = (2, 2, 1) and w = (4, 0, −3)</text>
+
+<line x1="90" y1="440" x2="410" y2="440" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="90" y1="440" x2="154" y2="258.98066401624385" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<line x1="154" y1="258.98066401624385" x2="154" y2="440" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<polyline points="154,426 168,426 168,440" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M148,440 A58,58 0 0 0 109.33,385.32" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<text x="180" y="404" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">θ ≈ 70.5°</text>
+<circle cx="90" cy="440" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="76" y="468" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<text x="142" y="250.98066401624385" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">v, length 3</text>
+<text x="290" y="474" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">w, length 5</text>
+<text x="166" y="355.4903320081219" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">|v| cos θ = 1</text>
+<rect x="540" y="125" width="340" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="560" y="161" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">v = (2, 2, 1), w = (4, 0, −3)</text><text x="560" y="184.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">v · w = 8 + 0 − 3 = 5</text><text x="560" y="210.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">|v| = 3, |w| = 5</text><text x="560" y="236.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">cos θ = 5/(3 × 5) = 1/3</text><text x="560" y="263" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">θ = 70.5°</text><text x="560" y="288.5" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">v · w > 0, so θ is acute</text>
+</svg>

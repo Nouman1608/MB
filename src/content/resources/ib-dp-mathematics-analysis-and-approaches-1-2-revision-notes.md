@@ -80,6 +80,11 @@ S_n = (n/2)(10 + 3(n − 1)) = n(3n + 7)/2 > 500
 n = 18   (S_17 = 493, S_18 = 549)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-2--01-least-n.webp" width="900" height="540" alt="Points showing the sum of the first n terms for u₁ = 5 and d = 3, with a dashed line at 500. S₁₇ = 493 is below the line and S₁₈ = 549 is above it, so the least n is 18." loading="lazy">
+  <figcaption>u₁ = 5, d = 3: S₁₇ = 493 lies below 500 and S₁₈ = 549 lies above it, so the least n with Sₙ > 500 is 18.</figcaption>
+</figure>
+
 ## Must-know distinctions
 
 | Looks similar | Difference |

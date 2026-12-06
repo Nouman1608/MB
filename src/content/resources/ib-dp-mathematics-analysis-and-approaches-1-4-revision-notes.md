@@ -92,6 +92,11 @@ Half-yearly:  4000 × 1.025^6 = £4638.77
 Simple:       4000 + 3 × 200 = £4600.00
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-4--01-compound-vs-simple.webp" width="900" height="430" alt="Three bars of interest earned on £4000 over three years at 5%: simple interest £600 giving £4600.00, yearly compounding giving £4630.50 and half-yearly compounding giving £4638.77." loading="lazy">
+  <figcaption>£4000 at 5% for 3 years ends at £4600.00 with simple interest, £4630.50 compounded yearly and £4638.77 compounded half-yearly.</figcaption>
+</figure>
+
 ## Paper 1 or Paper 2?
 
 | Paper 1 (no technology) | Paper 2 (technology) |

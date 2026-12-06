@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 582" width="900" height="582" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="582" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Exact values from compound angles: 15°, 75° and 105°</text>
+
+<path d="M485,420 A215,215 0 0 0 55,420 Z" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<line x1="31" y1="420" x2="519" y2="420" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="270" y1="420" x2="270" y2="179" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M485,420 A215,215 0 0 0 55,420" fill="none" stroke="#4a5568" stroke-width="2.5"/>
+<text x="485" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="55" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">−1</text>
+<text x="270" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">O</text>
+<text x="525" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end" font-style="italic">cos</text>
+<text x="258" y="173" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end" font-style="italic">sin</text>
+<line x1="270" y1="420" x2="477.6740526521497" y2="364.353905302958" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="477.6740526521497" cy="364.353905302958" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="510.515530745978" y="361.55405776947237" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">15°</text>
+<line x1="270" y1="420" x2="325.646094697042" y2="212.3259473478503" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<circle cx="325.646094697042" cy="212.3259473478503" r="8" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="334.44594223052763" y="185.484469254022" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">75°</text>
+<line x1="270" y1="420" x2="214.35390530295803" y2="212.3259473478503" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="214.35390530295803" cy="212.3259473478503" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="205.5540577694723" y="185.484469254022" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">105°</text>
+<text x="270" y="150" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Unit circle: point at angle θ is (cos θ, sin θ)</text>
+<rect x="560" y="112" width="320" height="138" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="148" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">15° = 45° − 30°</text><text x="580" y="171" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">sin 15° = (√6 − √2)/4</text><text x="580" y="197" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cos 15° = (√6 + √2)/4</text><text x="580" y="223" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tan 15° = 2 − √3</text>
+<rect x="560" y="264" width="320" height="138" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="300" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">75° = 45° + 30°</text><text x="580" y="323" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">sin 75° = (√6 + √2)/4</text><text x="580" y="349" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cos 75° = (√6 − √2)/4</text><text x="580" y="375" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tan 75° = 2 + √3</text>
+<rect x="560" y="416" width="320" height="138" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="452" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">105° = 60° + 45°</text><text x="580" y="475" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">sin 105° = (√6 + √2)/4</text><text x="580" y="501" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cos 105° = (√2 − √6)/4</text><text x="580" y="527" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tan 105° = −2 − √3</text>
+</svg>

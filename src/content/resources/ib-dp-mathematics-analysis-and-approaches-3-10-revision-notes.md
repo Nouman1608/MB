@@ -59,6 +59,11 @@ Patterns: sin mixes the functions (sin cos, cos sin); cos keeps them together (c
 
 Since 75° = 90° − 15°, sin 75° = cos 15°: a quick consistency check.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-10--01-exact-values.webp" width="900" height="582" alt="The upper half of the unit circle with rays at 15, 75 and 105 degrees, each drawn in its own colour, next to the exact sine, cosine and tangent of each angle: for 15 degrees sin is (√6 − √2)/4, for 75 degrees sin is (√6 + √2)/4, for 105 degrees cos is (√2 − √6)/4." loading="lazy">
+  <figcaption>Exact values built from 45° − 30°, 45° + 30° and 60° + 45°; each coloured ray matches the box of the same colour.</figcaption>
+</figure>
+
 ## Methods
 
 **Two angles from given ratios**

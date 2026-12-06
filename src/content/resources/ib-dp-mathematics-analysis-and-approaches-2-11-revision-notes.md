@@ -77,6 +77,11 @@ These notes condense **section 2.11, transformations of graphs**, of IB DP Mathe
 
 - Forms such as f(2x − 6) that combine a horizontal stretch and translation in one bracket are HL (section 2.16).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-11--01-inside-shift.webp" width="900" height="595" alt="A sketched curve y = f(x) and the same curve moved 3 units right as y = f(x − 3). The height f(5) of the first curve at x = 5 appears again on the second curve at x = 8, so every output arrives 3 units later." loading="lazy">
+  <figcaption>g(x) = f(x − 3) takes the value f(5) when x = 8, so the graph of f moves 3 units to the right.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning in 2.11 |

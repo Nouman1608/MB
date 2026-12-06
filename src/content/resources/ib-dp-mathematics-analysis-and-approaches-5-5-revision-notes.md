@@ -89,6 +89,11 @@ y = 2x² − 3x + C
 y = 2x² − 3x + 3
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-5--01-family-of-curves.webp" width="900" height="620" alt="Graph of the curve y = 2x² − 3x + 3 through the point (2, 5), with two dashed curves of the same shape for other values of C, beside the working that finds C = 3 from dy/dx = 4x − 3." loading="lazy">
+  <figcaption>dy/dx = 4x − 3 gives y = 2x² − 3x + C; the curve passes through (2, 5), so 5 = 8 − 6 + C and C = 3.</figcaption>
+</figure>
+
 ## Reading the wording of a context question
 
 | Wording | Meaning |

@@ -81,6 +81,11 @@ For a, b ≠ 0 and integers m, n:
 3. Rearrange for the unknown, keeping the log unrounded.
 4. Round once, at the end, normally to 3 s.f.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-5--01-log-estimate.webp" width="900" height="460" alt="A line of powers of 10 from 10⁻² to 10³. The number 0.03 sits between 10⁻² and 10⁻¹, where log 0.03 = −1.52, and the number 450 sits between 10² and 10³, where log 450 = 2.65." loading="lazy">
+  <figcaption>log 0.03 lies between −2 and −1 (it is −1.52); log 450 lies between 2 and 3 (it is 2.65).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

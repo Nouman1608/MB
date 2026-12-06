@@ -48,6 +48,11 @@ For x² − 4x, the section 0 < x < 4 is below the axis. After reflection:
 - the zeros (0, 0) and (4, 0) become sharp corners, where the graph is not smooth;
 - the range becomes y ≥ 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-16--01-modulus-reflection.webp" width="900" height="600" alt="Graph of y = |f(x)| for f(x) = x² − 9. Outside −3 to 3 the curve is f itself. Between −3 and 3 the part of f below the x-axis, shown dashed with its minimum (0, −9), is reflected in the x-axis, giving a local maximum at (0, 9)." loading="lazy">
+  <figcaption>For f(x) = x² − 9, y = |f(x)| reflects the part below the x-axis, so the minimum (0, −9) becomes the local maximum (0, 9).</figcaption>
+</figure>
+
 ### y = f(|x|): copy the right half to the left
 
 For x ≥ 0, |x| = x, so the graph is unchanged on the right. For x < 0, f(|x|) = f(−x), so the left side is the mirror image of the right side. Method: delete the graph for x < 0, then reflect the remaining part in the y-axis.

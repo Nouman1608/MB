@@ -72,6 +72,11 @@ Now take the region under y = x² for 0 ≤ x ≤ 2 (between the curve and the x
 
 Writing "radius = …, variable = …, limits = …" before the integral prevents most set-up errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-17--01-two-setups.webp" width="900" height="620" alt="Two graphs of y = x². On the left, the region between the curve, the y-axis and y = 4 is rotated about the y-axis, giving volume π times the integral of y from 0 to 4, which is 8π, with the same region having area 16/3. On the right, the region under the curve for 0 ≤ x ≤ 2 is rotated about the x-axis, giving π times the integral of x⁴ from 0 to 2, which is 32π/5." loading="lazy">
+  <figcaption>Same curve, two rotations: about the y-axis the volume is π∫₀⁴ y dy = 8π (area 16/3); about the x-axis it is π∫₀² x⁴ dx = 32π/5.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

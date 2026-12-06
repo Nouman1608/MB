@@ -71,6 +71,11 @@ Tangent: y + 1 = 4(x − 1)    →  y = 4x − 5
 Normal:  y + 1 = −(1/4)(x − 1)  →  4y + 4 = −x + 1  →  x + 4y + 3 = 0
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-4--01-tangent-normal.webp" width="900" height="550" alt="Graph of y = 3x² − x³ with the point P(1, 2). The tangent at P has gradient 3 and the normal has gradient −1/3, drawn on equal axes so they look perpendicular. The normal is x + 3y − 7 = 0." loading="lazy">
+  <figcaption>The curve y = 3x² − x³ at P(1, 2): tangent gradient 3, normal gradient −1/3, normal x + 3y − 7 = 0.</figcaption>
+</figure>
+
 ## Further question types
 
 ### Worked example 2: tangents parallel to a given line

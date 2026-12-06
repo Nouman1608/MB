@@ -83,6 +83,11 @@ Subtract:   15 = 2.4865σ  →  σ = 6.03 minutes
 Check: μ = 29.9 sits between 20 and 35, closer to 35 because the upper tail (20%) is larger than the
 lower tail (5%).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-12--01-two-unknowns.webp" width="900" height="500" alt="A normal curve with 5% of the area below 20 minutes and 20% of the area above 35 minutes. Using z-values of −1.6449 and 0.8416 gives two equations, so σ = 6.03 minutes and μ = 29.9 minutes." loading="lazy">
+  <figcaption>Times with 5% under 20 minutes and 20% over 35 minutes: z = −1.6449, z = 0.8416, σ = 6.03 minutes, μ = 29.9 minutes.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

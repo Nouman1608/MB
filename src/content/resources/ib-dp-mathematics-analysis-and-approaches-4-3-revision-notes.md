@@ -78,6 +78,11 @@ median is the 11th value, which falls in the block of values with cumulative fre
 median is 1. The mode is also 1 here, but that is a coincidence: always locate the median's position
 first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-3--01-median-frequency-table.webp" width="900" height="450" alt="Twenty-one ordered values drawn as a row of cells: five 0s, eight 1s, six 2s and two 3s, with cumulative frequencies 5, 13, 19 and 21. The 11th value lies in the block of 1s, so the median is 1." loading="lazy">
+  <figcaption>x = 0, 1, 2, 3 with frequencies 5, 8, 6, 2 (n = 21): the 11th value is in the block with cumulative frequency up to 13, so the median is 1.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

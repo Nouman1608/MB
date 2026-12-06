@@ -123,6 +123,11 @@ P(at least one girl) = 1 − P(BB) = 1 − (4/10)(3/9) = 1 − 12/90 = 13/15
 
 The complement shortcut avoids adding three paths (BG, GB, GG).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-6--01-bus-late-tree.webp" width="900" height="630" alt="Tree diagram. The first stage is bus with probability 0.7 or walk with probability 0.3. Late has probability 0.1 after the bus and 0.4 after walking. The late paths give 0.07 and 0.12, so P(late) = 0.19 and P(bus given late) = 7/19, about 0.368." loading="lazy">
+  <figcaption>Bus 0.7, walk 0.3; late 0.1 after the bus, 0.4 after walking. P(late) = 0.07 + 0.12 = 0.19, so P(bus | late) = 7/19 ≈ 0.368.</figcaption>
+</figure>
+
 ## Tables of outcomes
 
 For a two-way table of counts, P(A | B) = (number in both A and B)/(number in B). Read the row or column for
