@@ -63,6 +63,11 @@ So there is no separate list to learn. The tests come from other sections, and t
 - **Equation:** 2CH₃CH₂COOH + Na₂CO₃ → 2CH₃CH₂COONa + CO₂ + H₂O.
 - **Stage note:** the acid–carbonate reaction is stated in 3.3.9.1 (International A2), but it is the test that Required practical 5 needs for carboxylic acids.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-1--01-test-tube-tests.webp" width="900" height="816" alt="Table of test tube tests. Bromine water: alkene turns orange to colourless, otherwise stays orange. Acidified potassium dichromate warmed in a water bath: primary or secondary alcohol turns orange to green, otherwise stays orange. Fehling solution warmed: aldehyde turns blue to a red precipitate, otherwise stays blue. Tollens reagent warmed: aldehyde gives a silver mirror, otherwise no mirror. Sodium carbonate solution: carboxylic acid gives effervescence of CO2 that turns limewater milky, otherwise no fizzing." loading="lazy">
+  <figcaption>Positive and negative results of the five test tube tests, with the colour changes shown as swatches.</figcaption>
+</figure>
+
 ## Why the order matters
 
 Two tests overlap: acidified dichromate(VI) gives a positive result with **both** aldehydes and primary or secondary alcohols. Ketones and tertiary alcohols give a negative result with every test above. A sensible order:

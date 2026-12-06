@@ -103,6 +103,11 @@ Reactions in open containers, such as a beaker or a calorimeter open to the air,
 - Exothermic: products below reactants; arrow down, labelled with the negative ΔH.
 - Endothermic: products above reactants; arrow up, labelled with the positive ΔH.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-1--01-exo-endo-level-diagrams.webp" width="900" height="650" alt="Two enthalpy level diagrams. Exothermic: the products 2CO2(g) are below the reactants 2CO(g) + O2(g) and an arrow down shows ΔH = -566 kilojoules per mole, negative, and the surroundings warm up. Endothermic: the products are above the reactants, an arrow up shows ΔH positive, and the surroundings cool down." loading="lazy">
+  <figcaption>Enthalpy level diagrams: exothermic ΔH is negative (products lower), endothermic ΔH is positive (products higher).</figcaption>
+</figure>
+
 ## Exam traps
 
 - "One mole" left out of a definition, or the wrong substance made one mole.

@@ -68,6 +68,11 @@ Hydrolysis is slow with water alone at room temperature, which is why these poly
 
 "Poly(propene) has strong bonds" alone does not answer the question; polarity is the key difference.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-12-2--01-hydrolysis-sites.webp" width="900" height="750" alt="Left: a polyalkene chain has only non-polar C-C and C-H bonds, so there is no delta-plus carbon for a nucleophile and no hydrolysis. Right: the ester link R-CO-O-R-prime has a polar C=O, with a delta-plus carbonyl carbon that a curly arrow from a lone pair on water or hydroxide ion attacks. Below, Terylene hydrolysis gives benzene-1,4-dicarboxylic acid and ethane-1,2-diol with hot dilute acid, and sodium benzene-1,4-dicarboxylate and ethane-1,2-diol with hot aqueous NaOH." loading="lazy">
+  <figcaption>A polar C=O gives polyesters and polyamides a δ+ carbon for water or OH⁻ to attack; polyalkenes have no such site.</figcaption>
+</figure>
+
 ## Predicting hydrolysis products
 
 The products depend on the conditions, just as for simple esters and amides:

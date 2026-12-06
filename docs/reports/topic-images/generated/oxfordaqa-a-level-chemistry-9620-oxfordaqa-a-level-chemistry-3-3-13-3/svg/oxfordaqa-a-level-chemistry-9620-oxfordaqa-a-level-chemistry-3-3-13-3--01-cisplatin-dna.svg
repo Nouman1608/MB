@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How cisplatin stops DNA replication</text>
+
+<rect x="30" y="110" width="370" height="280" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="50" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Cisplatin: cis-[Pt(NH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">)</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">Cl</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">]</tspan></text>
+<rect x="500" y="110" width="370" height="280" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="520" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Bound to DNA</text>
+<line x1="166.21320343559643" y1="221.21320343559643" x2="190.9583694396574" y2="245.9583694396574" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="145" y="206" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan></text>
+<line x1="263.7867965644036" y1="221.21320343559643" x2="239.0416305603426" y2="245.9583694396574" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="285" y="206" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan></text>
+<line x1="166.21320343559643" y1="318.7867965644036" x2="190.9583694396574" y2="294.0416305603426" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="145" y="346" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Cl</text>
+<line x1="263.7867965644036" y1="318.7867965644036" x2="239.0416305603426" y2="294.0416305603426" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="285" y="346" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Cl</text>
+<circle cx="215" cy="270" r="20" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="276" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Pt</text>
+<line x1="636.2132034355964" y1="221.21320343559643" x2="660.9583694396574" y2="245.9583694396574" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="615" y="206" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan></text>
+<line x1="733.7867965644036" y1="221.21320343559643" x2="709.0416305603426" y2="245.9583694396574" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="755" y="206" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan></text>
+<line x1="636.2132034355964" y1="318.7867965644036" x2="660.9583694396574" y2="294.0416305603426" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="615" y="346" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">N–G</text>
+<line x1="733.7867965644036" y1="318.7867965644036" x2="709.0416305603426" y2="294.0416305603426" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="755" y="346" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">N–G</text>
+<circle cx="685" cy="270" r="20" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="685" y="276" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Pt</text>
+<text xml:space="preserve" x="215" y="375" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">square planar, all angles 90°</text>
+<text xml:space="preserve" x="685" y="375" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">two N→Pt co-ordinate bonds</text>
+<line x1="408" y1="262" x2="492" y2="262" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="250" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">+ 2 G–N:</text>
+<text xml:space="preserve" x="450" y="292" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+ 2Cl<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="450" y="312" font-size="13.5" font-weight="400" fill="#b5602e" text-anchor="middle">released</text>
+<rect x="30" y="420" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="117.5" y="454.2" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">1. Cl<tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.8"> replaced</tspan></text>
+<text xml:space="preserve" x="117.5" y="473.775" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">by guanine N</text>
+<rect x="250" y="420" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="337.5" y="454.2" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">2. Both cis Cl<tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="337.5" y="473.775" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">go: 2 N bind</text>
+<rect x="470" y="420" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="557.5" y="454.2" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">3. DNA is</text>
+<text xml:space="preserve" x="557.5" y="473.775" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">distorted</text>
+<rect x="690" y="420" width="180" height="80" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="780" y="454.2" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">4. DNA not copied:</text>
+<text xml:space="preserve" x="780" y="473.775" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">no cell division</text>
+<line x1="208" y1="460" x2="247" y2="460" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="428" y1="460" x2="467" y2="460" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="648" y1="460" x2="687" y2="460" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="562" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="594" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The two NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> ligands stay on platinum; the two Cl</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> ligands leave. Platinum stays Pt(II)</tspan></text>
+<text xml:space="preserve" x="70" y="620" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">with 4 co-ordinate bonds. G–N: is a guanine nitrogen.</text>
+</svg>

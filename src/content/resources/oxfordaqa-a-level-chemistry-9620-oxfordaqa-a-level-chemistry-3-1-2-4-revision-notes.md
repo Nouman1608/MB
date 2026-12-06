@@ -70,6 +70,11 @@ Lay the working out as a table. Keep three significant figures until step 3.
 
 Example: 0.440 g of a compound gives 0.880 g CO₂ and 0.360 g H₂O. n(C) = 0.0200 mol (0.240 g); n(H) = 0.0400 mol (0.0400 g); mass of O = 0.160 g, n(O) = 0.0100 mol. Ratio 2 : 4 : 1, empirical formula C₂H₄O.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-4--01-combustion-analysis.webp" width="900" height="696" alt="Worked table for 0.440 g of a compound burned to give 0.880 g CO2 and 0.360 g H2O. Carbon: n equals 0.880 divided by 44.0, which is 0.0200 mol, mass 0.240 g. Hydrogen: n equals 2 times 0.360 divided by 18.0, which is 0.0400 mol, mass 0.0400 g. Oxygen by difference is 0.160 g, 0.0100 mol. The ratio C to H to O is 2 to 4 to 1, so the empirical formula is C2H4O." loading="lazy">
+  <figcaption>Combustion analysis: 0.0200 mol C, 0.0400 mol H and 0.0100 mol O give the empirical formula C₂H₄O.</figcaption>
+</figure>
+
 ## Hydrates from composition
 
 Treat the salt and the water as two "components": divide the mass of anhydrous salt by its Mr and the mass of water by 18.0, then find the ratio. MgSO₄·xH₂O that is 51.2% water: MgSO₄ 48.8 ÷ 120.4 = 0.405; H₂O 51.2 ÷ 18.0 = 2.84; ratio 1 : 7, so x = 7.

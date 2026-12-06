@@ -77,6 +77,11 @@ n(CuSO₄) = 0.500 × 25.0 ÷ 1000 = 0.0125 mol     (zinc is in excess)
 
 The moles come from copper(II) sulfate because zinc is in excess; using the mass of zinc added would give a wrong answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-2--01-extrapolated-delta-t.webp" width="900" height="660" alt="Graph of temperature against time. The temperature is steady before the second reagent is added at a marked time of mixing, then rises quickly to a maximum and cools slowly. The cooling line is extended back as a dashed line to the time of mixing, and ΔT is the vertical distance between this extrapolated value and the starting temperature." loading="lazy">
+  <figcaption>Extrapolating the cooling line back to the time of mixing gives ΔT = extrapolated value − starting value.</figcaption>
+</figure>
+
 ## Combustion of a fuel
 
 A spirit burner heats a known mass of water in a copper can. Weigh the burner before and after to find the mass of fuel burned, and record the water's temperature rise.

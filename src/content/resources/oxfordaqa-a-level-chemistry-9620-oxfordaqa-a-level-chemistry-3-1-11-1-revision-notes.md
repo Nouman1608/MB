@@ -76,6 +76,11 @@ Units check: Ea in J mol⁻¹, T in K, R = 8.31 J K⁻¹ mol⁻¹.
 
 **Typical size of the effect:** for Ea = 50 kJ mol⁻¹, a 10 K rise near room temperature roughly doubles k. The larger Ea, the bigger the factor.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-11-1--01-arrhenius-plot.webp" width="900" height="810" alt="Graph of ln k against 1 over T with a straight line sloping downwards. The gradient is minus Ea over R and the intercept on the ln k axis is ln A. Measured points lie on the line." loading="lazy">
+  <figcaption>Arrhenius plot: ln k against 1/T is a straight line with gradient −Eₐ/R and intercept ln A.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Using kJ mol⁻¹ in the exponent: the answer is out by a factor that is impossible to spot later.

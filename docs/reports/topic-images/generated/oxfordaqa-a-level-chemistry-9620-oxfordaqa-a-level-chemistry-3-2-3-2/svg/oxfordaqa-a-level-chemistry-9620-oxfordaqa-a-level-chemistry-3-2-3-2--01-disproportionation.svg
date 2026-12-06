@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Disproportionation of chlorine</text>
+
+<rect x="50" y="110" width="800" height="420" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Chlorine disproportionates: it is oxidised and reduced in the same reaction</text>
+<rect x="130" y="175" width="220" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="240" y="215" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">ClO<tspan xml:space="preserve" dy="-10.8" font-size="27.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="90" y="215" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">+1</text>
+<rect x="130" y="310" width="220" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="240" y="350" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="5.4" font-size="21.06">2</tspan></text>
+<text xml:space="preserve" x="90" y="350" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">0</text>
+<rect x="130" y="445" width="220" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="240" y="485" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="-10.8" font-size="27.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="90" y="485" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">−1</text>
+<line x1="240" y1="310" x2="240" y2="242" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="240" y1="372" x2="240" y2="440" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="258" y="280" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Oxidised: 0 to +1</text>
+<text xml:space="preserve" x="258" y="417" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Reduced: 0 to −1</text>
+<text xml:space="preserve" x="480" y="200" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Cold, dilute NaOH</text>
+<text xml:space="preserve" x="480" y="223.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + 2OH</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> → Cl</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> + ClO</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> + H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan></text>
+<text xml:space="preserve" x="480" y="247.60000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sodium chlorate(I), NaClO, is used</text>
+<text xml:space="preserve" x="480" y="271.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">as bleach and for disinfecting.</text>
+<text xml:space="preserve" x="480" y="360" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Water</text>
+<text xml:space="preserve" x="480" y="383.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O ⇌ HCl + HClO</tspan></text>
+<text xml:space="preserve" x="480" y="407.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Chloric(I) acid, HClO, kills</text>
+<text xml:space="preserve" x="480" y="431.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">bacteria in water treatment.</text>
+<rect x="50" y="552" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="584" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The numbers at the left are the oxidation state of chlorine. Chlorine goes from 0 to −1</text>
+<text xml:space="preserve" x="70" y="610" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(reduced, in chloride) and from 0 to +1 (oxidised, in chlorate(I)) in the same reaction. The</text>
+<text xml:space="preserve" x="70" y="636" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">alkali must be cold and dilute.</text>
+</svg>

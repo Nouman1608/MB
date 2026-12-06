@@ -110,6 +110,11 @@ A co-ordinate bond is shown by an **arrow pointing from the atom that donates th
 4. The ion has an overall 1+ charge, carried by the whole ion.
 5. Once formed, the co-ordinate bond is **identical to the other three N–H bonds**: the electrons in a shared pair do not "remember" where they came from. All four bonds have the same length and strength.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-2--01-ammonium-coordinate-bond.webp" width="900" height="630" alt="An ammonia molecule with a lone pair on nitrogen and a hydrogen ion H+ with an empty orbital react to give the ammonium ion NH4+ in square brackets with charge plus. In the ion the bond from nitrogen to the new hydrogen is drawn as an arrow pointing from nitrogen (donor) to hydrogen (acceptor)." loading="lazy">
+  <figcaption>NH₃ + H⁺ → NH₄⁺: the N→H co-ordinate bond uses the lone pair on nitrogen, drawn as an arrow from donor to acceptor.</figcaption>
+</figure>
+
 ### Worked example 2: annotated model answer
 
 **Question.** Boron trifluoride reacts with ammonia to form H₃NBF₃. Explain how the bond between nitrogen and boron forms and how it would be represented. (3 marks)

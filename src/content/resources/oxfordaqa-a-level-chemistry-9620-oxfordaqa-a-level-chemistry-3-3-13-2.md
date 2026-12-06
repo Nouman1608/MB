@@ -62,6 +62,11 @@ Draw Gly–Ala–Ser and calculate its Mr. Serine has R = –CH₂OH. Mr: glycin
 
 When drawing displayed formulae, show the peptide link with C=O and N–H explicitly. Linking C to C or O to N is the most common error.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-2--01-gly-ala-ser.webp" width="900" height="694" alt="The tripeptide Gly-Ala-Ser drawn as three boxes: glycine H2N-CH2-CO, alanine NH-CH(CH3)-CO and serine NH-CH(CH2OH)-COOH, with a peptide link CO-NH between each pair. Its Mr is 75.0 plus 89.0 plus 105.0 equals 269.0, minus 2 times 18.0 for two water molecules, giving 233.0." loading="lazy">
+  <figcaption>Gly–Ala–Ser has two peptide links, so two H₂O are lost: Mr = 269.0 − 36.0 = 233.0.</figcaption>
+</figure>
+
 ## Skill 2: hydrolysis products
 
 Hydrolysis adds water across each C–N bond of a peptide link: the carbon gets –OH back and the nitrogen gets –H back. In the laboratory the peptide is heated under reflux with concentrated hydrochloric acid, or with aqueous sodium hydroxide. The conditions decide which form of each amino acid you draw.
@@ -122,6 +127,11 @@ The hydrolysate of a peptide is run alongside three standards on the same plate.
 3. The peptide contains P and Q but not S.
 
 TLC identifies which amino acids are present; it does not give their order in the chain. Rf values depend on the solvent and the plate, so compare only with standards run under the same conditions, ideally on the same plate.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-2--02-tlc-rf.webp" width="900" height="694" alt="A TLC plate with a baseline, three spots and a solvent front 7.2 cm above the baseline. Spots at 1.8 cm, 3.6 cm and 5.4 cm give Rf values of 0.25, 0.50 and 0.75, each worked out as distance moved by the spot divided by 7.2." loading="lazy">
+  <figcaption>Rf = distance moved by the spot ÷ distance moved by the solvent front, both measured from the baseline.</figcaption>
+</figure>
 
 ## Common mistakes
 

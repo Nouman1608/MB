@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 740" width="900" height="740" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="740" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Chlorination of methane: free-radical substitution</text>
+
+<text xml:space="preserve" x="450" y="150" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">4</tspan><tspan xml:space="preserve" dy="-4.4"> + Cl</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan><tspan xml:space="preserve" dy="-4.4"> → CH</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">Cl + HCl   (UV light)</tspan></text>
+<rect x="70" y="180" width="760" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="207.79999999999998" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Initiation</text>
+<text xml:space="preserve" x="450" y="232.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> → 2Cl•   (UV light, homolytic fission: 0 radicals in, 2 out)</tspan></text>
+<rect x="50" y="270" width="800" height="210" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="304" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Propagation: one radical in, one radical out</text>
+<rect x="70" y="325" width="330" height="70" rx="12" fill="#f4e3cf" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="235" y="352.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Propagation 1</text>
+<text xml:space="preserve" x="235" y="377.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6"> + Cl• → •CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6"> + HCl</tspan></text>
+<rect x="500" y="325" width="330" height="70" rx="12" fill="#f4e3cf" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="665" y="352.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Propagation 2</text>
+<text xml:space="preserve" x="665" y="377.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">•CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6"> + Cl</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> → CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">Cl + Cl•</tspan></text>
+<line x1="402" y1="360" x2="498" y2="360" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<path d="M665,397 L665,432 L235,432 L235,415" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="235" y1="420" x2="235" y2="399" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="450" y="462" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Cl• is regenerated, so the cycle repeats</text>
+<rect x="70" y="500" width="760" height="100" rx="12" fill="#e8effb" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="542.8000000000001" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Termination: two radicals in, none out</text>
+<text xml:space="preserve" x="450" y="567.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl• + Cl• → Cl<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">       •CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6"> + Cl• → CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">Cl       •CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6"> + •CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6"> → C</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">6</tspan></text>
+<rect x="50" y="622" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="654" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl–Cl (about 243 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">) is weaker than C–H (about 413 kJ mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">), so UV light breaks the</tspan></text>
+<text xml:space="preserve" x="70" y="680" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl–Cl bond. A radical has an unpaired electron, shown as a dot; no curly arrows are used.</text>
+</svg>

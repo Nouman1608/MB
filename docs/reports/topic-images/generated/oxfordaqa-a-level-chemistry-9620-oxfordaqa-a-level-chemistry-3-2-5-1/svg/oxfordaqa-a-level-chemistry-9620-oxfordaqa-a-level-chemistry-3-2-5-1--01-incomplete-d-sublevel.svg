@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 726" width="900" height="726" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="726" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Is the d sub-level incomplete?</text>
+
+<rect x="50" y="110" width="800" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Count the 3d electrons in the atom or ion</text>
+<text xml:space="preserve" x="70" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Species</text>
+<text xml:space="preserve" x="190" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">3d electrons</text>
+<text xml:space="preserve" x="420" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Incomplete 3d?</text>
+<text xml:space="preserve" x="545" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Consequence</text>
+<line x1="70" y1="184" x2="830" y2="184" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="70" y="224" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Ti<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">4+</tspan></text>
+<rect x="190" y="194" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="230" y="194" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="270" y="194" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="310" y="194" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="350" y="194" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="398" y="223" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">3d<tspan xml:space="preserve" dy="-6.8" font-size="13.26">0</tspan></text>
+<text xml:space="preserve" x="440" y="223" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">no</text>
+<text xml:space="preserve" x="545" y="214" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">TiO<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8"> is white</tspan></text>
+<line x1="70" y1="254" x2="830" y2="254" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="70" y="294" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Ti<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">3+</tspan></text>
+<rect x="190" y="264" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M203,297 L203,272 M197,279 L203,271 L209,279" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="230" y="264" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="270" y="264" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="310" y="264" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="350" y="264" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="398" y="293" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">3d<tspan xml:space="preserve" dy="-6.8" font-size="13.26">1</tspan></text>
+<text xml:space="preserve" x="440" y="293" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">yes</text>
+<text xml:space="preserve" x="545" y="284" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">coloured compounds</text>
+<line x1="70" y1="324" x2="830" y2="324" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="70" y="364" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Fe<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">3+</tspan></text>
+<rect x="190" y="334" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M203,367 L203,342 M197,349 L203,341 L209,349" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="230" y="334" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M243,367 L243,342 M237,349 L243,341 L249,349" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="270" y="334" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M283,367 L283,342 M277,349 L283,341 L289,349" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="310" y="334" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M323,367 L323,342 M317,349 L323,341 L329,349" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="350" y="334" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M363,367 L363,342 M357,349 L363,341 L369,349" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text xml:space="preserve" x="398" y="363" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">3d<tspan xml:space="preserve" dy="-6.8" font-size="13.26">5</tspan></text>
+<text xml:space="preserve" x="440" y="363" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">yes</text>
+<text xml:space="preserve" x="545" y="354" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">coloured complexes</text>
+<line x1="70" y1="394" x2="830" y2="394" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="70" y="434" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Cu<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">2+</tspan></text>
+<rect x="190" y="404" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M203,437 L203,412 M197,419 L203,411 L209,419" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M217,411 L217,437 M211,429 L217,437 L223,429" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="230" y="404" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M243,437 L243,412 M237,419 L243,411 L249,419" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M257,411 L257,437 M251,429 L257,437 L263,429" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="270" y="404" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M283,437 L283,412 M277,419 L283,411 L289,419" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M297,411 L297,437 M291,429 L297,437 L303,429" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="310" y="404" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M323,437 L323,412 M317,419 L323,411 L329,419" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M337,411 L337,437 M331,429 L337,437 L343,429" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="350" y="404" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M363,437 L363,412 M357,419 L363,411 L369,419" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text xml:space="preserve" x="398" y="433" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">3d<tspan xml:space="preserve" dy="-6.8" font-size="13.26">9</tspan></text>
+<text xml:space="preserve" x="440" y="433" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">yes</text>
+<text xml:space="preserve" x="545" y="424" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">coloured, e.g. blue [Cu(H<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">O)</tspan><tspan xml:space="preserve" dy="2.8" font-size="10.92">6</tspan><tspan xml:space="preserve" dy="-2.8">]</tspan><tspan xml:space="preserve" dy="-5.6" font-size="13.7" font-weight="700">2+</tspan></text>
+<line x1="70" y1="464" x2="830" y2="464" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="70" y="504" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Zn<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">2+</tspan></text>
+<rect x="190" y="474" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M203,507 L203,482 M197,489 L203,481 L209,489" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M217,481 L217,507 M211,499 L217,507 L223,499" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="230" y="474" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M243,507 L243,482 M237,489 L243,481 L249,489" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M257,481 L257,507 M251,499 L257,507 L263,499" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="270" y="474" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M283,507 L283,482 M277,489 L283,481 L289,489" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M297,481 L297,507 M291,499 L297,507 L303,499" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="310" y="474" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M323,507 L323,482 M317,489 L323,481 L329,489" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M337,481 L337,507 M331,499 L337,507 L343,499" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="350" y="474" width="40" height="40" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M363,507 L363,482 M357,489 L363,481 L369,489" stroke="#2b5a9a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M377,481 L377,507 M371,499 L377,507 L383,499" stroke="#b5602e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text xml:space="preserve" x="398" y="503" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">3d<tspan xml:space="preserve" dy="-6.8" font-size="13.26">10</tspan></text>
+<text xml:space="preserve" x="440" y="503" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">no</text>
+<text xml:space="preserve" x="545" y="494" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">white; zinc is not a transition metal</text>
+<rect x="50" y="582" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Remove the 4s electrons first, then 3d electrons, until the charge is reached, then count</text>
+<text xml:space="preserve" x="70" y="640" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the 3d electrons. Between 1 and 9 means incomplete. Copper counts because Cu<tspan xml:space="preserve" dy="-6.6" font-size="16.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.6"> is 3d</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">9</tspan><tspan xml:space="preserve" dy="6.6">; zinc</tspan></text>
+<text xml:space="preserve" x="70" y="666" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">does not because Zn<tspan xml:space="preserve" dy="-6.6" font-size="16.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.6"> is 3d</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">10</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

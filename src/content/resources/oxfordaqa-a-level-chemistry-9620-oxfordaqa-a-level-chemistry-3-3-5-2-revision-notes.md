@@ -61,6 +61,11 @@ These notes condense **3.3.5.2 Elimination** from section 3.3.5 Alcohols of the 
 
 Why protonate first: **water is a good leaving group; OH⁻ is not**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-5-2--01-ethanol-to-ethene.webp" width="900" height="845" alt="Three-step mechanism for acid-catalysed elimination of water from ethanol. Step 1: a lone pair on the oxygen of CH3CH2OH takes H+, giving the protonated alcohol CH3CH2OH2+. Step 2: the C-O bond pair moves to oxygen, so water leaves and the carbocation CH3CH2+ forms. Step 3: the pair from a neighbouring C-H bond forms the C=C bond, giving ethene, CH2=CH2, and releasing H+." loading="lazy">
+  <figcaption>Ethanol to ethene with concentrated acid: protonation, loss of water, then loss of H⁺ to form C=C.</figcaption>
+</figure>
+
 ## Recall: counting alkenes
 
 1. Mark the C–OH carbon.

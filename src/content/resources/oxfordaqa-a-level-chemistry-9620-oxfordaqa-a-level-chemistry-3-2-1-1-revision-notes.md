@@ -51,6 +51,11 @@ Proton number → number of electrons → electron configuration → position (p
 | d | Between Groups 2 and 3 | 10 columns | Sc to Zn |
 | f | Lanthanide and actinide rows | 14 columns | none (all have Z above 36) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-1-1--01-periodic-blocks.webp" width="900" height="770" alt="Schematic of the four blocks. The s block is 2 columns wide (Groups 1 and 2, and helium), the d block 10 columns (between Groups 2 and 3), the p block 6 columns (Groups 3 to 0 except helium) and the f block 14 columns (lanthanide and actinide rows). Examples: Li fills 2s so is s block; F fills 2p so is p block; V and Zn fill 3d so are d block; Br fills 4p so is p block." loading="lazy">
+  <figcaption>Blocks: s (2 columns), d (10), p (6) and f (14). The block is the sub-shell being filled.</figcaption>
+</figure>
+
 ## Filling order and configurations
 
 ```

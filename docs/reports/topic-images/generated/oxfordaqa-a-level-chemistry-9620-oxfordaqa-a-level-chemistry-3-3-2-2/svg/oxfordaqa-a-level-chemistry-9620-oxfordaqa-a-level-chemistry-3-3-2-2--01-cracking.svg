@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 746" width="900" height="746" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="746" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Thermal and catalytic cracking</text>
+
+<rect x="50" y="110" width="800" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="142" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Cracking breaks C–C bonds in a long-chain alkane. Example (balanced):</text>
+<text xml:space="preserve" x="450" y="195" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="5.6" font-size="21.84">10</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">22</tspan><tspan xml:space="preserve" dy="-5.6">  →  C</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">6</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">14</tspan><tspan xml:space="preserve" dy="-5.6">  +  2C</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">2</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">4</tspan></text>
+<rect x="50" y="240" width="390" height="330" rx="14" fill="#f3e0d4" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="274" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Thermal cracking</text>
+<text xml:space="preserve" x="68" y="310" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Pressure</text>
+<text xml:space="preserve" x="68" y="334" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">High</text>
+<text xml:space="preserve" x="68" y="371.4" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Temperature</text>
+<text xml:space="preserve" x="68" y="395.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">High</text>
+<text xml:space="preserve" x="68" y="432.79999999999995" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Catalyst</text>
+<text xml:space="preserve" x="68" y="456.79999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">None</text>
+<text xml:space="preserve" x="68" y="494.19999999999993" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Mainly gives</text>
+<text xml:space="preserve" x="68" y="518.1999999999999" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">A high percentage of alkenes</text>
+<rect x="460" y="240" width="390" height="330" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="478" y="274" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Catalytic cracking</text>
+<text xml:space="preserve" x="478" y="310" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Pressure</text>
+<text xml:space="preserve" x="478" y="334" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Slight</text>
+<text xml:space="preserve" x="478" y="371.4" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Temperature</text>
+<text xml:space="preserve" x="478" y="395.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">High</text>
+<text xml:space="preserve" x="478" y="432.79999999999995" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Catalyst</text>
+<text xml:space="preserve" x="478" y="456.79999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Zeolite</text>
+<text xml:space="preserve" x="478" y="494.19999999999993" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Mainly gives</text>
+<text xml:space="preserve" x="478" y="518.1999999999999" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Motor fuels and aromatic</text>
+<text xml:space="preserve" x="478" y="541.5999999999999" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">hydrocarbons</text>
+<rect x="50" y="602" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">At least one product is an alkene: the alkane C<tspan xml:space="preserve" dy="3.3" font-size="12.87">n</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2n+2</tspan><tspan xml:space="preserve" dy="-3.3"> cannot split into two alkanes without</tspan></text>
+<text xml:space="preserve" x="70" y="660" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">two extra hydrogen atoms. Cracking turns surplus long-chain fractions into scarcer, more</text>
+<text xml:space="preserve" x="70" y="686" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">valuable short-chain products and alkenes.</text>
+</svg>

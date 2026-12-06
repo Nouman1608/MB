@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 694" width="900" height="694" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="694" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Working out Rf values on a TLC plate</text>
+
+<rect x="30" y="110" width="410" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="50" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">TLC plate</text>
+<rect x="70" y="190" width="230" height="320" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="70" y1="220" x2="300" y2="220" stroke="#b5602e" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="70" y1="480" x2="300" y2="480" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="78" y="202" font-size="14" font-weight="400" fill="#b5602e" text-anchor="start">solvent front</text>
+<text xml:space="preserve" x="78" y="502" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">baseline</text>
+<ellipse cx="125" cy="415" rx="16" ry="12" fill="#7a4a8b" stroke="#1e2a44" stroke-width="2"/>
+<ellipse cx="200" cy="350" rx="16" ry="12" fill="#7a4a8b" stroke="#1e2a44" stroke-width="2"/>
+<ellipse cx="275" cy="285" rx="16" ry="12" fill="#7a4a8b" stroke="#1e2a44" stroke-width="2"/>
+<line x1="324" y1="480" x2="324" y2="224" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="334" y="355" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">7.2 cm</text>
+<rect x="460" y="110" width="410" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="480" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Rf = spot ÷ front</text>
+<text xml:space="preserve" x="485" y="200" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Spot</text>
+<text xml:space="preserve" x="595" y="200" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Distance</text>
+<text xml:space="preserve" x="745" y="200" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Rf</text>
+<text xml:space="preserve" x="485" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Spot 1</text>
+<text xml:space="preserve" x="595" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1.8 cm</text>
+<text xml:space="preserve" x="715" y="252" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">1.8 ÷ 7.2 = 0.25</text>
+<text xml:space="preserve" x="485" y="304" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Spot 2</text>
+<text xml:space="preserve" x="595" y="304" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3.6 cm</text>
+<text xml:space="preserve" x="715" y="304" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">3.6 ÷ 7.2 = 0.50</text>
+<text xml:space="preserve" x="485" y="356" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Spot 3</text>
+<text xml:space="preserve" x="595" y="356" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">5.4 cm</text>
+<text xml:space="preserve" x="715" y="356" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">5.4 ÷ 7.2 = 0.75</text>
+<text xml:space="preserve" x="485" y="440" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Both distances are measured from the baseline.</text>
+<text xml:space="preserve" x="485" y="466" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Rf has no units and is between 0 and 1.</text>
+<rect x="50" y="602" width="800" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">TLC shows which amino acids are present, not their order in the chain.</text>
+</svg>

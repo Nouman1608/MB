@@ -98,6 +98,11 @@ Rank 2-phenylethylamine (C₆H₅CH₂CH₂NH₂), phenylamine and ammonia in or
 
 The test is always the atom bonded to N, not whether a benzene ring appears somewhere in the formula.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-11-2--01-amine-base-strength.webp" width="900" height="675" alt="Three cards compare base strength. In an aliphatic amine R-NH2 the alkyl group releases electrons towards nitrogen, so the nitrogen lone pair is more available and the amine is a stronger base than ammonia. Ammonia, with only hydrogens on nitrogen, is the reference. In an aromatic amine the nitrogen lone pair is delocalised into the benzene ring, shown by a curly arrow, so it is less available and the amine is a weaker base than ammonia." loading="lazy">
+  <figcaption>Alkyl groups make the N lone pair more available (stronger base); delocalisation into a benzene ring makes it less available (weaker base).</figcaption>
+</figure>
+
 ## Base properties in calculations
 
 Because the amine reacts completely with a strong acid in a 1 : 1 ratio (for one –NH₂ group), titration with standard hydrochloric acid measures the amount of amine.

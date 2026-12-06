@@ -58,6 +58,11 @@ The rate equation is **experimentally determined**. Orders depend on the mechani
 | Straight line through origin | 1 |
 | Curve through origin, steepening (straight when plotted against [X]²) | 2 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-11-2--01-order-graphs.webp" width="900" height="716" alt="Three rate against concentration graphs. Order 0 is a horizontal line. Order 1 is a straight line through the origin. Order 2 is a curve through the origin that gets steeper." loading="lazy">
+  <figcaption>Rate against [X]: horizontal line = order 0, straight line through the origin = order 1, steepening curve through the origin = order 2.</figcaption>
+</figure>
+
 ## Orders from an initial-rate table
 
 1. Pick two experiments in which only one concentration changes.

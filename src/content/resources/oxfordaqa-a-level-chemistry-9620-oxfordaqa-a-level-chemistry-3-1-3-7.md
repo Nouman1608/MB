@@ -74,6 +74,11 @@ The three isomers have the same number of electrons. Branching makes the molecul
 
 Hydrogen bonding is the strongest of the three forces, but it is still much weaker than a covalent bond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-7--01-water-hydrogen-bond.webp" width="900" height="630" alt="Two water molecules. The hydrogen of the left molecule carries delta plus and the oxygens carry delta minus. A dashed line labelled hydrogen bond joins that hydrogen to a lone pair on the oxygen of the right molecule, with the O-H and the hydrogen bond in a straight line, close to 180 degrees." loading="lazy">
+  <figcaption>A hydrogen bond between two water molecules: δ+ H, a dashed line, and a lone pair on the oxygen of the second molecule.</figcaption>
+</figure>
+
 ## Worked example 1: three molecules with the same number of electrons
 
 Ethane (CH₃CH₃), fluoromethane (CH₃F) and methanol (CH₃OH) each have 18 electrons. Their boiling points are about −89 °C, −78 °C and 65 °C. Explain the order.

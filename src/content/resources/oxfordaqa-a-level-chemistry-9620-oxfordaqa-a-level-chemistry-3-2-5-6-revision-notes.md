@@ -95,6 +95,11 @@ MnO₄⁻ + 4Mn²⁺ + 8H⁺ → 5Mn³⁺ + 4H₂O
 - [MnO₄⁻]–time graph: S-shaped fall. Rate–time graph: rises, then falls.
 - Adding Mn²⁺ at the start removes the slow stage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-6--01-iron-catalyst-cycle.webp" width="900" height="636" alt="Catalyst cycle. Step 1: S2O8 2- plus 2Fe2+ gives 2SO4 2- plus 2Fe3+. Step 2: 2Fe3+ plus 2I- gives 2Fe2+ plus I2. The iron ions are regenerated. The overall equation is S2O8 2- plus 2I- gives 2SO4 2- plus I2. Standard electrode potentials: S2O8 2-/SO4 2- +2.01 V, Fe3+/Fe2+ +0.77 V, I2/I- +0.54 V." loading="lazy">
+  <figcaption>Fe²⁺ catalyses S₂O₈²⁻ + 2I⁻: it reacts in step 1 and is regenerated in step 2.</figcaption>
+</figure>
+
 ## Recognising the type
 
 | Catalyst | Reactant phase | Type |

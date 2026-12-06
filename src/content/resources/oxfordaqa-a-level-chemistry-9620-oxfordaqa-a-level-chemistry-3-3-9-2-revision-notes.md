@@ -62,6 +62,11 @@ Worked equations to copy the pattern from:
 - `(CH₃CH₂CO)₂O + CH₃OH → CH₃CH₂COOCH₃ + CH₃CH₂COOH` (methyl propanoate)
 - `CH₃CH₂CH₂COCl + 2CH₃NH₂ → CH₃CH₂CH₂CONHCH₃ + CH₃NH₃⁺Cl⁻` (N-methylbutanamide)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-9-2--01-acyl-chloride-products.webp" width="900" height="675" alt="Reactions of an acyl chloride, R-COCl, with four nucleophiles. With water it gives the carboxylic acid RCOOH and HCl. With an alcohol R-prime-OH it gives the ester RCOOR-prime and HCl. With ammonia, two molecules needed, it gives the amide RCONH2 and NH4Cl. With a primary amine R-prime-NH2, two molecules needed, it gives the N-substituted amide RCONHR-prime and R-prime-NH3+ Cl-." loading="lazy">
+  <figcaption>An acyl chloride reacts with water, alcohols, ammonia and primary amines to give acids, esters, amides and N-substituted amides.</figcaption>
+</figure>
+
 ## Working backwards from a product
 
 1. Find the bond that formed: C(=O)–O in an ester or acid, C(=O)–N in an amide.

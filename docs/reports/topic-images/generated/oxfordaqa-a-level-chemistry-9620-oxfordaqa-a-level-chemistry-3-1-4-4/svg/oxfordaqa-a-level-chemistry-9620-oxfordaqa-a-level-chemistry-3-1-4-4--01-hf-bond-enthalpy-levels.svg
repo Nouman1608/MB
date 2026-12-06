@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Energy levels for bond breaking and bond making</text>
+
+<rect x="50" y="110" width="800" height="460" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="90" y1="490.5" x2="90" y2="166.5" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="70" y="335" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 70 335)">Enthalpy</text>
+<line x1="130" y1="335" x2="290" y2="335" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<text xml:space="preserve" x="210" y="321" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g) + F</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g)</tspan></text>
+<line x1="380" y1="186.5" x2="540" y2="186.5" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text xml:space="preserve" x="460" y="172.5" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">2H(g) + 2F(g)</text>
+<line x1="630" y1="470.5" x2="790" y2="470.5" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<text xml:space="preserve" x="710" y="498.5" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">2HF(g)</text>
+<line x1="290" y1="329" x2="400" y2="196.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="540" y1="192.5" x2="650" y2="460.5" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="120" y="226.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Bonds broken: 436 + 158 = 594</text>
+<text xml:space="preserve" x="120" y="248.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(H–H and F–F)</text>
+<text xml:space="preserve" x="610" y="236.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Bonds formed: 2x</text>
+<text xml:space="preserve" x="610" y="258.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(2 H–F)</text>
+<line x1="290" y1="335" x2="700" y2="335" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="700" y1="339" x2="700" y2="466.5" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="712" y="405" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">ΔH = −542</text>
+<text xml:space="preserve" x="450" y="548" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">(436 + 158) − 2x = −542, so 2x = 594 + 542 = 1136 and x = 568 kJ mol<tspan xml:space="preserve" dy="-6.8" font-size="13.26">−1</tspan><tspan xml:space="preserve" dy="6.8"> (H–F)</tspan></text>
+<text xml:space="preserve" x="70" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> + F</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> → 2HF: finding the H–F bond enthalpy</tspan></text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Bonds broken take in energy; bonds formed release it. ΔH = Σ(bonds broken) − Σ(bonds</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">formed). Energies in kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Heights are drawn to scale.</tspan></text>
+</svg>

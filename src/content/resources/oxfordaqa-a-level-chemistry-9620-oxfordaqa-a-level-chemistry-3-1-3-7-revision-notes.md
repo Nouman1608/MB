@@ -70,6 +70,11 @@ All three are much weaker than covalent bonds.
 - A dashed line from H to that lone pair.
 - X–H···Y close to 180°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-7--01-water-hydrogen-bond.webp" width="900" height="630" alt="Two water molecules. The hydrogen of the left molecule carries delta plus and the oxygens carry delta minus. A dashed line labelled hydrogen bond joins that hydrogen to a lone pair on the oxygen of the right molecule, with the O-H and the hydrogen bond in a straight line, close to 180 degrees." loading="lazy">
+  <figcaption>A hydrogen bond between two water molecules: δ+ H, a dashed line, and a lone pair on the oxygen of the second molecule.</figcaption>
+</figure>
+
 ## Ice
 
 - Each H₂O forms **four** hydrogen bonds in ice (two via its H atoms, two via its lone pairs).

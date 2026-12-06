@@ -102,6 +102,11 @@ boiling: 3.00 × 40.7 = 122 kJ
 
 Boiling needs about seven times more energy. On melting, only some hydrogen bonds break: molecules in liquid water are still close together and still hydrogen bonded, but now able to move past one another. On boiling, the molecules separate completely, so essentially all the remaining hydrogen bonds must be overcome.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-4--01-water-heating-curve.webp" width="900" height="670" alt="Heating curve for water with temperature against energy supplied. The temperature rises, stays constant at 0 degrees Celsius during a short melting plateau needing 6.0 kilojoules per mole, rises again, then stays constant during a boiling plateau about seven times longer needing 40.7 kilojoules per mole, then rises again as a gas." loading="lazy">
+  <figcaption>Water: melting needs about +6.0 kJ mol⁻¹ and boiling about +40.7 kJ mol⁻¹, because boiling separates the molecules completely.</figcaption>
+</figure>
+
 ## The six named structures and how to draw them
 
 Questions often say "draw a diagram ... showing **n** particles". The examiner checks the arrangement, the labels and that the number matches.

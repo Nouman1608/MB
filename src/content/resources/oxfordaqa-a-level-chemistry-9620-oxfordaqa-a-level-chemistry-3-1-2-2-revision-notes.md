@@ -80,6 +80,11 @@ Example: 500 cm³ of 0.0200 mol dm⁻³ KMnO₄ (Mr 158.0) needs 0.0200 × 0.500
 
 Multiply the solute concentration by the number of those ions per formula unit. 0.150 mol dm⁻³ Al₂(SO₄)₃ has [Al³⁺] = 0.300 mol dm⁻³ and [SO₄²⁻] = 0.450 mol dm⁻³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-2--01-mass-to-atoms.webp" width="900" height="590" alt="A chain of four boxes. 7.10 g of Cl2 is divided by Mr 71.0 to give 0.100 mol of Cl2; multiplying by 2 gives 0.200 mol of Cl atoms; multiplying by the Avogadro constant 6.02 times 10 to the 23 gives 1.20 times 10 to the 23 atoms. Below are the equations n equals m over Mr, N equals n times L and n equals c times V." loading="lazy">
+  <figcaption>7.10 g of Cl₂ is 0.100 mol of Cl₂, 0.200 mol of Cl atoms and 1.20 × 10²³ atoms.</figcaption>
+</figure>
+
 ## Choosing the right equation
 
 - Given a mass of solid: n = m ÷ Mr.

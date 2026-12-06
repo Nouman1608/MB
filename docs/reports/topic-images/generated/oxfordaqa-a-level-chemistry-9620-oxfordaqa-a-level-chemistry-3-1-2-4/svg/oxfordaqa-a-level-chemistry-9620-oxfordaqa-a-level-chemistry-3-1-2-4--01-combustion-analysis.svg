@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Combustion analysis to an empirical formula</text>
+
+<rect x="50" y="110" width="800" height="62" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0.440 g of a compound burns completely</text>
+<text xml:space="preserve" x="450" y="162" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">giving 0.880 g CO<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> and 0.360 g H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<rect x="50" y="196" width="800" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="225" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Element</text>
+<text xml:space="preserve" x="194" y="225" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Moles from the data</text>
+<text xml:space="preserve" x="484" y="225" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Mass in sample</text>
+<text xml:space="preserve" x="654" y="225" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ratio</text>
+<rect x="50" y="248" width="800" height="68" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="290" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">C</text>
+<text xml:space="preserve" x="194" y="288" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">n(C) = n(CO<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">) = 0.880 ÷ 44.0 = 0.0200</tspan></text>
+<text xml:space="preserve" x="484" y="290" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.240 g</text>
+<text xml:space="preserve" x="654" y="290" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">2</text>
+<rect x="50" y="324" width="800" height="68" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="366" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">H</text>
+<text xml:space="preserve" x="194" y="364" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">n(H) = 2 × 0.360 ÷ 18.0 = 0.0400</text>
+<text xml:space="preserve" x="484" y="366" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.0400 g</text>
+<text xml:space="preserve" x="654" y="366" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">4</text>
+<rect x="50" y="400" width="800" height="68" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="442" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">O</text>
+<text xml:space="preserve" x="194" y="430" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">O = total − mass of C − mass of H</text>
+<text xml:space="preserve" x="194" y="454" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">0.440 − 0.240 − 0.0400 = 0.160 g</text>
+<text xml:space="preserve" x="484" y="442" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.160 g</text>
+<text xml:space="preserve" x="654" y="442" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">1</text>
+<text xml:space="preserve" x="450" y="505" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">n(O) = 0.160 ÷ 16.0 = 0.0100 mol. Mole ratio C : H : O = 2 : 4 : 1</text>
+<text xml:space="preserve" x="450" y="540" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Empirical formula C<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-4.8">H</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">4</tspan><tspan xml:space="preserve" dy="-4.8">O</tspan></text>
+<rect x="50" y="578" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="610" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Complete combustion turns all C into CO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> and all H into H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O. Divide the moles by the</tspan></text>
+<text xml:space="preserve" x="70" y="636" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">smallest (0.0100) to get the ratio.</text>
+</svg>

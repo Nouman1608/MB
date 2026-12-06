@@ -81,6 +81,11 @@ Count check: in every diagram, the total number of electrons drawn must equal th
 
 **Drawing:** in a dot-and-cross diagram both electrons of a co-ordinate bond carry the donor's symbol. In a displayed formula, the arrow points from donor to acceptor. Put square brackets and the overall charge around a whole ion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-2--01-ammonium-coordinate-bond.webp" width="900" height="630" alt="An ammonia molecule with a lone pair on nitrogen and a hydrogen ion H+ with an empty orbital react to give the ammonium ion NH4+ in square brackets with charge plus. In the ion the bond from nitrogen to the new hydrogen is drawn as an arrow pointing from nitrogen (donor) to hydrogen (acceptor)." loading="lazy">
+  <figcaption>NH₃ + H⁺ → NH₄⁺: the N→H co-ordinate bond uses the lone pair on nitrogen, drawn as an arrow from donor to acceptor.</figcaption>
+</figure>
+
 ## Spotting a co-ordinate bond in an unfamiliar species
 
 1. Look for an H⁺ joining a molecule with a lone pair (such as NH₃, H₂O or an amine): the new bond is co-ordinate.

@@ -84,6 +84,11 @@ Checks to make on every line:
 
 The butane formed in termination is evidence that ethyl radicals are present, because it can only form when two of them join.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-2--01-curly-arrows.webp" width="900" height="806" alt="Top: nucleophilic substitution with two curly arrows. Arrow 1 starts at a lone pair on the nucleophile Nu- and ends at the delta-plus carbon, forming a new C-Nu bond. Arrow 2 starts on the C-X bond and ends at X, which leaves as X-. Bottom: radical steps use no curly arrows: initiation goes from 0 radicals to 2, propagation from 1 radical to 1, termination from 2 radicals to 0." loading="lazy">
+  <figcaption>Curly arrows for nucleophilic substitution (lone pair to carbon, C–X bond to X), and radical step counts: initiation 0 → 2, propagation 1 → 1, termination 2 → 0.</figcaption>
+</figure>
+
 ## Curly-arrow mechanisms
 
 ### What a curly arrow means
