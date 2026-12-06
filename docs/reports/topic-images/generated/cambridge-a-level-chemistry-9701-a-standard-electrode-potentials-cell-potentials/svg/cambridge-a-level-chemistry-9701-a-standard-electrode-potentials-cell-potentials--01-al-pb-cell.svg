@@ -16,7 +16,7 @@
 <rect x="665" y="190" width="30" height="250" rx="3" fill="#7a7f86" stroke="#1e2a44" stroke-width="3"/>
 <path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#1e2a44" stroke-width="26" stroke-linejoin="round"/><path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#ffffff" stroke-width="18" stroke-linejoin="round"/>
 <text xml:space="preserve" x="450" y="219" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">salt bridge</text>
-<path d="M210,190 L210,150 L395,150 M505,150 L680,150 L680,190" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<path d="M210,190 L210,150 L410,150 M490,150 L680,150 L680,190" fill="none" stroke="#1e2a44" stroke-width="4"/>
 <circle cx="450" cy="150" r="40" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
 <text xml:space="preserve" x="450" y="160" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">V</text>
 <line x1="250" y1="150" x2="340" y2="150" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>

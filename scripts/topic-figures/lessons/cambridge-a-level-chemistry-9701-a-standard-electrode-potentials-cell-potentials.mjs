@@ -13,7 +13,7 @@ function fig() {
   o.push('<path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#1e2a44" stroke-width="26" stroke-linejoin="round"/><path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#ffffff" stroke-width="18" stroke-linejoin="round"/>');
   o.push(tc(450, 219, 'salt bridge', { size: 16, fill: C.muted }));
   // wire with voltmeter
-  o.push(`<path d="M210,190 L210,150 L395,150 M505,150 L680,150 L680,190" fill="none" stroke="${C.ink}" stroke-width="4"/>`);
+  o.push(`<path d="M210,190 L210,150 L410,150 M490,150 L680,150 L680,190" fill="none" stroke="${C.ink}" stroke-width="4"/>`);
   o.push(circ(450, 150, 40, '#ffffff', C.ink, 4)); o.push(tc(450, 160, 'V', { size: 30, weight: 700 }));
   o.push(arrow(250, 150, 340, 150, { color: C.rust, marker: 'ahR', w: 4 })); o.push(tc(300, 134, 'e⁻', { size: 18, weight: 700, fill: C.rust }));
   o.push(arrow(550, 150, 640, 150, { color: C.rust, marker: 'ahR', w: 4 })); o.push(tc(600, 134, 'e⁻', { size: 18, weight: 700, fill: C.rust }));

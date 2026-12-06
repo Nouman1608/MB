@@ -4,7 +4,7 @@ export const slug = 'cambridge-a-level-chemistry-9701-a-degradable-polymers';
 function fig() {
   const o = [];
   const cards = [
-    ['Poly(alkene)', ['Breakable site in chain:', 'none', 'Agent: —', 'Products: —', 'inert: C–C and C–H only,', 'not biodegradable'], '#f6dccc', C.rust],
+    ['Poly(alkene)', ['Breakable site in chain:', 'none', 'Agent: —', 'Products: —', '', 'inert: C–C and C–H only,', 'not biodegradable'], '#f6dccc', C.rust],
     ['Photodegradable', ['Breakable site in chain:', 'light-absorbing groups', '(e.g. C=O)', 'Agent: light (UV)', 'Products: shorter fragments'], '#fbf1d2', C.olive],
     ['Polyester / polyamide', ['Breakable site in chain:', 'ester or amide links', 'Agent: acid or alkali', 'with water', 'Products: monomers or', 'their salts'], C.tealLight, C.tealDark],
   ];

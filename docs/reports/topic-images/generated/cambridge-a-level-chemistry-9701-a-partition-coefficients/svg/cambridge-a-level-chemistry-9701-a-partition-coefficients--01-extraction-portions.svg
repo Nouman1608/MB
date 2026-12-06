@@ -21,11 +21,13 @@
 <rect x="725.2" y="310" width="124.8" height="64" rx="4" fill="#fbf1d2" stroke="#1e2a44" stroke-width="2.5"/>
 <text xml:space="preserve" x="787.6" y="350" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">0.24 g</text>
 <rect x="70" y="392" width="20" height="20" rx="3" fill="#d9e4f3" stroke="#1e2a44" stroke-width="2"/>
-<text xml:space="preserve" x="98" y="408" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">extracted into the organic solvent</text>
-<rect x="430" y="392" width="20" height="20" rx="3" fill="#fbf1d2" stroke="#1e2a44" stroke-width="2"/>
-<text xml:space="preserve" x="458" y="408" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">still in the water</text>
+<text xml:space="preserve" x="98" y="408" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">first extraction</text>
+<rect x="350" y="392" width="20" height="20" rx="3" fill="#bcd0ea" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="378" y="408" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">second extraction</text>
+<rect x="560" y="392" width="20" height="20" rx="3" fill="#fbf1d2" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="588" y="408" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">still in the water</text>
 <text xml:space="preserve" x="70" y="120" font-size="16.5" font-weight="400" fill="#4a5568" text-anchor="start">Starting amount in water: 1.50 g in 50.0 cm<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">; Kpc(org/water) = 3.0</tspan></text>
 <rect x="50" y="442" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
-<text xml:space="preserve" x="70" y="474" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Several small portions extract more than one large portion of the same total volume (data</text>
-<text xml:space="preserve" x="70" y="500" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">from the notes: Kpc(org/water) = 3.0).</text>
+<text xml:space="preserve" x="70" y="474" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Several small portions extract more than one large portion of the same total volume</text>
+<text xml:space="preserve" x="70" y="500" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(Kpc(org/water) = 3.0).</text>
 </svg>

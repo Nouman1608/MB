@@ -11,7 +11,7 @@ function fig() {
     o.push(rect(x0, y, w, 52, r[2], r[2], 1, 6));
     o.push(t(x0 + w + 12, y + 34, 'lg Kstab = ' + r[1].toFixed(1), { size: 17, weight: 700 }));
   });
-  o.push(arrow(x0, 125, x0, 410, { w: 3 }));
+  o.push(`<line x1="${x0}" y1="125" x2="${x0}" y2="410" stroke="${C.ink}" stroke-width="3"/>`);
   o.push(arrow(x0, 410, 850, 410, { w: 3 }));
   o.push(tc(575, 442, 'lg Kstab (larger = more stable complex)', { size: 16, weight: 700 }));
   o.push(tc(450, 480, 'EDTA⁴⁻ displaces NH₃ from the ammine complex; NH₃ displaces H₂O from the aqua ion', { size: 16 }));
