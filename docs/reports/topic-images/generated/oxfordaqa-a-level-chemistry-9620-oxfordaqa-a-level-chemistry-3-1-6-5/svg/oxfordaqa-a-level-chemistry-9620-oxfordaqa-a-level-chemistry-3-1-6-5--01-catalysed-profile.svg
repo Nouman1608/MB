@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A catalyst lowers both barriers</text>
+
+<rect x="50" y="110" width="800" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="110" y1="540" x2="830" y2="540" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="540" x2="110" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="470" y="598" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Progress of reaction</text>
+<text x="76" y="340" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 76 340)">Enthalpy</text>
+<path d="M130,380 L290,380 C378,380 362,200 450,200 C538,200 522,420 610,420 L790,420" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,380 L290,380 C345,380 395,260 450,260 C505,260 555,420 610,420 L790,420" fill="none" stroke="#b5602e" stroke-width="4" stroke-dasharray="12 8" stroke-linecap="round"/>
+<line x1="170" y1="200" x2="450" y2="200" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="170" y1="380" x2="170" y2="200" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="160" y="290" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">180</text>
+<line x1="240" y1="260" x2="450" y2="260" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="240" y1="380" x2="240" y2="260" stroke="#b5602e" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="252" y="325" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">120</text>
+<line x1="450" y1="200" x2="800" y2="200" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="800" y1="420" x2="800" y2="200" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="800" y="188" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">220</text>
+<line x1="450" y1="260" x2="830" y2="260" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="830" y1="420" x2="830" y2="260" stroke="#b5602e" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="830" y="248" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">160</text>
+<text xml:space="preserve" x="130" y="406" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Reactants: 0</text>
+<text xml:space="preserve" x="560" y="450" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Products: −40</text>
+<line x1="140" y1="440" x2="190" y2="440" stroke="#1e2a44" stroke-width="4"/>
+<text xml:space="preserve" x="202" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">without catalyst</text>
+<line x1="140" y1="470" x2="190" y2="470" stroke="#b5602e" stroke-width="4" stroke-dasharray="12 8"/>
+<text xml:space="preserve" x="202" y="476" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">with catalyst (lower Eₐ)</text>
+<rect x="50" y="632" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔH = −40 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> is unchanged. Eₐ(forward) falls from +180 to +120 kJ mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> and Eₐ(reverse)</tspan></text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">from +220 to +160 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">: both fall by 60 kJ mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

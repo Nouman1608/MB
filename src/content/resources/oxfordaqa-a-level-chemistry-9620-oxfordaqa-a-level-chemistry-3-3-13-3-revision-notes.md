@@ -75,6 +75,11 @@ Summary equation (G–N: = guanine nitrogen):
 - Co-ordination number stays **4**; oxidation state stays **+2**. It is not a redox reaction.
 - Wording note: the specification says the nitrogen is "on a protein"; in DNA it is on a base.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-3--01-cisplatin-dna.webp" width="900" height="680" alt="Square planar cisplatin with two NH3 ligands next to each other and two chloride ligands next to each other around platinum, reacting with two guanine nitrogen atoms to give platinum bound to two nitrogen atoms by co-ordinate bonds and releasing two chloride ions. Below, four steps: chloride replaced by nitrogen on guanine, both cis chlorides replaced so two nearby nitrogens bind, DNA is distorted, DNA cannot be copied so the cell cannot divide." loading="lazy">
+  <figcaption>Both cis Cl⁻ ligands are replaced by DNA nitrogen atoms, which distorts the DNA so the cancer cell cannot divide.</figcaption>
+</figure>
+
 ## Adverse effects: the one-line reason
 
 Cisplatin cannot tell cancer cells from healthy cells, so it **binds to the DNA of healthy cells** and stops them dividing too.

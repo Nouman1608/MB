@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" width="900" height="675" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="675" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Acylation with acyl chlorides</text>
+
+<rect x="50" y="110" width="800" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Acyl chloride + nucleophile: addition–elimination</text>
+<rect x="65" y="165" width="130" height="310" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="130" y="283.625" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Acyl chloride</text>
+<text xml:space="preserve" x="130" y="303.875" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">R–COCl</text>
+<text xml:space="preserve" x="130" y="324.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle"></text>
+<text xml:space="preserve" x="130" y="344.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">carbonyl C is</text>
+<text xml:space="preserve" x="130" y="364.625" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">strongly δ+</text>
+<text xml:space="preserve" x="214" y="207" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="232" y="165" width="140" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="302" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan></text>
+<text xml:space="preserve" x="302" y="214.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">nucleophile</text>
+<line x1="380" y1="200" x2="436" y2="200" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="446" y="165" width="200" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="546" y="193.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">RCOOH</text>
+<text xml:space="preserve" x="546" y="215.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">carboxylic acid</text>
+<text xml:space="preserve" x="664" y="207" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="682" y="165" width="150" height="70" rx="12" fill="#eef1f2" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="757" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">HCl</text>
+<text xml:space="preserve" x="757" y="214.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product</text>
+<text xml:space="preserve" x="214" y="289" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="232" y="247" width="140" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="302" y="276" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">R′OH</text>
+<text xml:space="preserve" x="302" y="296.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">nucleophile</text>
+<line x1="380" y1="282" x2="436" y2="282" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="446" y="247" width="200" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="546" y="275.59999999999997" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">RCOOR′</text>
+<text xml:space="preserve" x="546" y="297.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ester</text>
+<text xml:space="preserve" x="664" y="289" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="682" y="247" width="150" height="70" rx="12" fill="#eef1f2" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="757" y="276" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">HCl</text>
+<text xml:space="preserve" x="757" y="296.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product</text>
+<text xml:space="preserve" x="214" y="371" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="232" y="329" width="140" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="302" y="358" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<text xml:space="preserve" x="302" y="378.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(two needed)</text>
+<line x1="380" y1="364" x2="436" y2="364" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="446" y="329" width="200" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="546" y="357.59999999999997" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">RCONH<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="546" y="379.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">amide</text>
+<text xml:space="preserve" x="664" y="371" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="682" y="329" width="150" height="70" rx="12" fill="#eef1f2" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="757" y="358" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">Cl</tspan></text>
+<text xml:space="preserve" x="757" y="378.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product</text>
+<text xml:space="preserve" x="214" y="453" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="232" y="411" width="140" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="302" y="440" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">R′NH<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<text xml:space="preserve" x="302" y="460.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(two needed)</text>
+<line x1="380" y1="446" x2="436" y2="446" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="446" y="411" width="200" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="546" y="439.59999999999997" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">RCONHR′</text>
+<text xml:space="preserve" x="546" y="461.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">N-substituted amide</text>
+<text xml:space="preserve" x="664" y="453" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="682" y="411" width="150" height="70" rx="12" fill="#eef1f2" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="757" y="440" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">R′NH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-9" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6">Cl</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="757" y="460.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product</text>
+<rect x="50" y="557" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="589" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The nucleophile (lone pair on O or N) attacks the δ+ carbonyl carbon, then C=O re-forms and</text>
+<text xml:space="preserve" x="70" y="615" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> leaves. Acid anhydrides react in the same way but more slowly, and need warming.</tspan></text>
+</svg>

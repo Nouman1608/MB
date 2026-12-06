@@ -135,6 +135,11 @@ feasible above T = 100 / 0.200 = 500 K
 
 **A change of gradient** on such a graph shows that ∆S has changed, usually because a reactant or product has changed state. For example, if a product boils at a temperature within the range, the entropy of the products rises sharply, ∆S becomes more positive, and the line becomes steeper (more negative gradient) above that temperature.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-8-2--01-dg-against-t.webp" width="900" height="810" alt="Graph of delta G against temperature showing four straight lines. With delta H negative and delta S positive the line stays below zero, so the reaction is feasible at all temperatures. With delta H positive and delta S negative the line stays above zero, so it is never feasible. With both positive the line slopes down and crosses zero at T equals delta H over delta S, feasible above that temperature. With both negative the line slopes up and crosses zero at the same expression, feasible below that temperature." loading="lazy">
+  <figcaption>ΔG against T for the four sign combinations of ΔH and ΔS; crossings with ΔG = 0 mark T = ΔH/ΔS.</figcaption>
+</figure>
+
 ## Feasible does not mean fast
 
 A negative ∆G means a reaction **can** happen; it says nothing about **how fast**. A reaction with a large activation energy may be feasible but immeasurably slow at room temperature. Kinetics (3.1.6) and thermodynamics answer different questions.

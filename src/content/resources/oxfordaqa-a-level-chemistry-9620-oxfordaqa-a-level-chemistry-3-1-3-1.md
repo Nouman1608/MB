@@ -60,6 +60,11 @@ A dot-and-cross diagram for an ionic compound shows:
 
 For magnesium oxide: [Mg]²⁺ and [O]²⁻, the oxide ion having eight outer electrons, two of them shown as crosses from magnesium. For calcium chloride: one [Ca]²⁺ and two separate [Cl]⁻ ions, each with eight outer electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-1--01-cacl2-dot-and-cross.webp" width="900" height="710" alt="Dot-and-cross diagram for calcium chloride. Before: a calcium atom with two outer electrons (crosses) and two chlorine atoms with seven outer electrons each (dots), with arrows showing calcium giving one electron to each chlorine. After: one calcium ion in square brackets with charge 2+ and two separate chloride ions in square brackets with charge minus, each chloride with eight outer electrons, one of them a cross." loading="lazy">
+  <figcaption>CaCl₂: calcium transfers one electron to each chlorine, giving [Ca]²⁺ and two separate [Cl]⁻ ions.</figcaption>
+</figure>
+
 ## Predicting the charge on a simple ion
 
 Atoms of elements in the s and p blocks tend to lose or gain electrons to reach the electron configuration of the nearest noble gas.

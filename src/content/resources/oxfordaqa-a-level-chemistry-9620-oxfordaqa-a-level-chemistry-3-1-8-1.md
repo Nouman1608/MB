@@ -47,6 +47,11 @@ When an exam asks you to define a term, these are the details that carry the mar
 - **Direction**: lattice dissociation (solid → gaseous ions) is endothermic; lattice formation (gaseous ions → solid) is exothermic. Name the one you use.
 - **Hydration**: gaseous ions → aqueous ions, per mole of ions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-8-1--01-cacl2-cycle.webp" width="900" height="780" alt="Born-Haber cycle for calcium chloride, not to scale. From Ca(s) and Cl2(g) the steps are atomisation of Ca, first and second ionisation energies, two chlorine atomisations, two first electron affinities, and lattice formation to CaCl2(s). The first four steps go up and the last two go down. A direct arrow from the elements to CaCl2(s) is the enthalpy of formation." loading="lazy">
+  <figcaption>Born–Haber cycle for CaCl₂ (not to scale): endothermic steps go up, exothermic steps go down; ΔfH is the direct route.</figcaption>
+</figure>
+
 ## Ions with a 2+ or 2− charge
 
 ### Worked example 1: magnesium oxide

@@ -134,6 +134,11 @@ take the square root:  2x / (0.500 − x) = 8.00
 
 At equilibrium: H₂ = I₂ = **0.100 mol**, HI = **0.800 mol**. Check: 0.800² ÷ (0.100 × 0.100) = 64.0. Questions at this level are set so that a step such as taking a square root avoids solving a quadratic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-7-2--01-equilibrium-table.webp" width="900" height="750" alt="Equilibrium table for A plus B in equilibrium with 2C in a 2.00 cubic decimetre flask. Initial moles are 0.500 of A, 0.300 of B and 0 of C. The change is minus 0.200, minus 0.200 and plus 0.400. Equilibrium moles are 0.300, 0.100 and 0.400. Kc equals 0.400 squared divided by 0.300 times 0.100, which is 5.33 with no units." loading="lazy">
+  <figcaption>Initial, change and equilibrium rows for A + B ⇌ 2C give Kc = 0.400² ÷ (0.300 × 0.100) = 5.33.</figcaption>
+</figure>
+
 ## What changes Kc, and what does not
 
 **Concentration.** Changing a concentration moves the **position** of equilibrium, but Kc stays the same. Using worked example 4's mixture: suppose extra H₂ is injected so that [H₂] instantly becomes 0.300 mol dm⁻³. The ratio [HI]²/([H₂][I₂]) is now 0.640 ÷ (0.300 × 0.100) = 21.3, which is **less than** Kc. The mixture responds by making more HI until the ratio is back at 64.0. Solving gives a new equilibrium of about [H₂] = 0.250, [I₂] = 0.0504 and [HI] = 0.899 mol dm⁻³: different concentrations, the same Kc. This is Le Chatelier's principle seen through the expression.

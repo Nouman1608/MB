@@ -42,6 +42,11 @@ Think of the reacting chemicals as the **system** and everything else (the solve
 
 On an **enthalpy level diagram**, enthalpy is on the vertical axis. For an exothermic reaction the products' line is drawn **below** the reactants' line, with a downward arrow labelled ΔH; for an endothermic reaction the products are **above**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-1--01-exo-endo-level-diagrams.webp" width="900" height="650" alt="Two enthalpy level diagrams. Exothermic: the products 2CO2(g) are below the reactants 2CO(g) + O2(g) and an arrow down shows ΔH = -566 kilojoules per mole, negative, and the surroundings warm up. Endothermic: the products are above the reactants, an arrow up shows ΔH positive, and the surroundings cool down." loading="lazy">
+  <figcaption>Enthalpy level diagrams: exothermic ΔH is negative (products lower), endothermic ΔH is positive (products higher).</figcaption>
+</figure>
+
 ## What ΔH means
 
 Enthalpy, H, is the heat content of a system. It cannot be measured directly, but the **change**, ΔH, can. The specification defines ΔH as the heat energy change measured **at constant pressure**, which is what happens in an open beaker or a calorimeter open to the air.

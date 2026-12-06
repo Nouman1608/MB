@@ -134,6 +134,11 @@ Model answer, with each creditworthy idea marked:
 
 All three changes in ion charge, delocalised electrons and ion size point the same way, and the melting points do rise across Na, Mg and Al. The small step from Mg to Al shows that melting point is not a perfect measure of metallic bond strength; other factors, such as the way the ions are packed in the lattice, also affect it. The direction of the trend still supports the idea. An answer that notes the direction and the size of each step shows good use of data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-1-2--01-dips-and-melting.webp" width="900" height="828" alt="Two parts. Top: bars for first ionisation energy in kilojoules per mole: Mg 738, Al 578, P 1012, S 1000. Al and S are coloured as dips, lower than the element before: Al because a 3p electron is removed, higher in energy than 3s, and S because the electron comes from a paired 3p orbital. Bottom: a table of what is overcome on melting. Na, Mg and Al are giant metallic, overcoming metallic bonding. Si is macromolecular, with many strong covalent bonds. S8 with 128 electrons, P4 with 60 and Cl2 with 34 are simple molecular, overcoming van der Waals forces between molecules. Ar with 18 electrons is monatomic with the weakest van der Waals forces." loading="lazy">
+  <figcaption>Period 3: ionisation energy dips at Al and S, and what is overcome when each structure melts.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying covalent bonds break when phosphorus, sulfur or chlorine melt.

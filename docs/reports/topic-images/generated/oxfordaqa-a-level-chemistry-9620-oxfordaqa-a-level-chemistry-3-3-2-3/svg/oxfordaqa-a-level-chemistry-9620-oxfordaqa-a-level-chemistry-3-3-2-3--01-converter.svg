@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 546" width="900" height="546" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="546" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Catalytic converter in a car exhaust</text>
+
+<rect x="50" y="110" width="800" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="70" y="170" width="200" height="150" rx="12" fill="#f4e3cf" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="170" y="217" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Exhaust gas in</text>
+<text xml:space="preserve" x="170" y="238.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">CO</text>
+<text xml:space="preserve" x="170" y="260.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">NO, NO<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="170" y="281.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">unburned hydrocarbons</text>
+<rect x="630" y="170" width="200" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="215.25" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Gas out</text>
+<text xml:space="preserve" x="730" y="238.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="730" y="261.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">N<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="730" y="284.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan></text>
+<rect x="340" y="160" width="220" height="170" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<line x1="376.6666666666667" y1="160" x2="376.6666666666667" y2="330" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="413.3333333333333" y1="160" x2="413.3333333333333" y2="330" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="450" y1="160" x2="450" y2="330" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="486.66666666666663" y1="160" x2="486.66666666666663" y2="330" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="523.3333333333334" y1="160" x2="523.3333333333334" y2="330" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="340" y1="202.5" x2="560" y2="202.5" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="340" y1="245" x2="560" y2="245" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="340" y1="287.5" x2="560" y2="287.5" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<rect x="385" y="215" width="130" height="60" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text xml:space="preserve" x="450" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Pt and Rh</text>
+<text xml:space="preserve" x="450" y="264" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">thin coating</text>
+<text xml:space="preserve" x="450" y="148" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ceramic honeycomb</text>
+<line x1="272" y1="245" x2="336" y2="245" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="564" y1="245" x2="626" y2="245" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="70" y="354" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">2CO + 2NO → 2CO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + N</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<rect x="50" y="402" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="434" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The honeycomb gives a large surface area and needs little metal. The reactions happen on the</text>
+<text xml:space="preserve" x="70" y="460" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">hot catalyst surface (heterogeneous catalysis). The converter changes pollutants by</text>
+<text xml:space="preserve" x="70" y="486" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">reaction: it does not filter them, and it does not remove CO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">.</tspan></text>
+</svg>

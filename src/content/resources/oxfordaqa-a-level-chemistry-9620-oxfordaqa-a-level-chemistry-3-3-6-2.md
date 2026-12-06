@@ -66,6 +66,11 @@ Use only the precise masses printed in the question or data booklet; values in o
 
 For organic analysis, the peak you need is the **molecular ion**, M⁺, formed when the molecule loses one electron. Because the ion has a 1+ charge, its m/z value equals its mass, which is the **precise molecular mass** of the compound. In a spectrum, the molecular ion is normally the peak at the highest m/z (a much smaller peak one unit higher comes from molecules containing a carbon-13 atom).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-2--01-precise-mass-line.webp" width="900" height="646" alt="Number line of precise masses from 60.00 to 60.08 showing four formulae with whole-number Mr 60: C2H4O2 at 60.0210, CH4N2O at 60.0323, C3H8O at 60.0573 and C2H8N2 at 60.0686. A shaded band marks the measured molecular ion at 60.0573, which matches C3H8O. The two formulae containing nitrogen are greyed out because the compound contains only C, H and O." loading="lazy">
+  <figcaption>A measured M⁺ of 60.0573 matches C₃H₈O; other formulae with Mr 60 have different precise masses.</figcaption>
+</figure>
+
 ## Method
 
 1. Identify the candidate formulae. Either they are given, or you list formulae that fit the whole-number Mr and any other evidence.

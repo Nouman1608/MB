@@ -99,6 +99,11 @@ Heating a reaction mixture has two effects.
 5. So a much greater proportion of collisions are successful, and there are many more successful collisions per second [links to collision theory].
 6. Collisions also become slightly more frequent, but this is a minor effect compared with the increase in the proportion with energy ≥ Ea [ranks the two effects].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-3--01-temperature-mb.webp" width="900" height="782" alt="Two Maxwell-Boltzmann curves with the same area. The curve for the higher temperature T2 is lower and further to the right. A vertical line marks the activation energy. The area to the right of the line is shaded for each curve and is much larger for T2." loading="lazy">
+  <figcaption>At T₂ the curve moves right and is lower; the area beyond Eₐ is much larger, so more collisions are successful.</figcaption>
+</figure>
+
 ## The reverse: cooling
 
 Cooling has the opposite effect. The distribution shifts to lower energies and the area beyond Ea shrinks by a large factor, so the rate falls sharply. This is why food kept in a refrigerator spoils far more slowly than at room temperature: the reactions that cause spoilage slow down.

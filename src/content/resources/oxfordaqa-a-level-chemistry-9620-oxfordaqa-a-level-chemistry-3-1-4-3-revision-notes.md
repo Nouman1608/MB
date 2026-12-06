@@ -89,6 +89,11 @@ Memory aid: formation is "products minus reactants"; combustion is the reverse.
 3. Draw arrows **down** from the reactants and from the products.
 4. Label each arrow with the sum of ΔcH values, including multipliers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-3--01-formation-cycle-h2s.webp" width="900" height="630" alt="Hess cycle for 2H2S(g) + 3O2(g) giving 2SO2(g) + 2H2O(l). The elements 2S(s) + 2H2(g) + 3O2(g) are at the bottom with arrows up to the reactants, labelled 2 times minus 21 equals minus 42, and to the products, labelled 2 times minus 297 plus 2 times minus 286 equals minus 1166. ΔrH equals minus 1166 minus minus 42, which is minus 1124 kilojoules per mole." loading="lazy">
+  <figcaption>Formation cycle: ΔrH = ΣΔfH(products) − ΣΔfH(reactants) = −1166 − (−42) = −1124 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Sense checks on an answer
 
 - Combustion enthalpies are always negative; a calculated ΔcH that comes out positive signals a slip.

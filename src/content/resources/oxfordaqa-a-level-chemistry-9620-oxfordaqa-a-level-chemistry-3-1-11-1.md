@@ -173,6 +173,11 @@ A catalyst lowers Ea from 80.0 to 60.0 kJ mol⁻¹ at 310 K. Assuming A is uncha
 k(cat) / k(uncat) = e^[(80 000 − 60 000) / (8.31 × 310)] = e^7.76 = 2.4 × 10³
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-11-1--01-arrhenius-plot.webp" width="900" height="810" alt="Graph of ln k against 1 over T with a straight line sloping downwards. The gradient is minus Ea over R and the intercept on the ln k axis is ln A. Measured points lie on the line." loading="lazy">
+  <figcaption>Arrhenius plot: ln k against 1/T is a straight line with gradient −Eₐ/R and intercept ln A.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using Ea in kJ mol⁻¹ with R in J K⁻¹ mol⁻¹, or T in °C.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">An equilibrium table for Kc</text>
+
+<rect x="50" y="110" width="800" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="160" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">A(g) + B(g) ⇌ 2C(g)      V = 2.00 dm<tspan xml:space="preserve" dy="-8.4" font-size="16.38">3</tspan></text>
+<rect x="100" y="190" width="250" height="50" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="112" y="221.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start"></text>
+<rect x="350" y="190" width="150" height="50" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="425" y="221.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">A</text>
+<rect x="500" y="190" width="150" height="50" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="575" y="221.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">B</text>
+<rect x="650" y="190" width="150" height="50" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="725" y="221.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2C</text>
+<rect x="100" y="240" width="250" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="112" y="271.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Initial / mol</text>
+<rect x="350" y="240" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="425" y="271.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0.500</text>
+<rect x="500" y="240" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="575" y="271.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0.300</text>
+<rect x="650" y="240" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="725" y="271.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="100" y="290" width="250" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="112" y="321.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Change / mol</text>
+<rect x="350" y="290" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="425" y="321.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">−0.200</text>
+<rect x="500" y="290" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="575" y="321.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">−0.200</text>
+<rect x="650" y="290" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="725" y="321.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">+0.400</text>
+<rect x="100" y="340" width="250" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="112" y="371.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Equilibrium / mol</text>
+<rect x="350" y="340" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="425" y="371.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0.300</text>
+<rect x="500" y="340" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="575" y="371.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0.100</text>
+<rect x="650" y="340" width="150" height="50" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="725" y="371.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0.400</text>
+<text xml:space="preserve" x="450" y="440" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Kc = [C]<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2</tspan><tspan xml:space="preserve" dy="8.8"> / ([A][B])</tspan></text>
+<text xml:space="preserve" x="450" y="482" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Kc = 0.400<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2</tspan><tspan xml:space="preserve" dy="8.8"> / (0.300 × 0.100) = 5.33</tspan></text>
+<text xml:space="preserve" x="450" y="518" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">no units: the powers on top and underneath are equal (n = 0), so the volume cancels</text>
+<rect x="50" y="632" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">0.500 mol of A and 0.300 mol of B react; 0.400 mol of C is present at equilibrium. The</text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">change row follows the mole ratio 1 : 1 : 2.</text>
+</svg>

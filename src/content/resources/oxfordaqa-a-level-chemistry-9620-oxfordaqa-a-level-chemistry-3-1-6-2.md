@@ -52,6 +52,11 @@ It describes a gas at a **fixed temperature**. The specification applies it to g
 
 **Activation energy on the curve.** Ea is drawn as a vertical line at an energy well out in the tail. The area to the right of this line represents the molecules with energy **≥ Ea**, the ones that can react on collision. For most reactions this is a small fraction of the total.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-2--01-labelled-curve.webp" width="900" height="770" alt="Maxwell-Boltzmann curve of number of molecules against energy. The curve starts at the origin, has a single peak at the most probable energy, has a mean energy to the right of the peak, and a long tail that approaches the axis without meeting it. A vertical line marks the activation energy and the area to its right is shaded to show molecules with energy at least equal to the activation energy." loading="lazy">
+  <figcaption>Maxwell–Boltzmann curve: area under it is the total number of molecules; the shaded area beyond Eₐ is the molecules able to react.</figcaption>
+</figure>
+
 ## Curves for different temperatures
 
 For the **same sample** at a **higher** temperature:

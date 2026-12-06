@@ -63,6 +63,11 @@ Three points are worth stating clearly:
 
 A clear diagram shows several rows of circles, each labelled with the ion's charge (for example 2+ for magnesium), with electrons (e⁻) drawn in the spaces between them. A good diagram has roughly the right ratio of electrons to ions and a label such as "sea of delocalised electrons". Labelling the circles as "atoms" or leaving out the charges loses credit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-3--01-magnesium-lattice.webp" width="900" height="656" alt="A lattice of twelve positive magnesium ions, each labelled 2+, arranged in three rows of four, with two delocalised electrons (minus signs) between each ion and its neighbour, 24 electrons in all. The total charge of 12 times 2+ equals 24+ and balances 24 electrons of 1-, so the structure is neutral." loading="lazy">
+  <figcaption>A magnesium lattice: 2+ ions in rows with two delocalised electrons per ion, so the charges balance.</figcaption>
+</figure>
+
 ## How metallic bonding compares with other bonds
 
 | Bond | What attracts what |

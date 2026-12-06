@@ -65,6 +65,11 @@ Oxidation to C=O removes **two hydrogen atoms**: the H of the –OH group and an
 
 Methanol, CH₃OH, has three H on its C–OH carbon and behaves like a primary alcohol, giving methanal and then methanoic acid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-5-1--01-alcohol-oxidation-routes.webp" width="900" height="731" alt="Flow diagram of acidified potassium dichromate oxidation. Primary alcohol propan-1-ol gives the aldehyde propanal when distilled as formed, and propanoic acid with reflux and excess oxidant. Secondary alcohol propan-2-ol gives the ketone propanone. Tertiary alcohol 2-methylbutan-2-ol is not oxidised and the mixture stays orange. Oxidation turns orange dichromate green." loading="lazy">
+  <figcaption>Primary alcohols oxidise to aldehydes and then acids, secondary alcohols to ketones; tertiary alcohols are not oxidised.</figcaption>
+</figure>
+
 ## Writing the equations
 
 ### With [O]

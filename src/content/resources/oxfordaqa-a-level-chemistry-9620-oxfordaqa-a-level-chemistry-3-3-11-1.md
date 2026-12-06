@@ -115,6 +115,11 @@ The "−30 per nitro group" check is a quick way to confirm an answer, or to cou
 | Nitrile reduction | RX via RCN | 2 | One carbon longer | Primary amine only | Toxic KCN |
 | Nitro reduction | Arene via ArNO₂ | 2 | Unchanged | Aromatic primary amine | Concentrated acids; product must be freed with NaOH |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-11-1--01-amine-routes.webp" width="900" height="710" alt="Three routes to primary amines. Route 1: a halogenoalkane R-X with excess ammonia in ethanol, heated in a sealed tube, gives the amine R-NH2 along with R2NH, R3N and R4N+X-. Route 2: R-X with KCN in aqueous ethanol under reflux gives the nitrile R-C triple bond N, which is reduced with H2 over nickel or LiAlH4 in dry ether to R-CH2-NH2, with one more carbon. Route 3: benzene is nitrated with concentrated nitric and sulfuric acids to nitrobenzene, which is reduced with tin and concentrated HCl under reflux and then NaOH to phenylamine." loading="lazy">
+  <figcaption>Three routes to primary amines: ammonia with a halogenoalkane, reduction of a nitrile, and reduction of a nitro compound.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using one molecule of ammonia per halogenoalkane in the equation.

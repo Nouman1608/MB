@@ -98,6 +98,11 @@ Check the charges: the left is neutral; on the right the platinum unit is 2+ (Pt
 
 **Why it scores.** It names the reaction type, identifies which ligands leave, describes the bond correctly, uses the cis arrangement, and ends with the consequence for the cell. "Cisplatin attacks DNA" earns nothing: it names no bond and no mechanism.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-3--01-cisplatin-dna.webp" width="900" height="680" alt="Square planar cisplatin with two NH3 ligands next to each other and two chloride ligands next to each other around platinum, reacting with two guanine nitrogen atoms to give platinum bound to two nitrogen atoms by co-ordinate bonds and releasing two chloride ions. Below, four steps: chloride replaced by nitrogen on guanine, both cis chlorides replaced so two nearby nitrogens bind, DNA is distorted, DNA cannot be copied so the cell cannot divide." loading="lazy">
+  <figcaption>Both cis Cl⁻ ligands are replaced by DNA nitrogen atoms, which distorts the DNA so the cancer cell cannot divide.</figcaption>
+</figure>
+
 ## Why cisplatin has adverse effects
 
 The specification asks you to explain why such drugs *can* have adverse effects. The chemistry gives the reason directly:

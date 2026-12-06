@@ -62,6 +62,11 @@ Example: C₆H₁₁OH → C₆H₁₀ + H₂O  (cyclohexanol → cyclohexene)
 
 Compare this with [elimination from halogenoalkanes](/resources/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-3-2/), where a base (OH⁻) removes the proton in a single step and there is no carbocation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-5-2--01-ethanol-to-ethene.webp" width="900" height="845" alt="Three-step mechanism for acid-catalysed elimination of water from ethanol. Step 1: a lone pair on the oxygen of CH3CH2OH takes H+, giving the protonated alcohol CH3CH2OH2+. Step 2: the C-O bond pair moves to oxygen, so water leaves and the carbocation CH3CH2+ forms. Step 3: the pair from a neighbouring C-H bond forms the C=C bond, giving ethene, CH2=CH2, and releasing H+." loading="lazy">
+  <figcaption>Ethanol to ethene with concentrated acid: protonation, loss of water, then loss of H⁺ to form C=C.</figcaption>
+</figure>
+
 ## Counting the alkenes
 
 Because the C=C forms between the carbocation carbon and an adjacent carbon that carries H, the method for counting products is:

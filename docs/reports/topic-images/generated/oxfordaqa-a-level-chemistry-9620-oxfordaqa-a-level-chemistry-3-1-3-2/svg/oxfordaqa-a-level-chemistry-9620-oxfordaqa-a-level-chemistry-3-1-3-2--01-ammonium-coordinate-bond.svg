@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A co-ordinate (dative covalent) bond in NH<tspan xml:space="preserve" dy="6.2" font-size="24.18">4</tspan><tspan xml:space="preserve" dy="-18.6" font-size="31.4" font-weight="700">+</tspan></text>
+
+<rect x="50" y="110" width="800" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="173.9" y1="298.1" x2="131.1" y2="319.9" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="115" cy="328" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="115" y="336.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="206.1" y1="298.1" x2="248.9" y2="319.9" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="265" cy="328" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="265" y="336.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="190.0" y1="308.0" x2="190.0" y2="364.0" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="190" cy="382" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="190" y="390.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="190" cy="290" r="20" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="190" y="299.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<circle cx="185" cy="254" r="3.6" fill="#b5602e"/><circle cx="195" cy="254" r="3.6" fill="#b5602e"/>
+<text xml:space="preserve" x="190" y="186" font-size="30" font-weight="700" fill="#2b5a9a" text-anchor="middle">H<tspan xml:space="preserve" dy="-12" font-size="30.4" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="190" y="212" font-size="14" font-weight="400" fill="#2b5a9a" text-anchor="middle">empty orbital</text>
+<text xml:space="preserve" x="110" y="460" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">NH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">: lone pair on N</tspan></text>
+<text xml:space="preserve" x="375" y="300" font-size="44" font-weight="700" fill="#1e2a44" text-anchor="middle">→</text>
+<line x1="583.9" y1="298.1" x2="541.1" y2="319.9" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="525" cy="328" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="525" y="336.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="616.1" y1="298.1" x2="658.9" y2="319.9" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="675" cy="328" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="675" y="336.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="600.0" y1="308.0" x2="600.0" y2="364.0" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="600" cy="382" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="600" y="390.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="600" cy="290" r="20" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="600" y="299.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<line x1="600" y1="268" x2="600" y2="214" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="600" cy="192" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="600" y="200.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<path d="M480,166 L470,166 L470,420 L480,420" fill="none" stroke="#1e2a44" stroke-width="3.5"/>
+<path d="M720,166 L730,166 L730,420 L720,420" fill="none" stroke="#1e2a44" stroke-width="3.5"/>
+<text xml:space="preserve" x="740" y="178" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">+</text>
+<text xml:space="preserve" x="604" y="460" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-9.6" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">: N→H is the co-ordinate bond</tspan></text>
+<rect x="50" y="512" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Both electrons of the new bond come from the lone pair on nitrogen. The arrow points from</text>
+<text xml:space="preserve" x="70" y="570" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">donor to acceptor; once formed, all four N–H bonds are identical.</text>
+</svg>

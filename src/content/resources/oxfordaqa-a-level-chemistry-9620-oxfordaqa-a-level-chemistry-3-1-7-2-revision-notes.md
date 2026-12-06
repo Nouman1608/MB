@@ -86,6 +86,11 @@ For full worked examples, use the [3.1.7.2 study guide](/resources/oxfordaqa-a-l
 
 Kc = 0.400² / (0.300 × 0.100) = **5.33**, no units. The volume cancels here because n = 0; dividing each amount by 2.00 first gives the same answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-7-2--01-equilibrium-table.webp" width="900" height="750" alt="Equilibrium table for A plus B in equilibrium with 2C in a 2.00 cubic decimetre flask. Initial moles are 0.500 of A, 0.300 of B and 0 of C. The change is minus 0.200, minus 0.200 and plus 0.400. Equilibrium moles are 0.300, 0.100 and 0.400. Kc equals 0.400 squared divided by 0.300 times 0.100, which is 5.33 with no units." loading="lazy">
+  <figcaption>Initial, change and equilibrium rows for A + B ⇌ 2C give Kc = 0.400² ÷ (0.300 × 0.100) = 5.33.</figcaption>
+</figure>
+
 ## Temperature and Kc
 
 | Forward ΔH | Raise temperature | Lower temperature |

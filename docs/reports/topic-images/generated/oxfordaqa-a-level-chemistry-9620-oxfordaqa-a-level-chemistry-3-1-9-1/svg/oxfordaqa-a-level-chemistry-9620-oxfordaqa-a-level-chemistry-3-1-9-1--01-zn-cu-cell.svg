@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="900" height="860" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="860" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A standard cell and its representation</text>
+
+<rect x="50" y="110" width="800" height="590" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="110" y="330" width="230" height="190" rx="6" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<rect x="104" y="322" width="242" height="10" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="560" y="330" width="230" height="190" rx="6" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<rect x="554" y="322" width="242" height="10" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="205" y="230" width="30" height="230" rx="3" fill="#9aa5b1" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="655" y="230" width="30" height="230" rx="3" fill="#c9835a" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="220" y="490" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Zn(s)</text>
+<text xml:space="preserve" x="670" y="490" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cu(s)</text>
+<path d="M285,430 L285,325 Q285,300 310,300 L590,300 Q615,300 615,325 L615,430" fill="none" stroke="#1e2a44" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285,430 L285,325 Q285,300 310,300 L590,300 Q615,300 615,325 L615,430" fill="none" stroke="#f2e7b8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="450" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">salt bridge</text>
+<text xml:space="preserve" x="450" y="392" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">(filter paper in KNO<tspan xml:space="preserve" dy="2.8" font-size="10.92">3</tspan><tspan xml:space="preserve" dy="-2.8">(aq))</tspan></text>
+<path d="M220,230 L220,200 L408,200" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M492,200 L670,200 L670,230" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="200" r="42" fill="#ffffff" stroke="#1e2a44" stroke-width="3.5"/>
+<text xml:space="preserve" x="450" y="214" font-size="34" font-weight="700" fill="#1e2a44" text-anchor="middle">V</text>
+<text xml:space="preserve" x="450" y="140" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+1.10 V</text>
+<text xml:space="preserve" x="450" y="268" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">high-resistance voltmeter</text>
+<line x1="250" y1="184" x2="350" y2="184" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="300" y="172" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<line x1="550" y1="184" x2="650" y2="184" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="600" y="172" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="225" y="548" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Zn<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4">(aq), 1.00 mol dm</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−3</tspan></text>
+<text xml:space="preserve" x="675" y="548" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Cu<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4">(aq), 1.00 mol dm</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−3</tspan></text>
+<text xml:space="preserve" x="225" y="578" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">negative: oxidation</text>
+<text xml:space="preserve" x="225" y="602" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Zn → Zn<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4"> + 2e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="675" y="578" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">positive: reduction</text>
+<text xml:space="preserve" x="675" y="602" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cu<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4"> + 2e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> → Cu</tspan></text>
+<text xml:space="preserve" x="450" y="650" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Zn(s) | Zn<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2+</tspan><tspan xml:space="preserve" dy="8.8">(aq) || Cu</tspan><tspan xml:space="preserve" dy="-8.8" font-size="17.16">2+</tspan><tspan xml:space="preserve" dy="8.8">(aq) | Cu(s)</tspan></text>
+<text xml:space="preserve" x="450" y="678" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">EMF = +1.10 V   (298 K, 100 kPa, 1.00 mol dm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">−3</tspan><tspan xml:space="preserve" dy="6.4">)</tspan></text>
+<rect x="50" y="742" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="774" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The more negative half-cell is on the left (oxidation) and the more positive on the right</text>
+<text xml:space="preserve" x="70" y="800" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(reduction). Electrons flow through the external circuit, not through the salt bridge.</text>
+</svg>

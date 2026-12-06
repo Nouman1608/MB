@@ -59,6 +59,11 @@ alkali added:    NH₄⁺ + OH⁻ → NH₃ + H₂O
 
 **Why dilution has no effect:** both concentrations fall by the same factor, so the ratio is unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-6--01-acidic-buffer.webp" width="900" height="810" alt="Ethanoic acid and ethanoate in equilibrium: CH3COOH in equilibrium with CH3COO minus plus H plus. When acid is added, ethanoate reacts with H plus to form CH3COOH and the equilibrium shifts left. When alkali is added, H plus reacts with OH minus to form water and CH3COOH then dissociates so the equilibrium shifts right." loading="lazy">
+  <figcaption>Acidic buffer: added H⁺ is removed by CH₃COO⁻ (shift left); added OH⁻ removes H⁺ and CH₃COOH dissociates to replace it (shift right).</figcaption>
+</figure>
+
 ## Acidic buffer pH: the method
 
 1. Find moles of weak acid, n(HA), and of salt anion, n(A⁻).

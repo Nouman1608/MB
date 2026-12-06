@@ -58,6 +58,11 @@ These notes condense **3.3.4.1 Structure, bonding and reactivity** from section 
 | Mean bond enthalpy (one data set) | C=C 612 kJ mol⁻¹; C–C 348 kJ mol⁻¹ |
 | Key comparison | C=C is stronger than C–C but less than twice as strong |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-1--01-ethene-electron-density.webp" width="900" height="660" alt="Displayed formula of ethene with each carbon bonded to two hydrogens at about 120 degrees, trigonal planar. The C=C region is shaded to show four electrons, a centre of high electron density, with an electrophile E+ attracted towards it. A panel compares reactive sites: alkanes have no polar site and undergo free radical substitution, halogenoalkanes have a delta-plus carbon attacked by nucleophiles, and alkenes have an electron-rich C=C attacked by electrophiles." loading="lazy">
+  <figcaption>The electron-rich C=C attracts electrophiles; each carbon is trigonal planar with bond angles of about 120°.</figcaption>
+</figure>
+
 ## Recall: reasoning chain for "why are alkenes reactive?"
 
 1. C=C contains four electrons, so it is a **centre of high electron density**.

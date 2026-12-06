@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-2--01-extrapolated-delta-t.webp",
+  "width": 900,
+  "height": 660,
+  "after": "## Required practical 2: reactions in solution",
+  "alt": "Graph of temperature against time. The temperature is steady before the second reagent is added at a marked time of mixing, then rises quickly to a maximum and cools slowly. The cooling line is extended back as a dashed line to the time of mixing, and ΔT is the vertical distance between this extrapolated value and the starting temperature.",
+  "caption": "Extrapolating the cooling line back to the time of mixing gives ΔT = extrapolated value − starting value.",
+  "bytes": 69510
+ }
+]

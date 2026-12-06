@@ -55,6 +55,11 @@ CH₃COOH ⇌ CH₃COO⁻ + H⁺
 
 **Dilution.** Adding water lowers both concentrations by the same factor, so the ratio and the pH stay the same.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-6--01-acidic-buffer.webp" width="900" height="810" alt="Ethanoic acid and ethanoate in equilibrium: CH3COOH in equilibrium with CH3COO minus plus H plus. When acid is added, ethanoate reacts with H plus to form CH3COOH and the equilibrium shifts left. When alkali is added, H plus reacts with OH minus to form water and CH3COOH then dissociates so the equilibrium shifts right." loading="lazy">
+  <figcaption>Acidic buffer: added H⁺ is removed by CH₃COO⁻ (shift left); added OH⁻ removes H⁺ and CH₃COOH dissociates to replace it (shift right).</figcaption>
+</figure>
+
 ## Explaining a basic buffer
 
 Use ammonia and ammonium chloride. Ammonia is a weak base; the salt supplies a large concentration of NH₄⁺.

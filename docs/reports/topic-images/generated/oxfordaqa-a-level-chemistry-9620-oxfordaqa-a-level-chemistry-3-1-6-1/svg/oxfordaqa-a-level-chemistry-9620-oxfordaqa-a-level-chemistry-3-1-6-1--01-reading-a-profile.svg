@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading an enthalpy profile</text>
+
+<rect x="50" y="110" width="800" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="110" y1="540" x2="830" y2="540" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="540" x2="110" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="470" y="598" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Progress of reaction</text>
+<text x="76" y="340" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 76 340)">Enthalpy</text>
+<path d="M130,330 L290,330 C378,330 362,186 450,186 C538,186 522,393 610,393 L790,393" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="215" y1="186" x2="800" y2="186" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="215" y1="330" x2="215" y2="186" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="228" y="262" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Eₐ (forward)</text>
+<text xml:space="preserve" x="228" y="282" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">= 160 kJ mol<tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<line x1="640" y1="330" x2="690" y2="330" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="690" y1="330" x2="690" y2="393" stroke="#2e6b62" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="268" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">ΔH = −70</text>
+<text xml:space="preserve" x="640" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">kJ mol<tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<line x1="830" y1="393" x2="830" y2="186" stroke="#b5602e" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="818" y="230" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">Eₐ (reverse)</text>
+<text xml:space="preserve" x="818" y="250" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">= 230 kJ mol<tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<text xml:space="preserve" x="450" y="172" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Peak: +160</text>
+<text xml:space="preserve" x="130" y="356" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Reactants: 0</text>
+<text xml:space="preserve" x="620" y="419" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Products: −70</text>
+<rect x="50" y="632" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Reactants at 0, peak at +160, products at −70 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Eₐ(forward) = 160, ΔH = −70, and</tspan></text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Eₐ(reverse) = 160 − (−70) = 230 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

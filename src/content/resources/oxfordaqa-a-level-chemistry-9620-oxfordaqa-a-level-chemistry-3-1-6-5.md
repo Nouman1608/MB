@@ -73,6 +73,11 @@ catalysed:   120 − (−40) = +160 kJ mol⁻¹
 
 The catalyst lowers the forward **and** reverse barriers by the same 60 kJ mol⁻¹. That is why a catalyst speeds up the forward and reverse reactions of an equilibrium and does not change its position: equilibrium is reached sooner, with the same composition (3.1.7.1). Our [Le Chatelier's principle guide](/resources/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-7-1/) develops this.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-5--01-catalysed-profile.webp" width="900" height="750" alt="Enthalpy profile with reactants at 0 and products at minus 40 kilojoules per mole, drawn twice. Without a catalyst the forward activation energy is 180 and the reverse is 220. With a catalyst the peak is lower, the forward activation energy is 120 and the reverse is 160. Both barriers fall by 60 and the enthalpy change is unchanged." loading="lazy">
+  <figcaption>Same reactants and products, lower peak: Eₐ(forward) 180 → 120, Eₐ(reverse) 220 → 160 kJ mol⁻¹, ΔH unchanged.</figcaption>
+</figure>
+
 ## Using the Maxwell–Boltzmann distribution
 
 For a reaction involving a gas at a fixed temperature:

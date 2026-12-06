@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 726" width="900" height="726" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="726" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why crude oil separates</text>
+
+<rect x="50" y="110" width="340" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Fractionating column</text>
+<rect x="115" y="195" width="90" height="275" rx="8" fill="#dce9e7" stroke="#1e2a44" stroke-width="4"/>
+<line x1="115" y1="240.8" x2="205" y2="240.8" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="115" y1="286.6" x2="205" y2="286.6" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="115" y1="332.4" x2="205" y2="332.4" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="115" y1="378.2" x2="205" y2="378.2" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="115" y1="424" x2="205" y2="424" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="85" y1="470" x2="85" y2="195" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="85" y="180" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">cooler</text>
+<text xml:space="preserve" x="85" y="492" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">hotter</text>
+<text xml:space="preserve" x="222" y="196" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">Top: short chains,</text>
+<text xml:space="preserve" x="222" y="215" font-size="14" font-weight="400" fill="#2b5a9a" text-anchor="start">low boiling points</text>
+<text xml:space="preserve" x="222" y="234" font-size="14" font-weight="400" fill="#2b5a9a" text-anchor="start">(some leave as gases)</text>
+<text xml:space="preserve" x="222" y="306" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Each hydrocarbon</text>
+<text xml:space="preserve" x="222" y="325" font-size="14" font-weight="400" fill="#2e6b62" text-anchor="start">condenses where the</text>
+<text xml:space="preserve" x="222" y="344" font-size="14" font-weight="400" fill="#2e6b62" text-anchor="start">column is cooler than</text>
+<text xml:space="preserve" x="222" y="363" font-size="14" font-weight="400" fill="#2e6b62" text-anchor="start">its boiling point</text>
+<text xml:space="preserve" x="222" y="420" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Bottom: long chains,</text>
+<text xml:space="preserve" x="222" y="439" font-size="14" font-weight="400" fill="#b5602e" text-anchor="start">high boiling points;</text>
+<text xml:space="preserve" x="222" y="458" font-size="14" font-weight="400" fill="#b5602e" text-anchor="start">residue leaves</text>
+<line x1="160" y1="524" x2="160" y2="474" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="176" y="520" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">heated crude oil in</text>
+<rect x="410" y="110" width="440" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="428" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Boiling points / °C (approx.)</text>
+<text xml:space="preserve" x="430" y="168" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Longer chain: higher boiling point</text>
+<rect x="637" y="180" width="3" height="34" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="625" y="204" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">butane</text>
+<text xml:space="preserve" x="652" y="204" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">−1</text>
+<rect x="640" y="236" width="93.60000000000001" height="34" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="628" y="260" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">pentane</text>
+<text xml:space="preserve" x="743.6" y="260" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">36</text>
+<rect x="640" y="292" width="179.4" height="34" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="628" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">hexane</text>
+<text xml:space="preserve" x="829.4" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">69</text>
+<text xml:space="preserve" x="430" y="376" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Same formula C<tspan xml:space="preserve" dy="2.8" font-size="10.92">5</tspan><tspan xml:space="preserve" dy="-2.8">H</tspan><tspan xml:space="preserve" dy="2.8" font-size="10.92">12</tspan><tspan xml:space="preserve" dy="-2.8">: branching lowers it</tspan></text>
+<rect x="640" y="388" width="93.60000000000001" height="34" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="628" y="412" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">pentane</text>
+<text xml:space="preserve" x="743.6" y="412" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">36</text>
+<rect x="640" y="444" width="72.8" height="34" rx="4" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="628" y="468" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">2-methylbutane</text>
+<text xml:space="preserve" x="722.8" y="468" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">28</text>
+<rect x="640" y="500" width="26" height="34" rx="4" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="628" y="524" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">2,2-dimethylpropane</text>
+<text xml:space="preserve" x="676" y="524" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">10</text>
+<line x1="640" y1="172" x2="640" y2="330" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="640" y1="380" x2="640" y2="540" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<rect x="50" y="582" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Boiling point rises with chain length because van der Waals forces between molecules get</text>
+<text xml:space="preserve" x="70" y="640" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">stronger; branching gives fewer contacts and a lower boiling point. Fractional distillation</text>
+<text xml:space="preserve" x="70" y="666" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">is physical: no covalent bonds break.</text>
+</svg>

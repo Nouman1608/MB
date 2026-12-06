@@ -56,6 +56,11 @@ For full explanations, use the [3.1.6.5 study guide](/resources/oxfordaqa-a-leve
 
 **Example (invented values):** ΔH = −40 kJ mol⁻¹, Ea(forward) falls from +180 to +120 kJ mol⁻¹. Ea(reverse) falls from +220 to +160 kJ mol⁻¹. Both fall by 60 kJ mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-5--01-catalysed-profile.webp" width="900" height="750" alt="Enthalpy profile with reactants at 0 and products at minus 40 kilojoules per mole, drawn twice. Without a catalyst the forward activation energy is 180 and the reverse is 220. With a catalyst the peak is lower, the forward activation energy is 120 and the reverse is 160. Both barriers fall by 60 and the enthalpy change is unchanged." loading="lazy">
+  <figcaption>Same reactants and products, lower peak: Eₐ(forward) 180 → 120, Eₐ(reverse) 220 → 160 kJ mol⁻¹, ΔH unchanged.</figcaption>
+</figure>
+
 ## Maxwell–Boltzmann sketch for a catalyst
 
 1. Axes: **energy** (x) and **number of molecules** (y).

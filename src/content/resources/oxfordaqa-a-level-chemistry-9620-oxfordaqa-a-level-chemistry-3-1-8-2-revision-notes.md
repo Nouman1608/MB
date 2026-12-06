@@ -89,6 +89,11 @@ For 2Mg(s) + O₂(g) → 2MgO(s), with S values (J K⁻¹ mol⁻¹) Mg 33, O₂ 
 - **Crossing ∆G = 0** gives the feasibility temperature.
 - A **kink** (change of gradient) shows that ∆S has changed, usually because a substance changes state.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-8-2--01-dg-against-t.webp" width="900" height="810" alt="Graph of delta G against temperature showing four straight lines. With delta H negative and delta S positive the line stays below zero, so the reaction is feasible at all temperatures. With delta H positive and delta S negative the line stays above zero, so it is never feasible. With both positive the line slopes down and crosses zero at T equals delta H over delta S, feasible above that temperature. With both negative the line slopes up and crosses zero at the same expression, feasible below that temperature." loading="lazy">
+  <figcaption>ΔG against T for the four sign combinations of ΔH and ΔS; crossings with ΔG = 0 mark T = ΔH/ΔS.</figcaption>
+</figure>
+
 ## Limitations of the calculations
 
 - ∆H and ∆S change slightly with temperature, so T = ∆H/∆S is an estimate. For water, it gives about 370 K against a measured boiling point of 373 K.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 674" width="900" height="674" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="674" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Vanadium: four oxidation states</text>
+
+<rect x="50" y="120" width="150" height="204" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="125" y="152" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Oxidation state +5</text>
+<circle cx="125" cy="215" r="36" fill="#e8d03a" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="125" y="284" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">VO<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-14.4" font-size="24.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="125" y="304" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">yellow</text>
+<line x1="204" y1="215" x2="257" y2="215" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="231" y="192" font-size="14" font-weight="700" fill="#4a5568" text-anchor="middle">E⦵</text>
+<text xml:space="preserve" x="231" y="250" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">+1.00 V</text>
+<rect x="261.66999999999996" y="120" width="150" height="204" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="336.66999999999996" y="152" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Oxidation state +4</text>
+<circle cx="336.66999999999996" cy="215" r="36" fill="#4f86c6" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="336.66999999999996" y="284" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">VO<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="336.66999999999996" y="304" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">blue</text>
+<line x1="415.66999999999996" y1="215" x2="468.66999999999996" y2="215" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="442.66999999999996" y="192" font-size="14" font-weight="700" fill="#4a5568" text-anchor="middle">E⦵</text>
+<text xml:space="preserve" x="442.66999999999996" y="250" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">+0.34 V</text>
+<rect x="473.34" y="120" width="150" height="204" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="548.3399999999999" y="152" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Oxidation state +3</text>
+<circle cx="548.3399999999999" cy="215" r="36" fill="#5aa65a" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="548.3399999999999" y="284" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">V<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">3+</tspan></text>
+<text xml:space="preserve" x="548.3399999999999" y="304" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">green</text>
+<line x1="627.3399999999999" y1="215" x2="680.3399999999999" y2="215" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="654.3399999999999" y="192" font-size="14" font-weight="700" fill="#4a5568" text-anchor="middle">E⦵</text>
+<text xml:space="preserve" x="654.3399999999999" y="250" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−0.26 V</text>
+<rect x="685.01" y="120" width="150" height="204" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="760.01" y="152" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Oxidation state +2</text>
+<circle cx="760.01" cy="215" r="36" fill="#8a5cc0" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="760.01" y="284" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">V<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="760.01" y="304" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">violet</text>
+<rect x="50" y="344" width="800" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="70" y="376" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Which reducing agent stops where? Compare E⦵ values</text>
+<text xml:space="preserve" x="70" y="416" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Zn<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4">/Zn is −0.76 V, below all three steps: zinc reduces V(V) all the way to V</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4">.</tspan></text>
+<text xml:space="preserve" x="70" y="448" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sn<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4">/Sn</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">4+</tspan><tspan xml:space="preserve" dy="6.4"> is +0.15 V, between +0.34 V and −0.26 V: it reaches V</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6.4"> and stops.</tspan></text>
+<text xml:space="preserve" x="70" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">VO<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-9.6" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> + 2H</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> + e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> → VO</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4"> + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<text xml:space="preserve" x="470" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">VO<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4"> + 2H</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> + e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> → V</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6.4"> + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<text xml:space="preserve" x="70" y="520" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">V<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6.4"> + e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> → V</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="470" y="520" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Zn → Zn<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4"> + 2e</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan></text>
+<rect x="50" y="556" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="588" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each circle shows the colour of the ion in solution. A green colour can appear briefly</text>
+<text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">between yellow and blue: it is a mixture of the two.</text>
+</svg>

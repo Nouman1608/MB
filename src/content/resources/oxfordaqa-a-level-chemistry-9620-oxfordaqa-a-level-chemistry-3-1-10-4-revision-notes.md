@@ -85,6 +85,11 @@ Ka = [H⁺]² / [HA]
 - **Same concentration, different acids:** the pH difference is half the pKa difference.
 - **Sense check:** a weak acid always has a higher pH than a strong acid of the same concentration.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-4--01-dilution-ph-rise.webp" width="900" height="790" alt="Bar chart of the rise in pH on dilution. For a tenfold dilution the pH of a strong acid rises by 1.0 and that of a weak acid by about 0.5. For a hundredfold dilution the strong acid pH rises by 2.0 and the weak acid by about 1.0." loading="lazy">
+  <figcaption>Weak acid: the pH rises by about 0.5 per tenfold dilution (strong acid: 1.0), because [H⁺] ∝ √c. Ka is unchanged.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Writing the Ka expression upside down, or putting water in it.

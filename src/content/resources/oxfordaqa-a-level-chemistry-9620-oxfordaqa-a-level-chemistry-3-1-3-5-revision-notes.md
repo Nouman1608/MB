@@ -74,6 +74,11 @@ Examples: H₃O⁺ (6 + 3 − 1) ÷ 2 = 4; NH₄⁺ (5 + 4 − 1) ÷ 2 = 4; ClF�
 | 6 | 5 : 1 | Square pyramidal | < 90° | BrF₅, IF₅ |
 | 6 | 4 : 2 | Square planar | 90° | XeF₄, ClF₄⁻ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-5--01-four-pairs-bond-angles.webp" width="900" height="650" alt="Three molecules each with four electron pairs. NH4+ has four bonding pairs and no lone pair and is tetrahedral with bond angle 109.5 degrees. NH3 has three bonding pairs and one lone pair and is pyramidal with angle 107 degrees. H2O has two bonding pairs and two lone pairs and is bent with angle 104.5 degrees. Lone pairs are drawn as pairs of dots." loading="lazy">
+  <figcaption>Four electron pairs: NH₄⁺ 109.5° (tetrahedral), NH₃ 107° (pyramidal), H₂O 104.5° (bent).</figcaption>
+</figure>
+
 ## Lone-pair placement rules
 
 - **Four pairs**: lone pairs sit at corners of the tetrahedron; each one closes the angle by about 2.5°.

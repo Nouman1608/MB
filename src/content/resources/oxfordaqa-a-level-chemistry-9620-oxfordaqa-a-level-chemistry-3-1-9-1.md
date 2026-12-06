@@ -93,6 +93,11 @@ Fe³⁺/Fe²⁺ (+0.77 V) is combined with I₂/I⁻ (+0.54 V).
 
 A comma separates species in the **same** phase; both ions are in solution, so they share one compartment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-9-1--01-zn-cu-cell.webp" width="900" height="860" alt="Zinc and copper electrochemical cell. A zinc electrode in 1.00 molar zinc ions on the left is the negative electrode where oxidation happens, and a copper electrode in 1.00 molar copper ions on the right is the positive electrode where reduction happens. A salt bridge joins the beakers, and electrons flow through the external circuit and a high resistance voltmeter reading plus 1.10 volts. The cell is written Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s)." loading="lazy">
+  <figcaption>Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s): EMF +1.10 V. Electrons flow from the negative zinc electrode to the positive copper electrode.</figcaption>
+</figure>
+
 ## Predicting the direction of redox reactions
 
 A reaction is feasible under standard conditions if the half-equation of the **oxidising agent** has the **more positive** E⦵. That half-equation runs forwards (reduction); the other runs backwards (oxidation).

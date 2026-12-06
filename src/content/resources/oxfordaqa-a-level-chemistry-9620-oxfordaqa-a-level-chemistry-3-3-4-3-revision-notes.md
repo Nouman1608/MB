@@ -73,6 +73,11 @@ These notes condense **3.3.4.3 Addition polymers** from section 3.3.4 Alkenes of
 
 **Chain-length calculation:** number of monomer units = Mr(polymer) ÷ Mr(monomer). Example: poly(chloroethene) of Mr 1.25 × 10⁵ ÷ 62.5 = 2000 units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-3--01-propene-repeating-unit.webp" width="900" height="760" alt="Propene, CH2=CHCH3, with n molecules joining by addition polymerisation to give poly(propene), drawn as a bracketed repeating unit with a two-carbon backbone, a hydrogen on each carbon, and a methyl group on one carbon, with extension bonds through the brackets and the subscript n. A second panel shows that poly(chloroethene) of Mr 1.25 times 10 to the 5 divided by monomer Mr 62.5 gives 2000 repeating units, or 4000 backbone carbons." loading="lazy">
+  <figcaption>Propene to poly(propene): C=C becomes C–C, giving a two-carbon repeating unit; chain length = polymer Mr ÷ monomer Mr.</figcaption>
+</figure>
+
 ## Recall: properties
 
 **Unreactive because**

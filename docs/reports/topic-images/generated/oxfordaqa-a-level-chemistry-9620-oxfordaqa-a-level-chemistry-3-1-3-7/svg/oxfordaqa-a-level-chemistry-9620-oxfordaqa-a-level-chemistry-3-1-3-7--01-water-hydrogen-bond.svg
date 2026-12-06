@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Drawing a hydrogen bond</text>
+
+<rect x="50" y="110" width="800" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="230.0" y1="300.0" x2="282.0" y2="300.0" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="194.3" y1="312.4" x2="154.2" y2="343.9" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="300" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="300" y="307.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="140" cy="355" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="140" y="362.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="210" cy="300" r="20" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="210" y="309.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="193" cy="262" r="3.6" fill="#b5602e"/><circle cx="203" cy="262" r="3.6" fill="#b5602e"/>
+<circle cx="155" cy="282" r="3.6" fill="#b5602e"/><circle cx="165" cy="282" r="3.6" fill="#b5602e"/>
+<line x1="576.5" y1="288.7" x2="625.2" y2="255.2" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="576.5" y1="311.3" x2="625.2" y2="344.8" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="245" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="640" y="252.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="640" cy="355" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="640" y="362.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="560" cy="300" r="20" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="560" y="309.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="530" cy="293" r="4.5" fill="#b5602e"/><circle cx="530" cy="307" r="4.5" fill="#b5602e"/>
+<circle cx="561" cy="260" r="3.6" fill="#b5602e"/><circle cx="571" cy="260" r="3.6" fill="#b5602e"/>
+<line x1="320" y1="300" x2="518" y2="300" stroke="#2b5a9a" stroke-width="4" stroke-dasharray="9 7"/>
+<text xml:space="preserve" x="419" y="278" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">hydrogen bond</text>
+<text xml:space="preserve" x="419" y="330" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">O–H···O close to 180°</text>
+<text xml:space="preserve" x="292" y="270" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">δ+</text>
+<text xml:space="preserve" x="218" y="352" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">δ−</text>
+<text xml:space="preserve" x="574" y="362" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">δ−</text>
+<text xml:space="preserve" x="520" y="362" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">lone pair</text>
+<text xml:space="preserve" x="210" y="410" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<text xml:space="preserve" x="580" y="410" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<text xml:space="preserve" x="70" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">A hydrogen bond between two water molecules</text>
+<text xml:space="preserve" x="450" y="460" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">In ice each H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O forms four hydrogen bonds: two via its H atoms and two via its lone pairs.</tspan></text>
+<rect x="50" y="512" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Show δ+ on the H, δ− on the O, a lone pair on the O of the second molecule, and a dashed</text>
+<text xml:space="preserve" x="70" y="570" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">line from the H to that lone pair.</text>
+</svg>

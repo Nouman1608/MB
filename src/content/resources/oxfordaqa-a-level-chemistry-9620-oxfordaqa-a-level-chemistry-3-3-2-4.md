@@ -85,6 +85,11 @@ Two radicals combine and none are left, so the chain stops. Termination is rare 
 
 > A hydrogen atom in methane is replaced by a chlorine atom, so it is substitution [1]. The reaction is carried by radicals, species with an unpaired electron, such as Cl• and •CH₃ [1]. UV light breaks Cl–Cl homolytically in the initiation step [1]. In the propagation steps each radical used produces another radical, so one initiation leads to many cycles before termination stops the chain [1].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-2-4--01-radical-chain.webp" width="900" height="740" alt="Free-radical substitution of methane by chlorine. Initiation: Cl2 to 2Cl radicals with UV light. Propagation 1: CH4 plus Cl radical gives a methyl radical plus HCl. Propagation 2: methyl radical plus Cl2 gives CH3Cl plus a Cl radical, which returns to propagation 1. Termination: Cl radical pairs give Cl2, methyl plus Cl gives CH3Cl, two methyl radicals give C2H6." loading="lazy">
+  <figcaption>Chlorination of methane: initiation, two propagation steps (Cl• regenerated) and termination.</figcaption>
+</figure>
+
 ## Further substitution
 
 Chloromethane still has C–H bonds, and a chlorine radical can attack any of them. So substitution continues, one hydrogen at a time. Each new product forms by a pair of propagation steps like the first.

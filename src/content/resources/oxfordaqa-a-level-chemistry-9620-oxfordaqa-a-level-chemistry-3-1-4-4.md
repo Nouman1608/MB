@@ -101,6 +101,11 @@ formed:  C–C 347 + 2 × C–H 826 = 1173
 
 The Hess's law value from enthalpies of combustion is −137 kJ mol⁻¹. Counting every bond on both sides gives the same −125; cancelling just saves time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-4--01-hf-bond-enthalpy-levels.webp" width="900" height="710" alt="Energy level diagram for H2(g) + F2(g) forming 2HF(g). Breaking the H-H bond (436) and the F-F bond (158) takes the reactants up by 594 kilojoules per mole to gaseous atoms 2H + 2F. Forming two H-F bonds releases 2x, taking the atoms down to 2HF, which is 542 below the reactants. So 594 minus 2x equals minus 542, and x, the H-F bond enthalpy, is 568 kilojoules per mole." loading="lazy">
+  <figcaption>H₂ + F₂ → 2HF, ΔH = −542: (436 + 158) − 2x = −542 gives x = 568 kJ mol⁻¹ for H–F.</figcaption>
+</figure>
+
 ## Working backwards: an unknown bond enthalpy
 
 If ΔH is known, the equation can be rearranged to find one bond enthalpy.

@@ -61,6 +61,11 @@ Learn it in that form; it matches the specification's wording.
 
 The structure is neutral overall: the total charge of the ions equals the total charge of the delocalised electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-3--01-magnesium-lattice.webp" width="900" height="656" alt="A lattice of twelve positive magnesium ions, each labelled 2+, arranged in three rows of four, with two delocalised electrons (minus signs) between each ion and its neighbour, 24 electrons in all. The total charge of 12 times 2+ equals 24+ and balances 24 electrons of 1-, so the structure is neutral." loading="lazy">
+  <figcaption>A magnesium lattice: 2+ ions in rows with two delocalised electrons per ion, so the charges balance.</figcaption>
+</figure>
+
 ## What makes the bond stronger
 
 | Factor | Effect | Reason |

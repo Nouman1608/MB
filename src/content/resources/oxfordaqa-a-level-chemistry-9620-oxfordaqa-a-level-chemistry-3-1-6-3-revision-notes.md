@@ -73,6 +73,11 @@ Both increase the number of successful collisions per second; the second dominat
 - Ea marked on the energy axis, to the right of both peaks.
 - Area beyond Ea shaded; larger under T₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-3--01-temperature-mb.webp" width="900" height="782" alt="Two Maxwell-Boltzmann curves with the same area. The curve for the higher temperature T2 is lower and further to the right. A vertical line marks the activation energy. The area to the right of the line is shaded for each curve and is much larger for T2." loading="lazy">
+  <figcaption>At T₂ the curve moves right and is lower; the area beyond Eₐ is much larger, so more collisions are successful.</figcaption>
+</figure>
+
 ## Six-point explanation
 
 1. Higher temperature, molecules have more energy on average.

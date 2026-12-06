@@ -127,6 +127,11 @@ C₈H₁₈ + 25NO → 8CO₂ + 9H₂O + 12½N₂
 
 CO and unburned hydrocarbons are **oxidised**; NO is **reduced** to N₂. The products, CO₂, N₂ and H₂O, are not toxic. The converter removes the **gaseous** pollutants; carbon particles are solids and are not converted in this way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-2-3--01-converter.webp" width="900" height="546" alt="Catalytic converter. Exhaust gas containing CO, NO and NO2 and unburned hydrocarbons passes through a ceramic honeycomb with a thin coating of platinum and rhodium. The gas leaving contains CO2, N2 and H2O. Equation: 2CO plus 2NO gives 2CO2 plus N2." loading="lazy">
+  <figcaption>A catalytic converter: a Pt and Rh coated honeycomb turns CO, NOₓ and unburned hydrocarbons into CO₂, N₂ and H₂O.</figcaption>
+</figure>
+
 ### Worked example 4: balancing a converter equation
 
 *Hexane is converted by NO into CO₂, H₂O and N₂ only. Write the equation.*

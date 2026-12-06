@@ -45,6 +45,11 @@ The Roman numeral in "chlorate(I)" is the oxidation state of chlorine. In ClO⁻
 
 A **disproportionation** reaction is one in which the same element is simultaneously oxidised and reduced. Chlorine starts at 0 and can go both up (to +1) and down (to −1) in the same reaction. Spotting this is a common exam task.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-3-2--01-disproportionation.webp" width="900" height="696" alt="Oxidation-state ladder for chlorine: Cl2 at 0 in the middle, chlorate(I) ClO- at +1 above (oxidised, 0 to +1) and chloride Cl- at -1 below (reduced, 0 to -1). Equations: Cl2 + 2OH- gives Cl- + ClO- + H2O with cold dilute NaOH, giving sodium chlorate(I) used as bleach and for disinfecting; and Cl2 + H2O in equilibrium with HCl + HClO, where chloric(I) acid kills bacteria in water treatment." loading="lazy">
+  <figcaption>Chlorine disproportionates: 0 → +1 (ClO⁻, oxidised) and 0 → −1 (Cl⁻, reduced) in the same reaction.</figcaption>
+</figure>
+
 ## Reaction 1: chlorine with water, forming chloride and chlorate(I)
 
 ```
