@@ -42,6 +42,11 @@ optical), including chiral centres in cyclic compounds and deducing isomers from
 | Cis/trans | structural formula | groups on same or opposite side of C=C or ring | cis- / trans-pent-2-ene |
 | Optical | structural formula | non-superimposable mirror-image arrangement | the two enantiomers of 2-chlorobutane |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-isomerism--01-family-tree.webp" width="900" height="626" alt="Isomer family tree. Structural isomers: chain (butane and methylpropane), positional (propan-1-ol and propan-2-ol), functional group (ethanoic acid and methyl methanoate). Stereoisomers: cis/trans (cis- and trans-pent-2-ene) and optical (two enantiomers of 2-chlorobutane)." loading="lazy">
+  <figcaption>Classification of isomers with an example pair for each type.</figcaption>
+</figure>
+
 ## Formula clues for functional group isomers
 
 | Formula type | Possible classes |

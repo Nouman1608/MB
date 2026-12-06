@@ -70,6 +70,11 @@ An amino acid is **amphoteric**: the –NH₂ group is basic and the –COOH gro
 The zwitterion has a positive and a negative charge, but **no overall charge**. In the solid state
 amino acids exist as zwitterions, which is why they are crystalline solids with high melting points.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-amino-acids--01-species-by-ph.webp" width="900" height="530" alt="Three boxes in order of increasing pH: at low pH the amino acid is +H3NCH(R)COOH with overall charge +1; at the isoelectric point it is the zwitterion +H3NCH(R)COO- with charge 0; at high pH it is H2NCH(R)COO- with overall charge minus 1." loading="lazy">
+  <figcaption>Species of an amino acid H₂NCH(R)COOH: +1 at low pH, the zwitterion (0) at the isoelectric point, −1 at high pH.</figcaption>
+</figure>
+
 ## Species at different pH: a three-step method
 
 Start from the zwitterion and ask what extra H⁺ or OH⁻ will do.

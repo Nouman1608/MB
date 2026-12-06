@@ -146,6 +146,11 @@ A plot of ΔG against T is a straight line with intercept ΔH (at T = 0) and gra
 crossing the T axis shows the changeover temperature; a line that never crosses it belongs to
 one of the "always" or "never" cases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-gibbs-free-energy-change--01-dg-against-t.webp" width="900" height="636" alt="Graph of delta G against temperature in kelvin for N2O4 giving 2NO2. A straight line falls from an intercept of +57.2 kJ per mole at 0 K with gradient minus 0.1759 kJ per K per mole, crossing delta G = 0 at 325 K. Not feasible below 325 K, feasible above." loading="lazy">
+  <figcaption>ΔG against T for N₂O₄ → 2NO₂: intercept ΔH = +57.2, gradient −ΔS, crossing zero at 325 K.</figcaption>
+</figure>
+
 ## The assumption behind changeover temperatures
 
 Calculating a changeover temperature from ΔH⦵ and ΔS⦵ measured at 298 K assumes that **ΔH and

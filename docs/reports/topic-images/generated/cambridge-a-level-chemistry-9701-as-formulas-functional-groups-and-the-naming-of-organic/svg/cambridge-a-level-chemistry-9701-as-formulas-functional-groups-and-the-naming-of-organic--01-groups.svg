@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 736" width="900" height="736" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="736" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The syllabus functional groups</text>
+
+<rect x="50" y="100" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="129.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Alkene</text>
+<line x1="312" y1="131" x2="560" y2="131" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="101" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C=C</text>
+<text xml:space="preserve" x="436" y="119" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n</tspan></text>
+<rect x="572" y="100" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="129.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-ene</text>
+<rect x="50" y="162" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="191.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Halogenoalkane</text>
+<line x1="312" y1="193" x2="560" y2="193" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="163" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–X</text>
+<text xml:space="preserve" x="436" y="181" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n+1</tspan><tspan xml:space="preserve" dy="-2.9">X</tspan></text>
+<rect x="572" y="162" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="191.39999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">chloro-, bromo-, iodo-</text>
+<rect x="50" y="224" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="253.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Alcohol</text>
+<line x1="312" y1="255" x2="560" y2="255" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="225" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–OH (hydroxyl)</text>
+<text xml:space="preserve" x="436" y="243" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n+1</tspan><tspan xml:space="preserve" dy="-2.9">OH</tspan></text>
+<rect x="572" y="224" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="253.39999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-ol</text>
+<rect x="50" y="286" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="315.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Aldehyde</text>
+<line x1="312" y1="317" x2="560" y2="317" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="287" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–CHO (carbonyl)</text>
+<text xml:space="preserve" x="436" y="305" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n</tspan><tspan xml:space="preserve" dy="-2.9">O</tspan></text>
+<rect x="572" y="286" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="315.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-al</text>
+<rect x="50" y="348" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="377.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ketone</text>
+<line x1="312" y1="379" x2="560" y2="379" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="349" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C=O (carbonyl)</text>
+<text xml:space="preserve" x="436" y="367" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n</tspan><tspan xml:space="preserve" dy="-2.9">O</tspan></text>
+<rect x="572" y="348" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="377.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-one</text>
+<rect x="50" y="410" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="439.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Carboxylic acid</text>
+<line x1="312" y1="441" x2="560" y2="441" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="411" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–COOH (carboxyl)</text>
+<text xml:space="preserve" x="436" y="429" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n</tspan><tspan xml:space="preserve" dy="-2.9">O</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan></text>
+<rect x="572" y="410" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="439.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-oic acid</text>
+<rect x="50" y="472" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="501.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ester</text>
+<line x1="312" y1="503" x2="560" y2="503" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="473" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–COO– (ester)</text>
+<text xml:space="preserve" x="436" y="491" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n</tspan><tspan xml:space="preserve" dy="-2.9">O</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan></text>
+<rect x="572" y="472" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="501.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">alkyl -oate</text>
+<rect x="50" y="534" width="250" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="563.4000000000001" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Amine (primary only)</text>
+<line x1="312" y1="565" x2="560" y2="565" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="535" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–NH<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9"> (amine)</tspan></text>
+<text xml:space="preserve" x="436" y="553" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">n</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2n+1</tspan><tspan xml:space="preserve" dy="-2.9">NH</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan></text>
+<rect x="572" y="534" width="278" height="50" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="563.4000000000001" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">-amine</text>
+<rect x="50" y="618" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Series, functional group and general formula, with the name ending or prefix. The functional</text>
+<text xml:space="preserve" x="70" y="676" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">group dictates the physical and chemical properties of a homologous series.</text>
+</svg>

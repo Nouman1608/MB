@@ -67,6 +67,11 @@ order) and [B] (second order) multiplies the rate by 2 × 4 = 8.
 Rate at any time = gradient of the tangent to the concentration–time curve. Initial rate =
 gradient of the tangent at t = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-simple-rate-equations-orders-of-reaction-and-rate--01-graph-shapes.webp" width="900" height="660" alt="Six sketch graphs. Concentration against time: zero order is a straight line with negative gradient, first order is a curve with constant half-life, second order is a curve with increasing half-lives. Rate against concentration: zero order is a horizontal line, first order a straight line through the origin, second order an upward curve through the origin." loading="lazy">
+  <figcaption>Graph shapes: [A] against time (top) and rate against [A] (bottom) for zero, first and second order.</figcaption>
+</figure>
+
 ## Initial-rates method
 
 1. Choose two experiments in which only one concentration changes.

@@ -104,6 +104,11 @@ Compare sodium chloride with magnesium oxide:
 
 Both factors make the attraction in MgO much stronger, so far more energy is needed to separate the ions. Magnesium oxide melts at about 2850 °C, while sodium chloride melts at 801 °C. When you explain this, always name **both** factors and say they increase the strength of the **electrostatic attraction between the ions**; "MgO has stronger bonds" earns nothing on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-ionic-bonding--01-ion-strength.webp" width="900" height="646" alt="Four isoelectronic ions with 10 electrons each shrink as proton number rises: O2- (8 protons), F- (9), Na+ (11), Mg2+ (12). Below, MgO has 2+/2- charges and smaller ions and melts at about 2850 degrees Celsius; NaCl has 1+/1- charges and larger ions and melts at 801 degrees Celsius." loading="lazy">
+  <figcaption>Ion size and charge: more protons shrink isoelectronic ions, and MgO melts far higher than NaCl.</figcaption>
+</figure>
+
 ## Ionic bonding and electronegativity
 
 Using the Pauling values in the data booklet (Na 0.9, Mg 1.3, Ca 1.0, O 3.5, F 4.0, Cl 3.0), the differences are 2.1 for NaCl, 2.2 for MgO and 3.0 for CaF₂. All three are large, which is why each is treated as ionic. The syllabus states that covalent character in ionic compounds is not assessed, so you will not be asked to explain why some compounds are "partly" ionic.

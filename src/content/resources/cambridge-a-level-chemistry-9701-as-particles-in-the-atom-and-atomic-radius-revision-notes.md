@@ -102,6 +102,11 @@ Condensed for revision. For full explanations and worked examples use the [1.1 s
 - Period 3 typical values (nm): Na 0.186, Mg 0.160, Al 0.143, Si 0.117, P 0.110, S 0.104, Cl 0.099.
 - Noble gas radii are measured differently and are not compared with the others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-particles-in-the-atom-and-atomic-radius--01-period3-radius.webp" width="900" height="610" alt="Bar chart of atomic radius across Period 3 in nanometres: Na 0.186, Mg 0.160, Al 0.143, Si 0.117, P 0.110, S 0.104, Cl 0.099, decreasing across the period." loading="lazy">
+  <figcaption>Atomic radius falls across Period 3 as nuclear charge rises with the same shell.</figcaption>
+</figure>
+
 ## Ionic radius
 
 - Cation smaller than its atom: often a whole shell lost; same nuclear charge on fewer electrons.

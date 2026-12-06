@@ -74,6 +74,11 @@ Examples with ethyl propanoate:
     CH₃CH₂COOCH₂CH₃ + H₂O ⇌ CH₃CH₂COOH + CH₃CH₂OH      (dilute acid, heat)
     CH₃CH₂COOCH₂CH₃ + NaOH → CH₃CH₂COONa + CH₃CH₂OH     (dilute alkali, heat)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-esters--01-hydrolysis.webp" width="900" height="565" alt="Propanoic acid and ethanol with concentrated sulfuric acid under reflux form ethyl propanoate and water reversibly. Ethyl propanoate with dilute acid under reflux gives propanoic acid and ethanol reversibly. Ethyl propanoate with dilute NaOH under reflux gives sodium propanoate and ethanol, going to completion." loading="lazy">
+  <figcaption>Esterification and the two hydrolyses of ethyl propanoate: acid (reversible) and alkali (complete).</figcaption>
+</figure>
+
 ## Ester isomers to recognise
 
 | Molecular formula | Straight-chain esters | Acid isomer |

@@ -62,6 +62,11 @@ For central atoms with double bonds: subtract **2** electrons per double bond, *
 | 5 | 0 | trigonal bipyramidal | 120° and 90° | PF₅ |
 | 6 | 0 | octahedral | 90° | SF₆ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-shapes-of-molecules--01-seven-shapes.webp" width="900" height="596" alt="The seven shapes: linear CO2 180 degrees; trigonal planar BF3 120; tetrahedral CH4 109.5; pyramidal NH3 107; non-linear H2O 104.5; trigonal bipyramidal PF5 120 and 90; octahedral SF6 90. Repulsion order: lone pair-lone pair, then lone pair-bonding pair, then bonding pair-bonding pair." loading="lazy">
+  <figcaption>The seven shapes and bond angles to learn, with the VSEPR repulsion order.</figcaption>
+</figure>
+
 ## Analogous species to know how to predict
 
 | Species | Count | Analogous to | Shape and angle |

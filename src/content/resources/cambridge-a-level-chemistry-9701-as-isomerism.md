@@ -54,6 +54,11 @@ Candidates should be able to:
 - **Structural isomers** have different structural formulae: the atoms are joined in a different order.
 - **Stereoisomers** have the same structural formula but a different arrangement of atoms in space.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-isomerism--01-family-tree.webp" width="900" height="626" alt="Isomer family tree. Structural isomers: chain (butane and methylpropane), positional (propan-1-ol and propan-2-ol), functional group (ethanoic acid and methyl methanoate). Stereoisomers: cis/trans (cis- and trans-pent-2-ene) and optical (two enantiomers of 2-chlorobutane)." loading="lazy">
+  <figcaption>Classification of isomers with an example pair for each type.</figcaption>
+</figure>
+
 ## Structural isomerism
 
 **Chain isomers** differ in the carbon skeleton. C₅H₁₂ has three: pentane, CH₃CH₂CH₂CH₂CH₃;

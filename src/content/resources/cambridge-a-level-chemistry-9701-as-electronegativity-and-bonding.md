@@ -127,6 +127,11 @@ Element A has electronegativity 0.9 and element B has 3.2. Both are in Period 3.
 2. Difference 2.3: the compound is ionic, A⁺B⁻ (Na⁺Cl⁻).
 3. If B combined with an element of electronegativity 2.6 (sulfur), the difference of 0.6 predicts covalent bonding, as in sulfur chlorides.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-electronegativity-and-bonding--01-difference-scale.webp" width="900" height="636" alt="Number line of electronegativity difference. Cl-Cl and H-H have difference 0 (non-polar covalent); H-Cl 1.0 and O-H 1.2 are polar covalent; MgO 2.1, NaCl 2.3 and KF 3.2 are ionic, with the boundary at roughly 2 and no sharp cut-off." loading="lazy">
+  <figcaption>Electronegativity difference and bond type, with the worked values from the notes.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining electronegativity as the power to attract "an electron" to form a negative ion. That describes electron affinity, a different quantity.

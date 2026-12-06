@@ -119,6 +119,11 @@ Sulfur exists as S₈ molecules (Mr 256.8) and white phosphorus as P₄ molecule
 2. Moles of atoms: 8 × 0.0312 = 0.250 mol, giving **1.50 × 10²³ atoms**.
 3. Check: 8.02 g ÷ 32.1 g mol⁻¹ (Ar of S) also gives 0.250 mol of atoms. The number of atoms in a mass of an element does not depend on how the atoms are grouped.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-mole-and-the-avogadro-constant--01-mass-moles-particles.webp" width="900" height="430" alt="Flow from mass to amount to particles: 9.00 g of water divided by M gives 0.500 mol; multiplying by the Avogadro constant L gives 3.01 times 10 to the 23 molecules." loading="lazy">
+  <figcaption>Converting mass to moles (÷ M) and moles to particles (× L), with 9.00 g of water.</figcaption>
+</figure>
+
 ## Comparing amounts
 
 Equal masses of different substances do not contain equal numbers of particles; equal amounts in moles do.

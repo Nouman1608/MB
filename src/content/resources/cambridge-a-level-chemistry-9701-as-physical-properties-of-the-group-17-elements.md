@@ -81,6 +81,11 @@ The halogens are simple molecular substances. When they melt or boil, the forces
 
 > "Both are simple molecular, so only the forces between molecules are overcome on melting or boiling [1]. These are instantaneous dipole–induced dipole forces [1]. I₂ has many more electrons than Cl₂ (106 compared with 34), so its electron cloud is more polarisable and the id-id forces are stronger [1]. More energy is needed to separate I₂ molecules, so iodine has a higher melting point and is a solid at room temperature [1]."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-physical-properties-of-the-group-17-elements--01-volatility.webp" width="900" height="566" alt="Cl2: gas, pale yellow-green, 34 electrons, melting point -101 and boiling point -34 degrees Celsius. Br2: liquid, dark red-brown, 70 electrons, -7 and 59. I2: solid, shiny grey-black, 106 electrons, 114 and 184. An arrow shows volatility decreasing and colour darkening down the group." loading="lazy">
+  <figcaption>State, colour and melting and boiling points of Cl₂, Br₂ and I₂ against number of electrons.</figcaption>
+</figure>
+
 ## Bond strength of the halogen molecules
 
 The X–X bond energies (values as typically given in a data booklet, kJ mol⁻¹) are:

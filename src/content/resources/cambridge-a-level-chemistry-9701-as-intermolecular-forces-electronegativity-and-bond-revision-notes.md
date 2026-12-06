@@ -70,6 +70,11 @@ General order of strength (for molecules of similar size): **hydrogen bonding > 
 | H₂O vs NH₃ | 100 vs −33 °C | water forms two hydrogen bonds per molecule on average; ammonia one (only one lone pair) |
 | ethanol vs propane (26 electrons each) | 78 vs −42 °C | hydrogen bonding in ethanol |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-intermolecular-forces-electronegativity-and-bond--01-hydride-bps.webp" width="900" height="725" alt="Graph of boiling point against period for Group 16 and Group 14 hydrides. Group 16: H2O 100, H2S minus 60, H2Se minus 41, H2Te minus 2 degrees Celsius. Group 14: CH4 minus 162, SiH4 minus 112, GeH4 minus 88, SnH4 minus 52. Water is anomalously high because of hydrogen bonding." loading="lazy">
+  <figcaption>Boiling points of Group 14 and Group 16 hydrides: only water is raised by hydrogen bonding.</figcaption>
+</figure>
+
 ## Water's anomalous properties
 
 | Property | Explanation |

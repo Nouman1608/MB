@@ -85,6 +85,11 @@ The melting point rises from sodium to a maximum at silicon, then falls sharply 
 
 **The order within the simple molecular elements** follows the number of electrons per particle: S₈ has 128, P₄ has 60, Cl₂ has 34 and Ar has 18. More electrons give a larger, more polarisable electron cloud, so stronger instantaneous dipole–induced dipole forces. The melting point order is therefore S₈ > P₄ > Cl₂ > Ar.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-periodicity-of-physical-properties-of-the-elements--01-melting-structure.webp" width="900" height="642" alt="Na, Mg and Al are giant metallic; metallic bonding is overcome and melting point increases. Si is giant covalent; many strong covalent bonds are overcome, giving the maximum. P4, S8 and Cl2 are simple molecular with weak id-id forces between molecules, low, ordered S8 > P4 > Cl2. Ar is monatomic and lowest." loading="lazy">
+  <figcaption>Period 3 melting points explained by structure type and the forces overcome.</figcaption>
+</figure>
+
 ## Electrical conductivity
 
 | Element(s) | Conductivity | Reason |

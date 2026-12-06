@@ -87,6 +87,11 @@ in water is
 and after n identical extractions it is that fraction raised to the power n. Show the full
 Kpc working in an exam; use the shortcut to check.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-partition-coefficients--01-extraction-portions.webp" width="900" height="560" alt="Two bars for 1.50 g of solute in 50.0 cm3 of water with Kpc 3.0. One extraction with 50.0 cm3 organic solvent extracts 1.125 g (75 per cent) and leaves 0.375 g. Two portions of 25.0 cm3 extract 0.90 g then 0.36 g, 1.26 g in total (84 per cent), leaving 0.24 g." loading="lazy">
+  <figcaption>Two 25.0 cm³ extractions remove 1.26 g (84%) of the 1.50 g; one 50.0 cm³ extraction removes only 1.125 g (75%).</figcaption>
+</figure>
+
 ## Polarity and Kpc
 
 | Solute type | Example | Main forces | Kpc(hexane/water) |

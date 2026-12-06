@@ -85,6 +85,11 @@ A good explanation names which factor changes and which stays roughly the same.
 
 **Down a group.** For Group 1, Li 520, Na 496, K 419 kJ mol⁻¹. Each element has an extra shell, so the outer electron is further from the nucleus and more shielded. These effects outweigh the larger nuclear charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-ionisation-energy--01-period3-ie.webp" width="900" height="610" alt="Bar chart of first ionisation energies across Period 3 in kJ per mole: Na 496, Mg 738, Al 578, Si 787, P 1012, S 1000, Cl 1251, Ar 1521. Dips at Al and S are highlighted and explained." loading="lazy">
+  <figcaption>Period 3 first ionisation energies, with the Mg → Al and P → S dips.</figcaption>
+</figure>
+
 ## Second ionisation energies: the pattern shifts by one
 
 | Element | Na | Mg | Al | Si | P | S | Cl | Ar |

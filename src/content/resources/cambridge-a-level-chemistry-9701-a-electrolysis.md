@@ -123,6 +123,11 @@ easier to oxidise. This links to the Nernst equation in 24.2.
 | very dilute NaCl(aq) | hydrogen | oxygen |
 | AgNO₃(aq) | silver | oxygen |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-electrolysis--01-aqueous-products.webp" width="900" height="660" alt="Two panels. Cathode: Ag+ (+0.80 V) and Cu2+ (+0.34 V) give the metal; Na+, K+, Mg2+ and Al3+ give hydrogen from water. Inert anode: I- (+0.54 V) and Br- (+1.07 V) give a halogen even when dilute; Cl- (+1.36 V) gives chlorine if concentrated and oxygen if dilute; SO4 2- and NO3- give oxygen from water. O2/H2O is +1.23 V." loading="lazy">
+  <figcaption>Products at inert electrodes from aqueous solutions: compare E⦵ values, and allow for concentration with chloride.</figcaption>
+</figure>
+
 ## Charge, the faraday and F = Le
 
 The charge passed is **Q = It** (coulombs = amperes × seconds). Always convert time to seconds.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Atomic radius across Period 3</text>
+
+<line x1="100" y1="420" x2="840" y2="420" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="100" y1="420" x2="100" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="50" y="275" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 50 275)">atomic radius / nm</text>
+<rect x="130" y="178.2" width="64" height="241.8" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="162" y="170.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.186</text>
+<text xml:space="preserve" x="162" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<rect x="230" y="212" width="64" height="208" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="262" y="204" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.160</text>
+<text xml:space="preserve" x="262" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<rect x="330" y="234.10000000000002" width="64" height="185.89999999999998" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="362" y="226.10000000000002" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.143</text>
+<text xml:space="preserve" x="362" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Al</text>
+<rect x="430" y="267.9" width="64" height="152.10000000000002" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="462" y="259.9" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.117</text>
+<text xml:space="preserve" x="462" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Si</text>
+<rect x="530" y="277" width="64" height="143" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="562" y="269" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.110</text>
+<text xml:space="preserve" x="562" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<rect x="630" y="284.8" width="64" height="135.2" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="662" y="276.8" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.104</text>
+<text xml:space="preserve" x="662" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<rect x="730" y="291.29999999999995" width="64" height="128.70000000000002" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="762" y="283.29999999999995" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">0.099</text>
+<text xml:space="preserve" x="762" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<text xml:space="preserve" x="470" y="170" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Across the period: nuclear charge increases,</text>
+<text xml:space="preserve" x="470" y="192" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">same shell, shielding roughly constant,</text>
+<text xml:space="preserve" x="470" y="214" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">so the radius decreases</text>
+<rect x="50" y="492" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Typical data values in nm. Down a group the radius increases: nuclear charge rises, but the</text>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">number of shells increases by one per period and shielding increases.</text>
+</svg>

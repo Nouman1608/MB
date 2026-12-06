@@ -68,6 +68,11 @@ You use the printed table in the examination, but recognising its regions speeds
 
 The key split: **ketone or aldehyde C=O, 190–220; acid or ester C=O, 160–185.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-carbon-13-nmr-spectroscopy--01-shift-regions.webp" width="900" height="690" alt="Horizontal delta scale in ppm, 220 at the left to 0 (TMS) at the right, with bars for each region: sp3 alkyl carbon 0 to 50; sp3 carbon bonded to a halogen, next to C=O or bonded to oxygen 30 to 70; nitrile carbon 100 to 125; alkene or arene carbon 110 to 160; carboxylic acid or ester carbon 160 to 185; aldehyde or ketone carbon 190 to 220." loading="lazy">
+  <figcaption>Carbon-13 shift regions (δ/ppm): ketone and aldehyde C=O at 190–220, acid and ester C=O at 160–185.</figcaption>
+</figure>
+
 ## Peak counts worth knowing
 
 **Chains**

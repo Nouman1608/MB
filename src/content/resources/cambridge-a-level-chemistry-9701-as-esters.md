@@ -112,6 +112,11 @@ To obtain the free carboxylic acid, the mixture is then **acidified** with a str
 | Products | carboxylic acid + alcohol | carboxylate salt + alcohol |
 | Extra step to get the acid | none | acidify with a strong acid |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-esters--01-hydrolysis.webp" width="900" height="565" alt="Propanoic acid and ethanol with concentrated sulfuric acid under reflux form ethyl propanoate and water reversibly. Ethyl propanoate with dilute acid under reflux gives propanoic acid and ethanol reversibly. Ethyl propanoate with dilute NaOH under reflux gives sodium propanoate and ethanol, going to completion." loading="lazy">
+  <figcaption>Esterification and the two hydrolyses of ethyl propanoate: acid (reversible) and alkali (complete).</figcaption>
+</figure>
+
 ## Worked example 1: percentage yield of esterification
 
 **Question.** 7.40 g of propanoic acid is heated with excess methanol and concentrated H₂SO₄. 5.28 g of

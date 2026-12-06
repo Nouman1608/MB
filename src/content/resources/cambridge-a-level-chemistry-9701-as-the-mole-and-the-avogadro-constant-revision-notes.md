@@ -48,6 +48,11 @@ Condensed for revision. For full explanations and worked examples use the [2.2 s
 - M in g mol⁻¹ equals the relative mass numerically: 1 g contains 1 ÷ (1.66 × 10⁻²⁴) = 6.022 × 10²³ u.
 - Relative mass: no units. Molar mass: g mol⁻¹. L: mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-mole-and-the-avogadro-constant--01-mass-moles-particles.webp" width="900" height="430" alt="Flow from mass to amount to particles: 9.00 g of water divided by M gives 0.500 mol; multiplying by the Avogadro constant L gives 3.01 times 10 to the 23 molecules." loading="lazy">
+  <figcaption>Converting mass to moles (÷ M) and moles to particles (× L), with 9.00 g of water.</figcaption>
+</figure>
+
 ## Counting different particles
 
 | Sample | Amount of formula/molecule | Particles counted | Multiply by |

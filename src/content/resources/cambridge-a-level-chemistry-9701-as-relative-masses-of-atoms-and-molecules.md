@@ -108,6 +108,11 @@ Chlorine is 75.8 % ³⁵Cl (relative isotopic mass 34.97) and 24.2 % ³⁷Cl (36
 
 Ar = (34.97 × 75.8 + 36.97 × 24.2) ÷ 100 = (2650.7 + 894.7) ÷ 100 = **35.45**, which rounds to the data-book value 35.5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-relative-masses-of-atoms-and-molecules--01-mg-ar.webp" width="900" height="638" alt="Bar chart of magnesium isotopes: Mg-24 79.0 per cent, Mg-25 10.0 per cent, Mg-26 11.0 per cent. A dashed line at 24.3 marks the relative atomic mass, the weighted mean." loading="lazy">
+  <figcaption>Ar of magnesium as the weighted mean of its isotopes: (24 × 79.0 + 25 × 10.0 + 26 × 11.0) ÷ 100 = 24.3.</figcaption>
+</figure>
+
 ## Calculating relative molecular and formula masses
 
 Add the Ar values of every atom in the formula. Use the Ar values from the Periodic Table you are given (for example H 1.0, C 12.0, N 14.0, O 16.0, Mg 24.3, S 32.1, Ca 40.1, Cu 63.5).

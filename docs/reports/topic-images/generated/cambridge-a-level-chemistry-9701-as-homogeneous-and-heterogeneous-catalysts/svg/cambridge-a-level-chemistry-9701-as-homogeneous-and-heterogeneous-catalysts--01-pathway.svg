@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 666" width="900" height="666" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="666" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Pathway diagram with and without a catalyst</text>
+
+<line x1="90" y1="440" x2="800" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="90" y1="440" x2="90" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="445" y="478" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">progress of reaction</text>
+<text x="52" y="285" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 52 285)">enthalpy</text>
+<line x1="100" y1="340" x2="800" y2="340" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M100,340 L170,340 C270,340 300,196 400,196 C500,196 540,380 640,380 L780,380" fill="none" stroke="#2b5a9a" stroke-width="4.5"/>
+<path d="M170,340 C215,340 225,264 265,264 C305,264 315,316 355,316 C395,316 405,284 445,284 C520,284 550,380 640,380" fill="none" stroke="#b5602e" stroke-width="4.5"/>
+<text xml:space="preserve" x="104" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">reactants</text>
+<text xml:space="preserve" x="700" y="406" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">products</text>
+<text xml:space="preserve" x="560" y="150" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">uncatalysed: Eₐ = +180</text>
+<text xml:space="preserve" x="560" y="180" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">catalysed: humps at +95 and +70,</text>
+<text xml:space="preserve" x="560" y="202" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">so Eₐ = +95 (the higher hump)</text>
+<text xml:space="preserve" x="560" y="236" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">ΔH = −50 for both routes</text>
+<rect x="50" y="522" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="554" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Values in kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> are the notes' example. The catalyst gives a lower route, often with an</tspan></text>
+<text xml:space="preserve" x="70" y="580" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">intermediate (the trough, drawn schematically); reactants, products and ΔH are unchanged.</text>
+<text xml:space="preserve" x="70" y="606" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Reduction in Eₐ = 180 − 95 = 85.</text>
+</svg>

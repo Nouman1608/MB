@@ -84,6 +84,11 @@ subtopic 37.4 Proton (¹H) NMR spectroscopy.
 | ethylamine, CH₃CH₂NH₂ | 0.9–1.7, 3H, triplet; CH₂ 2H, quartet; 1.0–5.0, 2H, broad singlet |
 | 1-chloropropane, CH₃CH₂CH₂Cl | 0.9–1.7, 3H, triplet; 2H, multiplet; 3.2–4.0, 2H, triplet |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-proton-1h-nmr-spectroscopy--01-chloroethane-spectrum.webp" width="900" height="610" alt="Predicted proton NMR spectrum of chloroethane CH3CH2Cl on a delta ppm axis. A triplet for the CH3 group, 3H, lies in the 0.9 to 1.7 region; a quartet for the CH2 group, 2H, lies in the 3.2 to 4.0 region because it is next to Cl." loading="lazy">
+  <figcaption>Chloroethane: CH₃ gives a 3H triplet (0.9–1.7) and CH₂ a 2H quartet (3.2–4.0).</figcaption>
+</figure>
+
 ## D₂O, TMS and CDCl₃
 
 - **D₂O shake:** run the spectrum, add D₂O, shake, run again. The O–H or N–H signal **disappears** because

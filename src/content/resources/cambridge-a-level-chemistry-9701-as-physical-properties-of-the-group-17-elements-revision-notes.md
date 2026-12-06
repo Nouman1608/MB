@@ -64,6 +64,11 @@ Volatility **decreases** down the group.
 
 The X–X covalent bonds are **not broken** when a halogen melts or boils.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-physical-properties-of-the-group-17-elements--01-volatility.webp" width="900" height="566" alt="Cl2: gas, pale yellow-green, 34 electrons, melting point -101 and boiling point -34 degrees Celsius. Br2: liquid, dark red-brown, 70 electrons, -7 and 59. I2: solid, shiny grey-black, 106 electrons, 114 and 184. An arrow shows volatility decreasing and colour darkening down the group." loading="lazy">
+  <figcaption>State, colour and melting and boiling points of Cl₂, Br₂ and I₂ against number of electrons.</figcaption>
+</figure>
+
 ## Bond strength
 
 ```

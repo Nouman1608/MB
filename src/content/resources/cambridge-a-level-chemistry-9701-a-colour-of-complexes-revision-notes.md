@@ -60,6 +60,11 @@ Tetrahedral (four ligands between the axes):
 
 **Memory hook:** octahedral "2 over 3", tetrahedral "3 over 2", and the tetrahedral gap is smaller.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-colour-of-complexes--01-d-orbital-splitting.webp" width="900" height="590" alt="Two energy diagrams. Octahedral: a higher set of two orbitals, dx2-y2 and dz2, above a lower set of three, dxy, dxz and dyz, with a larger gap delta E. Tetrahedral: a higher set of three orbitals dxy, dxz and dyz above a lower set of two, dx2-y2 and dz2, with a smaller gap delta E." loading="lazy">
+  <figcaption>Octahedral complexes split the d orbitals “2 over 3” with a larger ΔE; tetrahedral complexes split them “3 over 2” with a smaller ΔE.</figcaption>
+</figure>
+
 ## Why colour happens: four marks, four links
 
 1. Ligands **split** the d orbitals into two non-degenerate sets (gap ΔE).

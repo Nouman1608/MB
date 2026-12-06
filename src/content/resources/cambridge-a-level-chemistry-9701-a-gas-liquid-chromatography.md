@@ -87,6 +87,11 @@ using that short cut.
 **An assumption.** The calculation treats the detector as responding equally to every component. In
 9701 questions you take the peak-area percentage as the percentage composition of the mixture.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-gas-liquid-chromatography--01-peak-areas.webp" width="900" height="644" alt="Chromatogram with two triangular peaks. Peak 1 has base 0.2 min and height 6.0, area 0.60. Peak 2 has base 0.4 min and height 4.5, area 0.90. Total 1.50, so peak 1 is 40.0 per cent and peak 2 is 60.0 per cent." loading="lazy">
+  <figcaption>Triangular peaks: area = ½ × base × height; areas 0.60 and 0.90 give 40.0% and 60.0% (heights alone would mislead).</figcaption>
+</figure>
+
 ## Explaining retention times
 
 The syllabus asks you to explain retention times "in terms of interaction with the stationary phase".

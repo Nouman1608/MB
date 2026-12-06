@@ -93,6 +93,11 @@ to give a polypeptide. With glycine and alanine, a section might be
 links, so 2n − 1 molecules of water. For a long chain the difference from 2n is negligible, and either
 form is usually accepted; follow the convention your question uses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-condensation-polymerisation--01-nylon-equation.webp" width="900" height="558" alt="n hexane-1,6-diamine H2N(CH2)6NH2 plus n hexanedioyl chloride ClOC(CH2)4COCl react by condensation, losing 2n HCl, to give the polyamide -[NH(CH2)6NHCO(CH2)4CO]n- with amide links." loading="lazy">
+  <figcaption>Condensation polymerisation: n diamine + n dioyl chloride → polyamide + 2n HCl.</figcaption>
+</figure>
+
 ## Method: drawing a repeat unit from monomers
 
 1. Draw each monomer with its reactive groups at the ends.

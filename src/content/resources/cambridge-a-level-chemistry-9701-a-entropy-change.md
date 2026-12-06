@@ -161,6 +161,11 @@ Most of the decrease comes from the loss of one mole of gas: the oxygen term alo
 
 The second mark needs the link back to arrangements, not just "the liquid is more ordered".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-entropy-change--01-so3-entropy.webp" width="900" height="604" alt="Stacked bar chart of standard entropies. Reactants: 2SO2 at 2 times 248.1 = 496.2 plus O2 at 205.0 gives 701.2. Products: 2SO3 at 2 times 256.8 = 513.6. The entropy change for 2SO2 + O2 giving 2SO3 is 513.6 minus 701.2 = -187.6 J per K per mole." loading="lazy">
+  <figcaption>ΔS⦵ for 2SO₂ + O₂ → 2SO₃: products 513.6 − reactants 701.2 = −187.6 J K⁻¹ mol⁻¹.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Treating elements as zero.** S⦵(O₂) = 205.0 J K⁻¹ mol⁻¹ must be included.
