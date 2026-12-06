@@ -54,6 +54,11 @@ and electrophoresis "on mixtures of amino acids and dipeptides at varying pHs".
 - Zwitterions explain **high melting points** (ionic attractions in the solid) and **solubility in
   water**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-amino-acids--01-species-by-ph.webp" width="900" height="530" alt="Three boxes in order of increasing pH: at low pH the amino acid is +H3NCH(R)COOH with overall charge +1; at the isoelectric point it is the zwitterion +H3NCH(R)COO- with charge 0; at high pH it is H2NCH(R)COO- with overall charge minus 1." loading="lazy">
+  <figcaption>Species of an amino acid H₂NCH(R)COOH: +1 at low pH, the zwitterion (0) at the isoelectric point, −1 at high pH.</figcaption>
+</figure>
+
 ## The isoelectric point
 
 - Definition: the **pH at which the amino acid has no overall charge** (exists as the zwitterion).

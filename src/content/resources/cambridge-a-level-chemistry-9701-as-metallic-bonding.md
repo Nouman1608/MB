@@ -78,6 +78,11 @@ Going **down Group 1**, the opposite happens. Each ion still carries a +1 charge
 
 A common weak answer says "magnesium has stronger metallic bonds" with no reason. That is a restatement of the question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-metallic-bonding--01-melting-points.webp" width="900" height="631" alt="Two bar charts of melting points. Na 98, Mg 650, Al 660 degrees Celsius, with ions 1+, 2+, 3+ and 1, 2, 3 delocalised electrons. Li 181, Na 98, K 63 degrees Celsius, all 1+ with one delocalised electron but increasingly large ions." loading="lazy">
+  <figcaption>Melting points: higher charge and more delocalised electrons strengthen the bond; larger ions weaken it.</figcaption>
+</figure>
+
 ## Using the model to explain conductivity
 
 Metals conduct electricity because the **delocalised electrons are mobile**. When a potential difference is applied, the electrons move through the lattice towards the positive terminal, carrying charge. This works in both the solid and the liquid, because melting does not remove the delocalised electrons. The metal ions themselves do not move in the solid; it is the electrons that carry the current. This is the key contrast with an ionic compound, where the ions carry the charge and so conduction only happens once the ions are free to move.

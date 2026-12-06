@@ -76,6 +76,11 @@ SO3 + 2NaOH -> Na2SO4 + H2O
 
 Why basic: O²⁻ accepts protons (O²⁻ + H₂O → 2OH⁻). Why amphoteric: small, highly charged Al³⁺ polarises O²⁻, so Al₂O₃ has considerable covalent character.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-periodicity-of-chemical-properties-of-the-elements--01-oxide-classes.webp" width="900" height="642" alt="Na2O and MgO are basic: they form NaOH (pH 13-14) and Mg(OH)2 (9-10), react with HCl and not NaOH. Al2O3 is amphoteric: insoluble, reacts with both HCl and NaOH. SiO2 is giant covalent and insoluble. P4O10, SO2 and SO3 are acidic: they form H3PO4, H2SO3 and H2SO4, react with NaOH and not HCl." loading="lazy">
+  <figcaption>The oxides of Period 3 sorted by structure and acid-base behaviour.</figcaption>
+</figure>
+
 ## Chlorides with water
 
 | Chloride | Process | pH |

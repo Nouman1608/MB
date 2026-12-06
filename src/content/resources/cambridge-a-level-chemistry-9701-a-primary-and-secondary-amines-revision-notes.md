@@ -48,6 +48,11 @@ solutions of amines".
 | (c) | amide + LiAlH₄ | CH₃CONHCH₃ + 4[H] → CH₃CH₂NHCH₃ + H₂O | same class as the N substituents allow |
 | (d) | nitrile + LiAlH₄ or H₂/Ni | CH₃CN + 4[H] → CH₃CH₂NH₂ | primary, one carbon more than the halogenoalkane used to make the nitrile |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-primary-and-secondary-amines--01-four-routes.webp" width="900" height="634" alt="Four routes to amines. (a) CH3CH2Br with 2NH3 in ethanol, heat under pressure, gives CH3CH2NH2 and NH4Br, a primary amine. (b) CH3CH2Br with CH3CH2NH2 gives (CH3CH2)2NH and HBr, a secondary amine. (c) CH3CONHCH3 with LiAlH4 gives CH3CH2NHCH3 and H2O. (d) CH3CN with LiAlH4 or H2/Ni gives CH3CH2NH2." loading="lazy">
+  <figcaption>Four routes to amines: halogenoalkane with NH₃ (a) or a primary amine (b); amide reduction (c); nitrile reduction (d).</figcaption>
+</figure>
+
 ## Controlling substitution in routes (a) and (b)
 
 - The amine formed is itself a nucleophile, often a better one than NH₃.

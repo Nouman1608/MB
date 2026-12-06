@@ -49,6 +49,11 @@ These notes condense subtopic **9.3, Chemical periodicity of other elements** (C
 | Very high melting point, insoluble, non-conducting | Giant covalent (like Si or SiO₂) |
 | Reacts with water more vigorously than a known member of its group | Lower in the group |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-chemical-periodicity-of-other-elements--01-evidence.webp" width="900" height="716" alt="Evidence to conclusion: chloride MCl and oxide M2O mean Group 1; MCl2 and MO mean Group 2; MCl3 and M2O3 mean Group 13; XCl4 and XO2 mean Group 14. A basic oxide that reacts with acid only is a metal; an insoluble oxide reacting with acid and NaOH is amphoteric; an acidic oxide reacting with NaOH is a non-metal." loading="lazy">
+  <figcaption>Deducing group and character from the formulas and acid-base behaviour of an element's chloride and oxide.</figcaption>
+</figure>
+
 ## Predicting: five steps
 
 1. Outer electrons and highest oxidation number.

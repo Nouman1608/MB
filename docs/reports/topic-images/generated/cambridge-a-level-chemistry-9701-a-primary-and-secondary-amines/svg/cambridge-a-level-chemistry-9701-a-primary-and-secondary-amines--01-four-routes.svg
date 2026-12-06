@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" width="900" height="634" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="634" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Four routes to amines</text>
+
+<rect x="50" y="110" width="290" height="76" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="152.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">(a) CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">Br + 2NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<line x1="352" y1="154" x2="560" y2="154" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="124" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">in ethanol, heat</text>
+<text xml:space="preserve" x="456" y="142" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">under pressure</text>
+<rect x="572" y="110" width="278" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="141.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> + NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2">Br</tspan></text>
+<text xml:space="preserve" x="711" y="163.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">primary</text>
+<rect x="50" y="206" width="290" height="76" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="248.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">(b) CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">Br + CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<line x1="352" y1="250" x2="560" y2="250" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="220" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">in ethanol, heat</text>
+<text xml:space="preserve" x="456" y="238" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">in a sealed tube</text>
+<rect x="572" y="206" width="278" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="237.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">(CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">)</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NH + HBr</tspan></text>
+<text xml:space="preserve" x="711" y="259.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">secondary</text>
+<rect x="50" y="302" width="290" height="76" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="344.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">(c) CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CONHCH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2"> + 4[H]</tspan></text>
+<line x1="352" y1="346" x2="560" y2="346" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="334" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LiAlH<tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan></text>
+<rect x="572" y="302" width="278" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="333.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NHCH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2"> + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<text xml:space="preserve" x="711" y="355.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">secondary (N substituents kept)</text>
+<rect x="50" y="398" width="290" height="76" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="440.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">(d) CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CN + 4[H]</tspan></text>
+<line x1="352" y1="442" x2="560" y2="442" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LiAlH<tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-2.9"> or H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">/Ni</tspan></text>
+<rect x="572" y="398" width="278" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="429.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="711" y="451.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">primary</text>
+<rect x="50" y="516" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="548" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Routes (a) and (b) can over-substitute (excess NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> favours the primary amine); routes (c)</tspan></text>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">and (d) give a single product. LiAlH<tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3"> changes C=O to CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> and leaves the groups on N alone.</tspan></text>
+</svg>

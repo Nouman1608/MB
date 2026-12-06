@@ -84,6 +84,11 @@ Equations to know with butanoic acid:
 - Ester → (dilute NaOH, heat) → carboxylate salt + alcohol → (dilute HCl) → carboxylic acid.
 - Carboxylic acid → (LiAlH₄) → primary alcohol; → (alcohol, concentrated H₂SO₄) → ester.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-carboxylic-acids--01-route-map.webp" width="900" height="658" alt="Route map: primary alcohol with acidified K2Cr2O7 under reflux gives a carboxylic acid with the same number of carbons; a nitrile with dilute acid and heat gives a carboxylic acid; an ester with dilute NaOH and heat then dilute HCl gives a carboxylic acid and an alcohol; a carboxylic acid with LiAlH4 gives a primary alcohol; a carboxylic acid with an alcohol and concentrated H2SO4 gives an ester and water." loading="lazy">
+  <figcaption>Routes to and from carboxylic acids, with reagents and conditions.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

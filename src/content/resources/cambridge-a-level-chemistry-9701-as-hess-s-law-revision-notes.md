@@ -88,6 +88,11 @@ Memory aid: **formation is products minus reactants; combustion is reactants min
 
     ΔH(CaCO₃ → CaO + CO₂) = ΔH₁ − ΔH₂ = −17 − (−195) = +178 kJ mol⁻¹
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-hess-s-law--01-ethanol-cycle.webp" width="900" height="590" alt="Hess cycle. Elements 2C + 3H2 + 1/2 O2 form ethanol with enthalpy change of formation unknown. Both burn to 2CO2 + 3H2O: the elements with 2(-394) + 3(-286) = -1646 kJ per mole, ethanol with -1367. The enthalpy of formation is -1646 + 1367 = -279 kJ per mole." loading="lazy">
+  <figcaption>Finding ΔHf of ethanol from combustion data: −1646 − (−1367) = −279 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

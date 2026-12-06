@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Dot-and-cross conventions</text>
+
+<rect x="50" y="110" width="230" height="70" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="165" y="149.675" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Covalent bond</text>
+<line x1="292" y1="151" x2="380" y2="151" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="336" y="139" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">draw as</text>
+<rect x="392" y="110" width="458" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="621" y="138.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">shared pair in the overlap:</text>
+<text xml:space="preserve" x="621" y="161.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">one dot + one cross</text>
+<rect x="50" y="200" width="230" height="70" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="165" y="239.675" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Coordinate bond</text>
+<line x1="292" y1="241" x2="380" y2="241" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="336" y="229" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">draw as</text>
+<rect x="392" y="200" width="458" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="621" y="228.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">shared pair from one atom:</text>
+<text xml:space="preserve" x="621" y="251.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">two dots (or two crosses)</text>
+<rect x="50" y="290" width="230" height="70" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="165" y="329.67499999999995" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Double / triple bond</text>
+<line x1="292" y1="331" x2="380" y2="331" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="336" y="319" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">draw as</text>
+<rect x="392" y="290" width="458" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="621" y="318.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">two / three shared pairs</text>
+<text xml:space="preserve" x="621" y="341.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">between the same two atoms</text>
+<rect x="50" y="380" width="230" height="70" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="165" y="419.67499999999995" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ionic compound</text>
+<line x1="292" y1="421" x2="380" y2="421" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="336" y="409" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">draw as</text>
+<rect x="392" y="380" width="458" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="621" y="408.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">separate ions in square brackets,</text>
+<text xml:space="preserve" x="621" y="431.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">charge outside, top right</text>
+<rect x="50" y="492" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Show outer-shell electrons only, grouped clearly in pairs. Total electrons = sum for all</text>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">atoms, plus 1 per negative charge, minus 1 per positive charge.</text>
+</svg>

@@ -70,6 +70,11 @@ Two details worth knowing:
 - **Acylation stops after one substitution.** The –COR group deactivates the ring, so the ketone formed is less
   reactive than the starting arene.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-arenes--01-benzene-reactions.webp" width="900" height="695" alt="Benzene reacts with Cl2 and AlCl3 or Br2 and AlBr3 to give chlorobenzene or bromobenzene; with concentrated HNO3 and concentrated H2SO4 at 25 to 60 C to give nitrobenzene; with CH3Cl, AlCl3 and heat to give methylbenzene; with CH3COCl, AlCl3 and heat to give phenylethanone; and with H2 over Pt or Ni with heat to give cyclohexane." loading="lazy">
+  <figcaption>Reactions of benzene: four electrophilic substitutions (halogenation, nitration, alkylation, acylation) and hydrogenation to cyclohexane.</figcaption>
+</figure>
+
 ## Side-chain oxidation
 
 Hot alkaline KMnO₄ oxidises an alkyl side-chain attached to a benzene ring all the way to a –COO⁻ group. Adding

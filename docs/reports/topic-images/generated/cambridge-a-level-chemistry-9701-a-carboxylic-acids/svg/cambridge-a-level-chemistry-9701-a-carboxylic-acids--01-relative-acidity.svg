@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="550" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Relative acidity</text>
+
+<rect x="50" y="120" width="190" height="70" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="145" y="147.79999999999998" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">alcohol</text>
+<text xml:space="preserve" x="145" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion RO<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="145" y="232" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">charge on one O,</text>
+<text xml:space="preserve" x="145" y="254" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">intensified by</text>
+<text xml:space="preserve" x="145" y="276" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the alkyl group</text>
+<text xml:space="preserve" x="145" y="306" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">destabilised</text>
+<rect x="255" y="120" width="190" height="70" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="350" y="147.79999999999998" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">water</text>
+<text xml:space="preserve" x="350" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion OH<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<rect x="460" y="120" width="190" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="555" y="147.79999999999998" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">phenol</text>
+<text xml:space="preserve" x="555" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion C<tspan xml:space="preserve" dy="3.6" font-size="14.04">6</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="555" y="232" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">charge spread from</text>
+<text xml:space="preserve" x="555" y="254" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">one O into</text>
+<text xml:space="preserve" x="555" y="276" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ring carbons</text>
+<text xml:space="preserve" x="555" y="306" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">stabilised, less so</text>
+<rect x="665" y="120" width="190" height="70" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="760" y="147.79999999999998" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">carboxylic acid</text>
+<text xml:space="preserve" x="760" y="172.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">anion RCOO<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="760" y="232" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">charge shared</text>
+<text xml:space="preserve" x="760" y="254" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">equally by</text>
+<text xml:space="preserve" x="760" y="276" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">two O atoms</text>
+<text xml:space="preserve" x="760" y="306" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">most stabilised</text>
+<line x1="50" y1="360" x2="850" y2="360" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="50" y="392" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">weaker acid</text>
+<text xml:space="preserve" x="850" y="392" font-size="16" font-weight="700" fill="#4a5568" text-anchor="end">stronger acid</text>
+<rect x="50" y="432" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="464" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">carboxylic acid &gt; phenol &gt; water &gt; alcohol. Test with Na<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">CO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">(aq): only the carboxylic acid</tspan></text>
+<text xml:space="preserve" x="70" y="490" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">gives effervescence (CO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">).</tspan></text>
+</svg>

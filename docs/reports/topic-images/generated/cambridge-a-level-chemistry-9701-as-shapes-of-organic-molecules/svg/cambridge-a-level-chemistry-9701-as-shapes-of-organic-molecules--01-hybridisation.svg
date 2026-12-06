@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 516" width="900" height="516" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="516" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Hybridisation of carbon</text>
+
+<rect x="50" y="115" width="240" height="215" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="170" y="181.275" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">4 atoms bonded</text>
+<text xml:space="preserve" x="170" y="204.22500000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">sp<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="170" y="227.175" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">tetrahedral, 109.5°</text>
+<text xml:space="preserve" x="170" y="250.125" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">0 spare p orbitals</text>
+<text xml:space="preserve" x="170" y="273.07500000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">four σ</text>
+<rect x="320" y="115" width="240" height="215" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="440" y="181.275" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">3 atoms bonded</text>
+<text xml:space="preserve" x="440" y="204.22500000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">sp<tspan xml:space="preserve" dy="-6.8" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="440" y="227.175" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">trigonal planar, 120°</text>
+<text xml:space="preserve" x="440" y="250.125" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 spare p orbital</text>
+<text xml:space="preserve" x="440" y="273.07500000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">three σ + one π</text>
+<rect x="590" y="115" width="240" height="215" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="710" y="181.275" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">2 atoms bonded</text>
+<text xml:space="preserve" x="710" y="204.22500000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">sp</text>
+<text xml:space="preserve" x="710" y="227.175" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">linear, 180°</text>
+<text xml:space="preserve" x="710" y="250.125" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2 spare p orbitals</text>
+<text xml:space="preserve" x="710" y="273.07500000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">two σ + two π</text>
+<rect x="50" y="372" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="404" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Promote one 2s electron to 2p, then mix the 2s orbital with three, two or one 2p orbitals;</text>
+<text xml:space="preserve" x="70" y="430" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the hybrids spread as far apart as possible. A π bond is formed by sideways overlap of the</text>
+<text xml:space="preserve" x="70" y="456" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">spare p orbitals.</text>
+</svg>

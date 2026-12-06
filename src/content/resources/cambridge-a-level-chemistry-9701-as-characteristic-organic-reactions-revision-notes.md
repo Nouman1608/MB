@@ -44,6 +44,11 @@ Heterolytic:  C2H5-Br -> C2H5+ + Br-            one atom keeps both electrons ->
 
 **Free radical**: a species with an unpaired electron.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-characteristic-organic-reactions--01-bond-fission.webp" width="900" height="480" alt="Homolytic fission of Cl-Cl gives two chlorine free radicals, each atom keeping one electron. Heterolytic fission of C2H5-Br gives C2H5+ and Br-, one atom keeping both electrons." loading="lazy">
+  <figcaption>Homolytic fission gives two radicals; heterolytic fission gives two ions.</figcaption>
+</figure>
+
 ## Radical chain stages (ethane + bromine, UV)
 
 ```

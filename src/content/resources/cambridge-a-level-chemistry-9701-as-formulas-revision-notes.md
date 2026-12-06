@@ -72,6 +72,11 @@ From the Periodic Table: Group 1 → 1+, Group 2 → 2+, Al → 3+, Group 15 →
 | Sodium hydrogencarbonate | NaHCO₃ |
 | Silver phosphate | Ag₃PO₄ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-formulas--01-ionic-formulas.webp" width="900" height="575" alt="Ca2+ with PO4 3-: lowest common multiple of 2 and 3 is 6, so 3 Ca and 2 PO4, giving Ca3(PO4)2. NH4+ with SO4 2-: 2 NH4 and 1 SO4, giving (NH4)2SO4. Zn2+ with NO3-: 1 Zn and 2 NO3, giving Zn(NO3)2." loading="lazy">
+  <figcaption>Writing ionic formulas from the lowest common multiple of the charges.</figcaption>
+</figure>
+
 ## Equations
 
 - Balance with coefficients only; never change subscripts.

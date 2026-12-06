@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 631" width="900" height="631" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="631" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Melting points and the strength of metallic bonding</text>
+
+<rect x="50" y="105" width="370" height="340" rx="12" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="235" y="132" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Na → Mg → Al: charge and electrons increase</text>
+<line x1="70" y1="400" x2="400" y2="400" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="90" y="370.6" width="70" height="29.4" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="125" y="362.6" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">98 °C</text>
+<text xml:space="preserve" x="125" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<text xml:space="preserve" x="125" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1+, 1 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="195" y="205" width="70" height="195" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="230" y="197" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">650 °C</text>
+<text xml:space="preserve" x="230" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<text xml:space="preserve" x="230" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">2+, 2 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="300" y="202" width="70" height="198" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="335" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">660 °C</text>
+<text xml:space="preserve" x="335" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Al</text>
+<text xml:space="preserve" x="335" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">3+, 3 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="480" y="105" width="370" height="340" rx="12" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="665" y="132" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Li → Na → K: same charge, larger ions</text>
+<line x1="500" y1="400" x2="830" y2="400" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="520" y="345.7" width="70" height="54.3" fill="#2b5a9a" opacity="0.85"/>
+<text xml:space="preserve" x="555" y="337.7" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">181 °C</text>
+<text xml:space="preserve" x="555" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Li</text>
+<text xml:space="preserve" x="555" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1+, 1 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="625" y="370.6" width="70" height="29.4" fill="#2b5a9a" opacity="0.85"/>
+<text xml:space="preserve" x="660" y="362.6" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">98 °C</text>
+<text xml:space="preserve" x="660" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<text xml:space="preserve" x="660" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1+, 1 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="730" y="381.1" width="70" height="18.9" fill="#2b5a9a" opacity="0.85"/>
+<text xml:space="preserve" x="765" y="373.1" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">63 °C</text>
+<text xml:space="preserve" x="765" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">K</text>
+<text xml:space="preserve" x="765" y="440" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1+, 1 e<tspan xml:space="preserve" dy="-5.4" font-size="13.7" font-weight="700">−</tspan></text>
+<rect x="50" y="487" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="519" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Attraction is stronger with a higher ion charge, more delocalised electrons per atom and a</text>
+<text xml:space="preserve" x="70" y="545" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">smaller ion. Across Period 3 the jump from Na to Mg is large and the rise from Mg to Al is</text>
+<text xml:space="preserve" x="70" y="571" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">small.</text>
+</svg>

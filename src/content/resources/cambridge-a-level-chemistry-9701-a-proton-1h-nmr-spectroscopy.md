@@ -104,6 +104,11 @@ CH₃ and a C=O carbon, so n = 3 and it is a **quartet**.
 **O–H and N–H protons are usually left out of the count.** Their rapid exchange normally removes the coupling,
 so they appear as broad singlets and do not split their neighbours.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-proton-1h-nmr-spectroscopy--01-chloroethane-spectrum.webp" width="900" height="610" alt="Predicted proton NMR spectrum of chloroethane CH3CH2Cl on a delta ppm axis. A triplet for the CH3 group, 3H, lies in the 0.9 to 1.7 region; a quartet for the CH2 group, 2H, lies in the 3.2 to 4.0 region because it is next to Cl." loading="lazy">
+  <figcaption>Chloroethane: CH₃ gives a 3H triplet (0.9–1.7) and CH₂ a 2H quartet (3.2–4.0).</figcaption>
+</figure>
+
 ## Full predictions for four molecules
 
 **Methyl propanoate, CH₃CH₂COOCH₃**

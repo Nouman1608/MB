@@ -131,6 +131,11 @@ to oxygen, to a halogen or next to a carbonyl group. Nitrile carbons (100–125)
 alkene/arene range. When a peak falls in an overlap, use the molecular formula to rule options out: no
 halogen in the formula means no C–X carbon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-carbon-13-nmr-spectroscopy--01-shift-regions.webp" width="900" height="690" alt="Horizontal delta scale in ppm, 220 at the left to 0 (TMS) at the right, with bars for each region: sp3 alkyl carbon 0 to 50; sp3 carbon bonded to a halogen, next to C=O or bonded to oxygen 30 to 70; nitrile carbon 100 to 125; alkene or arene carbon 110 to 160; carboxylic acid or ester carbon 160 to 185; aldehyde or ketone carbon 190 to 220." loading="lazy">
+  <figcaption>Carbon-13 shift regions (δ/ppm): ketone and aldehyde C=O at 190–220, acid and ester C=O at 160–185.</figcaption>
+</figure>
+
 ## Worked example 1: from spectrum to possible structures
 
 **Data.** Compound **A**, C₃H₆O₂, gives three peaks: one in the 160–185 region, one in the 50–70 region and

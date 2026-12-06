@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bond energies: H<tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2"> + Cl</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2"> → 2HCl</tspan></text>
+
+<line x1="100" y1="340" x2="360" y2="340" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="320" y1="170.5" x2="630" y2="170.5" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="590" y1="386" x2="840" y2="386" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<text xml:space="preserve" x="105" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g) + Cl</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g)</tspan></text>
+<text xml:space="preserve" x="325" y="156.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">2H(g) + 2Cl(g)</text>
+<text xml:space="preserve" x="595" y="414" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">2HCl(g)</text>
+<line x1="340" y1="337" x2="340" y2="173.5" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="326" y="250.9875" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">bonds broken</text>
+<text xml:space="preserve" x="326" y="270.3625" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">436 + 242 = +678</text>
+<line x1="610" y1="173.5" x2="610" y2="383" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="624" y="273.9875" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">bonds formed</text>
+<text xml:space="preserve" x="624" y="293.3625" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">2 × 431 = −862</text>
+<line x1="100" y1="386" x2="590" y2="386" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="200" y1="343" x2="200" y2="383" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="214" y="368.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ΔH = −184</text>
+<rect x="50" y="508" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="540" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔH = Σ(bonds broken) − Σ(bonds formed) = 678 − 862 = −184 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Breaking bonds is</tspan></text>
+<text xml:space="preserve" x="70" y="566" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">endothermic; making bonds is exothermic. Heights drawn to scale.</text>
+</svg>

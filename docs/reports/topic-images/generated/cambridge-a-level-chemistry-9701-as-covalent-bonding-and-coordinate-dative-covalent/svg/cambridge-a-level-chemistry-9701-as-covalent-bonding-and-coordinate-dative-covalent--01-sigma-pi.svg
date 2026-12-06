@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="496" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Counting sigma and pi bonds</text>
+
+<rect x="50" y="120" width="240" height="190" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="170" y="181.75" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">single bond</text>
+<text xml:space="preserve" x="170" y="207.4" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">1 σ</text>
+<text xml:space="preserve" x="170" y="233.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. H<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">, HCl</tspan></text>
+<text xml:space="preserve" x="170" y="258.7" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">C–C 0.154 nm</text>
+<rect x="320" y="120" width="240" height="190" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="440" y="181.75" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">double bond</text>
+<text xml:space="preserve" x="440" y="207.4" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">1 σ + 1 π</text>
+<text xml:space="preserve" x="440" y="233.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. O<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="440" y="258.7" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">C=C 0.134 nm</text>
+<rect x="590" y="120" width="240" height="190" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="710" y="181.75" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">triple bond</text>
+<text xml:space="preserve" x="710" y="207.4" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">1 σ + 2 π</text>
+<text xml:space="preserve" x="710" y="233.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. N<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="710" y="258.7" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">C≡C 0.120 nm</text>
+<rect x="50" y="352" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="384" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Every bond has one σ bond (direct overlap); each extra shared pair is a π bond (sideways</text>
+<text xml:space="preserve" x="70" y="410" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">overlap of p orbitals). More shared pairs give a shorter, stronger bond; a π bond is weaker</text>
+<text xml:space="preserve" x="70" y="436" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">than a σ bond.</text>
+</svg>

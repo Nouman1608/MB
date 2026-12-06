@@ -80,6 +80,11 @@ Data (kJ mol⁻¹): ΔH<sub>f</sub> = −635; ΔH<sub>at</sub>(Ca) = +178; IE₁
 3. ΔH<sub>latt</sub> = −635 − 2823
 4. ΔH<sub>latt</sub>(CaO) = **−3458 kJ mol⁻¹**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-lattice-energy-and-born-haber-cycles--01-cao-cycle.webp" width="900" height="710" alt="Energy-level Born-Haber cycle for CaO. From Ca(s) and half O2(g): atomisation of Ca +178; IE1 +590; IE2 +1150; atomisation of O +248; first electron affinity of O -141; second electron affinity +798, reaching Ca2+(g) and O2-(g) at +2823; lattice energy -3458 reaches CaO(s) at the enthalpy of formation, -635 kJ per mole." loading="lazy">
+  <figcaption>Born–Haber cycle for CaO: steps +178, +590, +1150, +248, −141, +798 sum to +2823; lattice energy = −635 − 2823 = −3458 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Lattice energy: charge and radius
 
 | Change | Effect on magnitude of ΔH<sub>latt</sub> |

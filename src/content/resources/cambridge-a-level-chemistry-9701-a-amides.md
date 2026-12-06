@@ -97,6 +97,11 @@ which turns damp red litmus paper blue. A volatile amine from an N-substituted a
 so the litmus test shows that nitrogen was present, and the identity of the amine shows which kind
 of amide it was.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-amides--01-hydrolysis.webp" width="900" height="486" alt="N-methylethanamide CH3CONHCH3 heated under reflux with aqueous HCl gives CH3COOH and CH3NH3+ Cl-; heated under reflux with aqueous NaOH it gives CH3COONa and CH3NH2." loading="lazy">
+  <figcaption>Hydrolysis of CH₃CONHCH₃ under reflux: acid gives the carboxylic acid and an ammonium salt; alkali gives the carboxylate salt and the amine.</figcaption>
+</figure>
+
 ## Reduction with LiAlH₄
 
 LiAlH₄ reduces the **C=O group to CH₂**. The nitrogen keeps whatever groups it had:

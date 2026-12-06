@@ -76,6 +76,11 @@ Condensed for revision. For worked examples and the experimental method, read th
 
 **Sense check:** 1 mol of ideal gas occupies about 22.4 dm³ at 273 K and 101 kPa, and 24.0 dm³ at room conditions (data booklet values).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-gaseous-state--01-ideal-gas-units.webp" width="900" height="638" alt="Unit conversions for pV = nRT: pressure kPa times 10^3 gives Pa; volume dm3 times 10^-3 or cm3 times 10^-6 gives m3; temperature in degrees Celsius plus 273 gives kelvin; mass in g divided by M gives moles." loading="lazy">
+  <figcaption>Convert to Pa, m³, K and mol before using pV = nRT.</figcaption>
+</figure>
+
 ## Determining Mr of a volatile liquid
 
 1. Weigh a small syringe of liquid; inject some into a heated gas syringe; reweigh.

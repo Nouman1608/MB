@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="480" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two ways a covalent bond can break</text>
+
+<rect x="50" y="120" width="270" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="165.5" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cl–Cl</text>
+<line x1="332" y1="166" x2="570" y2="166" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="136" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">homolytic fission</text>
+<text xml:space="preserve" x="451" y="154" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">each atom keeps one electron</text>
+<rect x="582" y="120" width="268" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="152" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Cl• + Cl•</text>
+<text xml:space="preserve" x="716" y="179" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">two free radicals</text>
+<rect x="50" y="230" width="270" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="275.5" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">C<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">5</tspan><tspan xml:space="preserve" dy="-4">–Br</tspan></text>
+<line x1="332" y1="276" x2="570" y2="276" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="246" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">heterolytic fission</text>
+<text xml:space="preserve" x="451" y="264" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">one atom keeps both electrons</text>
+<rect x="582" y="230" width="268" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="262" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">C<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">5</tspan><tspan xml:space="preserve" dy="-12" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8"> + Br</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="716" y="289" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">two ions</text>
+<rect x="50" y="362" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="394" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A free radical is a species with an unpaired electron. Radicals are made in the initiation</text>
+<text xml:space="preserve" x="70" y="420" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">step of a chain reaction; ions form when a bond breaks heterolytically.</text>
+</svg>

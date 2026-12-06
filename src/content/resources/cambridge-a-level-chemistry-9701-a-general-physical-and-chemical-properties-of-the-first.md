@@ -104,6 +104,11 @@ When sketching, label the axes, keep the lobes symmetrical about the nucleus, an
 whether the lobes lie on or between the axes. Placing the 3d<sub>xy</sub> lobes along the axes
 is the most common error; that describes a different d orbital.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-general-physical-and-chemical-properties-of-the-first--01-d-orbital-shapes.webp" width="900" height="604" alt="Two orbital sketches with labelled axes. 3dxy has four lobes in the xy plane lying between the x and y axes. 3dz2 has two lobes along the z axis and a ring around the nucleus in the xy plane." loading="lazy">
+  <figcaption>The 3dxy orbital has four lobes between the x and y axes; the 3dz² orbital has two lobes along z and a ring in the xy plane.</figcaption>
+</figure>
+
 ## The four characteristic properties
 
 | Property | Example |

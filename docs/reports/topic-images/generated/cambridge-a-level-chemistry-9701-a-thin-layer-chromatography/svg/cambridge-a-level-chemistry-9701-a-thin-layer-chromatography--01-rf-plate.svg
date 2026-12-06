@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Rf values from a TLC plate</text>
+
+<rect x="250" y="100" width="260" height="380" rx="6" fill="#f4f1e6" stroke="#1e2a44" stroke-width="3"/>
+<line x1="250" y1="440" x2="510" y2="440" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="250" y1="140" x2="510" y2="140" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text xml:space="preserve" x="520" y="445" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">baseline</text>
+<text xml:space="preserve" x="520" y="145" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">solvent front</text>
+<ellipse cx="330" cy="365" rx="22" ry="15" fill="#b5602e" opacity="0.85" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="330" y="370" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">X</text>
+<ellipse cx="430" cy="230" rx="22" ry="15" fill="#b5602e" opacity="0.85" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="430" y="235" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Y</text>
+<line x1="215" y1="440" x2="215" y2="140" stroke="#1e2a44" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="205" y="290" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">6.0 cm</text>
+<line x1="283" y1="440" x2="283" y2="365" stroke="#2b5a9a" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="383" y1="440" x2="383" y2="230" stroke="#2b5a9a" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="560" y="235" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Y: 4.2 cm, Rf = 4.2 / 6.0 = 0.70</text>
+<text xml:space="preserve" x="560" y="370" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">X: 1.5 cm, Rf = 1.5 / 6.0 = 0.25</text>
+<text xml:space="preserve" x="560" y="397" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">X is the more polar compound (held</text>
+<text xml:space="preserve" x="560" y="417" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">back more on polar aluminium oxide)</text>
+<rect x="50" y="522" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="554" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Rf = distance from baseline to centre of spot ÷ distance from baseline to solvent front. No</text>
+<text xml:space="preserve" x="70" y="580" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">units; between 0 and 1.</text>
+</svg>

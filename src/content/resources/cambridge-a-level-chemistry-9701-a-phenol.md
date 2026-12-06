@@ -69,6 +69,11 @@ phenol. A question that asks for "the conditions" for each step expects both tem
 Adding a strong acid to sodium phenoxide solution re-forms phenol, which is only slightly soluble in water, so the
 solution turns cloudy. This reversibility is a useful observation in practical questions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-phenol--01-five-reactions.webp" width="900" height="710" alt="Phenol C6H5OH reacts with NaOH(aq) to give C6H5ONa and water; with sodium to give C6H5ONa and hydrogen; with a diazonium ion in cold NaOH(aq) to give the azo compound C6H5N=NC6H4OH; with dilute nitric acid at room temperature to give HOC6H4NO2; and with bromine water to give C6H2Br3OH and 3HBr." loading="lazy">
+  <figcaption>Five reactions of phenol with their reagents, observations and products.</figcaption>
+</figure>
+
 ## Explaining acidity: build the chain
 
 A complete answer for "explain the relative acidities of water, phenol and ethanol" has four links:

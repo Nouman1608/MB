@@ -89,6 +89,11 @@ the free amine and forming an ammonium ion:
 
 Adding the two steps (with Br⁻ and NH₄⁺ written together as NH₄Br) gives the overall equation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-primary-amines--01-mechanism.webp" width="900" height="516" alt="Step 1: the lone pair on N of NH3 attacks the delta-plus carbon of CH3CH2Cl and Cl- leaves, giving CH3CH2NH3+. Step 2: a second NH3 removes H+, giving CH3CH2NH2 (ethylamine) and NH4+." loading="lazy">
+  <figcaption>The two steps of the reaction of a halogenoalkane with excess ammonia.</figcaption>
+</figure>
+
 ## Reactivity of different halogenoalkanes
 
 The rate depends on how easily the C–X bond breaks. From the data booklet, average bond energies are

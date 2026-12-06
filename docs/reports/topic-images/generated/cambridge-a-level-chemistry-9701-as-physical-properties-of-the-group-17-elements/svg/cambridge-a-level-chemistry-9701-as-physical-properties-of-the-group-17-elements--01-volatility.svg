@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 566" width="900" height="566" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="566" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Group 17: Cl<tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2">, Br</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2"> and I</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan></text>
+
+<rect x="50" y="115" width="250" height="205" rx="12" fill="#e4efd3" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="164.79999999999998" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="175" y="187.75" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">gas</text>
+<text xml:space="preserve" x="175" y="210.7" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">pale yellow-green</text>
+<text xml:space="preserve" x="175" y="233.64999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">34 electrons</text>
+<text xml:space="preserve" x="175" y="256.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m.p. −101 °C</text>
+<text xml:space="preserve" x="175" y="279.55" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">b.p. −34 °C</text>
+<rect x="325" y="115" width="250" height="205" rx="12" fill="#f3dccd" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="164.79999999999998" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Br<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="450" y="187.75" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">liquid</text>
+<text xml:space="preserve" x="450" y="210.7" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">dark red-brown</text>
+<text xml:space="preserve" x="450" y="233.64999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">70 electrons</text>
+<text xml:space="preserve" x="450" y="256.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m.p. −7 °C</text>
+<text xml:space="preserve" x="450" y="279.55" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">b.p. 59 °C</text>
+<rect x="600" y="115" width="250" height="205" rx="12" fill="#dcd9e6" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="725" y="164.79999999999998" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">I<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="725" y="187.75" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">solid</text>
+<text xml:space="preserve" x="725" y="210.7" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">shiny grey-black</text>
+<text xml:space="preserve" x="725" y="233.64999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">106 electrons</text>
+<text xml:space="preserve" x="725" y="256.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m.p. 114 °C</text>
+<text xml:space="preserve" x="725" y="279.55" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">b.p. 184 °C</text>
+<line x1="60" y1="365" x2="840" y2="365" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="355" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">volatility decreases; colour darkens</text>
+<rect x="50" y="422" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="454" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Simple molecular: melting and boiling overcome forces between molecules only. More electrons</text>
+<text xml:space="preserve" x="70" y="480" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">give stronger instantaneous dipole-induced dipole forces, so the boiling and melting points</text>
+<text xml:space="preserve" x="70" y="506" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">rise down the group.</text>
+</svg>

@@ -80,6 +80,11 @@ Condensed for revision. For full explanations and annotated model answers, read 
 - **Ion size in isoelectronic ions:** more protons for the same number of electrons means a smaller ion. Size order: O²⁻ > F⁻ > Na⁺ > Mg²⁺.
 - Lattice energy calculations are A Level (Topic 23), not needed here.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-ionic-bonding--01-ion-strength.webp" width="900" height="636" alt="Four isoelectronic ions with 10 electrons each shrink as proton number rises: O2- (8 protons), F- (9), Na+ (11), Mg2+ (12). Below, MgO has 2+/2- charges and smaller ions and melts at about 2850 degrees Celsius; NaCl has 1+/1- charges and larger ions and melts at 801 degrees Celsius." loading="lazy">
+  <figcaption>Ion size and charge: more protons shrink isoelectronic ions, and MgO melts far higher than NaCl.</figcaption>
+</figure>
+
 ## Exam traps
 
 - "Transfer of electrons" is **not** the definition of an ionic bond.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A cell made from Al<tspan xml:space="preserve" dy="-12.4" font-size="30.2" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="12.4">/Al and Pb</tspan><tspan xml:space="preserve" dy="-12.4" font-size="30.2" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="12.4">/Pb</tspan></text>
+
+<rect x="92" y="360" width="246" height="118" fill="#e4ecf3"/>
+<path d="M90,290 L90,480 L340,480 L340,290" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="562" y="360" width="246" height="118" fill="#e9e9e4"/>
+<path d="M560,290 L560,480 L810,480 L810,290" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="195" y="190" width="30" height="250" rx="3" fill="#b8c2c9" stroke="#1e2a44" stroke-width="3"/>
+<rect x="665" y="190" width="30" height="250" rx="3" fill="#7a7f86" stroke="#1e2a44" stroke-width="3"/>
+<path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#1e2a44" stroke-width="26" stroke-linejoin="round"/><path d="M300,410 L300,262 Q300,244 322,244 L578,244 Q600,244 600,262 L600,410" fill="none" stroke="#ffffff" stroke-width="18" stroke-linejoin="round"/>
+<text xml:space="preserve" x="450" y="219" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">salt bridge</text>
+<path d="M210,190 L210,150 L395,150 M505,150 L680,150 L680,190" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<circle cx="450" cy="150" r="40" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<text xml:space="preserve" x="450" y="160" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">V</text>
+<line x1="250" y1="150" x2="340" y2="150" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="300" y="134" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<line x1="550" y1="150" x2="640" y2="150" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="600" y="134" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="450" y="96" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">E⦵cell = −0.13 − (−1.66) = +1.53 V</text>
+<text xml:space="preserve" x="215" y="508" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Al(s) in 1.00 mol dm<tspan xml:space="preserve" dy="-6" font-size="11.7">−3</tspan><tspan xml:space="preserve" dy="6"> Al</tspan><tspan xml:space="preserve" dy="-6" font-size="14.6" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6">(aq)</tspan></text>
+<text xml:space="preserve" x="685" y="508" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Pb(s) in 1.00 mol dm<tspan xml:space="preserve" dy="-6" font-size="11.7">−3</tspan><tspan xml:space="preserve" dy="6"> Pb</tspan><tspan xml:space="preserve" dy="-6" font-size="14.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6">(aq)</tspan></text>
+<text xml:space="preserve" x="215" y="540" font-size="16.5" font-weight="700" fill="#2b5a9a" text-anchor="middle">negative: oxidation</text>
+<text xml:space="preserve" x="215" y="564" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">E⦵ = −1.66 V</text>
+<text xml:space="preserve" x="685" y="540" font-size="16.5" font-weight="700" fill="#b5602e" text-anchor="middle">positive: reduction</text>
+<text xml:space="preserve" x="685" y="564" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">E⦵ = −0.13 V</text>
+<rect x="50" y="598" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons flow in the external wire from the negative electrode (Al) to the positive</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">electrode (Pb). Overall: 2Al + 3Pb<tspan xml:space="preserve" dy="-6.6" font-size="16.1" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.6"> → 2Al</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.1" font-weight="700">3+</tspan><tspan xml:space="preserve" dy="6.6"> + 3Pb (n = 6).</tspan></text>
+</svg>

@@ -90,6 +90,11 @@ An explanation written for one of these trends can be adapted for the others: ch
 
 **Bond polarity ranking (C 2.6):** C–F 1.4 > C–Cl 0.6 > C–Br 0.4 > C–I 0.1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-electronegativity-and-bonding--01-difference-scale.webp" width="900" height="636" alt="Number line of electronegativity difference. Cl-Cl and H-H have difference 0 (non-polar covalent); H-Cl 1.0 and O-H 1.2 are polar covalent; MgO 2.1, NaCl 2.3 and KF 3.2 are ionic, with the boundary at roughly 2 and no sharp cut-off." loading="lazy">
+  <figcaption>Electronegativity difference and bond type, with the worked values from the notes.</figcaption>
+</figure>
+
 ## Model comparison answers
 
 **F more electronegative than Cl**

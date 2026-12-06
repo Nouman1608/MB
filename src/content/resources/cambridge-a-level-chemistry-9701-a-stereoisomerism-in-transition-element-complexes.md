@@ -83,6 +83,11 @@ A quick count for [MA₂B₂] in each shape:
 | square planar | 2 (cis, trans) |
 | octahedral [MA₄B₂] | 2 (cis, trans) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-stereoisomerism-in-transition-element-complexes--01-cis-trans.webp" width="900" height="686" alt="Two square planar [Pt(NH3)2Cl2] isomers. In cis, the two Cl ligands are adjacent at 90 degrees and the bond dipoles do not cancel, so it is polar. In trans, the two Cl ligands are opposite at 180 degrees and the dipoles cancel, so it is non-polar." loading="lazy">
+  <figcaption>cis- and trans-[Pt(NH₃)₂Cl₂]: the cis isomer is polar; in the trans isomer the bond dipoles cancel.</figcaption>
+</figure>
+
 ## Optical isomerism
 
 A complex shows optical isomerism when it is **chiral**: it is **not superimposable on its mirror image**.

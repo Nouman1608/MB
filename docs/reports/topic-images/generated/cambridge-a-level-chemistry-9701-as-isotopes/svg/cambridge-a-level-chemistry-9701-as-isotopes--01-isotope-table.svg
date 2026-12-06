@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Isotopes: same protons, different neutrons</text>
+
+<text xml:space="preserve" x="50" y="164" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">hydrogen</text>
+<rect x="190" y="110" width="200" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="136.725" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">1</tspan><tspan xml:space="preserve" dy="6.8">H</tspan></text>
+<text xml:space="preserve" x="290" y="159.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 p, 0 n</text>
+<text xml:space="preserve" x="290" y="182.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="410" y="110" width="200" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="510" y="136.725" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="6.8">H (D)</tspan></text>
+<text xml:space="preserve" x="510" y="159.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 p, 1 n</text>
+<text xml:space="preserve" x="510" y="182.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="630" y="110" width="200" height="90" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="136.725" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">H (T)</tspan></text>
+<text xml:space="preserve" x="730" y="159.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 p, 2 n</text>
+<text xml:space="preserve" x="730" y="182.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<text xml:space="preserve" x="50" y="284" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">carbon</text>
+<rect x="190" y="230" width="200" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="256.72499999999997" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">12</tspan><tspan xml:space="preserve" dy="6.8">C</tspan></text>
+<text xml:space="preserve" x="290" y="279.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 p, 6 n</text>
+<text xml:space="preserve" x="290" y="302.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="410" y="230" width="200" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="510" y="256.72499999999997" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">13</tspan><tspan xml:space="preserve" dy="6.8">C</tspan></text>
+<text xml:space="preserve" x="510" y="279.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 p, 7 n</text>
+<text xml:space="preserve" x="510" y="302.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="630" y="230" width="200" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="256.72499999999997" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">14</tspan><tspan xml:space="preserve" dy="6.8">C</tspan></text>
+<text xml:space="preserve" x="730" y="279.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 p, 8 n</text>
+<text xml:space="preserve" x="730" y="302.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">6 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<text xml:space="preserve" x="50" y="404" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">chlorine</text>
+<rect x="190" y="350" width="200" height="90" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="376.72499999999997" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">35</tspan><tspan xml:space="preserve" dy="6.8">Cl</tspan></text>
+<text xml:space="preserve" x="290" y="399.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">17 p, 18 n</text>
+<text xml:space="preserve" x="290" y="422.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">17 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="410" y="350" width="200" height="90" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="510" y="376.72499999999997" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">37</tspan><tspan xml:space="preserve" dy="6.8">Cl</tspan></text>
+<text xml:space="preserve" x="510" y="399.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">17 p, 20 n</text>
+<text xml:space="preserve" x="510" y="422.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">17 e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> (atom)</tspan></text>
+<rect x="50" y="492" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Neutrons = mass number − proton number. Isotopes of an element have the same number of</text>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">protons (and electrons in the atom), so the same chemical properties, but different masses.</text>
+</svg>

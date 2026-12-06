@@ -66,6 +66,11 @@ subtopic 32.2 Phenol.
 | diazonium salt | yellow-orange colour or precipitate |
 | Br₂(aq) | orange colour lost; white precipitate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-phenol--01-five-reactions.webp" width="900" height="710" alt="Phenol C6H5OH reacts with NaOH(aq) to give C6H5ONa and water; with sodium to give C6H5ONa and hydrogen; with a diazonium ion in cold NaOH(aq) to give the azo compound C6H5N=NC6H4OH; with dilute nitric acid at room temperature to give HOC6H4NO2; and with bromine water to give C6H2Br3OH and 3HBr." loading="lazy">
+  <figcaption>Five reactions of phenol with their reagents, observations and products.</figcaption>
+</figure>
+
 ## Acidity
 
 **Order:** phenol > water > ethanol. Phenol is weaker than carboxylic acids: **no CO₂** with carbonates.

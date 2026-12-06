@@ -115,6 +115,11 @@ Hydroxynitriles hydrolyse in the same way, keeping their OH group:
 
 More on the acid products is in the [Carboxylic acids study guide](/resources/cambridge-a-level-chemistry-9701-as-carboxylic-acids/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-nitriles-and-hydroxynitriles--01-three-reactions.webp" width="900" height="570" alt="CH3CH2Br with KCN in ethanol and heat gives the nitrile CH3CH2CN by nucleophilic substitution. CH3CHO with HCN and KCN catalyst gives CH3CH(OH)CN by nucleophilic addition. CH3CH2CN with dilute acid and heat, or dilute alkali and heat then acidify, gives CH3CH2COOH by hydrolysis." loading="lazy">
+  <figcaption>Making nitriles and hydroxynitriles, and hydrolysing a nitrile to a carboxylic acid.</figcaption>
+</figure>
+
 ## Predicting products for unfamiliar molecules
 
 Examiners often use a starting material you have not met. Apply the same rule each time: CN⁻ replaces a

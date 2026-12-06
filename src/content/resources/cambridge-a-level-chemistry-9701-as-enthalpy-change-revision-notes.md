@@ -73,6 +73,11 @@ Standard conditions (this syllabus): **298 K and 101 kPa**, shown by ⦵.
 
     broken: 436 + 242 = 678;   formed: 2 × 431 = 862;   ΔH_r = −184 kJ mol⁻¹
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-enthalpy-change--01-bond-energy-cycle.webp" width="900" height="626" alt="Energy diagram for H2 plus Cl2 giving 2HCl. Breaking bonds costs 436 plus 242 equals 678 kJ to reach 2H plus 2Cl atoms; forming 2 H-Cl bonds releases 2 times 431 equals 862 kJ. The overall enthalpy change is minus 184 kJ per mole." loading="lazy">
+  <figcaption>Bond-energy cycle for H₂ + Cl₂ → 2HCl: +678 to break bonds, −862 to make them, ΔH = −184 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Experimental ΔH
 
     q = mcΔT          ΔH = −mcΔT / n

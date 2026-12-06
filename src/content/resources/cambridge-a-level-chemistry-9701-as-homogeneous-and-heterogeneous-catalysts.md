@@ -93,6 +93,11 @@ Read these four things from any pathway diagram:
 - Whether the catalysed route involves an intermediate (a trough between humps).
 - The values of Eₐ for each route, and ΔH, if a scale is given.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-homogeneous-and-heterogeneous-catalysts--01-pathway.webp" width="900" height="666" alt="Reaction pathway diagram of enthalpy against progress of reaction. The uncatalysed route has one high hump at +180 kJ per mole. The catalysed route has two lower humps at +95 and +70 with a trough between. Both end at the same products, 50 kJ per mole below the reactants." loading="lazy">
+  <figcaption>Pathway diagram: the catalysed route has lower humps (activation energy +95 against +180); ΔH is unchanged.</figcaption>
+</figure>
+
 ## Homogeneous and heterogeneous: the phase test
 
 - A **homogeneous** catalyst is in the **same phase** as the reactants.

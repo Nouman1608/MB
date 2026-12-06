@@ -166,6 +166,11 @@ Work through three questions:
 The ethanoyl chloride and bromoethane reactions both swap a halogen for an oxygen group. They are still
 different mechanisms: only the acyl chloride has a C=O that can accept the nucleophile first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-characteristic-organic-reactions--01-classification.webp" width="900" height="713" alt="Six rows linking substrate, attacking species and mechanism: arene or phenol ring attacked by an electrophile gives electrophilic substitution; acyl chloride C=O attacked by a nucleophile gives addition-elimination; alkene C=C attacked by an electrophile gives electrophilic addition; aldehyde or ketone C=O attacked by a nucleophile CN- gives nucleophilic addition; halogenoalkane sp3 carbon attacked by a nucleophile gives nucleophilic substitution; alkane with UV attacked by a radical gives free-radical substitution." loading="lazy">
+  <figcaption>Classifying reactions: the substrate and the attacking species decide the mechanism.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Calling acyl chloride reactions "nucleophilic substitution".** The overall change is a replacement, but the

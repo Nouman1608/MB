@@ -128,6 +128,11 @@ When magnesium reacts with excess acid and the hydrogen is collected:
 - the curve **levels off** when the limiting reactant is used up;
 - the **final volume** depends on the **amount of limiting reactant**, not on the rate. Using a more concentrated (but still excess) acid makes the curve steeper but gives the same final volume.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-rate-of-reaction--01-graph-shapes.webp" width="900" height="650" alt="Volume against time curves. The original experiment rises and levels off. A more concentrated excess reactant gives a steeper start to the same final volume. More of the limiting reactant gives the same initial gradient but a larger final volume." loading="lazy">
+  <figcaption>Volume–time curves: concentration changes the steepness; the limiting reactant sets the final volume.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying "more collisions" instead of "more frequent collisions" or "more collisions per unit time".

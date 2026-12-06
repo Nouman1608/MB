@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The oxides of Period 3</text>
+
+<rect x="50" y="110" width="200" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="154.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Na<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O, MgO</tspan></text>
+<line x1="262" y1="156" x2="640" y2="156" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="108" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">water: NaOH (pH 13–14);</text>
+<text xml:space="preserve" x="451" y="126" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Mg(OH)<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9"> (9–10)</tspan></text>
+<text xml:space="preserve" x="451" y="144" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">HCl: yes   NaOH: no</text>
+<rect x="652" y="110" width="198" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="751" y="154.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">basic (ionic)</text>
+<rect x="50" y="208" width="200" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="252.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Al<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<line x1="262" y1="254" x2="640" y2="254" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">water: insoluble (7)</text>
+<text xml:space="preserve" x="451" y="242" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">HCl: yes   NaOH: yes</text>
+<rect x="652" y="208" width="198" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="751" y="252.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">amphoteric</text>
+<rect x="50" y="306" width="200" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="350.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">SiO<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<line x1="262" y1="352" x2="640" y2="352" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="340" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">water: insoluble (7)</text>
+<rect x="652" y="306" width="198" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="751" y="350.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">giant covalent</text>
+<rect x="50" y="404" width="200" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="150" y="448.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">P<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">O</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">10</tspan><tspan xml:space="preserve" dy="-3">, SO</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">, SO</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<line x1="262" y1="450" x2="640" y2="450" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="402" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">water: H<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">PO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-2.9"> (0–2); H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">SO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9"> (2–3);</tspan></text>
+<text xml:space="preserve" x="451" y="420" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">SO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-2.9"> (0–1)</tspan></text>
+<text xml:space="preserve" x="451" y="438" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">HCl: no   NaOH: yes</text>
+<rect x="652" y="404" width="198" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="751" y="448.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">acidic (covalent)</text>
+<rect x="50" y="524" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="556" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Electronegativity rises across the period, so the difference from oxygen falls: bonding goes</text>
+<text xml:space="preserve" x="70" y="582" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">from ionic to covalent, and the oxides go from basic through amphoteric to acidic.</text>
+</svg>

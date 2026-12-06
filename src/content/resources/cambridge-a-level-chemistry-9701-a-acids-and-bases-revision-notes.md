@@ -99,6 +99,11 @@ foods, medicines and shampoos.
 **Moles method for mixtures:** work out moles of HA and A⁻ after any reaction; the volume is
 common, so use the mole ratio. When [HA] = [A⁻], pH = pKa.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-acids-and-bases--01-buffer-action.webp" width="900" height="598" alt="Buffer action. Added H+ is removed by A- + H+ giving HA; added OH- is removed by HA + OH- giving A- + H2O. Large reservoirs of HA and A- keep the ratio nearly constant. Example: 0.300 mol per dm3 HA with 0.150 mol per dm3 A-, Ka 2.5 times 10 to the minus 5, gives H+ = 5.0 times 10 to the minus 5 and pH 4.30." loading="lazy">
+  <figcaption>A buffer removes added H⁺ (A⁻ + H⁺ → HA) or OH⁻ (HA + OH⁻ → A⁻ + H₂O); with [HA] : [A⁻] = 2 and Ka = 2.5 × 10⁻⁵, pH = 4.30.</figcaption>
+</figure>
+
 ## Ksp
 
 | Salt | Equilibrium | Ksp | In terms of s | Units |

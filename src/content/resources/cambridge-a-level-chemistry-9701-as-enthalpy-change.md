@@ -98,6 +98,11 @@ The standard enthalpy of combustion of methane is about −890 kJ mol⁻¹. Two 
 - the C–H and O–H values are **averages** over many compounds, not exact for methane and water, and
 - bond energies refer to **gases**, but ΔH_c⦵ forms **liquid** water; condensing the water releases extra energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-enthalpy-change--01-bond-energy-cycle.webp" width="900" height="626" alt="Energy diagram for H2 plus Cl2 giving 2HCl. Breaking bonds costs 436 plus 242 equals 678 kJ to reach 2H plus 2Cl atoms; forming 2 H-Cl bonds releases 2 times 431 equals 862 kJ. The overall enthalpy change is minus 184 kJ per mole." loading="lazy">
+  <figcaption>Bond-energy cycle for H₂ + Cl₂ → 2HCl: +678 to break bonds, −862 to make them, ΔH = −184 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Exact and average bond energies
 
 A bond energy is **exact** when the bond exists in only one compound, such as H–H in H₂ or O=O in O₂ (the data booklet lists diatomic molecules as exact values). It is an **average** when the same type of bond occurs in many different compounds, such as C–H, because the strength varies slightly with the neighbouring atoms. Calculations using average values therefore give approximate answers.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="570" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three nitrile reactions</text>
+
+<rect x="50" y="115" width="270" height="82" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="149.20000000000002" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">Br</tspan></text>
+<text xml:space="preserve" x="185" y="172.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">halogenoalkane</text>
+<line x1="332" y1="162" x2="570" y2="162" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="132" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">KCN in ethanol, heat</text>
+<text xml:space="preserve" x="451" y="150" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">nucleophilic substitution</text>
+<rect x="582" y="115" width="268" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="149.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">CN</tspan></text>
+<text xml:space="preserve" x="716" y="172.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">nitrile (one more carbon)</text>
+<rect x="50" y="220" width="270" height="82" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="254.20000000000002" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CHO</tspan></text>
+<text xml:space="preserve" x="185" y="277.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">aldehyde</text>
+<line x1="332" y1="267" x2="570" y2="267" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="237" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">HCN, KCN catalyst, heat</text>
+<text xml:space="preserve" x="451" y="255" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">nucleophilic addition</text>
+<rect x="582" y="220" width="268" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="254.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH(OH)CN</tspan></text>
+<text xml:space="preserve" x="716" y="277.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">hydroxynitrile (one more carbon)</text>
+<rect x="50" y="325" width="270" height="82" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="359.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">CN</tspan></text>
+<text xml:space="preserve" x="185" y="382.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">nitrile</text>
+<line x1="332" y1="372" x2="570" y2="372" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="342" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">dilute acid, heat; or dilute</text>
+<text xml:space="preserve" x="451" y="360" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">alkali, heat, then acidify</text>
+<rect x="582" y="325" width="268" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="359.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">COOH</tspan></text>
+<text xml:space="preserve" x="716" y="382.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">carboxylic acid (hydrolysis)</text>
+<rect x="50" y="452" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="484" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Hydrolysis: CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">CN + 2H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O + HCl → CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">COOH + NH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">Cl. The first two reactions add one</tspan></text>
+<text xml:space="preserve" x="70" y="510" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">carbon; hydrolysis keeps the carbon count.</text>
+</svg>

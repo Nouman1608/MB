@@ -61,6 +61,11 @@ The classification is about the **nitrogen**, not the carbon it is attached to. 
 nitrogen on a secondary carbon, but it is a **primary** amine because nitrogen carries only one
 carbon group.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-primary-and-secondary-amines--01-four-routes.webp" width="900" height="634" alt="Four routes to amines. (a) CH3CH2Br with 2NH3 in ethanol, heat under pressure, gives CH3CH2NH2 and NH4Br, a primary amine. (b) CH3CH2Br with CH3CH2NH2 gives (CH3CH2)2NH and HBr, a secondary amine. (c) CH3CONHCH3 with LiAlH4 gives CH3CH2NHCH3 and H2O. (d) CH3CN with LiAlH4 or H2/Ni gives CH3CH2NH2." loading="lazy">
+  <figcaption>Four routes to amines: halogenoalkane with NH₃ (a) or a primary amine (b); amide reduction (c); nitrile reduction (d).</figcaption>
+</figure>
+
 ## Route (a): halogenoalkane and ammonia
 
     CH₃CH₂Br + NH₃ → CH₃CH₂NH₂ + HBr

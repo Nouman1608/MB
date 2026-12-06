@@ -81,6 +81,11 @@ Two details are worth adding when the question allows:
   gives –OR, ammonia gives –NH₂, a primary amine gives –NHR and a secondary amine gives –NR₂.
   The H lost combines with Cl to make HCl.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-acyl-chlorides--01-five-reactions.webp" width="900" height="740" alt="Ethanoyl chloride CH3COCl at room temperature gives, with water, ethanoic acid and HCl; with ethanol, the ester CH3COOC2H5 and HCl; with phenol, CH3COOC6H5 and HCl; with ammonia, the primary amide CH3CONH2 and HCl; with methylamine, the N-substituted amide CH3CONHCH3 and HCl; with dimethylamine, the N,N-disubstituted amide CH3CON(CH3)2 and HCl." loading="lazy">
+  <figcaption>Ethanoyl chloride reacts at room temperature with water, an alcohol, phenol, ammonia and primary or secondary amines, giving HCl each time.</figcaption>
+</figure>
+
 ## The addition–elimination mechanism
 
 Use the reaction with ammonia as the worked case; every other nucleophile follows the same steps.

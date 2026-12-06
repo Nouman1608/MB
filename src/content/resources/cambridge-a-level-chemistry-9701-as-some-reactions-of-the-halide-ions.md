@@ -66,6 +66,11 @@ This is the mirror image of the halogens' oxidising power (11.2). The strongest 
 | Br⁻ | Cream, AgBr | Ag⁺(aq) + Br⁻(aq) → AgBr(s) | Does not dissolve (at most slightly) | Dissolves |
 | I⁻ | Yellow, AgI | Ag⁺(aq) + I⁻(aq) → AgI(s) | Does not dissolve | Does not dissolve |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-some-reactions-of-the-halide-ions--01-agx.webp" width="900" height="570" alt="Chloride gives white AgCl, which dissolves in dilute and concentrated ammonia. Bromide gives cream AgBr, which does not dissolve in dilute ammonia but dissolves in concentrated. Iodide gives yellow AgI, which dissolves in neither." loading="lazy">
+  <figcaption>Silver halide precipitates and their solubility in dilute and concentrated ammonia.</figcaption>
+</figure>
+
 ### Explaining the ammonia results
 
 The solubility of the silver halides in water **decreases** from AgCl to AgI. In each case a very small amount of the solid is in equilibrium with its ions in solution:

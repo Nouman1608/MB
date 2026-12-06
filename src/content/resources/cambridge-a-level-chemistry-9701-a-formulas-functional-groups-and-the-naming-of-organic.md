@@ -111,6 +111,11 @@ H₂NCH₂COOH is 2-aminoethanoic acid; CH₃CH(NH₂)COOH is 2-aminopropanoic a
 principal group, the carbon bearing it is carbon 1, and you number round the ring to give other substituents
 the lowest locants: cyclohexanol, cyclohexanone, cyclohexene, methylcyclohexane, 3-methylcyclohexanol.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-formulas-functional-groups-and-the-naming-of-organic--01-new-classes.webp" width="900" height="650" alt="Table of new A Level classes with group and example: arene (benzene ring, C6H6, benzene); halogenoarene (X on the ring, C6H5Cl, chlorobenzene); phenol (-OH on the ring, C6H5OH, phenol); acyl chloride (-COCl, CH3CH2COCl, propanoyl chloride); secondary or tertiary amine (-NHR or -NR2, (CH3)2NH, naming not required); amide (CH3CH2CONH2, propanamide); amino acid (-NH2 and -COOH, H2NCH2COOH, 2-aminoethanoic acid)." loading="lazy">
+  <figcaption>New A Level classes of organic compound, with the functional group, an example and its name.</figcaption>
+</figure>
+
 ## Naming aromatic compounds
 
 There are two patterns.

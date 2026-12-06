@@ -63,6 +63,11 @@ about 500 cm⁻¹ on the right.
 O–H absorptions are broad because O–H groups are hydrogen bonded to each other, and each hydrogen bond
 shifts the absorption slightly, so a range of frequencies is absorbed together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-infrared-spectroscopy--01-ranges.webp" width="900" height="694" alt="Bar chart of IR absorption ranges against wavenumber, high on the left: O-H alcohol 3200-3600, N-H 3300-3500, C-H 2850-2950, O-H carboxylic acid 2500-3000, C triple bond N 2200-2250, C=O ester 1710-1750, C=O aldehyde ketone acid 1670-1740, C=O amide 1640-1690 and C-O 1040-1300 per centimetre." loading="lazy">
+  <figcaption>Characteristic IR absorption ranges (cm⁻¹), plotted with wavenumber decreasing to the right.</figcaption>
+</figure>
+
 ## A routine for any spectrum
 
 1. **Above 3000 cm⁻¹:** a broad absorption at 3200–3600 means an alcohol O–H; a narrower one at 3300–3500

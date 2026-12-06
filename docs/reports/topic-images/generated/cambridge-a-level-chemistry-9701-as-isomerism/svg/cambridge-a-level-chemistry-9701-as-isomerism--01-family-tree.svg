@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Types of isomerism</text>
+
+<rect x="350" y="105" width="200" height="50" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="135.225" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Isomers</text>
+<rect x="100" y="205" width="400" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="300" y="226.875" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Structural isomers</text>
+<text xml:space="preserve" x="300" y="247.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same molecular formula,</text>
+<text xml:space="preserve" x="300" y="267.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">different structural formula</text>
+<rect x="560" y="205" width="290" height="76" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="226.875" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Stereoisomers</text>
+<text xml:space="preserve" x="705" y="247.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same structural formula,</text>
+<text xml:space="preserve" x="705" y="267.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">different arrangement in space</text>
+<line x1="450" y1="158" x2="300" y2="201" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="158" x2="705" y2="201" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="350" width="152" height="90" rx="12" fill="#f7fbfa" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="126" y="379.41249999999997" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">Chain</text>
+<text xml:space="preserve" x="126" y="398.98749999999995" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">butane /</text>
+<text xml:space="preserve" x="126" y="418.5625" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">methylpropane</text>
+<line x1="300" y1="284" x2="126" y2="346" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="214" y="350" width="152" height="90" rx="12" fill="#f7fbfa" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="290" y="379.41249999999997" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">Positional</text>
+<text xml:space="preserve" x="290" y="398.98749999999995" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">propan-1-ol /</text>
+<text xml:space="preserve" x="290" y="418.5625" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">propan-2-ol</text>
+<line x1="300" y1="284" x2="290" y2="346" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="378" y="350" width="152" height="90" rx="12" fill="#f7fbfa" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="454" y="379.41249999999997" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">Functional group</text>
+<text xml:space="preserve" x="454" y="398.98749999999995" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">ethanoic acid /</text>
+<text xml:space="preserve" x="454" y="418.5625" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">methyl methanoate</text>
+<line x1="300" y1="284" x2="454" y2="346" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="542" y="350" width="152" height="90" rx="12" fill="#f3f7fc" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="618" y="379.41249999999997" font-size="14.5" font-weight="700" fill="#2b5a9a" text-anchor="middle">Cis/trans</text>
+<text xml:space="preserve" x="618" y="398.98749999999995" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">cis- / trans-</text>
+<text xml:space="preserve" x="618" y="418.5625" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">pent-2-ene</text>
+<line x1="705" y1="284" x2="618" y2="346" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="706" y="350" width="152" height="90" rx="12" fill="#f3f7fc" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="782" y="379.41249999999997" font-size="14.5" font-weight="700" fill="#2b5a9a" text-anchor="middle">Optical</text>
+<text xml:space="preserve" x="782" y="398.98749999999995" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">two enantiomers of</text>
+<text xml:space="preserve" x="782" y="418.5625" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">2-chlorobutane</text>
+<line x1="705" y1="284" x2="782" y2="346" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="50" y="482" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="514" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Chain isomers differ in carbon skeleton; positional isomers in the position of the group;</text>
+<text xml:space="preserve" x="70" y="540" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">functional group isomers have different functional groups (for example C<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">). Cis/trans</tspan></text>
+<text xml:space="preserve" x="70" y="566" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">needs restricted rotation; optical needs a chiral centre.</text>
+</svg>

@@ -113,6 +113,11 @@ Both steps must be feasible, so E⦵(catalyst pair) must lie between the two rea
 - Heterogeneous or homogeneous: lower peak(s); same reactant and product levels.
 - Two-step homogeneous route: two lower peaks with an intermediate in the dip between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-homogeneous-and-heterogeneous-catalysts--01-catalyst-profiles.webp" width="900" height="666" alt="Energy profile. Reactants and products are at the same levels for both routes. The uncatalysed route has one high peak. The catalysed two-step route has two lower peaks with an intermediate in the dip between them." loading="lazy">
+  <figcaption>A catalyst gives a route with lower peaks; reactant and product levels, and so ΔH, are unchanged.</figcaption>
+</figure>
+
 ## Classifying examples
 
 | Catalyst | Reaction phase | Type |

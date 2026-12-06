@@ -134,6 +134,11 @@ Five 3d electrons fill each box singly; the sixth pairs. Iron has **four unpaire
 | Cu | 3d¹⁰4s¹ | 1 |
 | Zn²⁺ | 3d¹⁰ | 0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-electrons-energy-levels-and-atomic-orbitals--01-boxes.webp" width="900" height="666" alt="Orbital box diagrams. Nitrogen 2p: three singly filled boxes, 3 unpaired. Oxygen 2p: one paired box and two single, 2 unpaired. Iron 3d: one paired and four single, 4 unpaired. Fe3+ 3d: five single, 5 unpaired." loading="lazy">
+  <figcaption>Electrons-in-boxes for N, O, Fe and Fe³⁺, with the number of unpaired electrons.</figcaption>
+</figure>
+
 ## Shapes of s and p orbitals
 
 - An **s orbital** is spherical, centred on the nucleus. A 2s orbital is larger than a 1s orbital, and 3s larger again, because the electrons are further from the nucleus on average.

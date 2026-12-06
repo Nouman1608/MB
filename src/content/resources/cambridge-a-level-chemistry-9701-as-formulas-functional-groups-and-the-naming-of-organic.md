@@ -56,6 +56,11 @@ A **functional group** is the atom or group of atoms that gives a homologous ser
 
 Halogenoalkanes and alcohols are further classed as **primary, secondary or tertiary** by the number of carbon atoms attached to the carbon carrying the functional group (one, two or three).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-formulas-functional-groups-and-the-naming-of-organic--01-groups.webp" width="900" height="736" alt="Table-style diagram: alkene C=C -ene; halogenoalkane -X chloro-, bromo-, iodo-; alcohol -OH -ol; aldehyde -CHO -al; ketone C=O -one; carboxylic acid -COOH -oic acid; ester -COO- alkyl -oate; primary amine -NH2 -amine, each with its general formula." loading="lazy">
+  <figcaption>The syllabus functional groups with general formulas and naming endings.</figcaption>
+</figure>
+
 ## The types of formula
 
 | Type | What it shows | Example: propan-1-ol |
