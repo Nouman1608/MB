@@ -19,7 +19,7 @@ function fig() {
   pn(o, 510, 110, 340, 330, 'Skeletal formula');
   const pts = [[560, 360], [630, 320], [700, 360], [770, 320]];
   o.push(`<polyline points="${pts.map((p) => p.join(',')).join(' ')}" fill="none" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`);
-  o.push(bond(630, 320, 630, 245, { gap2: 20 }));
+  o.push(bond(630, 320, 630, 242, { gap2: 0 }));
   o.push(tc(630, 232, 'OH', { size: 24, weight: 700 }));
   o.push(tc(630, 400, 'OH on the second carbon', { size: 15, fill: C.muted }));
   pn(o, 50, 460, 800, 120, 'The other formulas');

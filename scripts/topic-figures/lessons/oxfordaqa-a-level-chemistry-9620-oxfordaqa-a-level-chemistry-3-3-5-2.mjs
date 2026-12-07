@@ -12,7 +12,7 @@ function fig() {
   A(o, 225, y, 'O', { ...w, size: 22 }); o.push(bond(240, y, 285, y)); A(o, 300, y, 'H', { ...w, size: 22 });
   o.push(lonePair(225, y - 28, 'up'));
   o.push(tc(395, y - 40, 'H^+^', { size: 22, weight: 700 }));
-  o.push(curly(225, y - 34, 290, y - 62, 380, y - 52));
+  o.push(curly(225, y - 34, 285, y - 66, 362, y - 46));
   rarrow(o, 440, 520, y);
   o.push(tc(590, y + 8, 'CH₃CH₂', { size: 22, weight: 700 })); o.push(bond(635, y, 675, y));
   A(o, 695, y, 'O', { ...w, size: 22 }); o.push(t(711, y + 7, '+', { size: 22, weight: 700 }));

@@ -4,16 +4,16 @@ export const slug = 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistr
 function fig() {
   const o = [];
   const y = 130, h = 120, w = 220;
-  node(o, 40, y, w, h, ['Excess acid', '^+^H₃N–CH₂–COOH', 'charge +1'], { size: 16, fill: '#f6dccf', edge: C.rust });
-  node(o, 350, y, w, h, ['Zwitterion', '^+^H₃N–CH₂–COO^−^', 'charge 0'], { size: 16, fill: C.cream, edge: C.olive });
-  node(o, 660, y, w, h, ['Excess alkali', 'H₂N–CH₂–COO^−^', 'charge −1'], { size: 16, fill: '#d6e8e4', edge: C.tealDark });
-  rarrow(o, 266, 344, y + h / 2, ['+ OH^−^']);
-  rarrow(o, 576, 654, y + h / 2, ['+ OH^−^']);
-  o.push(tc(305, y + h / 2 + 24, 'first', { size: 14, fill: C.muted })); o.push(tc(615, y + h / 2 + 24, 'second', { size: 14, fill: C.muted }));
-  pnl(o, 290, 140, 'What each OH^−^ removes', 40, 820);
-  o.push(t(70, 352, 'First OH^−^: takes H^+^ from –COOH, the more acidic group (+1 → 0).', { size: 16 }));
-  o.push(t(70, 380, 'Second OH^−^: takes H^+^ from –NH₃^+^ (0 → −1).', { size: 16 }));
-  o.push(t(70, 408, 'One mole of the cation needs 2 mol OH^−^ to reach the anion.', { size: 16 }));
+  node(o, 50, y, w, h, ['Excess acid', '^+^H₃N–CH₂–COOH', 'charge +1'], { size: 16, fill: '#f6dccf', edge: C.rust });
+  node(o, 340, y, w, h, ['Zwitterion', '^+^H₃N–CH₂–COO^−^', 'charge 0'], { size: 16, fill: C.cream, edge: C.olive });
+  node(o, 630, y, w, h, ['Excess alkali', 'H₂N–CH₂–COO^−^', 'charge −1'], { size: 16, fill: '#d6e8e4', edge: C.tealDark });
+  rarrow(o, 276, 334, y + h / 2, ['+ OH^−^']);
+  rarrow(o, 566, 624, y + h / 2, ['+ OH^−^']);
+  o.push(tc(305, y + h / 2 + 24, 'first', { size: 14, fill: C.muted })); o.push(tc(595, y + h / 2 + 24, 'second', { size: 14, fill: C.muted }));
+  pnl(o, 290, 140, 'What each OH^−^ removes', 50, 800);
+  o.push(t(75, 352, 'First OH^−^: takes H^+^ from –COOH, the more acidic group (+1 → 0).', { size: 16 }));
+  o.push(t(75, 380, 'Second OH^−^: takes H^+^ from –NH₃^+^ (0 → −1).', { size: 16 }));
+  o.push(t(75, 408, 'One mole of the cation needs 2 mol OH^−^ to reach the anion.', { size: 16 }));
   return finish(o, 460, 'Glycine in acid, as a zwitterion and in alkali', ['Adding acid to the anion reverses the steps: –NH₂ is protonated first, then –COO^−^.']);
 }
 export const figures = [{ name: '01-glycine-three-forms', after: '## Reacting quantities', svg: fig(),

@@ -18,8 +18,8 @@ function fig() {
   rows.forEach((r, k) => {
     const h = 88; o.push(rect(40, y, 820, h, k % 2 ? '#ffffff' : C.tealLight, C.panelEdge, 2, 8));
     const g = r[0].length > 18 ? ['Primary or', 'secondary alcohol'] : [r[0]];
-    g.forEach((s, i) => o.push(t(X[0], y + (g.length > 1 ? 38 : 50) + i * 20, s, { size: 16, weight: 700, fill: C.tealDark })));
-    r[1].forEach((s, i) => o.push(t(X[1], y + 38 + i * 20, s, { size: 15.5 })));
+    g.forEach((s, i) => o.push(t(X[0] + 8, y + (g.length > 1 ? 38 : 50) + i * 20, s, { size: 16, weight: 700, fill: C.tealDark })));
+    r[1].forEach((s, i) => o.push(t(X[1] + 8, y + 38 + i * 20, s, { size: 15.5 })));
     if (r[2]) {
       o.push(circ(X[2] + 20, y + 44, 13, COL[r[2][0]], C.ink, 2.5)); o.push(arrow(X[2] + 38, y + 44, X[2] + 58, y + 44, { w: 3 }));
       o.push(circ(X[2] + 78, y + 44, 13, COL[r[2][1]], C.ink, 2.5));

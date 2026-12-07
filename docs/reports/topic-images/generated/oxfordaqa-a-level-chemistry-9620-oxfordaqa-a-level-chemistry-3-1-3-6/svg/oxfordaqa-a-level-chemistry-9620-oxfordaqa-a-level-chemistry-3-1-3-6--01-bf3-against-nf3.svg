@@ -52,7 +52,7 @@
 <circle cx="650" cy="299" r="3.6" fill="#b5602e"/><circle cx="660" cy="299" r="3.6" fill="#b5602e"/>
 <circle cx="655" cy="335" r="18" fill="#f4f6f6" stroke="none" stroke-width="0"/>
 <text xml:space="preserve" x="655" y="343.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
-<text xml:space="preserve" x="593" y="311" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">δ+</text>
+<text xml:space="preserve" x="621" y="319" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">δ+</text>
 <text xml:space="preserve" x="577" y="425" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">δ−</text>
 <text xml:space="preserve" x="733" y="425" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">δ−</text>
 <text xml:space="preserve" x="689" y="443" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">δ−</text>
