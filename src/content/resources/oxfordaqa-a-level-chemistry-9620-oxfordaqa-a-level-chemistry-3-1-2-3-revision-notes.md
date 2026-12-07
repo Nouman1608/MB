@@ -62,6 +62,11 @@ These notes condense **3.1.2.3 The ideal gas equation** from the OxfordAQA Inter
 
 Remember: 1 m³ = 10³ dm³ = 10⁶ cm³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-3--01-si-conversion-card.webp" width="900" height="624" alt="The ideal gas equation pV = nRT with SI units: pressure in pascals, volume in cubic metres, amount in moles, R equal to 8.31 joules per kelvin per mole and temperature in kelvin. A conversion card shows 101 kPa becomes 1.01 times 10 to the 5 Pa, 250 cm3 becomes 2.50 times 10 to the minus 4 m3, 3.50 dm3 becomes 3.50 times 10 to the minus 3 m3, and 27 degrees Celsius becomes 300 K." loading="lazy">
+  <figcaption>Convert to SI before using pV = nRT: 101 kPa, 250 cm³, 3.50 dm³ and 27 °C.</figcaption>
+</figure>
+
 ## Method box
 
 1. List p, V, n and T with their given units.

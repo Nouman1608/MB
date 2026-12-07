@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-2--01-log-ph-scale.webp",
+  "width": 900,
+  "height": 750,
+  "after": "## Why a logarithmic scale",
+  "alt": "Scale from pH 0 to pH 7 with hydrogen ion concentration 1, 10 to the minus 1, down to 10 to the minus 7, each step a factor of ten. Two points are marked: 0.0060 mol per cubic decimetre hydrochloric acid at pH 2.22 and a hydrogen ion concentration of 2.51 times 10 to the minus 4 at pH 3.60.",
+  "caption": "pH = −log₁₀[H⁺]: each pH unit is a factor of 10 in [H⁺]. 0.0060 mol dm⁻³ HCl has pH 2.22; pH 3.60 means [H⁺] = 2.51 × 10⁻⁴ mol dm⁻³.",
+  "bytes": 61680
+ }
+]

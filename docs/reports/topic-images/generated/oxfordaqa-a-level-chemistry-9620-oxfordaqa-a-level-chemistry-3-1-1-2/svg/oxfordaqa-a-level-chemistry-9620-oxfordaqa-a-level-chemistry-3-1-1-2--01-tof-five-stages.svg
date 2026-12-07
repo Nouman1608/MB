@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Time of flight (TOF) mass spectrometer</text>
+
+<rect x="50" y="120" width="128" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="114" y="150" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">1 Ionisation</text>
+<text xml:space="preserve" x="114" y="178" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gaseous sample</text>
+<text xml:space="preserve" x="114" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">becomes positive</text>
+<text xml:space="preserve" x="114" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">ions: X(g) + e<tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="114" y="247" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">→ X<tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="5.8">(g) + 2e</tspan><tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan></text>
+<line x1="182" y1="195" x2="214" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="218" y="120" width="128" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="282" y="150" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">2 Acceleration</text>
+<text xml:space="preserve" x="282" y="178" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">an electric field</text>
+<text xml:space="preserve" x="282" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives all ions</text>
+<text xml:space="preserve" x="282" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">the same kinetic</text>
+<text xml:space="preserve" x="282" y="247" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">energy</text>
+<line x1="350" y1="195" x2="382" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="386" y="120" width="128" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="150" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">3 Ion drift</text>
+<text xml:space="preserve" x="450" y="178" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">no field;</text>
+<text xml:space="preserve" x="450" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">constant speed</text>
+<text xml:space="preserve" x="450" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">lighter ions</text>
+<text xml:space="preserve" x="450" y="247" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">arrive first</text>
+<line x1="518" y1="195" x2="550" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="554" y="120" width="128" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="618" y="150" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">4 Detection</text>
+<text xml:space="preserve" x="618" y="178" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">each ion gains</text>
+<text xml:space="preserve" x="618" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">an electron;</text>
+<text xml:space="preserve" x="618" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">the current shows</text>
+<text xml:space="preserve" x="618" y="247" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">how many ions</text>
+<line x1="686" y1="195" x2="718" y2="195" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="722" y="120" width="128" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="786" y="150" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">5 Analysis</text>
+<text xml:space="preserve" x="786" y="178" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">flight times</text>
+<text xml:space="preserve" x="786" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">give m/z;</text>
+<text xml:space="preserve" x="786" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">currents give</text>
+<text xml:space="preserve" x="786" y="247" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">abundances</text>
+<rect x="50" y="300" width="800" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="336" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Why the lighter ions arrive first</text>
+<text xml:space="preserve" x="70" y="372" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">KE = ½mv<tspan xml:space="preserve" dy="-6.8" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="6.8">: every ion has the same kinetic energy,</tspan></text>
+<text xml:space="preserve" x="70" y="398" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so the lighter ions have the higher speed and reach the detector first.</text>
+<rect x="50" y="442" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="474" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Only positive ions are accelerated to the detector. The spectrum shows m/z (the relative</text>
+<text xml:space="preserve" x="70" y="500" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">mass for a 1+ ion) against abundance.</text>
+</svg>

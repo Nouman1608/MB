@@ -83,6 +83,11 @@ H 2.1, C 2.5, N 3.0, O 3.5, F 4.0, Cl 3.0, Br 2.8, I 2.5, S 2.5 (Pauling scale; 
 - **SF₆ against BrF₅.** SF₆ is octahedral with six identical bonds: non-polar. BrF₅ has one lone pair, giving a square pyramid with no atom opposite the apical fluorine: polar.
 - **CO₂ against OCS.** Both are linear. In CO₂ the two C=O dipoles are equal and opposite: non-polar. In OCS the C=O dipole is larger than the C=S dipole, so they do not cancel: polar, with the oxygen end δ−.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-6--01-bf3-against-nf3.webp" width="900" height="696" alt="Two molecules each with three polar bonds to fluorine and bond dipole arrows pointing from the central atom to each fluorine. BF3 is trigonal planar with no lone pair on boron, so the dipoles cancel and it is non-polar. NF3 is pyramidal with a lone pair on nitrogen, so the dipoles do not cancel and it is polar." loading="lazy">
+  <figcaption>BF₃ is trigonal planar and non-polar; NF₃ is pyramidal and polar, although both have three polar bonds to fluorine.</figcaption>
+</figure>
+
 ## Why polarity matters later
 
 A permanent dipole gives permanent dipole–dipole forces between molecules, which raise boiling points (3.1.3.7). Polar bonds also explain the reactivity of many organic compounds, where a δ+ carbon is attacked by nucleophiles.

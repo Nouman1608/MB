@@ -69,6 +69,11 @@ These notes condense **3.3.5.1 Oxidation of alcohols** from section 3.3.5 Alcoho
 - Primary alcohol → acid: RCH₂OH + H₂O → RCOOH + 4H⁺ + 4e⁻. Ratio Cr₂O₇²⁻ : alcohol = **2 : 3**.
 - Example: Cr₂O₇²⁻ + 8H⁺ + 3CH₃CH(OH)CH₃ → 2Cr³⁺ + 3CH₃COCH₃ + 7H₂O
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-5-1--01-alcohol-oxidation-routes.webp" width="900" height="731" alt="Flow diagram of acidified potassium dichromate oxidation. Primary alcohol propan-1-ol gives the aldehyde propanal when distilled as formed, and propanoic acid with reflux and excess oxidant. Secondary alcohol propan-2-ol gives the ketone propanone. Tertiary alcohol 2-methylbutan-2-ol is not oxidised and the mixture stays orange. Oxidation turns orange dichromate green." loading="lazy">
+  <figcaption>Primary alcohols oxidise to aldehydes and then acids, secondary alcohols to ketones; tertiary alcohols are not oxidised.</figcaption>
+</figure>
+
 ## Recall: distil or reflux
 
 | Wanted | Amounts | Apparatus | Reason |

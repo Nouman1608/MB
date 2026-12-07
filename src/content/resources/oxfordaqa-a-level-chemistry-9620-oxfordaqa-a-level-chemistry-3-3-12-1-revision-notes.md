@@ -84,6 +84,11 @@ C₆H₄ is a benzene ring bonded at positions 1 and 4.
 2. Add OH to each carbonyl carbon (→ –COOH).
 3. Add H to each O or N (→ –OH or –NH₂).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-12-1--01-nylon-66.webp" width="900" height="691" alt="Nylon 6,6 is made by condensation polymerisation of hexanedioic acid, HOOC-(CH2)4-COOH, with hexane-1,6-diamine, H2N-(CH2)6-NH2, losing 2H2O per repeating unit. The repeating unit is drawn in brackets with extension bonds and subscript n: CO, (CH2)4, CO, NH, (CH2)6, NH. The CO-NH amide, or peptide, link is highlighted." loading="lazy">
+  <figcaption>Nylon 6,6: hexanedioic acid and hexane-1,6-diamine join through amide links, losing water at each link.</figcaption>
+</figure>
+
 ## Mr of a repeating unit
 
 - Two monomers: Mr(A) + Mr(B) − 36.0.

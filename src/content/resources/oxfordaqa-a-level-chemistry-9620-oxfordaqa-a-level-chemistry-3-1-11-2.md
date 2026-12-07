@@ -107,6 +107,11 @@ With a table of initial rates, choose two experiments in which **only one concen
 - **Iodine** (Exps 1 and 3): concentration × 2, rate unchanged, so **zero order**.
 - **H⁺** (Exps 1 and 4): two concentrations change. Propanone × 1.5 alone would give rate × 1.5. The rate actually rises × 3.0, so the remaining factor is 3.0 ÷ 1.5 = 2, matching [H⁺] × 2. **First order** in H⁺.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-11-2--01-order-graphs.webp" width="900" height="716" alt="Three rate against concentration graphs. Order 0 is a horizontal line. Order 1 is a straight line through the origin. Order 2 is a curve through the origin that gets steeper." loading="lazy">
+  <figcaption>Rate against [X]: horizontal line = order 0, straight line through the origin = order 1, steepening curve through the origin = order 2.</figcaption>
+</figure>
+
 ## Skill 4: derive the rate equation and k
 
 ```

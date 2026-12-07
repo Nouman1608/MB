@@ -64,6 +64,11 @@ Then conclude: electrons pulled closer (smaller radius) or held more tightly (hi
 
 Equation format: X(g) → X⁺(g) + e⁻. State symbols are needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-1-2--01-dips-and-melting.webp" width="900" height="828" alt="Two parts. Top: bars for first ionisation energy in kilojoules per mole: Mg 738, Al 578, P 1012, S 1000. Al and S are coloured as dips, lower than the element before: Al because a 3p electron is removed, higher in energy than 3s, and S because the electron comes from a paired 3p orbital. Bottom: a table of what is overcome on melting. Na, Mg and Al are giant metallic, overcoming metallic bonding. Si is macromolecular, with many strong covalent bonds. S8 with 128 electrons, P4 with 60 and Cl2 with 34 are simple molecular, overcoming van der Waals forces between molecules. Ar with 18 electrons is monatomic with the weakest van der Waals forces." loading="lazy">
+  <figcaption>Period 3: ionisation energy dips at Al and S, and what is overcome when each structure melts.</figcaption>
+</figure>
+
 ## Melting point points to check
 
 | Element(s) | Structure | What is overcome | Strength |

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 845" width="900" height="845" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="845" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Elimination of water from ethanol</text>
+
+<rect x="50" y="110" width="800" height="185" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Step 1: the O lone pair takes H<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8"> (protonated alcohol)</tspan></text>
+<text xml:space="preserve" x="120" y="253" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">CH</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="165.0" y1="245.0" x2="205.0" y2="245.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="225" cy="245" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="225" y="252.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<line x1="240.0" y1="245.0" x2="285.0" y2="245.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="300" cy="245" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="300" y="252.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="220" cy="217" r="3.6" fill="#1e2a44"/><circle cx="230" cy="217" r="3.6" fill="#1e2a44"/>
+<text xml:space="preserve" x="395" y="205" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="-8.8" font-size="22.3" font-weight="700">+</tspan></text>
+<path d="M225,211 Q285,179 362,199" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<line x1="440" y1="245" x2="520" y2="245" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="590" y="253" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">CH</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="635.0" y1="245.0" x2="675.0" y2="245.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="695" cy="245" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="695" y="252.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="711" y="252" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">+</text>
+<line x1="706.5" y1="237.0" x2="725.2" y2="223.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="745" cy="213" r="13" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="745" y="220" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="706.5" y1="253.0" x2="725.2" y2="266.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="745" cy="277" r="13" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="745" y="284" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<rect x="50" y="305" width="800" height="185" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="341" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Step 2: the C–O bond pair goes to O; water leaves, leaving a carbocation</text>
+<text xml:space="preserve" x="120" y="448" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">CH</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="165.0" y1="440.0" x2="205.0" y2="440.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="225" cy="440" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="225" y="447.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="241" y="447" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">+</text>
+<line x1="236.5" y1="432.0" x2="255.2" y2="418.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="275" cy="408" r="13" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="275" y="415" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="236.5" y1="448.0" x2="255.2" y2="461.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="275" cy="472" r="13" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="275" y="479" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<path d="M186,436 Q196,394 220,420" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<line x1="440" y1="440" x2="520" y2="440" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="448" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.8" font-size="18.72">3</tspan><tspan xml:space="preserve" dy="-4.8">CH</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-14.4" font-size="24.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="715" y="448" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text xml:space="preserve" x="775" y="448" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-4.8">O</tspan></text>
+<rect x="50" y="500" width="800" height="185" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="536" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Step 3: a neighbouring C–H bond pair forms C=C; H<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8"> is released</tspan></text>
+<circle cx="100" cy="635" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="100" y="642.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="116.0" y1="635.0" x2="150.0" y2="635.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="185" y="643" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="222.0" y1="635.0" x2="262.0" y2="635.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="310" y="643" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan><tspan xml:space="preserve" dy="-13.2" font-size="22.3" font-weight="700">+</tspan></text>
+<path d="M133,629 Q175,575 242,627" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<line x1="440" y1="635" x2="520" y2="635" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="620" y="643" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-4.8">=CH</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan></text>
+<text xml:space="preserve" x="715" y="643" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text xml:space="preserve" x="775" y="643" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">+</tspan></text>
+<rect x="50" y="727" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="759" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conditions: concentrated H<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">PO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3"> (or H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">SO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">), heat. The acid is regenerated in step 3.</tspan></text>
+<text xml:space="preserve" x="70" y="785" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Protonation turns –OH into water, a good leaving group; OH<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> is not.</tspan></text>
+</svg>

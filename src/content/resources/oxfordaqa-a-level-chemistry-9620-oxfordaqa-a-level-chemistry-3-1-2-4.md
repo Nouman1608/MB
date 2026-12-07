@@ -70,6 +70,11 @@ For a percentage, treat it as the mass in grams in a 100 g sample. Keep at least
 
 A value such as 1.98 or 3.03 is a whole number with experimental error; a value such as 1.50 or 1.33 is not, and must not be rounded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-4--01-combustion-analysis.webp" width="900" height="696" alt="Worked table for 0.440 g of a compound burned to give 0.880 g CO2 and 0.360 g H2O. Carbon: n equals 0.880 divided by 44.0, which is 0.0200 mol, mass 0.240 g. Hydrogen: n equals 2 times 0.360 divided by 18.0, which is 0.0400 mol, mass 0.0400 g. Oxygen by difference is 0.160 g, 0.0100 mol. The ratio C to H to O is 2 to 4 to 1, so the empirical formula is C2H4O." loading="lazy">
+  <figcaption>Combustion analysis: 0.0200 mol C, 0.0400 mol H and 0.0100 mol O give the empirical formula C₂H₄O.</figcaption>
+</figure>
+
 ## Worked example 1: percentage data and a molecular formula
 
 **Question.** A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its Mr is 180.0. Find its empirical and molecular formulae. (Ar: H 1.0, C 12.0, O 16.0)

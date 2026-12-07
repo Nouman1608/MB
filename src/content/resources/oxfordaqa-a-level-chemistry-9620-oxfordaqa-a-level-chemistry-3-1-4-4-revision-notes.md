@@ -73,6 +73,11 @@ Example: ΔH for H₂(g) + F₂(g) → 2HF(g) is −542 kJ mol⁻¹, H–H 436, 
 x = 568 kJ mol⁻¹ (H–F)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-4--01-hf-bond-enthalpy-levels.webp" width="900" height="710" alt="Energy level diagram for H2(g) + F2(g) forming 2HF(g). Breaking the H-H bond (436) and the F-F bond (158) takes the reactants up by 594 kilojoules per mole to gaseous atoms 2H + 2F. Forming two H-F bonds releases 2x, taking the atoms down to 2HF, which is 542 below the reactants. So 594 minus 2x equals minus 542, and x, the H-F bond enthalpy, is 568 kilojoules per mole." loading="lazy">
+  <figcaption>H₂ + F₂ → 2HF, ΔH = −542: (436 + 158) − 2x = −542 gives x = 568 kJ mol⁻¹ for H–F.</figcaption>
+</figure>
+
 ## Why estimates differ from Hess's law values
 
 - **Mean values**: the actual bond enthalpies in these particular molecules differ from the averages used.

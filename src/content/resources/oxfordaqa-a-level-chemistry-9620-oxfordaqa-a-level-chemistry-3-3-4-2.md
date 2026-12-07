@@ -81,6 +81,11 @@ Annotated marking points:
 - **Major product:** (CH₃)₂C(OSO₂OH)CH₂CH₃, from the more stable tertiary carbocation.
 - **Minor product:** (CH₃)₂CHCH(OSO₂OH)CH₃.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-2--01-ethene-hbr-mechanism.webp" width="900" height="765" alt="Two-step mechanism for ethene with HBr. Arrow 1 goes from the C=C bond to the delta-plus hydrogen of H-Br, and arrow 2 from the H-Br bond to bromine, giving the carbocation CH3CH2+ and a bromide ion. In step 2, arrow 3 goes from a lone pair on the bromide ion to the positive carbon, giving bromoethane, CH3CH2Br. Below, primary, secondary and tertiary carbocations are shown in increasing stability, with propene plus HBr giving 2-bromopropane as the major product and 1-bromopropane as the minor product." loading="lazy">
+  <figcaption>Ethene + HBr by electrophilic addition, and the stability order of carbocations that decides the major product.</figcaption>
+</figure>
+
 ## Why carbocation stability decides the major product
 
 Alkyl groups **push electron density** towards the carbon they are attached to (they are electron-releasing). A positive carbon with more alkyl groups has its charge spread more, so it is more stable.

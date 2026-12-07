@@ -70,6 +70,11 @@ The electron's relative mass is the one students most often get wrong. It is not
 
 **Comment.** Less than three hundredths of one per cent of the mass comes from electrons. That is the quantitative reason the mass number ignores them, and why the mass of an ion is taken to be the same as the mass of the atom it came from.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-1-1--01-three-particles.webp" width="900" height="660" alt="An atom drawn not to scale: a small nucleus containing protons (charge plus one) and neutrons (charge zero), surrounded by a dashed region containing electrons (charge minus one). A table gives proton charge +1 and mass 1, neutron charge 0 and mass 1, electron charge -1 and mass 1/1840." loading="lazy">
+  <figcaption>Proton +1 and 1, neutron 0 and 1, electron −1 and about 1/1840; the mass is in the nucleus, the volume is the electron space.</figcaption>
+</figure>
+
 ## How the model of the atom developed
 
 The specification asks you to *appreciate* that understanding has evolved. In an exam this usually means linking a piece of evidence to the change it forced. Learn the sequence as cause and effect rather than a list of names.

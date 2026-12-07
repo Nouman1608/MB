@@ -128,6 +128,11 @@ If instead the acid were limiting (for example, 10.0 cm³ of 0.20 mol dm⁻³ ac
 
 **What would lose marks:** "the molecules have more energy" (wrong: temperature is constant), or "the rate increases because there are more collisions" with no time reference and no mention of Ea.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-4--01-product-time-graph.webp" width="900" height="750" alt="Graph of amount of product against time with three curves. The original experiment rises steeply to a plateau. Lowering the concentration of a reactant in excess gives a less steep curve that reaches the same final amount. Lowering the concentration of the limiting reactant gives a less steep curve that levels off at a smaller final amount." loading="lazy">
+  <figcaption>Lower concentration: less steep at the start. Final amount unchanged if the reactant is in excess, smaller if it is limiting.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying higher concentration gives particles **more energy** or increases the **proportion** of successful collisions.

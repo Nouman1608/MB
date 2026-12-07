@@ -67,6 +67,11 @@ V³⁺ + e⁻ → V²⁺
 Zn → Zn²⁺ + 2e⁻
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-5--01-vanadium-oxidation-states.webp" width="900" height="674" alt="Four vanadium ions in order of oxidation state with their colours: +5 VO2+ yellow, +4 VO2+ blue, +3 V3+ green, +2 V2+ violet. Arrows between them carry the standard electrode potentials of each step: +1.00 V, +0.34 V and -0.26 V. Zn2+/Zn at -0.76 V lies below all three so zinc reduces vanadium to V2+; Sn2+/Sn4+ at +0.15 V lies between +0.34 V and -0.26 V so it stops at V3+. Half-equations: VO2+ + 2H+ + e- gives VO2+ + H2O; VO2+ + 2H+ + e- gives V3+ + H2O; V3+ + e- gives V2+; Zn gives Zn2+ + 2e-." loading="lazy">
+  <figcaption>Vanadium: +5 yellow, +4 blue, +3 green, +2 violet, with the E⦵ of each step. Zinc reduces V(V) to V²⁺; tin(II) stops at V³⁺.</figcaption>
+</figure>
+
 ## pH and ligand effects
 
 - H⁺ on the left of a reduction half-equation: more acid → more positive E → stronger oxidising agent (MnO₄⁻ in acid).

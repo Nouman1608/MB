@@ -65,6 +65,11 @@ In the displayed formula, the right-hand carbon is C1: it carries the double bon
 
 **Writing structural formulas clearly.** Write an aldehyde group as –CHO (never –COH, which looks like an alcohol), a carboxylic acid as –COOH, and a ketone carbonyl as –CO– within the chain. Put branches in brackets after the carbon they are attached to: CH₃CH(CH₃)CH₂CH₃.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-1--01-six-formulas-butan-2-ol.webp" width="900" height="730" alt="Butan-2-ol shown as a displayed formula with all four carbons, ten hydrogens and the OH group on the second carbon, and as a skeletal zig-zag of four carbons with OH on the second carbon. Other formulas: structural CH3CH(OH)CH2CH3, molecular C4H10O, general formula CnH2n+1OH, empirical C4H10O." loading="lazy">
+  <figcaption>Butan-2-ol: displayed and skeletal formulas, with the structural, molecular, general and empirical formulas.</figcaption>
+</figure>
+
 ## Homologous series
 
 A homologous series is a series of compounds containing the same functional group. Its members:

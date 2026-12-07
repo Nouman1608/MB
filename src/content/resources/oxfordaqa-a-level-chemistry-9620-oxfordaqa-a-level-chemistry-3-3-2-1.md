@@ -97,6 +97,11 @@ Isomers have the same number of electrons, but branched molecules are more compa
 | 2-methylbutane | 28 |
 | 2,2-dimethylpropane | 10 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-2-1--01-column-bp.webp" width="900" height="726" alt="Left: a fractionating column, cooler at the top and hotter at the bottom, with heated crude oil entering at the bottom. Short chains with low boiling points leave at the top, some as gases; each hydrocarbon condenses where the column is cooler than its boiling point; long chains with high boiling points collect at the bottom and the residue leaves. Right: boiling points in degrees Celsius. Butane minus 1, pentane 36, hexane 69, so longer chains boil higher. For C5H12 isomers: pentane 36, 2-methylbutane 28, 2,2-dimethylpropane 10, so branching lowers the boiling point." loading="lazy">
+  <figcaption>Crude oil separates by boiling point: longer chains boil higher, branching lowers the boiling point.</figcaption>
+</figure>
+
 ### Worked example 2: an annotated model answer
 
 *Question: Hexane boils at about 69 °C; 2,2-dimethylbutane, an isomer, boils at about 50 °C. Explain the difference. (3 marks)*

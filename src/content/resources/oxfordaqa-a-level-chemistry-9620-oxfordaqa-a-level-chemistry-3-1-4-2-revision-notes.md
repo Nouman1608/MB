@@ -71,6 +71,11 @@ These notes condense **3.1.4.2 Calorimetry** from the OxfordAQA International AS
 - Keep recording well after the maximum.
 - Plot temperature against time; extrapolate the cooling line back to the mixing time; ΔT = extrapolated value − starting value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-4-2--01-extrapolated-delta-t.webp" width="900" height="660" alt="Graph of temperature against time. The temperature is steady before the second reagent is added at a marked time of mixing, then rises quickly to a maximum and cools slowly. The cooling line is extended back as a dashed line to the time of mixing, and ΔT is the vertical distance between this extrapolated value and the starting temperature." loading="lazy">
+  <figcaption>Extrapolating the cooling line back to the time of mixing gives ΔT = extrapolated value − starting value.</figcaption>
+</figure>
+
 ## Combustion experiments
 
 - Spirit burner under a copper can of water; weigh the burner before and after.

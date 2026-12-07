@@ -131,6 +131,11 @@ percentage yield            = 0.0420 ÷ 0.0600 × 100 = 70.1 %
 
 (Carrying unrounded values gives 70.1 %.) More practice with moles is in the [amount of substance guide](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-3-1--01-bond-enthalpy.webp" width="900" height="656" alt="Horizontal bars of mean bond enthalpy in kilojoules per mole: C-F 467, slowest; C-Cl 346, slow; C-Br 290, faster; C-I 228, fastest. The weakest bond, C-I, reacts fastest, because less energy is needed to break it so the activation energy is lower. C-I is the least polar C-X bond, so polarity is not the controlling factor." loading="lazy">
+  <figcaption>Nucleophilic substitution: the weaker the carbon–halogen bond, the faster the reaction (C–I fastest).</figcaption>
+</figure>
+
 ## Why chemists use these reactions
 
 Because the halogen is easy to replace, halogenoalkanes are a route into other functional groups. Substitution by cyanide is especially useful: it adds a carbon atom, so it is one of the few AS reactions that lengthens a carbon chain. Substitution by ammonia has a poor atom economy. For 1-bromopropane, the ammonium bromide by-product means only 59.0 of every 156.9 mass units of reactants end up in propylamine, an atom economy of 37.6 %.

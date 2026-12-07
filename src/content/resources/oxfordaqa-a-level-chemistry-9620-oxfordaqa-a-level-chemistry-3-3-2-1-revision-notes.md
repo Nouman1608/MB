@@ -71,6 +71,11 @@ Branching (same formula): more compact → fewer contacts → weaker van der Waa
 | 2-methylpentane | 60 |
 | 2,2-dimethylbutane | 50 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-2-1--01-column-bp.webp" width="900" height="726" alt="Left: a fractionating column, cooler at the top and hotter at the bottom, with heated crude oil entering at the bottom. Short chains with low boiling points leave at the top, some as gases; each hydrocarbon condenses where the column is cooler than its boiling point; long chains with high boiling points collect at the bottom and the residue leaves. Right: boiling points in degrees Celsius. Butane minus 1, pentane 36, hexane 69, so longer chains boil higher. For C5H12 isomers: pentane 36, 2-methylbutane 28, 2,2-dimethylpropane 10, so branching lowers the boiling point." loading="lazy">
+  <figcaption>Crude oil separates by boiling point: longer chains boil higher, branching lowers the boiling point.</figcaption>
+</figure>
+
 ## The column in six steps
 
 1. Crude oil heated in a furnace; mostly vaporised.

@@ -80,6 +80,11 @@ For molecular crystals, step 2 must say **intermolecular forces**, and the coval
 - During a plateau, energy goes into overcoming forces between particles, not into kinetic energy.
 - Boiling needs much more energy than melting. For water: about +6.0 kJ mol⁻¹ to melt and +40.7 kJ mol⁻¹ to boil, because boiling separates molecules completely.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-4--01-water-heating-curve.webp" width="900" height="670" alt="Heating curve for water with temperature against energy supplied. The temperature rises, stays constant at 0 degrees Celsius during a short melting plateau needing 6.0 kilojoules per mole, rises again, then stays constant during a boiling plateau about seven times longer needing 40.7 kilojoules per mole, then rises again as a gas." loading="lazy">
+  <figcaption>Water: melting needs about +6.0 kJ mol⁻¹ and boiling about +40.7 kJ mol⁻¹, because boiling separates the molecules completely.</figcaption>
+</figure>
+
 ## Drawing checklist
 
 - Sodium chloride: alternate Na⁺ and Cl⁻; each ion has 6 opposite neighbours in the full lattice.

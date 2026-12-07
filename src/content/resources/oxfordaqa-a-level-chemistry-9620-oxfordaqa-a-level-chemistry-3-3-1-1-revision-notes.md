@@ -90,6 +90,11 @@ These notes condense **3.3.1.1 Nomenclature** from the OxfordAQA International A
 | Displayed | every C–H, C–C, C–O and O–H bond drawn |
 | Skeletal | zig-zag of three lines with OH on the second carbon |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-1--01-six-formulas-butan-2-ol.webp" width="900" height="730" alt="Butan-2-ol shown as a displayed formula with all four carbons, ten hydrogens and the OH group on the second carbon, and as a skeletal zig-zag of four carbons with OH on the second carbon. Other formulas: structural CH3CH(OH)CH2CH3, molecular C4H10O, general formula CnH2n+1OH, empirical C4H10O." loading="lazy">
+  <figcaption>Butan-2-ol: displayed and skeletal formulas, with the structural, molecular, general and empirical formulas.</figcaption>
+</figure>
+
 ## Naming in five steps
 
 1. Identify the functional group(s); choose the suffix.

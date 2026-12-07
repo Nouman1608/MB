@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-8-1--01-cacl2-cycle.webp",
+  "width": 900,
+  "height": 780,
+  "after": "## The logic of the cycle",
+  "alt": "Born-Haber cycle for calcium chloride, not to scale. From Ca(s) and Cl2(g) the steps are atomisation of Ca, first and second ionisation energies, two chlorine atomisations, two first electron affinities, and lattice formation to CaCl2(s). The first four steps go up and the last two go down. A direct arrow from the elements to CaCl2(s) is the enthalpy of formation.",
+  "caption": "Born–Haber cycle for CaCl₂ (not to scale): endothermic steps go up, exothermic steps go down; ΔfH is the direct route.",
+  "bytes": 74222
+ }
+]

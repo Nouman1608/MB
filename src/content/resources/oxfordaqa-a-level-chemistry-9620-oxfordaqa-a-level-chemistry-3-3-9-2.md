@@ -80,6 +80,11 @@ Outline the mechanism and give the products.
 
 With an alcohol, the attacking atom is again O and the product is an ester. With ammonia or a primary amine, the attacking atom is N, the intermediate carries N⁺, and a second molecule of the nitrogen nucleophile removes the H⁺. Mark schemes look for: the arrow from the lone pair (not from the atom), the arrow to oxygen from the C=O bond, the charged intermediate, re-formation of C=O with loss of Cl⁻, and removal of H⁺.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-9-2--01-acyl-chloride-products.webp" width="900" height="675" alt="Reactions of an acyl chloride, R-COCl, with four nucleophiles. With water it gives the carboxylic acid RCOOH and HCl. With an alcohol R-prime-OH it gives the ester RCOOR-prime and HCl. With ammonia, two molecules needed, it gives the amide RCONH2 and NH4Cl. With a primary amine R-prime-NH2, two molecules needed, it gives the N-substituted amide RCONHR-prime and R-prime-NH3+ Cl-." loading="lazy">
+  <figcaption>An acyl chloride reacts with water, alcohols, ammonia and primary amines to give acids, esters, amides and N-substituted amides.</figcaption>
+</figure>
+
 ## Working backwards from a target
 
 Split the target at the bond that formed: C(=O)–O for an ester or acid, C(=O)–N for an amide. The side with the C=O came from the acyl compound; the other side came from the nucleophile.

@@ -55,6 +55,11 @@ For full explanations and worked examples, use the [3.1.7.1 study guide](/resour
 - Forward rate falls as reactants are used; reverse rate rises as products form.
 - Rates become equal: equilibrium. Concentrations then constant, **not necessarily equal**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-7-1--01-rates-to-equilibrium.webp" width="900" height="776" alt="Graph of rate of reaction against time. The forward rate starts high and falls. The reverse rate starts at zero and rises. The two curves meet and from then on the rates are equal, which is dynamic equilibrium." loading="lazy">
+  <figcaption>Forward rate falls, reverse rate rises, until the rates are equal: dynamic equilibrium.</figcaption>
+</figure>
+
 ## Le Chatelier predictions
 
 | Change | Shift of position | Why |

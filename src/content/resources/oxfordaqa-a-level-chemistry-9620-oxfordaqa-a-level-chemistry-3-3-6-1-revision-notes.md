@@ -59,6 +59,11 @@ These notes condense **3.3.6.1 Identification of functional groups by test tube 
 - 2RCOOH + Na₂CO₃ → 2RCOONa + CO₂ + H₂O
 - RCOOH + NaHCO₃ → RCOONa + CO₂ + H₂O
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-1--01-test-tube-tests.webp" width="900" height="816" alt="Table of test tube tests. Bromine water: alkene turns orange to colourless, otherwise stays orange. Acidified potassium dichromate warmed in a water bath: primary or secondary alcohol turns orange to green, otherwise stays orange. Fehling solution warmed: aldehyde turns blue to a red precipitate, otherwise stays blue. Tollens reagent warmed: aldehyde gives a silver mirror, otherwise no mirror. Sodium carbonate solution: carboxylic acid gives effervescence of CO2 that turns limewater milky, otherwise no fizzing." loading="lazy">
+  <figcaption>Positive and negative results of the five test tube tests, with the colour changes shown as swatches.</figcaption>
+</figure>
+
 ## Recall: which groups give each result
 
 | Test | Positive for | Negative for |

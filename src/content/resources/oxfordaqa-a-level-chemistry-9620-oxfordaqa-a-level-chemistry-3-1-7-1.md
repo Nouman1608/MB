@@ -43,6 +43,11 @@ This is **dynamic** equilibrium: both reactions continue. Two misconceptions to 
 
 A **closed system** is needed so nothing escapes. If a gaseous product can leave, the reverse reaction cannot keep pace and equilibrium is never reached.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-7-1--01-rates-to-equilibrium.webp" width="900" height="776" alt="Graph of rate of reaction against time. The forward rate starts high and falls. The reverse rate starts at zero and rises. The two curves meet and from then on the rates are equal, which is dynamic equilibrium." loading="lazy">
+  <figcaption>Forward rate falls, reverse rate rises, until the rates are equal: dynamic equilibrium.</figcaption>
+</figure>
+
 ## Le Chatelier's principle
 
 If a factor affecting a system at equilibrium is changed, the position of equilibrium shifts in the direction that **opposes** (minimises) the change.

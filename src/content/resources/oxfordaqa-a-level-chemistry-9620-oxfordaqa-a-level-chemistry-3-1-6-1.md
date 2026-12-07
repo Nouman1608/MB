@@ -86,6 +86,11 @@ Ea(forward) = Ea(reverse) + ΔH = 50 + 30 = 80 kJ mol⁻¹
 
 Sketching the profile first, with numbers on each arrow, avoids sign errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-1--01-reading-a-profile.webp" width="900" height="750" alt="Enthalpy profile with reactants at 0, the peak at +160 and products at minus 70 kilojoules per mole. The forward activation energy is 160, the enthalpy change is minus 70 and the reverse activation energy is 230 kilojoules per mole." loading="lazy">
+  <figcaption>Reactants 0, peak +160, products −70 kJ mol⁻¹: Eₐ(forward) 160, ΔH −70, Eₐ(reverse) 230.</figcaption>
+</figure>
+
 ## Fast or exothermic? Two separate questions
 
 ΔH tells you **how much** energy is released or absorbed overall. Ea tells you **how easily** the reaction starts. They are independent:

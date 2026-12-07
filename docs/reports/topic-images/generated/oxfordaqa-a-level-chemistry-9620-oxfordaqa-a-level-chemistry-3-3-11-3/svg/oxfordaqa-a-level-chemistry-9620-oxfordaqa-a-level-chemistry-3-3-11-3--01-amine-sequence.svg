@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 631" width="900" height="631" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="631" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amines as nucleophiles</text>
+
+<rect x="50" y="110" width="800" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Ammonia + halogenoalkane RX: the substitution sequence</text>
+<rect x="65" y="190" width="145" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="137.5" y="228.75" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary amine</text>
+<text xml:space="preserve" x="137.5" y="249" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">RNH<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<text xml:space="preserve" x="137.5" y="269.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">bromoethane:</text>
+<text xml:space="preserve" x="137.5" y="289.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">NH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<rect x="273" y="190" width="145" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="345.5" y="228.75" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary amine</text>
+<text xml:space="preserve" x="345.5" y="249" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">R<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">NH</tspan></text>
+<text xml:space="preserve" x="345.5" y="269.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">bromoethane:</text>
+<text xml:space="preserve" x="345.5" y="289.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">NH</tspan></text>
+<rect x="482" y="190" width="145" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="554.5" y="228.75" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Tertiary amine</text>
+<text xml:space="preserve" x="554.5" y="249" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">R<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">N</tspan></text>
+<text xml:space="preserve" x="554.5" y="269.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">bromoethane:</text>
+<text xml:space="preserve" x="554.5" y="289.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">N</tspan></text>
+<rect x="690" y="190" width="145" height="130" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="762.5" y="228.75" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Quaternary salt</text>
+<text xml:space="preserve" x="762.5" y="249" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">R<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">N</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6">X</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="762.5" y="269.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">bromoethane:</text>
+<text xml:space="preserve" x="762.5" y="289.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">N</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6">Br</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<line x1="214" y1="255" x2="269" y2="255" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="240" y="242" font-size="13.5" font-weight="700" fill="#b5602e" text-anchor="middle">+ RX</text>
+<line x1="422" y1="255" x2="478" y2="255" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="448" y="242" font-size="13.5" font-weight="700" fill="#b5602e" text-anchor="middle">+ RX</text>
+<line x1="631" y1="255" x2="686" y2="255" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="657" y="242" font-size="13.5" font-weight="700" fill="#b5602e" text-anchor="middle">+ RX</text>
+<text xml:space="preserve" x="137" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">excess NH<tspan xml:space="preserve" dy="2.8" font-size="10.92">3</tspan><tspan xml:space="preserve" dy="-2.8">: mainly the</tspan></text>
+<text xml:space="preserve" x="137" y="374" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">primary amine</text>
+<text xml:space="preserve" x="762" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">excess RX: mainly the</text>
+<text xml:space="preserve" x="762" y="374" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">quaternary salt</text>
+<text xml:space="preserve" x="450" y="420" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">The sequence stops at R<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">N</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6">: no lone pair is left on N to attack another RX.</tspan></text>
+<rect x="50" y="487" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="519" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The lone pair on N attacks the δ+ carbon of C–X and X<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> leaves; a second amine molecule</tspan></text>
+<text xml:space="preserve" x="70" y="545" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">then removes H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> from N</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> (not needed when the quaternary salt forms). A long chain R</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">N</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="70" y="571" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">with a non-polar tail is a cationic surfactant.</text>
+</svg>

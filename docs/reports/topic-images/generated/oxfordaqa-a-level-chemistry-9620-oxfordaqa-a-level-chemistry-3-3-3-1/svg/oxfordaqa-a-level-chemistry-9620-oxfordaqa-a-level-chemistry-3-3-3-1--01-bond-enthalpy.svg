@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bond enthalpy sets the rate</text>
+
+<rect x="50" y="110" width="800" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Mean bond enthalpy / kJ mol<tspan xml:space="preserve" dy="-8" font-size="15.6">−1</tspan><tspan xml:space="preserve" dy="8"> (one data set) and rate of substitution</tspan></text>
+<text xml:space="preserve" x="110" y="226" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">C–F</text>
+<rect x="160" y="190" width="364" height="54" rx="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="512" y="226" font-size="24" font-weight="700" fill="#ffffff" text-anchor="end">467</text>
+<text xml:space="preserve" x="540" y="226" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Slowest</text>
+<text xml:space="preserve" x="110" y="292" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">C–Cl</text>
+<rect x="160" y="256" width="270" height="54" rx="6" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="418" y="292" font-size="24" font-weight="700" fill="#ffffff" text-anchor="end">346</text>
+<text xml:space="preserve" x="446" y="292" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Slow</text>
+<text xml:space="preserve" x="110" y="358" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">C–Br</text>
+<rect x="160" y="322" width="226" height="54" rx="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="374" y="358" font-size="24" font-weight="700" fill="#ffffff" text-anchor="end">290</text>
+<text xml:space="preserve" x="402" y="358" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Faster</text>
+<text xml:space="preserve" x="110" y="424" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">C–I</text>
+<rect x="160" y="388" width="178" height="54" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="326" y="424" font-size="24" font-weight="700" fill="#ffffff" text-anchor="end">228</text>
+<text xml:space="preserve" x="354" y="424" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Fastest</text>
+<text xml:space="preserve" x="70" y="478" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Carbon–halogen bonds in order of decreasing bond enthalpy, top to bottom</text>
+<rect x="50" y="512" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Down the group the C–X bond is longer and weaker, so less energy is needed to break it, the</text>
+<text xml:space="preserve" x="70" y="570" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">activation energy is lower and more collisions are successful. C–I is the least polar C–X</text>
+<text xml:space="preserve" x="70" y="596" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bond, so polarity is not the controlling factor.</text>
+</svg>

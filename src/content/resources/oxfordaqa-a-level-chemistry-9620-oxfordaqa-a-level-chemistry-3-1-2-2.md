@@ -85,6 +85,11 @@ The step most often missed is step 2: multiplying by the number of atoms of the 
 
 Turning this round lets you find Mr from the mass of one molecule: if one molecule has a mass of 7.31 × 10⁻²³ g, Mr = 7.31 × 10⁻²³ × 6.02 × 10²³ = 44.0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-2--01-mass-to-atoms.webp" width="900" height="590" alt="A chain of four boxes. 7.10 g of Cl2 is divided by Mr 71.0 to give 0.100 mol of Cl2; multiplying by 2 gives 0.200 mol of Cl atoms; multiplying by the Avogadro constant 6.02 times 10 to the 23 gives 1.20 times 10 to the 23 atoms. Below are the equations n equals m over Mr, N equals n times L and n equals c times V." loading="lazy">
+  <figcaption>7.10 g of Cl₂ is 0.100 mol of Cl₂, 0.200 mol of Cl atoms and 1.20 × 10²³ atoms.</figcaption>
+</figure>
+
 ## Concentration
 
 Concentration in **mol dm⁻³** is the amount of solute in each cubic decimetre of solution. Concentration can also be given in **g dm⁻³**; convert between them using Mr:

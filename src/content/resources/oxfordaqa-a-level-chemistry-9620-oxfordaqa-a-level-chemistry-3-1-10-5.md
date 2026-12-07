@@ -106,6 +106,11 @@ The equivalence pH lies above 7 because the solution then contains only CH₃COO
 
 **Reversing the titration.** With the base in the flask and the acid added from the burette, the curve is reflected: it starts at high pH and falls, with the vertical section in the same pH range.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-5--01-ph-curves.webp" width="900" height="856" alt="pH against volume of strong base added for a strong acid and a weak acid of equal concentration. Both reach equivalence at the same volume. The strong acid curve starts low, has a vertical section from about 3 to 11 and an equivalence pH of 7. The weak acid curve starts higher, has a buffer region where pH equals pKa at half-equivalence, a vertical section from about 7 to 11 and an equivalence pH above 7. After equivalence the curves coincide." loading="lazy">
+  <figcaption>Strong v weak acid titrated with a strong base: same equivalence volume; equivalence pH 7 for strong + strong, above 7 for weak + strong; pH = pKa at half-equivalence.</figcaption>
+</figure>
+
 ## Choosing an indicator
 
 An indicator is suitable when **its whole colour-change range lies within the vertical section**, so that it changes completely in one drop at the equivalence point.
