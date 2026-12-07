@@ -128,8 +128,8 @@ the full discussion and a model paragraph are in the
 7. That God has not said a word; the silence leaves judgement to the reader.
 8. That the law is "a ass", when told that the law assumes a wife acts under her husband's direction.
 9. Any two: Fagin is tried and condemned; the Artful Dodger is transported; Sikes dies in flight.
-10. Their own compulsion betrays them: one shrieks a confession, the other's rapping on the wall
-    reveals the hidden body.
+10. Their own compulsion betrays them: one shrieks a confession; the other raps on the wall that
+    hides the body, provoking a cry from the walled-up cat that gives him away.
 11. He gives the murderer the chance to end his own life and spare his sister a public trial.
 12. The suspect has political protection, so the investigation must navigate Party power as well as
     evidence.

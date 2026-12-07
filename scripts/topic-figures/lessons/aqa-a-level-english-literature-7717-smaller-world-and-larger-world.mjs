@@ -17,8 +17,8 @@ const c = chain(y, [
   { head: 'Parliament', body: 'Gradgrind himself enters it' },
 ], { fills: [C.tealLight, C.tealLight, C.tealLight] });
 s += c.svg; y += c.h + 14;
-const f = strip(y, 'The same philosophy damages Louisa’s marriage in the Gradgrind home.', { head: 'And back at home' });
+const f = strip(y, 'The same philosophy damages the Gradgrind family and Louisa’s marriage.', { head: 'And in private life' });
 s += f.svg; y += f.h;
 export const figures = [{ name: '01-levels-of-organisation', after: '## Why scale matters in protest writing', svg: finish('Four levels of human organisation', s, y, 'trace a line through at least two levels'),
-  alt: 'Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages Louisa’s marriage at home.',
+  alt: 'Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages the Gradgrind family and Louisa’s marriage.',
   caption: 'Connect a smaller world to a larger one, and name the method that links them.' }];

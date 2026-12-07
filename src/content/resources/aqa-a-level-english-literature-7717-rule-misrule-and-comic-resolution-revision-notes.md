@@ -38,7 +38,7 @@ often marked by marriage.** The audience laughs at discomfort because the struct
 "all will end well".
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-rule-misrule-and-comic-resolution--01-comic-pattern.webp" width="900" height="614" alt="Comic pattern: obstacle or broken order, then misrule, confusion or competition (release), then discovery and a new order often marked by marriage (clarification). Examples of misrule and resolution: Twelfth Night, revels and disguise resolved by Sebastian’s arrival; She Stoops to Conquer, a house taken for an inn resolved by morning discovery; The Importance of Being Earnest, double identities resolved by the handbag." loading="lazy">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-rule-misrule-and-comic-resolution--01-comic-pattern.webp" width="900" height="614" alt="Comic pattern: obstacle or broken order, then misrule, confusion or competition (release), then discovery and a new order often marked by marriage (clarification). Examples of misrule and resolution: Twelfth Night, revels and disguise resolved by Sebastian’s arrival; She Stoops to Conquer, a house taken for an inn resolved by late-night discoveries; The Importance of Being Earnest, double identities resolved by the handbag." loading="lazy">
   <figcaption>Place a passage in the pattern first, then ask whether the clarification is complete.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ often marked by marriage.** The audience laughs at discomfort because the struct
 |---|---|---|
 | *Twelfth Night* | Sir Toby's revels against Malvolio's rule; Viola's disguise | Sebastian's arrival turns one figure into two |
 | *The Taming of the Shrew* | Disguised suitors in the Bianca plot | The final wager on obedient wives |
-| *She Stoops to Conquer* | "The Mistakes of a Night": a house taken for an inn | Morning discovery; Tony learns he is of age |
+| *She Stoops to Conquer* | "The Mistakes of a Night": a house taken for an inn | Late-night discoveries; Tony learns he is of age |
 | *The Importance of Being Earnest* | Bunburying and double identities | The handbag, Miss Prism, and Jack's real name |
 | *Emma* | Emma's matchmaking; a secret engagement | Revelations that re-order three couples |
 | "The Nun's Priest's Tale" | The fox's flattery and the chase | A counter-trick: the fox opens its mouth |
@@ -123,13 +123,13 @@ clarification (discovery, marriage). Ask whether clarification is complete.
 2. A period in which normal authority is suspended or turned upside down, borrowed from festive
    tradition.
 3. "The Mistakes of a Night"; it signals a structure of temporary confusion confined to one night,
-   resolved by morning.
+   resolved before the night is over.
 4. Sir Toby's challenge to Malvolio about whether there shall be "no more cakes and ale".
 5. A wager between husbands on whose wife will come when called.
 6. The secret engagement of Frank Churchill and Jane Fairfax.
 7. By a counter-trick: Chauntecleer flatters the fox into opening its mouth, and escapes.
-8. The handbag left at a railway station and Miss Prism's confession, which reveal Jack's identity and
-   that his name is Ernest.
+8. The handbag left at a railway station and Miss Prism's confession, which establish who Jack is: Algernon's
+   elder brother. The Army Lists then show that his name is Ernest.
 9. Viola's disguise has made one figure serve as two; the twin's arrival lets Olivia marry Sebastian
    and Orsino marry Viola.
 10. It alternates sections set in 1948 with sections set "Before", narrated by Hortense, Gilbert,

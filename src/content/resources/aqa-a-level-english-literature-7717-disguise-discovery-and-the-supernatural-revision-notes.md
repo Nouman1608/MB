@@ -83,7 +83,7 @@ Escapes are comic when narrow, undignified or overtaken by discovery.
 | Mistaken identity | Confusion caused by one character being taken for another |
 | Recognition (anagnorisis) | Discovery of true identity; in comedy it brings joy |
 | Recognition token | An object that proves identity, such as the handbag |
-| Breeches role | A female character disguised as a man |
+| Breeches role | A part an actress plays in male dress: a disguised woman or a male character |
 | Mock-heroic | Treating a trivial subject in grand style, as in the cockerel's dream debate |
 | Farce | Comedy of improbable action and near-collision |
 | Go-between | A character who carries messages between lovers |
