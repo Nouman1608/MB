@@ -74,6 +74,11 @@ WHY?             ______________________
 
 Useful frame: *"For the recipient, … ; for us as readers, …"*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-letters-as-literary-non-fiction--01-two-audiences.webp" width="900" height="526" alt="One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript saying &quot;No hurry&quot; is read both ways." loading="lazy">
+  <figcaption>Separate what the letter does for its recipient from what it reveals to you.</figcaption>
+</figure>
+
 ## Reading objectives applied to letters
 
 - **R1**: select details of the writer's situation, remembering they were chosen for one reader.

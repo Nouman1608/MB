@@ -54,6 +54,11 @@ Part 3 is the last part of a test that lasts approximately 10 to 12 minutes, is 
 
 The syllabus gives examples of depth, such as how you help in the house, school discipline, the advantages and disadvantages of living in the country or in a town, going to university, going to work or having a gap year, and the value of travel for young people. These show that the examiner will ask for **opinions with reasons**, not just facts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-3-general-conversation--01-five-topic-areas.webp" width="900" height="688" alt="The five topic areas in two groups with Urdu vocabulary starters. Group one: A everyday activities and B personal and social life. Group two: C the world around us, D the world of work and E the international world. At least one topic comes from each group." loading="lazy">
+  <figcaption>One topic comes from Areas A and B, and one from Areas C, D and E.</figcaption>
+</figure>
+
 ## Vocabulary banks
 
 Build a small bank for each area. Learn words in phrases, not in isolation.

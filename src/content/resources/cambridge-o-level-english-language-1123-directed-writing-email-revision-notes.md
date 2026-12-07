@@ -79,6 +79,11 @@ These notes cover the **email**, one of the five forms the syllabus names for Pa
 5. Request or next step.
 6. Sign-off and name.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-email--01-email-paragraph-jobs.webp" width="900" height="768" alt="Six parts of a directed writing email in order: greeting and purpose, first point with the source developed, second point with the source evaluated, recommendation or answer to the other side, request or next step, and sign-off with name." loading="lazy">
+  <figcaption>Give each short paragraph a single job.</figcaption>
+</figure>
+
 ## Opening lines that work
 
 - "Thank you for asking for our views on... I would like to recommend..."

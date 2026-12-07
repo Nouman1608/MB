@@ -58,6 +58,11 @@ Two main clauses can be joined by:
 
 Never by a comma alone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-accuracy-spelling-punctuation-grammar--01-fix-a-comma-splice.webp" width="900" height="575" alt="A comma splice, &quot;The bell rang, everyone left&quot;, corrected four ways: with a full stop, with a comma plus &quot;and&quot;, with a semicolon, and by making the first clause subordinate with &quot;When&quot;." loading="lazy">
+  <figcaption>Four correct ways to join or separate two main clauses.</figcaption>
+</figure>
+
 ## Comma rules
 
 | Use a comma | Example |

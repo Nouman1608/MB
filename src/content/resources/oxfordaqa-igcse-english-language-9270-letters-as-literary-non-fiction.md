@@ -102,6 +102,11 @@ answers distinguish them. The writer's reassurance may comfort the addressee, wh
 the exam text notices the strain behind it. Phrases such as "for the recipient… but for us as
 readers…" let you analyse both effects.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-letters-as-literary-non-fiction--01-two-audiences.webp" width="900" height="526" alt="One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript saying &quot;No hurry&quot; is read both ways." loading="lazy">
+  <figcaption>Separate what the letter does for its recipient from what it reveals to you.</figcaption>
+</figure>
+
 ## Worked example
 
 The following is an **original letter written for this guide**.

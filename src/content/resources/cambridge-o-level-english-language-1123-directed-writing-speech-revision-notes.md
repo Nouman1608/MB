@@ -91,6 +91,11 @@ Writing designed to be **heard once** by a **named audience** on a **particular 
 3. Question its evidence, bias or completeness.
 4. Turn it into spoken rhythm: a question, a short sentence, a direct appeal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-speech--01-rework-a-source-point.webp" width="900" height="788" alt="Four steps for reworking a source point in a speech: state it briefly in your own words, apply it to the audience, question its evidence, and give it spoken rhythm. An example turns a ten per cent canteen price rise into a direct line to classmates." loading="lazy">
+  <figcaption>Rework source material so that it sounds spoken to this audience.</figcaption>
+</figure>
+
 ## Weak to strong
 
 | Weak | Strong |

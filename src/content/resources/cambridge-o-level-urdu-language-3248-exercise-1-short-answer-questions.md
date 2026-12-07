@@ -66,6 +66,11 @@ The question word tells you what kind of answer is needed.
 
 A question beginning *کیوں* needs a **reason**, so a bare noun will not do. A question with *کتنے* needs a **number**, perhaps with its unit (دن، روپے، منٹ).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-1-short-answer-questions--01-question-words.webp" width="900" height="819" alt="Table of Urdu question words with their English meanings and the kind of answer each needs: what, when, where, who or which, how much or how many, why and how." loading="lazy">
+  <figcaption>Read the question word before you look for the answer.</figcaption>
+</figure>
+
 ## Worked example
 
 The leaflet below is original, written for this guide.

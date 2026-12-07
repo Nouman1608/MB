@@ -109,6 +109,11 @@ A plan helps because the report needs a clear line of argument. A plan in five s
 
 Marlbridge suggests spending about 25 to 30 minutes on reading, choosing and planning in a 2 hour 30 minute paper. This is a suggestion, not a requirement in the specification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-language-9670-written-unit--01-time-plan.webp" width="900" height="608" alt="Suggested time plan drawn to scale over 150 minutes: read the data 10, choose question and frameworks 20, write aim and method 20, write analysis 80, write conclusion 15, check 5." loading="lazy">
+  <figcaption>A suggested split of the 2 hours 30 minutes; adjust it to your writing speed.</figcaption>
+</figure>
+
 ## Writing the report
 
 ### Aim(s)
