@@ -78,6 +78,11 @@ Two 15-mark essays from two different regional studies in two hours. Top-band es
 - **Princes:** Frederick the Wise protected Luther; princes also gained wealth and power.
 - **Print:** pamphlets, woodcuts and German Bible spread ideas faster than before.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-renaissance-reformation--01-luther-spread.webp" width="900" height="473" alt="Card diagram: Why did the Reformation emerge? State of the Church: Rich and powerful; pluralism, poorly trained priests, indulgences; humanist criticism. Ideas: Justification by faith; scripture alone; challenge to papal authority. Princes: Frederick the Wise protected Luther; princes also gained wealth and power. Print: Pamphlets, woodcuts and a German Bible spread ideas faster than before. Charles V was distracted by France and the Ottomans. Historians set Church weakness against political and social explanations." loading="lazy">
+  <figcaption>Religious, political and technological factors worked together.</figcaption>
+</figure>
+
 ## Germany: impact
 
 - **Religious:** Lutheran services in German, clergy marriage; Peace of Augsburg (1555).

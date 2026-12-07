@@ -70,6 +70,11 @@ The guide names six inquiry topics: economic transformation; the impact of migra
 - **Expansionist ideas.** Manifest destiny and the belief in a civilising mission led to western settlement and overseas expansion in the 1890s.
 - **Indigenismo and nativism.** *Indigenismo*, notably in Peru and Mexico, valued Indigenous culture and called for social reform, though it was often led by non-Indigenous intellectuals. **Nativism** in the US favoured native-born Protestants against immigrants, and led to the 1924 quota law and the revival of the Ku Klux Klan after 1915.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-formation-of-modern-nations--01-ideas-and-effects.webp" width="900" height="476" alt="Table: Ideas that shaped modern nations. Liberalism: Free trade and property rights. Progressivism: Regulation and reform (Theodore Roosevelt, La Follette, Wilson). Social Darwinism: Defended inequality, empire and restriction. Expansionism: Frontier settlement; overseas ambitions in the 1890s. Indigenismo: Valued Indigenous culture, often led from outside. Nativism: Immigration quotas (1924); Klan revival after 1915." loading="lazy">
+  <figcaption>Some ideas drove reform; others justified inequality and exclusion.</figcaption>
+</figure>
+
 ## Political and social transformations
 
 **Constitutional reforms.** The US adopted the 16th Amendment (income tax), the 17th (direct election of senators) and the 18th (Prohibition) and the 19th (women's suffrage). The Pendleton Act (1883) began civil service reform. Argentina's 1912 Sáenz Peña law introduced secret, compulsory male voting.

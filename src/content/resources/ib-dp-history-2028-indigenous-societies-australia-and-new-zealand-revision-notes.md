@@ -92,6 +92,11 @@ These revision notes are for **higher level (HL) only**. Indigenous societies an
 - Cause of later disputes: the two texts do not say the same thing.
 - Revival: Waitangi Tribunal (1975, wider from 1985) and settlements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-indigenous-societies-australia-and-new-zealand--01-treaty-texts.webp" width="900" height="427" alt="Card diagram: The Treaty of Waitangi (1840): two texts. English text: Māori cede sovereignty to the Crown. Māori text: Kāwanatanga (governance) to the Crown, with tino rangatiratanga (chiefly authority) guaranteed. An arrow leads to Later disputes. The difference between the texts is a cause of later disputes. The Waitangi Tribunal (1975, wider from 1985) and settlements revived the Treaty." loading="lazy">
+  <figcaption>The difference between the two texts lies behind later disputes.</figcaption>
+</figure>
+
 ## Emergence of the nations
 
 - **Self-government:** the 1850s in Australian colonies; 1852 for New Zealand.

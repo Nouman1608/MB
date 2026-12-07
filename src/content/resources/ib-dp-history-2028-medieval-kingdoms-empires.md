@@ -39,6 +39,11 @@ The guide gives five inquiry topics. Each one is a question about your chosen ki
 
 A sixth block asks you to judge the role and importance of **one leader**: in emergence and expansion, in consolidating and maintaining rule, in religion, culture and society, and in decline. Your essay must show a clear argument and weigh different views, because the Paper 3 markband rewards "a thorough and well-balanced evaluation of a range of perspectives" and a substantiated judgement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-medieval-kingdoms-empires--01-carolingian-dates.webp" width="900" height="688" alt="Timeline: The Carolingian case: key dates. 751: Pippin III crowned king of the Franks. 756: Donation of Pippin. 768: Charlemagne becomes king. 772 to about 804: Saxon wars. 774: Conquest of the Lombard kingdom. 789: Admonitio generalis, a programme of reform. 800: Charlemagne crowned emperor in Rome. 814: Death of Charlemagne; Louis the Pious succeeds. 840: Death of Louis the Pious. 843: Treaty of Verdun. 887: Charles the Fat deposed." loading="lazy">
+  <figcaption>Emergence, expansion, rule and decline of the Carolingian empire.</figcaption>
+</figure>
+
 ## Reasons for emergence and expansion
 
 The Carolingians began as the "mayors of the palace", the chief officials of the Merovingian kings of the Franks. **Charles Martel** (died 741) held real power and led armies. His son **Pippin III** deposed the last Merovingian king and was crowned in 751 with the approval of the papacy. In 756 Pippin gave the pope lands in Italy after defeating the Lombards, the so-called Donation of Pippin.

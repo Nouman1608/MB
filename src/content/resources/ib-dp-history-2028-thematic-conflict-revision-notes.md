@@ -53,6 +53,11 @@ Conflict: a situation where two or more groups use violence to resolve disputes.
 
 Each line needs at least two examples from more than one region.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-conflict--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Conflict: inquiry map. Why did conflict emerge?: Economic factors; Political factors; Social factors; Environmental factors. What determined the outcome?: Role of leadership; Strategies and tactics; Mobilisation of resources; Role of technology. How did it affect lives?: Economic impact; Social impact; Experiences of women; Experiences of marginalised groups. How was peace established?: Military outcome; Political decision-making; Social factors; Post-conflict peace-building. Conflict: a situation where two or more groups use violence to resolve disputes." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## Example bank (illustrative)
 
 | Example | Key facts |

@@ -65,6 +65,11 @@ featured: false
 
 **1948:** D. F. Malan's National Party wins a narrow majority of seats. **Verwoerd:** prime minister 1958 to 1966; homeland policy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-south-africa--01-segregation-laws.webp" width="900" height="558" alt="Table: Segregation and apartheid laws. Segregation before 1948: Natives Land Act 1913; Urban Areas Act 1923; removal of Cape African voters 1936. Petty apartheid: Prohibition of Mixed Marriages 1949; Immorality Amendment 1950; Separate Amenities 1953. Grand apartheid: Population Registration 1950; Group Areas 1950; Bantu Authorities 1951; Bantu Education 1953; Homelands 1959. Control: Suppression of Communism Act 1950; pass laws; detention without trial. The National Party won a narrow majority of seats in 1948. Apartheid built on earlier segregation but legislated on a new scale." loading="lazy">
+  <figcaption>Earlier segregation laws and the apartheid laws passed after 1948.</figcaption>
+</figure>
+
 ## Resistance timeline
 
 - 1912: ANC founded. 1944: Youth League (Mandela, Sisulu, Tambo).

@@ -109,6 +109,11 @@ These revision notes are for **higher level (HL) only**. Challenges to imperial 
 | Shimonoseki 1895 | Taiwan and the Pescadores ceded; Korean independence; large indemnity |
 | Boxer Protocol 1901 | 450 million taels; legation guards; punishments |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-challenges-to-imperial-rule-in-china--01-unequal-treaties.webp" width="900" height="474" alt="Table: Treaties forced on Qing China. Nanjing 1842: Hong Kong ceded; five treaty ports; indemnity; end of the Co-hong. Tianjin 1858: More ports; foreign envoys in Beijing; missionary freedom; opium legalised under a tariff. Beijing 1860: Kowloon ceded; more indemnity; Tianjin opened. Shimonoseki 1895: Taiwan and the Pescadores ceded; Korean independence; large indemnity. Boxer Protocol 1901: 450 million taels; legation guards; punishments." loading="lazy">
+  <figcaption>Foreign rights and Chinese losses accumulated from one settlement to the next.</figcaption>
+</figure>
+
 ## Taiping: a quick analysis
 
 - **Causes:** Guangxi poverty, floods, ethnic conflict, weakened Qing after the war, Hong's religion.

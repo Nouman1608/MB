@@ -75,6 +75,11 @@ featured: false
 
 *External support and social factors.* Western Europe and the USA encouraged democracy; Spain wished to join the European Community. Social change under late Francoism had created a larger middle class, secularisation and a desire for stability, and the Civil War memory made leaders cautious. Violence, notably ETA attacks and the attempted coup of 23 February 1981 by Colonel Tejero, tested the system. The king's television appearance helped end it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-spain-democracy-authoritarianism--01-transition.webp" width="900" height="433" alt="Timeline: Spain's transition to democracy. Nov 1975: Franco dies; Juan Carlos becomes king. 1976: Suárez appointed; Law for Political Reform. 1977: Communist Party legalised; first free elections; Moncloa Pacts. 1978: Constitution. Feb 1981: Attempted coup. 1982: NATO membership; PSOE election victory." loading="lazy">
+  <figcaption>Reform came through negotiation and was tested by violence and a coup attempt.</figcaption>
+</figure>
+
 ## Successes and challenges (1982 to 2020)
 
 *Party politics.* The PSOE under **Felipe González** won a landslide in 1982 and governed until 1996. The People's Party (PP) under **José María Aznar** governed from 1996 to 2004, and the PSOE under **José Luis Rodríguez Zapatero** from 2004 to 2011. Social reforms under Zapatero included same-sex marriage (2005).

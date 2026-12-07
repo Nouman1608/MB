@@ -100,6 +100,11 @@ Two 15-mark essays from different regional studies in two hours. Aim for an in-d
 | Failures | War continued; June offensive; land delay; Kornilov |
 | Bolsheviks | April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="666" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power: Provisional Government against Petrograd Soviet; Order No. 1. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
+  <figcaption>The stages in order. How far the October takeover was a coup or had mass support is debated.</figcaption>
+</figure>
+
 ## Consolidation
 
 - **Brest-Litovsk:** harsh terms; ended the war.

@@ -100,6 +100,11 @@ Two 15-mark essays from different regional studies in two hours. Top-band answer
 | Hitler | Weimar's weakness; Depression | Propaganda, mass party; Reichstag fire; Enabling Act | Hindenburg and conservatives; voters' fear and hope |
 | Stalin | Power vacuum after Lenin | General Secretary's patronage; alliances; Socialism in One Country | Opponents' errors; party loyalty |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-european-totalitarianism--01-rise-to-power.webp" width="900" height="470" alt="Table: How three leaders gained power. Conditions: Mussolini, Weak liberal state; fear of socialism; Hitler, Weimar's weakness; Depression; Stalin, Power vacuum after Lenin. Key actions: Mussolini, Squadristi violence; March on Rome; Acerbo Law; Hitler, Propaganda, mass party; Reichstag fire; Enabling Act; Stalin, General Secretary's patronage; alliances; Socialism in One Country. Helped by: Mussolini, King's refusal of martial law; elites' calculation; Hitler, Hindenburg and conservatives; voters' fear and hope; Stalin, Opponents' errors; party loyalty." loading="lazy">
+  <figcaption>Read across a row to compare the three leaders on the same point.</figcaption>
+</figure>
+
 ## Weimar: strengths and weaknesses
 
 - **Weaknesses:** Versailles resentment; proportional representation and fragile coalitions; Article 48; hostile elites; hyperinflation (1923).

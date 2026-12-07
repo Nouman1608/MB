@@ -89,6 +89,11 @@ Use the four categories in the guide: ideas, economics, politics and shared iden
 
 **Comparison.** Vietnam: independence declared in September 1945, followed by war with France until the Geneva Accords of 1954. Burma: negotiation led to independence in January 1948 under U Nu, after Aung San's assassination in 1947. The Philippines: independence from the United States on 4 July 1946. Malaya: independence by negotiation in 1957, during a communist insurgency, the "Emergency".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-southeast-asia-independent-states--01-five-paths.webp" width="900" height="522" alt="Table: Paths to independence in Southeast Asia. Indonesia: Colonial ruler, Netherlands; Main method, Armed and diplomatic struggle; Independence, Proclaimed 1945; recognised 1949. Vietnam: Colonial ruler, France; Main method, War led by the Viet Minh; Independence, Declared 1945; Geneva 1954. Burma: Colonial ruler, Britain; Main method, Negotiation after mass mobilisation; Independence, 4 January 1948. Philippines: Colonial ruler, United States; Main method, Negotiated transfer; Independence, 4 July 1946. Malaya: Colonial ruler, Britain; Main method, Negotiation by moderate parties; Independence, 31 August 1957." loading="lazy">
+  <figcaption>Some states fought for independence; others negotiated it.</figcaption>
+</figure>
+
 ## Achievements and challenges in the first ten years
 
 **Social developments.** The Indonesian state expanded schools, promoted the national language, Bahasa Indonesia, and gave women the vote and a role in public life, though real gender equality was limited. Health services improved slowly.

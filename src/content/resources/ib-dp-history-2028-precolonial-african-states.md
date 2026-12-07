@@ -40,6 +40,11 @@ The inquiry topic looks at political, military, social and economic factors.
 
 **Arguments to weigh:** states emerged mainly through conquest (Zulu), or through alliance and shared ideology (Mali, Ashanti). Historians also debate how far the Zulu rise was the cause or the result of the wider upheaval called the *mfecane*, and how far European trade influenced it. Treat these as live arguments, not fixed answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-precolonial-african-states--01-three-states.webp" width="900" height="544" alt="Table: Three pre-colonial African states. Origin: Mali, Sundiata Keita wins at Kirina, about 1235; Ashanti, Osei Tutu and Okomfo Anokye unite Akan clans, about 1701; Zulu, Shaka builds on Mthethwa power (kingdom from 1816). Wealth: Mali, Gold, salt, copper, kola; trans-Saharan caravans; Ashanti, Gold, kola, enslaved people; roads to the coast; Zulu, Cattle, land and royal control of labour. Authority: Mali, Mansa, provincial governors, tribute; Ashanti, Asantehene, council of chiefs, queen mothers; Zulu, Personal rule of the king. Decline: Mali, Succession disputes, revolts; Songhai takes Timbuktu (1468); Ashanti, Wars with Britain; annexation in 1902; Zulu, War with Britain (1879); division; annexation in 1887." loading="lazy">
+  <figcaption>Compare the three states on the same four points.</figcaption>
+</figure>
+
 ## 2. Reasons for the growth of production and trade
 
 The specified content is main commodities, trade routes, productive lands (including agriculture and minerals) and mobilisation of labour.

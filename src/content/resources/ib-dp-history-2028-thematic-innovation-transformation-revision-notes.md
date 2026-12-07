@@ -53,6 +53,11 @@ Total 25 marks, 1 hour 45 minutes.
 | How were the innovations resisted? | Resistance from established authorities; forms of popular resistance; resilience of traditional ideas; competing innovations |
 | How did the innovations affect people's lives? | Experiences of innovators; experiences of social elites; experiences of women; experiences of marginalised groups |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-innovation-transformation--01-inquiry-map.webp" width="900" height="569" alt="Card diagram: Innovation and transformation: inquiry map. Why did innovations emerge?: Social factors; Economic factors; Political factors; Environmental factors. How did they transform societies?: Economic change; Political change; Environmental change; Cultural change. How were they resisted?: Established authorities; Popular resistance; Resilience of traditional ideas; Competing innovations. How did they affect lives?: Experiences of innovators; Experiences of social elites; Experiences of women; Experiences of marginalised groups. Innovation: the introduction of something new in a specific context. Transformative: bringing a major change to the form or function of aspects of a society." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## Example bank (illustrative)
 
 | Example | Key facts |

@@ -45,6 +45,11 @@ featured: false
 | 1924 | Caliphate abolished |
 | 1938 | Death of Atatürk |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-ottoman-empire-and-turkiye--01-reform-to-republic.webp" width="900" height="688" alt="Timeline: From Tanzimat to republic. 1839: Gülhane Edict opens the Tanzimat. 1856: Reform Edict. 1876: Constitution. 1878: Parliament suspended. 1908: Revolution restores the constitution. 1913: CUP coup at the Sublime Porte. 1914: Empire joins the First World War. 1920: Treaty of Sèvres. 1922: Sultanate abolished. 1923: Lausanne; Republic proclaimed (29 October). 1924: Caliphate abolished." loading="lazy">
+  <figcaption>Reform, revolution, war and the founding of the republic in one sequence.</figcaption>
+</figure>
+
 ## 1. Decline of Ottoman power (from circa 1790)
 
 By 1790 the empire still stretched across the Balkans, Anatolia, the Middle East and North Africa, but its armies had lost wars to Russia and Austria and provincial notables held local power. The guide asks you to consider four points.

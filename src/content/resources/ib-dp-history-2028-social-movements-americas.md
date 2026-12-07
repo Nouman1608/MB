@@ -73,6 +73,11 @@ The guide names six inquiry topics: the reasons for the civil rights movement's 
 
 **Economic change.** A Black middle class grew, but poverty and unemployment remained higher than for whites, and wealth gaps persisted. King turned to poverty and the Poor People's Campaign before his death in 1968.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-social-movements-americas--01-extent-of-change.webp" width="900" height="424" alt="Table: Civil rights: how far did things change? Courts: Achievement, Brown v. Board of Education (1954); Limit, Slow implementation. Legislation: Achievement, Civil Rights Act (1964); Voting Rights Act (1965); Fair Housing Act (1968); Limit, Enforcement and resistance. Social and cultural: Achievement, End of legal segregation; Black Arts; pride; Limit, De facto segregation; riots (1965 to 1967). Economic: Achievement, Growth of Black middle class; Limit, Poverty and wealth gaps." loading="lazy">
+  <figcaption>Weigh each achievement against its limit before judging the extent of change.</figcaption>
+</figure>
+
 ## A second movement: the Chicano movement and the UFW
 
 **Reasons for emergence.** *Political*: Mexican Americans faced discrimination, limited political representation and, in some places, segregated schools. *Social*: the American GI Forum and others had fought discrimination since the 1940s, and Mexican American youth faced low school completion rates and police tension. *Economic*: farm workers, many Mexican or Filipino, were poorly paid, excluded from the protections of national labour law and exposed to pesticides. *Role of ideas*: the example of the civil rights movement, Mexican heritage and the idea of Aztlán, and the Catholic social teaching that influenced Chávez.

@@ -90,6 +90,11 @@ The six topics are: US politics 1961 to 1977; US politics 1977 to 2001; US polit
 
 **Separatism.** In the 1980 referendum, about 60 per cent voted No. In 1995, the No side won by a margin of about 1 per cent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-usa-and-canada-politics--01-quiet-revolution.webp" width="900" height="603" alt="Flow diagram: Quebec's Quiet Revolution. Causes: Rural, church-led society; English control of economy; new French-speaking middle class; Lesage's &quot;maîtres chez nous&quot;. Effects: State control of education and health; Hydro-Québec nationalised; secularisation; nationalism. Political expression: Parti Québécois formed 1968, elected 1976; Bill 101 (1977). Tests of unity: October Crisis (1970); referendums in 1980 and 1995, both No." loading="lazy">
+  <figcaption>From the causes of change in Quebec to its political consequences.</figcaption>
+</figure>
+
 ## Canada, 1993 to 2020
 
 **Emergence of the Conservative Party.** The right was split in the 1990s between the Progressive Conservatives and the Reform party (later the Canadian Alliance). In 2003 they merged into the Conservative Party, led by Stephen Harper, who formed minority governments in 2006 and 2008 and a majority in 2011.

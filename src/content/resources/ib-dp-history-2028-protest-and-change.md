@@ -76,6 +76,11 @@ The grounding content names political and legal changes, including the ousting o
 
 After the Constituent Assembly was elected in 2011, the political process was sometimes tense, with the assassinations of two opposition politicians, Chokri Belaid and Mohamed Brahmi, in 2013. A national dialogue, led by civil society groups including the main trade union, helped to resolve the crisis, and the Constitution was adopted in January 2014. It guaranteed freedoms and equality, and committed the state to protecting women's rights. Tunisian women already held rights under the Personal Status Code of 1956, and after 2011 these were defended in debates about the constitution. Limitations were serious. Economic problems and youth unemployment continued, and some young people were drawn to extremist groups. Terrorist attacks in 2015, at the Bardo Museum in Tunis and at a tourist resort at Sousse, damaged the economy. Historians therefore describe Tunisia as the most successful of the 2011 uprisings in the region, but with incomplete economic change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-protest-and-change--01-two-movements.webp" width="900" height="498" alt="Table: Two protest movements compared. Authority challenged: USA, Laws, institutions and social norms; Tunisia, An authoritarian regime. Form: USA, Organisations, lobbying, protest; Tunisia, Mass street protest, rapid collapse of regime. Role of media: USA, Print, television, magazines; Tunisia, Satellite TV, social media. Main achievements: USA, Legal protections (Title IX, Roe); Tunisia, Regime change and constitution. Limits: USA, Backlash, unratified ERA, exclusion of some women; Tunisia, Economic hardship, terrorism." loading="lazy">
+  <figcaption>Compare target, method, media, achievements and limits.</figcaption>
+</figure>
+
 ## Using sources
 
 - US sources include speeches, NOW documents, magazine articles, posters, photographs of marches and legal texts. Be alert to who is speaking: a Friedan speech, a Schlafly pamphlet and a Black feminist statement represent different perspectives.

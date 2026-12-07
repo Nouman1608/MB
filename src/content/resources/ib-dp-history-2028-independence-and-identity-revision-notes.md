@@ -94,6 +94,11 @@ Total 24 marks in 1 hour 15 minutes. The grounding content below gives the conte
 | Leaders | Toussaint, Dessalines | Kenyatta |
 | Post-independence problem | Debt and inequality | Land, centralisation, one-party rule |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-independence-and-identity--01-haiti-kenya.webp" width="900" height="474" alt="Table: Haiti and Kenya compared. Colonial power: Haiti, France; Kenya, Britain. Nature of resistance: Haiti, Slave rebellion and war, ending in independence by arms; Kenya, Guerrilla war plus negotiation and constitutional politics. Independence: Haiti, 1804; Kenya, 1963. Leaders: Haiti, Toussaint, Dessalines; Kenya, Kenyatta. Problems after independence: Haiti, Debt and inequality; Kenya, Land, centralisation, one-party rule." loading="lazy">
+  <figcaption>Compare how independence was won and what remained unresolved.</figcaption>
+</figure>
+
 ## Skills checklist
 
 **Question 1.** Use both sources. For each, pick specific points and say how they help the inquiry question. One source only gives a maximum of 3.
