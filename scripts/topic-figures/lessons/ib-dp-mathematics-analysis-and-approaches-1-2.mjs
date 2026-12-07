@@ -13,7 +13,7 @@ o.push(g.clipped(`<line x1="${X(0)}" y1="${Y(500)}" x2="${X(20)}" y2="${Y(500)}"
 for (let n = 1; n <= 20; n++) o.push(dot(X(n), Y(Sn(n)), n === 17 || n === 18 ? C.mustard : C.teal, n === 17 || n === 18 ? 8 : 6));
 o.push(g.labels, xTitle(g, 'n'));
 o.push(halo(X(0.4), Y(500) - 10, `S${sb('n')} = 500`, { size: 16, weight: 700, fill: C.rust }));
-o.push(halo(X(16.8), Y(493) + 46, `S${sb('17')} = 493`, { size: 17, weight: 700 }));
+o.push(halo(X(16.6), Y(500) - 14, `S${sb('17')} = 493`, { size: 17, weight: 700, anchor: 'end' }));
 o.push(halo(X(17.7), Y(549) - 22, `S${sb('18')} = 549`, { size: 17, weight: 700, anchor: 'end' }));
 o.push(steps(620, 130, 260, 'Worked reminder', [
   [`u${sb('1')} = 5, d = 3`, { size: 18 }], [`S${sb('n')} = n(3n + 7)/2 > 500`, { size: 18 }], ['3n² + 7n − 1000 > 0', { size: 17 }],

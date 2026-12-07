@@ -6,6 +6,6 @@
   "after": "## What a plane needs",
   "alt": "A plane drawn as a tilted shaded parallelogram. From a point A in the plane, two direction vectors b and c lie in the plane, the vector r − a runs from A to another point R in the plane, and the normal n stands at right angles to the plane. Below are the parametric, scalar product and Cartesian forms of its equation.",
   "caption": "Every vector r − a lying in the plane is perpendicular to the normal n, so (r − a) · n = 0, which rearranges to r · n = a · n.",
-  "bytes": 63378
+  "bytes": 63376
  }
 ]

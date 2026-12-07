@@ -14,7 +14,7 @@
 <line x1="340" y1="305" x2="428" y2="305" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
 <line x1="340" y1="305" x2="391.5147186257614" y2="253.48528137423858" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
 <line x1="340" y1="305" x2="534.3585232602753" y2="260.1480330937826" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
-<polyline points="340,291 354,291 354,305" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="340,291 326,291 326,305" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
 <circle cx="340" cy="305" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
 <circle cx="548" cy="257" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="322" y="331" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>

@@ -13,7 +13,7 @@ o.push(dot(X(1), Y(PI), C.mustard, 8));
 o.push(g.labels);
 for (const [v, s] of [[-PI / 2, '−π/2'], [PI / 2, 'π/2'], [PI, 'π']]) o.push(t(X(-3) - 10, Y(v) + 5, s, { size: 15, anchor: 'end' }));
 o.push(halo(X(1) + 6, Y(PI) + 34, '(1, π)', { size: 18, weight: 700 }));
-o.push(halo(X(-2.9), Y(3.0), 'y = arctan x + 3π/4', { size: 15, weight: 700, fill: C.rust }));
+o.push(halo(X(-2.7), Y(0.65), 'y = arctan x + 3π/4', { size: 15, weight: 700, fill: C.rust }));
 o.push(halo(X(0.25), Y(-0.9), 'y = arctan x', { size: 15, weight: 700, fill: C.muted }));
 o.push(steps(500, 130, 380, 'f′(x) = 1/(1 + x²), f(1) = π', [
   ['Integrating: f(x) = arctan x + C', { size: 17 }],

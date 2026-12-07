@@ -6,6 +6,6 @@
   "after": "## A line and a plane",
   "alt": "Side view of a plane seen edge-on with its normal n pointing straight up and a line crossing it. The line makes an angle φ with the plane, so its direction b makes an angle of 90° − φ with the normal n. This is why the line–plane angle uses sin φ = |b · n| / (|b| |n|).",
   "caption": "The angle between b and n is 90° − φ, so the line–plane formula uses sine: sin φ = |b · n| / (|b| |n|).",
-  "bytes": 46798
+  "bytes": 46882
  }
 ]

@@ -32,7 +32,7 @@ o.push(halo(L.X(1.3), L.Y(0.95), 'y = x²', { size: 16, weight: 700, fill: C.tea
 o.push(halo(R.X(2.0) + 12, R.Y(3.4), 'x = 2', { size: 16, weight: 700, fill: C.blue }));
 o.push(halo(R.X(1.55), R.Y(3.2), 'y = x²', { size: 16, weight: 700, fill: C.tealDark, anchor: 'end' }));
 o.push(halo(L.X(1.78), L.Y(y0) - 8, 'disc:', { size: 15, weight: 700 }), halo(L.X(1.78), L.Y(y0) + 12, 'radius x', { size: 15, weight: 700 }));
-o.push(halo(R.X(2.2), R.Y(2.0) - 8, 'disc:', { size: 15, weight: 700 }), halo(R.X(2.2), R.Y(2.0) + 12, 'radius y', { size: 15, weight: 700 }));
+o.push(halo(R.X(1.15), R.Y(2.5), 'disc:', { size: 15, weight: 700, anchor: 'end' }), halo(R.X(1.15), R.Y(2.5) + 20, 'radius y', { size: 15, weight: 700, anchor: 'end' }));
 o.push(t(L.box.x0 + 8, 104, 'About the y-axis', { size: 18, weight: 700, fill: C.tealDark }));
 o.push(t(R.box.x0 + 8, 104, 'About the x-axis', { size: 18, weight: 700, fill: C.tealDark }));
 o.push(key(40, 476, [[C.rust, 'axis of rotation (thick line) and a thin disc']], { size: 15 }));

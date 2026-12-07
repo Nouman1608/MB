@@ -8,7 +8,7 @@ for (const r of [-2, 0, 2]) ck(df(r), 0);
 const sgn = (x) => Math.sign(df(x));
 const tests = [[-3, -1], [-1, 1], [1, -1], [3, 1]];
 for (const [x, s] of tests) ck(sgn(x), s);
-const g = frame({ ox: 250, oy: 238, sx: 60, sy: 9, xmin: -3, xmax: 3, ymin: -20, ymax: 12, lx: 1, ly: 10, gy: 10 });
+const g = frame({ ox: 250, oy: 238, sx: 60, sy: 9, xmin: -3, xmax: 3, ymin: -24, ymax: 12, lx: 1, ly: 10, gy: 10 });
 const { X, Y } = g;
 const seg = (a, b, col) => curve(f, a, b, X, Y, col, { w: 5, step: 0.01 });
 const o = [g.base];
@@ -18,7 +18,7 @@ o.push(g.labels);
 o.push(halo(X(-2), Y(f(-2)) + 34, 'x = −2', { size: 16, weight: 700, anchor: 'middle' }));
 o.push(halo(X(2), Y(f(2)) + 34, 'x = 2', { size: 16, weight: 700, anchor: 'middle' }));
 o.push(halo(X(0) + 12, Y(0) - 14, 'x = 0', { size: 16, weight: 700 }));
-o.push(key(60, 484, [[C.tealDark, 'f increasing (f′ > 0)'], [C.rust, 'f decreasing (f′ &lt; 0)']], { size: 16 }));
+o.push(key(60, 516, [[C.tealDark, 'f increasing (f′ > 0)'], [C.rust, 'f decreasing (f′ &lt; 0)']], { size: 16 }));
 // sign table
 const px = 530, py = 120, pw = 350;
 let tb = `<rect x="${px}" y="${py}" width="${pw}" height="340" rx="14" fill="#fff" stroke="${C.panelEdge}" stroke-width="2.5"/>`;
@@ -30,6 +30,6 @@ rows.forEach(([a, s], i) => { const y = py + 140 + i * 36; tb += t(px + 20, y, a
 tb += t(px + 20, py + 284, 'f is increasing for −2 &lt; x &lt; 0', { size: 17, weight: 700, fill: C.tealDark }) + t(px + 20, py + 310, 'and for x > 2', { size: 17, weight: 700, fill: C.tealDark });
 o.push(tb);
 export const figures = [ibfig('01-sign-table', '## The key facts',
-  S(520, 'Where f(x) = x⁴ − 8x² is increasing', o.join('\n')),
+  S(550, 'Where f(x) = x⁴ − 8x² is increasing', o.join('\n')),
   'Graph of f(x) = x⁴ − 8x² with stationary points at x = −2, 0 and 2. The curve is coloured as increasing for −2 < x < 0 and x > 2 and decreasing for x < −2 and 0 < x < 2, next to the sign table of f′(x) = 4x(x − 2)(x + 2).',
   'f′(x) = 4x(x − 2)(x + 2) is negative, positive, negative, positive across x < −2, −2 < x < 0, 0 < x < 2, x > 2, so f is increasing for −2 < x < 0 and for x > 2.')];

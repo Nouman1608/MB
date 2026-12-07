@@ -22,7 +22,7 @@ o.push(gp.clipped(
 o.push(dot(X(-1), Y(-1), C.mustard, 8));
 o.push(dot(X(1), Y(3), C.mustard, 7), dot(X(3), Y(1), C.mustard, 7));
 o.push(gp.labels);
-o.push(halo(X(-1), Y(-1) + 34, '(−1, −1)', { size: 15, weight: 700, anchor: 'middle' }));
+o.push(line(X(-0.88), Y(-1.04), X(0.1), Y(-1.04), C.ink, 1.5), halo(X(0.14), Y(-1.04) + 5, '(−1, −1)', { size: 15, weight: 700, anchor: 'start' }));
 o.push(halo(X(1) - 12, Y(3) - 6, '(1, 3)', { size: 15, weight: 700, anchor: 'end' }));
 o.push(halo(X(3) + 12, Y(1) + 20, '(3, 1)', { size: 15, weight: 700 }));
 o.push(halo(X(0.45), Y(4.6), 'f', { size: 20, weight: 700, fill: C.tealDark, anchor: 'end' }));
