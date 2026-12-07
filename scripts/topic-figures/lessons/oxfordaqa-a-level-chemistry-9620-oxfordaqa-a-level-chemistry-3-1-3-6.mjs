@@ -27,7 +27,7 @@ function fig() {
   [[-78, 45, nx - 78, ny + 45], [78, 45, nx + 78, ny + 45], [8, 90, nx + 8, ny + 90]].forEach(([a, b, x2, y2]) => { dip(o, nx, ny, x2, y2); lab(o, x2, y2, 'F', { size: 22, r: 17 }); });
   o.push(lonePair(nx, ny - 36, 'up', C.rust));
   lab(o, nx, ny, 'N', { size: 24, r: 18 });
-  o.push(tc(nx - 62, ny - 24, 'δ+', { size: 16, weight: 700, fill: C.rust })); o.push(tc(nx - 78, ny + 90, 'δ−', { size: 16, weight: 700, fill: C.rust })); o.push(tc(nx + 78, ny + 90, 'δ−', { size: 16, weight: 700, fill: C.rust })); o.push(t(nx + 34, ny + 108, 'δ−', { size: 16, weight: 700, fill: C.rust }));
+  o.push(tc(nx - 34, ny - 16, 'δ+', { size: 16, weight: 700, fill: C.rust })); o.push(tc(nx - 78, ny + 90, 'δ−', { size: 16, weight: 700, fill: C.rust })); o.push(tc(nx + 78, ny + 90, 'δ−', { size: 16, weight: 700, fill: C.rust })); o.push(t(nx + 34, ny + 108, 'δ−', { size: 16, weight: 700, fill: C.rust }));
   o.push(tc(nx, 180, 'NF₃', { size: 22, weight: 700 }));
   o.push(tc(nx, 470, 'Pyramidal, lone pair on N', { size: 16 })); o.push(tc(nx, 500, 'Dipoles do not cancel: polar', { size: 18, weight: 700, fill: C.tealDark }));
   return finish(o, 530, 'Same polar bonds, different shapes', ['Both molecules have three polar bonds to fluorine. Each rust arrow is a bond dipole pointing to the δ− end. The lone pair on nitrogen changes the shape, so the dipoles in NF₃ do not cancel.']);

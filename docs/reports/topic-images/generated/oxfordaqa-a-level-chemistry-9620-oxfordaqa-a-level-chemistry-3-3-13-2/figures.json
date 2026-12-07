@@ -6,7 +6,7 @@
   "after": "## Skill 1: drawing peptides",
   "alt": "The tripeptide Gly-Ala-Ser drawn as three boxes: glycine H2N-CH2-CO, alanine NH-CH(CH3)-CO and serine NH-CH(CH2OH)-COOH, with a peptide link CO-NH between each pair. Its Mr is 75.0 plus 89.0 plus 105.0 equals 269.0, minus 2 times 18.0 for two water molecules, giving 233.0.",
   "caption": "Gly–Ala–Ser has two peptide links, so two H₂O are lost: Mr = 269.0 − 36.0 = 233.0.",
-  "bytes": 70960
+  "bytes": 70872
  },
  {
   "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-2--02-tlc-rf.webp",
@@ -15,6 +15,6 @@
   "after": "## Skill 5: thin-layer chromatography",
   "alt": "A TLC plate with a baseline, three spots and a solvent front 7.2 cm above the baseline. Spots at 1.8 cm, 3.6 cm and 5.4 cm give Rf values of 0.25, 0.50 and 0.75, each worked out as distance moved by the spot divided by 7.2.",
   "caption": "Rf = distance moved by the spot ÷ distance moved by the solvent front, both measured from the baseline.",
-  "bytes": 61388
+  "bytes": 61928
  }
 ]

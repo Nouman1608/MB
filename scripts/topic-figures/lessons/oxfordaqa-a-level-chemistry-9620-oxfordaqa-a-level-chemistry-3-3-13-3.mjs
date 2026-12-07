@@ -6,7 +6,8 @@ function complex(o, cx, cy, tl, tr, bl, br, colTop, colBot) {
   const d = 70, g = 26;
   [[-d, -d, tl, colTop], [d, -d, tr, colTop], [-d, d, bl, colBot], [d, d, br, colBot]].forEach(([dx, dy, lab, col]) => {
     const sx = cx + dx, sy = cy + dy, k = (Math.hypot(dx, dy) - 34) / Math.hypot(dx, dy), k0 = 30 / Math.hypot(dx, dy);
-    o.push(`<line x1="${sx - dx * k0}" y1="${sy - dy * k0}" x2="${cx + dx * (1 - k) + 0}" y2="${cy + dy * (1 - k)}" stroke="${C.ink}" stroke-width="3.5" marker-end="url(#ah)"/>`);
+    const tx = lab === 'N–G' && dx < 0 ? sx - 17 : sx - dx * k0, ty = lab === 'N–G' && dx < 0 ? sy - 17 : sy - dy * k0;
+    o.push(`<line x1="${tx}" y1="${ty}" x2="${cx + dx * (1 - k) + 0}" y2="${cy + dy * (1 - k)}" stroke="${C.ink}" stroke-width="3.5" marker-end="url(#ah)"/>`);
     o.push(tc(sx, sy + 6, lab, { size: 18, weight: 700, fill: col }));
   });
   o.push(circ(cx, cy, 20, '#ffffff', C.ink, 3)); o.push(tc(cx, cy + 6, 'Pt', { size: 18, weight: 700 }));

@@ -19,7 +19,7 @@ function fig() {
   o.push(tc((ax + 110 + bx - 42) / 2, oy - 22, 'hydrogen bond', { size: 18, weight: 700, fill: C.blue }));
   o.push(tc((ax + 110 + bx - 42) / 2, oy + 30, 'O–H···O close to 180°', { size: 15, fill: C.blue }));
   o.push(t(ax + 82, oy - 30, 'δ+', { size: 18, weight: 700, fill: C.rust }));
-  o.push(t(ax + 8, oy + 52, 'δ−', { size: 18, weight: 700, fill: C.rust })); o.push(t(bx + 14, oy + 62, 'δ−', { size: 18, weight: 700, fill: C.rust }));
+  o.push(t(ax + 8, oy + 52, 'δ−', { size: 18, weight: 700, fill: C.rust })); o.push(t(bx - 16, oy + 46, 'δ−', { size: 18, weight: 700, fill: C.rust }));
   o.push(tc(bx - 40, oy + 62, 'lone pair', { size: 15, weight: 700, fill: C.rust }));
   o.push(tc(ax, 410, 'H₂O', { size: 18, weight: 700 })); o.push(tc(bx + 20, 410, 'H₂O', { size: 18, weight: 700 }));
   o.push(t(70, 142, 'A hydrogen bond between two water molecules', { size: 18, weight: 700, fill: C.tealDark }));

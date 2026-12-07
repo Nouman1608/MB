@@ -10,25 +10,33 @@
 
 <rect x="50" y="110" width="800" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Infrared absorption ranges (data booklet)</text>
-<rect x="618.5714285714286" y="160" width="211.42857142857144" height="300" rx="6" fill="#f1f4e6" stroke="none" stroke-width="0"/>
-<text xml:space="preserve" x="724.2857142857142" y="168" font-size="14.5" font-weight="700" fill="#8a6d0d" text-anchor="middle">fingerprint region</text>
-<text xml:space="preserve" x="724.2857142857142" y="186" font-size="13.5" font-weight="400" fill="#8a6d0d" text-anchor="middle">(below about 1500)</text>
+<rect x="618.5714285714286" y="136" width="211.42857142857144" height="324" rx="6" fill="#f1f4e6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="724.2857142857142" y="166" font-size="14.5" font-weight="700" fill="#8a6d0d" text-anchor="middle">fingerprint region</text>
+<text xml:space="preserve" x="724.2857142857142" y="184" font-size="13.5" font-weight="400" fill="#8a6d0d" text-anchor="middle">(below about 1500)</text>
 <rect x="185.14285714285714" y="205" width="67.65714285714287" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="262.8" y="221" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">O–H alcohol  3230–3550: broad</text>
+<text xml:space="preserve" x="262.8" y="214" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">O–H alcohol  3230–3550</text>
+<text xml:space="preserve" x="262.8" y="227" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">broad</text>
 <rect x="195.71428571428572" y="236" width="42.28571428571428" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="248" y="252" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">N–H  3300–3500: medium</text>
+<text xml:space="preserve" x="248" y="245" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">N–H  3300–3500</text>
+<text xml:space="preserve" x="248" y="258" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">medium</text>
 <rect x="238" y="267" width="95.14285714285711" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="343.1428571428571" y="283" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C–H  2850–3300: almost always</text>
+<text xml:space="preserve" x="343.1428571428571" y="276" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">C–H  2850–3300</text>
+<text xml:space="preserve" x="343.1428571428571" y="289" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">almost always</text>
 <rect x="301.42857142857144" y="298" width="105.71428571428567" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="417.1428571428571" y="314" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">O–H acid  2500–3000: very broad</text>
+<text xml:space="preserve" x="417.1428571428571" y="307" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">O–H acid  2500–3000</text>
+<text xml:space="preserve" x="417.1428571428571" y="320" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">very broad</text>
 <rect x="457.8857142857143" y="329" width="8.457142857142856" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="476.34285714285716" y="345" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C≡N  2220–2260: sharp</text>
+<text xml:space="preserve" x="476.34285714285716" y="338" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">C≡N  2220–2260</text>
+<text xml:space="preserve" x="476.34285714285716" y="351" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">sharp</text>
 <rect x="565.7142857142858" y="360" width="14.799999999999955" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="555.7142857142858" y="376" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="end">C=O  1680–1750: strong, sharp</text>
+<text xml:space="preserve" x="555.7142857142858" y="369" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">C=O  1680–1750</text>
+<text xml:space="preserve" x="555.7142857142858" y="382" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">strong, sharp</text>
 <rect x="580.5142857142857" y="391" width="12.685714285714312" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="603.2" y="407" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="start">C=C  1620–1680: medium/weak</text>
+<text xml:space="preserve" x="570.5142857142857" y="400" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">C=C  1620–1680</text>
+<text xml:space="preserve" x="570.5142857142857" y="413" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">medium/weak</text>
 <rect x="660.8571428571429" y="422" width="63.42857142857133" height="20" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/>
-<text xml:space="preserve" x="650.8571428571429" y="438" font-size="14.5" font-weight="600" fill="#1e2a44" text-anchor="end">C–O  1000–1300: fingerprint region</text>
+<text xml:space="preserve" x="734.2857142857142" y="431" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="start">C–O  1000–1300</text>
+<text xml:space="preserve" x="734.2857142857142" y="444" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">fingerprint region</text>
 <line x1="90" y1="460" x2="830" y2="460" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
 <line x1="90" y1="460" x2="90" y2="467" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
 <text xml:space="preserve" x="90" y="488" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4000</text>

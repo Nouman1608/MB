@@ -19,7 +19,7 @@
 <text xml:space="preserve" x="300" y="252.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
 <circle cx="220" cy="217" r="3.6" fill="#1e2a44"/><circle cx="230" cy="217" r="3.6" fill="#1e2a44"/>
 <text xml:space="preserve" x="395" y="205" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="-8.8" font-size="22.3" font-weight="700">+</tspan></text>
-<path d="M225,211 Q290,183 380,193" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<path d="M225,211 Q285,179 362,199" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
 <line x1="440" y1="245" x2="520" y2="245" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
 <text xml:space="preserve" x="590" y="253" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan><tspan xml:space="preserve" dy="-4.4">CH</tspan><tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
 <line x1="635.0" y1="245.0" x2="675.0" y2="245.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
