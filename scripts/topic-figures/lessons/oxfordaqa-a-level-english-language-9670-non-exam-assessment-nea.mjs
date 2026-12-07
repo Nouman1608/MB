@@ -16,7 +16,7 @@ export const figures = one('01-six-report-sections', 'Six sections of the invest
     [{ b: '6. Appendix: Data' }, 'the data themselves', '—'],
   ], size: 20, tones: ['cream', 'cream'] }),
   gap(14),
-  band('Sections 5 and 6 are outside the word count', { tone: 'cream' }),
+  band([{ b: 'Sections 5 and 6 are outside the word count' }, 'The specification overview says 2,500 to 3,000 words:', 'check which figure your centre uses.'], { tone: 'cream' }),
 ], {
   after: '## The report structure',
   alt: 'Six sections of the investigation report with a suggested word split: aims 150, method 350, analysis 1,600 and conclusion 400, totalling 2,500. References and the data appendix are outside the word count.',
