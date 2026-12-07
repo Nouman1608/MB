@@ -7,11 +7,11 @@ export { slug, figures };
   b += `<rect x="110" y="200" width="560" height="260" rx="40" fill="#f7fbfa" stroke="${C.ink}" stroke-width="3"/>`;
   b += poly([[150, 330], [162, 312], [174, 348], [186, 312], [198, 348], [210, 330]], C.rust, 3.5);
   b += t(180, 392, 'heated cathode', { size: 15, weight: 700, anchor: 'middle' });
-  b += ray(224, 330, 520, 330, C.blue, 4.5);
+  b += ray(224, 330, 556, 330, C.blue, 4.5);
   b += t(370, 312, 'electrons', { size: 16, weight: 700, fill: C.blue, anchor: 'middle' });
   b += `<polygon points="560,280 600,300 600,380 560,360" fill="#8d8a7a" stroke="${C.ink}" stroke-width="3"/>`;
   b += t(580, 240, 'metal target', { size: 15, weight: 700, anchor: 'middle' }) + t(580, 262, '(e.g. tungsten)', { size: 14, anchor: 'middle' });
-  b += ray(590, 345, 630, 500, C.mustard, 5) + t(650, 530, 'X-rays', { size: 17, weight: 700, anchor: 'middle' });
+  b += ray(560, 330, 540, 492, C.mustard, 5) + t(540, 530, 'X-rays', { size: 17, weight: 700, anchor: 'middle' });
   // p.d.
     b += t(130, 236, 'high p.d. V accelerates the electrons', { size: 15, weight: 700, anchor: 'start' });
   b += t(250, 440, 'vacuum', { size: 15, fill: C.muted, anchor: 'middle' });

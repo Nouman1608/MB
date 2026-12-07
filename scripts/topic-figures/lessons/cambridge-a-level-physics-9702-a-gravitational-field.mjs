@@ -14,7 +14,7 @@ export { slug, figures };
   }
   // uniform
   {
-    const x0 = 345, x1 = 555, yg = 470;
+    const x0 = 345, x1 = 555, yg = 450;
     b += `<rect x="${x0}" y="${yg}" width="${x1 - x0}" height="50" fill="#cbbf9f" stroke="${C.ink}" stroke-width="2.5"/>`;
     b += t(450, yg + 32, 'planet surface', { size: 15, weight: 700, anchor: 'middle' });
     for (const x of [370, 410, 450, 490, 530]) b += ray(x, 190, x, yg - 6, C.ink, 3);
@@ -38,9 +38,9 @@ export { slug, figures };
     b += t(zx, cy + 38, 'g = 0', { size: 15, weight: 700, fill: C.rust, anchor: 'middle' });
     
   }
-  b += t(165, 536, 'lines end on masses; closer lines', { size: 14, fill: C.muted, anchor: 'middle' }) + t(165, 554, 'mean a stronger field', { size: 14, fill: C.muted, anchor: 'middle' });
-  b += t(450, 536, 'parallel, equally spaced, ⊥ surface', { size: 14, fill: C.muted, anchor: 'middle' });
-  b += t(735, 536, 'masses M and M/4; zero-field point', { size: 14, fill: C.muted, anchor: 'middle' }) + t(735, 554, 'nearer the smaller mass', { size: 14, fill: C.muted, anchor: 'middle' });
+  b += t(165, 522, 'lines end on masses; closer lines', { size: 14, fill: C.muted, anchor: 'middle' }) + t(165, 540, 'mean a stronger field', { size: 14, fill: C.muted, anchor: 'middle' });
+  b += t(450, 524, 'parallel, equally spaced, ⊥ surface', { size: 14, fill: C.muted, anchor: 'middle' });
+  b += t(735, 522, 'masses M and M/4; zero-field point', { size: 14, fill: C.muted, anchor: 'middle' }) + t(735, 540, 'nearer the smaller mass', { size: 14, fill: C.muted, anchor: 'middle' });
   add('01-gravitational-field-patterns',
     svg(900, 600, 'Gravitational field patterns', b),
     'Three field-line patterns. Left: radial field around an isolated sphere, with straight lines pointing inward to the centre. Middle: uniform field near a planet surface, with parallel equally spaced lines pointing down and perpendicular to the surface. Right: two masses, one larger than the other, with lines curving into both bodies and a point between them, closer to the smaller mass, where the resultant field is zero.',

@@ -12,7 +12,7 @@ export { slug, figures };
   for (const [o, lab] of off) { b += line(gx + 6, cy, sx - 12, cy + o, o === 0 ? C.blue : C.tealDark, 2.5) + rect(sx - 12, cy + o - 12, 24, 24, C.mustard, C.olive, 2.5) + t(sx + 24, cy + o + 6, lab, { size: 15, weight: 700 }); }
   b += dash(gx, cy, sx - 20, cy, C.muted, 2);
   const arc = []; for (let a = 0; a <= 10.8; a += 1) { const th = Math.atan2(-70, 500 - 12) ; arc.push([gx + 6 + 110 * Math.cos(th * a / 10.8), cy + 110 * Math.sin(th * a / 10.8)]); }
-  b += poly(arc, C.ink, 2.5) + t(gx + 128, cy - 12, 'θ', { size: 18, weight: 700 });
+  b += line(gx + 118, cy - 24, gx + 116, cy - 6, C.ink, 1.5) + poly(arc, C.ink, 2.5) + t(gx + 112, cy - 34, 'θ', { size: 18, weight: 700 });
   b += line(140, cy - 18, 140, cy, C.ink, 2.5) + line(132, cy - 18, 148, cy - 18, C.ink, 2.5) + line(132, cy, 148, cy, C.ink, 2.5) + t(126, cy - 4, 'd', { size: 17, weight: 700, anchor: 'end' });
   b += t(gx, 176, 'grating', { size: 15, weight: 700, anchor: 'middle' }) + t(sx, 495, 'screen', { size: 15, weight: 700, anchor: 'middle' });
   b += t(450, 525, 'adjacent slits have path difference d sin θ; a maximum needs d sin θ = nλ', { size: 15, fill: C.muted, anchor: 'middle' });

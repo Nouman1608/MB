@@ -1,4 +1,4 @@
-import { C, svg, panel, t, rt, poly, ray, dot, line, make, rect, tag } from '../cam-phys-helpers.mjs';
+import { C, svg, panel, t, rt, poly, ray, dot, dash, line, make, rect, tag } from '../cam-phys-helpers.mjs';
 const { slug, figures, add } = make('cambridge-a-level-physics-9702-a-force-on-a-current-carrying-conductor');
 export { slug, figures };
 {
@@ -8,7 +8,7 @@ export { slug, figures };
   b += t(210, 148, 'Current right, field into page', { size: 18, weight: 700, anchor: 'middle' });
   for (let x = 75; x <= 345; x += 45) for (let y = 190; y <= 460; y += 45) b += cross(x, y);
   b += line(70, 340, 350, 340, C.ink, 7);
-  b += ray(160, 340, 260, 340, C.rust, 5) + tag(210, 372, 'I', { size: 20, fill: C.rust });
+  b += ray(160, 340, 260, 340, C.rust, 5) + t(232, 366, 'I', { size: 22, weight: 700, fill: C.rust, anchor: 'middle' });
   b += ray(300, 330, 300, 230, C.blue, 5) + tag(322, 275, 'F', { size: 20, fill: C.blue });
   b += t(210, 505, 'F is up the page (left-hand rule)', { size: 16, anchor: 'middle', fill: C.muted });
   // right: three orientations in a field drawn left to right
@@ -22,6 +22,8 @@ export { slug, figures };
     b += t(700, y - 2, lab[0], { size: 16, weight: 700 }) + t(700, y + 20, lab[1], { size: 16, weight: 700 });
   }
   b += tag(478, 146 + 40, 'B', { size: 17, fill: C.muted });
+  { const a = (40 * Math.PI) / 180, cx = 610, y = 330; const arc = []; for (let k = 0; k <= 10; k++) { const q = a * k / 10; arc.push([cx + 40 * Math.cos(q), y - 40 * Math.sin(q)]); }
+    b += dash(cx, y, cx + 56, y, C.muted, 2) + poly(arc, C.ink, 2.5) + t(cx + 68, y - 8, 'θ', { size: 18, weight: 700, anchor: 'middle' }); }
   b += t(640, 513, 'Current (orange) at angle θ to the field B', { size: 16, anchor: 'middle', fill: C.muted });
   add('01-direction-and-angle-of-force',
     svg(900, 560, 'Force on a current-carrying conductor', b),

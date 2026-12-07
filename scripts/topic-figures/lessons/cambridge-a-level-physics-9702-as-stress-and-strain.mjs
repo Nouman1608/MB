@@ -11,7 +11,7 @@ export { slug, figures };
     b += line(280, 360, 280, 392, C.rust, 2.5) + line(270, 360, 290, 360, C.rust, 2.5) + line(270, 392, 290, 392, C.rust, 2.5) + dash(250, 392, 270, 392, C.muted, 2);
   b += ray(138, 185, 138, 358, C.ink, 2.5) + ray(138, 358, 138, 185, C.ink, 2.5) + t(126, 275, 'L', { size: 18, weight: 700, anchor: 'end' });
   b += t(296, 382, 'x', { size: 18, weight: 700, anchor: 'start', fill: C.rust }) + t(296, 412, '(exaggerated)', { size: 13, fill: C.muted, anchor: 'start' });
-  b += ray(210, 490, 210, 456, C.rust, 4.5) + t(226, 480, 'load F', { size: 17, weight: 700, fill: C.rust, anchor: 'start' });
+  b += ray(210, 452, 210, 498, C.rust, 4.5) + t(226, 480, 'load F', { size: 17, weight: 700, fill: C.rust, anchor: 'start' });
   b += t(330, 175, 'original length L = 1.80 m, diameter 0.46 mm', { size: 16, weight: 700 }) + t(330, 200, 'extension x = 2.4 mm under a load of 50 N', { size: 16, weight: 700 });
   b += t(330, 270, 'A = π(d / 2)², with d = 0.46 mm', { size: 16 }) + t(330, 298, 'stress = F / A = 3.01 × 10⁸ Pa', { size: 16 }) + t(330, 326, 'strain = x / L = 1.33 × 10⁻³', { size: 16 }) + t(330, 360, 'E = stress / strain = 2.3 × 10¹¹ Pa', { size: 18, weight: 700, fill: C.rust });
   add('01-wire-extension-young-modulus',

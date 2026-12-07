@@ -6,6 +6,6 @@
   "after": "## Centripetal force is a job, not a force",
   "alt": "Left: an object moving in a circle at constant speed at two points. At each point its velocity v is along the tangent and its acceleration a and the resultant force F point along the radius towards the centre, with a equals v squared over r equals r omega squared. Right: a conical pendulum with the string of length L at angle theta to the vertical and the bob moving in a horizontal circle of radius r. The tension T has a vertical component T cos theta that balances the weight mg and a horizontal component T sin theta towards the centre that supplies the centripetal force m r omega squared.",
   "caption": "The velocity is tangential while the acceleration and resultant force point to the centre; in a conical pendulum the horizontal component of the tension, T sin θ, supplies the centripetal force.",
-  "bytes": 58426
+  "bytes": 58950
  }
 ]

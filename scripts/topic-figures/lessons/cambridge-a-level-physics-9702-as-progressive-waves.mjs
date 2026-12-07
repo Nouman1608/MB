@@ -13,7 +13,7 @@ export { slug, figures };
   b += t(px - 16, py + 26, 'P', { size: 18, weight: 700, anchor: 'end' }) + t(qx + 24, qy - 8, 'Q', { size: 18, weight: 700, anchor: 'start' });
   b += dash(qx, qy + 10, qx, 410, C.muted, 2);
   const dy = 410;
-  b += ray(px + 2, dy, qx - 2, dy, C.ink, 2.5) + ray(qx - 2, dy, px + 2, dy, C.ink, 2.5) + t((px + qx) / 2, dy + 26, '0.15 m', { size: 15, weight: 700, anchor: 'middle' });
+  b += ray(px + 2, dy, qx - 2, dy, C.ink, 2.5) + ray(qx - 2, dy, px + 2, dy, C.ink, 2.5) + t((px + qx) / 2, dy - 12, '0.15 m', { size: 15, weight: 700, anchor: 'middle' });
   b += dash(m(0.6, 0)[0], O[1] + 20, m(0.6, 0)[0], 440, C.muted, 2);
   b += dash(px, 440, px, 460, C.muted, 2);
   b += ray(px + 2, 440, m(0.6, 0)[0] - 2, 440, C.ink, 2.5) + ray(m(0.6, 0)[0] - 2, 440, px + 2, 440, C.ink, 2.5) + t(m(0.3, 0)[0], 466, 'λ = 0.60 m', { size: 15, weight: 700, anchor: 'middle' });

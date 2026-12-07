@@ -21,7 +21,7 @@ export { slug, figures };
       for (const a of angs) {
         const pts = traceLine(charges.map((q) => ({ x: q.x, y: q.y, q: q.q })), c.x + 16 * Math.cos(a), c.y + 16 * Math.sin(a), sgn, box, 3);
         if (pts.length < 8) continue;
-        s += poly(pts, C.ink, 2.5) + (pts.length > 24 ? headOn(pts, Math.min(26, pts.length - 1), C.ink, 14) : '');
+        s += poly(pts, C.ink, 2.5) + (pts.length > 24 ? headOn(pts, Math.min(26, Math.floor(pts.length * 0.5)), C.ink, 14) : '');
       }
     }
     return clipBox(cx - 190, cy - 100, 380, 200, s, 'cl' + Math.round(cx * 7 + cy));
