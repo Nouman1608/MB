@@ -52,6 +52,11 @@ unit: N C⁻¹ (≡ V m⁻¹)
 
 **E–r graph:** falls steeply then flattens; never reaches zero; for a sphere, starts at the surface value at r = R.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-field-of-a-point-charge--01-sphere-and-e-against-r.webp" width="900" height="580" alt="Left: a charged sphere of radius R with charge plus Q. A point outside at distance r, measured from the centre of the sphere, has field E pointing away from the sphere. Right: graph of E against distance r starting at the surface value at r equals R and falling as 1 over r squared, marked at R, 2R and 3R with values E, E over 4 and E over 9." loading="lazy">
+  <figcaption>Outside a charged sphere the field is that of a point charge at its centre: E starts at its surface value at r = R and falls as 1/r², reaching E/4 at 2R.</figcaption>
+</figure>
+
 ## Charged spheres
 
 - Outside: treat as a point charge at the centre; r from the **centre**.

@@ -102,6 +102,11 @@ length of a flat section = Δt                      →   L = PΔt / m
 
 *Invented example.* 0.20 kg of a solid is heated at 100 W. The solid warms at 0.40 K s⁻¹, it then melts in 120 s, and the liquid warms at 0.25 K s⁻¹. Then c_solid = 100 ÷ (0.20 × 0.40) = 1250 J kg⁻¹ K⁻¹, L_f = 100 × 120 ÷ 0.20 = 6.0 × 10⁴ J kg⁻¹, and c_liquid = 100 ÷ (0.20 × 0.25) = 2000 J kg⁻¹ K⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-specific-heat-capacity-and-specific-latent-heat--01-heating-curve-ice-to-water.webp" width="900" height="600" alt="Graph of temperature against energy supplied at constant power for 0.50 kg of ice at minus 15 degrees Celsius heated to water at 40 degrees Celsius. A sloping line carries the ice to 0 degrees using 15 750 J, a long flat line at 0 degrees for melting uses 167 000 J, and a final slope to 40 degrees uses 84 000 J." loading="lazy">
+  <figcaption>Warming uses Q = mcΔθ and melting uses Q = mL: 15 750 J to warm the ice, 167 000 J to melt it at 0 °C, then 84 000 J to warm the water, about 2.7 × 10⁵ J in total.</figcaption>
+</figure>
+
 ## Worked example 2: from ice to warm water
 
 Calculate the energy needed to change 0.50 kg of ice at –15 °C into water at 40 °C, and the time this takes with a 500 W heater (no losses). Take c_ice = 2100 J kg⁻¹ K⁻¹, c_water = 4200 J kg⁻¹ K⁻¹ and L_f = 3.34 × 10⁵ J kg⁻¹.

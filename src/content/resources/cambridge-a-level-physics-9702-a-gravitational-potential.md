@@ -126,6 +126,11 @@ net energy to be supplied = 5.69 × 10⁹ – 2.84 × 10⁹ = 2.8 × 10⁹ J
 
 For r ≥ R, the graph of ϕ against r is a curve below the r-axis, starting at –GM/R and rising towards zero as r increases, never crossing the axis. It is steeper close to the planet, where the field is stronger, and flattens far away, where the field is weak. A ball rolling "uphill" on this curve is a fair picture of a mass moving away from a planet: energy must be supplied.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-potential--01-potential-graph-and-orbit-energies.webp" width="900" height="600" alt="Left: graph of gravitational potential against distance r from the centre, plotted below a horizontal axis at zero. The curve starts at minus 6.25 times ten to the 7 joules per kilogram at r equals R, reaches minus 3.13 times ten to the 7 at 2R, and rises towards zero at large r. Right: bar chart for a circular orbit with kinetic energy GMm over 2r as a positive bar and potential energy minus GMm over r as a negative bar twice as long." loading="lazy">
+  <figcaption>Potential is negative everywhere and rises towards zero at infinity, following ϕ = –GM/r. In a circular orbit E_K = GMm/2r and E_P = –GMm/r, so E_K = –½E_P.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Dropping the minus sign** in ϕ = –GM/r or E_P = –GMm/r.

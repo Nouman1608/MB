@@ -58,6 +58,11 @@ F sin(theta) = component of F perpendicular to the lever
 
 **Recall example:** 60 N on a spanner 0.25 m long, at 70° to the spanner: moment = 60 × 0.25 × sin 70° = 14 N m (compared with 15 N m at 90°).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-turning-effects-of-forces--01-moment-force-at-angle.webp" width="900" height="580" alt="A spanner of length 0.25 m pivoted at one end. A 60 N force acts at its far end at 70 degrees to the spanner. A dashed line shows the perpendicular distance from the pivot to the force’s line of action, and the working gives a moment of 14 N m." loading="lazy">
+  <figcaption>A 60 N force at 70° to a 0.25 m spanner gives a moment of F d sin θ = 60 × 0.25 × sin 70° = 14 N m, less than the 15 N m at 90°.</figcaption>
+</figure>
+
 ## Couple versus single force
 
 | | Single force off-centre | Couple |

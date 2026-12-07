@@ -60,6 +60,11 @@ Because every adjacent pair has the same path difference, if one pair is in phas
 
 **The zero order** (n = 0) is at θ = 0 for every wavelength. Maxima of each order appear on **both sides** of the zero order, at +θ and −θ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-the-diffraction-grating--01-grating-orders.webp" width="900" height="580" alt="A grating with closely spaced slits on the left, separated by d, and a screen on the right. Beams travel to a central maximum n equals 0 and to symmetrical first and second order maxima above and below it. The angle theta is marked between the straight-through direction and the first order." loading="lazy">
+  <figcaption>A grating gives sharp maxima at angles where d sin θ = nλ: the n = 0 beam goes straight through and orders n = 1, 2 appear symmetrically either side.</figcaption>
+</figure>
+
 ## The highest order and the number of maxima
 
 Since sin θ cannot exceed 1, the order is limited by:

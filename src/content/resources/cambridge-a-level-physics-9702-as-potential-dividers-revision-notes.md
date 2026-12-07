@@ -37,6 +37,11 @@ V₁ / V₂ = R₁ / R₂                   (same current in both)
 - Output resistor goes on top of the fraction.
 - Quick example: 6.0 V across 3.3 kΩ and 1.2 kΩ; output across 1.2 kΩ = 6.0 × 1.2 ÷ 4.5 = 1.6 V.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-potential-dividers--01-divider-example.webp" width="900" height="560" alt="A 6.0 volt cell connected across two resistors in series, 3.3 kilohms above 1.2 kilohms. The output is taken across the lower resistor and is 1.6 volts." loading="lazy">
+  <figcaption>A 6.0 V supply across 3.3 kΩ and 1.2 kΩ in series: the output across the 1.2 kΩ resistor is 6.0 × 1.2 ÷ 4.5 = 1.6 V.</figcaption>
+</figure>
+
 ## Variable output
 
 - Three-terminal potentiometer (slider on a resistor): output from **0 to V_in**.

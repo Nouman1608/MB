@@ -56,6 +56,11 @@ Work done by supply when charging to V:  QV  (half stored, half dissipated)
 | Q (y) against V (x) | area between line and Q-axis (triangle to the left of the line) | gradient |
 | Energy between two p.d.s | trapezium between the two charges | — |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-energy-stored-in-a-capacitor--01-v-q-graph-area.webp" width="900" height="590" alt="Graph of potential difference V against charge Q for a capacitor: a straight line through the origin with gradient 1 over C. A thin strip of width delta Q and height V has area delta W equals V delta Q. The triangle under the line up to charge Q and p.d. V is shaded and has area one half Q V, the energy stored. Side panel: W equals one half QV, equals one half C V squared, equals Q squared over 2C; the supply does work QV, half stored and half dissipated." loading="lazy">
+  <figcaption>The energy stored is the area under the V–Q graph: a triangle of area ½QV, built up from thin strips ΔW = VΔQ.</figcaption>
+</figure>
+
 ## Scaling rules
 
 | Change | Effect on W |

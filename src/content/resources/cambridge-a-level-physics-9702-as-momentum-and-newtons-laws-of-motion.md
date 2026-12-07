@@ -116,6 +116,11 @@ force of wall on water = 18 N (backwards); by the third law, water pushes the wa
 
 The same reasoning gives the force needed to keep a conveyor belt moving at 0.80 m s⁻¹ while sand drops onto it at 25 kg s⁻¹: each second, 25 kg of sand gains 0.80 m s⁻¹, so F = 25 × 0.80 = 20 N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-momentum-and-newtons-laws-of-motion--01-momentum-time-gradient-is-force.webp" width="900" height="580" alt="A graph of momentum against time. A straight line rises from zero to 12 kilogram metres per second at 4.0 seconds. The gradient, 12 divided by 4.0, equals 3.0 newtons, the resultant force." loading="lazy">
+  <figcaption>The gradient of a momentum–time graph is the resultant force: p rising steadily from 0 to 12 kg m s⁻¹ in 4.0 s means F = 3.0 N.</figcaption>
+</figure>
+
 ## Newton's three laws, stated precisely
 
 1. **First law:** an object remains at rest or moves with constant velocity unless acted on by a resultant force.

@@ -81,6 +81,11 @@ Capacitance ∝ radius. Two spheres joined by a long wire reach the same potenti
 
 **Shortcuts:** two in series: C₁C₂/(C₁ + C₂). n identical: C₀/n in series, nC₀ in parallel.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-capacitors-and-capacitance--01-series-capacitors-example.webp" width="900" height="580" alt="Circuit of a 12 V supply with a 2.0 microfarad and a 6.0 microfarad capacitor in series. Each capacitor carries the same charge of 18 microcoulombs. The p.d. across the 2.0 microfarad capacitor is 9.0 V and across the 6.0 microfarad capacitor is 3.0 V, which add to 12 V. The combined capacitance is 1.5 microfarad." loading="lazy">
+  <figcaption>Capacitors in series carry the same charge but unequal p.d.s: 9.0 V across 2.0 μF and 3.0 V across 6.0 μF on a 12 V supply (1.5 μF in total).</figcaption>
+</figure>
+
 ## Network routine
 
 1. Add parallel groups.

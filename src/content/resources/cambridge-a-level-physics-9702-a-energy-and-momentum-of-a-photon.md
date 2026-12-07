@@ -64,6 +64,11 @@ Energy is proportional to frequency and inversely proportional to wavelength. Ac
 
 Visible photons carry a few electronvolts; this is the same order of energy as the energies involved in electron transitions in atoms (22.4), which is why visible light interacts so strongly with matter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-energy-and-momentum-of-a-photon--01-photon-energy-and-beam-force.webp" width="900" height="600" alt="Top: the visible spectrum from violet at 400 nanometres to red at 700 nanometres, with photon energies of 3.1 electronvolts for violet and 1.8 electronvolts for red. Bottom: a beam of power P striking an absorbing surface, with force P over c, and a beam reflected from a mirror, with force 2P over c." loading="lazy">
+  <figcaption>A photon has energy E = hc/λ, so violet photons carry more energy than red. A beam of power P gives a force P/c on an absorbing surface and 2P/c on a reflecting one, because each photon has momentum E/c.</figcaption>
+</figure>
+
 ## The electronvolt
 
 The **electronvolt** is the energy transferred when an electron moves through a potential difference of one volt:

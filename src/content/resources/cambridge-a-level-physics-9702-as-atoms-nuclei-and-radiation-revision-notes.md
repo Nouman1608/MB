@@ -38,6 +38,11 @@ Subtopic 11.1 of Cambridge International AS & A Level Physics 9702 (2025–2027)
 - Thin gold foil (each α meets at most one nucleus) in a vacuum (no absorption by air).
 - Sizes: nucleus about 10⁻¹⁵ to 10⁻¹⁴ m; atom about 10⁻¹⁰ m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-atoms-nuclei-and-radiation--01-alpha-scattering-gold-foil.webp" width="900" height="560" alt="A beam of alpha particles travels from the left towards a thin vertical gold foil containing small nuclei. One path passes straight through, one is deflected slightly after passing close to a nucleus, and one is repelled through a large angle and turns back." loading="lazy">
+  <figcaption>Most α-particles pass straight through or are deflected slightly, so the atom is mostly empty space; the very few that are deflected through large angles were repelled by a tiny, concentrated, positive nucleus.</figcaption>
+</figure>
+
 ## Nuclear model and notation
 
 - Nucleus: protons (+e) and neutrons (0). Orbital electrons (−e).

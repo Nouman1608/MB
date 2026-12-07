@@ -61,6 +61,11 @@ Points to notice:
 | Separation tripled, one charge doubled | × 2/9 |
 | Separation halved | × 4 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electric-force-between-point-charges--01-coulomb-forces-and-inverse-square.webp" width="900" height="580" alt="Left: two point charges a distance r apart. When both charges have the same sign, so Q1 times Q2 is positive, the equal and opposite forces point away from each other (repulsion). When the signs are opposite, so Q1 times Q2 is negative, the forces point towards each other (attraction). Right: graph of force F against distance falling as 1 over r squared, marked at r, 2r and 3r with forces F, F over 4 and F over 9." loading="lazy">
+  <figcaption>Coulomb's law: like charges repel and unlike charges attract with equal and opposite forces, and the force falls as 1/r² (F/4 at 2r, F/9 at 3r).</figcaption>
+</figure>
+
 ## Spheres as point charges
 
 On a charged conducting sphere, the charge sits on the surface and, for an isolated sphere, spreads out uniformly. By symmetry, the field outside it is exactly the same as if all the charge were concentrated at the centre. So for points **outside** the sphere, Coulomb's law applies with **r measured from the centre**.

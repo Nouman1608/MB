@@ -76,6 +76,11 @@ When asked to **sketch**, draw I on the vertical axis and V on the horizontal ax
 
 **Semiconductor diode.** In **reverse bias** (negative V), the current is practically zero: very high resistance. In **forward bias**, the current stays very small until the p.d. reaches a threshold (of the order of 0.5–0.7 V for a typical silicon diode), and then rises steeply, so the resistance becomes low. The graph is not symmetrical, which is why a diode allows current in one direction only.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-resistance-and-resistivity--01-iv-characteristics.webp" width="900" height="580" alt="Three current-voltage graphs. A metal at constant temperature gives a straight line through the origin. A filament lamp gives a symmetrical curve that flattens as the size of the voltage increases. A semiconductor diode has almost no current in reverse and a steep rise above a threshold forward voltage." loading="lazy">
+  <figcaption>I–V characteristics: a metal at constant temperature is a straight line through the origin; a filament lamp is a symmetrical curve that flattens; a diode conducts almost nothing in reverse and rises steeply above about 0.5–0.7 V.</figcaption>
+</figure>
+
 ## Resistivity
 
 The resistance of a uniform conductor depends on its length L, its cross-sectional area A and the material:

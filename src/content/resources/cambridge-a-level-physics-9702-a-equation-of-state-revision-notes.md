@@ -63,6 +63,11 @@ Against θ/°C, V or p is a straight line meeting the axis at about –273 °C.
 | p against 1/V (constant T) | Straight line through origin | nRT |
 | p against V (constant T) | Curve; higher T further from the axes | — |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-equation-of-state--01-equation-of-state-graphs.webp" width="900" height="600" alt="Three graphs for a fixed amount of ideal gas. Left: p against V at constant temperature, two curves, with the higher temperature T2 further from the axes than T1. Middle: p against 1 over V at constant temperature, a straight line through the origin with gradient nRT. Right: pV against T in kelvin, a straight line through the origin with gradient nR." loading="lazy">
+  <figcaption>For an ideal gas, p against V at constant T is a curve (further out for higher T), p against 1/V is a straight line with gradient nRT, and pV against T is a straight line through the origin with gradient nR.</figcaption>
+</figure>
+
 ## When real gases are close to ideal
 
 - **Low pressure** and temperature **well above** liquefaction: molecules far apart, attractions negligible.

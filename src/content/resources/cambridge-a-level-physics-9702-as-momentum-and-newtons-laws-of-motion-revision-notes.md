@@ -71,6 +71,11 @@ F = (delta m / delta t) v     (steady flow of mass brought to rest, or set movin
 - **Fan blowing air:** 0.60 kg s⁻¹ of air accelerated from rest to 8.0 m s⁻¹ needs 0.60 × 8.0 = 4.8 N; the air pushes back on the fan with 4.8 N.
 - **Momentum-time graph:** the gradient is the resultant force. p rising steadily from 0 to 12 kg m s⁻¹ in 4.0 s means F = 3.0 N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-momentum-and-newtons-laws-of-motion--01-momentum-time-gradient-is-force.webp" width="900" height="580" alt="A graph of momentum against time. A straight line rises from zero to 12 kilogram metres per second at 4.0 seconds. The gradient, 12 divided by 4.0, equals 3.0 newtons, the resultant force." loading="lazy">
+  <figcaption>The gradient of a momentum–time graph is the resultant force: p rising steadily from 0 to 12 kg m s⁻¹ in 4.0 s means F = 3.0 N.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

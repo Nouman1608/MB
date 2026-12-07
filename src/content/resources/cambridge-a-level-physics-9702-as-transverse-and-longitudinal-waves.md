@@ -63,6 +63,11 @@ A **compression** is a region where the particles are closer together than
 normal (higher pressure and density); a **rarefaction** is a region where
 they are further apart than normal (lower pressure and density).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-transverse-and-longitudinal-waves--01-transverse-and-longitudinal-compared.webp" width="900" height="600" alt="Two rows. The top row is a transverse wave drawn as a sine curve with particles moving up and down, perpendicular to the direction of travel. The bottom row is a longitudinal wave drawn as vertical lines bunched into compressions and spread into rarefactions, with particles moving along the direction of travel." loading="lazy">
+  <figcaption>In a transverse wave the particles oscillate perpendicular to the energy transfer (crests and troughs); in a longitudinal wave they oscillate parallel to it (compressions and rarefactions).</figcaption>
+</figure>
+
 ## Two kinds of graph, the same shape
 
 Both types of wave are drawn as sine curves, and this is the source of most

@@ -62,6 +62,11 @@ So the colour of a star is a rough thermometer: red stars are cool, blue stars a
 
 **Ratio form.** If star B has twice the surface temperature of star A, λ_max for B is half that for A.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-stellar-radii--01-black-body-curves-wien.webp" width="900" height="610" alt="Graph of intensity against wavelength for black-body radiation at 4000 K, 5800 K and 7000 K. Each curve has one peak; the hotter the star the shorter the peak wavelength, at 725 nm, 500 nm and 414 nm respectively from lambda max times T equals 2.9 times 10 to the minus 3 metre kelvin, and the higher and larger the curve. The text gives L equals 4 pi sigma r squared T to the fourth." loading="lazy">
+  <figcaption>Hotter stars have their black-body peak at shorter wavelengths (Wien's law, λ_max T = 2.9 × 10⁻³ m K) and radiate more power per unit area (σT⁴), which together give L = 4πσr²T⁴.</figcaption>
+</figure>
+
 ## The Stefan-Boltzmann law
 
 ```

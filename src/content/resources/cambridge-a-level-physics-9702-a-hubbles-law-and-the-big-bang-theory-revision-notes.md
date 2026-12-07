@@ -60,6 +60,11 @@ d = v / H₀        v = c Δλ / λ
 - v from redshift; d from standard candles.
 - Units: v in m s⁻¹, d in m, H₀ in s⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-hubbles-law-and-the-big-bang-theory--01-redshift-and-hubble-graph.webp" width="900" height="570" alt="Left: a laboratory spectrum with three lines above the spectrum of a distant galaxy in which every line is shifted to a longer wavelength by the same fraction, with dashed lines joining each line to its shifted position. Right: graph of recession speed v against distance d, a straight line through the origin with gradient H0, so v equals H0 d." loading="lazy">
+  <figcaption>Spectral lines from distant galaxies are shifted to longer wavelengths by the same fraction, and the recession speed v is proportional to distance d (v ≈ H₀d), a straight line through the origin.</figcaption>
+</figure>
+
 ## Hubble's law to the Big Bang
 
 1. Galaxies moving apart now.

@@ -76,6 +76,11 @@ r = (V₁ − V₂) / (I₂ − I₁)
 
 Example: V = 1.20 V at 0.30 A and 0.75 V at 0.75 A gives r = 0.45 ÷ 0.45 = 1.0 Ω and ε = 1.20 + 0.30 = 1.50 V.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-practical-circuits--01-terminal-pd-against-current.webp" width="900" height="580" alt="A graph of terminal potential difference V against current I for a cell. A straight line starts at 1.50 volts on the V axis and falls through the points 0.30 A, 1.20 V and 0.75 A, 0.75 V. Its gradient is minus 1.0 ohm." loading="lazy">
+  <figcaption>V = ε − Ir: the line has intercept ε = 1.50 V and gradient −r; readings of 1.20 V at 0.30 A and 0.75 V at 0.75 A give r = 1.0 Ω.</figcaption>
+</figure>
+
 ## When internal resistance matters
 
 | Source | Internal resistance | Why |
