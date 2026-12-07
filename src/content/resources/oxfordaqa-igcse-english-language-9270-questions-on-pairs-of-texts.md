@@ -76,7 +76,7 @@ Effect         ...                       ...
 Fill only what the question needs. When you write, each row becomes one integrated paragraph.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-questions-on-pairs-of-texts--01-comparison-grid.webp" width="900" height="715" alt="A grid with columns for Text 1 and Text 2 and rows for perspective, two methods with quotations, and effect. Below it, three balance rules: name both texts, give each its own evidence, and end with what the comparison shows." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-questions-on-pairs-of-texts--01-comparison-grid.webp" width="900" height="715" alt="A grid with columns for Text 1 and Text 2 and rows for perspective, two methods with quotations, and effect. Below it, three balance rules: name both texts, give each its own evidence, and finish each paragraph with what the comparison shows." loading="lazy">
   <figcaption>Fill the grid, then keep both texts in balance as you write.</figcaption>
 </figure>
 

@@ -49,11 +49,6 @@ The sentences are **not copied** from the paragraphs. They say the same thing in
 
 Here *چچا* becomes *رشتہ دار* (a more general word), and *ڈاک کا خرچ* becomes *رقم کی تنگی*. Matching words one by one will not work; you must match **ideas**.
 
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-2-multiple-matching--01-paraphrase-patterns.webp" width="900" height="860" alt="Three Urdu paraphrase pairs from paragraph to matching sentence: an uncle becomes a relative (specific to general), postage cost becomes a money shortage (cause to category), and three hundred books becomes hundreds of items (number to approximation)." loading="lazy">
-  <figcaption>The matching sentence carries the same idea in different words.</figcaption>
-</figure>
-
 ## A method that works
 
 1. **Read all the paragraphs first.** Write beside each a few words about its subject, the speaker's problem and the speaker's feeling (for example "bread, free, early mornings hard").

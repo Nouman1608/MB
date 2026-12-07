@@ -75,7 +75,7 @@ WHY?             ______________________
 Useful frame: *"For the recipient, … ; for us as readers, …"*
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-letters-as-literary-non-fiction--01-two-audiences.webp" width="900" height="526" alt="One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript saying &quot;No hurry&quot; is read both ways." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-letters-as-literary-non-fiction--01-two-audiences.webp" width="900" height="526" alt="One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript asking for a winter coat, with the words &quot;No hurry&quot;, is read both ways." loading="lazy">
   <figcaption>Separate what the letter does for its recipient from what it reveals to you.</figcaption>
 </figure>
 
@@ -102,8 +102,8 @@ Convention or feature  +  short quotation  +  effect on the addressee
                        +  what it reveals to us  +  link to the writer's perspective
 ```
 
-Example: the postscript's "No hurry" plays down the request for the addressee, but tells us the
-writer is cold and too proud to ask directly.
+Example: a postscript asks for a winter coat and adds "No hurry". This plays down the request for
+the addressee, but tells us the writer is feeling the cold and is too proud to ask directly.
 
 ## Whole-text questions on a sequence
 

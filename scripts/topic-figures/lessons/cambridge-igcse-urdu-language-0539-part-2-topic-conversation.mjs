@@ -16,7 +16,7 @@ export const figures = one('01-answer-reason-example', 'ARE: Answer, Reason, Exa
     { title: '10 to 15 seconds', items: ['aim for this on a simple factual question'], tone: 'teal' },
   ], { align: 'middle' }),
 ], {
-  after: '## The ARE method: Answer, Reason, Example',
+  after: 'none (revision notes only, not placed on the lesson)',
   alt: 'The ARE answer method as a downward sequence: Answer, then Reason, then Example, then an extra step if there is time, each with Urdu sentence starters. Aim for 20 to 40 seconds on an opinion question and 10 to 15 seconds on a factual one.',
   caption: 'Answer, give a reason, add an example, and extend if there is time.',
 });

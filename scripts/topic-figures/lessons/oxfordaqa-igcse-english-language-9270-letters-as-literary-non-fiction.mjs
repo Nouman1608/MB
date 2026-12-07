@@ -12,9 +12,9 @@ export const figures = one('01-two-audiences', 'A letter has two audiences', nul
     { title: 'You, the exam reader', items: ['you notice more than the letter intends', { m: 'Ask: what does it reveal beyond its intention?' }], tone: 'teal' },
   ], { size: 21 }),
   gap(22),
-  band([{ b: 'Example: a postscript that says "No hurry"' }, 'For the addressee, it plays down the request; for us as readers, it suggests the writer is cold and too proud to ask directly.'], { tone: 'plain', size: 21 }),
+  band([{ b: 'Example: a postscript asks for a winter coat, "No hurry"' }, 'For the addressee, it plays down the request; for us as readers, it suggests the writer is feeling the cold and is too proud to ask directly.'], { tone: 'plain', size: 21 }),
 ], {
-  after: '## The two audiences',
-  alt: 'One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript saying "No hurry" is read both ways.',
+  after: 'none (revision notes only, not placed on the lesson)',
+  alt: 'One letter leads to two readers: the addressee, for whom it comforts, persuades or informs, and the exam reader, who sees what it reveals beyond its intention. A postscript asking for a winter coat, with the words "No hurry", is read both ways.',
   caption: 'Separate what the letter does for its recipient from what it reveals to you.',
 });

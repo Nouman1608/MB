@@ -9,7 +9,7 @@ export const figures = one('01-question-words', 'The question word sets the answ
     r('کیا', 'what', 'thing, action, idea'),
     r('کب', 'when', 'time, date, day'),
     r('کہاں', 'where', 'place'),
-    r('کون / کس', 'who / which', 'person or group'),
+    r('کون / کس', 'who / which', 'person, group or thing'),
     r('کتنا / کتنے', 'how much / how many', 'number with unit'),
     r('کیوں', 'why', 'a reason'),
     r('کیسے', 'how', 'method'),
