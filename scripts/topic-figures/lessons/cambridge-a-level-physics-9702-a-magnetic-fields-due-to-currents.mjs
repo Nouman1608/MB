@@ -6,12 +6,11 @@ export { slug, figures };
   const wire = (cx, cy, out) => {
     let s = circ(cx, cy, 17, '#fff', C.ink, 3);
     s += out ? dot(cx, cy, C.ink, 4) : line(cx - 8, cy - 8, cx + 8, cy + 8, C.ink, 3) + line(cx - 8, cy + 8, cx + 8, cy - 8, C.ink, 3);
-    for (const r of [38, 60]) {
+    for (const [r, off] of [[38, 0], [60, 45]]) {
       s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${C.ink}" stroke-width="2.5"/>`;
-      // anticlockwise (as seen) for out of page: at the top moving left, left moving down, bottom moving right, right moving up
-      const dirs = out ? [[0, -1, -1, 0], [-1, 0, 0, 1], [0, 1, 1, 0], [1, 0, 0, -1]] : [[0, -1, 1, 0], [1, 0, 0, 1], [0, 1, -1, 0], [-1, 0, 0, -1]];
-      for (const [px, py, dx, dy] of dirs) {
-        const x = cx + px * r, y = cy + py * r;
+      for (let k = 0; k < 4; k++) {
+        const an = ((k * 90 + off - 90) * Math.PI) / 180, sg = out ? 1 : -1;
+        const x = cx + r * Math.cos(an), y = cy + r * Math.sin(an), dx = sg * Math.sin(an), dy = -sg * Math.cos(an);
         s += ray(x - dx * 8, y - dy * 8, x + dx * 3, y + dy * 3, C.ink, 3);
       }
     }

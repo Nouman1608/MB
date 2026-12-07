@@ -6,6 +6,6 @@
   "after": "## Wien's displacement law",
   "alt": "Graph of intensity against wavelength for black-body radiation at 4000 K, 5800 K and 7000 K. Each curve has one peak; the hotter the star the shorter the peak wavelength, at 725 nm, 500 nm and 414 nm respectively from lambda max times T equals 2.9 times 10 to the minus 3 metre kelvin, and the higher and larger the curve. The text gives L equals 4 pi sigma r squared T to the fourth.",
   "caption": "Hotter stars have their black-body peak at shorter wavelengths (Wien's law, λ_max T = 2.9 × 10⁻³ m K) and radiate more power per unit area (σT⁴), which together give L = 4πσr²T⁴.",
-  "bytes": 69576
+  "bytes": 70672
  }
 ]

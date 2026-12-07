@@ -6,14 +6,14 @@ export { slug, figures };
   b += t(220, 138, 'Celsius and kelvin', { size: 19, weight: 700, anchor: 'middle' });
   const y0 = 480, k = 0.75; // y for theta: y0 - (theta+273.15)*k
   const yy = (th) => y0 - (th + 273.15) * k;
-  b += t(130, 180, 'θ / °C', { size: 17, weight: 700, anchor: 'middle' }) + t(310, 180, 'T / K', { size: 17, weight: 700, anchor: 'middle' });
+  b += '<g transform="translate(14 0)">' + t(130, 180, 'θ / °C', { size: 17, weight: 700, anchor: 'middle' }) + t(310, 180, 'T / K', { size: 17, weight: 700, anchor: 'middle' });
   b += line(130, yy(100) - 8, 130, y0 + 4, C.ink, 4) + line(310, yy(100) - 8, 310, y0 + 4, C.ink, 4);
   for (const [th, a, bb] of [[-273.15, '–273.15', '0'], [0, '0', '273.15'], [100, '100', '373.15']]) {
     const y = yy(th);
     b += line(120, y, 140, y, C.ink, 3) + line(300, y, 320, y, C.ink, 3) + dash(140, y, 300, y, C.muted, 2);
     b += t(112, y + 6, a, { size: 16, weight: 700, anchor: 'end' }) + t(328, y + 6, bb, { size: 16, weight: 700 });
   }
-  b += t(220, yy(-273.15) + 30, 'absolute zero', { size: 15, fill: C.rust, weight: 700, anchor: 'middle' });
+  b += t(220, yy(-273.15) + 30, 'absolute zero', { size: 15, fill: C.rust, weight: 700, anchor: 'middle' }) + '</g>';
   b += t(220, 548, 'T / K = θ / °C + 273.15', { size: 16, weight: 700, anchor: 'middle' });
   // right: extrapolation
   b += t(650, 138, 'Absolute zero by extrapolation', { size: 19, weight: 700, anchor: 'middle' });
@@ -27,7 +27,7 @@ export { slug, figures };
   b += dot(a1[0], a1[1], C.mustard, 8) + dot(a2[0], a2[1], C.mustard, 8) + dot(a0[0], a0[1], '#ffffff', 7);
   b += t(a1[0] + 12, a1[1] + 40, '250 cm³ at 20.0 °C', { size: 15, weight: 700 });
   b += t(a2[0] + 96, a2[1] - 20, '318 cm³ at 100.0 °C', { size: 15, weight: 700, anchor: 'end' });
-  b += t(a0[0], a0[1] + 30, '≈ –274 °C', { size: 16, weight: 700, fill: C.rust, anchor: 'middle' });
+  b += t(a0[0] + 6, a0[1] + 30, '≈ –274 °C', { size: 16, weight: 700, fill: C.rust, anchor: 'start' });
   b += t(650, 548, 'dashed line: extrapolation to V = 0', { size: 15, fill: C.muted, anchor: 'middle' });
   add('01-kelvin-scale-and-absolute-zero',
     svg(900, 600, 'Temperature scales', b),

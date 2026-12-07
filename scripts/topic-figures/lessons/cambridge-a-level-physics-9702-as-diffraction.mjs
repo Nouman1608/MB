@@ -6,7 +6,7 @@ export { slug, figures };
   const side = (px, title, g, semicircle) => {
     const xb = px + 150;
     let s = panel(px, 100, 415, 440);
-    s += t(px + 207, 138, title, { size: 17, weight: 700, anchor: 'middle' });
+    s += t(px + 207, 126, title, { size: 17, weight: 700, anchor: 'middle' });
     for (let k = 1; k <= 4; k++) s += line(xb - k * lam, 175, xb - k * lam, 485, C.blue, 3);
     s += rect(xb - 8, 175, 16, yc - g / 2 - 175, C.rockDark, C.ink, 2) + rect(xb - 8, yc + g / 2, 16, 485 - yc - g / 2, C.rockDark, C.ink, 2);
     for (let k = 1; k <= 4; k++) {
@@ -20,7 +20,7 @@ export { slug, figures };
     }
     s += ray(px + 20, 518, px + 90, 518, C.ink, 3) + t(px + 100, 524, 'direction of travel', { size: 15, weight: 700 });
     s += line(xb - 2 * lam, 163, xb - lam, 163, C.ink, 2.5) + line(xb - 2 * lam, 155, xb - 2 * lam, 171, C.ink, 2.5) + line(xb - lam, 155, xb - lam, 171, C.ink, 2.5);
-    s += t(xb - 1.5 * lam, 150, 'λ', { size: 17, weight: 700, anchor: 'middle' });
+    s += t(xb - 1.5 * lam, 152, 'λ', { size: 17, weight: 700, anchor: 'middle' });
     return s;
   };
   let b = side(30, 'Gap much wider than λ', 150, false) + side(455, 'Gap about equal to λ', 30, true);

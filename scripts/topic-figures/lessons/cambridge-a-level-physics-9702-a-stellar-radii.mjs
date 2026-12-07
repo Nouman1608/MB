@@ -12,7 +12,7 @@ export { slug, figures };
   const cur = [[4000, C.rust, '4000 K'], [5800, C.mustard, '5800 K'], [7000, C.blue, '7000 K']];
   for (const [T, col, lab] of cur) {
     const f = (nm) => B(nm * 1e-9, T) / Bmax;
-    b += fcurve(f, 200, 1500, m, col === C.mustard ? C.olive : col, 4.5, 260);
+    b += fcurve(f, 30, 1500, m, col === C.mustard ? C.olive : col, 4.5, 260);
     const lm = (2.9e-3 / T) * 1e9, [px, py] = m(lm, f(lm));
     b += dash(px, oy, px, py, C.muted, 2) + dot(px, py, col, 8);
     b += t(px, oy + 28, Math.round(lm) + '', { size: 15, weight: 700, anchor: 'middle' });

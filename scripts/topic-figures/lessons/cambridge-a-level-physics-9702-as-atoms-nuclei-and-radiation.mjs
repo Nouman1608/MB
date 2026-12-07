@@ -7,7 +7,7 @@ export { slug, figures };
   b += t(450, 138, 'α-particle scattering by a thin gold foil (in a vacuum)', { size: 19, weight: 700, anchor: 'middle' });
   b += rect(438, 175, 28, 265, C.sand, C.olive, 2.5);
   b += t(452, 166, 'thin gold foil', { size: 16, weight: 700, anchor: 'middle' });
-  for (const y of [240, 350]) b += circ(452, y, 7, C.rust, C.ink, 2);
+  for (const y of [240, 350]) b += circ(452, y, 4, C.rust, C.ink, 1.5);
   const arrowAt = (pts, col) => { const [x1, y1] = pts[pts.length - 2], [x2, y2] = pts[pts.length - 1]; return poly(pts, col, 3.5) + ray(x1, y1, x2, y2, col, 3.5); };
   b += arrowAt([[80, 190], [440, 190], [830, 190]], C.tealDark);
   b += arrowAt([...bez([80, 262], [380, 262], [500, 270], [830, 345], 40)], C.tealDark);

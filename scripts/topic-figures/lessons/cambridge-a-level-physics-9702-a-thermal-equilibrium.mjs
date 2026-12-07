@@ -7,10 +7,11 @@ export { slug, figures };
   const ox = 120, oy = 460, ty = (th) => oy - (th - 10) * 3.0;
   b += ax(ox, oy, 380, 270, 'time', 'θ / °C', { dy: 40 });
   const cu = [], wa = [];
-  for (let i = 0; i <= 60; i++) { const u = i / 60, e = Math.exp(-4 * u); cu.push([ox + 20 + u * 330, ty(24 + 71 * e)]); wa.push([ox + 20 + u * 330, ty(24 - 4 * e)]); }
+  for (let i = 0; i <= 60; i++) { const u = i / 60, e = Math.exp(-7 * u); cu.push([ox + 20 + u * 330, ty(24 + 71 * e)]); wa.push([ox + 20 + u * 330, ty(24 - 4 * e)]); }
   b += poly(cu, C.rust, 4.5) + poly(wa, C.blue, 4.5);
-  b += dash(ox, ty(24), ox + 360, ty(24), C.muted, 2);
-  for (const [v, l] of [[95, '95'], [24, '24'], [20, '20']]) b += t(ox - 14, ty(v) + (v === 24 ? 0 : v === 20 ? 16 : 6), l, { size: 16, weight: 700, anchor: 'end' });
+  b += dash(ox, ty(24), ox + 352, ty(24), C.muted, 2);
+  for (const [v, l] of [[95, '95'], [20, '20']]) b += line(ox - 6, ty(v), ox + 6, ty(v), C.ink, 2.5) + t(ox - 14, ty(v) + 6, l, { size: 16, weight: 700, anchor: 'end' });
+  b += t(ox + 360, ty(24) + 5, '24', { size: 16, weight: 700, anchor: 'start' });
   b += line(ox + 150, 204, ox + 190, 204, C.rust, 4.5) + t(ox + 200, 210, 'copper block (0.20 kg)', { size: 15, weight: 700, fill: C.rust });
   b += line(ox + 150, 232, ox + 190, 232, C.blue, 4.5) + t(ox + 200, 238, 'water (0.30 kg)', { size: 15, weight: 700, fill: C.blue });
   b += line(ox + 150, 260, ox + 190, 260, C.muted, 2.5) + t(ox + 200, 266, 'final θ = 24 °C', { size: 15, weight: 700 });

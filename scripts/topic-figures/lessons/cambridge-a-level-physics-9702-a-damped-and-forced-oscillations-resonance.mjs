@@ -33,7 +33,7 @@ export { slug, figures };
   b += t(670, 576, 'Resonance: driving frequency = f₀.', { size: 15, weight: 700, anchor: 'middle' });
   add('01-damping-and-resonance-curves',
     svg(900, 630, 'Damping and resonance', b),
-    'Left: displacement against time for three degrees of damping, all starting at the same displacement from rest. Light damping gives oscillations with the same period and shrinking peaks; critical damping falls to zero in the shortest time without crossing the axis; heavy damping falls more slowly than critical and also never crosses. Right: amplitude against driving frequency. Both curves peak near the natural frequency f0; the heavier damping curve has a lower, broader peak shifted slightly to lower frequency and is smaller at every driving frequency.',
+    'Left: displacement against time for three degrees of damping, all starting at the same displacement. Light damping gives oscillations with the same period and shrinking peaks; critical damping falls to zero in the shortest time without crossing the axis; heavy damping falls more slowly than critical and also never crosses. Right: amplitude against driving frequency. Both curves peak near the natural frequency f0; the heavier damping curve has a lower, broader peak shifted slightly to lower frequency and is smaller at every driving frequency.',
     'Light damping leaves oscillations that shrink; critical damping returns to equilibrium fastest without overshoot. Heavier damping lowers, broadens and slightly shifts the resonance peak below f₀.',
     '## Light, critical and heavy damping');
 }

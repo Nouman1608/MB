@@ -9,7 +9,7 @@ export { slug, figures };
   b += shade([[ox, oy], [ox + W, oy - H], [ox + W, oy]], C.tealDark, 0.3);
   // thin strip of width dQ at Q ~ 0.55 W
   const sx = ox + 0.55 * W, sh = 0.55 * H;
-  b += shade([[sx, oy], [sx, oy - sh], [sx + 16, oy - sh], [sx + 16, oy]], C.mustard, 0.85);
+  b += shade([[sx, oy], [sx, oy - sh], [sx + 16, oy - sh - 16 * H / W], [sx + 16, oy]], C.mustard, 0.85);
   b += poly([[ox, oy], [ox + W, oy - H]], C.rust, 4.5);
   b += dash(ox + W, oy, ox + W, oy - H, C.muted, 2) + dash(ox, oy - H, ox + W, oy - H, C.muted, 2) + dot(ox + W, oy - H, C.mustard, 8);
   b += t(ox + W, oy + 28, 'Q', { size: 19, weight: 700, anchor: 'middle' }) + t(ox - 12, oy - H + 7, 'V', { size: 19, weight: 700, anchor: 'end' });
