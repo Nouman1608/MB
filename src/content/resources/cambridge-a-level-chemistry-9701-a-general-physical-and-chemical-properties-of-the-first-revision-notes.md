@@ -72,6 +72,11 @@ One stable ion with an incomplete d sub-shell is enough.
   xy plane.
 - Always label x, y and z axes; centre the shape on the nucleus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-general-physical-and-chemical-properties-of-the-first--01-d-orbital-shapes.webp" width="900" height="604" alt="Two orbital sketches with labelled axes. 3dxy has four lobes in the xy plane lying between the x and y axes. 3dz2 has two lobes along the z axis and a ring around the nucleus in the xy plane." loading="lazy">
+  <figcaption>The 3dxy orbital has four lobes between the x and y axes; the 3dz² orbital has two lobes along z and a ring in the xy plane.</figcaption>
+</figure>
+
 ## The four properties and their explanations
 
 | Property | Explanation the syllabus expects |

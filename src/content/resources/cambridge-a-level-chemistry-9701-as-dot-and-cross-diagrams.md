@@ -41,6 +41,11 @@ That brings in: NaCl, MgO and CaF₂ (from 3.2, as ionic examples); H₂, O₂, 
 - For **ions**, draw each ion separately inside **square brackets** with its **charge** at the top right. Show the transferred electron(s) with the symbol of the atom they came from.
 - Circles for shells are optional; pairs must be clearly grouped.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-dot-and-cross-diagrams--01-conventions.webp" width="900" height="610" alt="Conventions: a covalent bond is one dot and one cross in the overlap; a coordinate bond is two dots or two crosses; double and triple bonds are two or three shared pairs; ionic compounds are separate ions in square brackets with the charge outside, top right." loading="lazy">
+  <figcaption>How to draw each bond type in a dot-and-cross diagram.</figcaption>
+</figure>
+
 ## A method that prevents errors
 
 1. **Count** the outer electrons of every atom. Add one per negative charge, subtract one per positive charge. This is the **total** your diagram must show.

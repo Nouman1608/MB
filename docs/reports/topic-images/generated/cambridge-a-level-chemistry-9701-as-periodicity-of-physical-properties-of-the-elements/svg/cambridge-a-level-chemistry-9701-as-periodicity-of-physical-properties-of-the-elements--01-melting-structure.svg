@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Melting point across Period 3 and structure</text>
+
+<rect x="50" y="110" width="220" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="143.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Na, Mg, Al</text>
+<text xml:space="preserve" x="160" y="165.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">giant metallic</text>
+<line x1="282" y1="156" x2="520" y2="156" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="401" y="126" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">overcome on melting:</text>
+<text xml:space="preserve" x="401" y="144" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">metallic bonding</text>
+<rect x="532" y="110" width="318" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="143.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">melting point increases</text>
+<text xml:space="preserve" x="691" y="165.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ion charge +1 → +3, 1 → 3 e<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan></text>
+<rect x="50" y="208" width="220" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="241.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Si</text>
+<text xml:space="preserve" x="160" y="263.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">giant covalent</text>
+<line x1="282" y1="254" x2="520" y2="254" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="401" y="224" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">overcome on melting:</text>
+<text xml:space="preserve" x="401" y="242" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">many strong covalent bonds</text>
+<rect x="532" y="208" width="318" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="252.39999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">maximum</text>
+<rect x="50" y="306" width="220" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="339.59999999999997" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">P<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2">, S</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">8</tspan><tspan xml:space="preserve" dy="-3.2">, Cl</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="160" y="361.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">simple molecular</text>
+<line x1="282" y1="352" x2="520" y2="352" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="401" y="322" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">overcome on melting:</text>
+<text xml:space="preserve" x="401" y="340" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">weak id-id between molecules</text>
+<rect x="532" y="306" width="318" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="339.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">low: S<tspan xml:space="preserve" dy="3.2" font-size="12.48">8</tspan><tspan xml:space="preserve" dy="-3.2"> &gt; P</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2"> &gt; Cl</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="691" y="361.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(128, 60, 34 electrons)</text>
+<rect x="50" y="404" width="220" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="437.59999999999997" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ar</text>
+<text xml:space="preserve" x="160" y="459.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">monatomic</text>
+<line x1="282" y1="450" x2="520" y2="450" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="401" y="420" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">overcome on melting:</text>
+<text xml:space="preserve" x="401" y="438" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">weak id-id between atoms</text>
+<rect x="532" y="404" width="318" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="691" y="437.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">lowest</text>
+<text xml:space="preserve" x="691" y="459.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(18 electrons)</text>
+<rect x="50" y="524" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="556" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Name the structure every time and say what is overcome on melting. Among the low-melting</text>
+<text xml:space="preserve" x="70" y="582" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">elements, more electrons mean stronger instantaneous dipole-induced dipole forces.</text>
+</svg>

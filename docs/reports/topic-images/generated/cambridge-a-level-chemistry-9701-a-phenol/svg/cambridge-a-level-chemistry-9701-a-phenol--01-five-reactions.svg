@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Five reactions of phenol</text>
+
+<rect x="50" y="120" width="150" height="402" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="125" y="314.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Phenol</text>
+<text xml:space="preserve" x="125" y="337.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">6</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">5</tspan><tspan xml:space="preserve" dy="-3.4">OH</tspan></text>
+<line x1="200" y1="321" x2="226" y2="161" stroke="#4a5568" stroke-width="2"/>
+<line x1="230" y1="161" x2="560" y2="161" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="133" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">NaOH(aq)</text>
+<text xml:space="preserve" x="395" y="151" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">phenol dissolves</text>
+<rect x="572" y="120" width="278" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="157.39999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">C<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">5</tspan><tspan xml:space="preserve" dy="-3.2">ONa + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<line x1="200" y1="321" x2="226" y2="245" stroke="#4a5568" stroke-width="2"/>
+<line x1="230" y1="245" x2="560" y2="245" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="217" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Na(s)</text>
+<text xml:space="preserve" x="395" y="235" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">effervescence (H<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">)</tspan></text>
+<rect x="572" y="204" width="278" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="241.39999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">2C<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">5</tspan><tspan xml:space="preserve" dy="-3.2">ONa + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<line x1="200" y1="321" x2="226" y2="329" stroke="#4a5568" stroke-width="2"/>
+<line x1="230" y1="329" x2="560" y2="329" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="301" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="2.9" font-size="11.31">6</tspan><tspan xml:space="preserve" dy="-2.9">H</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">5</tspan><tspan xml:space="preserve" dy="-2.9">N</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-8.7" font-size="14.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="5.8"> in NaOH(aq), cold</tspan></text>
+<text xml:space="preserve" x="395" y="319" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">yellow-orange</text>
+<rect x="572" y="288" width="278" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="314.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">C<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">5</tspan><tspan xml:space="preserve" dy="-3.2">N=NC</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2">OH</tspan></text>
+<text xml:space="preserve" x="711" y="336.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(azo compound)</text>
+<line x1="200" y1="321" x2="226" y2="413" stroke="#4a5568" stroke-width="2"/>
+<line x1="230" y1="413" x2="560" y2="413" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="403" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">dilute HNO<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">, room temp.</tspan></text>
+<rect x="572" y="372" width="278" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="398.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">HOC<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2">NO</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="711" y="420.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(2- and 4-isomers)</text>
+<line x1="200" y1="321" x2="226" y2="497" stroke="#4a5568" stroke-width="2"/>
+<line x1="230" y1="497" x2="560" y2="497" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="469" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Br<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">(aq), room temp.</tspan></text>
+<text xml:space="preserve" x="395" y="487" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">white precipitate</text>
+<rect x="572" y="456" width="278" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="493.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">C<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">Br</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">OH + 3HBr</tspan></text>
+<rect x="50" y="566" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="598" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Reactions (b) to (e) use balanced equations as in the notes, e.g. 2C<tspan xml:space="preserve" dy="3.3" font-size="12.87">6</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">5</tspan><tspan xml:space="preserve" dy="-3.3">OH + 2Na → 2C</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">6</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">5</tspan><tspan xml:space="preserve" dy="-3.3">ONa +</tspan></text>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">. The ring is activated, so nitration and bromination need milder conditions than for</tspan></text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">benzene.</text>
+</svg>

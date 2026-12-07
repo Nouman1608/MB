@@ -125,6 +125,11 @@ Solubility depends on whether the attractions that form between solute and solve
 - In graphite each carbon forms three bonds, so one outer electron per atom is delocalised over the layer. *(one mark)*
 - These delocalised electrons can move and carry charge; diamond has no mobile electrons. *(one mark)*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-bonding-and-structure--01-deduction.webp" width="900" height="680" alt="Flow chart. Conducts as a solid: giant metallic. If not, conducts only when molten or dissolved: giant ionic. If not, never conducts, very high melting point and insoluble: giant molecular. If not, never conducts with a low melting point: simple molecular." loading="lazy">
+  <figcaption>Deducing a structure type from conductivity, melting point and solubility.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying simple molecular substances melt by "breaking covalent bonds".

@@ -63,6 +63,11 @@ P3-  >  S2-   >  Cl-         18 electrons, 3 shells, nuclear charge 15 -> 17
 
 Order among the low melting elements: **S₈ (128 electrons) > P₄ (60) > Cl₂ (34) > Ar (18)**. More electrons → stronger id-id forces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-periodicity-of-physical-properties-of-the-elements--01-melting-structure.webp" width="900" height="642" alt="Na, Mg and Al are giant metallic; metallic bonding is overcome and melting point increases. Si is giant covalent; many strong covalent bonds are overcome, giving the maximum. P4, S8 and Cl2 are simple molecular with weak id-id forces between molecules, low, ordered S8 > P4 > Cl2. Ar is monatomic and lowest." loading="lazy">
+  <figcaption>Period 3 melting points explained by structure type and the forces overcome.</figcaption>
+</figure>
+
 ## Electrical conductivity
 
 - **Na < Mg < Al**: all good conductors; delocalised electrons per atom rise from 1 to 3.

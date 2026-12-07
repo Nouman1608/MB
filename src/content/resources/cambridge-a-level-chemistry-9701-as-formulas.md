@@ -77,6 +77,11 @@ The total positive charge must equal the total negative charge. Use the lowest c
 
 Brackets matter: Ca₃PO₄₂ is meaningless, and NH₄₂CO₃ suggests 42 hydrogen atoms. Never change the formula of a polyatomic ion to make charges balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-formulas--01-ionic-formulas.webp" width="900" height="575" alt="Ca2+ with PO4 3-: lowest common multiple of 2 and 3 is 6, so 3 Ca and 2 PO4, giving Ca3(PO4)2. NH4+ with SO4 2-: 2 NH4 and 1 SO4, giving (NH4)2SO4. Zn2+ with NO3-: 1 Zn and 2 NO3, giving Zn(NO3)2." loading="lazy">
+  <figcaption>Writing ionic formulas from the lowest common multiple of the charges.</figcaption>
+</figure>
+
 ## Balanced equations and state symbols
 
 A balanced equation has the same number of each type of atom, and the same total charge, on both sides. Balance by changing the numbers in front of formulas, never the subscripts.

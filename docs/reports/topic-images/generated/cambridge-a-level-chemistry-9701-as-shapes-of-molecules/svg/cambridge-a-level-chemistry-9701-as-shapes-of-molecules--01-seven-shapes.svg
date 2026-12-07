@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="596" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The seven named shapes (VSEPR)</text>
+
+<rect x="50" y="110" width="190" height="140" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="145" y="152" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">linear</text>
+<text xml:space="preserve" x="145" y="173.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">CO<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="145" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">2 bonds, 0 lone pairs</text>
+<text xml:space="preserve" x="145" y="216.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">180°</text>
+<rect x="253" y="110" width="190" height="140" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="348" y="152" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">trigonal planar</text>
+<text xml:space="preserve" x="348" y="173.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">BF<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<text xml:space="preserve" x="348" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">3 bonds, 0 lone pairs</text>
+<text xml:space="preserve" x="348" y="216.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">120°</text>
+<rect x="456" y="110" width="190" height="140" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="551" y="152" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">tetrahedral</text>
+<text xml:space="preserve" x="551" y="173.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan></text>
+<text xml:space="preserve" x="551" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">4 bonds, 0 lone pairs</text>
+<text xml:space="preserve" x="551" y="216.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">109.5°</text>
+<rect x="659" y="110" width="190" height="140" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="754" y="152" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">pyramidal</text>
+<text xml:space="preserve" x="754" y="173.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<text xml:space="preserve" x="754" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">3 bonds, 1 lone pair</text>
+<text xml:space="preserve" x="754" y="216.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">107°</text>
+<rect x="50" y="270" width="190" height="140" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="145" y="312" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">non-linear</text>
+<text xml:space="preserve" x="145" y="333.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<text xml:space="preserve" x="145" y="355.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">2 bonds, 2 lone pairs</text>
+<text xml:space="preserve" x="145" y="376.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">104.5°</text>
+<rect x="253" y="270" width="190" height="140" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="348" y="312" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">trigonal bipyramidal</text>
+<text xml:space="preserve" x="348" y="333.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">PF<tspan xml:space="preserve" dy="3.2" font-size="12.48">5</tspan></text>
+<text xml:space="preserve" x="348" y="355.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">5 bonds, 0 lone pairs</text>
+<text xml:space="preserve" x="348" y="376.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">120° and 90°</text>
+<rect x="456" y="270" width="190" height="140" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="551" y="312" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">octahedral</text>
+<text xml:space="preserve" x="551" y="333.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">SF<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan></text>
+<text xml:space="preserve" x="551" y="355.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">6 bonds, 0 lone pairs</text>
+<text xml:space="preserve" x="551" y="376.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">90°</text>
+<rect x="659" y="270" width="190" height="140" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="754" y="315.5" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">lone pair–lone pair &gt;</text>
+<text xml:space="preserve" x="754" y="334.4" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">lone pair–bonding pair &gt;</text>
+<text xml:space="preserve" x="754" y="353.3" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">bonding pair–bonding pair</text>
+<text xml:space="preserve" x="754" y="372.2" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">repulsion</text>
+<rect x="50" y="452" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="484" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Electron pairs repel and get as far apart as possible. Each lone pair closes the remaining</text>
+<text xml:space="preserve" x="70" y="510" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bond angles by about 2 to 3°. A double or triple bond counts as one region. The shape name</text>
+<text xml:space="preserve" x="70" y="536" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">describes the atoms only.</text>
+</svg>

@@ -51,6 +51,11 @@ subtopic 29.3 Shapes of aromatic organic molecules; σ and π bonds.
 5. Six p electrons form **one delocalised π system**, as rings of electron density **above and below** the
    plane.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-shapes-of-aromatic-organic-molecules--01-benzene-orbitals.webp" width="900" height="714" alt="Left: top view of benzene, a regular hexagon of six carbons each bonded to one hydrogen, all angles 120 degrees, 12 sigma bonds (6 C-C and 6 C-H), every C-C bond 0.139 nm. Right: side view showing six p orbitals overlapping sideways, with the delocalised pi electron density as rings above and below the plane." loading="lazy">
+  <figcaption>Benzene: a planar sp² σ framework with 120° angles, and six p orbitals overlapping to form one delocalised π system above and below the ring.</figcaption>
+</figure>
+
 ## Evidence summary
 
 | Observation | Explained by delocalisation |

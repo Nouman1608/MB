@@ -90,6 +90,11 @@ Chain: larger X → longer H–X bond → bonding pair held less strongly → **
 
 Decomposition: 2HX → H₂ + X₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-chemical-properties-of-the-halogen-elements--01-hx-stability.webp" width="900" height="641" alt="Bar chart of H-X bond energies in kJ per mole: HF 562 (very stable), HCl 431 (stable), HBr 366 (slight decomposition), HI 299 (decomposes readily)." loading="lazy">
+  <figcaption>H–X bond energy falls down the group, so thermal stability falls from HF to HI.</figcaption>
+</figure>
+
 ## Linking to the halide ions
 
 A strong oxidising agent forms a weak reducing agent, and the reverse. Cl₂ is the strongest oxidising agent of the three, so Cl⁻ is the weakest reducing agent; I₂ is the weakest oxidising agent, so I⁻ is the strongest reducing agent. Every displacement reaction shows both at once: in Cl₂ + 2I⁻ → 2Cl⁻ + I₂, chlorine is the oxidising agent and iodide is the reducing agent.

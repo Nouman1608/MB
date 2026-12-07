@@ -131,6 +131,11 @@ NaBH₄ is not a strong enough reducing agent for carboxylic acids; it is used f
 A secondary alcohol such as butan-2-ol cannot be used for the first route, because oxidation stops at the
 ketone, butanone. To make butanoic acid you must start from butan-1-ol or butanal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-carboxylic-acids--01-route-map.webp" width="900" height="658" alt="Route map: primary alcohol with acidified K2Cr2O7 under reflux gives a carboxylic acid with the same number of carbons; a nitrile with dilute acid and heat gives a carboxylic acid; an ester with dilute NaOH and heat then dilute HCl gives a carboxylic acid and an alcohol; a carboxylic acid with LiAlH4 gives a primary alcohol; a carboxylic acid with an alcohol and concentrated H2SO4 gives an ester and water." loading="lazy">
+  <figcaption>Routes to and from carboxylic acids, with reagents and conditions.</figcaption>
+</figure>
+
 ## Worked example 1: a gas-volume calculation
 
 **Question.** 1.85 g of propanoic acid reacts with excess sodium hydrogencarbonate. Calculate the volume

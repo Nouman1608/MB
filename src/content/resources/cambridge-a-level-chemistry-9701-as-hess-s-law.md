@@ -83,6 +83,11 @@ Both sides burn to 3CO₂ + 4H₂O.
 
 Remember the factors of 3 and 4. Leaving them out is the commonest error in this type of question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-hess-s-law--01-ethanol-cycle.webp" width="900" height="590" alt="Hess cycle. Elements 2C + 3H2 + 1/2 O2 form ethanol with enthalpy change of formation unknown. Both burn to 2CO2 + 3H2O: the elements with 2(-394) + 3(-286) = -1646 kJ per mole, ethanol with -1367. The enthalpy of formation is -1646 + 1367 = -279 kJ per mole." loading="lazy">
+  <figcaption>Finding ΔHf of ethanol from combustion data: −1646 − (−1367) = −279 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Combining equations
 
 Sometimes you are given equations rather than tabulated data. Rearrange them so that they add up to the target equation; reverse an equation and its ΔH changes sign; multiply an equation and its ΔH is multiplied too.

@@ -71,6 +71,11 @@ Condensed for revision. For full descriptions and worked deductions, read the [b
 3. **Never conducts, very high m.p., insoluble?** → giant molecular.
 4. **Never conducts, low m.p.?** → simple molecular. Then use solubility to judge polarity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-bonding-and-structure--01-deduction.webp" width="900" height="680" alt="Flow chart. Conducts as a solid: giant metallic. If not, conducts only when molten or dissolved: giant ionic. If not, never conducts, very high melting point and insoluble: giant molecular. If not, never conducts with a low melting point: simple molecular." loading="lazy">
+  <figcaption>Deducing a structure type from conductivity, melting point and solubility.</figcaption>
+</figure>
+
 ## Key comparisons
 
 | Pair | Explanation |

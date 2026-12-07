@@ -73,6 +73,11 @@ not the number of ligands. [Ni(en)₃]²⁺ has three ligands but coordination n
 | 4 | square planar | 90° | [Pt(NH₃)₂Cl₂] |
 | 6 | octahedral | 90° | [Cu(H₂O)₆]²⁺, [Co(NH₃)₆]²⁺ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-general-characteristic-chemical-properties-of-the-first--01-complex-shapes.webp" width="900" height="660" alt="Four complex shapes: linear, coordination number 2, 180 degrees, [Ag(NH3)2]+; square planar, coordination number 4, 90 degrees, [Pt(NH3)2Cl2]; tetrahedral, coordination number 4, 109.5 degrees, [CuCl4]2- and [CoCl4]2-; octahedral, coordination number 6, 90 degrees, [Cu(H2O)6]2+ and [Co(H2O)6]2+." loading="lazy">
+  <figcaption>Shapes of complex ions: linear (CN 2, 180°), square planar (CN 4, 90°), tetrahedral (CN 4, 109.5°) and octahedral (CN 6, 90°).</figcaption>
+</figure>
+
 ## Predicting formula and charge
 
 **Charge of complex = charge of metal ion + sum of ligand charges.**

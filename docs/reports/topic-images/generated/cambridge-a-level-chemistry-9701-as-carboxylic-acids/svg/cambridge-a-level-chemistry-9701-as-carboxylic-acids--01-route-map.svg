@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" width="900" height="658" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="658" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Route map around carboxylic acids</text>
+
+<rect x="50" y="108" width="290" height="64" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="144.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">primary alcohol</text>
+<line x1="352" y1="146" x2="560" y2="146" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="116" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">acidified K<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">Cr</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">O</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">7</tspan><tspan xml:space="preserve" dy="-2.9">,</tspan></text>
+<text xml:space="preserve" x="456" y="134" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">heat under reflux</text>
+<rect x="572" y="108" width="278" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="133.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">carboxylic acid</text>
+<text xml:space="preserve" x="711" y="155.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">same number of carbons</text>
+<rect x="50" y="190" width="290" height="64" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="226.39999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">nitrile (from KCN + halogenoalkane)</text>
+<line x1="352" y1="228" x2="560" y2="228" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="216" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">dilute acid, heat</text>
+<rect x="572" y="190" width="278" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="215.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">carboxylic acid</text>
+<text xml:space="preserve" x="711" y="237.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">one more C than the halogenoalkane</text>
+<rect x="50" y="272" width="290" height="64" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="308.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">ester</text>
+<line x1="352" y1="310" x2="560" y2="310" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="280" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">dilute NaOH, heat;</text>
+<text xml:space="preserve" x="456" y="298" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">then dilute HCl</text>
+<rect x="572" y="272" width="278" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="297.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">carboxylic acid</text>
+<text xml:space="preserve" x="711" y="319.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">+ alcohol</text>
+<rect x="50" y="354" width="290" height="64" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="390.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">carboxylic acid</text>
+<line x1="352" y1="392" x2="560" y2="392" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="380" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">LiAlH<tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-2.9"> in dry ether</tspan></text>
+<rect x="572" y="354" width="278" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="390.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">primary alcohol</text>
+<rect x="50" y="436" width="290" height="64" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="472.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">carboxylic acid</text>
+<line x1="352" y1="474" x2="560" y2="474" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="456" y="444" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">alcohol, conc. H<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">SO</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">4</tspan><tspan xml:space="preserve" dy="-2.9">,</tspan></text>
+<text xml:space="preserve" x="456" y="462" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">heat</text>
+<rect x="572" y="436" width="278" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="711" y="461.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">ester + H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan></text>
+<text xml:space="preserve" x="711" y="483.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(reversible)</text>
+<rect x="50" y="540" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="572" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Dichromate goes orange to green; manganate(VII) purple to colourless. Carboxylic acids also</text>
+<text xml:space="preserve" x="70" y="598" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">give CO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> with carbonates and H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> with reactive metals.</tspan></text>
+</svg>

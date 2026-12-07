@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 646" width="900" height="646" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="646" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What makes ionic bonding stronger</text>
+
+<circle cx="160" cy="205" r="62" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="212" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="-8.4" font-size="20.5" font-weight="700">2−</tspan></text>
+<text xml:space="preserve" x="160" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">8 protons</text>
+<text xml:space="preserve" x="160" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10 electrons</text>
+<circle cx="350" cy="205" r="52" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="350" y="212" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">F<tspan xml:space="preserve" dy="-8.4" font-size="21.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="350" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">9 protons</text>
+<text xml:space="preserve" x="350" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10 electrons</text>
+<circle cx="540" cy="205" r="42" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="540" y="212" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Na<tspan xml:space="preserve" dy="-8.4" font-size="21.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="540" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">11 protons</text>
+<text xml:space="preserve" x="540" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10 electrons</text>
+<circle cx="730" cy="205" r="35" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="212" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg<tspan xml:space="preserve" dy="-8.4" font-size="20.5" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="730" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">12 protons</text>
+<text xml:space="preserve" x="730" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10 electrons</text>
+<text xml:space="preserve" x="450" y="115" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Isoelectronic ions: more protons, smaller ion (O<tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2−</tspan><tspan xml:space="preserve" dy="6.4"> &gt; F</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> &gt; Na</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> &gt; Mg</tspan><tspan xml:space="preserve" dy="-6.4" font-size="15.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.4">; sizes schematic)</tspan></text>
+<rect x="50" y="360" width="380" height="100" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="240" y="391.72499999999997" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">MgO: Mg<tspan xml:space="preserve" dy="-6.8" font-size="16.6" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="6.8"> and O</tspan><tspan xml:space="preserve" dy="-6.8" font-size="16.6" font-weight="700">2−</tspan></text>
+<text xml:space="preserve" x="240" y="414.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2+/2− charges, smaller ions</text>
+<text xml:space="preserve" x="240" y="437.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m.p. about 2850 °C</text>
+<rect x="470" y="360" width="380" height="100" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="660" y="391.72499999999997" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">NaCl: Na<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.8"> and Cl</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="660" y="414.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1+/1− charges, larger ions</text>
+<text xml:space="preserve" x="660" y="437.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m.p. 801 °C</text>
+<rect x="50" y="502" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="534" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Attraction is stronger when ions have a higher charge and a smaller radius, because the ions</text>
+<text xml:space="preserve" x="70" y="560" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">are closer together. Higher charge and smaller ions give MgO a much higher melting point</text>
+<text xml:space="preserve" x="70" y="586" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">than NaCl.</text>
+</svg>

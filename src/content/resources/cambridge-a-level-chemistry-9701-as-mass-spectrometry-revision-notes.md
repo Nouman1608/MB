@@ -91,6 +91,11 @@ After finding n, subtract 12n from Mr to find what is left for H, O, N or haloge
 
 Fragment ions that still contain the halogen show the same pattern, two mass units apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-mass-spectrometry--01-halogen-patterns.webp" width="900" height="580" alt="Four bar charts of peak heights. One chlorine: M to M+2 is 3 to 1. One bromine: 1 to 1. Two chlorines: M, M+2, M+4 is 9 to 6 to 1. Two bromines: 1 to 2 to 1." loading="lazy">
+  <figcaption>Molecular ion patterns for one and two chlorine or bromine atoms.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

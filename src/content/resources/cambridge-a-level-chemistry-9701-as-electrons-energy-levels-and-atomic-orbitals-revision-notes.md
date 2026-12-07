@@ -116,6 +116,11 @@ The syllabus asks for all three levels of detail. For iron:
 - One box per orbital; paired arrows point opposite ways.
 - Count unpaired electrons from the singly filled boxes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-electrons-energy-levels-and-atomic-orbitals--01-boxes.webp" width="900" height="666" alt="Orbital box diagrams. Nitrogen 2p: three singly filled boxes, 3 unpaired. Oxygen 2p: one paired box and two single, 2 unpaired. Iron 3d: one paired and four single, 4 unpaired. Fe3+ 3d: five single, 5 unpaired." loading="lazy">
+  <figcaption>Electrons-in-boxes for N, O, Fe and Fe³⁺, with the number of unpaired electrons.</figcaption>
+</figure>
+
 ## Orbital shapes
 
 - s: sphere centred on the nucleus; size increases 1s < 2s < 3s.

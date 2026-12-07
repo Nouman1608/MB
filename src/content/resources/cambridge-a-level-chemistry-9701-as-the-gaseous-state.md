@@ -77,6 +77,11 @@ With density ρ = m/V:
 
     Mr = ρRT / p         (ρ in g m⁻³)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-gaseous-state--01-ideal-gas-units.webp" width="900" height="638" alt="Unit conversions for pV = nRT: pressure kPa times 10^3 gives Pa; volume dm3 times 10^-3 or cm3 times 10^-6 gives m3; temperature in degrees Celsius plus 273 gives kelvin; mass in g divided by M gives moles." loading="lazy">
+  <figcaption>Convert to Pa, m³, K and mol before using pV = nRT.</figcaption>
+</figure>
+
 ## Worked example 1: pressure in a container
 
 **Question.** 0.0500 mol of a gas is held in a 2.00 dm³ flask at 25 °C. Calculate the pressure.

@@ -96,6 +96,11 @@ HBr is already polar, Hᵟ⁺–Brᵟ⁻. The π bond attacks the δ+ hydrogen; 
 which leaves as Br⁻. The hydrogen can join C1 or C2, so two carbocations are possible: the secondary
 CH₃CH⁺CH₃ or the primary CH₃CH₂CH₂⁺. Br⁻ then bonds to the positive carbon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-alkenes--01-markovnikov.webp" width="900" height="560" alt="Propene with HBr can form a secondary carbocation CH3CH+CH3, which is more stable and gives the major product 2-bromopropane, or a primary carbocation CH3CH2CH2+, which is less stable and gives the minor product 1-bromopropane." loading="lazy">
+  <figcaption>HBr + propene: the more stable secondary carbocation gives 2-bromopropane as the major product.</figcaption>
+</figure>
+
 ## Inductive effects and Markovnikov addition
 
 Alkyl groups are **electron-donating** by the inductive effect: they push electron density along the σ

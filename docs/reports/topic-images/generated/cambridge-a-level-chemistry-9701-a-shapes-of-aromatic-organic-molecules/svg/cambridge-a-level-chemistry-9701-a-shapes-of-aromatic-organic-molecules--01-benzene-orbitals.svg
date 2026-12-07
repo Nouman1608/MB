@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 714" width="900" height="714" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="714" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Benzene: sigma framework and delocalised π system</text>
+
+<rect x="50" y="110" width="390" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="460" y="110" width="390" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Top view: sigma framework</text>
+<text xml:space="preserve" x="655" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Side view: p orbitals</text>
+<polygon points="245.0,226.0 309.1,263.0 309.1,337.0 245.0,374.0 180.9,337.0 180.9,263.0" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="245.0" y1="226.0" x2="245.0" y2="186.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="309.1" y1="263.0" x2="343.7" y2="243.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="309.1" y1="337.0" x2="343.7" y2="357.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="245.0" y1="374.0" x2="245.0" y2="414.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="180.9" y1="337.0" x2="146.3" y2="357.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="180.9" y1="263.0" x2="146.3" y2="243.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="245" cy="172" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="177.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="355.85125168440817" cy="236" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="355.85125168440817" y="241.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="355.85125168440817" cy="364" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="355.85125168440817" y="369.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="245" cy="428" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="433.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="134.14874831559183" cy="364" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="134.14874831559183" y="369.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="134.14874831559186" cy="236" r="14" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="134.14874831559186" y="241.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<text xml:space="preserve" x="245" y="292" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">120°</text>
+<text xml:space="preserve" x="245" y="314" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">all angles</text>
+<text xml:space="preserve" x="245" y="494" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">12 σ bonds: 6 C–C and 6 C–H, one plane</text>
+<text xml:space="preserve" x="245" y="516" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">every C–C bond 0.139 nm</text>
+<line x1="490" y1="310" x2="820" y2="310" stroke="#1e2a44" stroke-width="3.5"/>
+<ellipse cx="520" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="520" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="570" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="570" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="620" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="620" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="670" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="670" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="720" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="720" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="770" cy="266" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<ellipse cx="770" cy="354" rx="15" ry="38" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="498" y="180" width="294" height="40" rx="20" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-dasharray="8 6"/>
+<rect x="498" y="400" width="294" height="40" rx="20" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-dasharray="8 6"/>
+<text xml:space="preserve" x="655" y="172" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">delocalised π electron density above</text>
+<text xml:space="preserve" x="655" y="462" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">and below the plane</text>
+<text xml:space="preserve" x="655" y="494" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">six p orbitals overlap sideways;</text>
+<text xml:space="preserve" x="655" y="516" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">six p electrons, one π system</text>
+<rect x="50" y="570" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="602" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each ring carbon is sp<tspan xml:space="preserve" dy="-6.6" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="6.6">: three σ bonds at 120° plus one unhybridised p orbital perpendicular</tspan></text>
+<text xml:space="preserve" x="70" y="628" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">to the plane. Delocalisation explains the equal bond lengths and substitution rather than</text>
+<text xml:space="preserve" x="70" y="654" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">addition.</text>
+</svg>

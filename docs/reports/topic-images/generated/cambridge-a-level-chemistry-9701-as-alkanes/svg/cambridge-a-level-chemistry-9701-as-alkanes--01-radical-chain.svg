@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 595" width="900" height="595" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="595" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Free-radical substitution: ethane and chlorine</text>
+
+<rect x="50" y="110" width="800" height="70" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="137.4" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Initiation: UV light causes homolytic fission</text>
+<text xml:space="preserve" x="450" y="163.05" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8"> → 2Cl•</tspan></text>
+<text xml:space="preserve" x="450" y="218" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Propagation: a radical is used and a radical is regenerated, so a chain reaction</text>
+<rect x="50" y="250" width="330" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="287.8" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Step 1</text>
+<text xml:space="preserve" x="215" y="312.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl• + C<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">6</tspan><tspan xml:space="preserve" dy="-3.6"> → C</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6">• + HCl</tspan></text>
+<rect x="520" y="250" width="330" height="90" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="685" y="287.8" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Step 2</text>
+<text xml:space="preserve" x="685" y="312.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6">• + Cl</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> → C</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6">Cl + Cl•</tspan></text>
+<line x1="384" y1="285" x2="516" y2="285" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="272" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">5</tspan><tspan xml:space="preserve" dy="-3.4">•</tspan></text>
+<path d="M685,344 C685,420 215,420 215,346" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="450" y="432" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Cl• regenerated</text>
+<rect x="50" y="477" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="509" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Further substitution (C<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">Cl</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> and beyond) and termination (giving butane) lead to a product</tspan></text>
+<text xml:space="preserve" x="70" y="535" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">mixture. Excess alkane favours the monosubstituted product.</text>
+</svg>
