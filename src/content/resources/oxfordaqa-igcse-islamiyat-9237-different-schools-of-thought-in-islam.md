@@ -58,6 +58,11 @@ Seen this way, the schools do not mean that Islam is divided. They show how a li
 
 Notice the overlap. The first three imams lived in the same period, and al-Shafi'i and Ahmad were of the next generation. Al-Shafi'i studied under Malik, and Ahmad studied under al-Shafi'i. The schools were formed by teachers and students who knew and respected one another, and the names we use today were attached by their students afterwards.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-different-schools-of-thought-in-islam--01-founders-timeline.webp" width="900" height="750" alt="Timeline to scale of the founders' lifetimes in years AH: Ja'far al-Sadiq 83-148, Abu Hanifa 80-150, Malik ibn Anas 93-179, al-Shafi'i 150-204 and Ahmad ibn Hanbal 164-241, with their cities. Al-Shafi'i studied under Malik and Ahmad under al-Shafi'i." loading="lazy">
+  <figcaption>The lifetimes of the first three founders overlapped; al-Shafi'i and Ahmad came later.</figcaption>
+</figure>
+
 ## What marks each school
 
 **Hanafi.** Abu Hanifa taught in Kufa, where there were few Hadith and many new legal questions. His school makes full use of reasoning: qiyas, *istihsan* (preferring a ruling that is fairer in the case), and local custom. His students, Abu Yusuf and al-Shaybani, wrote down his teaching, and Abu Yusuf served as a chief judge under the Abbasids, which helped the school spread. It later became the official school of the Ottoman Empire. Today it has the largest following, especially in South Asia, Turkey and Central Asia.

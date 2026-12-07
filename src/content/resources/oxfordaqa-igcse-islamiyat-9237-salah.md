@@ -89,6 +89,11 @@ Recitation is in Arabic, the language of the Qur'an. Al-Fatiha is recited in eve
 
 Islam allows ease. A traveller may shorten four-rak'ah prayers to two (*qasr*) (4:101), and many may combine two prayers. Someone who is ill prays standing, or sitting, or lying down. A person who cannot find water uses Tayammum. These concessions follow the principle that "Allah intends for you ease and does not intend for you hardship" (2:185).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-salah--01-five-daily-prayers.webp" width="900" height="614" alt="The five daily prayers with times and compulsory rak'ahs: Fajr 2, Zuhr 4, Asr 4, Maghrib 3, Isha 4, a total of 17. Jummah replaces Zuhr on Friday." loading="lazy">
+  <figcaption>Times and compulsory units of the five daily prayers.</figcaption>
+</figure>
+
 ## Salah at home and at the mosque
 
 Muslims pray both at home and in the mosque, and each has value.

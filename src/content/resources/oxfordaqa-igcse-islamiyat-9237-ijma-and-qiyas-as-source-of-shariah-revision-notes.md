@@ -72,6 +72,11 @@ Ijma and Qiyas are tested by the first two and must never contradict them. The H
 
 **Conditions:** no clear text on the new case; a ruling in the text for the original; a clear and truly shared reason; no conflict with a text; done by a qualified scholar.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-ijma-and-qiyas-as-source-of-shariah--01-qiyas-steps.webp" width="900" height="638" alt="Qiyas worked example: the original case is wine (Qur'an 5:90); the cause is that it clouds the mind and harms the person; a modern drug shares that cause; so the same ruling applies and it is forbidden." loading="lazy">
+  <figcaption>The four parts of Qiyas applied to wine and a modern drug.</figcaption>
+</figure>
+
 ## Schools and Qiyas
 
 | School | Attitude |

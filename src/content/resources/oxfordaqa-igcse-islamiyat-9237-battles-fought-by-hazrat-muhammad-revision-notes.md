@@ -43,6 +43,11 @@ featured: false
 
 Army sizes are traditional and approximate. Know the order and the scale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-battles-fought-by-hazrat-muhammad--01-sequence.webp" width="900" height="939" alt="Sequence of events: Badr 2 AH, Uhud 3 AH, the Trench 5 AH, Hudaibiyah 6 AH, Khaibar 7 AH, Fath-e-Makkah 8 AH, Hunayn 8 AH, Aam ul wafood 9 AH and the Farewell Pilgrimage 10 AH, each with its outcome." loading="lazy">
+  <figcaption>The order of the nine events with the outcome or importance of each.</figcaption>
+</figure>
+
 ## Badr
 
 - **Cause:** the Muslims went to meet a Makkan caravan; it escaped; the Quraysh army came instead.

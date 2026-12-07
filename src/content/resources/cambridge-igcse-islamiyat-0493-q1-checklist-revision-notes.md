@@ -57,6 +57,11 @@ featured: false
 2. A phrase or Arabic word from the passage as evidence.
 3. Part (b): an action a Muslim takes today, and why.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-islamiyat-0493-q1-checklist-revision-notes--01-question-1-route.webp" width="900" height="804" alt="Flow for Paper 1 Question 1: three Appendix 1 passages are set in Arabic and English; choose any two; for each give the major theme or themes and their importance today. Answer shape: group then theme, a phrase or Arabic word as evidence, then an action a Muslim takes today and why." loading="lazy">
+  <figcaption>The route through Question 1, ending with the three-step answer shape used for each chosen passage.</figcaption>
+</figure>
+
 ## Mistakes to avoid
 
 - Telling the story instead of stating the theme.

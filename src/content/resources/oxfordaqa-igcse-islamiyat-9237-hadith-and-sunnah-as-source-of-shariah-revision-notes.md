@@ -48,6 +48,11 @@ featured: false
 
 **Hadith of Mu'adh ibn Jabal (RA) (Abu Dawud):** judge by the Book, then the Sunnah, then reasoning; the Prophet (pbuh) approved.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-hadith-and-sunnah-as-source-of-shariah--01-hadith-and-quran.webp" width="900" height="581" alt="The Qur'an is first and the Sunnah second. The Hadith explains general commands, specifies or limits rules, adds guidance not stated in the Qur'an and confirms its teaching, with an example of each." loading="lazy">
+  <figcaption>Four roles of the Hadith in relation to the Qur'an, each with an example.</figcaption>
+</figure>
+
 ## Why Muslims follow the Sunnah: Qur'anic evidence
 
 | Verse | Message |

@@ -55,6 +55,11 @@ featured: false
 
 **Links:** al-Shafi'i studied under Malik; Ahmad studied under al-Shafi'i.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-different-schools-of-thought-in-islam--01-founders-timeline.webp" width="900" height="750" alt="Timeline to scale of the founders' lifetimes in years AH: Ja'far al-Sadiq 83-148, Abu Hanifa 80-150, Malik ibn Anas 93-179, al-Shafi'i 150-204 and Ahmad ibn Hanbal 164-241, with their cities. Al-Shafi'i studied under Malik and Ahmad under al-Shafi'i." loading="lazy">
+  <figcaption>The lifetimes of the first three founders overlapped; al-Shafi'i and Ahmad came later.</figcaption>
+</figure>
+
 ## One school at a time
 
 | School | Method | Key work or helper | Region |

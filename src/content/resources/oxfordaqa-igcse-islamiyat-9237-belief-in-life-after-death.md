@@ -74,6 +74,11 @@ Jahannam is a place of punishment by fire for those who reject Allah and commit 
 | Jannah | Gardens, peace, nearness to Allah | 47:15; 75:22-23 |
 | Jahannam | Fire; just consequence | 4:56 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-belief-in-life-after-death--01-stages-after-death.webp" width="900" height="755" alt="Flow of Muslim belief about life after death: death, then Barzakh, then the trumpet and resurrection, then the Day of Judgement, then Jannah or Jahannam, each with Qur'an references." loading="lazy">
+  <figcaption>The order of stages from death to Jannah or Jahannam, with evidence for each.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 80:34-42
 
 > "On the Day a man will flee from his own siblings. And his mother and his father. And his wife and his children, for every man, that Day, will be a matter adequate for him. [Some] faces, that Day, will be bright. Laughing, rejoicing at good news. And [other] faces, that Day, will have upon them dust. Blackness will cover them. Those are the disbelievers, the wicked ones."

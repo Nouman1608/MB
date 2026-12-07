@@ -47,6 +47,11 @@ featured: false
 
 **Memory aid:** the order follows the vowels A-U-U-A: **A**bu Bakr, **U**mar, **U**thman, **A**li. Rule lengths 2, 10, 12 and 5 years add up to 29.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-leadership-muslim-community--01-caliphs-timeline.webp" width="900" height="636" alt="Timeline to scale of the four rightly guided Caliphs: Abu Bakr (RA) 632-634, consultation and public pledge; Umar (RA) 634-644, nominated by Abu Bakr (RA); Uthman (RA) 644-656, committee of six; Ali (RA) 656-661, pledge by the people of Madinah." loading="lazy">
+  <figcaption>Length of each Caliphate to scale, with how each Caliph was chosen.</figcaption>
+</figure>
+
 ## What each did
 
 | Caliph | Title | Main achievements | Ending |

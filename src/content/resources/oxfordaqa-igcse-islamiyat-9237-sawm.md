@@ -31,7 +31,7 @@ featured: false
 
 ## What Sawm means
 
-*Sawm* means "to abstain". In Islamic law it is abstaining, with the intention of worship, from food, drink and sexual relations from true dawn (Fajr) until sunset (Maghrib). It is the fourth pillar in the order of the specification and is required during Ramadhan, the ninth month of the Islamic calendar.
+*Sawm* means "to abstain". In Islamic law it is abstaining, with the intention of worship, from food, drink and sexual relations from true dawn (Fajr) until sunset (Maghrib). It is the third pillar in the order of the specification and is required during Ramadhan, the ninth month of the Islamic calendar.
 
 Ramadhan has a special place because "the month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion" (2:185). The month is therefore linked with both fasting and the Qur'an.
 
@@ -76,6 +76,11 @@ Fasting is obligatory on adult Muslims of sound mind who are healthy and residen
 - Giving up the intention.
 
 Deliberately breaking the fast through sexual relations carries a heavier penalty (*kaffarah*) in classical teaching. Acts that do **not** break the fast include eating or drinking by genuine mistake, an involuntary vomit, a bath or shower, and brushing the teeth if no water is swallowed. Lying, backbiting and anger do not nullify the fast technically, but they destroy its reward. The Prophet (pbuh) said that whoever does not give up false speech and acting upon it, Allah has no need of his giving up food and drink (Sahih al-Bukhari).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-sawm--01-who-fasts.webp" width="900" height="503" alt="Rulings on fasting: healthy adults must fast; the temporarily ill, travellers and those menstruating or bleeding after birth make up the days (qada); the permanently ill or very old give fidya; pregnant or breastfeeding women may delay; children are not obliged before puberty." loading="lazy">
+  <figcaption>Who must fast, who makes up days later (qada) and who gives fidya.</figcaption>
+</figure>
 
 ## The benefits of fasting
 

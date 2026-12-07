@@ -101,6 +101,11 @@ Muslims believe Allah revealed books through chosen prophets. The book is Allah'
 
 **The nature of the Qur'an.** It is the final revelation, a "criterion" over earlier scriptures (5:48), and Allah has promised, "Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian" (15:9). Muslims point to memorisation, recitation and one agreed text as signs of this preservation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-prophethood-and-holy-books--01-holy-books.webp" width="900" height="553" alt="Table of holy books: Suhuf to Ibraheem (AS), Tawrat to Musa (AS), Zabur to Dawud (AS), Injil to Isa (AS) and the Qur'an to Muhammad (pbuh), with a key fact and reference for each." loading="lazy">
+  <figcaption>Each book, the prophet who received it and a reference to learn.</figcaption>
+</figure>
+
 ## Muhammad (pbuh) as the Seal of Prophethood
 
 *Khatam an-Nabiyyin* means the last or seal of the prophets. Qur'an 33:40 says that Muhammad (pbuh) is "the Messenger of Allah and last of the prophets". The Prophet (pbuh) described himself as the last brick in a house that was completed (Sahih al-Bukhari and Sahih Muslim), and said that there would be no prophet after him (Sahih al-Bukhari).

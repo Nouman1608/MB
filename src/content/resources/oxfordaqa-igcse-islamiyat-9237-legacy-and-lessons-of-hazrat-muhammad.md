@@ -60,6 +60,11 @@ The sermon survives in several reports with slightly different wording, so write
 
 The picture is of a community built on rights and duties. Use the table as a bank of points: any one of these can be developed into an explained reason.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="756" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah; worship; passing the message on." loading="lazy">
+  <figcaption>The main teachings of the Final Sermon in summary.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 5:3
 
 The passage begins with a list of forbidden foods: dead animals, blood, pork, and food dedicated to anyone other than Allah. Then comes the verse that matters for this content area: "This day those who disbelieve have despaired of [defeating] your religion; so fear them not, but fear Me. This day I have perfected for you your religion and completed My favour upon you and have approved for you Islam as religion." The verse ends with a mercy: whoever is forced by severe hunger, with no inclination to sin, will find that "Allah is Forgiving and Merciful."

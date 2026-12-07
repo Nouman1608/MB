@@ -44,6 +44,11 @@ featured: false
 | About 35 | Settles the Black Stone dispute (about 605 CE) |
 | About 40 | Call to prophethood (610 CE) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-life-of-hazrat-muhammad--01-early-life-timeline.webp" width="900" height="798" alt="Timeline of the early life by age: father dies before birth; born about 570 CE; wet-nurse Halimah; mother dies at about six; grandfather Abdul Mutalib; uncle Abu Talib at about eight; Syria and Bahira at twelve; marriage to Khadija (RA) at twenty-five; Black Stone at thirty-five; call at forty." loading="lazy">
+  <figcaption>The order of events from before his birth to the call to prophethood.</figcaption>
+</figure>
+
 ## Key people
 
 | Person | Who | Role |

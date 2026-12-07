@@ -48,6 +48,11 @@ Scholars often explain the belief in four steps, which makes it easier to unders
 
 These levels do not remove human choice. They describe Allah's knowledge and power, not a force that makes people act against their will.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-belief-in-predestination-al-qadr--01-four-levels.webp" width="900" height="574" alt="The four levels of Al-Qadr: Ilm, Allah knows everything; Kitabah, it is recorded in the Preserved Tablet; Mashee'ah, nothing happens unless Allah wills; Khalq, Allah creates all things and means. Humans still choose and are responsible." loading="lazy">
+  <figcaption>The four levels, read alongside the point that humans still choose and are responsible.</figcaption>
+</figure>
+
 ## Free will and responsibility
 
 The main question is: if everything is decreed, how can people be blamed? Muslim teachers give several answers that you can use in an exam.
