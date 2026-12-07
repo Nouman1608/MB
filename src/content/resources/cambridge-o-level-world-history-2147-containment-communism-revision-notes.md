@@ -86,6 +86,11 @@ and casualties; Vietnamisation under Nixon; Paris Peace Accords (January 1973).
 | Cuba | Partly | Firm diplomacy removed the missiles, but Castro survived |
 | Vietnam | No | Guerrilla war, a weak Southern government and loss of support at home |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-containment-communism--01-three-case-studies.webp" width="900" height="689" alt="Table comparing containment in Korea 1950-53, Cuba 1959-62 and Vietnam 1955-75 by aim, key actions, outcome and whether the aim was achieved: Korea partly, Cuba partly, Vietnam no." loading="lazy">
+  <figcaption>Korea and Cuba were partial successes for containment; Vietnam was a failure.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

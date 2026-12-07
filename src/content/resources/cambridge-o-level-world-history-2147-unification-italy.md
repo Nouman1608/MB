@@ -134,6 +134,11 @@ Venetia, transferred through France. **Rome** was protected by a French garrison
 fight Prussia in 1870. Italian troops entered Rome in September 1870 and it became the capital. Both final gains came
 from other powers' wars.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-unification-italy--01-stages-of-unity.webp" width="900" height="581" alt="Stages of Italian unification: Lombardy gained in 1859 after war with French help; central states annexed by plebiscite in 1860; Sicily and Naples taken by Garibaldi in 1860; Kingdom of Italy proclaimed in 1861; Venetia gained in 1866 through the Prussian war against Austria; Italian troops enter Rome in 1870." loading="lazy">
+  <figcaption>The kingdom proclaimed in 1861 was still missing Venetia and Rome.</figcaption>
+</figure>
+
 ## Why did Italy matter to other European countries?
 
 - **Austria** lost Lombardy in 1859 and Venetia in 1866. The defeats exposed its weakness and encouraged Prussia.

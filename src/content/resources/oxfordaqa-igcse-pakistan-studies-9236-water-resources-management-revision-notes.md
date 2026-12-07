@@ -55,6 +55,11 @@ the wider topic is in the
 | IRSA | Created after the accord | Regulates distribution between provinces |
 | National Water Policy | 2018 | National framework for storage, efficiency and conservation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-water-resources-management--01-sharing-water.webp" width="900" height="542" alt="The Indus Waters Treaty of 1960 allocates the Ravi, Beas and Sutlej to India and the Indus, Jhelum and Chenab to Pakistan. A timeline follows with the Indus Basin Project, the 1991 Water Apportionment Accord between the provinces, IRSA and the National Water Policy of 2018." loading="lazy">
+  <figcaption>The 1960 treaty shares rivers with India; the 1991 accord shares water between the provinces.</figcaption>
+</figure>
+
 ## Problems
 
 | Problem | Cause | Effect |

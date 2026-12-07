@@ -84,6 +84,11 @@ exam practice is in the [Cold War origins practice questions](/resources/cambrid
 | October 1949 | German Democratic Republic founded |
 | May 1955 | West Germany joins NATO; Warsaw Pact formed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1042" alt="Two-column timeline of moves from 1945 to 1949. Western side: atomic bomb August 1945, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
+  <figcaption>Western and Soviet moves side by side: use pairs of events as evidence when you argue about blame.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

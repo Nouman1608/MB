@@ -31,6 +31,11 @@ These notes cover **"bystanderism"**, a content point in the "social responsibil
 - **Social identity:** we help those we see as in-group members, and the in-group boundary can shift.
 - **Real emergencies:** the effect is weaker in dangerous situations, and in real conflicts someone usually intervenes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bystanderism--01-decision-model.webp" width="900" height="751" alt="Flow of the five decision stages: notice, interpret, take responsibility, decide how, act. Pluralistic ignorance can block stage two, diffusion of responsibility stage three, and audience inhibition stage five." loading="lazy">
+  <figcaption>Each inhibiting process acts at a particular stage; name the process, not just the bystander effect.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

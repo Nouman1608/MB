@@ -45,6 +45,11 @@ By the 1890s Europe was dividing into two groups. The **Triple Alliance** (1882)
 
 The effect was **fear of encirclement** in Germany, and a belief in the other camp that Germany was aggressive. A quarrel between two states could draw in the others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-of-the-first-world-war--01-two-armed-camps.webp" width="900" height="533" alt="Diagram of two camps. Triple Alliance of 1882: Germany, Austria-Hungary and Italy. The other side: Franco-Russian Alliance of 1894, Entente Cordiale of Britain and France in 1904 and the Anglo-Russian Agreement of 1907." loading="lazy">
+  <figcaption>Britain made understandings with France and Russia that were not binding military alliances.</figcaption>
+</figure>
+
 ### Kaiser Wilhelm II and Weltpolitik
 
 Wilhelm II wanted Germany to be a world power. His policy of **Weltpolitik** meant building an overseas empire and a great navy, a "place in the sun". German and British colonial rivalries in Africa and the Pacific increased tension. The Kaiser's attitude towards Britain alternated between friendliness and jealousy, and his speeches and telegrams caused alarm.

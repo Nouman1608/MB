@@ -50,6 +50,11 @@ featured: false
 | January 1973 | Paris peace agreement |
 | April 1975 | Fall of Saigon |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-crises-of-the-cold-war--01-two-strands.webp" width="900" height="930" alt="Two-column timeline. Threats to peace: U-2 crisis 1960, Bay of Pigs and Berlin Wall 1961, Cuban Missile Crisis 1962, Test Ban Treaty 1963, Czechoslovakia 1968. Vietnam: Gulf of Tonkin 1964, Rolling Thunder 1965, Tet and My Lai 1968, Vietnamisation 1969, Kent State 1970, Paris agreement 1973, fall of Saigon 1975." loading="lazy">
+  <figcaption>Threats to peace in Europe and Cuba on the left; the conflict in Vietnam on the right.</figcaption>
+</figure>
+
 ## The U-2 Crisis and Berlin
 
 - **U-2, May 1960:** American spy plane shot down; Eisenhower first denied, then admitted spying; Khrushchev demanded an apology; Paris Summit collapsed.
