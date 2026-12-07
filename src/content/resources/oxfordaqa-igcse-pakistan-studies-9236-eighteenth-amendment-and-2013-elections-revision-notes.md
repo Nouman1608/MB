@@ -61,7 +61,7 @@ the wider topic is in the
 | 25th (2018) | FATA merged into Khyber Pakhtunkhwa (PML-N period) |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-eighteenth-amendment-and-2013-elections--01-eighteenth-amendment.webp" width="900" height="551" alt="Concept diagram of the 18th Amendment in four areas: President and Prime Minister, the provinces, rights and the constitution, and judges and elections of leaders." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-eighteenth-amendment-and-2013-elections--01-eighteenth-amendment.webp" width="900" height="551" alt="Concept diagram of the 18th Amendment in four areas: President and Prime Minister, the provinces, rights and the constitution, and judges." loading="lazy">
   <figcaption>The 18th Amendment shifted power to the Prime Minister and parliament and devolved subjects to the provinces.</figcaption>
 </figure>
 

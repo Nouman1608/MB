@@ -84,7 +84,7 @@ below as the checklist you test sources against. For full explanation, read the
 | 1877 | Compromise of 1877; troops withdrawn |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-us-civil-war--01-road-to-war.webp" width="900" height="668" alt="Timeline of crises from the Missouri Compromise in 1820 through the Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Dred Scott, John Brown, the election of Lincoln, secession and Fort Sumter in April 1861." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-us-civil-war--01-road-to-war.webp" width="900" height="691" alt="Timeline of crises from the Missouri Compromise in 1820 through the Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Dred Scott, John Brown, the election of Lincoln, secession and Fort Sumter in April 1861." loading="lazy">
   <figcaption>Crises over slavery led up to the election of Lincoln, secession and then the first fighting at Fort Sumter.</figcaption>
 </figure>
 

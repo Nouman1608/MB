@@ -17,6 +17,6 @@ export const figures = H.figure({
     ['November 1860', 'Lincoln elected with no Southern electoral votes', 'mustard'],
     ['December 1860', 'South Carolina secedes', 'mustard'],
     ['February 1861', 'Seven states have seceded', 'mustard'],
-    ['April 1861', 'Fort Sumter: war begins; more states secede, making eleven', 'rust'],
+    ['April 1861', 'Fort Sumter: war begins; more states then secede, making eleven by June', 'rust'],
   ]));
 });

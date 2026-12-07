@@ -46,7 +46,7 @@ By the 1890s Europe was dividing into two groups. The **Triple Alliance** (1882)
 The effect was **fear of encirclement** in Germany, and a belief in the other camp that Germany was aggressive. A quarrel between two states could draw in the others.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-of-the-first-world-war--01-two-armed-camps.webp" width="900" height="533" alt="Diagram of two camps. Triple Alliance of 1882: Germany, Austria-Hungary and Italy. The other side: Franco-Russian Alliance of 1894, Entente Cordiale of Britain and France in 1904 and the Anglo-Russian Agreement of 1907." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-of-the-first-world-war--01-two-armed-camps.webp" width="900" height="533" alt="Diagram of the alliance system. Triple Alliance of 1882: Germany, Austria-Hungary and Italy. Linking France, Russia and Britain: Franco-Russian Alliance of 1894, Entente Cordiale of Britain and France in 1904 and the Anglo-Russian Agreement of 1907." loading="lazy">
   <figcaption>Britain made understandings with France and Russia that were not binding military alliances.</figcaption>
 </figure>
 

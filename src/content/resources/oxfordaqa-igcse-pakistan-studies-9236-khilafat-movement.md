@@ -142,7 +142,7 @@ holy places did not return to Ottoman control. Judged by its effects, the pictur
 A strong extended answer uses this distinction between aims and effects to reach a judgement.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-khilafat-movement--01-aims-against-effects.webp" width="900" height="519" alt="Two columns comparing the three aims of the Khilafat movement, none achieved, with its effects on Indian Muslim politics, followed by the reasons it failed." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-khilafat-movement--01-aims-against-effects.webp" width="900" height="519" alt="Two columns comparing the three aims of the Khilafat movement with its effects on Indian Muslim politics, followed by the reasons it failed." loading="lazy">
   <figcaption>The aims were not achieved, but the movement gave Muslims experience of mass politics.</figcaption>
 </figure>
 

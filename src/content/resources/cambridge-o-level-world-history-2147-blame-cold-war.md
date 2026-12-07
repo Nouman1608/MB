@@ -106,8 +106,8 @@ reparations and a weak Germany. In 1947 the British and American zones were merg
 French zone, and in June 1948 a new currency, the Deutschmark, was introduced in the Western zones.
 
 On **24 June 1948** Stalin cut road, rail and canal links to West Berlin, which lay deep inside the Soviet zone.
-The Western powers responded with the **Berlin Airlift**, flying in food, fuel and supplies for nearly eleven months.
-Stalin lifted the blockade in **May 1949**.
+The Western powers responded with the **Berlin Airlift**, flying in food, fuel and supplies through a blockade of nearly eleven months.
+Stalin lifted the blockade in **May 1949**; flights continued until 30 September 1949.
 
 **Consequences:**
 - The division of Germany became permanent: the Federal Republic of Germany (West) was founded in May 1949 and the
@@ -121,8 +121,8 @@ When West Germany joined NATO in 1955, the USSR and its satellites formed the **
 into two armed alliances.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1042" alt="Two-column timeline of moves from 1945 to 1949. Western side: atomic bomb August 1945, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
-  <figcaption>Western and Soviet moves side by side: use pairs of events as evidence when you argue about blame.</figcaption>
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1137" alt="Two-column timeline of moves and reports from 1945 to 1949. Western side: atomic bomb August 1945, Kennan's confidential Long Telegram February 1946, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov's confidential telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
+  <figcaption>Western and Soviet moves and reports side by side: use pairs of events as evidence when you argue about blame.</figcaption>
 </figure>
 
 ## Who was more to blame?

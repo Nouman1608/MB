@@ -8,7 +8,7 @@ export const figures = H.figure({
 }, (add) => {
   add((y) => H.flow(y, [
     { title: 'Détente, 1969-79', items: ['Ostpolitik; ABM Treaty and SALT I (1972); Helsinki Accords (1975); SALT II signed (1979)'], tone: 'teal' },
-    { title: 'Collapse, from December 1979', items: ['Soviet invasion of Afghanistan; Olympic boycotts (1980, 1984); SDI and new missiles in Europe (1983)'], tone: 'rust' },
+    { title: 'Collapse of détente, from December 1979', items: ['Soviet invasion of Afghanistan; Olympic boycotts (1980, 1984); SDI and new missiles in Europe (1983)'], tone: 'rust' },
     { title: 'Détente returns, from 1985', items: ['Gorbachev; Geneva (1985) and Reykjavik (1986) summits; INF Treaty (1987)'], tone: 'blue' },
     { title: 'End of the Cold War, 1989-91', items: ['Change across Eastern Europe; Berlin Wall opens; German reunification (1990); START and the end of the USSR (1991)'], tone: 'mustard' },
   ], { x: 40, w: 820 }));

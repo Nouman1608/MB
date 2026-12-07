@@ -3,7 +3,7 @@ export const slug = 'oxfordaqa-igcse-pakistan-studies-9236-eighteenth-amendment-
 export const figures = H.figure({
   name: '01-eighteenth-amendment', after: "### The 18th Amendment (April 2010)",
   title: 'What the 18th Amendment changed', sub: 'Passed in April 2010',
-  alt: 'Concept diagram of the 18th Amendment in four areas: President and Prime Minister, the provinces, rights and the constitution, and judges and elections of leaders.',
+  alt: 'Concept diagram of the 18th Amendment in four areas: President and Prime Minister, the provinces, rights and the constitution, and judges.',
   caption: 'The 18th Amendment shifted power to the Prime Minister and parliament and devolved subjects to the provinces.',
 }, (add) => {
   add((y) => H.card(250, y, 400, { title: '18th Amendment (2010)', tone: 'mustard', center: true }), 8);
