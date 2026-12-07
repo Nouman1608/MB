@@ -90,6 +90,11 @@ Examples: but-1-ene → propanoic acid + CO₂; but-2-ene → 2 ethanoic acid;
 - The more stable cation has the lower-energy route, so it gives the **major product**
   (Markovnikov addition: H goes to the carbon with more H atoms already).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-alkenes--01-markovnikov.webp" width="900" height="560" alt="Propene with HBr can form a secondary carbocation CH3CH+CH3, which is more stable and gives the major product 2-bromopropane, or a primary carbocation CH3CH2CH2+, which is less stable and gives the minor product 1-bromopropane." loading="lazy">
+  <figcaption>HBr + propene: the more stable secondary carbocation gives 2-bromopropane as the major product.</figcaption>
+</figure>
+
 ## Major and minor products at a glance
 
 | Alkene + reagent | Cation route to major product | Major product | Minor product |

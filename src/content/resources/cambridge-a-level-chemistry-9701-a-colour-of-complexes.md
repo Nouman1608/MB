@@ -84,6 +84,11 @@ splitting is **smaller** than for an octahedral complex of comparable ligands.
 Naming the individual orbitals in each set is a helpful way to justify the pattern; the syllabus requires
 the *numbers* in each set.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-colour-of-complexes--01-d-orbital-splitting.webp" width="900" height="590" alt="Two energy diagrams. Octahedral: a higher set of two orbitals, dx2-y2 and dz2, above a lower set of three, dxy, dxz and dyz, with a larger gap delta E. Tetrahedral: a higher set of three orbitals dxy, dxz and dyz above a lower set of two, dx2-y2 and dz2, with a smaller gap delta E." loading="lazy">
+  <figcaption>Octahedral complexes split the d orbitals “2 over 3” with a larger ΔE; tetrahedral complexes split them “3 over 2” with a smaller ΔE.</figcaption>
+</figure>
+
 ## From ΔE to colour: the chain of reasoning
 
 A complete explanation of colour has four links. Mark schemes reward each one, so practise writing them in

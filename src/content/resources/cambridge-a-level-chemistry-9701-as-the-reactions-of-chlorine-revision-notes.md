@@ -104,6 +104,11 @@ HOCl       <=>  H+  + ClO-        weak acid, partial dissociation
 
 The cold-alkali products are the water products with both acids neutralised by NaOH.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-the-reactions-of-chlorine--01-three-disproportionations.webp" width="900" height="584" alt="Chlorine with water gives HCl and HOCl (oxidation numbers 0 to -1 and +1). Chlorine with cold NaOH gives NaCl and NaClO (-1 and +1). Chlorine with hot NaOH gives NaCl and NaClO3 (-1 and +5)." loading="lazy">
+  <figcaption>Chlorine with water, cold alkali and hot alkali: oxidation numbers of the chlorine products.</figcaption>
+</figure>
+
 ## Moles from gas volumes
 
 Chlorine is often measured as a gas volume. At room conditions one mole of gas occupies 24.0 dm³, so 1.20 dm³ of Cl₂ is 1.20 ÷ 24.0 = 0.0500 mol. With cold NaOH this gives 0.0500 mol NaClO (3.73 g); with hot NaOH it gives 0.0500 ÷ 3 = 0.0167 mol NaClO₃.

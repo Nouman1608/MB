@@ -79,6 +79,11 @@ What you would see: a fast, often vigorous reaction, with **steamy fumes of HCl*
 | phenyl ethanoate | ethanoyl chloride | phenol |
 | methyl benzoate | benzoyl chloride | methanol |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-esters--01-ester-disconnection.webp" width="900" height="640" alt="Displayed skeleton of ethyl ethanoate, CH3 C(=O) O CH2 CH3, with a dashed line cutting the C(=O)-O single bond. The carbonyl side plus Cl is ethanoyl chloride CH3COCl; the oxygen side plus H is ethanol CH3CH2OH." loading="lazy">
+  <figcaption>Working backwards from ethyl ethanoate: cutting C(=O)–O gives ethanoyl chloride (carbonyl side) and ethanol (oxygen side).</figcaption>
+</figure>
+
 ## Linked AS reactions you may need in the same question
 
 - **Acid hydrolysis** (dilute acid, heat): ester + H₂O ⇌ carboxylic acid + alcohol.

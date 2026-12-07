@@ -55,6 +55,11 @@ Condensed for revision. For explanations and worked examples, read the [covalent
 | C₂H₄ | 5 | 1 | 0 |
 | HCN | 2 | 2 | 1 on N |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-covalent-bonding-and-coordinate-dative-covalent--01-sigma-pi.webp" width="900" height="496" alt="A single bond is 1 sigma bond (C-C 0.154 nm); a double bond is 1 sigma plus 1 pi (C=C 0.134 nm); a triple bond is 1 sigma plus 2 pi (C-triple-C 0.120 nm)." loading="lazy">
+  <figcaption>Sigma and pi bonds in single, double and triple bonds, with carbon-carbon bond lengths.</figcaption>
+</figure>
+
 ## How the bonds form
 
 - **H₂**: 1s + 1s direct overlap → σ.

@@ -52,6 +52,11 @@ general formula CₙH₂ₙ, the same as an alkene.
 How hybrid orbitals form: promote one 2s electron to 2p (2s¹ 2p³), then mix the 2s orbital with three,
 two or one 2p orbitals. The hybrid orbitals repel and spread out as far apart as possible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-shapes-of-organic-molecules--01-hybridisation.webp" width="900" height="516" alt="Carbon bonded to 4 atoms is sp3, tetrahedral 109.5 degrees, no spare p orbitals, four sigma bonds. Bonded to 3 atoms is sp2, trigonal planar 120 degrees, one spare p orbital, three sigma and one pi. Bonded to 2 atoms is sp, linear 180 degrees, two spare p orbitals, two sigma and two pi." loading="lazy">
+  <figcaption>sp³, sp² and sp carbon: shape, angle, spare p orbitals and bond types.</figcaption>
+</figure>
+
 ## σ and π bonds compared
 
 | | σ bond | π bond |

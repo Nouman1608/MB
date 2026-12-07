@@ -68,6 +68,11 @@ Condensed for revision. For full explanations and worked examples use the [1.4 s
 - **P → S dip:** S loses a paired 3p electron; spin-pair repulsion.
 - **Down a group:** Li 520, Na 496, K 419; extra shell, more distance and shielding outweigh nuclear charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-ionisation-energy--01-period3-ie.webp" width="900" height="610" alt="Bar chart of first ionisation energies across Period 3 in kJ per mole: Na 496, Mg 738, Al 578, Si 787, P 1012, S 1000, Cl 1251, Ar 1521. Dips at Al and S are highlighted and explained." loading="lazy">
+  <figcaption>Period 3 first ionisation energies, with the Mg → Al and P → S dips.</figcaption>
+</figure>
+
 ## Second ionisation energies across Period 3 (kJ mol⁻¹)
 
 | Na | Mg | Al | Si | P | S | Cl | Ar |

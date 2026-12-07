@@ -69,6 +69,11 @@ Condensed for revision. For full explanations and worked examples use the [1.2 s
 
 The electron column never changes within an element: that is the whole reason for identical chemistry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-isotopes--01-isotope-table.webp" width="900" height="610" alt="Isotopes: hydrogen-1 (1 proton, 0 neutrons), hydrogen-2 (1, 1), hydrogen-3 (1, 2); carbon-12 (6 protons, 6 neutrons), carbon-13 (6, 7), carbon-14 (6, 8); chlorine-35 (17 protons, 18 neutrons), chlorine-37 (17, 20). Each atom has as many electrons as protons." loading="lazy">
+  <figcaption>Protons, neutrons and electrons for the isotopes of hydrogen, carbon and chlorine.</figcaption>
+</figure>
+
 ## Answer frame: compare two isotopic species
 
 1. **Similarity:** same chemical properties.

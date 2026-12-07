@@ -59,6 +59,11 @@ Ag+(aq) + I-(aq)  -> AgI(s)
 
 **Why the ammonia results differ:** solubility falls AgCl > AgBr > AgI. Ammonia forms a soluble complex with Ag⁺, removing Ag⁺ from AgX(s) ⇌ Ag⁺(aq) + X⁻(aq). The less soluble the solid, the more concentrated the ammonia must be; AgI never dissolves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-some-reactions-of-the-halide-ions--01-agx.webp" width="900" height="570" alt="Chloride gives white AgCl, which dissolves in dilute and concentrated ammonia. Bromide gives cream AgBr, which does not dissolve in dilute ammonia but dissolves in concentrated. Iodide gives yellow AgI, which dissolves in neither." loading="lazy">
+  <figcaption>Silver halide precipitates and their solubility in dilute and concentrated ammonia.</figcaption>
+</figure>
+
 ## Concentrated sulfuric acid
 
 **Step 1 (all halides, acid–base, not redox):** NaX + H₂SO₄ → NaHSO₄ + HX (steamy fumes)

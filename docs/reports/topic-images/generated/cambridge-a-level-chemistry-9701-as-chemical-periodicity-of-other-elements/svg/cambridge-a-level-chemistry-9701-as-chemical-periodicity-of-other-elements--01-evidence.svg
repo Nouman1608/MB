@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From evidence to conclusion</text>
+
+<rect x="50" y="100" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="132.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Chloride MCl, oxide M<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan></text>
+<line x1="392" y1="134" x2="480" y2="134" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="122" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="100" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="132.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Group 1 (oxidation number +1)</text>
+<rect x="50" y="168" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="200.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Chloride MCl<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">, oxide MO</tspan></text>
+<line x1="392" y1="202" x2="480" y2="202" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="190" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="168" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="200.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Group 2 (+2)</text>
+<rect x="50" y="236" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="268.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Chloride MCl<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">, oxide M</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan></text>
+<line x1="392" y1="270" x2="480" y2="270" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="258" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="236" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="268.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Group 13 (+3)</text>
+<rect x="50" y="304" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="336.125" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Chloride XCl<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">, oxide XO</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<line x1="392" y1="338" x2="480" y2="338" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="326" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="304" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="336.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Group 14 (+4)</text>
+<rect x="50" y="372" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="394" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Oxide gives alkaline solution;</text>
+<text xml:space="preserve" x="215" y="414.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">reacts with acid only</text>
+<line x1="392" y1="406" x2="480" y2="406" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="394" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="372" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="404.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">metal; basic oxide</text>
+<rect x="50" y="440" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="462" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Oxide insoluble;</text>
+<text xml:space="preserve" x="215" y="482.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">reacts with acid and NaOH</text>
+<line x1="392" y1="474" x2="480" y2="474" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="462" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="440" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="472.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">boundary; amphoteric (like Al<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">)</tspan></text>
+<rect x="50" y="508" width="330" height="56" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="530" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Oxide gives acidic solution;</text>
+<text xml:space="preserve" x="215" y="550.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">reacts with NaOH</text>
+<line x1="392" y1="542" x2="480" y2="542" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="436" y="530" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">gives</text>
+<rect x="492" y="508" width="358" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="671" y="540.125" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">non-metal; acidic oxide</text>
+<rect x="50" y="598" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A large jump after the nth ionisation energy means n outer electrons, which fixes the group.</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Always quote the analogy: like sodium, like silicon, like sulfur.</text>
+</svg>

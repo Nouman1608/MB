@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Disconnecting ethyl ethanoate</text>
+
+<line x1="152.0" y1="298.0" x2="230.0" y2="255.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="230.0" y1="255.0" x2="317.7" y2="303.3" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="342.3" y1="303.3" x2="430.0" y2="255.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="430.0" y1="255.0" x2="508.0" y2="298.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="234.5" y1="255.0" x2="234.5" y2="186.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="225.5" y1="255.0" x2="225.5" y2="186.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="230" cy="170" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="230" y="177.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="330" cy="310" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="330" y="317.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text xml:space="preserve" x="126" y="318" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan></text>
+<text xml:space="preserve" x="548" y="318" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">3</tspan></text>
+<text xml:space="preserve" x="430" y="241" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="280" y1="205" x2="280" y2="350" stroke="#b5602e" stroke-width="4" stroke-dasharray="9 7"/>
+<text xml:space="preserve" x="296" y="215" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">break the C(=O)–O bond</text>
+<line x1="100" y1="372" x2="266" y2="372" stroke="#8a6d0d" stroke-width="4"/>
+<line x1="296" y1="372" x2="580" y2="372" stroke="#2e6b62" stroke-width="4"/>
+<text xml:space="preserve" x="183" y="404" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">carbonyl side + Cl</text>
+<text xml:space="preserve" x="183" y="430" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">ethanoyl chloride</text>
+<text xml:space="preserve" x="183" y="454" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">COCl</tspan></text>
+<text xml:space="preserve" x="438" y="404" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">oxygen side + H</text>
+<text xml:space="preserve" x="438" y="430" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">ethanol</text>
+<text xml:space="preserve" x="438" y="454" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">OH</tspan></text>
+<rect x="50" y="496" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="528" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The ester name is alcohol part first (ethyl), then acid part (-oate). To plan a synthesis,</text>
+<text xml:space="preserve" x="70" y="554" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">break the C(=O)–O single bond: the carbonyl side with Cl is the acyl chloride, the oxygen</text>
+<text xml:space="preserve" x="70" y="580" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">side with H is the alcohol.</text>
+</svg>

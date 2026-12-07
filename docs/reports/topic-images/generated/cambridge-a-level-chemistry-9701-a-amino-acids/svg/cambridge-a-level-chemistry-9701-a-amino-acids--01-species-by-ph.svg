@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="530" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amino acid species at different pH</text>
+
+<rect x="50" y="130" width="220" height="150" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="160" y="185.65" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">low pH (acid added)</text>
+<text xml:space="preserve" x="160" y="209.95000000000002" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle"><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.2">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">NCH(R)COOH</tspan></text>
+<text xml:space="preserve" x="160" y="234.25" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">overall charge +1</text>
+<rect x="340" y="130" width="220" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="173.5" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">isoelectric point</text>
+<text xml:space="preserve" x="450" y="197.8" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle"><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.2">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">NCH(R)COO</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="450" y="222.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">(zwitterion)</text>
+<text xml:space="preserve" x="450" y="246.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">overall charge 0</text>
+<rect x="630" y="130" width="220" height="150" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="740" y="185.65" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">high pH (alkali added)</text>
+<text xml:space="preserve" x="740" y="209.95000000000002" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">NCH(R)COO</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="740" y="234.25" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">overall charge −1</text>
+<line x1="276" y1="205" x2="334" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="566" y1="205" x2="624" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="50" y1="330" x2="850" y2="330" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="50" y="362" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">pH increases</text>
+<text xml:space="preserve" x="850" y="362" font-size="16" font-weight="700" fill="#4a5568" text-anchor="end">add OH<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> (alkali)</tspan></text>
+<rect x="50" y="412" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="444" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">pH below the isoelectric point: positive. pH at the isoelectric point: no overall charge</text>
+<text xml:space="preserve" x="70" y="470" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(zwitterion). pH above it: negative. Each amino acid has its own isoelectric point.</text>
+</svg>

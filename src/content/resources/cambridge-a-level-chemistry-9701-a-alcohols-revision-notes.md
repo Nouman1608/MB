@@ -75,6 +75,11 @@ Carbonyl C is strongly δ+ because it is bonded to both O and Cl.
 | By-product | H₂O | HCl |
 | Yield | limited by equilibrium | high |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-alcohols--01-two-routes.webp" width="900" height="552" alt="Two columns comparing routes to an ester. Alcohol plus carboxylic acid: conc. H2SO4 catalyst, heat under reflux, reversible, by-product H2O, yield limited by equilibrium. Alcohol plus acyl chloride: no catalyst, room temperature, not reversible, by-product HCl, high yield." loading="lazy">
+  <figcaption>Two routes to an ester: the carboxylic acid route is reversible and slow; the acyl chloride route is room temperature and goes to completion.</figcaption>
+</figure>
+
 ## Naming esters
 
 **Alcohol part first** (as alkyl), **acid part second** (as -oate).

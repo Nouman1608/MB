@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">ΔG against T: N<tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2">O</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">4</tspan><tspan xml:space="preserve" dy="-6.2">(g) → 2NO</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2">(g)</tspan></text>
+
+<line x1="130" y1="318" x2="800" y2="318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="426" x2="130" y2="145.2" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="260" y1="312" x2="260" y2="324" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="260" y1="324" x2="260" y2="426" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="260" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">100</text>
+<line x1="390" y1="312" x2="390" y2="324" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="390" y1="324" x2="390" y2="426" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="390" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">200</text>
+<line x1="520" y1="312" x2="520" y2="324" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="520" y1="324" x2="520" y2="426" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="520" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">300</text>
+<line x1="650" y1="312" x2="650" y2="324" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="650" y1="324" x2="650" y2="426" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="650" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">400</text>
+<line x1="780" y1="312" x2="780" y2="324" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="780" y1="324" x2="780" y2="426" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="780" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">500</text>
+<line x1="124" y1="414" x2="136" y2="414" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="419" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">−40</text>
+<line x1="124" y1="366" x2="136" y2="366" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="371" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">−20</text>
+<line x1="124" y1="270" x2="136" y2="270" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="275" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">+20</text>
+<line x1="124" y1="222" x2="136" y2="222" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="227" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">+40</text>
+<line x1="124" y1="174" x2="136" y2="174" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="112" y="179" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">+60</text>
+<text xml:space="preserve" x="112" y="323" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<text xml:space="preserve" x="455" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">T / K</text>
+<text x="60" y="294" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 60 294)">ΔG / kJ mol⁻¹</text>
+<path d="M130,180.72 L780,391.91999999999996" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="552.740193291643" y1="145.2" x2="552.740193291643" y2="390" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="552.740193291643" cy="318" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="564.740193291643" y="308" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">325 K</text>
+<text xml:space="preserve" x="540.740193291643" y="150" font-size="17" font-weight="700" fill="#4a5568" text-anchor="end">not feasible</text>
+<text xml:space="preserve" x="564.740193291643" y="150" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">feasible</text>
+<text xml:space="preserve" x="144" y="166.72" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">intercept = ΔH = +57.2</text>
+<text xml:space="preserve" x="169" y="380.4" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">gradient = −ΔS</text>
+<text xml:space="preserve" x="169" y="400.4" font-size="15.5" font-weight="400" fill="#b5602e" text-anchor="start">= −0.1759 kJ K<tspan xml:space="preserve" dy="-6.2" font-size="12.09">−1</tspan><tspan xml:space="preserve" dy="6.2"> mol</tspan><tspan xml:space="preserve" dy="-6.2" font-size="12.09">−1</tspan></text>
+<rect x="50" y="518" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔG = ΔH − TΔS with ΔH⦵ = +57.2 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> and ΔS⦵ = +175.9 J K</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> (data supplied). At 298</tspan></text>
+<text xml:space="preserve" x="70" y="576" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">K, ΔG = +4.8 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. ΔG = 0 at T = ΔH ÷ ΔS = 57 200 ÷ 175.9 = 325 K; feasible above this.</tspan></text>
+</svg>

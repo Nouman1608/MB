@@ -63,6 +63,11 @@ subtopic 28.4 Stereoisomerism in transition element complexes.
 | [Ni(en)₂(H₂O)₂]²⁺ | octahedral | yes | cis form only | 3 |
 | [Ni(en)₃]²⁺ | octahedral | no | yes | 2 (one optical pair) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-stereoisomerism-in-transition-element-complexes--01-cis-trans.webp" width="900" height="686" alt="Two square planar [Pt(NH3)2Cl2] isomers. In cis, the two Cl ligands are adjacent at 90 degrees and the bond dipoles do not cancel, so it is polar. In trans, the two Cl ligands are opposite at 180 degrees and the dipoles cancel, so it is non-polar." loading="lazy">
+  <figcaption>cis- and trans-[Pt(NH₃)₂Cl₂]: the cis isomer is polar; in the trans isomer the bond dipoles cancel.</figcaption>
+</figure>
+
 ## Why bidentate ligands matter
 
 - A bidentate ligand can only span **two adjacent (cis) positions**.

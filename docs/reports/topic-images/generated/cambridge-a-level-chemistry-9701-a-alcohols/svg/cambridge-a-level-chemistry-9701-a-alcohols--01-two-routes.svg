@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 552" width="900" height="552" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="552" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two routes to an ester compared</text>
+
+<rect x="50" y="110" width="390" height="300" rx="14" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="245" y="152" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Alcohol + carboxylic acid</text>
+<text xml:space="preserve" x="245" y="204" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">catalyst: conc. H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">SO</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan></text>
+<line x1="90" y1="222" x2="400" y2="222" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="245" y="248" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">heat under reflux</text>
+<line x1="90" y1="266" x2="400" y2="266" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="245" y="292" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">reversible (⇌)</text>
+<line x1="90" y1="310" x2="400" y2="310" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="245" y="336" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product: H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<line x1="90" y1="354" x2="400" y2="354" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="245" y="380" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">yield limited by equilibrium</text>
+<rect x="460" y="110" width="390" height="300" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="655" y="152" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Alcohol + acyl chloride</text>
+<text xml:space="preserve" x="655" y="204" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">no catalyst</text>
+<line x1="500" y1="222" x2="810" y2="222" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="655" y="248" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">room temperature</text>
+<line x1="500" y1="266" x2="810" y2="266" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="655" y="292" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">not reversible (→)</text>
+<line x1="500" y1="310" x2="810" y2="310" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="655" y="336" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">by-product: HCl</text>
+<line x1="500" y1="354" x2="810" y2="354" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="655" y="380" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">high yield</text>
+<rect x="50" y="434" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="466" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">With an acyl chloride: CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">COCl + CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">OH → CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">COOCH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> + HCl, fast and exothermic. Keep</tspan></text>
+<text xml:space="preserve" x="70" y="492" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the glassware dry: water hydrolyses the acyl chloride.</text>
+</svg>

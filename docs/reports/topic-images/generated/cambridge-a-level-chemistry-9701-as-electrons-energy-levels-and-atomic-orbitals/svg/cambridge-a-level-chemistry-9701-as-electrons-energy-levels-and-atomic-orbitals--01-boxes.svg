@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 666" width="900" height="666" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="666" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electrons in boxes</text>
+
+<text xml:space="preserve" x="60" y="158" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">N</text>
+<text xml:space="preserve" x="150" y="158" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">2p</text>
+<rect x="220" y="120" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="252" y1="162" x2="252" y2="128" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="296" y="120" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="328" y1="162" x2="328" y2="128" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="372" y="120" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="404" y1="162" x2="404" y2="128" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="158" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">3 unpaired</text>
+<text xml:space="preserve" x="60" y="250" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">O</text>
+<text xml:space="preserve" x="150" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">2p</text>
+<rect x="220" y="212" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="242" y1="254" x2="242" y2="220" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="262" y1="220" x2="262" y2="254" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="296" y="212" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="328" y1="254" x2="328" y2="220" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="372" y="212" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="404" y1="254" x2="404" y2="220" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="250" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">2 unpaired</text>
+<text xml:space="preserve" x="60" y="342" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Fe</text>
+<text xml:space="preserve" x="150" y="342" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">3d</text>
+<rect x="220" y="304" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="242" y1="346" x2="242" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="262" y1="312" x2="262" y2="346" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="296" y="304" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="328" y1="346" x2="328" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="372" y="304" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="404" y1="346" x2="404" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="448" y="304" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="480" y1="346" x2="480" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="524" y="304" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="556" y1="346" x2="556" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="342" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">4 unpaired</text>
+<text xml:space="preserve" x="60" y="434" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Fe<tspan xml:space="preserve" dy="-9.6" font-size="23.4" font-weight="700">3+</tspan></text>
+<text xml:space="preserve" x="150" y="434" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">3d</text>
+<rect x="220" y="396" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="252" y1="438" x2="252" y2="404" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="296" y="396" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="328" y1="438" x2="328" y2="404" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="372" y="396" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="404" y1="438" x2="404" y2="404" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="448" y="396" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="480" y1="438" x2="480" y2="404" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="524" y="396" width="64" height="54" rx="4" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="556" y1="438" x2="556" y2="404" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="434" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">5 unpaired</text>
+<rect x="50" y="522" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="554" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">One box per orbital. Orbitals of a sub-shell fill singly with parallel spins before pairing;</text>
+<text xml:space="preserve" x="70" y="580" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">paired arrows point in opposite directions. Count unpaired electrons from the singly filled</text>
+<text xml:space="preserve" x="70" y="606" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">boxes.</text>
+</svg>

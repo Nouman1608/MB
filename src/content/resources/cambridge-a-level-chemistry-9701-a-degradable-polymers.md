@@ -109,6 +109,11 @@ A useful way to organise a long answer is to ask, for each polymer, "is there a 
 that something in the environment can break?" For poly(alkenes) the answer is no; for photodegradable
 polymers, yes, but only with light; for polyesters and polyamides, yes, by hydrolysis of every link.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-degradable-polymers--01-three-types.webp" width="900" height="550" alt="Three cards comparing polymers. Poly(alkene): no breakable site in the chain, no agent, no products, inert and not biodegradable. Photodegradable polymer: light-absorbing groups such as C=O, agent light (UV), products shorter fragments. Polyester or polyamide: ester or amide links broken by acid or alkali with water, giving monomers or their salts." loading="lazy">
+  <figcaption>Poly(alkenes) are inert; photodegradable polymers fragment in UV light; polyesters and polyamides hydrolyse to monomers or their salts.</figcaption>
+</figure>
+
 ## Worked example 1: writing a hydrolysis equation for one repeat unit
 
 **Question.** Write an equation for the complete alkaline hydrolysis of one repeat unit of PET with

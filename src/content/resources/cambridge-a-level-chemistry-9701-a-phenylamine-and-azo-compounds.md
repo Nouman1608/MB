@@ -69,6 +69,11 @@ phenylamine:
 Questions often ask why the alkali is needed. The answer is that the reduction step leaves the
 product as a salt, and the salt is converted to the amine by a stronger base.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-phenylamine-and-azo-compounds--01-phenylamine-route.webp" width="900" height="520" alt="Three-stage route: benzene to nitrobenzene with concentrated HNO3 and concentrated H2SO4 at 25 to 60 C; nitrobenzene to the phenylammonium ion C6H5NH3+ with Sn and concentrated HCl under reflux; phenylammonium ion to phenylamine C6H5NH2 with NaOH(aq)." loading="lazy">
+  <figcaption>Phenylamine from benzene: nitration, reduction with Sn and conc. HCl (giving the phenylammonium ion), then NaOH(aq) to liberate the amine.</figcaption>
+</figure>
+
 ## Phenylamine with bromine water
 
 At room temperature, with no catalyst, phenylamine decolourises orange bromine water and gives a

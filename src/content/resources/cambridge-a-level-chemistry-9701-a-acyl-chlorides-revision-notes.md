@@ -56,6 +56,11 @@ hydrolysis of acyl chlorides, alkyl chlorides and halogenoarenes (aryl chlorides
 - **With excess NH₃ or amine:** HCl is neutralised, e.g. CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl.
 - **Tertiary amines** have no N–H and do not form amides.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-acyl-chlorides--01-five-reactions.webp" width="900" height="740" alt="Ethanoyl chloride CH3COCl at room temperature gives, with water, ethanoic acid and HCl; with ethanol, the ester CH3COOC2H5 and HCl; with phenol, CH3COOC6H5 and HCl; with ammonia, the primary amide CH3CONH2 and HCl; with methylamine, the N-substituted amide CH3CONHCH3 and HCl; with dimethylamine, the N,N-disubstituted amide CH3CON(CH3)2 and HCl." loading="lazy">
+  <figcaption>Ethanoyl chloride reacts at room temperature with water, an alcohol, phenol, ammonia and primary or secondary amines, giving HCl each time.</figcaption>
+</figure>
+
 ## Addition–elimination: the arrow checklist
 
 1. Carbonyl carbon is **δ+** (O and Cl both electronegative) and **planar**.

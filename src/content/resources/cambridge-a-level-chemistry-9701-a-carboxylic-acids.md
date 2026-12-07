@@ -133,6 +133,11 @@ room temperature.
 Evidence: ethanoic acid gives CO₂ with sodium carbonate; phenol reacts with NaOH but not with carbonate; ethanol
 reacts with neither.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-carboxylic-acids--01-relative-acidity.webp" width="900" height="550" alt="Four boxes in order of increasing acid strength: alcohol (anion RO-, charge on one oxygen intensified by the alkyl group, destabilised), water, phenol (anion C6H5O-, charge spread from one oxygen into ring carbons, stabilised less so), carboxylic acid (anion RCOO-, charge shared equally by two oxygen atoms, most stabilised)." loading="lazy">
+  <figcaption>Acid strength: carboxylic acid > phenol > water > alcohol, set by how well the anion spreads its charge.</figcaption>
+</figure>
+
 ## Chlorine-substituted acids
 
 Chlorine is more electronegative than carbon. A C–Cl bond withdraws electron density through the σ bonds (an

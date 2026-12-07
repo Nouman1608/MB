@@ -102,6 +102,11 @@ Compare the Group 16 hydrides: H₂S −60 °C, H₂Se −41 °C, H₂Te −2 °
 - **High surface tension**: molecules at the surface are pulled inwards and sideways by hydrogen bonds to neighbours, with no balancing pull from above, so the surface behaves like a stretched skin.
 - **Ice is less dense than water**: in ice every molecule is hydrogen-bonded to four others in a regular three-dimensional arrangement that holds the molecules further apart than in the liquid. When ice melts, some hydrogen bonds break and molecules move closer together, so the liquid is denser.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-intermolecular-forces-electronegativity-and-bond--01-hydride-bps.webp" width="900" height="725" alt="Graph of boiling point against period for Group 16 and Group 14 hydrides. Group 16: H2O 100, H2S minus 60, H2Se minus 41, H2Te minus 2 degrees Celsius. Group 14: CH4 minus 162, SiH4 minus 112, GeH4 minus 88, SnH4 minus 52. Water is anomalously high because of hydrogen bonding." loading="lazy">
+  <figcaption>Boiling points of Group 14 and Group 16 hydrides: only water is raised by hydrogen bonding.</figcaption>
+</figure>
+
 ## Worked example: ranking boiling points
 
 **Question.** Place propane (C₃H₈, 26 electrons), ethanol (C₂H₅OH, 26 electrons) and methoxymethane (CH₃OCH₃, 26 electrons) in order of increasing boiling point. Explain your order. [4]

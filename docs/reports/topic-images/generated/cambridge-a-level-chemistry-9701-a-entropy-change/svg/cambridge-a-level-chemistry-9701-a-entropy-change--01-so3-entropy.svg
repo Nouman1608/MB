@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 604" width="900" height="604" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="604" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">ΔS⦵ = ΣS⦵(products) − ΣS⦵(reactants)</text>
+
+<rect x="170" y="237.7" width="210" height="212.3" rx="4" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="275" y="341.85" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2SO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g)</tspan></text>
+<text xml:space="preserve" x="275" y="363.85" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">2 × 248.1 = 496.2</text>
+<rect x="170" y="150" width="210" height="87.7" rx="4" fill="#fbf1d2" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="275" y="191.85" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">(g)</tspan></text>
+<text xml:space="preserve" x="275" y="213.85" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">205.0</text>
+<rect x="500" y="230.3" width="210" height="219.7" rx="4" fill="#d9e4f3" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="605" y="338.15" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2SO<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">(g)</tspan></text>
+<text xml:space="preserve" x="605" y="360.15" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">2 × 256.8 = 513.6</text>
+<text xml:space="preserve" x="275" y="136" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">reactants: 701.2</text>
+<text xml:space="preserve" x="605" y="216.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">products: 513.6</text>
+<line x1="380" y1="150" x2="770" y2="150" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="780" y1="153" x2="780" y2="227.3" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="796" y="186.15" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">ΔS⦵</text>
+<text xml:space="preserve" x="796" y="212.15" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">= −187.6</text>
+<line x1="120" y1="450" x2="120" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="120" y1="450" x2="760" y2="450" stroke="#1e2a44" stroke-width="3"/>
+<text x="92" y="285" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 92 285)">S⦵ / J K⁻¹ mol⁻¹</text>
+<rect x="50" y="486" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="518" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">2SO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">(g) + O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">(g) → 2SO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">(g): ΔS⦵ = 513.6 − 701.2 = −187.6 J K</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Three gas moles become</tspan></text>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">two, so the sign is negative as predicted (standard entropies supplied).</text>
+</svg>

@@ -107,6 +107,11 @@ The formula is written acid part first (CH₃COO–) but the name puts the alcoh
 common slip is to read "CH₃COOCH₂CH₃" left to right and call it "methyl propanoate", which is a
 different isomer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-esters--01-ester-disconnection.webp" width="900" height="640" alt="Displayed skeleton of ethyl ethanoate, CH3 C(=O) O CH2 CH3, with a dashed line cutting the C(=O)-O single bond. The carbonyl side plus Cl is ethanoyl chloride CH3COCl; the oxygen side plus H is ethanol CH3CH2OH." loading="lazy">
+  <figcaption>Working backwards from ethyl ethanoate: cutting C(=O)–O gives ethanoyl chloride (carbonyl side) and ethanol (oxygen side).</figcaption>
+</figure>
+
 ## Worked example 1: planning and writing the equation
 
 **Question.** Identify the two organic reagents needed to make 2-methylpropyl ethanoate,

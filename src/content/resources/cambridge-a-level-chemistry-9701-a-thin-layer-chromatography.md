@@ -64,6 +64,11 @@ Subtopic 37.1 has three learning outcomes:
 - Rf has **no units** and lies between 0 and 1.
 - For a given stationary phase, mobile phase and temperature, a compound's Rf is reproducible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-thin-layer-chromatography--01-rf-plate.webp" width="900" height="640" alt="TLC plate with a baseline and a solvent front 6.0 cm above it. Spot X is 1.5 cm above the baseline, Rf 0.25; spot Y is 4.2 cm above, Rf 0.70." loading="lazy">
+  <figcaption>Solvent front 6.0 cm: spot X at 1.5 cm has Rf = 0.25; spot Y at 4.2 cm has Rf = 0.70.</figcaption>
+</figure>
+
 ## Interpreting Rf values
 
 **Identifying a component.** Run the unknown mixture next to pure reference samples on the **same

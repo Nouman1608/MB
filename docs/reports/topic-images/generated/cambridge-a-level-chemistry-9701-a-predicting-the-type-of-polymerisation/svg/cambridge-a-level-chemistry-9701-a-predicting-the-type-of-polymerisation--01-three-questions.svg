@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Addition or condensation?</text>
+
+<rect x="50" y="110" width="330" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="142.8" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Question 1</text>
+<text xml:space="preserve" x="215" y="167.10000000000002" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">C=C outside a benzene ring?</text>
+<line x1="384" y1="150" x2="520" y2="150" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="452" y="138" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="524" y="100" width="326" height="100" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="687" y="132.26250000000002" font-size="16.5" font-weight="700" fill="#2e6b62" text-anchor="middle">ADDITION</text>
+<text xml:space="preserve" x="687" y="154.53750000000002" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">no by-product; all-carbon backbone</text>
+<text xml:space="preserve" x="687" y="176.81250000000003" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="middle">other groups become side groups</text>
+<line x1="215" y1="194" x2="215" y2="236" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="228" y="222" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">no</text>
+<rect x="50" y="240" width="330" height="80" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="272.8" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Question 2</text>
+<text xml:space="preserve" x="215" y="297.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">two linkable groups per molecule?</text>
+<line x1="384" y1="280" x2="520" y2="280" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="452" y="268" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="524" y="215" width="326" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="687" y="242.4125" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="middle">CONDENSATION</text>
+<text xml:space="preserve" x="687" y="263.3375" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">O or HCl lost at each link</tspan></text>
+<text xml:space="preserve" x="687" y="284.2625" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–OH + –COOH (or –COCl): polyester</text>
+<text xml:space="preserve" x="687" y="305.1875" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">–NH<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1"> + –COOH (or –COCl): polyamide</tspan></text>
+<text xml:space="preserve" x="687" y="326.1125" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="middle">both groups on one molecule: one monomer</text>
+<line x1="215" y1="324" x2="215" y2="366" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="228" y="352" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">no</text>
+<rect x="50" y="370" width="330" height="70" rx="12" fill="#f6dccc" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="397.8" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Question 3</text>
+<text xml:space="preserve" x="215" y="422.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">neither: no polymer</text>
+<rect x="50" y="472" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="504" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Side groups (–COOCH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">, –CONH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">, –COOH, –OH, –C</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">6</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">5</tspan><tspan xml:space="preserve" dy="-3.3">, –Cl, –CN) do not change the type. If you</tspan></text>
+<text xml:space="preserve" x="70" y="530" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">write a by-product for an alkene, or none for a condensation, recheck.</text>
+</svg>

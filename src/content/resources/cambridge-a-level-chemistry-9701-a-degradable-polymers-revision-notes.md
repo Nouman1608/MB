@@ -84,6 +84,11 @@ hydrolysis".
 | Agent | — | light (UV) | acid or alkali with water |
 | Products | — | shorter fragments | monomers or their salts |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-degradable-polymers--01-three-types.webp" width="900" height="550" alt="Three cards comparing polymers. Poly(alkene): no breakable site in the chain, no agent, no products, inert and not biodegradable. Photodegradable polymer: light-absorbing groups such as C=O, agent light (UV), products shorter fragments. Polyester or polyamide: ester or amide links broken by acid or alkali with water, giving monomers or their salts." loading="lazy">
+  <figcaption>Poly(alkenes) are inert; photodegradable polymers fragment in UV light; polyesters and polyamides hydrolyse to monomers or their salts.</figcaption>
+</figure>
+
 ## Working backwards from hydrolysis products
 
 Examiners also give the products and ask for the polymer.

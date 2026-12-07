@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 725" width="900" height="725" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="725" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Boiling points of hydrides</text>
+
+<line x1="110" y1="502.5" x2="800" y2="502.5" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="502.5" x2="110" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="104" y1="152.5" x2="116" y2="152.5" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="96" y="157.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">100</text>
+<line x1="104" y1="277.5" x2="116" y2="277.5" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="96" y="282.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<line x1="104" y1="402.5" x2="116" y2="402.5" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="96" y="407.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">−100</text>
+<line x1="110" y1="277.5" x2="800" y2="277.5" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="40" y="270" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 40 270)">boiling point / °C</text>
+<path d="M210,152.5 L400,352.5 L590,328.75 L780,280" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="152.5" r="7" fill="#b5602e"/>
+<text xml:space="preserve" x="220" y="136.5" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O  100</tspan></text>
+<circle cx="400" cy="352.5" r="7" fill="#b5602e"/>
+<text xml:space="preserve" x="410" y="336.5" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">S  −60</tspan></text>
+<circle cx="590" cy="328.75" r="7" fill="#b5602e"/>
+<text xml:space="preserve" x="578" y="312.75" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">Se  −41</tspan></text>
+<circle cx="780" cy="280" r="7" fill="#b5602e"/>
+<text xml:space="preserve" x="768" y="264" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">Te  −2</tspan></text>
+<path d="M210,480 L400,417.5 L590,387.5 L780,342.5" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="480" r="7" fill="#2b5a9a"/>
+<text xml:space="preserve" x="198" y="485" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="end">CH<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">  −162</tspan></text>
+<circle cx="400" cy="417.5" r="7" fill="#2b5a9a"/>
+<text xml:space="preserve" x="410" y="447.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">SiH<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">  −112</tspan></text>
+<circle cx="590" cy="387.5" r="7" fill="#2b5a9a"/>
+<text xml:space="preserve" x="600" y="417.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">GeH<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">  −88</tspan></text>
+<circle cx="780" cy="342.5" r="7" fill="#2b5a9a"/>
+<text xml:space="preserve" x="790" y="372.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">SnH<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">  −52</tspan></text>
+<text xml:space="preserve" x="210" y="528.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">period 2</text>
+<text xml:space="preserve" x="400" y="528.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">period 3</text>
+<text xml:space="preserve" x="590" y="528.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">period 4</text>
+<text xml:space="preserve" x="780" y="528.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">period 5</text>
+<text xml:space="preserve" x="420" y="157.5" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Group 16: hydrogen bonding in H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O only</tspan></text>
+<text xml:space="preserve" x="530" y="474" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Group 14: id-id only, smooth rise</text>
+<rect x="50" y="580.5" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="612.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Without hydrogen bonding, boiling point rises with the number of electrons (stronger id-id</text>
+<text xml:space="preserve" x="70" y="638.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">forces). By that trend water would boil well below −60 °C; it boils at 100 °C because of</text>
+<text xml:space="preserve" x="70" y="664.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">hydrogen bonding.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 674" width="900" height="674" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="674" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Limiting and excess reagent</text>
+
+<rect x="50" y="108" width="250" height="78" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="140.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">2Al + 3Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> → 2AlCl</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<text xml:space="preserve" x="175" y="162.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">3.00 g Al, 10.0 g Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<line x1="312" y1="153" x2="540" y2="153" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="123" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">1. moles = mass ÷ M</text>
+<text xml:space="preserve" x="426" y="141" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">(27.0 and 71.0 g mol<tspan xml:space="preserve" dy="-5.8" font-size="11.31">−1</tspan><tspan xml:space="preserve" dy="5.8">)</tspan></text>
+<rect x="552" y="108" width="298" height="78" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="701" y="140.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Al 0.111 mol</text>
+<text xml:space="preserve" x="701" y="162.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> 0.141 mol</tspan></text>
+<rect x="50" y="208" width="250" height="78" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="240.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Al 0.111 mol</text>
+<text xml:space="preserve" x="175" y="262.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> 0.141 mol</tspan></text>
+<line x1="312" y1="253" x2="540" y2="253" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="223" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">2. divide by coefficients</text>
+<text xml:space="preserve" x="426" y="241" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">(2 for Al, 3 for Cl<tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">)</tspan></text>
+<rect x="552" y="208" width="298" height="78" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="701" y="240.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Al 0.0556, Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> 0.0469</tspan></text>
+<text xml:space="preserve" x="701" y="262.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">smaller: Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> is limiting</tspan></text>
+<rect x="50" y="308" width="250" height="78" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="340.59999999999997" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> limiting</tspan></text>
+<text xml:space="preserve" x="175" y="362.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">0.141 mol</text>
+<line x1="312" y1="353" x2="540" y2="353" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="323" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">3. product from limiting</text>
+<text xml:space="preserve" x="426" y="341" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">reagent only: × 2/3</text>
+<rect x="552" y="308" width="298" height="78" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="701" y="340.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0.0939 mol AlCl<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<text xml:space="preserve" x="701" y="362.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">= 12.5 g</text>
+<rect x="50" y="408" width="250" height="78" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="440.59999999999997" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Al used</text>
+<text xml:space="preserve" x="175" y="462.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">0.0939 mol</text>
+<line x1="312" y1="453" x2="540" y2="453" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="426" y="423" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">4. excess left =</text>
+<text xml:space="preserve" x="426" y="441" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">present − used</text>
+<rect x="552" y="408" width="298" height="78" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="701" y="440.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0.0172 mol Al left</text>
+<text xml:space="preserve" x="701" y="462.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">= 0.465 g</text>
+<rect x="50" y="530" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="562" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Divide each amount in moles by its coefficient; the smaller result is the limiting reagent.</text>
+<text xml:space="preserve" x="70" y="588" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Work out the product from the limiting reagent only. Values from the 3.00 g Al + 10.0 g Cl<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan></text>
+<text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">example.</text>
+</svg>

@@ -44,6 +44,11 @@ Use dot-and-cross diagrams to show **ionic, covalent and coordinate bonding**, i
 - Outer-shell electrons only, unless asked otherwise.
 - Group electrons clearly in pairs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-dot-and-cross-diagrams--01-conventions.webp" width="900" height="610" alt="Conventions: a covalent bond is one dot and one cross in the overlap; a coordinate bond is two dots or two crosses; double and triple bonds are two or three shared pairs; ionic compounds are separate ions in square brackets with the charge outside, top right." loading="lazy">
+  <figcaption>How to draw each bond type in a dot-and-cross diagram.</figcaption>
+</figure>
+
 ## Five-step check
 
 1. Total outer electrons = sum for all atoms, **+1 per negative charge, −1 per positive charge**.

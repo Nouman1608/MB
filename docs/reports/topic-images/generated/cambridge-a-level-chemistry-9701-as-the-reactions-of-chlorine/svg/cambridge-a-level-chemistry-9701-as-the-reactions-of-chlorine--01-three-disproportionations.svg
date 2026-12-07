@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" width="900" height="584" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="584" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Chlorine disproportionates in three reactions</text>
+
+<rect x="50" y="120" width="270" height="84" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="155.20000000000002" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan></text>
+<text xml:space="preserve" x="185" y="178.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">water</text>
+<line x1="332" y1="168" x2="570" y2="168" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="156" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl: 0 → −1 and +1</text>
+<rect x="582" y="120" width="268" height="84" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="155.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">HCl + HOCl</text>
+<text xml:space="preserve" x="716" y="178.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">chloric(I) acid</text>
+<rect x="50" y="228" width="270" height="84" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="263.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + 2NaOH(aq)</tspan></text>
+<text xml:space="preserve" x="185" y="286.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">cold</text>
+<line x1="332" y1="276" x2="570" y2="276" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="264" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl: 0 → −1 and +1</text>
+<rect x="582" y="228" width="268" height="84" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="263.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">NaCl + NaClO</text>
+<text xml:space="preserve" x="716" y="286.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">sodium chlorate(I)</text>
+<rect x="50" y="336" width="270" height="84" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="185" y="371.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">3Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + 6NaOH(aq)</tspan></text>
+<text xml:space="preserve" x="185" y="394.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">hot</text>
+<line x1="332" y1="384" x2="570" y2="384" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="451" y="372" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl: 0 → −1 and +5</text>
+<rect x="582" y="336" width="268" height="84" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="716" y="371.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">5NaCl + NaClO<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> + 3H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan></text>
+<text xml:space="preserve" x="716" y="394.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">sodium chlorate(V)</text>
+<rect x="50" y="466" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="498" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">In each case the same element is both oxidised and reduced. Cold alkali gives the water</text>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">products with both acids neutralised. Hot alkali gives Cl<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> : ClO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> in the ratio 5 : 1.</tspan></text>
+</svg>

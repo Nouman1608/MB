@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Relative atomic mass of magnesium</text>
+
+<line x1="110" y1="400" x2="840" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="400" x2="110" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="475" y="452" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">relative isotopic mass</text>
+<text x="55" y="270" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 55 270)">% abundance</text>
+<rect x="237" y="194.6" width="56" height="205.4" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="265" y="184.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">79.0 %</text>
+<text xml:space="preserve" x="265" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">24</tspan><tspan xml:space="preserve" dy="6.8">Mg</tspan></text>
+<rect x="467" y="374" width="56" height="26" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="495" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">10.0 %</text>
+<text xml:space="preserve" x="495" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">25</tspan><tspan xml:space="preserve" dy="6.8">Mg</tspan></text>
+<rect x="697" y="371.4" width="56" height="28.6" fill="#2e6b62" opacity="0.85"/>
+<text xml:space="preserve" x="725" y="361.4" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">11.0 %</text>
+<text xml:space="preserve" x="725" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle"><tspan xml:space="preserve" dy="-6.8" font-size="13.26">26</tspan><tspan xml:space="preserve" dy="6.8">Mg</tspan></text>
+<line x1="334.00000000000017" y1="400" x2="334.00000000000017" y2="150" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<text xml:space="preserve" x="348.00000000000017" y="160" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Ar = 24.3 (weighted mean)</text>
+<rect x="50" y="494" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="526" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Ar = Σ(relative isotopic mass × % abundance) ÷ 100 = (24 × 79.0 + 25 × 10.0 + 26 × 11.0) ÷</text>
+<text xml:space="preserve" x="70" y="552" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">100 = 24.3. The result lies between the lightest and heaviest isotope, nearer the most</text>
+<text xml:space="preserve" x="70" y="578" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">abundant one.</text>
+</svg>

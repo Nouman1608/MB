@@ -69,6 +69,11 @@ All numerical values below are **illustrative**. Use the values given in your qu
     Kstab = 10^(lg Kstab)          lg Kstab = 13.1  →  Kstab ≈ 1.3 × 10¹³
     larger lg Kstab  →  larger Kstab  →  more stable complex
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-stability-constants-kstab--01-lg-kstab.webp" width="900" height="636" alt="Bar chart of illustrative lg Kstab for copper(II) complexes: [CuCl4]2- 5.6, [Cu(NH3)4(H2O)2]2+ 13.1 and [Cu(EDTA)]2- 18.8. A larger lg Kstab means a more stable complex, so EDTA4- displaces NH3 and NH3 displaces H2O." loading="lazy">
+  <figcaption>Illustrative lg Kstab values for copper(II) complexes: a larger value means a more stable complex.</figcaption>
+</figure>
+
 ## Three calculation patterns
 
 | Asked for | Rearranged form |

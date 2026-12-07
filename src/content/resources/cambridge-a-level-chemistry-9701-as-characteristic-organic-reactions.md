@@ -54,6 +54,11 @@ CH₃CH₂–Br → CH₃CH₂⁺ + Br⁻
 
 A **free radical** is a species with an **unpaired electron**, shown by a dot. Homolytic fission is favoured for non-polar bonds when energy is supplied as ultraviolet light; heterolytic fission is favoured for polar bonds, often in solution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-characteristic-organic-reactions--01-bond-fission.webp" width="900" height="480" alt="Homolytic fission of Cl-Cl gives two chlorine free radicals, each atom keeping one electron. Heterolytic fission of C2H5-Br gives C2H5+ and Br-, one atom keeping both electrons." loading="lazy">
+  <figcaption>Homolytic fission gives two radicals; heterolytic fission gives two ions.</figcaption>
+</figure>
+
 ## Free-radical chain reactions
 
 The three stages, illustrated with the bromination of ethane in UV light:

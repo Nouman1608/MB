@@ -54,6 +54,11 @@ subtopic 30.1 Arenes.
 | (e) | **hot alkaline KMnO₄, then dilute acid** (alkylbenzene only) | benzoic acid from methylbenzene | oxidation |
 | (f) | H₂, **Pt or Ni**, heat | cyclohexane | addition (reduction) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-a-arenes--01-benzene-reactions.webp" width="900" height="695" alt="Benzene reacts with Cl2 and AlCl3 or Br2 and AlBr3 to give chlorobenzene or bromobenzene; with concentrated HNO3 and concentrated H2SO4 at 25 to 60 C to give nitrobenzene; with CH3Cl, AlCl3 and heat to give methylbenzene; with CH3COCl, AlCl3 and heat to give phenylethanone; and with H2 over Pt or Ni with heat to give cyclohexane." loading="lazy">
+  <figcaption>Reactions of benzene: four electrophilic substitutions (halogenation, nitration, alkylation, acylation) and hydrogenation to cyclohexane.</figcaption>
+</figure>
+
 ## Electrophile equations
 
     nitration:     HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻

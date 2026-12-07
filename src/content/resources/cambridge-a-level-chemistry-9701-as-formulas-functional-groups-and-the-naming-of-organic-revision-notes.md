@@ -48,6 +48,11 @@ These notes condense subtopic **13.1, Formulas, functional groups and the naming
 
 Same general formula, different series: aldehydes and ketones (CₙH₂ₙO); acids and esters (CₙH₂ₙO₂).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-chemistry-9701-as-formulas-functional-groups-and-the-naming-of-organic--01-groups.webp" width="900" height="736" alt="Table-style diagram: alkene C=C -ene; halogenoalkane -X chloro-, bromo-, iodo-; alcohol -OH -ol; aldehyde -CHO -al; ketone C=O -one; carboxylic acid -COOH -oic acid; ester -COO- alkyl -oate; primary amine -NH2 -amine, each with its general formula." loading="lazy">
+  <figcaption>The syllabus functional groups with general formulas and naming endings.</figcaption>
+</figure>
+
 ## Formula types
 
 | Type | Shows |
