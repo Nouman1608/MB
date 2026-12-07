@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-9--01-kinematics-chain.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## The vocabulary, precisely",
+  "alt": "A diagram linking displacement s, velocity v and acceleration a. Differentiating moves from s to v to a; integrating, with a constant each time, moves back. Below, displacement is the integral of v, distance is the integral of the size of v, speed is the size of v, and a particle speeds up when v and a have the same sign.",
+  "caption": "Differentiate s to get v and a; integrate with a boundary condition to go back. Displacement is ∫ v dt, distance is ∫ |v| dt, and speed is |v|.",
+  "bytes": 94408
+ }
+]

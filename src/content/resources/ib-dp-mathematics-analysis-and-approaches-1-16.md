@@ -64,6 +64,11 @@ After elimination the final equation is a·z = b.
 
 Geometrically, each equation in three unknowns is a plane. A unique solution is one point common to all three planes; infinitely many solutions form a line (or a whole plane) common to all three; no solution means there is no common point at all. The plane picture is developed in the HL vectors unit, covered by the [vectors, lines and planes guide](/resources/ib-dp-mathematics-aa-hl-vectors-lines-planes/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-16--01-three-outcomes.webp" width="900" height="490" alt="Three graphs of two linear equations in two unknowns on equal axes. Left: the lines 2x + y = 7 and x − 3y = 7 meet at one point, (4, −1). Middle: 2x + 4y = 6 and x + 2y = 3 are the same line, so there are infinitely many solutions. Right: x + 2y = 3 and x + 2y = 5 are parallel, so there is no solution." loading="lazy">
+  <figcaption>A linear system has one solution (lines meet), infinitely many (same line) or none (parallel lines): the three cases in the notes.</figcaption>
+</figure>
+
 ## Worked example 1: a unique solution by hand
 
 Solve

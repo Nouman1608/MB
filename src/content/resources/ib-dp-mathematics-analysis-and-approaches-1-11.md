@@ -85,6 +85,11 @@ This is slower but useful as a check, and it works even when the roots are awkwa
 
 To find A, cover the factor (x − 1) in the original fraction and substitute x = 1 into what remains: (5 + 1)/(1 + 2) = 2. To find B, cover (x + 2) and substitute x = −2: (−10 + 1)/(−2 − 1) = 3. This is Method 1 done in your head. In a written answer, show the substitution so the method mark is visible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-11--01-partial-fractions-graph.webp" width="900" height="600" alt="Graph of (5x − 1)/((x + 1)(x − 2)) together with its partial fractions 2/(x + 1) and 3/(x − 2), with dashed vertical asymptotes at x = −1 and x = 2. A working panel finds A = 2 and B = 3 by substituting x = −1 and x = 2." loading="lazy">
+  <figcaption>The fraction (5x − 1)/((x + 1)(x − 2)) equals 2/(x + 1) + 3/(x − 2); A = 2 comes from x = −1 and B = 3 from x = 2.</figcaption>
+</figure>
+
 ## Factorise the denominator first
 
 Questions rarely give the denominator in factorised form. Common shapes:

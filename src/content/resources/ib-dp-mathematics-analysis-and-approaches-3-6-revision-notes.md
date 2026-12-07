@@ -72,6 +72,11 @@ Signs by quadrant: first, all ratios positive; second, sin only; third, tan only
 - cos 2A = 1/9 with A acute: 2cos²A − 1 = 1/9 gives cos²A = 5/9, so cos A = √5/3.
 - tan θ = 3/4 and sin θ < 0: θ is in the third quadrant, so sin θ = −3/5 and cos θ = −4/5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-6--01-double-angle-circle.webp" width="900" height="550" alt="The unit circle with point P at an obtuse angle theta where sine is 5 over 13, and point Q at angle 2 theta. P is at minus 12 over 13, 5 over 13 and Q is at 119 over 169, minus 120 over 169." loading="lazy">
+  <figcaption>sin θ = 5/13 with θ obtuse: cos θ = −12/13, tan θ = −5/12, sin 2θ = −120/169, cos 2θ = 119/169.</figcaption>
+</figure>
+
 ## Method: show that an identity holds
 
 1. Start with the more complicated side.

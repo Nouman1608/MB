@@ -110,6 +110,11 @@ The check f′(x) = 3x² − 1, f′(2) = 11 confirms the result, but in a first
 
 **The key step** is cancelling h *before* letting h → 0. Substituting h = 0 first gives 0/0, which is exactly the indeterminate form the limit is designed to avoid. Write "lim (h→0)" on every line until the h has gone; dropping it early can cost a mark for notation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-12--01-first-principles.webp" width="900" height="500" alt="Graph of f(x) = x³ − x with the point P(2, 6), a second point Q at horizontal distance h, the secant PQ and the tangent at P. The gradient of the secant is 11 + 6h + h², which tends to 11 as h tends to 0, so f′(2) = 11." loading="lazy">
+  <figcaption>For f(x) = x³ − x at x = 2 the quotient is 11 + 6h + h²; as h → 0 the secant becomes the tangent and f′(2) = 11.</figcaption>
+</figure>
+
 ## Higher derivatives
 
 Differentiating repeatedly gives f″, f‴ and then f⁽ⁿ⁾(x), also written dⁿy/dxⁿ. Look for patterns:

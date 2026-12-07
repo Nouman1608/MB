@@ -92,6 +92,11 @@ These notes condense **section 3.4** of IB DP Mathematics: Analysis and Approach
 - Sector: θ/2π of the area πr² gives ½r²θ.
 - Segment: sector ½r²θ minus triangle ½r² sin θ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-4--01-minor-segment.webp" width="900" height="500" alt="A quarter circle of radius 4 centimetres with centre O and points A and B on the circle. The triangle OAB is cream and the minor segment between chord AB and the arc is shaded teal. The segment area is the sector 4 pi minus the triangle 8, which is 4 pi minus 8 square centimetres." loading="lazy">
+  <figcaption>Minor segment for r = 4 cm and θ = π/2: sector 4π minus triangle 8 gives 4π − 8 cm².</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -103,6 +103,11 @@ Check: f(−1) = 4 − 4 = 0, and f⁻¹(0) = 1 − 2 = −1. Taking the positiv
 
 Two facts to keep in mind: the graphs of f and f⁻¹ are reflections of each other in y = x, and f(f⁻¹(x)) = f⁻¹(f(x)) = x on the appropriate domains.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-14--01-restricted-inverse.webp" width="900" height="615" alt="Graph on equal axes of f(x) = x² + 2x for x ≥ −1 with vertex (−1, −1), its inverse f⁻¹(x) = −1 + √(x + 1), and the dashed line y = x. The two curves are reflections in y = x, shown by the points (1, 3) on f and (3, 1) on the inverse." loading="lazy">
+  <figcaption>f(x) = x² + 2x for x ≥ −1 and f⁻¹(x) = −1 + √(x + 1), x ≥ −1: reflections of each other in y = x.</figcaption>
+</figure>
+
 ## Self-inverse functions
 
 f is **self-inverse** when f⁻¹ = f, which is the same as f(f(x)) = x for every x in the domain. Its graph is its own reflection in y = x, so it is symmetric about that line.

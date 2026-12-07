@@ -103,6 +103,11 @@ P(point up) = 0.66, and the expected number in 750 drops is 750 × 0.66 = 495.
 
 **Complement.** For three fair coins, P(at least one head) = 1 − P(TTT) = 1 − 1/8 = 7/8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-5--01-spinner-grid.webp" width="900" height="560" alt="A 4 by 4 grid of the totals when two fair four-sided spinners numbered 1 to 4 are spun and added. Four cells show a total of 5 and one cell shows a total of 2, so P(total = 5) = 4/16 = 1/4 and P(total = 2) = 1/16." loading="lazy">
+  <figcaption>Two fair four-sided spinners, scores added: 16 equally likely cells; P(total = 5) = 4/16 = 1/4 and P(total = 2) = 1/16.</figcaption>
+</figure>
+
 ## Count directly or use the complement?
 
 | The event | Quicker route |

@@ -49,6 +49,11 @@ Take h(x) = f(2x). h takes the value f(6) when 2x = 6, that is at x = 3. Every o
 
 Outside changes, such as f(x) + 4 or 3f(x), act directly on the output, so they behave exactly as they look.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-11--01-inside-shift.webp" width="900" height="595" alt="A sketched curve y = f(x) and the same curve moved 3 units right as y = f(x − 3). The height f(5) of the first curve at x = 5 appears again on the second curve at x = 8, so every output arrives 3 units later." loading="lazy">
+  <figcaption>g(x) = f(x − 3) takes the value f(5) when x = 8, so the graph of f moves 3 units to the right.</figcaption>
+</figure>
+
 ## Mapping points: the one rule you need
 
 Write the transformed equation, then ask what happens to a general point (x, y) on y = f(x).

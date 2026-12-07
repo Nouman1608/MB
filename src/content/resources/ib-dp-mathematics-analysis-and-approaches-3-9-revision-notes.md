@@ -50,6 +50,11 @@ Signs: a reciprocal always has the same sign as its parent ratio.
 
 Each graph is the reflection of the restricted sin, cos or tan graph in y = x.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-9--01-inverse-graphs.webp" width="900" height="765" alt="Three graphs on equal scales. The arcsin graph rises from minus 1, minus pi over 2 to 1, pi over 2. The arccos graph falls from minus 1, pi to 1, 0 through 0, pi over 2. The arctan graph rises between the horizontal asymptotes y equals minus pi over 2 and y equals pi over 2." loading="lazy">
+  <figcaption>arcsin x, arccos x and arctan x: domains −1 ≤ x ≤ 1 for arcsin and arccos, all real x for arctan, and their ranges.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

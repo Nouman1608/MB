@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-5-2--01-sign-table.webp",
+  "width": 900,
+  "height": 550,
+  "after": "## The key facts",
+  "alt": "Graph of f(x) = x⁴ − 8x² with stationary points at x = −2, 0 and 2. The curve is coloured as increasing for −2 < x < 0 and x > 2 and decreasing for x < −2 and 0 < x < 2, next to the sign table of f′(x) = 4x(x − 2)(x + 2).",
+  "caption": "f′(x) = 4x(x − 2)(x + 2) is negative, positive, negative, positive across x < −2, −2 < x < 0, 0 < x < 2, x > 2, so f is increasing for −2 < x < 0 and for x > 2.",
+  "bytes": 55170
+ }
+]

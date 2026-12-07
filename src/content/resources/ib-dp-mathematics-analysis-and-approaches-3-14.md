@@ -128,6 +128,11 @@ Minimum where t = 200/50 = 4 (vertex of the quadratic)
 
 The ship is closest at 16:00, at (16, 12), 10 km from the lighthouse. Check: LS = (6, −8) and (6, −8) · (4, 3) = 24 − 24 = 0, so LS is perpendicular to the path, as Example 3 predicts. You could also minimise |LS|² with calculus, or on a GDC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-14--01-kinematics-line.webp" width="900" height="600" alt="Graph on equal axes of the line r = (1, 2) + t(6, 8). The point (1, 2) at t = 0 and the point (4, 6) at t = 0.5 are marked, and an arrow along the line shows the velocity vector (6, 8), whose length is the speed 10." loading="lazy">
+  <figcaption>The path r = (1, 2) + t(6, 8): speed 10 units per unit time, and at t = 0.5 the position is (4, 6).</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using a point of the line as the direction vector, for example writing r = (1, 2, 3) + λ(4, 0, 4) for the line through (1, 2, 3) and (4, 0, 4). The direction is (4, 0, 4) − (1, 2, 3) = (3, −2, 1).

@@ -92,6 +92,11 @@ Major segment = π(10²) − 16.35... = 298 cm²
 
 Note that sin 1.287… = 0.96 exactly here, since sin θ = 2 sin(θ/2) cos(θ/2) = 2(0.6)(0.8). The major segment is the whole circle minus the minor one; there is no need to work with the reflex angle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-4--01-minor-segment.webp" width="900" height="500" alt="A quarter circle of radius 4 centimetres with centre O and points A and B on the circle. The triangle OAB is cream and the minor segment between chord AB and the arc is shaded teal. The segment area is the sector 4 pi minus the triangle 8, which is 4 pi minus 8 square centimetres." loading="lazy">
+  <figcaption>Minor segment for r = 4 cm and θ = π/2: sector 4π minus triangle 8 gives 4π − 8 cm².</figcaption>
+</figure>
+
 ## Shapes between two arcs
 
 An **annular sector** is the region between two concentric arcs with the same angle θ, like a curved path. Its area is the difference of two sectors:

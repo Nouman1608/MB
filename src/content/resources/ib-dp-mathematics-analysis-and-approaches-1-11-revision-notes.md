@@ -67,6 +67,11 @@ It holds for every x, so you may substitute any value and equate coefficients.
 - Binomial series: expand each partial fraction separately, then add; the validity is the smaller interval.
 - HL integration: each term integrates to a logarithm, for example ∫ A/(ax + b) dx = (A/a) ln|ax + b| + C.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-11--01-partial-fractions-graph.webp" width="900" height="600" alt="Graph of (5x − 1)/((x + 1)(x − 2)) together with its partial fractions 2/(x + 1) and 3/(x − 2), with dashed vertical asymptotes at x = −1 and x = 2. A working panel finds A = 2 and B = 3 by substituting x = −1 and x = 2." loading="lazy">
+  <figcaption>The fraction (5x − 1)/((x + 1)(x − 2)) equals 2/(x + 1) + 3/(x − 2); A = 2 comes from x = −1 and B = 3 from x = 2.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

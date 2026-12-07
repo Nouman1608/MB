@@ -60,6 +60,11 @@ S∞ = u₁/(1 − r), provided |r| < 1.
 - *Decimal with a non-recurring start:* 0.4777… = 0.4 + 0.07/(1 − 0.1) = 2/5 + 7/90 = 43/90. Split off the digits that do not repeat, then sum the recurring tail.
 - *Quadratic in r with a repeated root:* u₂ = 2 and S∞ = 8 give u₁ = 8(1 − r) and 8r(1 − r) = 2, so 4r² − 4r + 1 = 0, (2r − 1)² = 0 and r = 1/2 only. Then u₁ = 4, and 4 + 2 + 1 + … does sum to 8. A quadratic in r can give two series, one, or none that converge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-8--01-partial-sums.webp" width="900" height="460" alt="Two plots of partial sums Sₙ for n = 1 to 8. With first term 4 and ratio 1/2 the sums rise towards S∞ = 8. With first term 12 and ratio −1/3 the sums alternate above and below S∞ = 9, closing in." loading="lazy">
+  <figcaption>Partial sums of 4 + 2 + 1 + … rise towards 8; partial sums with u₁ = 12 and r = −1/3 alternate around 9.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

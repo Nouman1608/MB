@@ -85,6 +85,11 @@ Replace x by kx and include the powers: sin 3x = 3x − (27/6)x³ + …; e^(x²)
 
 **Lowest powers.** By series, compare the lowest powers of x top and bottom: equal powers give the ratio of coefficients; a higher power on top gives 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-13--01-maclaurin-limit.webp" width="900" height="470" alt="Graph of y = (ln(1 + x) − x)/x², which is not defined at x = 0. The curve approaches the value −1/2 from both sides, shown by a dashed line and an open circle at x = 0. A panel shows the series for the numerator, −x²/2 + x³/3 − …, divided by x² to give −1/2 + x/3 − …, so the limit is −1/2." loading="lazy">
+  <figcaption>Series for ln(1 + x) show (ln(1 + x) − x)/x² = −1/2 + x/3 − …, so the limit as x → 0 is −1/2; the graph has a hole at x = 0.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

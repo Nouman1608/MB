@@ -105,6 +105,11 @@ A student takes the bus with probability 0.7 and is late with probability 0.1 if
 she walks. P(late) = 0.07 + 0.12 = 0.19, and P(bus | late) = 0.07/0.19 = 7/19 ≈ 0.368. The answer is very
 different from P(late | bus) = 0.1, which shows why the order of a conditional probability matters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-6--01-bus-late-tree.webp" width="900" height="630" alt="Tree diagram. The first stage is bus with probability 0.7 or walk with probability 0.3. Late has probability 0.1 after the bus and 0.4 after walking. The late paths give 0.07 and 0.12, so P(late) = 0.19 and P(bus given late) = 7/19, about 0.368." loading="lazy">
+  <figcaption>Bus 0.7, walk 0.3; late 0.1 after the bus, 0.4 after walking. P(late) = 0.07 + 0.12 = 0.19, so P(bus | late) = 7/19 ≈ 0.368.</figcaption>
+</figure>
+
 ## Self-test
 
 1. P(A) = 0.5, P(B) = 0.4 and P(A ∪ B) = 0.7. Find P(A ∩ B).

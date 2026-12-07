@@ -154,6 +154,11 @@ heavier is the Earth? Give your answer to 3 significant figures.*
 A ratio of two quantities measured in the same unit has no unit. An answer of 81.2 does not need to be
 written in the form a × 10ᵏ unless the question asks for it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-1--01-ordering.webp" width="900" height="446" alt="Three cards show 8.9 × 10⁻⁶, 1.2 × 10⁻⁵ and 3.4 × 10⁻⁵ in increasing order, with their powers k = −6, −5 and −5 highlighted. A line of powers of 10 places the three numbers in the same order." loading="lazy">
+  <figcaption>Ordering 8.9 × 10⁻⁶ &lt; 1.2 × 10⁻⁵ &lt; 3.4 × 10⁻⁵: compare k first, then a when k is equal.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **"Give your answer in the form a × 10ᵏ, where 1 ≤ a < 10, k ∈ ℤ"** means the form is part of the answer;

@@ -133,6 +133,11 @@ On (0, π/4) cos x is on top; on (π/4, π) sin x is on top
 Area = (√2 − 1) + (1 + √2) = 2√2
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-11--01-three-crossings.webp" width="900" height="540" alt="Graphs of y = x³ and y = 4x, meeting at x = −2, 0 and 2. The cubic is on top between −2 and 0 and the line is on top between 0 and 2. The two shaded regions each have area 4, so the total area is 8, although one integral from −2 to 2 gives 0." loading="lazy">
+  <figcaption>y = x³ and y = 4x meet at −2, 0, 2. Each shaded region has area 4, so the area is 8; the single integral from −2 to 2 cancels to 0.</figcaption>
+</figure>
+
 ## With technology on Paper 2
 
 When the intersections cannot be found by hand, use the GDC to find them, store the values, and integrate the difference. For y = ln(x + 2) and y = x² − 1, one intersection is x = −1 exactly (both are 0), and the GDC gives the other as x = 1.5010…. The log curve is on top between them, so

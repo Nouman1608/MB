@@ -104,6 +104,11 @@ E(X²) = (2/9) ∫₀³ (3x³ − x⁴) dx = (2/9)(243/4 − 243/5) = 27/10
 Var(X) = 27/10 − 9/4 = 9/20
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-14--01-continuous-variance.webp" width="900" height="485" alt="Graph of the probability density function f(x) = (2/9)x(3 − x) for 0 ≤ x ≤ 3, an arch with total shaded area 1 and peak 0.5 at x = 1.5. The curve is symmetric, so the mean, median and mode are all 1.5. E(X squared) = 27/10 gives a variance of 9/20." loading="lazy">
+  <figcaption>f(x) = kx(3 − x) on [0, 3]: k = 2/9, mean = median = mode = 1.5, E(X²) = 27/10 and Var(X) = 9/20.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Trap: E(X²) is not [E(X)]².** They are different quantities; their difference is the variance.

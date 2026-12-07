@@ -81,6 +81,11 @@ These notes condense **section 3.3** of IB DP Mathematics: Analysis and Approach
 - Include units; 3 significant figures unless told otherwise.
 - Bearings to the nearest degree or 0.1°, written with three figures before the point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-3--01-two-elevations.webp" width="900" height="520" alt="A tower seen from two points on level ground, in line with its foot and 20 metres apart. The elevation is 45 degrees from the nearer point and 30 degrees from the farther point, which gives a height of 10 times root 3 plus 1 metres, about 27.3 metres." loading="lazy">
+  <figcaption>Elevations 45° (nearer) and 30° from two points 20 m apart: h = x = 10(√3 + 1) m, about 27.3 m.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

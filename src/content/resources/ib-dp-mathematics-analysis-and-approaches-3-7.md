@@ -64,6 +64,11 @@ So the maximum value is d + |a|, the minimum value is d − |a| and the range is
 
 If the bracket is not factorised, factorise it before reading c. In cos(3x − π/2) = cos(3(x − π/6)) the translation is π/6 to the right, not π/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-7--01-sine-model.webp" width="900" height="540" alt="Graph of g of x equals 4 sine of pi over 6 times x minus 2, plus 10 for x from 0 to 14. The curve oscillates about the principal axis y equals 10 between a minimum of 6 and a maximum of 14, rises through the axis at x equals 2, and has period 12." loading="lazy">
+  <figcaption>g(x) = 4 sin((π/6)(x − 2)) + 10: amplitude 4, period 12, translated 2 to the right, with range 6 ≤ g(x) ≤ 14.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Example 1: reading and locating key points

@@ -54,6 +54,11 @@ f′ is undefined, for example at a vertical asymptote. So the method is always 
 3. Test the sign of f′(x) in each interval, using a test value or the factors.
 4. State the intervals, in inequality notation, in the form the question asks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-2--01-sign-table.webp" width="900" height="550" alt="Graph of f(x) = x⁴ − 8x² with stationary points at x = −2, 0 and 2. The curve is coloured as increasing for −2 &lt; x &lt; 0 and x > 2 and decreasing for x &lt; −2 and 0 &lt; x &lt; 2, next to the sign table of f′(x) = 4x(x − 2)(x + 2)." loading="lazy">
+  <figcaption>f′(x) = 4x(x − 2)(x + 2) is negative, positive, negative, positive across x &lt; −2, −2 &lt; x &lt; 0, 0 &lt; x &lt; 2, x > 2, so f is increasing for −2 &lt; x &lt; 0 and for x > 2.</figcaption>
+</figure>
+
 ## Worked example 1: a cubic
 
 Find the intervals on which f(x) = 2x³ + 3x² − 12x + 1 is increasing and decreasing.

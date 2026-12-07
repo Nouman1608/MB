@@ -93,6 +93,11 @@ Estimate the gradient of y = √x at (4, 2). The chord to (4 + h, √(4 + h)) ha
 The gradients approach 0.25, so the gradient at (4, 2) is about 0.25. Repeat with negative h to
 confirm the same value from the left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-1--01-chord-to-tangent.webp" width="900" height="470" alt="Graph of y = √x with the point P(4, 2), a chord to Q with h = 0.5 and the tangent at P with gradient 0.25. A table shows chord gradients 0.2426, 0.2485 and 0.2498 for h = 0.5, 0.1 and 0.01, approaching 0.25." loading="lazy">
+  <figcaption>The chord from P(4, 2) to (4 + h, √(4 + h)) has gradient 0.2426, 0.2485 and 0.2498 for h = 0.5, 0.1, 0.01, so the gradient at P is about 0.25.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Trap: substituting into 0/0.** It is not the limit and not "undefined so no limit". Use a table.
