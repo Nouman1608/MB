@@ -16,7 +16,7 @@ const row = (y) => {
 export const figures = one('01-margin-words', 'The margin-word method', 'One word per section, then read them in order', [
   row,
   gap(20),
-  band([{ b: 'Overview (from this example)' }, 'Fear becomes understanding, and the writer becomes like him.'], { tone: 'teal', size: 21 }),
+  band([{ b: 'Overview (from this example)' }, 'Fear becomes understanding, and the writer becomes like her grandfather.'], { tone: 'teal', size: 21 }),
   down(36),
   table({ head: ['Then build', 'What it holds'], widths: [240, 600], rows: [
     [{ b: 'Three stages' }, 'beginning, shift, ending: point + short quotation + method + link'],
@@ -24,6 +24,6 @@ export const figures = one('01-margin-words', 'The margin-word method', 'One wor
   ], size: 21 }),
 ], {
   after: '## Preparing while you read',
-  alt: 'Example margin words for three sections, afraid, steadied, inherited, lead to an overview that fear becomes understanding and the writer becomes like him. The answer then moves through beginning, shift and ending, with a judgement where asked.',
+  alt: 'Example margin words for three sections, afraid, steadied, inherited, lead to an overview that fear becomes understanding and the writer becomes like her grandfather. The answer then moves through beginning, shift and ending, with a judgement where asked.',
   caption: 'Margin words show the journey of the text and give you an overview.',
 });

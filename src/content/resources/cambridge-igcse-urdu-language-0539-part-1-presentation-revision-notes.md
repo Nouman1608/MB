@@ -73,10 +73,10 @@ Suitable examples: a festival, food, craft, poet, family custom, city, music, a 
 | Part | Content | Language to use |
 |---|---|---|
 | Opening | greeting, topic, why chosen | السلام علیکم، آج میں ... کے بارے میں بتاؤں گا / گی |
-| Background | what it is | یہ ایک ایسی ... ہے جس میں ... |
+| Background | what it is | یہ ایک ایسی / ایسا ... ہے جس میں ... |
 | Detail | two or three facts and an example | مثال کے طور پر |
 | Opinion | view with a reason | میرے خیال میں ... کیونکہ ... |
-| Close | summary or hope | آخر میں، خلاصہ یہ ہے کہ، شکریہ |
+| Close | summary or hope | آخر میں، خلاصہ یہ ہے کہ ... ۔ شکریہ |
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-1-presentation--01-five-part-structure.webp" width="900" height="880" alt="Five-part structure for the Part 1 presentation, in order: opening, background, detail, opinion and close, each with its purpose and an Urdu phrase to use. A note says one cue card only, in Urdu, with at most five headings." loading="lazy">

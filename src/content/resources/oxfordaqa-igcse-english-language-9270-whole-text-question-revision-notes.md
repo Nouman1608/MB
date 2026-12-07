@@ -55,11 +55,11 @@ for the section as a whole, see the
 
 ```
 Section 1: afraid      Section 2: steadied      Section 3: inherited
-=> overview: fear becomes understanding, and the writer becomes like him
+=> overview: fear becomes understanding, and the writer becomes like her grandfather
 ```
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-whole-text-question--01-margin-words.webp" width="900" height="587" alt="Example margin words for three sections, afraid, steadied, inherited, lead to an overview that fear becomes understanding and the writer becomes like him. The answer then moves through beginning, shift and ending, with a judgement where asked." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-whole-text-question--01-margin-words.webp" width="900" height="587" alt="Example margin words for three sections, afraid, steadied, inherited, lead to an overview that fear becomes understanding and the writer becomes like her grandfather. The answer then moves through beginning, shift and ending, with a judgement where asked." loading="lazy">
   <figcaption>Margin words show the journey of the text and give you an overview.</figcaption>
 </figure>
 

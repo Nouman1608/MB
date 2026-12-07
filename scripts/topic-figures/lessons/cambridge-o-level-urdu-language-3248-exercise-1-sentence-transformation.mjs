@@ -11,7 +11,7 @@ export const figures = one('01-active-to-passive', 'Active to passive, step by s
   table({ widths: [320, 520], rows: [
     [{ b: 'Keep' }, { u: 'طلبہ کو، نیا سبق' }],
     [{ b: 'Change the verb to' }, { u: 'پڑھایا گیا' }],
-    [{ b: 'Can be dropped' }, { u: 'استاد نے' }],
+    [{ b: 'The doer: may be left out' }, { u: 'استاد نے' }],
   ], size: 21 }),
   down(34),
   band([{ m: 'New sentence (passive)' }, { u: 'طلبہ کو نیا سبق پڑھایا گیا۔', size: 42 }], { tone: 'teal' }),

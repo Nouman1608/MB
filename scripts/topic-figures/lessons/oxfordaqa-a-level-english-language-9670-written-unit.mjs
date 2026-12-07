@@ -20,7 +20,7 @@ export const figures = one('01-time-plan', 'Written unit: a 150-minute plan', 'A
   bar,
   table({ head: ['Stage', 'Minutes'], widths: [690, 150], rows: stages.map(([s, m], i) => [`${i + 1}. ${s}`, { b: String(m) }]), size: 21 }),
 ], {
-  after: '## Planning in the exam',
+  after: 'none (revision notes only, not placed on the lesson)',
   alt: 'Suggested time plan drawn to scale over 150 minutes: read the data 10, choose question and frameworks 20, write aim and method 20, write analysis 80, write conclusion 15, check 5.',
   caption: 'A suggested split of the 2 hours 30 minutes; adjust it to your writing speed.',
 });

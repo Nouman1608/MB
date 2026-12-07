@@ -62,7 +62,7 @@ These notes cover **Exercise 1, Short-answer questions**, of 3248 Paper 1: "cand
 | کیا | what | thing, action, idea |
 | کب | when | time, date, day |
 | کہاں | where | place |
-| کون / کس | who / which | person or group |
+| کون / کس | who / which | person, group or thing |
 | کتنا / کتنے | how much / how many | number with unit |
 | کیوں | why | reason |
 | کیسے | how | method |

@@ -15,7 +15,7 @@ export const figures = one('01-report-skeleton', 'Report skeleton', 'A plan for 
   gap(18),
   band({ b: 'Group findings by theme, not by source' }),
 ], {
-  after: '## The parts of a report',
+  after: 'none (revision notes only, not placed on the lesson)',
   alt: 'Report skeleton with suggested word counts: title; purpose 20 to 30; first findings section 70 to 80; second findings section 70 to 80; optional third section 40 to 60; conclusion and recommendations 60 to 80. Findings are grouped by theme.',
   caption: 'A report plan: purpose, themed findings, then conclusion and recommendations.',
 });

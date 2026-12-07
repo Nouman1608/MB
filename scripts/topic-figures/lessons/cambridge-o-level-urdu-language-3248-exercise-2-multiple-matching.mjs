@@ -18,7 +18,7 @@ export const figures = one('01-paraphrase-patterns', 'Match the idea, not the wo
   card('ڈاک کا خرچ ایک مسئلہ ہے', 'رقم کی تنگی کا سامنا ہے', 'cause becomes category'),
   card('تین سو کتابیں بھیج چکی ہوں', 'سیکڑوں چیزیں پہنچائی ہیں', 'number becomes approximation'),
 ], {
-  after: '## Why this exercise is about paraphrase',
+  after: 'none (revision notes only, not placed on the lesson)',
   alt: 'Three Urdu paraphrase pairs from paragraph to matching sentence: an uncle becomes a relative (specific to general), postage cost becomes a money shortage (cause to category), and three hundred books becomes hundreds of items (number to approximation).',
   caption: 'The matching sentence carries the same idea in different words.',
 });

@@ -89,11 +89,6 @@ Source material must be reworked, not copied. Compare:
 
 The second version keeps the source point, applies it to the audience, questions the evidence and sounds like someone speaking.
 
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-speech--01-rework-a-source-point.webp" width="900" height="788" alt="Four steps for reworking a source point in a speech: state it briefly in your own words, apply it to the audience, question its evidence, and give it spoken rhythm. An example turns a ten per cent canteen price rise into a direct line to classmates." loading="lazy">
-  <figcaption>Rework source material so that it sounds spoken to this audience.</figcaption>
-</figure>
-
 ## Worked example
 
 Sources (original, shortened):

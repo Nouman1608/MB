@@ -16,10 +16,10 @@ export const figures = one('01-comparison-grid', 'The comparison grid', 'Each ro
   steps([
     { title: 'Name both texts in every topic sentence' },
     { title: 'Give each text its own evidence in every paragraph' },
-    { title: 'End with what the comparison shows' },
+    { title: 'Finish each paragraph with what the comparison shows' },
   ], { arrows: false, size: 19 }),
 ], {
   after: '## The comparison grid',
-  alt: 'A grid with columns for Text 1 and Text 2 and rows for perspective, two methods with quotations, and effect. Below it, three balance rules: name both texts, give each its own evidence, and end with what the comparison shows.',
+  alt: 'A grid with columns for Text 1 and Text 2 and rows for perspective, two methods with quotations, and effect. Below it, three balance rules: name both texts, give each its own evidence, and finish each paragraph with what the comparison shows.',
   caption: 'Fill the grid, then keep both texts in balance as you write.',
 });
