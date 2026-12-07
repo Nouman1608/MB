@@ -53,6 +53,11 @@ After about three years, the Prophet (pbuh) was told to make the message public.
 
 His method was a calm and honest invitation. The Qur'an says to "invite to the way of your Lord with wisdom and good instruction" (16:125).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-preaching-of-islam--01-private-and-public.webp" width="900" height="475" alt="Comparison of private and public preaching: private lasted about three years with personal invitations and secret meetings; public began on Allah's command with a family meal, the call from Mount Safa and preaching at the Ka'aba, and met growing opposition." loading="lazy">
+  <figcaption>How the two phases differed in length, method, reason and response.</figcaption>
+</figure>
+
 ## The call to Tawhid and the rejection of idols
 
 The heart of the message was **Tawhid**, the oneness of Allah. "There is no god but Allah" was the central claim. It meant:

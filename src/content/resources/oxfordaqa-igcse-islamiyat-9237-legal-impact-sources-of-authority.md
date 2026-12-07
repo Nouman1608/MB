@@ -118,6 +118,11 @@ The first two parts of this section of the specification looked at how the Qur'a
 
 **Impact on character.** A will reminds a Muslim of accountability, protects the family from dispute, and gives a way to leave charity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="615" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third, then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
+  <figcaption>Debts, then the will, then fixed shares, with the worked example for a wife, son and daughter.</figcaption>
+</figure>
+
 ## The key characteristics of an Islamic state
 
 The specification asks for the key characteristics, not for a political theory. Muslims hold different views about modern forms of government, so describe the principles and give the early examples.

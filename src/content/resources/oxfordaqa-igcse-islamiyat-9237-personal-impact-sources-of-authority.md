@@ -117,6 +117,11 @@ Islam treats the body and the mind as trusts from Allah.
 
 **Impact on character.** A healthy body and mind allow a person to worship, work and serve others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-personal-impact-sources-of-authority--01-qualities.webp" width="900" height="784" alt="Table of seven personal qualities, their meaning and effect: generosity, sacrifice, sincerity (Ikhlas), piety (Taqwa), honesty, hiding the faults of others and care of health." loading="lazy">
+  <figcaption>Meaning and effect of each quality in this content area.</figcaption>
+</figure>
+
 ## The prescribed passage: Sahih Muslim 2564c
 
 The Hadith says: "Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds."

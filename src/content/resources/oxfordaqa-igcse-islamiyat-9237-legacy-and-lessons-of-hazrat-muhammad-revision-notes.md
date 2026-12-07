@@ -54,6 +54,11 @@ featured: false
 | Worship | Prayer, fasting, Zakah, Hajj |
 | Passing it on | The present tell the absent |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="756" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah; worship; passing the message on." loading="lazy">
+  <figcaption>The main teachings of the Final Sermon in summary.</figcaption>
+</figure>
+
 ## Qur'an 5:3: the prescribed passage
 
 | Phrase | Meaning |

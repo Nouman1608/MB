@@ -47,6 +47,11 @@ Related: [Major Themes of the Qur'an revision notes](/resources/cambridge-o-leve
 | 14 | Sura 93 | Allah's Messengers | Reassurance to the Prophet (pbuh); care for orphans and those who ask |
 | 15 | Sura 108 | Allah's Messengers | Abundance given; prayer and sacrifice |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-islamiyat-2058-appendix-1-connections-revision-notes--01-three-groups.webp" width="900" height="947" alt="The fifteen Appendix 1 passages in three groups with short theme labels. Allah in himself: 2.255, 6.101-103, 41.37, 42.4-5, 112. Allah's relationship with the created world: 1, 2.21-22, 96.1-5, 99, 114. Allah's Messengers: 2.30-37, 6.75-79, 5.110, 93, 108." loading="lazy">
+  <figcaption>The fifteen passages sorted into the three syllabus groups, with a short theme label for each.</figcaption>
+</figure>
+
 ## Table 2: where a passage helps in other topics
 
 | Passage | Link | Topic it helps with |

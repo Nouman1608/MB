@@ -81,6 +81,11 @@ featured: false
 | Daughter (one part) | £84,000 ÷ 3 | £28,000 |
 | Check | £48,000 + £12,000 + £56,000 + £28,000 | £144,000 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="615" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third, then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
+  <figcaption>Debts, then the will, then fixed shares, with the worked example for a wife, son and daughter.</figcaption>
+</figure>
+
 ## Key characteristics of an Islamic state
 
 | Characteristic | Evidence or example |

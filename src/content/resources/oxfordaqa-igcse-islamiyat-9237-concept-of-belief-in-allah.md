@@ -111,6 +111,11 @@ The specification uses the attribute for the first example and the name for the 
 | Ar-Raheem | Special mercy | 59:22; 33:43 | Hope of forgiveness |
 | Al-Aleem | All-knowing | 59:22; 6:59 | Honesty, comfort, awareness |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-concept-of-belief-in-allah--01-five-names.webp" width="900" height="623" alt="Table of five names of Allah: Al-Qadir (all-powerful), Al-Khaliq (Creator), Ar-Rehman (mercy for all creation), Ar-Raheem (special mercy) and Al-Aleem (all-knowing), each with Qur'an references and the effect on a Muslim." loading="lazy">
+  <figcaption>Meaning, evidence and effect for the five names in the specification.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 59:22-24
 
 The passage has more than twenty names in three verses. You do not need to list them all. Use it like this:

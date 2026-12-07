@@ -52,6 +52,11 @@ Scholars divide the surahs by the period in which they were revealed. **Makki** 
 
 **Why the difference matters.** In Makkah, the first task was to build firm belief. In Madinah, believers needed a way of life: how to pray, how to settle disputes, how to trade and how to defend the city. The Madni surahs are therefore the main source for the detailed rulings of Shariah, while the Makki surahs supply the basic beliefs on which those rulings rest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-features-and-use-of-the-quran--01-makki-and-madni.webp" width="900" height="581" alt="Comparison of Makki surahs (before the Hijrah, persecuted minority, belief themes, short and powerful) and Madni surahs (after the Hijrah, community and state, law and rulings, longer and detailed), with examples." loading="lazy">
+  <figcaption>Setting, themes, style and examples of Makki and Madni surahs.</figcaption>
+</figure>
+
 ## The miraculous nature of the Qur'an
 
 The Arabic word is *i'jaz*, meaning the inability of others to match it. Muslims give several reasons for calling the Qur'an a miracle.

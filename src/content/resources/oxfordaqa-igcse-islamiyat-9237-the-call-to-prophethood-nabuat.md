@@ -90,6 +90,11 @@ Waraqa's role was to:
 
 After the first revelation, there was a pause (the *fatrah*). The Prophet (pbuh) was anxious. Revelation then resumed with the command in Surah al-Muddaththir (74:1-2), "O you who covers himself [with a garment], arise and warn," which began his mission. The Qur'an was revealed in parts over about twenty-three years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-the-call-to-prophethood-nabuat--01-call-sequence.webp" width="900" height="792" alt="Sequence of the call: retreat in the Cave of Hira; Jibril (AS) says Iqra three times; 96:1-5 recited; Khadija (RA) comforts and believes him; Waraqa confirms and warns; after a pause revelation resumes with 74:1-2." loading="lazy">
+  <figcaption>From the Cave of Hira to the resumption of revelation.</figcaption>
+</figure>
+
 ## The first believers
 
 - **Hazrat Khadija (RA)**, the first adult believer.

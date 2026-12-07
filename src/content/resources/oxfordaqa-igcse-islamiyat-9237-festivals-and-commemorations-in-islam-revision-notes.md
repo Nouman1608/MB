@@ -38,6 +38,11 @@ featured: false
 | Main acts | Zakah al-Fitr; Eid prayer; visits; gifts | Eid prayer; Qurbani; sharing meat | Sunni: fasting. Shia: mourning gatherings |
 | Core idea | Gratitude and joy | Obedience and sacrifice | Remembrance, gratitude, justice |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-festivals-and-commemorations-in-islam--01-three-occasions.webp" width="900" height="627" alt="Eid-ul-Fitr on 1 Shawwal marks the end of Ramadhan; Eid-ul-Adha on 10 Dhul Hijjah remembers Ibrahim (AS) and Ismail (AS); Ashura on 10 Muharram is a commemoration, with Sunni fasting for the saving of Musa (AS) and Shia mourning for Hazrat Husayn (RA)." loading="lazy">
+  <figcaption>Date, origin, main acts and core idea of each occasion, including both traditions on Ashura.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

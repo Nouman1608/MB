@@ -34,6 +34,11 @@ Muhammad (pbuh) was born in Makkah in about 570 CE, in the **Year of the Elephan
 
 **His parents.** His father, **Abdullah**, son of Abdul Mutalib, died before he was born, or soon after, while returning from a trading journey to Syria. His mother, **Aminah bint Wahb**, was left to bring him up alone. He was an orphan from the start, and Muslims often say this explains why he later showed such care for orphans.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-life-of-hazrat-muhammad--01-early-life-timeline.webp" width="900" height="798" alt="Timeline of the early life by age: father dies before birth; born about 570 CE; wet-nurse Halimah; mother dies at about six; grandfather Abdul Mutalib; uncle Abu Talib at about eight; Syria and Bahira at twelve; marriage to Khadija (RA) at twenty-five; Black Stone at thirty-five; call at forty." loading="lazy">
+  <figcaption>The order of events from before his birth to the call to prophethood.</figcaption>
+</figure>
+
 ## Upbringing: the people who cared for him
 
 | Person | Role |

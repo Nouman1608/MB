@@ -90,6 +90,11 @@ featured: false
 - The Qur'an confirms and is a criterion over them (5:48).
 - Muslims respect Jews and Christians as "People of the Book".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-prophethood-and-holy-books--01-holy-books.webp" width="900" height="553" alt="Table of holy books: Suhuf to Ibraheem (AS), Tawrat to Musa (AS), Zabur to Dawud (AS), Injil to Isa (AS) and the Qur'an to Muhammad (pbuh), with a key fact and reference for each." loading="lazy">
+  <figcaption>Each book, the prophet who received it and a reference to learn.</figcaption>
+</figure>
+
 ## The Seal of Prophethood
 
 - Qur'an 33:40: "the Messenger of Allah and last of the prophets."

@@ -42,6 +42,11 @@ featured: false
 | Jannah | Gardens, rivers, peace, nearness to Allah | 47:15; 75:22-23 |
 | Jahannam | Fire; a just consequence and a warning | 4:56 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-belief-in-life-after-death--01-stages-after-death.webp" width="900" height="755" alt="Flow of Muslim belief about life after death: death, then Barzakh, then the trumpet and resurrection, then the Day of Judgement, then Jannah or Jahannam, each with Qur'an references." loading="lazy">
+  <figcaption>The order of stages from death to Jannah or Jahannam, with evidence for each.</figcaption>
+</figure>
+
 ## Why it matters (keep to three headings)
 
 1. **Accountability:** every action is recorded and weighed.

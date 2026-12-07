@@ -39,6 +39,11 @@ featured: false
 | Hiding faults | Protecting others' privacy and dignity | Hadith: whoever hides a Muslim's faults, Allah hides his | Mercy and humility |
 | Health | Care of body and mind | Hadith of Salman; Qur'an 7:31; 13:28 | Able to worship, work and serve |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-personal-impact-sources-of-authority--01-qualities.webp" width="900" height="784" alt="Table of seven personal qualities, their meaning and effect: generosity, sacrifice, sincerity (Ikhlas), piety (Taqwa), honesty, hiding the faults of others and care of health." loading="lazy">
+  <figcaption>Meaning and effect of each quality in this content area.</figcaption>
+</figure>
+
 ## Generosity: key evidence
 
 - Qur'an 3:92: spend from what you love.

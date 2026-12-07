@@ -37,6 +37,11 @@ featured: false
 | Makruh | Disliked | Wasting water |
 | Haram | Forbidden | Pork, alcohol, interest |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-use-of-shariah-in-everyday-life--01-five-grades.webp" width="900" height="531" alt="The five grades of action from required to forbidden: wajib or fard, mustahabb, mubah, makruh and haram, each with an example." loading="lazy">
+  <figcaption>The scale used to judge everyday actions.</figcaption>
+</figure>
+
 ## Halal and Haram
 
 - **Halal:** lawful. **Haram:** unlawful.

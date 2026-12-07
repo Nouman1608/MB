@@ -41,6 +41,11 @@ Opposition grew as the message became public. The Quraysh had four main reasons.
 
 Another objection was the teaching of the Day of Judgement and life after death, which they found hard to believe, as the Qur'an says (for example, 17:49). It also meant that rich leaders would be held accountable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-opposition-to-hazrat-muhammad--01-reasons-for-opposition.webp" width="900" height="581" alt="Four types of reason for the opposition from the leaders of Makkah: religious, economic, political and tribal, and social." loading="lazy">
+  <figcaption>Religious, economic, political and social reasons for the opposition.</figcaption>
+</figure>
+
 ## Methods of opposition
 
 The Quraysh tried several methods, in increasing order of severity.

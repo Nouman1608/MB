@@ -42,6 +42,11 @@ featured: false
 | Journey and arrival | Quba mosque; entry into Madinah |
 | Prophet's Mosque, brotherhood, Charter | A united community and state |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-the-hijrah-and-the-madni-period--01-cause-and-effect.webp" width="900" height="930" alt="Chain of events: loss of protection and rejection at Ta'if; contact at Aqaba; two pledges; Muslims leave in groups and the Quraysh plot; the Prophet (pbuh) and Abu Bakr (RA) depart; arrival at Quba and Madinah; mosque, brotherhood and Charter." loading="lazy">
+  <figcaption>The chain from loss of protection in Makkah to a community in Madinah.</figcaption>
+</figure>
+
 ## Aqaba: pledges compared
 
 | | First | Second |

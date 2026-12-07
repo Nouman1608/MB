@@ -89,6 +89,11 @@ The Shahadah is not said once and forgotten. It runs through Muslim life.
 
 **Differences between Muslims.** Shi'a Muslims often add a line in the Azaan and sometimes in the prayer declaring Ali (RA) as the friend (*wali*) of Allah. Many Shi'a scholars say this addition is not part of the Shahadah itself. Sunni Muslims do not add it. All agree on the two core statements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-shahadah--01-where-used.webp" width="900" height="559" alt="Table of moments when the Shahadah is used: conversion, birth, the Azaan and Iqamah, each prayer, the Friday sermon, hardship and at death." loading="lazy">
+  <figcaption>The Shahadah across a Muslim's life and daily worship.</figcaption>
+</figure>
+
 ## Living the Shahadah
 
 Saying the words is the start; living by them is the proof. A few everyday examples show what "bearing witness" can mean in practice.

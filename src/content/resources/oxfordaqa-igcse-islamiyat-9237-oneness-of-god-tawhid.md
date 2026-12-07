@@ -76,6 +76,11 @@ This is the belief that Allah's names and attributes are unique to Him. Muslims 
 
 Some books add a fourth category, *Tawhid al-Hakimiyyah*, the oneness of Allah's authority to make law. Use it only if the question allows it. The three-part model is safest for the specification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-oneness-of-god-tawhid--01-types-of-tawhid.webp" width="900" height="489" alt="Tawhid, the oneness of Allah, has three types: Rububiyyah (lordship, 35:3), Uluhiyyah (worship, 1:5) and Asma wa as-Sifat (names and qualities, 42:11). Shirk is giving any part of this to another." loading="lazy">
+  <figcaption>The three types of Tawhid with meaning and Qur'an reference.</figcaption>
+</figure>
+
 ## Shirk: associating partners with Allah
 
 *Shirk* means "association": giving a share of Allah's lordship, worship or qualities to someone or something else. Islam teaches that it is the opposite of Tawhid and the gravest of wrongs. The Qur'an says, "Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills" (4:48). In the advice of Luqman to his son, shirk is called "great injustice" (31:13).

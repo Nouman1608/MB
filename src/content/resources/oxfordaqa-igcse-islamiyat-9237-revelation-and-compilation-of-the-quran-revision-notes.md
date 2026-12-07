@@ -111,6 +111,11 @@ featured: false
 
 Dates after the Prophet's (pbuh) death are traditional approximations; the order of events is what matters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-revelation-and-compilation-of-the-quran--01-revelation-to-standard-copies.webp" width="900" height="792" alt="Sequence: first revelation about 610 CE; about 23 years of revelation, writing and memorising; two reviews with Jibril (AS) in the final Ramadhan; the Prophet (pbuh) dies in 11 AH; collection under Abu Bakr (RA); standard copies under Uthman (RA)." loading="lazy">
+  <figcaption>The order of revelation, preservation, collection and standard copies.</figcaption>
+</figure>
+
 ## Model answer: a 4-mark question
 
 **Question:** Explain **two** ways in which the Qur'an was preserved in the Prophet's (pbuh) lifetime. **[4]**

@@ -77,6 +77,11 @@ featured: false
 - Wealth held by a few merchant families; caravans to Syria and Yemen (106:1-2).
 - Poets were honoured as keepers of the tribe's memory.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-pre-islamic-arabia--01-four-features.webp" width="900" height="607" alt="Features of Pre-Islamic Arabia under four headings: religious (polytheism, some Jews, Christians and hanifs), political (tribes, no central state, feuds), moral (admired and harmful practices) and social (classes, weak position of women, orphans and the poor)." loading="lazy">
+  <figcaption>Religious, political, moral and social features side by side.</figcaption>
+</figure>
+
 ## What Jahiliya meant
 
 - It is **ignorance of Allah's guidance**, not stupidity.

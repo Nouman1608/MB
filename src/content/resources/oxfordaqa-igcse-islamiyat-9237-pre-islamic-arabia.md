@@ -93,6 +93,11 @@ Understanding Jahiliya explains why the message of Islam was so powerful and so 
 - The call to **justice and honest trade** challenged usury and cheating.
 - The call to **respect women and protect the weak** challenged infanticide and neglect of orphans.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-pre-islamic-arabia--01-four-features.webp" width="900" height="607" alt="Features of Pre-Islamic Arabia under four headings: religious (polytheism, some Jews, Christians and hanifs), political (tribes, no central state, feuds), moral (admired and harmful practices) and social (classes, weak position of women, orphans and the poor)." loading="lazy">
+  <figcaption>Religious, political, moral and social features side by side.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 17:31
 
 "And do not kill your children for fear of poverty. We provide for them and for you. Indeed their killing is ever a great sin."

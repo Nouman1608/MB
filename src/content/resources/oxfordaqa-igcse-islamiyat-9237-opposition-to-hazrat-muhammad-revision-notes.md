@@ -50,6 +50,11 @@ featured: false
 | Political and tribal | Fear of losing leadership; rivalry with Banu Hashim |
 | Social | Equality threatened the position of the rich over slaves and the poor |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-opposition-to-hazrat-muhammad--01-reasons-for-opposition.webp" width="900" height="581" alt="Four types of reason for the opposition from the leaders of Makkah: religious, economic, political and tribal, and social." loading="lazy">
+  <figcaption>Religious, economic, political and social reasons for the opposition.</figcaption>
+</figure>
+
 ## Key opponents
 
 - **Abu Lahab:** the Prophet's (pbuh) uncle; insulted him at Safa; his wife Umm Jamil spread thorns and slander (Surah 111).

@@ -106,6 +106,11 @@ Yusuf must give 225 to the groups named in 9:60. If his total had been 4,800 he 
 
 **Ushr example.** A farmer harvests 3,000 kg of wheat from a field watered by rain. Ushr is 10 per cent, so 3,000 × 0.10 = 300 kg. If the same harvest came from land irrigated by a costly pump, the rate would be 5 per cent, so 3,000 × 0.05 = 150 kg.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-zakah--01-calculating-zakah.webp" width="900" height="666" alt="Four steps to calculate Zakah: add qualifying wealth (9,500), subtract debts (9,000), compare with the Nisaab, multiply by 0.025 (225). Ushr on crops is 10 or 5 per cent depending on watering." loading="lazy">
+  <figcaption>The calculation method, with the different rates for crops.</figcaption>
+</figure>
+
 ## A model 4-mark answer
 
 **Question:** Explain **two** ways that Zakah benefits the person who gives it. **[4]**

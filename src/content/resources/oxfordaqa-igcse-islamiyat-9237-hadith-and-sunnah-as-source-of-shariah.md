@@ -47,6 +47,11 @@ The Qur'an is the first source. It sets out beliefs, principles and many rules, 
 
 Here is the order of authority. The Qur'an comes first. The Sunnah comes second, and cannot contradict the Qur'an. The Hadith of Mu'adh ibn Jabal (RA) shows this: sent as a judge to Yemen, he said he would judge by the Book of Allah, then by the Sunnah of the Messenger, and then by his own reasoning, and the Prophet (pbuh) approved (Abu Dawud).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-hadith-and-sunnah-as-source-of-shariah--01-hadith-and-quran.webp" width="900" height="581" alt="The Qur'an is first and the Sunnah second. The Hadith explains general commands, specifies or limits rules, adds guidance not stated in the Qur'an and confirms its teaching, with an example of each." loading="lazy">
+  <figcaption>Four roles of the Hadith in relation to the Qur'an, each with an example.</figcaption>
+</figure>
+
 ## Why does the Qur'an tell Muslims to follow the Sunnah?
 
 The Qur'an gives the Prophet (pbuh) the role of teacher and model, and those verses are the foundation of the Sunnah's authority.

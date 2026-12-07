@@ -107,6 +107,11 @@ Some schools stress particular forms of agreement. The Maliki school gives speci
 
 **Why it matters.** Qiyas lets Islamic law deal with new situations, such as modern drugs or new kinds of trade, without waiting for new revelation. It also keeps reasoning disciplined, because a scholar cannot simply give a personal opinion; he must link it to a text.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-ijma-and-qiyas-as-source-of-shariah--01-qiyas-steps.webp" width="900" height="638" alt="Qiyas worked example: the original case is wine (Qur'an 5:90); the cause is that it clouds the mind and harms the person; a modern drug shares that cause; so the same ruling applies and it is forbidden." loading="lazy">
+  <figcaption>The four parts of Qiyas applied to wine and a modern drug.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 4:115
 
 The specification gives the verse as: "And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken and drive him into Hell, and evil it is as a destination."

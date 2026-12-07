@@ -82,6 +82,11 @@ featured: false
 - **Example:** the sons of Adam (5:27-30).
 - **Remedy:** gratitude and praying for the other person.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-social-impact-sources-of-authority--01-three-prohibitions.webp" width="900" height="597" alt="Backbiting, arrogance and jealousy compared by meaning, Qur'an reference and remedy. Ghibtah, wanting a similar good without wishing loss, differs from jealousy." loading="lazy">
+  <figcaption>The three prohibited behaviours with a source and a remedy for each.</figcaption>
+</figure>
+
 ## The prescribed passage: Sahih al-Bukhari 6016
 
 "By Allah, he does not believe! ... One whose neighbour does not feel safe from his evil."
