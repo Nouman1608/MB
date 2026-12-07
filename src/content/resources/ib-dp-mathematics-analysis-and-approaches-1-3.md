@@ -65,6 +65,11 @@ Sequences: 3, 6, 12, 24, 48, ...   and   3, −6, 12, −24, 48, ...
 An even power of r always gives two real roots. Unless the question says the terms are all positive, you
 must give both; that is often worth a mark on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-3--01-two-ratios.webp" width="900" height="480" alt="Points for two geometric sequences that both have second term 18 and fourth term 2. One has ratio 1/3 and first term 54, the other has ratio −1/3 and first term −54." loading="lazy">
+  <figcaption>u₂ = 18 and u₄ = 2 give r = 1/3 or r = −1/3, so u₁ = 54 or −54: both sequences are valid.</figcaption>
+</figure>
+
 ## Question type 2: how many terms?
 
 **Worked example 2 (calculator-free).** The finite sequence 3, 6, 12, …, 1536 is geometric. Find the number

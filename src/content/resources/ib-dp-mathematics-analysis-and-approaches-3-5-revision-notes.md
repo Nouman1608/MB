@@ -89,6 +89,11 @@ These notes condense **section 3.5** of IB DP Mathematics: Analysis and Approach
 - Multiples of π/3: 2π/3, 4π/3, 5π/3 have reference angle π/3.
 - Large or negative angles: add or subtract 2π until the angle lies between 0 and 2π.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-5--01-unit-circle-exact.webp" width="900" height="585" alt="The unit circle on equal axes with the points at angles pi over 6, pi over 4, pi over 3 and 2 pi over 3 labelled with their exact coordinates, and the letters all, sin, tan and cos marking which ratios are positive in each quadrant." loading="lazy">
+  <figcaption>Points (cos θ, sin θ) on the unit circle: π/6 is (√3/2, 1/2), π/4 is (√2/2, √2/2), π/3 is (1/2, √3/2), 2π/3 is (−1/2, √3/2).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

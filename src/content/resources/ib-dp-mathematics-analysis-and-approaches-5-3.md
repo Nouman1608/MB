@@ -58,6 +58,11 @@ suggest the general pattern nxⁿ⁻¹. For negative powers, a chord table for y
 gradients approaching −0.25, and the rule gives (−1)(2)⁻² = −1/4. Proving the rule from first
 principles is HL content (section 5.12); at SL you apply it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-3--01-two-gradients.webp" width="900" height="480" alt="Graph of y = 2x³ + 5/x with tangents at x = 1 (gradient 1) and x = 2 (gradient 91/4), beside the working that gives 3p − q = 1 and 48p − q = 91, so p = 2 and q = 5." loading="lazy">
+  <figcaption>y = px³ + q/x with gradient 1 at x = 1 and 91/4 at x = 2: subtracting 3p − q = 1 from 48p − q = 91 gives 45p = 90, so p = 2 and q = 5.</figcaption>
+</figure>
+
 ## Preparing an expression: rewrite first
 
 The rule applies only to terms of the form axⁿ. Many expressions must be rewritten first.

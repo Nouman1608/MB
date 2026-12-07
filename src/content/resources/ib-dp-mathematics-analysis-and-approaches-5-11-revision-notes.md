@@ -62,6 +62,11 @@ In all three, the error is the same: one integral across a point where the sign 
 
 **Unknown limits.** Integrate with the letter as a limit, set the result equal to the given value, solve, and keep only the root allowed by the stated condition. For ∫₁ᵏ (2x − 1) dx = 12, k² − k − 12 = 0 gives k = 4 or k = −3; only k = 4 satisfies k > 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-11--01-three-crossings.webp" width="900" height="540" alt="Graphs of y = x³ and y = 4x, meeting at x = −2, 0 and 2. The cubic is on top between −2 and 0 and the line is on top between 0 and 2. The two shaded regions each have area 4, so the total area is 8, although one integral from −2 to 2 gives 0." loading="lazy">
+  <figcaption>y = x³ and y = 4x meet at −2, 0, 2. Each shaded region has area 4, so the area is 8; the single integral from −2 to 2 cancels to 0.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

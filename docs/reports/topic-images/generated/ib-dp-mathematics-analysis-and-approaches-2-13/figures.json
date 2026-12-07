@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-2-13--01-oblique-asymptote.webp",
+  "width": 900,
+  "height": 660,
+  "after": "## Quadratic over linear: the oblique asymptote",
+  "alt": "Graph of y = (x² − 5x + 2)/(x + 1) on equal axes with the vertical asymptote x = −1 and the oblique asymptote y = x − 6, both dashed. The right-hand branch lies above the oblique asymptote and the left-hand branch below it; the curve never meets either line.",
+  "caption": "y = (x² − 5x + 2)/(x + 1) = x − 6 + 8/(x + 1): asymptotes x = −1 and y = x − 6; for x > −1 the curve is above the oblique asymptote.",
+  "bytes": 83930
+ }
+]

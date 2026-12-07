@@ -96,6 +96,11 @@ x = 0.4(2x − 3) + 2 = 0.8x + 0.8
 
 Both gradients are positive, which matches a positive r.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-10--01-mean-point.webp" width="900" height="585" alt="Graph of the lines y = 2x − 3 (y on x) and x = 0.4y + 2 (x on y), drawn on equal axes. Both slope upwards and cross at the mean point (4, 5), found by substituting one equation into the other." loading="lazy">
+  <figcaption>y = 2x − 3 and x = 0.4y + 2 cross at the mean point (4, 5).</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Trap: the rearranged line.** "Estimate x when y = 45" after you have found y on x. The question

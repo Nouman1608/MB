@@ -102,6 +102,11 @@ Check at x = 2:  24 − 5/4 = 91/4
 One equation per gradient condition, then eliminate. Clearing fractions first (multiplying the
 second equation by 4) avoids arithmetic slips.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-3--01-two-gradients.webp" width="900" height="480" alt="Graph of y = 2x³ + 5/x with tangents at x = 1 (gradient 1) and x = 2 (gradient 91/4), beside the working that gives 3p − q = 1 and 48p − q = 91, so p = 2 and q = 5." loading="lazy">
+  <figcaption>y = px³ + q/x with gradient 1 at x = 1 and 91/4 at x = 2: subtracting 3p − q = 1 from 48p − q = 91 gives 45p = 90, so p = 2 and q = 5.</figcaption>
+</figure>
+
 ## A routine for "find the point where the gradient is m"
 
 1. Rewrite y in index form and differentiate.

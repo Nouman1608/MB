@@ -59,6 +59,11 @@ These notes condense section 2.1 of the IB *Mathematics: analysis and approaches
 
 **Quick example.** Through (4, −3), perpendicular to 2x − 7y = 1: 7x + 2y = 7(4) + 2(−3) = 22, so 7x + 2y − 22 = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-1--01-perpendicular-line.webp" width="900" height="560" alt="Two lines on equal axes meeting at a right angle: 2x − 7y = 1 with gradient 2/7, and the perpendicular 7x + 2y − 22 = 0 with gradient −7/2 through the point (4, −3)." loading="lazy">
+  <figcaption>The line through (4, −3) perpendicular to 2x − 7y = 1 is 7x + 2y − 22 = 0; the gradients 2/7 and −7/2 multiply to −1.</figcaption>
+</figure>
+
 ## Methods in steps
 
 **Equation through two points**

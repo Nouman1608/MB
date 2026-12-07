@@ -137,6 +137,11 @@ Seven points (1, 3), (2, 5), (3, 6), (4, 8), (5, 9), (6, 11), (7, 12) give r ≈
 into a weak one. Before quoting r, check the scatter diagram, and if an outlier is an error, correct or
 remove it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-4--01-regression-prediction.webp" width="900" height="540" alt="Graph of price in thousand dollars against age in years for the line y = −1.48x + 19.4. The part inside the data range of 1 to 8 years is solid, with a prediction of about 11.3 at 5.5 years. The dashed continuation outside the data range is extrapolation and falls below zero." loading="lazy">
+  <figcaption>Used cars: y ≈ −1.48x + 19.4. Predicting at 5.5 years (about 11.3 thousand dollars) is interpolation; continuing the line outside 1 to 8 years is extrapolation.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Describing r = 0.3 as "no correlation": it is weak positive linear correlation.

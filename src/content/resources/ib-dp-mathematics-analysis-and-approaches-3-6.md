@@ -70,6 +70,11 @@ Two rearrangements of the cos 2θ forms are worth knowing, because they turn a s
 
 "Double angle" means the angle on the left is twice the angle on the right, whatever the angle is called. So sin 4x = 2 sin 2x cos 2x, and cos x = 1 − 2sin²(x/2) are also double angle identities. The guide notes that simple diagrams or technology may be used to illustrate these identities; you can check one on your GDC by graphing both sides and seeing that the curves coincide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-6--01-double-angle-circle.webp" width="900" height="550" alt="The unit circle with point P at an obtuse angle theta where sine is 5 over 13, and point Q at angle 2 theta. P is at minus 12 over 13, 5 over 13 and Q is at 119 over 169, minus 120 over 169." loading="lazy">
+  <figcaption>sin θ = 5/13 with θ obtuse: cos θ = −12/13, tan θ = −5/12, sin 2θ = −120/169, cos 2θ = 119/169.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Example 1: all the ratios from one

@@ -43,6 +43,11 @@ Speed = |v|
 - **Maximum displacement** in the positive direction: where v changes from + to −, or at an end point.
 - **Maximum velocity:** where a = 0 and changes from + to −, or at an end point. **Maximum speed:** the largest |v|, which may come from the most negative v.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-9--01-kinematics-chain.webp" width="900" height="600" alt="A diagram linking displacement s, velocity v and acceleration a. Differentiating moves from s to v to a; integrating, with a constant each time, moves back. Below, displacement is the integral of v, distance is the integral of the size of v, speed is the size of v, and a particle speeds up when v and a have the same sign." loading="lazy">
+  <figcaption>Differentiate s to get v and a; integrate with a boundary condition to go back. Displacement is ∫ v dt, distance is ∫ |v| dt, and speed is |v|.</figcaption>
+</figure>
+
 ## Two ways to find total distance
 
 1. **Position table** (best when s(t) is known): list s at the start, at each time v = 0 with a sign change, and at the end; add the absolute differences.

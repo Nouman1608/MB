@@ -98,6 +98,11 @@ and p + 2q + 0.6 = 1.7, so q = 0.4 and p = 0.3.
 **Fair stake.** For a fair game, the stake equals the expected amount received. Prizes $10 with probability
 0.1 and $3 with probability 0.2 give a fair stake of 1 + 0.6 = $1.60.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-7--01-larger-score-distribution.webp" width="900" height="590" alt="Bar chart of P(X = x) for the larger score X on two fair dice: 1/36, 3/36, 5/36, 7/36, 9/36 and 11/36 for x = 1 to 6. The expected value E(X) = 161/36, about 4.47, is marked below the axis." loading="lazy">
+  <figcaption>Larger score on two fair dice: P(X = x) = (2x − 1)/36, the probabilities sum to 1, and E(X) = 161/36 ≈ 4.47.</figcaption>
+</figure>
+
 ## Method checklist
 
 - Define X in words, with units.

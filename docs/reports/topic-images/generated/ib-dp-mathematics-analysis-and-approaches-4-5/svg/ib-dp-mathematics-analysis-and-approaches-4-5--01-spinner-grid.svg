@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two four-sided spinners: sample space grid</text>
+
+<text x="294" y="140" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">First spinner</text>
+<text x="58" y="340" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Second</text>
+<text x="58" y="362" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">spinner</text>
+<text x="186" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="128" y="233" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="258" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="128" y="305" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="330" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="128" y="377" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="402" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="128" y="449" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="150" y="190" width="72" height="72" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4"/>
+<text x="186" y="233" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="222" y="190" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="258" y="233" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="294" y="190" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="330" y="233" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="366" y="190" width="72" height="72" rx="0" fill="#f3d9c9" stroke="#b5602e" stroke-width="4"/>
+<text x="402" y="233" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="150" y="262" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="186" y="305" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="222" y="262" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="258" y="305" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="294" y="262" width="72" height="72" rx="0" fill="#f3d9c9" stroke="#b5602e" stroke-width="4"/>
+<text x="330" y="305" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="366" y="262" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="402" y="305" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="150" y="334" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="186" y="377" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="222" y="334" width="72" height="72" rx="0" fill="#f3d9c9" stroke="#b5602e" stroke-width="4"/>
+<text x="258" y="377" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="294" y="334" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="330" y="377" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="366" y="334" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="402" y="377" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="150" y="406" width="72" height="72" rx="0" fill="#f3d9c9" stroke="#b5602e" stroke-width="4"/>
+<text x="186" y="449" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="222" y="406" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="258" y="449" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="294" y="406" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="330" y="449" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="366" y="406" width="72" height="72" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="402" y="449" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="110" y="508" width="20" height="20" rx="4" fill="#f3d9c9" stroke="#1e2a44" stroke-width="2"/><text x="138" y="525" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">total 5 (4 cells)</text><rect x="300.72" y="508" width="20" height="20" rx="4" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/><text x="328.72" y="525" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">total 2 (1 cell)</text>
+<rect x="520" y="190" width="360" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="540" y="226" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Sixteen equally likely cells</text><text x="540" y="249" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Total 5: (1, 4), (2, 3), (3, 2), (4, 1)</text><text x="540" y="275.5" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">P(total = 5) = 4/16 = 1/4</text><text x="540" y="301" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Total 2: only (1, 1)</text><text x="540" y="327.5" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">P(total = 2) = 1/16</text><text x="540" y="353" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The seven totals are not equally likely</text>
+</svg>

@@ -109,6 +109,11 @@ The method: identify g(x); check that g′(x) is present apart from a constant; 
 
 Example (d) shows why the reverse chain rule matters: there is no direct rule for this quotient, but it is a g′/g pattern in disguise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-10--01-reverse-chain-family.webp" width="900" height="450" alt="Three graphs of y = ln(x² + 5) + C for different values of C, each a vertical shift of the others. A panel shows g(x) = x² + 5, g′(x) = 2x, so the integral is ln(x² + 5) + C." loading="lazy">
+  <figcaption>The integrand 2x/(x² + 5) is g′/g with g = x² + 5, so the integral is ln(x² + 5) + C; every value of C shifts the curve vertically.</figcaption>
+</figure>
+
 ## Integration by substitution
 
 Substitution does the same job formally, and is safer when the pattern is harder to see. Let u = g(x), find du/dx, and replace every x and the dx.

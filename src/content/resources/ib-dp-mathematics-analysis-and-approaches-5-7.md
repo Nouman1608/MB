@@ -45,6 +45,11 @@ Concavity is independent of whether f itself is increasing or decreasing. A curv
 
 To find f″, differentiate twice using any of the rules from section 5.6. Simplify f′ before differentiating again, and factorise f″ at the end, because the sign of a factorised expression is far easier to read.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-7--01-concavity.webp" width="900" height="540" alt="Two graphs. On the left, y = eˣ is concave-up with three tangents that all lie below the curve. On the right, y = ln x is concave-down with three tangents that all lie above the curve." loading="lazy">
+  <figcaption>f″(x) > 0 means concave-up: the gradient increases and tangents lie below the curve (eˣ). f″(x) &lt; 0 means concave-down: the gradient decreases and tangents lie above the curve (ln x).</figcaption>
+</figure>
+
 ## Worked example 1 (calculator-free): concavity of a cubic
 
 Let f(x) = x³ − 6x² + 9x + 1. Find the intervals on which f is concave-up and concave-down, and describe the gradient of f at the point where the concavity changes.

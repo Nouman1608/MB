@@ -92,6 +92,11 @@ P(product odd)  = 1 − 2/3 = 1/3    (complement)
 Counting cells is reliable because each cell is equally likely, whereas the different product values are not
 (the product 6 appears twice, 9 once).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-4-5--01-spinner-grid.webp" width="900" height="560" alt="A 4 by 4 grid of the totals when two fair four-sided spinners numbered 1 to 4 are spun and added. Four cells show a total of 5 and one cell shows a total of 2, so P(total = 5) = 4/16 = 1/4 and P(total = 2) = 1/16." loading="lazy">
+  <figcaption>Two fair four-sided spinners, scores added: 16 equally likely cells; P(total = 5) = 4/16 = 1/4 and P(total = 2) = 1/16.</figcaption>
+</figure>
+
 ## Complementary events
 
 The **complement** A′ ("not A") contains every outcome in U that is not in A. Because A and A′ together

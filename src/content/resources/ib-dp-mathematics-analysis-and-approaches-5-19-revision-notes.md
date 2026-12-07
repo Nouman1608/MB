@@ -47,6 +47,11 @@ f(x) = f(0) + x f′(0) + x² f″(0)/2! + x³ f‴(0)/3! + … + xⁿ f⁽ⁿ�
 
 Quick checks: sin is odd (odd powers only), cos is even (even powers only), and the derivative of the sin series is the cos series.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-19--01-ln-series.webp" width="900" height="660" alt="Graph of y = ln(1 + x) with the polynomials x, x − x²/2 and x − x²/2 + x³/3 from its Maclaurin series. They follow the curve closely near x = 0 within the shaded band −1 &lt; x ≤ 1 and move away from it outside the band, for example at x = 3." loading="lazy">
+  <figcaption>The terms of ln(1 + x) = x − x²/2 + x³/3 − … approximate the curve near 0; the series is valid only for −1 &lt; x ≤ 1.</figcaption>
+</figure>
+
 ## Condensed recall: building new series
 
 - **Substitution:** replace every x, inside brackets: e^(2x) needs (2x)² = 4x², (2x)³ = 8x³. The interval changes: ln(1 + kx) is valid for −1 < kx ≤ 1.

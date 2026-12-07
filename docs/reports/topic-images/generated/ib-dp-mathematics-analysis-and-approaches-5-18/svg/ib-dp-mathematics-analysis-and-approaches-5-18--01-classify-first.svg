@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" width="900" height="634" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="634" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">First-order equations: classify, then choose the method</text>
+
+<rect x="40" y="100" width="820" height="56" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="136" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">First rearrange to dy/dx = F(x, y), then ask in order:</text>
+<rect x="30" y="176" width="270" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="68" cy="224" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="68" y="231.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="106" y="216" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Separable?</text>
+<text x="106" y="246" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">F(x, y) = g(x)h(y)</text>
+<line x1="304" y1="224" x2="322" y2="224" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="328" y="176" width="310" height="96" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="483" y="212" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Example</text>
+<text x="483" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">dy/dx = xy + x = x(y + 1)</text>
+<line x1="642" y1="224" x2="660" y2="224" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="666" y="176" width="204" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="768" y="218" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Separate variables,</text>
+<text x="768" y="244" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">integrate both sides</text>
+<rect x="30" y="288" width="270" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="68" cy="336" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="68" y="343.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="106" y="328" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Homogeneous?</text>
+<text x="106" y="358" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">F depends only on y/x</text>
+<line x1="304" y1="336" x2="322" y2="336" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="328" y="288" width="310" height="96" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="483" y="324" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Example</text>
+<text x="483" y="354" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">dy/dx = (x² − y²)/(xy)</text>
+<line x1="642" y1="336" x2="660" y2="336" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="666" y="288" width="204" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="768" y="330" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Put y = vx, then</text>
+<text x="768" y="356" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">separate v and x</text>
+<rect x="30" y="400" width="270" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="68" cy="448" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="68" y="455.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="106" y="440" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Linear?</text>
+<text x="106" y="470" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">y′ + P(x)y = Q(x)</text>
+<line x1="304" y1="448" x2="322" y2="448" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="328" y="400" width="310" height="96" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="483" y="436" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Example</text>
+<text x="483" y="466" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">y′ + y/x = x²</text>
+<line x1="642" y1="448" x2="660" y2="448" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="666" y="400" width="204" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="768" y="442" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Multiply by the</text>
+<text x="768" y="468" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">integrating factor</text>
+<rect x="30" y="512" width="270" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="68" cy="560" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="68" y="567.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="106" y="552" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">None of these,</text>
+<text x="106" y="582" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">or a numerical value</text>
+<line x1="304" y1="560" x2="322" y2="560" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="328" y="512" width="310" height="96" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="483" y="548" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Example</text>
+<text x="483" y="578" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">dy/dx = (x + y)²</text>
+<line x1="642" y1="560" x2="660" y2="560" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="666" y="512" width="204" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="768" y="554" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Euler's method</text>
+<text x="768" y="580" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">step by step</text>
+</svg>

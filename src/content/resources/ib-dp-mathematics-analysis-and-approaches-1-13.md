@@ -142,6 +142,11 @@ B = (4 + 2i) cis(π/3) = (4 + 2i)(1/2 + (√3/2)i)
 
 The rotation keeps |B| = |A| = √20, and the angle AOB is π/3, so OAB is equilateral. Multiplying by cis θ is the cleanest way to rotate a point about the origin.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-13--01-rotation-by-cis.webp" width="900" height="580" alt="Argand diagram on equal axes showing z = 5 − i and w = z cis(π/3). Both points lie on a circle about the origin of radius √26, and the angle between the two lines from the origin is π/3." loading="lazy">
+  <figcaption>Rotating 5 − i by π/3 anticlockwise about the origin: w = (5/2 + √3/2) + ((5√3)/2 − 1/2)i, and the modulus stays √26.</figcaption>
+</figure>
+
 ## Sums in Euler form
 
 Sums do not simplify by a rule, but two identities from Euler form are worth knowing:

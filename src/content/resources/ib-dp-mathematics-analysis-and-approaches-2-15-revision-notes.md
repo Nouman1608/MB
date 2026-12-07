@@ -83,6 +83,11 @@ These notes condense **section 2.15 (AHL only)** of IB DP Mathematics: Analysis 
 - Solve x³ + x² ≥ 6x: x(x² + x − 6) ≥ 0, so x(x + 3)(x − 2) ≥ 0.
 - Signs −, +, −, + across −3, 0, 2, so −3 ≤ x ≤ 0 or x ≥ 2. Dividing by x first would lose −3 ≤ x ≤ 0 and wrongly keep x < −3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-15--01-cubic-inequality.webp" width="900" height="600" alt="Graph of y = x³ + x² − 6x with zeros at −3, 0 and 2. The curve is on or above the x-axis between −3 and 0 and to the right of 2, marked in gold, so x³ + x² ≥ 6x holds for −3 ≤ x ≤ 0 or x ≥ 2. Signs of the cubic are negative, positive, negative, positive across the zeros." loading="lazy">
+  <figcaption>x³ + x² ≥ 6x: the curve y = x(x + 3)(x − 2) is on or above the axis for −3 ≤ x ≤ 0 or x ≥ 2.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

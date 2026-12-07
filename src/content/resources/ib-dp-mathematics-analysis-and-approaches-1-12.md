@@ -150,6 +150,11 @@ Always sketch the point first. Find the acute reference angle α from tan α = |
 
 All four have modulus 2. Points on the axes have arguments 0, π/2, π or −π/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-12--01-argand-diagram.webp" width="900" height="590" alt="Argand diagram with equal scales showing z = −6 + 8i in the second quadrant and its conjugate z* = −6 − 8i as its reflection in the real axis. A dashed circle of radius 10 passes through both points, and arcs mark arg z ≈ 2.21 and the reference angle α." loading="lazy">
+  <figcaption>z = −6 + 8i has |z| = 10 and arg z = π − arctan(4/3) ≈ 2.21; z* = −6 − 8i is its reflection in the real axis.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing Im(4 − 7i) = −7i. It is −7.

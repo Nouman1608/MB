@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="480" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two sides and the included angle</text>
+
+<path d="M150,380 L402,380 L66.00000000000004,234.5077321642143 Z" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="402" y1="380" x2="66.00000000000004" y2="234.5077321642143" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<path d="M184,380 A34,34 0 0 0 133,350.56" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<text x="154" y="334" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">120°</text>
+<text x="276" y="410" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">6 cm</text>
+<text x="94.00000000000003" y="303.25386608210715" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">4 cm</text>
+<text x="250.00000000000003" y="299.25386608210715" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">c</text>
+<rect x="540" y="130" width="340" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="560" y="166" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Cosine rule, then area</text><text x="560" y="189.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">c² = 4² + 6² − 2(4)(6) cos 120°</text><text x="560" y="215.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">c² = 16 + 36 + 24 = 76</text><text x="560" y="241.5" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">c = 2√19 cm</text><text x="560" y="267.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Area = ½ × 4 × 6 × sin 120°</text><text x="560" y="293.5" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Area = 6√3 cm²</text>
+<text x="300" y="450" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Drawn to scale</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="550" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Double angle on the unit circle</text>
+
+<circle cx="290" cy="330" r="150" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="115" y1="330" x2="465" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="290" y1="155" x2="290" y2="505" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="290" y1="330" x2="151.53846153846152" y2="272.3076923076923" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="290" y1="330" x2="395.6213017751479" y2="436.50887573964496" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M335,330 A45,45 0 0 0 248.46,312.69" fill="none" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M365,330 A75,75 0 1 0 342.81,383.25" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="151.53846153846152" cy="272.3076923076923" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="395.6213017751479" cy="436.50887573964496" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="137.53846153846152" y="260.3076923076923" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P</text>
+<text x="409.6213017751479" y="456.50887573964496" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Q</text>
+<text x="342" y="308" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">θ</text>
+<text x="229.6651754180855" y="414.2250538534588" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">2θ</text>
+<rect x="540" y="125" width="340" height="216" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="560" y="161" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">sin θ = 5/13, θ obtuse</text><text x="560" y="184" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">P = (cos θ, sin θ)</text><text x="560" y="210" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cos θ = −12/13</text><text x="560" y="236" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tan θ = −5/12</text><text x="560" y="262" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Q = (cos 2θ, sin 2θ)</text><text x="560" y="288" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">sin 2θ = 2(5/13)(−12/13) = −120/169</text><text x="560" y="314" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">cos 2θ = 1 − 2(5/13)² = 119/169</text>
+<text x="290" y="520" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Unit circle on equal axes: P at angle θ, Q at angle 2θ.</text>
+</svg>

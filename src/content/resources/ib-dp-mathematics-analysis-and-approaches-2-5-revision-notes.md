@@ -78,6 +78,11 @@ Questions often give f and g as a table of values or as graphs instead of formul
 
 **Quick example.** A table gives g(1) = 4, g(4) = 0, f(0) = 3 and f(4) = −2. Then (f ∘ g)(1) = f(4) = −2, (f ∘ g)(4) = f(0) = 3 and g⁻¹(0) = 4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-5--01-composite-from-table.webp" width="900" height="530" alt="Mapping chains for a table with g(1) = 4, g(4) = 0, f(0) = 3 and f(4) = −2. The input 1 goes through g to 4 and then through f to −2. The input 4 goes through g to 0 and then through f to 3. Reading g backwards, g inverse of 0 is 4." loading="lazy">
+  <figcaption>Using the table: (f ∘ g)(1) = f(4) = −2, (f ∘ g)(4) = f(0) = 3 and g⁻¹(0) = 4.</figcaption>
+</figure>
+
 ## Useful results
 
 | Situation | Result |

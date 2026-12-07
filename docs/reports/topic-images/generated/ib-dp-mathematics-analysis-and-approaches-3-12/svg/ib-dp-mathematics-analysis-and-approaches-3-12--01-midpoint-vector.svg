@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="500" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Position vector of the midpoint M of AB</text>
+
+<path d="M90,440 L200,190 L540,400 Z" fill="#eef5f4" stroke="none"/>
+<line x1="90" y1="440" x2="194.36165940027576" y2="202.81441045391873" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="90" y1="440" x2="526.0549830303024" y2="401.2395570639731" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="200" y1="190" x2="528.0888280369699" y2="392.64309966989316" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="90" y1="440" x2="359.34406708867255" y2="300.51825097193745" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)" stroke-dasharray="10 6"/>
+<circle cx="90" cy="440" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="200" cy="190" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="540" cy="400" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="295" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="289.2039430457753" y1="235.69361602112565" x2="280.7960569542247" y2="249.30638397887435" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="459.2039430457753" y1="340.69361602112565" x2="450.7960569542247" y2="354.30638397887435" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="74" y="468" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<text x="186" y="182" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="556" y="408" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="386" y="285" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">M</text>
+<text x="112" y="300" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">a = OA</text>
+<text x="300" y="466" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">b = OB</text>
+<text x="350" y="250" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">AB = b − a</text>
+<text x="320" y="345" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">OM</text>
+<rect x="610" y="130" width="270" height="144" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="630" y="166" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">M = midpoint of AB</text><text x="630" y="191" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">AB = b − a</text><text x="630" y="219" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">OM = a + ½(b − a)</text><text x="630" y="247.5" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">OM = ½(a + b)</text>
+</svg>

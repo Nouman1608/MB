@@ -95,6 +95,11 @@ Use this as a check on a calculated angle: a negative scalar product must give a
 - |a| = |b| = 1 and a · b = 0: |a + b|² = 1 + 0 + 1 = 2, so |a + b| = √2.
 - In 2D, (5, 12) · (12, −5) = 60 − 60 = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-13--01-angle-between.webp" width="900" height="520" alt="The vectors v of length 3 and w of length 5 drawn to scale from a common point in the plane containing both, with an angle of about 70.5 degrees between them and the perpendicular from the tip of v onto w. The working shows v · w = 5 and cos θ = 1/3." loading="lazy">
+  <figcaption>v = (2, 2, 1) and w = (4, 0, −3): v · w = 5, |v| = 3, |w| = 5, so cos θ = 1/3 and θ = 70.5°. Drawn to scale in the plane of the two vectors.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **The answer is a number.** v · w is never a vector.

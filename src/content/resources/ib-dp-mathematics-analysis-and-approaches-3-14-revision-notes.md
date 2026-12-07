@@ -96,6 +96,11 @@ If a direction component is 0, that coordinate is constant and is written separa
 - r = (1, 2) + t(6, 8): speed 10 units per unit time; position at t = 0.5 is (4, 6).
 - A line in 2D with direction (3, −2) has gradient −2/3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-14--01-kinematics-line.webp" width="900" height="600" alt="Graph on equal axes of the line r = (1, 2) + t(6, 8). The point (1, 2) at t = 0 and the point (4, 6) at t = 0.5 are marked, and an arrow along the line shows the velocity vector (6, 8), whose length is the speed 10." loading="lazy">
+  <figcaption>The path r = (1, 2) + t(6, 8): speed 10 units per unit time, and at t = 0.5 the position is (4, 6).</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Point vs direction.** Subtract to get the direction from two points.

@@ -63,6 +63,11 @@ h = 120 / (2.1445... + 1.2799...) = 35.0 m
 
 An alternative uses the non-right-angled triangle ABT: angle ATB = 180° − 25° − 38° = 117°, the sine rule gives AT, then h = AT sin 25°. Both routes give 35.0 m; choose the one with fewer steps for the data you have.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-3--01-two-elevations.webp" width="900" height="520" alt="A tower seen from two points on level ground, in line with its foot and 20 metres apart. The elevation is 45 degrees from the nearer point and 30 degrees from the farther point, which gives a height of 10 times root 3 plus 1 metres, about 27.3 metres." loading="lazy">
+  <figcaption>Elevations 45° (nearer) and 30° from two points 20 m apart: h = x = 10(√3 + 1) m, about 27.3 m.</figcaption>
+</figure>
+
 ## Bearings
 
 - A bearing is a three-figure angle measured **clockwise from north**: 040°, 125°, 310°.

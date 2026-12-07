@@ -144,6 +144,11 @@ Show that sin x + cos x = √2 sin(x + π/4), and hence find the greatest value 
 
 The greatest value of sin(x + π/4) is 1, so the greatest value of sin x + cos x is **√2**, when x + π/4 = π/2, that is x = π/4. Expanding the given right-hand side is the efficient route here.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-10--01-exact-values.webp" width="900" height="582" alt="The upper half of the unit circle with rays at 15, 75 and 105 degrees, each drawn in its own colour, next to the exact sine, cosine and tangent of each angle: for 15 degrees sin is (√6 − √2)/4, for 75 degrees sin is (√6 + √2)/4, for 105 degrees cos is (√2 − √6)/4." loading="lazy">
+  <figcaption>Exact values built from 45° − 30°, 45° + 30° and 60° + 45°; each coloured ray matches the box of the same colour.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing cos(A + B) = cos A cos B + sin A sin B. The middle sign is opposite to the bracket.

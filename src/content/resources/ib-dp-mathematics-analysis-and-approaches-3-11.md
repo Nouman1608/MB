@@ -107,6 +107,11 @@ Solutions: −5.93, −3.50, 0.358, 2.78
 
 Symmetry gives the partner solution in the same cycle; periodicity gives the rest. Keep the unrounded value 0.35757… in the working.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-11--01-sin-symmetry.webp" width="900" height="515" alt="Graph of y = sin x from 0 to 4π with the horizontal line y = 0.8. The four solutions are 0.927, 2.21, 7.21 and 8.50, shown as dots with dashed drop lines. The first two are mirror images about the line x = π/2, and the last two are those plus 2π." loading="lazy">
+  <figcaption>sin x = 0.8: α = 0.927, then π − α = 2.21; adding 2π gives 7.21 and 8.50.</figcaption>
+</figure>
+
 ### Example 4: proving a graph has a line of symmetry
 
 Let f(x) = sin x + cos x. Show that f(π/2 − x) = f(x), and interpret the result.

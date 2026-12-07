@@ -74,6 +74,11 @@ If α is one solution:
 
 Example: sin x = 0.8 has α = 0.927 in [0, π/2]. In [0, 4π] the solutions are 0.927, π − 0.927 = 2.21, 0.927 + 2π = 7.21 and 2.214 + 2π = 8.50.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-11--01-sin-symmetry.webp" width="900" height="515" alt="Graph of y = sin x from 0 to 4π with the horizontal line y = 0.8. The four solutions are 0.927, 2.21, 7.21 and 8.50, shown as dots with dashed drop lines. The first two are mirror images about the line x = π/2, and the last two are those plus 2π." loading="lazy">
+  <figcaption>sin x = 0.8: α = 0.927, then π − α = 2.21; adding 2π gives 7.21 and 8.50.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - sin(π + x) + sin(−x) = −sin x − sin x = −2 sin x.

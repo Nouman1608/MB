@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-1-13--01-rotation-by-cis.webp",
+  "width": 900,
+  "height": 580,
+  "after": "## Geometric interpretation",
+  "alt": "Argand diagram on equal axes showing z = 5 − i and w = z cis(π/3). Both points lie on a circle about the origin of radius √26, and the angle between the two lines from the origin is π/3.",
+  "caption": "Rotating 5 − i by π/3 anticlockwise about the origin: w = (5/2 + √3/2) + ((5√3)/2 − 1/2)i, and the modulus stays √26.",
+  "bytes": 65342
+ }
+]

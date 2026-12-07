@@ -42,6 +42,11 @@ Cartesian form:           ax + by + cz = d     normal (a, b, c)
 - In ax + by + cz = d, the right-hand side d equals n · (any point in the plane). If d = 0, the plane passes
   through the origin.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-17--01-plane-forms.webp" width="900" height="597" alt="A plane drawn as a tilted shaded parallelogram. From a point A in the plane, two direction vectors b and c lie in the plane, the vector r − a runs from A to another point R in the plane, and the normal n stands at right angles to the plane. Below are the parametric, scalar product and Cartesian forms of its equation." loading="lazy">
+  <figcaption>Every vector r − a lying in the plane is perpendicular to the normal n, so (r − a) · n = 0, which rearranges to r · n = a · n.</figcaption>
+</figure>
+
 ## Conversions at a glance
 
 | Start | Goal | Steps |

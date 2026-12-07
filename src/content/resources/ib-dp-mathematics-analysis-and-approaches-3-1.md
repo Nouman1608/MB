@@ -134,6 +134,11 @@ Angle AVC = 2 × 46.69° = 93.4°
 
 Triangle AVC is isosceles, so splitting it at M gives right-angled triangles, which keeps this within SL methods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-1--01-cuboid-diagonal.webp" width="900" height="500" alt="A cuboid 3 cm wide, 2 cm deep and 6 cm high. The space diagonal AG is 7 cm and the base diagonal AC is root 13 cm. The right-angled triangle ACG, drawn to scale on the right, shows the angle between the diagonal and the base is 59.0 degrees." loading="lazy">
+  <figcaption>Cuboid 2 cm by 3 cm by 6 cm (height 6 cm): base diagonal √13 cm, space diagonal 7 cm, angle with the base 59.0°.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Forgetting to square the given distance when it is the unknown in the formula.

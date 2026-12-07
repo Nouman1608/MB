@@ -75,6 +75,11 @@ For a, b > 0, a, b ≠ 1, and x, y > 0:
 2. Remove the log: log_a(stuff) = k means stuff = aᵏ.
 3. Solve, then check every root in the original equation; reject any that make an argument zero or negative.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-7--01-hidden-quadratic.webp" width="900" height="520" alt="Graph of y = 4^x − 6 × 2^x + 8, which crosses the x-axis at x = 1 and x = 2. These are the two solutions of 4^x − 6 × 2^x + 8 = 0, found by letting u = 2^x and solving (u − 2)(u − 4) = 0." loading="lazy">
+  <figcaption>The curve y = 4ˣ − 6 × 2ˣ + 8 meets the x-axis at x = 1 and x = 2, the solutions found with u = 2ˣ.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

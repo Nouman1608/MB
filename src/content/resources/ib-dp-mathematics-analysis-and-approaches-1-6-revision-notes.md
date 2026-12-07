@@ -64,6 +64,11 @@ Choose the more complicated side to start from. If both are complicated, simplif
 
 **Checking.** After an algebraic proof, substitute a convenient value into both sides. Agreement does not prove the result, but disagreement shows an error.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-6--01-lhs-to-rhs.webp" width="900" height="540" alt="A proof laid out line by line: (n + 4)² − n² becomes n² + 8n + 16 − n², then 8n + 16, then 8(n + 2), which is the right-hand side. Each step has a reason beside it." loading="lazy">
+  <figcaption>Showing (n + 4)² − n² ≡ 8(n + 2): start from the left-hand side, one valid step per line, finish at the right-hand side.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

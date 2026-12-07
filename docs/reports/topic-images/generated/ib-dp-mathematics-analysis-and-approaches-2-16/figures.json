@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-mathematics-analysis-and-approaches-2-16--01-modulus-reflection.webp",
+  "width": 900,
+  "height": 600,
+  "after": "### y = |f(x)|: reflect what is below the axis",
+  "alt": "Graph of y = |f(x)| for f(x) = x² − 9. Outside −3 to 3 the curve is f itself. Between −3 and 3 the part of f below the x-axis, shown dashed with its minimum (0, −9), is reflected in the x-axis, giving a local maximum at (0, 9).",
+  "caption": "For f(x) = x² − 9, y = |f(x)| reflects the part below the x-axis, so the minimum (0, −9) becomes the local maximum (0, 9).",
+  "bytes": 77700
+ }
+]

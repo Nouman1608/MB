@@ -81,6 +81,11 @@ The guide lists these, and you may use them in proofs:
 
 For triangle ABC this is ½|AB × AC|, with both vectors starting at the same vertex.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-3-16--01-vector-product-area.webp" width="900" height="457" alt="A parallelogram with sides v of length 2 and w of length 5 meeting at an angle of π/6, drawn to scale, with its height |v| sin θ marked by a dashed perpendicular. Its area is |v × w| = 2 × 5 × sin(π/6) = 5." loading="lazy">
+  <figcaption>With |v| = 2, |w| = 5 and θ = π/6, |v × w| = 10 × 1/2 = 5, the area of the parallelogram on v and w.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Example 1: computing and checking

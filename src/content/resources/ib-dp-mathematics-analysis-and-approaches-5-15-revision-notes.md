@@ -79,6 +79,11 @@ Partial fractions: px + q over (x − α)(x − β) equals A/(x − α) + B/(x �
 
 **Check by differentiating.** Differentiate any answer; the derivative should return the integrand exactly, constant included.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-15--01-arctan-family.webp" width="900" height="550" alt="Graphs of y = arctan x (dashed) and y = arctan x + 3π/4, which is the same curve shifted up by 3π/4 so that it passes through (1, π). A panel shows π/4 + C = π giving C = 3π/4." loading="lazy">
+  <figcaption>The antiderivatives of 1/(1 + x²) are arctan x + C; the one through (1, π) has C = 3π/4, so f(x) = arctan x + 3π/4.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

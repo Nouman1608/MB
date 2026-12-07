@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 597" width="900" height="597" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="597" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A plane: point, two directions and a normal</text>
+
+<path d="M110,365 L500,365 L660,205 L270,205 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="134" y="353" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">plane</text>
+<line x1="340" y1="305" x2="340" y2="197" stroke="#8a6d0d" stroke-width="4.5" marker-end="url(#ahO)"/>
+<line x1="340" y1="305" x2="428" y2="305" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="340" y1="305" x2="391.5147186257614" y2="253.48528137423858" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="340" y1="305" x2="534.3585232602753" y2="260.1480330937826" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<polyline points="340,291 326,291 326,305" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="340" cy="305" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="548" cy="257" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="322" y="331" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="562" y="249" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">R</text>
+<text x="354" y="197" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">n (normal)</text>
+<text x="378" y="331" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">b</text>
+<text x="406" y="237" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">c</text>
+<text x="478" y="293" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">r − a</text>
+<rect x="60" y="405" width="780" height="172" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="441" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">The three forms of a plane</text><text x="80" y="465.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Parametric vector:  r = a + λb + μc   (b, c non-parallel directions in the plane)</text><text x="80" y="493.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Scalar product:  r · n = a · n,  from (r − a) · n = 0</text><text x="80" y="521.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cartesian:  ax + by + cz = d,  with normal (a, b, c)</text><text x="80" y="549.5" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">A has position vector a; R has position vector r</text>
+</svg>

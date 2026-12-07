@@ -76,6 +76,11 @@ with a = r cos θ, b = r sin θ, r = √(a² + b²).
 
 **Rotation about the origin.** To rotate the point 5 − i by π/3 anticlockwise, multiply by cis(π/3) = 1/2 + (√3/2)i: (5 − i)(1/2 + (√3/2)i) = (5/2 + √3/2) + ((5√3)/2 − 1/2)i. The modulus stays √26; only the direction changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-1-13--01-rotation-by-cis.webp" width="900" height="580" alt="Argand diagram on equal axes showing z = 5 − i and w = z cis(π/3). Both points lie on a circle about the origin of radius √26, and the angle between the two lines from the origin is π/3." loading="lazy">
+  <figcaption>Rotating 5 − i by π/3 anticlockwise about the origin: w = (5/2 + √3/2) + ((5√3)/2 − 1/2)i, and the modulus stays √26.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

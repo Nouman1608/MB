@@ -102,6 +102,11 @@ A quick check on Paper 2: evaluate your derivative at a convenient x and compare
 numerical derivative at the same point. If they disagree, look first for a missing inner derivative
 or a reversed quotient-rule numerator.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-5-6--01-rule-choice.webp" width="900" height="560" alt="Four panels. Chain rule for a function of an inner function, such as sin(eˣ), with result f′(g(x)) × g′(x). Product rule for two functions multiplied, such as eˣ sin x, with result u v′ + v u′. Quotient rule for one function divided by another, such as (ln x)/(x + 1), with result (v u′ − u v′)/v². Simplify first when dividing by a single power of x, such as (x³ − x)/x² = x − x⁻¹." loading="lazy">
+  <figcaption>The last operation decides the rule: chain, product or quotient, or simplify first when dividing by a single power of x.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Worked example 2: the chain rule

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 457" width="900" height="457" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="457" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The vector product as the area of a parallelogram</text>
+
+<path d="M110,235 L510,235 L648.5640646055102,155 L248.5640646055102,155 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<line x1="110" y1="235" x2="498" y2="235" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="110" y1="235" x2="238.17175976009693" y2="161" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<line x1="248.5640646055102" y1="155" x2="248.5640646055102" y2="235" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<polyline points="248.56,221 262.56,221 262.56,235" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M160,235 A50,50 0 0 0 153.3,210" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<text x="172" y="227" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">θ = π/6</text>
+<circle cx="110" cy="235" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="238.5640646055102" y="141" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">v, |v| = 2</text>
+<text x="370" y="265" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">w, |w| = 5</text>
+<text x="256.5640646055102" y="201" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">height = |v| sin θ</text>
+<text x="468.5640646055102" y="195" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Area = 5</text>
+<rect x="100" y="290" width="700" height="147" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="120" y="326" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">|v × w| = |v||w| sin θ</text><text x="120" y="351.5" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">= 2 × 5 × sin(π/6) = 10 × 1/2 = 5</text><text x="120" y="380.5" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">The parallelogram with sides v and w has area |v × w| = 5.</text><text x="120" y="409.5" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">A triangle on the same two sides has half this area: ½|v × w|.</text>
+</svg>

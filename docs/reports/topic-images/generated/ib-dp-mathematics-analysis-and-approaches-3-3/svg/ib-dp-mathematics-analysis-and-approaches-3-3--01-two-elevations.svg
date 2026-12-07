@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A tower seen from two points in line</text>
+
+<rect x="30" y="410" width="480" height="6" rx="0" fill="#cbbf9f" stroke="#1e2a44" stroke-width="1.5"/>
+<rect x="495" y="218.75644347017857" width="10" height="191.24355652982143" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/>
+<line x1="168.75644347017857" y1="410" x2="500" y2="218.75644347017857" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="308.75644347017857" y1="410" x2="500" y2="218.75644347017857" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M364.76,410 A56,56 0 0 0 348.35,370.4" fill="none" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M258.76,410 A90,90 0 0 0 246.7,365" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<text x="378.75644347017857" y="390" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">45°</text>
+<text x="268.75644347017857" y="400" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">30°</text>
+<circle cx="308.75644347017857" cy="410" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="168.75644347017857" cy="410" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="168.75644347017857" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">far point</text>
+<text x="308.75644347017857" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">near point</text>
+<line x1="168.75644347017857" y1="462" x2="294.75644347017857" y2="462" stroke="#1e2a44" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="238.75644347017857" y="488" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">20 m</text>
+<text x="518" y="314.37822173508926" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">h</text>
+<line x1="322.75644347017857" y1="462" x2="500" y2="462" stroke="#2e6b62" stroke-width="2.5" marker-start="url(#ahT)" marker-end="url(#ahT)"/>
+<text x="411.37822173508926" y="488" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x</text>
+<rect x="560" y="120" width="320" height="216" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="156" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Same side, in line</text><text x="580" y="179" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Near: tan 45° = h/x, so h = x</text><text x="580" y="205" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Far: tan 30° = h/(x + 20)</text><text x="580" y="231" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">h = (x + 20)/√3, so</text><text x="580" y="257" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">x = 20/(√3 − 1)</text><text x="580" y="283" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">x = 10(√3 + 1)</text><text x="580" y="309" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">h = 10(√3 + 1) m, about 27.3 m</text>
+</svg>

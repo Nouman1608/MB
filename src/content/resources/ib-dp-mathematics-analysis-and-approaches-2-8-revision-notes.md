@@ -61,6 +61,11 @@ These notes condense section 2.8 of the IB *Mathematics: analysis and approaches
 
 **Quick example.** y = (x + 6)/(x − 2): asymptotes x = 2, y = 1; intercepts (0, −3) and (−6, 0). Both intercepts are left of x = 2 and below y = 1, so one branch is bottom-left and the other top-right.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-analysis-and-approaches-2-8--01-rational-sketch.webp" width="900" height="560" alt="Graph of y = (x + 6)/(x − 2) with dashed asymptotes x = 2 and y = 1. One branch lies bottom-left through (−6, 0) and (0, −3) and the other lies top-right." loading="lazy">
+  <figcaption>y = (x + 6)/(x − 2): asymptotes x = 2 and y = 1, intercepts (0, −3) and (−6, 0); branches bottom-left and top-right.</figcaption>
+</figure>
+
 ## Finding constants from asymptotes
 
 For f(x) = (ax + b)/(x + d):
