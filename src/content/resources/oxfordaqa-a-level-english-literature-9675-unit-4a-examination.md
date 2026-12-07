@@ -144,6 +144,11 @@ This extract is original, written for this guide.
 
 The paper is 2 hours 30 minutes for two compulsory 25-mark questions. A possible plan, which is a suggestion only: 10 minutes to read both questions and texts and choose arguments, about 65 minutes for each answer, and 10 minutes to check. That is 150 minutes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-unit-4a-examination--01-timing-and-paragraph.webp" width="900" height="484" alt="A suggested 150-minute plan drawn to scale: 10 minutes reading and planning, 65 minutes on Section A prose, 65 minutes on Section B poetry and 10 minutes checking. Paragraph pattern: claim, quotation, method, effect, other reading, link. The two questions use different areas." loading="lazy">
+  <figcaption>The two questions carry equal marks, so give them equal time. The timing is a suggestion.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Summarising what happens in the text.

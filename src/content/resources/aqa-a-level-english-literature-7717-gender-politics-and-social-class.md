@@ -43,6 +43,11 @@ common ways power is organised in the set texts. Treat each as a **system**, not
 "Politics" in "gender politics" means relations of power, not parties. A marriage, a household or a
 classroom can be a political space.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-gender-politics-and-social-class--01-four-questions-about-power.webp" width="900" height="529" alt="Four questions for any system of power: who benefits and how is it justified; how is it maintained; what does resistance look like and what does it cost; and where is the reader placed. Then look for where gender and class interact." loading="lazy">
+  <figcaption>Treat gender and class as systems of power, not just themes.</figcaption>
+</figure>
+
 ## Gender politics in the set texts
 
 **A Doll's House.** Nora has secretly borrowed money to save her husband's life, forging her

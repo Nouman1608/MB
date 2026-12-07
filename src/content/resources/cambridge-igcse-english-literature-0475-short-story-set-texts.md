@@ -139,6 +139,11 @@ before the turning point of a story called "The Ladder".
 is central to short fiction; and the paragraph shows awareness of where the moment sits in the
 story's structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-short-story-set-texts--01-reading-implication.webp" width="900" height="564" alt="Four steps for analysing implication in a short story: quote the clue, such as as if someone might need it; state the inference about feeling or situation; name the method, such as an object, gesture or silence; and explain the effect of leaving it unsaid." loading="lazy">
+  <figcaption>Short stories imply much: move from clue to inference, method and effect.</figcaption>
+</figure>
+
 ## Writing about the wider story
 
 When a question asks about a story more widely rather than a printed passage, use the story's shape

@@ -49,6 +49,11 @@ AQA's second phrase gives you four levels of "human organisation":
 
 Strong answers trace a line through at least two of these levels.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-smaller-world-and-larger-world--01-levels-of-organisation.webp" width="900" height="569" alt="Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages Louisa’s marriage at home." loading="lazy">
+  <figcaption>Connect a smaller world to a larger one, and name the method that links them.</figcaption>
+</figure>
+
 ## Methods that connect scales
 
 - **Microcosm.** A small world that stands for a larger one. A household can be a miniature state.

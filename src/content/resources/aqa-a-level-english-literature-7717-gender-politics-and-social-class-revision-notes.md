@@ -38,6 +38,11 @@ cover the whole option.
 
 "Gender politics" means relations of power between genders, in public and private spaces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-gender-politics-and-social-class--01-four-questions-about-power.webp" width="900" height="529" alt="Four questions for any system of power: who benefits and how is it justified; how is it maintained; what does resistance look like and what does it cost; and where is the reader placed. Then look for where gender and class interact." loading="lazy">
+  <figcaption>Treat gender and class as systems of power, not just themes.</figcaption>
+</figure>
+
 ## Gender politics by text
 
 | Text | How gender power works | Key evidence |

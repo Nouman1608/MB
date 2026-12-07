@@ -47,6 +47,11 @@ the full discussion of this aspect is in the
 | Institutional or economic | Dismissal, poverty, empire, mapping | Who is the unseen agent? |
 | Against the self | Suicide, self-destruction | Is it defeat, protest or control? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-violence-and-revenge--01-four-forms-of-violence.webp" width="900" height="652" alt="Physical violence, such as Stanley hitting Stella; psychological or verbal violence, such as Stanley exposing Blanche’s past; institutional or economic violence, such as Howard dismissing Willy; and violence against the self, such as Hedda’s suicide. Each has a question to ask. Then ask what has replaced revenge." loading="lazy">
+  <figcaption>Name the form of violence, then ask where it happens and what it means.</figcaption>
+</figure>
+
 ## Play by play
 
 **Death of a Salesman**

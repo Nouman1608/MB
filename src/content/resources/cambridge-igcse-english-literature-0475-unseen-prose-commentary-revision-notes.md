@@ -49,6 +49,11 @@ Divide the extract into three or four sections. Give each a heading that describ
 to the question's focus, for example: "ordinary day", "silent reaction", "displaced feeling",
 "suppressed emotion". These headings become your paragraph plan.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-unseen-prose-commentary--01-section-the-passage.webp" width="900" height="550" alt="Divide the passage into three or four sections with headings, for example ordinary day, silent reaction, displaced feeling and suppressed emotion. The headings become the paragraph plan. Inside each paragraph: point, short quotation, method, effect on the reader and link to the key word." loading="lazy">
+  <figcaption>Headings that track the change stop a commentary turning into retelling.</figcaption>
+</figure>
+
 ## Prose methods and their effects
 
 | Method | What to look for | Typical effect to explain |

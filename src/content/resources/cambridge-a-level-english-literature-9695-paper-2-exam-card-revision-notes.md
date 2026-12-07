@@ -33,6 +33,11 @@ featured: false
 | Allowed | No set texts; no dictionaries |
 | Weight | 50 per cent of AS Level; 25 per cent of A Level |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-english-literature-9695-paper-2-exam-card-revision-notes--01-paper-2-structure.webp" width="900" height="639" alt="Paper 2 is 2 hours and 50 marks. Section A Prose (25 marks) is one question on a set text, either an essay or passage-based. Section B Unseen (25 marks) is one question from two, with no authors or dates given. Unseen passages cover two of prose, poetry and drama. Paragraph check: point, short evidence, named choice, effect, link." loading="lazy">
+  <figcaption>One set-text prose answer and one unseen answer, 25 marks each.</figcaption>
+</figure>
+
 ## Unseen rules from the syllabus
 
 - Passages cover two of the three categories: prose, poetry and drama.
