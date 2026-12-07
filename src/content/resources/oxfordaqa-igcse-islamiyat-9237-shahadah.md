@@ -87,7 +87,7 @@ The Shahadah is not said once and forgotten. It runs through Muslim life.
 | **Dying** | Family encourage the dying person to say it, so that their last words are Tawhid. |
 | **Funeral** | The Janazah prayer and the burial take place in the setting of this belief. |
 
-**Differences between Muslims.** Shi'a Muslims often add a line in the Azaan and sometimes in the prayer declaring Ali (RA) as the friend (*wali*) of Allah. Many Shi'a scholars say this addition is not part of the Shahadah itself. Sunni Muslims do not add it. All agree on the two core statements.
+**Differences between Muslims.** Shi'a Muslims often add a line in the Azaan and Iqamah declaring Ali (RA) as the friend (*wali*) of Allah. Many Shi'a scholars say this addition is not part of the Shahadah itself. Sunni Muslims do not add it. All agree on the two core statements.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-shahadah--01-where-used.webp" width="900" height="559" alt="Table of moments when the Shahadah is used: conversion, birth, the Azaan and Iqamah, each prayer, the Friday sermon, hardship and at death." loading="lazy">

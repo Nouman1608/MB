@@ -30,7 +30,7 @@ featured: false
 
 ## What the words mean
 
-**Zakah** comes from an Arabic root meaning both *purification* and *growth*. Muslims give it to purify what is left of their wealth and to help the whole community grow in fairness. It is the third Pillar of Islam. The Qur'an often pairs it with prayer: "establish prayer and give Zakah" (2:43). Prayer is worship of Allah directly; Zakah is worship through care for people.
+**Zakah** comes from an Arabic root meaning both *purification* and *growth*. Muslims give it to purify what is left of their wealth and to help the whole community grow in fairness. It is usually counted as the third Pillar of Islam (the specification lists it fourth, after fasting). The Qur'an often pairs it with prayer: "establish prayer and give Zakah" (2:43). Prayer is worship of Allah directly; Zakah is worship through care for people.
 
 **Ushr** means "a tenth". It is a form of Zakah paid on farm produce, because a harvest is wealth that arrives in one season rather than being saved over a year.
 

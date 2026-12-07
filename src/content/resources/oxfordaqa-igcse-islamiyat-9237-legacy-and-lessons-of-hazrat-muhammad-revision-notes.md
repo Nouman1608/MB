@@ -50,12 +50,12 @@ featured: false
 | Women | Treat them well; rights on both sides |
 | Equality | Only taqwa makes one person better than another |
 | Brotherhood | Muslims are brothers |
-| Guidance | Hold fast to the Qur'an (and the Sunnah) |
+| Guidance | Hold fast to the Qur'an (and the Sunnah), in the wording reported by Sunni sources |
 | Worship | Prayer, fasting, Zakah, Hajj |
 | Passing it on | The present tell the absent |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="756" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah; worship; passing the message on." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="781" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah (the wording reported by Sunni sources); worship; passing the message on." loading="lazy">
   <figcaption>The main teachings of the Final Sermon in summary.</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ The first part of the verse lists forbidden foods (dead animals, blood, pork, fo
 - **Parents:** family rights run through the sermon's concern for the home and the treatment of women.
 - **Justice:** the cancelling of interest and blood feuds started with the Prophet's (pbuh) own family.
 - **Honesty:** the return of trusts is a direct command of the sermon.
-- **Patience:** the sermon asks Muslims to hold on to the Qur'an and Sunnah in the face of later disagreement.
+- **Patience:** in the wording reported by Sunni sources, the sermon asks Muslims to hold on to the Qur'an and Sunnah in the face of later disagreement.
 
 ## Key terms
 

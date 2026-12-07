@@ -38,7 +38,7 @@ A legacy is what a person leaves behind. For the Prophet (pbuh) it has four part
 - **A community.** Tribes that were once at war became one Ummah, bound by faith rather than by lineage.
 - **A set of values.** Justice, honesty, mercy, patience and respect for family run through everything he taught.
 
-In the Final Sermon he told the pilgrims to hold on to the first two: the Book of Allah and his Sunnah. That is why the legacy is also the bridge to the next content area, sources of authority.
+In the Final Sermon, in the wording reported by Sunni sources, he told the pilgrims to hold on to the first two: the Book of Allah and his Sunnah. That is why the legacy is also the bridge to the next content area, sources of authority.
 
 ## The Final Sermon
 
@@ -54,14 +54,14 @@ The sermon survives in several reports with slightly different wording, so write
 | Women | Treat women well and respect their rights; they have rights over you as you have over them | Reverses pre-Islamic treatment of women |
 | Equality | No Arab is better than a non-Arab, or a white person than a black person, except by taqwa | Ends racial and tribal pride |
 | Brotherhood | Every Muslim is a brother to every other Muslim | Unity of the Ummah |
-| Guidance | He left the Book of Allah, and, in other reports, his Sunnah; hold fast to it and you will not go astray | The two sources of authority |
+| Guidance | He left the Book of Allah, and, in other reports, his Sunnah (the wording reported by Sunni sources); hold fast to it and you will not go astray | The two sources of authority |
 | Worship | Pray five times, fast Ramadhan, pay Zakah, perform Hajj | The Five Pillars as the shape of life |
 | Passing on the message | Let the present tell the absent | Every Muslim shares the duty to teach |
 
 The picture is of a community built on rights and duties. Use the table as a bank of points: any one of these can be developed into an explained reason.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="756" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah; worship; passing the message on." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legacy-and-lessons-of-hazrat-muhammad--01-final-sermon.webp" width="900" height="781" alt="Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur'an and Sunnah (the wording reported by Sunni sources); worship; passing the message on." loading="lazy">
   <figcaption>The main teachings of the Final Sermon in summary.</figcaption>
 </figure>
 

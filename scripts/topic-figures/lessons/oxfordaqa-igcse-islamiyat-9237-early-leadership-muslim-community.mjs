@@ -1,4 +1,4 @@
-import { C, svg, panel, t, ln, stack, esc } from '../islamiyat-helpers.mjs';
+import { C, svg, panel, t, ln, stack, noteStrip, esc } from '../islamiyat-helpers.mjs';
 export const slug = 'oxfordaqa-igcse-islamiyat-9237-early-leadership-muslim-community';
 const x0 = 50, x1 = 850;
 const X = (y) => x0 + ((y - 632) / 29) * (x1 - x0);
@@ -23,9 +23,15 @@ cal.forEach(([name, a, b, how, fill], i) => {
   s += panel(30, y, 840, h, fill, C.panelEdge) + stack(52, y + 12, 790, parts, { size: 19 }).svg;
   y += h + 10;
 });
+const note = noteStrip(y + 4, [
+  'Sunni account: these four are the Khulafa ar-Rashidun (rightly guided), chosen as shown.',
+  'Shi\'a Muslims believe the Prophet (pbuh) named Ali (RA) at Ghadir Khumm, so Ali (RA) is the first Imam.',
+]);
+s += note.svg;
+y += 4 + note.h + 6;
 export const figures = [{
   name: '01-caliphs-timeline', after: '## The four Rightly Guided Caliphs', notesAfter: '## Timeline',
-  svg: svg(900, y + 14, esc('The Khulafa ar-Rashidun, 632-661'), s),
-  alt: 'Timeline to scale of the four rightly guided Caliphs: Abu Bakr (RA) 632-634, consultation and public pledge; Umar (RA) 634-644, nominated by Abu Bakr (RA); Uthman (RA) 644-656, committee of six; Ali (RA) 656-661, pledge by the people of Madinah.',
-  caption: 'Length of each Caliphate to scale, with how each Caliph was chosen.',
+  svg: svg(900, y + 14, esc('The first four Caliphs, 632-661'), s),
+  alt: 'Timeline to scale of the first four Caliphs, the Rashidun in the Sunni account: Abu Bakr (RA) 632-634, consultation and public pledge; Umar (RA) 634-644, nominated by Abu Bakr (RA); Uthman (RA) 644-656, committee of six; Ali (RA) 656-661, pledge by the people of Madinah. Shi\'a Muslims believe Ali (RA) was named at Ghadir Khumm as the first Imam.',
+  caption: 'Length of each Caliphate to scale, with how each was chosen in the Sunni account.',
 }];

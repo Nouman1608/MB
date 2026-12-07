@@ -34,7 +34,7 @@ featured: false
 - **Sawm** = abstaining from food, drink and sexual relations from true dawn to sunset, with intention.
 - **Ramadhan** = ninth lunar month; 29 or 30 days; the month in which the Qur'an was revealed (2:185).
 - **Aim:** "that you may become righteous" (2:183): taqwa.
-- Fasting is the third item in the specification's order of the Five Pillars.
+- Fasting is usually counted as the fourth of the Five Pillars; the specification lists it third.
 
 ## Calendar facts (check by calculation)
 

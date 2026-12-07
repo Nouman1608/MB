@@ -32,7 +32,7 @@ featured: false
 
 | Term | Meaning |
 |---|---|
-| Zakah | The third Pillar; compulsory yearly giving from qualifying wealth; means purification and growth |
+| Zakah | Usually counted as the third Pillar (fourth in the specification's order); compulsory yearly giving from qualifying wealth; means purification and growth |
 | Ushr | "A tenth": Zakah on farm produce, paid at harvest |
 | Sadaqah | Voluntary charity at any time, any amount |
 | Nisaab | The minimum wealth a Muslim must hold before Zakah is due |

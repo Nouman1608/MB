@@ -31,7 +31,7 @@ featured: false
 
 ## What Sawm means
 
-*Sawm* means "to abstain". In Islamic law it is abstaining, with the intention of worship, from food, drink and sexual relations from true dawn (Fajr) until sunset (Maghrib). It is the third pillar in the order of the specification and is required during Ramadhan, the ninth month of the Islamic calendar.
+*Sawm* means "to abstain". In Islamic law it is abstaining, with the intention of worship, from food, drink and sexual relations from true dawn (Fajr) until sunset (Maghrib). It is usually counted as the fourth of the Five Pillars (the specification lists it third) and is required during Ramadhan, the ninth month of the Islamic calendar.
 
 Ramadhan has a special place because "the month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion" (2:185). The month is therefore linked with both fasting and the Qur'an.
 

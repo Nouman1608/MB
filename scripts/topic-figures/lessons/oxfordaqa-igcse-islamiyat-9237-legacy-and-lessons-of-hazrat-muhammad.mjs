@@ -13,11 +13,11 @@ export const figures = [{
       c('Women', 'Treat them well; rights on both sides'),
       c('Equality', 'Only taqwa makes one person better than another'),
       c('Brotherhood', 'Muslims are brothers'),
-      c('Guidance', 'Hold fast to the Qur\'an (and the Sunnah)'),
+      c('Guidance', 'Hold fast to the Qur\'an (and the Sunnah): wording reported by Sunni sources'),
       c('Worship', 'Prayer, fasting, Zakah, Hajj'),
       c('Passing it on', 'The present tell the absent'),
     ],
   }),
-  alt: 'Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur\'an and Sunnah; worship; passing the message on.',
+  alt: 'Ten teachings of the Final Sermon at Arafat: sanctity of life, property and honour; trusts; cancelling interest; ending revenge; treating women well; equality by taqwa; brotherhood; holding to the Qur\'an and Sunnah (the wording reported by Sunni sources); worship; passing the message on.',
   caption: 'The main teachings of the Final Sermon in summary.',
 }];

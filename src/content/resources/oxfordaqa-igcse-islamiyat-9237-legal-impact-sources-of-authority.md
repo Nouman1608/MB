@@ -103,9 +103,9 @@ The first two parts of this section of the specification looked at how the Qur'a
 - The Qur'an commands a bequest for parents and relatives (2:180) and sets out fixed shares of inheritance (4:11-12).
 - The Prophet (pbuh) said that a Muslim who has something to leave should not let two nights pass without his will written (Sahih al-Bukhari).
 - When Sa'd ibn Abi Waqqas (RA), who was ill, asked to leave two-thirds, and then half, the Prophet (pbuh) said one-third, "and one-third is much" (Sahih al-Bukhari).
-- A will cannot favour an heir who already has a fixed share.
+- In the Sunni schools, a bequest cannot be made to an heir. Ja'fari law allows a bequest to an heir within the one-third.
 
-**The order of payment.** First funeral costs and debts; then the will, up to one-third of the estate, for people or causes not already entitled to a share; then the fixed shares (*faraid*) among the heirs.
+**The order of payment.** First funeral costs and debts; then the will, up to one-third of the estate; then the fixed shares (*faraid*) among the heirs.
 
 **Worked example.** Mr Hassan leaves an estate of £144,000 after funeral costs and debts. His heirs are his wife, one son and one daughter. He has left one-third to charity.
 
@@ -119,7 +119,7 @@ The first two parts of this section of the specification looked at how the Qur'a
 **Impact on character.** A will reminds a Muslim of accountability, protects the family from dispute, and gives a way to leave charity.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="615" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third, then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="644" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third (Sunni rule: not to an heir; Ja'fari law allows it), then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
   <figcaption>Debts, then the will, then fixed shares, with the worked example for a wife, son and daughter.</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ The model usually pointed to is the Prophet's (pbuh) government in Madinah and t
 ## Common mistakes
 
 - **Saying that all profit is forbidden.** Trade and investment are permitted.
-- **Writing that a will can divide everything as the person likes.** A will is limited to one-third for non-heirs.
+- **Writing that a will can divide everything as the person likes.** A will is limited to one-third. In the Sunni schools it cannot be made to an heir; Ja'fari law allows this within the one-third.
 - **Forgetting the order of payment.** Debts and funeral costs come first.
 - **Presenting one model of state as the only view.** Describe principles and early examples.
 - **Treating testimony as a minor matter.** False testimony is among the gravest sins.
