@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 762" width="900" height="762" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="762" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electrophilic substitution in benzene</text>
+
+<rect x="50" y="110" width="800" height="85" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Electrophile: nitronium ion</text>
+<text xml:space="preserve" x="450" y="178" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">HNO<tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8"> + 2H</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">SO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8"> → NO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.6"> + H</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8">O</tspan><tspan xml:space="preserve" dy="-7.6" font-size="19.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.6"> + 2HSO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">−</tspan></text>
+<rect x="50" y="210" width="800" height="345" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="246" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Nitration of benzene (conc. HNO<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4"> / conc. H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">SO</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-4">)</tspan></text>
+<path d="M130.0,350.0 L177.6,377.5 L177.6,432.5 L130.0,460.0 L82.4,432.5 L82.4,377.5 Z" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="405" r="33" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="300" y="340" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">NO<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-14.4" font-size="24.3" font-weight="700">+</tspan></text>
+<path d="M150,381 Q190,320 268,340" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="130" y="495" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">benzene</text>
+<line x1="330" y1="405" x2="400" y2="405" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M490.0,350.0 L537.6,377.5 L537.6,432.5 L490.0,460.0 L442.4,432.5 L442.4,377.5 Z" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458.8,423 A36,36 0 1 1 521.2,423" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="490" y="412" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<line x1="490.0" y1="460.0" x2="466.1" y2="493.6" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="452" cy="511" r="13" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="452" y="517.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="490.0" y1="460.0" x2="510.4" y2="488.7" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="536" y="517" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">NO<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<path d="M472,485 Q436,455 468,427" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="490" y="323" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">intermediate</text>
+<line x1="565" y1="405" x2="625" y2="405" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M700.0,350.0 L747.6,377.5 L747.6,432.5 L700.0,460.0 L652.4,432.5 L652.4,377.5 Z" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="700" cy="405" r="33" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="700.0" y1="460.0" x2="700.0" y2="486.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="700" y="525" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">NO<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan></text>
+<text xml:space="preserve" x="790" y="413" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text xml:space="preserve" x="825" y="413" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="700" y="323" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">nitrobenzene</text>
+<rect x="50" y="592" width="800" height="134" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The first arrow goes from the delocalised ring to the electrophile. The intermediate keeps a</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">horseshoe over five carbons with +, and the carbon bearing the new group still holds its H.</text>
+<text xml:space="preserve" x="70" y="676" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The second arrow, from the C–H bond, returns the pair to the ring, H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> is lost and the six</tspan></text>
+<text xml:space="preserve" x="70" y="702" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">delocalised electrons are restored.</text>
+</svg>

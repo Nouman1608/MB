@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 810" width="900" height="810" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="810" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">ΔG against temperature</text>
+
+<rect x="50" y="110" width="800" height="540" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="150" y="480" width="600" height="130" fill="#2e6b62" fill-opacity="0.10"/>
+<line x1="150" y1="480" x2="790" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="150" y1="610" x2="150" y2="290" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="794" y="502" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">T / K</text>
+<text xml:space="preserve" x="176" y="306" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">ΔG</text>
+<text xml:space="preserve" x="160" y="598" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">ΔG ≤ 0: feasible</text>
+<line x1="150" y1="530" x2="750" y2="610" stroke="#1e2a44" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="90" y1="155" x2="130" y2="155" stroke="#1e2a44" stroke-width="4.5"/>
+<text xml:space="preserve" x="142" y="160" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">ΔH −, ΔS +:</text>
+<text xml:space="preserve" x="262" y="160" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">feasible at all temperatures</text>
+<line x1="150" y1="430" x2="750" y2="350" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="90" y1="183" x2="130" y2="183" stroke="#b5602e" stroke-width="4.5"/>
+<text xml:space="preserve" x="142" y="188" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">ΔH +, ΔS −:</text>
+<text xml:space="preserve" x="262" y="188" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">feasible at no temperature</text>
+<line x1="150" y1="350" x2="750" y2="600" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="90" y1="211" x2="130" y2="211" stroke="#2e6b62" stroke-width="4.5"/>
+<text xml:space="preserve" x="142" y="216" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">ΔH +, ΔS +:</text>
+<text xml:space="preserve" x="262" y="216" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">feasible above T = ΔH/ΔS</text>
+<circle cx="462" cy="480" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<line x1="150" y1="540" x2="750" y2="340" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="90" y1="239" x2="130" y2="239" stroke="#2b5a9a" stroke-width="4.5"/>
+<text xml:space="preserve" x="142" y="244" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">ΔH −, ΔS −:</text>
+<text xml:space="preserve" x="262" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">feasible below T = ΔH/ΔS</text>
+<circle cx="330" cy="480" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2"/>
+<rect x="50" y="692" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="724" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔG = ΔH − TΔS: each line has intercept ΔH at T = 0 and gradient −ΔS. A line crosses ΔG = 0</text>
+<text xml:space="preserve" x="70" y="750" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">at T = ΔH/ΔS, the feasibility temperature.</text>
+</svg>

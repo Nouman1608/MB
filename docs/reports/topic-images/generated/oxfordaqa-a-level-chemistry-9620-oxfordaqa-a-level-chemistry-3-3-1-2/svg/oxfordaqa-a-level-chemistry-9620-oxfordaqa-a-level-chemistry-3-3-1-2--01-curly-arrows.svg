@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 806" width="900" height="806" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="806" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Drawing mechanisms</text>
+
+<rect x="50" y="110" width="800" height="290" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Curly arrows: nucleophilic substitution (R groups not shown)</text>
+<line x1="264.0" y1="300.0" x2="362.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="250" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="250" y="307.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="380" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="380" y="307.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">X</text>
+<text xml:space="preserve" x="120" y="308" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Nu<tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">−</tspan></text>
+<circle cx="105" cy="270" r="3.6" fill="#1e2a44"/><circle cx="115" cy="270" r="3.6" fill="#1e2a44"/>
+<text xml:space="preserve" x="254" y="352" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">δ+</text>
+<text xml:space="preserve" x="386" y="352" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">δ−</text>
+<path d="M112,262 Q180,190 244,280" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/><text xml:space="preserve" x="179" y="218.5" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<path d="M312,294 Q345,205 374,278" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/><text xml:space="preserve" x="344" y="233.5" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2</text>
+<line x1="430" y1="300" x2="520" y2="300" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="640" y="308" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Nu</text>
+<line x1="658.0" y1="300.0" x2="690.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="704" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="704" y="307.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="800" y="308" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">X<tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">−</tspan></text>
+<circle cx="785" cy="270" r="3.6" fill="#1e2a44"/><circle cx="795" cy="270" r="3.6" fill="#1e2a44"/>
+<text xml:space="preserve" x="70" y="380" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1: lone pair on the nucleophile to the δ+ carbon.   2: the C–X bond to X, which leaves as X<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4">.</tspan></text>
+<rect x="50" y="420" width="800" height="210" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="452" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Radical steps: no curly arrows, one balanced equation per step</text>
+<rect x="70" y="476" width="150" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="82" y="499" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Initiation</text>
+<text xml:space="preserve" x="240" y="499" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">0 radicals → 2</text>
+<text xml:space="preserve" x="430" y="499" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">radicals made, usually by UV light breaking a weak bond</text>
+<rect x="70" y="518" width="150" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="82" y="541" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Propagation</text>
+<text xml:space="preserve" x="240" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">1 radical → 1</text>
+<text xml:space="preserve" x="430" y="541" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">the chain continues</text>
+<rect x="70" y="560" width="150" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="82" y="583" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Termination</text>
+<text xml:space="preserve" x="240" y="583" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">2 radicals → 0</text>
+<text xml:space="preserve" x="430" y="583" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">two radicals pair up and the chain stops</text>
+<rect x="50" y="662" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="694" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A curly arrow shows an electron pair moving: it starts at a lone pair or the middle of a</text>
+<text xml:space="preserve" x="70" y="720" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bond, and ends at an atom or between two atoms. Radical steps show a dot for the unpaired</text>
+<text xml:space="preserve" x="70" y="746" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">electron instead.</text>
+</svg>

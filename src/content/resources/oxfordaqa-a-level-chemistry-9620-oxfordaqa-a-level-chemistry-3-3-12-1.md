@@ -49,6 +49,11 @@ Condense the ideas with the [condensation polymers revision notes](/resources/ox
 
 An **ester link** is –CO–O–: a carbonyl carbon bonded to an oxygen that is bonded to carbon. An **amide link** is –CO–NH–: a carbonyl carbon bonded to an N–H group. When a question asks you to draw the link, show the C=O double bond and, for the amide, the N–H bond explicitly. Most errors come from linking C to C, or O to N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-12-1--01-nylon-66.webp" width="900" height="691" alt="Nylon 6,6 is made by condensation polymerisation of hexanedioic acid, HOOC-(CH2)4-COOH, with hexane-1,6-diamine, H2N-(CH2)6-NH2, losing 2H2O per repeating unit. The repeating unit is drawn in brackets with extension bonds and subscript n: CO, (CH2)4, CO, NH, (CH2)6, NH. The CO-NH amide, or peptide, link is highlighted." loading="lazy">
+  <figcaption>Nylon 6,6: hexanedioic acid and hexane-1,6-diamine join through amide links, losing water at each link.</figcaption>
+</figure>
+
 ## Naming nylons
 
 A nylon made from a diamine and a dicarboxylic acid is named with two numbers: **carbons in the diamine, then carbons in the diacid**.

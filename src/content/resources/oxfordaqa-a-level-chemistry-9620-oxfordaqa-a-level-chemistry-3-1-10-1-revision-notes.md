@@ -63,6 +63,11 @@ For worked examples, use the [3.1.10.1 study guide](/resources/oxfordaqa-a-level
 | HSO₄⁻ + NH₃ ⇌ SO₄²⁻ + NH₄⁺ | HSO₄⁻ | NH₃ | NH₄⁺ | SO₄²⁻ |
 | CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻ | H₂O | CH₃NH₂ | CH₃NH₃⁺ | OH⁻ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-1--01-conjugate-pairs.webp" width="900" height="790" alt="Conjugate acid-base pairs for CH3COOH plus H2O in equilibrium with CH3COO minus plus H3O plus. CH3COOH loses H plus to become CH3COO minus, and H2O gains H plus to become H3O plus. CH3COOH and H3O plus are the acids, H2O and CH3COO minus are the bases." loading="lazy">
+  <figcaption>CH₃COOH / CH₃COO⁻ and H₃O⁺ / H₂O are conjugate pairs: each pair differs by one H⁺.</figcaption>
+</figure>
+
 ## Amphiprotic species
 
 - **H₂O**: base with acids (→ H₃O⁺); acid with bases (→ OH⁻).

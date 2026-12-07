@@ -63,6 +63,11 @@ A **zeolite** is a solid aluminosilicate with a honeycomb-like structure of tiny
 
 **How to choose in a question:** if a company wants **alkenes** (for polymers or other chemicals), choose **thermal** cracking. If it wants **motor fuels** or **aromatic hydrocarbons**, choose **catalytic** cracking.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-2-2--01-cracking.webp" width="900" height="746" alt="Cracking breaks C-C bonds in a long-chain alkane, for example C10H22 gives C6H14 plus 2 C2H4. Thermal cracking: high pressure, high temperature, no catalyst, a high percentage of alkenes. Catalytic cracking: slight pressure, high temperature, zeolite catalyst, mainly motor fuels and aromatic hydrocarbons." loading="lazy">
+  <figcaption>Thermal and catalytic cracking: conditions and main products.</figcaption>
+</figure>
+
 ## Balancing cracking equations
 
 Method:

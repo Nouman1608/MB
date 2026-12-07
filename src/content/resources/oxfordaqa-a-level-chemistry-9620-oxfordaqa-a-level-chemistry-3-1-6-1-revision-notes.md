@@ -65,6 +65,11 @@ General rule: **Ea(reverse) = Ea(forward) − ΔH(forward)**.
 
 Axes: enthalpy (vertical), progress of reaction (horizontal). Arrows: Ea from reactant level up to the peak; ΔH from reactant level to product level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-1--01-reading-a-profile.webp" width="900" height="750" alt="Enthalpy profile with reactants at 0, the peak at +160 and products at minus 70 kilojoules per mole. The forward activation energy is 160, the enthalpy change is minus 70 and the reverse activation energy is 230 kilojoules per mole." loading="lazy">
+  <figcaption>Reactants 0, peak +160, products −70 kJ mol⁻¹: Eₐ(forward) 160, ΔH −70, Eₐ(reverse) 230.</figcaption>
+</figure>
+
 ## ΔH and rate are separate
 
 - ΔH: how much energy is transferred overall.

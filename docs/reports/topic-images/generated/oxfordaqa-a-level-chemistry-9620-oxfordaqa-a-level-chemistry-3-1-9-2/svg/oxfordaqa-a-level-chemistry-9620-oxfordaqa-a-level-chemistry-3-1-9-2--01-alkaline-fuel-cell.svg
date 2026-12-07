@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 870" width="900" height="870" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="870" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Alkaline hydrogen–oxygen fuel cell</text>
+
+<rect x="50" y="110" width="800" height="600" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="300" y="300" width="300" height="200" rx="4" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<rect x="300" y="300" width="36" height="200" rx="3" fill="#9aa5b1" stroke="#1e2a44" stroke-width="3"/>
+<rect x="564" y="300" width="36" height="200" rx="3" fill="#9aa5b1" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="330" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">alkaline electrolyte</text>
+<text xml:space="preserve" x="450" y="352" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">OH<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6"> carries the charge</tspan></text>
+<line x1="150" y1="400" x2="296" y2="400" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="200" y="384" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4"> in</tspan></text>
+<line x1="750" y1="400" x2="604" y2="400" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="700" y="384" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4"> in</tspan></text>
+<text xml:space="preserve" x="200" y="436" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">fuel supplied</text>
+<text xml:space="preserve" x="200" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">continuously</text>
+<text xml:space="preserve" x="700" y="436" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">oxygen supplied</text>
+<text xml:space="preserve" x="700" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">continuously</text>
+<path d="M318,300 L318,220 L400,220" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500,220 L582,220 L582,300" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400" y="195" width="100" height="50" rx="8" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="227" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">load</text>
+<line x1="336" y1="190" x2="396" y2="190" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="366" y="178" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<line x1="504" y1="190" x2="564" y2="190" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="534" y="178" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">e<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<line x1="560" y1="420" x2="340" y2="420" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="410" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">OH<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="318" y="530" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">negative</text>
+<text xml:space="preserve" x="582" y="530" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">positive</text>
+<rect x="80" y="560" width="360" height="80" rx="8" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="460" y="560" width="360" height="80" rx="8" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="260" y="586" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Negative electrode (oxidation)</text>
+<text xml:space="preserve" x="260" y="618" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> + 2OH</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="7.2"> → 2H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O + 2e</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="640" y="586" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Positive electrode (reduction)</text>
+<text xml:space="preserve" x="640" y="618" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> + 2H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">O + 4e</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="7.2"> → 4OH</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="450" y="676" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Overall: 2H<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4"> + O</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4"> → 2H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">O      EMF 1.23 V</tspan></text>
+<rect x="50" y="752" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="784" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Fuel and oxygen are supplied continuously, so the cell does not need to be electrically</text>
+<text xml:space="preserve" x="70" y="810" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">recharged. OH<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> formed at the positive electrode is used at the negative electrode.</tspan></text>
+</svg>

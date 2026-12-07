@@ -86,6 +86,11 @@ Use mean bond enthalpies (kJ mol⁻¹: C=C 612, C–C 348, H–H 436, C–H 412)
 
 The two methods give different numbers (152 and 164 kJ mol⁻¹) because mean bond enthalpies are averages taken over many compounds. Both lead to the same conclusion. If a question gives data, use exactly those data and do not quote a value you have memorised.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-10-1--01-benzene-stability.webp" width="900" height="756" alt="Enthalpy level diagram. Cyclohexane is the lowest level. Benzene plus 3H2 lies above it by 208 kilojoules per mole, the measured enthalpy of hydrogenation. Cyclohexa-1,3,5-triene plus 3H2 lies higher, by 3 times 120 which is 360 kilojoules per mole, the predicted value. The gap between the two upper levels, 360 minus 208, about 150 kilojoules per mole, is the extra stability of benzene from delocalisation." loading="lazy">
+  <figcaption>Benzene is about 150 kJ mol⁻¹ more stable than the predicted cyclohexa-1,3,5-triene, because its p electrons are delocalised.</figcaption>
+</figure>
+
 ## Why substitution, not addition
 
 The extra stability is the key to benzene's chemistry. In an addition reaction at least one carbon would leave the delocalised system, so the continuous ring would be broken and the stabilisation lost. In a substitution, a hydrogen is replaced and the ring of six delocalised electrons is restored in the product.

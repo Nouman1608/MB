@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ideal gas equation: units first</text>
+
+<rect x="50" y="110" width="800" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="164" font-size="40" font-weight="700" fill="#2e6b62" text-anchor="middle">pV = nRT</text>
+<text xml:space="preserve" x="450" y="194" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">p in Pa, V in m<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4">, n in mol, R = 8.31 J K</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan><tspan xml:space="preserve" dy="6.4"> mol</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan><tspan xml:space="preserve" dy="6.4">, T in K</tspan></text>
+<rect x="50" y="234" width="800" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="270" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Convert every quantity to SI before substituting</text>
+<rect x="70" y="288" width="760" height="40" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="315" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">p</text>
+<text xml:space="preserve" x="160" y="315" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">101 kPa</text>
+<line x1="330" y1="312" x2="420" y2="312" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="375" y="303" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.2" font-size="10.14">3</tspan></text>
+<text xml:space="preserve" x="445" y="315" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">1.01 × 10<tspan xml:space="preserve" dy="-7.2" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="7.2"> Pa</tspan></text>
+<rect x="70" y="334" width="760" height="40" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="361" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">V</text>
+<text xml:space="preserve" x="160" y="361" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">250 cm<tspan xml:space="preserve" dy="-7.2" font-size="14.04">3</tspan></text>
+<line x1="330" y1="358" x2="420" y2="358" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="375" y="349" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.2" font-size="10.14">−6</tspan></text>
+<text xml:space="preserve" x="445" y="361" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">2.50 × 10<tspan xml:space="preserve" dy="-7.2" font-size="14.04">−4</tspan><tspan xml:space="preserve" dy="7.2"> m</tspan><tspan xml:space="preserve" dy="-7.2" font-size="14.04">3</tspan></text>
+<rect x="70" y="380" width="760" height="40" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="407" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">V</text>
+<text xml:space="preserve" x="160" y="407" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">3.50 dm<tspan xml:space="preserve" dy="-7.2" font-size="14.04">3</tspan></text>
+<line x1="330" y1="404" x2="420" y2="404" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="375" y="395" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">× 10<tspan xml:space="preserve" dy="-5.2" font-size="10.14">−3</tspan></text>
+<text xml:space="preserve" x="445" y="407" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">3.50 × 10<tspan xml:space="preserve" dy="-7.2" font-size="14.04">−3</tspan><tspan xml:space="preserve" dy="7.2"> m</tspan><tspan xml:space="preserve" dy="-7.2" font-size="14.04">3</tspan></text>
+<rect x="70" y="426" width="760" height="40" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="453" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">T</text>
+<text xml:space="preserve" x="160" y="453" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">27 °C</text>
+<line x1="330" y1="450" x2="420" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="375" y="441" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">+ 273</text>
+<text xml:space="preserve" x="445" y="453" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">300 K</text>
+<rect x="50" y="506" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="538" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Remember 1 m<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> = 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> = 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">6</tspan><tspan xml:space="preserve" dy="6.6"> cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">. Convert the final answer to the unit asked for and give</tspan></text>
+<text xml:space="preserve" x="70" y="564" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">three significant figures.</text>
+</svg>

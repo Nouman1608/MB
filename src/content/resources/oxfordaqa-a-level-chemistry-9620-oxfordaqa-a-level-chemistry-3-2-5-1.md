@@ -56,6 +56,11 @@ A copper atom has a full 3d sub-level (3d¹⁰). On atoms alone, copper would no
 
 Zinc forms only Zn²⁺, which is [Ar] 3d¹⁰. Neither the atom nor its ion has an incomplete d sub-level, so zinc compounds are white and zinc has one oxidation state in its compounds. That is why the specification lists Ti to Cu, not the whole d block.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-1--01-incomplete-d-sublevel.webp" width="900" height="726" alt="Five rows of 3d orbital boxes. Ti4+ has 3d0 (empty), not incomplete, TiO2 is white. Ti3+ has one 3d electron, incomplete, coloured compounds. Fe3+ has five 3d electrons, one in each box, incomplete, coloured complexes. Cu2+ has nine 3d electrons, incomplete, coloured complexes such as blue [Cu(H2O)6]2+. Zn2+ has ten 3d electrons, all boxes full, not incomplete, white compounds, so zinc is not a transition metal." loading="lazy">
+  <figcaption>A transition metal atom or ion has an incomplete 3d sub-level: Ti³⁺, Fe³⁺ and Cu²⁺ do; Ti⁴⁺ and Zn²⁺ do not.</figcaption>
+</figure>
+
 ## The four characteristic properties
 
 Each property is studied in more detail later in section 3.2.5. Here you need to recognise them and give an example.

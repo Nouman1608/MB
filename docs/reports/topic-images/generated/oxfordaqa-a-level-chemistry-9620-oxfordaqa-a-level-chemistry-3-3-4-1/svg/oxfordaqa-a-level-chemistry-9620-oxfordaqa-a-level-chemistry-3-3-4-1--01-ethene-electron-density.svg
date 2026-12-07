@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why alkenes react with electrophiles</text>
+
+<rect x="50" y="110" width="470" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Ethene: the C=C bond</text>
+<ellipse cx="260" cy="330" rx="112" ry="40" fill="#f6e3d6" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="190.0" y1="335.0" x2="330.0" y2="335.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="190.0" y1="325.0" x2="330.0" y2="325.0" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="182.0" y1="316.1" x2="153.0" y2="265.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="182.0" y1="343.9" x2="153.0" y2="394.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="338.0" y1="316.1" x2="367.0" y2="265.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="338.0" y1="343.9" x2="367.0" y2="394.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="190" cy="330" r="16" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="190" y="337.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="330" cy="330" r="16" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="330" y="337.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="145" cy="252" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="145" y="259.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="145" cy="408" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="145" y="415.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="375" cy="252" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="375" y="259.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="375" cy="408" r="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="375" y="415.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<path d="M162,278 A55,55 0 0 0 162,382" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="86" y="336" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">120°</text>
+<text xml:space="preserve" x="260" y="450" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Shaded: 4 electrons, high electron density</text>
+<text xml:space="preserve" x="285" y="176" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">E<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">  (electrophile, electron pair acceptor)</tspan></text>
+<line x1="260" y1="190" x2="260" y2="282" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="276" y="240" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">attracted to the C=C</text>
+<text xml:space="preserve" x="285" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Trigonal planar around each carbon; rotation restricted</text>
+<text xml:space="preserve" x="590" y="168" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Reactive sites compared</text>
+<rect x="570" y="190" width="270" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="224" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Alkane</text>
+<text xml:space="preserve" x="705" y="244.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">no polar site: free radical substitution</text>
+<rect x="570" y="285" width="270" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="319" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Halogenoalkane</text>
+<text xml:space="preserve" x="705" y="339.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">δ+ carbon: nucleophile attacks</text>
+<rect x="570" y="380" width="270" height="80" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="414" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Alkene</text>
+<text xml:space="preserve" x="705" y="434.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">electron-rich C=C: electrophile attacks</text>
+<rect x="50" y="542" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">C=C contains four electrons between two carbons, a centre of high electron density, so</text>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">electron pair acceptors (electrophiles) are attracted to it. Nucleophiles are repelled.</text>
+</svg>

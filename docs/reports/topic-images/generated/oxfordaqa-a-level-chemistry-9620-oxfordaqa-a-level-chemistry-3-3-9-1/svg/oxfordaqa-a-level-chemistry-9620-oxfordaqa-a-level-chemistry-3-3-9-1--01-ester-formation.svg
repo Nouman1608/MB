@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 766" width="900" height="766" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="766" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Making and splitting esters</text>
+
+<rect x="50" y="110" width="800" height="220" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Esterification: carboxylic acid + alcohol ⇌ ester + water</text>
+<rect x="65" y="165" width="150" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="140" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">propanoic acid</text>
+<text xml:space="preserve" x="140" y="214.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">COOH</tspan></text>
+<text xml:space="preserve" x="232" y="207" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="250" y="165" width="100" height="70" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="300" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">methanol</text>
+<text xml:space="preserve" x="300" y="214.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">OH</tspan></text>
+<line x1="368" y1="191" x2="428" y2="191" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/><line x1="428" y1="209" x2="368" y2="209" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="440" y="165" width="110" height="70" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="495" y="194.20000000000002" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">CH</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">2</tspan><tspan xml:space="preserve" dy="-2.9">CO</tspan></text>
+<text xml:space="preserve" x="495" y="213.77500000000003" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">acid part</text>
+<rect x="551" y="183" width="34" height="34" rx="17" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="568" y="206" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<rect x="586" y="165" width="100" height="70" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="636" y="194.20000000000002" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan></text>
+<text xml:space="preserve" x="636" y="213.77500000000003" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">alcohol part</text>
+<text xml:space="preserve" x="704" y="207" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="722" y="165" width="110" height="70" rx="12" fill="#eef1f2" stroke="#4a5568" stroke-width="3"/>
+<text xml:space="preserve" x="777" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">water</text>
+<text xml:space="preserve" x="777" y="214.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan></text>
+<text xml:space="preserve" x="556" y="265" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ester link –COO–: methyl propanoate</text>
+<text xml:space="preserve" x="556" y="285" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">first word from the alcohol part, second word (-oate) from the acid part</text>
+<text xml:space="preserve" x="200" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">conc. H<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">SO</tspan><tspan xml:space="preserve" dy="2.8" font-size="10.92">4</tspan><tspan xml:space="preserve" dy="-2.8"> catalyst, warm</tspan></text>
+<rect x="50" y="345" width="800" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="381" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Hydrolysis of the ester CH<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">COOCH(CH</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4">)</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan></text>
+<rect x="65" y="395" width="370" height="96" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="250" y="426.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Dilute acid, reflux: incomplete</text>
+<text xml:space="preserve" x="250" y="447.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOCH(CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3"> + H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O ⇌</tspan></text>
+<text xml:space="preserve" x="250" y="467.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOH + (CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">CHOH</tspan></text>
+<rect x="465" y="395" width="370" height="96" rx="12" fill="#d6e8e4" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="650" y="426.875" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">NaOH(aq), reflux: complete</text>
+<text xml:space="preserve" x="650" y="447.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOCH(CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3"> + NaOH →</tspan></text>
+<text xml:space="preserve" x="650" y="467.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COONa + (CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">CHOH</tspan></text>
+<text xml:space="preserve" x="250" y="515" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">acid and alcohol can esterify again:</text>
+<text xml:space="preserve" x="250" y="534" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">an equilibrium mixture results</text>
+<text xml:space="preserve" x="650" y="515" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">RCOO<tspan xml:space="preserve" dy="-5.6" font-size="14.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.6"> does not react with the alcohol,</tspan></text>
+<text xml:space="preserve" x="650" y="534" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">so the ester cannot re-form</text>
+<text xml:space="preserve" x="450" y="566" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Then add dilute HCl to turn the carboxylate back into the free acid.</text>
+<rect x="50" y="622" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="654" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Esterification is reversible and acid-catalysed; a catalyst speeds both directions equally</text>
+<text xml:space="preserve" x="70" y="680" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">and does not change the yield. A higher yield needs excess of one reactant or removal of a</text>
+<text xml:space="preserve" x="70" y="706" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">product.</text>
+</svg>

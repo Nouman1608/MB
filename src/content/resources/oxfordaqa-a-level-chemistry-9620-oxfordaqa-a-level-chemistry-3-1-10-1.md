@@ -81,6 +81,11 @@ In every acid–base equilibrium, two pairs of species differ by exactly one H�
 
 Checking that each pair differs by one H⁺, and that each charge differs by one, is a fast way to confirm your identifications.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-1--01-conjugate-pairs.webp" width="900" height="790" alt="Conjugate acid-base pairs for CH3COOH plus H2O in equilibrium with CH3COO minus plus H3O plus. CH3COOH loses H plus to become CH3COO minus, and H2O gains H plus to become H3O plus. CH3COOH and H3O plus are the acids, H2O and CH3COO minus are the bases." loading="lazy">
+  <figcaption>CH₃COOH / CH₃COO⁻ and H₃O⁺ / H₂O are conjugate pairs: each pair differs by one H⁺.</figcaption>
+</figure>
+
 ## Species that can act as either: amphiprotic species
 
 A species with an H⁺ to give **and** a lone pair to accept another H⁺ can act as an acid or a base. Water is the most important example. Others are ions formed when a polyprotic acid has lost some, but not all, of its protons.

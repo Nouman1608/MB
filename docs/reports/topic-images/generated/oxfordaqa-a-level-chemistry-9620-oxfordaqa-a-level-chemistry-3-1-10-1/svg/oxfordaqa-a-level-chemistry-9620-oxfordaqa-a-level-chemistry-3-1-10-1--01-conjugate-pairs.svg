@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="790" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Conjugate acid–base pairs</text>
+
+<rect x="50" y="110" width="800" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="165" y="168" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Reactants</text>
+<text xml:space="preserve" x="735" y="168" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Products</text>
+<rect x="80" y="190" width="230" height="100" rx="14" fill="#f6e3d3" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="238" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="5.6" font-size="21.84">3</tspan><tspan xml:space="preserve" dy="-5.6">COOH</tspan></text>
+<text xml:space="preserve" x="195" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">acid in the forward reaction</text>
+<rect x="590" y="190" width="230" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="238" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="5.6" font-size="21.84">3</tspan><tspan xml:space="preserve" dy="-5.6">COO</tspan><tspan xml:space="preserve" dy="-11.2" font-size="28.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="705" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">base in the reverse reaction</text>
+<rect x="80" y="360" width="230" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="195" y="408" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="5.6" font-size="21.84">2</tspan><tspan xml:space="preserve" dy="-5.6">O</tspan></text>
+<text xml:space="preserve" x="195" y="440" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">base in the forward reaction</text>
+<rect x="590" y="360" width="230" height="100" rx="14" fill="#f6e3d3" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="705" y="408" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="5.6" font-size="21.84">3</tspan><tspan xml:space="preserve" dy="-5.6">O</tspan><tspan xml:space="preserve" dy="-11.2" font-size="28.4" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="705" y="440" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">acid in the reverse reaction</text>
+<line x1="320" y1="240" x2="580" y2="240" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="450" y="224" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">loses H<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="450" y="272" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">conjugate pair</text>
+<line x1="320" y1="410" x2="580" y2="410" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="450" y="394" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">gains H<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="450" y="442" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">conjugate pair</text>
+<text xml:space="preserve" x="450" y="520" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.8" font-size="18.72">3</tspan><tspan xml:space="preserve" dy="-4.8">COOH + H</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-4.8">O  ⇌  CH</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">3</tspan><tspan xml:space="preserve" dy="-4.8">COO</tspan><tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="9.6"> + H</tspan><tspan xml:space="preserve" dy="4.8" font-size="18.72">3</tspan><tspan xml:space="preserve" dy="-4.8">O</tspan><tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="450" y="560" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Each pair differs by one H<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6">; the acid is the proton donor and the base is the proton acceptor.</tspan></text>
+<text xml:space="preserve" x="450" y="590" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Charges: CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOH 0 → CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COO</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6"> −1 (falls by 1); H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O 0 → H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">O</tspan><tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6"> +1 (rises by 1).</tspan></text>
+<rect x="50" y="672" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="704" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">In the forward reaction CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">COOH is the acid and H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O the base; in the reverse reaction H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">O</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="70" y="730" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">is the acid and CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">COO</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> the base.</tspan></text>
+</svg>

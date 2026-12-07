@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ligand substitution with chloride ions</text>
+
+<rect x="50" y="110" width="800" height="510" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Chloride replaces water: octahedral, 6 to tetrahedral, 4</text>
+<line x1="190.0" y1="242.0" x2="190.0" y2="215.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="190.0" y1="278.0" x2="190.0" y2="305.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="172.0" y1="260.0" x2="143.0" y2="260.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="208.0" y1="260.0" x2="237.0" y2="260.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M178.75548914402037,274.0556385699746 L162.372865332881,281.7276698590331 L174.86676628396944,291.7227906199039 Z" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<line x1="201.9" y1="243.0" x2="204.0" y2="244.7" stroke="#1e2a44" stroke-width="2.5"/><line x1="202.5" y1="240.1" x2="206.7" y2="243.4" stroke="#1e2a44" stroke-width="2.5"/><line x1="203.2" y1="237.1" x2="209.4" y2="242.1" stroke="#1e2a44" stroke-width="2.5"/><line x1="203.8" y1="234.2" x2="212.2" y2="240.8" stroke="#1e2a44" stroke-width="2.5"/><line x1="204.5" y1="231.2" x2="214.9" y2="239.6" stroke="#1e2a44" stroke-width="2.5"/><line x1="205.1" y1="228.3" x2="217.6" y2="238.3" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="190" cy="198" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="202.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="190" cy="322" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="326.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="126" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="126" y="264.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="254" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="254" y="264.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="158" cy="300" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="158" y="304.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="222" cy="220" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="222" y="224.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="190" cy="260" r="19" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="267" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">M</text>
+<line x1="700.0" y1="242.0" x2="700.0" y2="219.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="685.2" y1="270.2" x2="662.0" y2="286.3" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M714.799459449588,270.24577961894556 L733.4690529114133,292.900967893035 L742.5764125726981,279.7458928267345 Z" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<line x1="718.9" y1="252.8" x2="719.7" y2="255.4" stroke="#1e2a44" stroke-width="2.5"/><line x1="720.6" y1="250.9" x2="722.2" y2="256.0" stroke="#1e2a44" stroke-width="2.5"/><line x1="722.3" y1="249.0" x2="724.6" y2="256.7" stroke="#1e2a44" stroke-width="2.5"/><line x1="724.0" y1="247.1" x2="727.1" y2="257.3" stroke="#1e2a44" stroke-width="2.5"/><line x1="725.7" y1="245.2" x2="729.6" y2="258.0" stroke="#1e2a44" stroke-width="2.5"/><line x1="727.4" y1="243.3" x2="732.1" y2="258.6" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="700" cy="202" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="700" y="207.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="648" cy="296" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="648" y="301.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="752" cy="296" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="752" y="301.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="746" cy="246" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="746" y="251.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="700" cy="260" r="19" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="700" y="267" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">M</text>
+<text xml:space="preserve" x="190" y="358" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">[Co(H<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">O)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">6</tspan><tspan xml:space="preserve" dy="-3.8">]</tspan><tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="700" y="358" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">[CoCl<tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8">]</tspan><tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2−</tspan></text>
+<circle cx="100" cy="180" r="16" fill="#e8a3b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="124" y="186" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">pink</text>
+<circle cx="610" cy="180" r="16" fill="#3f6fc0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="634" y="186" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">blue</text>
+<text xml:space="preserve" x="445" y="246" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 4Cl<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<line x1="375" y1="259" x2="515" y2="259" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/><line x1="515" y1="277" x2="375" y2="277" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="445" y="304" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">+ 6H<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">O (reverse)</tspan></text>
+<line x1="190.0" y1="452.0" x2="190.0" y2="425.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="190.0" y1="488.0" x2="190.0" y2="515.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="172.0" y1="470.0" x2="143.0" y2="470.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="208.0" y1="470.0" x2="237.0" y2="470.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M178.75548914402037,484.0556385699746 L162.372865332881,491.7276698590331 L174.86676628396944,501.7227906199039 Z" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<line x1="201.9" y1="453.0" x2="204.0" y2="454.7" stroke="#1e2a44" stroke-width="2.5"/><line x1="202.5" y1="450.1" x2="206.7" y2="453.4" stroke="#1e2a44" stroke-width="2.5"/><line x1="203.2" y1="447.1" x2="209.4" y2="452.1" stroke="#1e2a44" stroke-width="2.5"/><line x1="203.8" y1="444.2" x2="212.2" y2="450.8" stroke="#1e2a44" stroke-width="2.5"/><line x1="204.5" y1="441.2" x2="214.9" y2="449.6" stroke="#1e2a44" stroke-width="2.5"/><line x1="205.1" y1="438.3" x2="217.6" y2="448.3" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="190" cy="408" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="412.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="190" cy="532" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="536.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="126" cy="470" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="126" y="474.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="254" cy="470" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="254" y="474.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="158" cy="510" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="158" y="514.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="222" cy="430" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="222" y="434.9" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="190" cy="470" r="19" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="190" y="477" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">M</text>
+<line x1="700.0" y1="452.0" x2="700.0" y2="429.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="685.2" y1="480.2" x2="662.0" y2="496.3" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M714.799459449588,480.24577961894556 L733.4690529114133,502.900967893035 L742.5764125726981,489.7458928267345 Z" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<line x1="718.9" y1="462.8" x2="719.7" y2="465.4" stroke="#1e2a44" stroke-width="2.5"/><line x1="720.6" y1="460.9" x2="722.2" y2="466.0" stroke="#1e2a44" stroke-width="2.5"/><line x1="722.3" y1="459.0" x2="724.6" y2="466.7" stroke="#1e2a44" stroke-width="2.5"/><line x1="724.0" y1="457.1" x2="727.1" y2="467.3" stroke="#1e2a44" stroke-width="2.5"/><line x1="725.7" y1="455.2" x2="729.6" y2="468.0" stroke="#1e2a44" stroke-width="2.5"/><line x1="727.4" y1="453.3" x2="732.1" y2="468.6" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="700" cy="412" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="700" y="417.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="648" cy="506" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="648" y="511.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="752" cy="506" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="752" y="511.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="746" cy="456" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="746" y="461.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="700" cy="470" r="19" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="700" y="477" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">M</text>
+<text xml:space="preserve" x="190" y="568" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">[Cu(H<tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">O)</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">6</tspan><tspan xml:space="preserve" dy="-3.8">]</tspan><tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2+</tspan></text>
+<text xml:space="preserve" x="700" y="568" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">[CuCl<tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8">]</tspan><tspan xml:space="preserve" dy="-7.6" font-size="18.5" font-weight="700">2−</tspan></text>
+<circle cx="100" cy="390" r="16" fill="#4a90d9" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="124" y="396" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">blue</text>
+<circle cx="610" cy="390" r="16" fill="#e6d24a" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="634" y="396" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">yellow</text>
+<text xml:space="preserve" x="445" y="456" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 4Cl<tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<line x1="375" y1="469" x2="515" y2="469" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/><line x1="515" y1="487" x2="375" y2="487" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="445" y="514" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">+ 6H<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">O (reverse)</tspan></text>
+<text xml:space="preserve" x="70" y="606" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">M = metal ion (Co<tspan xml:space="preserve" dy="-5.6" font-size="13.7" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="5.6"> or Cu</tspan><tspan xml:space="preserve" dy="-5.6" font-size="13.7" font-weight="700">2+</tspan><tspan xml:space="preserve" dy="5.6">); O = oxygen donor atom of H</tspan><tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">O; Cl = chloride ligand</tspan></text>
+<rect x="50" y="652" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="684" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> is larger than H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O, so only four fit round the metal ion: the co-ordination number</tspan></text>
+<text xml:space="preserve" x="70" y="710" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">falls from 6 to 4, the shape changes from octahedral to tetrahedral, and the overall charge</text>
+<text xml:space="preserve" x="70" y="736" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">changes because each Cl<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> is 1−. Adding water reverses the change.</tspan></text>
+</svg>

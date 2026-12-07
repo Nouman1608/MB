@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 816" width="900" height="816" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="816" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Test tube tests for functional groups</text>
+
+<rect x="40" y="110" width="820" height="44" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="139" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Group</text>
+<text xml:space="preserve" x="223" y="139" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Reagent and method</text>
+<text xml:space="preserve" x="418" y="139" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Positive result</text>
+<text xml:space="preserve" x="708" y="139" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Negative result</text>
+<rect x="40" y="162" width="820" height="88" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="212" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">C=C (alkene)</text>
+<text xml:space="preserve" x="223" y="200" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">bromine water,</text>
+<text xml:space="preserve" x="223" y="220" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">shake</text>
+<circle cx="430" cy="206" r="13" fill="#e8912d" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="448" y1="206" x2="468" y2="206" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="488" cy="206" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="512" y="212" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">orange → colourless</text>
+<text xml:space="preserve" x="708" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stays orange</text>
+<rect x="40" y="254" width="820" height="88" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="292" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Primary or</text>
+<text xml:space="preserve" x="63" y="312" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">secondary alcohol</text>
+<text xml:space="preserve" x="223" y="292" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">acidified K<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">Cr</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">O</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">7</tspan><tspan xml:space="preserve" dy="-3.1">,</tspan></text>
+<text xml:space="preserve" x="223" y="312" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">warm (water bath)</text>
+<circle cx="430" cy="298" r="13" fill="#e8912d" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="448" y1="298" x2="468" y2="298" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="488" cy="298" r="13" fill="#4c9a4c" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="512" y="304" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">orange → green</text>
+<text xml:space="preserve" x="708" y="304" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stays orange</text>
+<rect x="40" y="346" width="820" height="88" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="396" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Aldehyde</text>
+<text xml:space="preserve" x="223" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Fehling's solution,</text>
+<text xml:space="preserve" x="223" y="404" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">warm</text>
+<circle cx="430" cy="390" r="13" fill="#3f7fd0" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="448" y1="390" x2="468" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="488" cy="390" r="13" fill="#b5301e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="512" y="396" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">blue → red precipitate</text>
+<text xml:space="preserve" x="708" y="396" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stays blue</text>
+<rect x="40" y="438" width="820" height="88" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="488" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Aldehyde</text>
+<text xml:space="preserve" x="223" y="476" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Tollens' reagent,</text>
+<text xml:space="preserve" x="223" y="496" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">warm</text>
+<circle cx="430" cy="482" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="448" y1="482" x2="468" y2="482" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="488" cy="482" r="13" fill="#c3c8cc" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="512" y="488" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">silver mirror</text>
+<text xml:space="preserve" x="708" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no silver mirror</text>
+<rect x="40" y="530" width="820" height="88" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="63" y="580" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Carboxylic acid</text>
+<text xml:space="preserve" x="223" y="568" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Na<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">CO</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">3</tspan><tspan xml:space="preserve" dy="-3.1"> (or NaHCO</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">3</tspan><tspan xml:space="preserve" dy="-3.1">)</tspan></text>
+<text xml:space="preserve" x="223" y="588" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">solution</text>
+<text xml:space="preserve" x="418" y="568" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">effervescence;</text>
+<text xml:space="preserve" x="418" y="588" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">CO<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3"> turns limewater milky</tspan></text>
+<text xml:space="preserve" x="708" y="580" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no fizzing</text>
+<rect x="50" y="672" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="704" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Test order: sodium carbonate (acid), Fehling's or Tollens' (aldehyde), bromine water</text>
+<text xml:space="preserve" x="70" y="730" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(alkene), then acidified dichromate(VI) (primary or secondary alcohol, now that aldehydes</text>
+<text xml:space="preserve" x="70" y="756" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">are excluded). Warm in a water bath, never a naked flame.</text>
+</svg>

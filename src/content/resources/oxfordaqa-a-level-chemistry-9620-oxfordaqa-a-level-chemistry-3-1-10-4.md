@@ -151,6 +151,11 @@ Ethanoic acid has Ka = 1.74 × 10⁻⁵ mol dm⁻³. Compare the pH of 0.100 and
 
 The pH rises by **0.50**, not by 1.00 as it would for hydrochloric acid. Diluting by a factor of ten cuts [H⁺] only by √10. The percentage dissociated rises from 1.3 % to 4.2 %, which is Le Chatelier's principle at work: fewer particles per dm³ favours the side with more particles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-4--01-dilution-ph-rise.webp" width="900" height="790" alt="Bar chart of the rise in pH on dilution. For a tenfold dilution the pH of a strong acid rises by 1.0 and that of a weak acid by about 0.5. For a hundredfold dilution the strong acid pH rises by 2.0 and the weak acid by about 1.0." loading="lazy">
+  <figcaption>Weak acid: the pH rises by about 0.5 per tenfold dilution (strong acid: 1.0), because [H⁺] ∝ √c. Ka is unchanged.</figcaption>
+</figure>
+
 ## Comparing two weak acids
 
 At the **same concentration**, the acid with the larger Ka has the higher [H⁺] and so the lower pH. Because pH = ½pKa − ½log₁₀[HA], two acids at equal concentration differ in pH by **half** their difference in pKa.

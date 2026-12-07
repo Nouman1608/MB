@@ -88,6 +88,11 @@ Chain of reasoning for full marks:
 
 **Comparison experiment (synoptic):** warm each halogenoalkane with aqueous ethanolic silver nitrate. The order of precipitates appearing is AgI (yellow) first, then AgBr (cream), then AgCl (white).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-3-1--01-bond-enthalpy.webp" width="900" height="656" alt="Horizontal bars of mean bond enthalpy in kilojoules per mole: C-F 467, slowest; C-Cl 346, slow; C-Br 290, faster; C-I 228, fastest. The weakest bond, C-I, reacts fastest, because less energy is needed to break it so the activation energy is lower. C-I is the least polar C-X bond, so polarity is not the controlling factor." loading="lazy">
+  <figcaption>Nucleophilic substitution: the weaker the carbon–halogen bond, the faster the reaction (C–I fastest).</figcaption>
+</figure>
+
 ## Exam traps
 
 - Cyanide attacks through **carbon**, not nitrogen.

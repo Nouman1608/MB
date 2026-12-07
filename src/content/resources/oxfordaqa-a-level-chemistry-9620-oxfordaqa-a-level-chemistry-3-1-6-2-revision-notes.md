@@ -53,6 +53,11 @@ These notes condense **3.1.6.2 Maxwell–Boltzmann distribution** from the Oxfor
 | Never meets the energy axis | Some molecules always have very high energies |
 | Fixed area | Number of molecules is fixed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-2--01-labelled-curve.webp" width="900" height="770" alt="Maxwell-Boltzmann curve of number of molecules against energy. The curve starts at the origin, has a single peak at the most probable energy, has a mean energy to the right of the peak, and a long tail that approaches the axis without meeting it. A vertical line marks the activation energy and the area to its right is shaded to show molecules with energy at least equal to the activation energy." loading="lazy">
+  <figcaption>Maxwell–Boltzmann curve: area under it is the total number of molecules; the shaded area beyond Eₐ is the molecules able to react.</figcaption>
+</figure>
+
 ## Axis labels
 
 - x-axis: **energy**.

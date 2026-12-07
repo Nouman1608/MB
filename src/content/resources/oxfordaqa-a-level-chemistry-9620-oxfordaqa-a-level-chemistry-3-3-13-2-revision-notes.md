@@ -59,6 +59,11 @@ These notes condense **3.3.13.2 Proteins** from the OxfordAQA International AS a
 
 Example: Gly–Ala–Ser = H₂N–CH₂–CO–NH–CH(CH₃)–CO–NH–CH(CH₂OH)–COOH, Mr 75.0 + 89.0 + 105.0 − 36.0 = 233.0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-2--01-gly-ala-ser.webp" width="900" height="694" alt="The tripeptide Gly-Ala-Ser drawn as three boxes: glycine H2N-CH2-CO, alanine NH-CH(CH3)-CO and serine NH-CH(CH2OH)-COOH, with a peptide link CO-NH between each pair. Its Mr is 75.0 plus 89.0 plus 105.0 equals 269.0, minus 2 times 18.0 for two water molecules, giving 233.0." loading="lazy">
+  <figcaption>Gly–Ala–Ser has two peptide links, so two H₂O are lost: Mr = 269.0 − 36.0 = 233.0.</figcaption>
+</figure>
+
 ## Hydrolysis
 
 - Water adds across each C–N bond in the peptide links: C gets –OH, N gets –H.
@@ -99,6 +104,11 @@ Example: Gly–Ala–Ser = H₂N–CH₂–CO–NH–CH(CH₃)–CO–NH–CH(CH
 | 7.2 | 1.8 | 0.25 |
 | 7.2 | 3.6 | 0.50 |
 | 7.2 | 5.4 | 0.75 |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-2--02-tlc-rf.webp" width="900" height="694" alt="A TLC plate with a baseline, three spots and a solvent front 7.2 cm above the baseline. Spots at 1.8 cm, 3.6 cm and 5.4 cm give Rf values of 0.25, 0.50 and 0.75, each worked out as distance moved by the spot divided by 7.2." loading="lazy">
+  <figcaption>Rf = distance moved by the spot ÷ distance moved by the solvent front, both measured from the baseline.</figcaption>
+</figure>
 
 ## Identifying amino acids from a chromatogram
 

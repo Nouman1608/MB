@@ -58,6 +58,11 @@ Some structural facts you already know from other sections fit with this:
 - **Restricted rotation.** The double bond prevents rotation, which is why alkenes can show E/Z isomerism (see the [introduction to organic chemistry](/resources/oxfordaqa-a-level-chemistry-introduction-to-organic-chemistry/)).
 - **Bond enthalpy.** One data set gives mean bond enthalpies of 612 kJ mol⁻¹ for C=C and 348 kJ mol⁻¹ for C–C. The double bond is stronger than a single bond but **less than twice as strong** (2 × 348 = 696). Converting C=C into C–C during addition breaks only part of the double bond, which needs less energy than breaking a whole C–C bond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-1--01-ethene-electron-density.webp" width="900" height="660" alt="Displayed formula of ethene with each carbon bonded to two hydrogens at about 120 degrees, trigonal planar. The C=C region is shaded to show four electrons, a centre of high electron density, with an electrophile E+ attracted towards it. A panel compares reactive sites: alkanes have no polar site and undergo free radical substitution, halogenoalkanes have a delta-plus carbon attacked by nucleophiles, and alkenes have an electron-rich C=C attacked by electrophiles." loading="lazy">
+  <figcaption>The electron-rich C=C attracts electrophiles; each carbon is trigonal planar with bond angles of about 120°.</figcaption>
+</figure>
+
 ## Why electrophiles, not nucleophiles
 
 An **electrophile** is an **electron pair acceptor**. It is either positively charged or has a δ+ atom, so it is attracted to regions of high electron density. A nucleophile is the opposite: an electron pair donor, attracted to electron-deficient atoms.

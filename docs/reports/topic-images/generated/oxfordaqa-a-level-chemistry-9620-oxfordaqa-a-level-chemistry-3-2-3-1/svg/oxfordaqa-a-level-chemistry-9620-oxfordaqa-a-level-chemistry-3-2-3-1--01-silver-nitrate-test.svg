@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 686" width="900" height="686" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="686" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Silver nitrate test for halide ions</text>
+
+<rect x="50" y="120" width="800" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="149" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Halide</text>
+<text xml:space="preserve" x="204" y="149" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Precipitate with AgNO<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="484" y="149" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Dilute NH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="674" y="149" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Concentrated NH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<rect x="50" y="176" width="800" height="66" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="220" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">F<tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="204" y="216" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">none (AgF is soluble)</text>
+<text xml:space="preserve" x="484" y="216" font-size="19" font-weight="700" fill="#4a5568" text-anchor="start">n/a</text>
+<text xml:space="preserve" x="674" y="216" font-size="19" font-weight="700" fill="#4a5568" text-anchor="start">n/a</text>
+<rect x="50" y="252" width="800" height="66" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="296" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">Cl<tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<circle cx="218" cy="285" r="19" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="248" y="292" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">White AgCl</text>
+<text xml:space="preserve" x="484" y="292" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Dissolves</text>
+<text xml:space="preserve" x="674" y="292" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Dissolves</text>
+<rect x="50" y="328" width="800" height="66" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="372" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">Br<tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<circle cx="218" cy="361" r="19" fill="#f1e6b0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="248" y="368" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Cream AgBr</text>
+<text xml:space="preserve" x="484" y="368" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Stays</text>
+<text xml:space="preserve" x="674" y="368" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Dissolves</text>
+<rect x="50" y="404" width="800" height="66" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="448" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">I<tspan xml:space="preserve" dy="-10.4" font-size="26.4" font-weight="700">−</tspan></text>
+<circle cx="218" cy="437" r="19" fill="#f0d43a" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="248" y="444" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Yellow AgI</text>
+<text xml:space="preserve" x="484" y="444" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Stays</text>
+<text xml:space="preserve" x="674" y="444" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Stays</text>
+<text xml:space="preserve" x="70" y="508" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Ag<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="8">(aq) + X</tspan><tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="8">(aq) → AgX(s)</tspan></text>
+<text xml:space="preserve" x="70" y="536" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Add dilute nitric acid first (never hydrochloric acid), then silver nitrate solution, then ammonia.</text>
+<rect x="50" y="568" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Ammonia tells the three apart: AgCl dissolves in dilute and concentrated NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">, AgBr only in</tspan></text>
+<text xml:space="preserve" x="70" y="626" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">concentrated NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">, and AgI in neither. AgCl(s) + 2NH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">(aq) → [Ag(NH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">)</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">]</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">(aq) + Cl</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6">(aq).</tspan></text>
+</svg>

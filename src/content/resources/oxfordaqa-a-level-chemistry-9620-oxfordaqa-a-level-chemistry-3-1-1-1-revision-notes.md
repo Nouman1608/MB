@@ -46,6 +46,11 @@ These notes condense **3.1.1.1 Fundamental particles** from the OxfordAQA Intern
 | Neutral atom | Equal numbers of protons and electrons, so the charges cancel |
 | Ion | Species in which the numbers of protons and electrons differ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-1-1--01-three-particles.webp" width="900" height="660" alt="An atom drawn not to scale: a small nucleus containing protons (charge plus one) and neutrons (charge zero), surrounded by a dashed region containing electrons (charge minus one). A table gives proton charge +1 and mass 1, neutron charge 0 and mass 1, electron charge -1 and mass 1/1840." loading="lazy">
+  <figcaption>Proton +1 and 1, neutron 0 and 1, electron −1 and about 1/1840; the mass is in the nucleus, the volume is the electron space.</figcaption>
+</figure>
+
 ## Numbers worth knowing
 
 - Proton to electron mass ratio is about 1836, so the electron's relative mass is written 1/1836 or about 1/1840.

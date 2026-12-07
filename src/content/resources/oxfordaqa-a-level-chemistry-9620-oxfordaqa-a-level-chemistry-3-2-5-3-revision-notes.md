@@ -69,6 +69,11 @@ These notes condense **3.2.5.3 Shapes of complex ions** from the OxfordAQA Inter
 | [Cr(C₂O₄)₃]³⁻ | 6 | octahedral |
 | [Cu(EDTA)]²⁻ | 6 | octahedral |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-3--01-four-shapes.webp" width="900" height="902" alt="Four panels showing the shapes of complex ions with a metal ion M at the centre and ligands L. Octahedral: co-ordination number 6, 90 degrees, for example [Fe(H2O)6]2+. Tetrahedral: co-ordination number 4, 109.5 degrees, for example [CuCl4]2-. Square planar: co-ordination number 4, 90 degrees, for example [Pt(NH3)2Cl2]. Linear: co-ordination number 2, 180 degrees, for example [Ag(NH3)2]+." loading="lazy">
+  <figcaption>The four shapes of complex ions: octahedral (6, 90°), tetrahedral (4, 109.5°), square planar (4, 90°) and linear (2, 180°).</figcaption>
+</figure>
+
 ## Isomer counting
 
 | Type of complex | Stereoisomers | Why |

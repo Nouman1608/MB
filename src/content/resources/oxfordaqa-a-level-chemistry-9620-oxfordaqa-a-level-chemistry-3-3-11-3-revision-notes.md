@@ -60,6 +60,11 @@ These notes condense **3.3.11.3 Nucleophilic properties** of amines from the Oxf
 - Excess RX → mainly quaternary salt.
 - The sequence stops at R₄N⁺: no lone pair left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-11-3--01-amine-sequence.webp" width="900" height="631" alt="Successive substitution of ammonia with a halogenoalkane RX. Each box shows the product and the example with bromoethane: primary amine RNH2, CH3CH2NH2; secondary amine R2NH, (CH3CH2)2NH; tertiary amine R3N, (CH3CH2)3N; and quaternary ammonium salt R4N+X-, (CH3CH2)4N+Br-. Arrows labelled plus RX link them. Excess ammonia gives mainly the primary amine and excess RX gives mainly the quaternary salt. The sequence stops at R4N+ because no lone pair is left on nitrogen." loading="lazy">
+  <figcaption>Ammonia reacts with a halogenoalkane in repeated substitutions, ending at the quaternary ammonium salt, which has no lone pair left.</figcaption>
+</figure>
+
 ## Mechanism checklist: substitution
 
 1. Lone pair on N → δ+ carbon of C–X.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The mole links mass, amount and number of particles</text>
+
+<rect x="50" y="170" width="170" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="135" y="210" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">7.10 g Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="135" y="236" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">mass</text>
+<rect x="260" y="170" width="170" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="345" y="210" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">0.100 mol Cl<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="345" y="236" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">amount of Cl<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan></text>
+<rect x="470" y="170" width="170" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="555" y="210" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">0.200 mol Cl atoms</text>
+<text xml:space="preserve" x="555" y="236" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">amount of atoms</text>
+<rect x="680" y="170" width="170" height="86" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="765" y="210" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1.20 × 10<tspan xml:space="preserve" dy="-6.8" font-size="13.26">23</tspan><tspan xml:space="preserve" dy="6.8"> atoms</tspan></text>
+<text xml:space="preserve" x="765" y="236" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">number of atoms</text>
+<line x1="223" y1="213" x2="257" y2="213" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="240" y="130" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">÷ Mr</text>
+<text xml:space="preserve" x="240" y="154" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">÷ 71.0</text>
+<line x1="433" y1="213" x2="467" y2="213" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="130" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">× 2</text>
+<text xml:space="preserve" x="450" y="154" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">2 Cl per Cl<tspan xml:space="preserve" dy="2.6" font-size="10.14">2</tspan></text>
+<line x1="643" y1="213" x2="677" y2="213" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="660" y="130" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">× L</text>
+<text xml:space="preserve" x="660" y="154" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">6.02 × 10<tspan xml:space="preserve" dy="-5.2" font-size="10.14">23</tspan></text>
+<rect x="50" y="300" width="800" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="336" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Equations to choose from</text>
+<text xml:space="preserve" x="70" y="372" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Mass:</text>
+<text xml:space="preserve" x="190" y="372" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">n = m ÷ Mr</text>
+<text xml:space="preserve" x="70" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Particles:</text>
+<text xml:space="preserve" x="190" y="402" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">N = n × L, with L = 6.02 × 10<tspan xml:space="preserve" dy="-6.8" font-size="13.26">23</tspan><tspan xml:space="preserve" dy="6.8"> mol</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">−1</tspan></text>
+<text xml:space="preserve" x="70" y="432" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Solution:</text>
+<text xml:space="preserve" x="190" y="432" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">n = c × V (V in dm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8">)</tspan></text>
+<rect x="50" y="472" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="504" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Always name the particle: 7.10 g of Cl<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> (Mr 71.0) is 0.100 mol of Cl</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">, but 0.200 mol of Cl</tspan></text>
+<text xml:space="preserve" x="70" y="530" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">atoms, because each molecule has two atoms.</text>
+</svg>

@@ -74,6 +74,11 @@ The total number of pairs fixes the arrangement of the charge clouds; the number
 | 6 | 5 : 1 | Square pyramidal | Just under 90° | BrF₅ |
 | 6 | 4 : 2 | Square planar | 90° | XeF₄ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-5--01-four-pairs-bond-angles.webp" width="900" height="650" alt="Three molecules each with four electron pairs. NH4+ has four bonding pairs and no lone pair and is tetrahedral with bond angle 109.5 degrees. NH3 has three bonding pairs and one lone pair and is pyramidal with angle 107 degrees. H2O has two bonding pairs and two lone pairs and is bent with angle 104.5 degrees. Lone pairs are drawn as pairs of dots." loading="lazy">
+  <figcaption>Four electron pairs: NH₄⁺ 109.5° (tetrahedral), NH₃ 107° (pyramidal), H₂O 104.5° (bent).</figcaption>
+</figure>
+
 ## Why lone pairs change bond angles
 
 A lone pair is held by only one nucleus, so it sits closer to the central atom and spreads out more than a bonding pair, which is pulled out between two nuclei. It therefore repels the other pairs more strongly. Each lone pair pushes the bonding pairs closer together, and a common working rule at this level is a reduction of about 2.5° per lone pair in the four-pair family: 109.5° → 107° → 104.5°.

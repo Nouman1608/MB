@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Metallic bonding in magnesium</text>
+
+<rect x="50" y="110" width="800" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="100" y="150" width="520" height="320" rx="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="8 6"/>
+<circle cx="150" cy="210" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="150" y="218" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="210" cy="194" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="199" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="210" cy="226" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="231" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="270" cy="210" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="270" y="218" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="330" cy="194" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="199" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="330" cy="226" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="231" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="390" cy="210" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="390" y="218" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="450" cy="194" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="199" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="450" cy="226" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="231" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="510" cy="210" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="510" y="218" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="570" cy="194" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="199" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="570" cy="226" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="231" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="150" cy="310" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="150" y="318" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="210" cy="294" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="299" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="210" cy="326" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="331" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="270" cy="310" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="270" y="318" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="330" cy="294" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="299" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="330" cy="326" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="331" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="390" cy="310" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="390" y="318" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="450" cy="294" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="299" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="450" cy="326" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="331" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="510" cy="310" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="510" y="318" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="570" cy="294" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="299" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="570" cy="326" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="331" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="150" cy="410" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="150" y="418" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="210" cy="394" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="399" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="210" cy="426" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="210" y="431" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="270" cy="410" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="270" y="418" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="330" cy="394" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="399" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="330" cy="426" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="330" y="431" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="390" cy="410" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="390" y="418" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="450" cy="394" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="399" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="450" cy="426" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="450" y="431" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="510" cy="410" r="30" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="510" y="418" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2+</text>
+<circle cx="570" cy="394" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="399" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<circle cx="570" cy="426" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="570" y="431" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">−</text>
+<rect x="650" y="170" width="190" height="150" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="682" cy="205" r="16" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="710" y="211" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Mg<tspan xml:space="preserve" dy="-6" font-size="11.7">2+</tspan><tspan xml:space="preserve" dy="6"> ion</tspan></text>
+<circle cx="682" cy="250" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="710" y="256" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">delocalised</text>
+<text xml:space="preserve" x="710" y="276" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">electron</text>
+<text xml:space="preserve" x="70" y="140" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Part of a magnesium lattice: 12 ions, 24 electrons</text>
+<text xml:space="preserve" x="650" y="360" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">12 × (2+) = 24+</text>
+<text xml:space="preserve" x="650" y="384" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">24 × (1−) = 24−</text>
+<text xml:space="preserve" x="650" y="408" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Overall: neutral</text>
+<rect x="50" y="512" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Metallic bonding is the attraction between delocalised electrons and positive ions arranged</text>
+<text xml:space="preserve" x="70" y="570" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">in a lattice. Magnesium releases two electrons per atom, so the ratio is 2 electrons to each</text>
+<text xml:space="preserve" x="70" y="596" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">2+ ion.</text>
+</svg>

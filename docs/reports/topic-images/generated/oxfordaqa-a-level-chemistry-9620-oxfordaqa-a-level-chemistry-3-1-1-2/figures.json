@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-1-2--01-tof-five-stages.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## The time of flight mass spectrometer",
+  "alt": "Five boxes joined by arrows: 1 ionisation, the gaseous sample becomes positive ions, X(g) plus e- giving X+(g) plus 2e-; 2 acceleration, an electric field gives all ions the same kinetic energy; 3 ion drift, no field, constant speed, lighter ions arrive first; 4 detection, each ion gains an electron and the current shows how many ions; 5 analysis, flight times give m/z and currents give abundances. A note explains that KE equals half m v squared, so with equal kinetic energy lighter ions are faster.",
+  "caption": "The five stages of a time of flight mass spectrometer: ionisation, acceleration, ion drift, detection, analysis.",
+  "bytes": 99226
+ }
+]

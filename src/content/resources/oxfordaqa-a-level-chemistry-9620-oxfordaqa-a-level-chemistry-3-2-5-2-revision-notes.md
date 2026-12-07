@@ -55,6 +55,11 @@ The [substitution reactions study guide](/resources/oxfordaqa-a-level-chemistry-
 
 **Reversibility:** adding water to [CoCl₄]²⁻ shifts the equilibrium back and the pink colour returns.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-2--01-chloride-substitution.webp" width="900" height="796" alt="Two rows. Cobalt: octahedral [Co(H2O)6]2+ (pink) reacts with 4 chloride ions in an equilibrium giving tetrahedral [CoCl4]2- (blue) and 6 water molecules. Copper: octahedral [Cu(H2O)6]2+ (blue) reacts with 4 chloride ions in an equilibrium giving tetrahedral [CuCl4]2- (yellow) and 6 water molecules. The co-ordination number falls from 6 to 4." loading="lazy">
+  <figcaption>Chloride replaces water: [Co(H₂O)₆]²⁺ pink to [CoCl₄]²⁻ blue, and [Cu(H₂O)₆]²⁺ blue to [CuCl₄]²⁻ yellow; co-ordination number 6 to 4.</figcaption>
+</figure>
+
 ## Chelating ligands
 
 | Ligand | Donor atoms | Bonds formed | Number needed for co-ordination number 6 |

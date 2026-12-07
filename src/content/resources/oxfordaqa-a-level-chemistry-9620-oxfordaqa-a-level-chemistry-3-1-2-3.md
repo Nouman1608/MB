@@ -67,6 +67,11 @@ A useful memory aid for volumes: 1 m³ = 1000 dm³ = 1 000 000 cm³. Because a c
 
 Rearrange before substituting. This keeps the working clear and makes errors easier to spot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-3--01-si-conversion-card.webp" width="900" height="624" alt="The ideal gas equation pV = nRT with SI units: pressure in pascals, volume in cubic metres, amount in moles, R equal to 8.31 joules per kelvin per mole and temperature in kelvin. A conversion card shows 101 kPa becomes 1.01 times 10 to the 5 Pa, 250 cm3 becomes 2.50 times 10 to the minus 4 m3, 3.50 dm3 becomes 3.50 times 10 to the minus 3 m3, and 27 degrees Celsius becomes 300 K." loading="lazy">
+  <figcaption>Convert to SI before using pV = nRT: 101 kPa, 250 cm³, 3.50 dm³ and 27 °C.</figcaption>
+</figure>
+
 ## Worked example 1: volume of a gas
 
 **Question.** Calculate the volume, in cm³, occupied by 0.0500 mol of a gas at 25 °C and 101 kPa. (R = 8.31 J K⁻¹ mol⁻¹)

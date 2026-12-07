@@ -99,6 +99,11 @@ The C₅H₁₀ alkenes are pent-1-ene, pent-2-ene (E and Z), 2-methylbut-1-ene,
 | CH₂Cl vs CH₂OH | CH₂Cl | (Cl, H, H) beats (O, H, H) |
 | OH vs CH₂Br | OH | first atom O (8) beats C (6) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-3--01-e-z-but-2-ene.webp" width="900" height="780" alt="Two drawings of but-2-ene with a C=C double bond and a CH3 and an H on each carbon. In Z-but-2-ene the two CH3 groups, which have the higher priority, are on the same side. In E-but-2-ene they are on opposite sides. CIP rules: higher atomic number wins at the first point of difference; if tied compare the atoms further out; same side is Z, opposite sides is E. E-Z isomerism needs two different groups on each C=C carbon." loading="lazy">
+  <figcaption>Z- and E-but-2-ene: higher-priority groups on the same side (Z) or opposite sides (E) of the C=C bond.</figcaption>
+</figure>
+
 ## Exam traps
 
 - "Same formula, different structure" is not a definition. Say molecular and structural.

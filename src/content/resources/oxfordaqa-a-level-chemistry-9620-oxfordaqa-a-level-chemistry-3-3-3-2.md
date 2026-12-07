@@ -48,6 +48,11 @@ The hydroxide ion carries three lone pairs on oxygen. What it does with a lone p
 
 A **base** here means a proton acceptor. Both roles involve donating an electron pair; the difference is the atom that receives it. That is the precise answer to "explain the role of the reagent".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-3-2--01-sub-vs-elim.webp" width="900" height="796" alt="Two columns for 2-bromopropane with hydroxide. As a nucleophile, hydroxide donates a lone pair to the delta-plus carbon C2: substitution with 2 curly arrows, giving propan-2-ol, favoured by water as solvent and warm conditions. As a base, hydroxide takes H+ from an adjacent carbon C1 or C3: elimination with 3 curly arrows, giving propene, water and Br-, favoured by ethanol as solvent and hot conditions." loading="lazy">
+  <figcaption>Hydroxide is both nucleophile (substitution, aqueous) and base (elimination, ethanolic) with 2-bromopropane.</figcaption>
+</figure>
+
 ## The specification's example: 2-bromopropane
 
 When 2-bromopropane is heated with potassium hydroxide, both reactions happen at the same time.

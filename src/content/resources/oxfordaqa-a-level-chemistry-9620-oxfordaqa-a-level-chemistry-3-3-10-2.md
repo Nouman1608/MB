@@ -69,6 +69,11 @@ Name the main organic product or products and the electrophile for each reaction
 
 The acylation product is a ketone, because the C=O carbon is joined to the ring on one side and to an alkyl group on the other. Name it from the longest chain containing the C=O and treat the ring as a phenyl substituent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-10-2--01-nitration-mechanism.webp" width="900" height="762" alt="Nitration of benzene. The electrophile NO2+ forms from HNO3 and 2H2SO4 along with H3O+ and 2HSO4-. An arrow from the delocalised ring to the nitrogen of NO2+ gives an intermediate with a horseshoe over five carbons carrying a positive charge, and the sp3 carbon bearing both H and NO2. An arrow from the C-H bond back into the ring then releases H+ and gives nitrobenzene, with the delocalised ring restored." loading="lazy">
+  <figcaption>Benzene is nitrated by electrophilic substitution: attack by NO₂⁺, a positively charged intermediate, then loss of H⁺ restores the ring.</figcaption>
+</figure>
+
 ## Using these reactions in synthesis
 
 The specification emphasises that these substitutions are steps in longer routes, so expect them in multistep questions with yields.

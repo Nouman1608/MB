@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 694" width="900" height="694" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="694" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A tripeptide: Gly–Ala–Ser</text>
+
+<rect x="50" y="110" width="800" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Gly–Ala–Ser: two peptide links, n − 1 = 2</text>
+<rect x="70" y="190" width="225" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="182.5" y="228.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Gly (R = H)</text>
+<text xml:space="preserve" x="182.5" y="250.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">N–CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">–CO–</tspan></text>
+<rect x="337" y="190" width="225" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="449.5" y="228.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Ala (R = CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">)</tspan></text>
+<text xml:space="preserve" x="449.5" y="250.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">–NH–CH(CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">)–CO–</tspan></text>
+<rect x="605" y="190" width="225" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="717.5" y="228.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Ser (R = CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">OH)</tspan></text>
+<text xml:space="preserve" x="717.5" y="250.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">–NH–CH(CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">OH)–COOH</tspan></text>
+<line x1="316" y1="288" x2="316" y2="308" stroke="#b5602e" stroke-width="3.5"/>
+<text xml:space="preserve" x="316" y="330" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="middle">peptide link</text>
+<text xml:space="preserve" x="316" y="349" font-size="14.5" font-weight="400" fill="#b5602e" text-anchor="middle">–CO–NH–</text>
+<line x1="583.5" y1="288" x2="583.5" y2="308" stroke="#b5602e" stroke-width="3.5"/>
+<text xml:space="preserve" x="583.5" y="330" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="middle">peptide link</text>
+<text xml:space="preserve" x="583.5" y="349" font-size="14.5" font-weight="400" fill="#b5602e" text-anchor="middle">–CO–NH–</text>
+<rect x="50" y="400" width="800" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="436" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Mr of the tripeptide</text>
+<text xml:space="preserve" x="450" y="470" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Gly 75.0 + Ala 89.0 + Ser 105.0 = 269.0</text>
+<text xml:space="preserve" x="450" y="500" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2 H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O lost: 2 × 18.0 = 36.0</tspan></text>
+<text xml:space="preserve" x="450" y="530" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Mr = 269.0 − 36.0 = 233.0</text>
+<rect x="50" y="602" width="800" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The first-named amino acid has the free –NH<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">; the last has the free –COOH.</tspan></text>
+</svg>

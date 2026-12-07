@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 730" width="900" height="730" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="730" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Six formulas for butan-2-ol</text>
+
+<rect x="50" y="110" width="440" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Displayed formula of butan-2-ol</text>
+<line x1="146.0" y1="300.0" x2="194.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="226.0" y1="300.0" x2="274.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="306.0" y1="300.0" x2="354.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="130.0" y1="284.0" x2="130.0" y2="261.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="130.0" y1="316.0" x2="130.0" y2="339.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="114.0" y1="300.0" x2="96.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="210.0" y1="316.0" x2="210.0" y2="339.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="290.0" y1="284.0" x2="290.0" y2="261.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="290.0" y1="316.0" x2="290.0" y2="339.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="370.0" y1="284.0" x2="370.0" y2="261.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="370.0" y1="316.0" x2="370.0" y2="339.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="386.0" y1="300.0" x2="404.0" y2="300.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="210.0" y1="284.0" x2="210.0" y2="261.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="210.0" y1="229.0" x2="210.0" y2="211.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="130" cy="245" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="130" y="251.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="130" cy="355" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="130" y="361.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="80" cy="300" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="80" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="210" cy="355" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="210" y="361.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="290" cy="245" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="251.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="290" cy="355" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="361.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="370" cy="245" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="370" y="251.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="370" cy="355" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="370" y="361.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="420" cy="300" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="420" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="130" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="130" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="210" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="210" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="290" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="290" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="370" cy="300" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="370" y="306.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="210" cy="245" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="210" y="251.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="210" cy="195" r="15" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="210" y="201.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<text xml:space="preserve" x="270" y="395" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">C<tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan><tspan xml:space="preserve" dy="-3">H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">10</tspan><tspan xml:space="preserve" dy="-3">O: 10 H, 4 C, 1 O</tspan></text>
+<rect x="510" y="110" width="340" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="528" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Skeletal formula</text>
+<polyline points="560,360 630,320 700,360 770,320" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="630.0" y1="320.0" x2="630.0" y2="242.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="630" y="232" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">OH</text>
+<text xml:space="preserve" x="630" y="400" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">OH on the second carbon</text>
+<rect x="50" y="460" width="800" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="68" y="492" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">The other formulas</text>
+<text xml:space="preserve" x="70" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Structural: CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">CH(OH)CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">CH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan></text>
+<text xml:space="preserve" x="470" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Molecular: C<tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">10</tspan><tspan xml:space="preserve" dy="-3.6">O</tspan></text>
+<text xml:space="preserve" x="70" y="556" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">General: C<tspan xml:space="preserve" dy="3.6" font-size="14.04">n</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2n+1</tspan><tspan xml:space="preserve" dy="-3.6">OH</tspan></text>
+<text xml:space="preserve" x="470" y="556" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Empirical: C<tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">10</tspan><tspan xml:space="preserve" dy="-3.6">O (same as molecular)</tspan></text>
+<rect x="50" y="612" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="644" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The displayed formula shows every atom and every bond. The skeletal formula uses lines for</text>
+<text xml:space="preserve" x="70" y="670" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the carbon skeleton, omits C and H on C, and shows the functional group (OH, not just O).</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" width="900" height="675" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="675" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Base strength of amines</text>
+
+<rect x="50" y="110" width="260" height="355" rx="14" fill="#e8efe0" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Aliphatic amine</text>
+<rect x="320" y="110" width="260" height="355" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="338" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Ammonia</text>
+<rect x="590" y="110" width="260" height="355" rx="14" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="608" y="144" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Aromatic amine</text>
+<g transform="translate(0,-45)">
+<circle cx="180" cy="270" r="16" fill="#e8efe0" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="180" y="277.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<circle cx="175" cy="232" r="3.6" fill="#1e2a44"/><circle cx="185" cy="232" r="3.6" fill="#1e2a44"/>
+<line x1="167.9" y1="278.8" x2="134.7" y2="302.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="118" cy="316" r="14" fill="#e8efe0" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="118" y="322.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">R</text>
+<line x1="192.1" y1="278.8" x2="225.3" y2="302.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="242" cy="316" r="14" fill="#e8efe0" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="242" y="322.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="180.0" y1="285.0" x2="180.0" y2="323.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="180" cy="345" r="14" fill="#e8efe0" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="180" y="351.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<text xml:space="preserve" x="180" y="395" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">alkyl group releases</text>
+<text xml:space="preserve" x="180" y="415" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">electrons towards N</text>
+<text xml:space="preserve" x="180" y="450" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">lone pair more available</text>
+<text xml:space="preserve" x="180" y="470" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">STRONGER base than NH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan></text>
+<circle cx="450" cy="270" r="16" fill="#dce9e7" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="450" y="277.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<circle cx="445" cy="232" r="3.6" fill="#1e2a44"/><circle cx="455" cy="232" r="3.6" fill="#1e2a44"/>
+<line x1="437.9" y1="278.8" x2="404.7" y2="302.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="388" cy="316" r="14" fill="#dce9e7" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="388" y="322.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="462.1" y1="278.8" x2="495.3" y2="302.9" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="512" cy="316" r="14" fill="#dce9e7" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="512" y="322.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="450.0" y1="285.0" x2="450.0" y2="323.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="450" cy="345" r="14" fill="#dce9e7" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="450" y="351.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<text xml:space="preserve" x="450" y="395" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">only H on N: no effect</text>
+<text xml:space="preserve" x="450" y="450" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">reference lone pair</text>
+<path d="M770.0,245.0 L804.6,265.0 L804.6,305.0 L770.0,325.0 L735.4,305.0 L735.4,265.0 Z" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="770" cy="285" r="24" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="690" cy="330" r="16" fill="#f6e3d6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="690" y="337.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<line x1="703.4" y1="323.3" x2="736.0" y2="307.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="671" cy="296" r="3.6" fill="#1e2a44"/><circle cx="681" cy="296" r="3.6" fill="#1e2a44"/>
+<line x1="678.7" y1="339.9" x2="659.0" y2="357.1" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="644" cy="372" r="14" fill="#f6e3d6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="644" y="378.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="700.6" y1="340.6" x2="721.5" y2="361.5" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="736" cy="376" r="14" fill="#f6e3d6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="736" y="382.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<path d="M676,290 Q690,250 738,268" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="720" y="415" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">lone pair delocalised</text>
+<text xml:space="preserve" x="720" y="435" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">into the benzene ring</text>
+<text xml:space="preserve" x="720" y="465" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="middle">less available: WEAKER base</text>
+<text xml:space="preserve" x="720" y="485" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="middle">than NH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan></text>
+</g>
+<line x1="80" y1="490" x2="820" y2="490" stroke="#4a5568" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="80" y="520" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">stronger base</text>
+<text xml:space="preserve" x="820" y="520" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">weaker base</text>
+<rect x="50" y="557" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="589" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">An amine acts as a base by using the lone pair on N to accept H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">: RNH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> + H</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> → RNH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+<text xml:space="preserve" x="70" y="615" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The more available the lone pair, the stronger the base.</text>
+</svg>
