@@ -93,6 +93,11 @@ horizontal: f = R = 57.7 N
 
 The perpendicular distances are the horizontal distance to the weight's vertical line of action, and the vertical height to the wall force's horizontal line of action. The total ground force is √(200² + 57.7²) = 208 N, at 74° to the horizontal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-equilibrium-of-forces--01-seesaw-principle-of-moments.webp" width="900" height="560" alt="A horizontal plank balanced on a central pivot. A 300 N downward force acts 1.5 m to the left of the pivot and a 400 N downward force acts 1.125 m to the right. Both moments are 450 N m." loading="lazy">
+  <figcaption>A 300 N child 1.5 m from the pivot balances a 400 N child 1.125 m on the other side: the anticlockwise and clockwise moments are both 450 N m.</figcaption>
+</figure>
+
 ## Vector triangles for three forces
 
 If three coplanar forces keep an object in equilibrium, their resultant is zero, so when drawn **tip to tail they form a closed triangle**. The arrows all go the same way round the triangle.

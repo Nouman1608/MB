@@ -116,6 +116,11 @@ Field lines are a picture of the field. Each rule below is tied to something phy
 
 The uniform pattern is the radial pattern seen close up. Over a few hundred metres the radial lines are almost parallel because the planet's radius is so much larger than the region drawn.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-gravitational-field--01-gravitational-field-patterns.webp" width="900" height="600" alt="Three field-line patterns. Left: radial field around an isolated sphere, with straight lines pointing inward to the centre. Middle: uniform field near a planet surface, with parallel equally spaced lines pointing down and perpendicular to the surface. Right: two masses, one larger than the other, with lines curving into both bodies and a point between them, closer to the smaller mass, where the resultant field is zero." loading="lazy">
+  <figcaption>Gravitational field lines always point towards masses: radial around a sphere, uniform near a planet’s surface, and curving into both bodies for two masses, with a zero-field point nearer the smaller mass.</figcaption>
+</figure>
+
 ### Two masses
 
 For two masses such as a planet and its moon, lines curve towards both bodies. Near each body they are almost radial; far away the pattern looks like that of a single mass equal to the combined mass. There is a point between them, nearer the moon, through which no line passes: the point where the resultant field is zero.

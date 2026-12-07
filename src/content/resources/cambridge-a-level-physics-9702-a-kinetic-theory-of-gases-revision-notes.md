@@ -65,6 +65,11 @@ result                       pV = ⅓ Nm⟨c²⟩     or   p = ⅓ ρ⟨c²⟩
 - c_r.m.s. ≥ mean speed (equal only if all speeds are the same).
 - Example: 200, 400, 500, 600, 800 m s⁻¹ → mean 500 m s⁻¹; ⟨c²⟩ = 2.9 × 10⁵ m² s⁻²; c_r.m.s. = 539 m s⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-kinetic-theory-of-gases--01-wall-collision-and-rms-speed.webp" width="900" height="590" alt="Left: a molecule in a box of side L rebounding elastically from wall X, with momentum plus m c x before and minus m c x after, so the momentum change is 2 m c x and the time between hits is 2L over c x. Right: bar chart of five molecule speeds 200, 400, 500, 600 and 800 metres per second, with dashed lines for the mean speed 500 and the root-mean-square speed 539." loading="lazy">
+  <figcaption>Each elastic collision changes the momentum by 2mcₓ and hits on one wall are 2L/cₓ apart; for speeds of 200, 400, 500, 600 and 800 m s⁻¹ the mean is 500 m s⁻¹ and c_r.m.s. = 539 m s⁻¹.</figcaption>
+</figure>
+
 ## Linking to temperature
 
 ```

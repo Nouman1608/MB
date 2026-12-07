@@ -152,6 +152,11 @@ The area enclosed between the loading and unloading lines is the energy that
 is not recovered. This kind of question tests all four syllabus statements at
 once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-elastic-and-plastic-behaviour--01-loading-and-unloading-metal-wire.webp" width="900" height="630" alt="Force against extension. The loading line is straight up to the limit of proportionality, then bends over to a maximum. The unloading line from there is a straight line parallel to the first section and meets the extension axis at the permanent extension. The area under the unloading line is shaded as energy recovered and the area between the two lines as energy dissipated." loading="lazy">
+  <figcaption>Loading beyond the limit of proportionality: the unloading line runs parallel to the original straight section and meets the extension axis at the permanent extension; the area under it is the energy recovered, and the rest of the work done is dissipated.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Distinguish between elastic and plastic deformation**: refer to what

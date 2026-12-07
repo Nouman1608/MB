@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-physics-9702-a-energy-and-momentum-of-a-photon--01-photon-energy-and-beam-force.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## E = hf and its partners",
+  "alt": "Top: the visible spectrum from violet at 400 nanometres to red at 700 nanometres, with photon energies of 5.0 times ten to the minus 19 joules (3.1 electronvolts) for violet and 2.8 times ten to the minus 19 joules (1.8 electronvolts) for red. Bottom: a beam of power P striking an absorbing surface, with force P over c, and a beam reflected from a mirror, with force 2P over c.",
+  "caption": "A photon has energy E = hc/λ, so violet photons carry more energy than red. A beam of power P gives a force P/c on an absorbing surface and 2P/c on a reflecting one, because each photon has momentum E/c.",
+  "bytes": 53190
+ }
+]

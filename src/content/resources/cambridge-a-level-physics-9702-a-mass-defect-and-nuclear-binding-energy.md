@@ -104,6 +104,11 @@ Binding energy per nucleon (total binding energy ÷ nucleon number) measures how
 
 The shape is the key to the energy from nuclear reactions: **any reaction whose products are closer to the peak** than the reactants releases energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-mass-defect-and-nuclear-binding-energy--01-binding-energy-per-nucleon-curve.webp" width="900" height="600" alt="Schematic graph of binding energy per nucleon in megaelectronvolts against nucleon number A, rising steeply from about 1 for hydrogen-2, with a high point of about 7 for helium-4, a broad maximum of about 8.8 near iron at A of about 56, and a gentle fall to about 7.6 for uranium. An arrow labelled fusion points right on the left side of the curve and an arrow labelled fission points left on the right side, both towards the peak." loading="lazy">
+  <figcaption>Binding energy per nucleon peaks at about 8.8 MeV near iron (A ≈ 56). Fusion of light nuclei and fission of heavy nuclei both move towards the peak, so energy is released.</figcaption>
+</figure>
+
 ## Fusion and fission
 
 - **Nuclear fusion**: two light nuclei join to form a heavier nucleus. For example ²₁H + ³₁H → ⁴₂He + ¹₀n.

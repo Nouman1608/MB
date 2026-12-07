@@ -49,6 +49,11 @@ The supply p.d. is "divided" between the resistors in the ratio of their resista
 
 **A variable output.** Replacing the two resistors by a single resistor with a sliding contact (the three-terminal potentiometer symbol) gives an output that can be varied smoothly from **zero** up to the **full** supply p.d. A variable resistor in series with a component cannot do this: it can reduce the p.d. across the component but never to zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-potential-dividers--01-divider-example.webp" width="900" height="560" alt="A 6.0 volt cell connected across two resistors in series, 3.3 kilohms above 1.2 kilohms. The output is taken across the lower resistor and is 1.6 volts." loading="lazy">
+  <figcaption>A 6.0 V supply across 3.3 kΩ and 1.2 kΩ in series: the output across the 1.2 kΩ resistor is 6.0 × 1.2 ÷ 4.5 = 1.6 V.</figcaption>
+</figure>
+
 ## Loading a potential divider
 
 If a load of resistance R_L is connected across R₂, the load and R₂ are in parallel, and their combined resistance is **less** than R₂. The share of V_in across that part falls, so the output p.d. drops.

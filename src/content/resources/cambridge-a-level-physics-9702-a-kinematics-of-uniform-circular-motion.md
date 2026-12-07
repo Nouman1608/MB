@@ -58,6 +58,11 @@ Useful values to recognise: 90° = π/2 ≈ 1.57 rad, 60° = π/3 ≈ 1.05 rad, 
 
 **Arc length from an angle.** Rearranging gives s = rθ, valid only if θ is in radians. The tip of a 12 cm minute hand moving through 20 minutes turns through one third of a circle, 2π/3 = 2.09 rad, so it travels s = 0.12 × 2.09 = 0.25 m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-kinematics-of-uniform-circular-motion--01-radian-and-angular-speed.webp" width="900" height="580" alt="Left: a circle of radius r with an arc of length s equal to r marked on it; the angle at the centre that it subtends is one radian, about 57.3 degrees, from theta equals s over r. Right: an object moving anticlockwise on a circle of radius r with angle theta turned through, the velocity v along the tangent, angular speed omega equals delta theta over delta t equals 2 pi over T, and linear speed v equals r omega." loading="lazy">
+  <figcaption>One radian is the angle at the centre when the arc equals the radius (θ = s/r); an object in uniform circular motion has ω = Δθ/Δt and a tangential speed v = rω.</figcaption>
+</figure>
+
 ## Angular displacement
 
 The **angular displacement** of an object moving in a circle is the angle, measured at the centre, through which the radius to the object has turned. It is measured in radians and is not limited to 2π: a wheel that makes 3.5 complete turns has an angular displacement of 3.5 × 2π = 7π ≈ 22.0 rad.

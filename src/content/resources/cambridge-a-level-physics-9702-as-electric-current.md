@@ -91,6 +91,11 @@ number of electrons = 4.8 / 1.60 × 10⁻¹⁹ = 3.0 × 10¹⁹
 
 *Annotation.* A common error is to multiply the final current by the total time (0.60 × 10.0 = 6.0 C), which ignores the period when the current was smaller. Always split the area into shapes that match the graph.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-electric-current--01-charge-from-it-graph.webp" width="900" height="580" alt="A graph of current in milliamperes against time in seconds. A straight line falls from 40 mA at time zero to zero at 8.0 s. The triangle under the line is shaded and labelled as the charge, 0.16 coulombs." loading="lazy">
+  <figcaption>For a current that falls steadily from 40 mA to zero in 8.0 s, the charge is the area of the triangle: ½ × 0.040 × 8.0 = 0.16 C.</figcaption>
+</figure>
+
 ## Deriving I = Anvq
 
 Consider a conductor of cross-sectional area A, containing n charge carriers per unit volume, each with charge q, drifting with mean speed v.

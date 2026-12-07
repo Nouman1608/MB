@@ -108,6 +108,11 @@ For x = x₀ sin ωt:
 - The **acceleration–displacement** graph is a straight line through the origin with **negative gradient −ω²**, running from (−x₀, +ω²x₀) to (+x₀, −ω²x₀). This is the graphical test for SHM, and its gradient gives ω directly.
 - The **velocity–displacement** graph is an ellipse (a circle if the axes are scaled suitably), with v = ±ωx₀ at x = 0 and v = 0 at x = ±x₀.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-simple-harmonic-oscillations--01-x-v-a-graphs.webp" width="900" height="760" alt="Three graphs against time on the same axis. Displacement x is a sine curve of amplitude x0 starting at zero. Velocity v is a cosine curve of amplitude v0 equal to omega x0, leading x by pi over 2, and is the gradient of the x graph. Acceleration a equals minus omega squared x is a negative sine curve with maximum omega squared x0, in antiphase with x." loading="lazy">
+  <figcaption>For SHM with x = x₀ sin ωt, the velocity is v₀ cos ωt (leading x by π/2) and the acceleration is −ω²x, in antiphase with the displacement.</figcaption>
+</figure>
+
 ## Worked example 1: reading ω from an acceleration–displacement graph
 
 An acceleration–displacement graph for an oscillator is a straight line through the origin. At x = +0.030 m the acceleration is −12 m s⁻². Find ω, the period and the frequency.

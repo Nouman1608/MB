@@ -101,6 +101,11 @@ Faraday's law says the induced e.m.f. equals the **gradient** of a graph of flux
 
 Conversely, the **area under an e.m.f.–time graph** equals the change in flux linkage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-electromagnetic-induction--01-flux-linkage-and-emf-graphs.webp" width="900" height="760" alt="Two graphs on one time axis. Top: flux linkage N phi rising in a straight line, then flat, then falling in a steeper straight line. Bottom: the induced e.m.f. E equals minus the rate of change of flux linkage: a constant value of one sign while the flux linkage rises, zero while it is flat, and a larger constant value of the opposite sign while it falls steeply." loading="lazy">
+  <figcaption>The induced e.m.f. is minus the gradient of the flux-linkage–time graph: constant while it rises, zero when flat, and larger with opposite sign when it falls more steeply.</figcaption>
+</figure>
+
 ## Worked example 1: a changing field
 
 A coil of 100 turns and area 2.0 × 10⁻³ m² has its plane perpendicular to a magnetic field. The flux density rises steadily from zero to 0.40 T in 0.20 s, stays constant for 0.30 s, then falls steadily to zero in 0.10 s. Calculate the e.m.f. in each stage.

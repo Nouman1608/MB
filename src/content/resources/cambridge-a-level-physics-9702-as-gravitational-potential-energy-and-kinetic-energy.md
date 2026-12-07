@@ -131,6 +131,11 @@ The answer is the same whether the stone is thrown upwards, horizontally or
 downwards. Using the equations of motion would need the angle; the energy
 method does not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-gravitational-potential-energy-and-kinetic-energy--01-pendulum-height-and-speed.webp" width="900" height="560" alt="A pendulum bob pulled to one side and released from rest at a height of 0.45 metres above its lowest point, with a dashed vertical line through the pivot and a height difference marked. Beside it the speed at the bottom is worked out as 2.97 metres per second." loading="lazy">
+  <figcaption>A bob released from rest 0.45 m above its lowest point reaches v = √(2gΔh) = 2.97 m s⁻¹ at the bottom; the string tension is perpendicular to the motion and does no work.</figcaption>
+</figure>
+
 ## Energy on slopes with friction
 
 **Worked example — a skier.** A skier of mass 65 kg starts from rest and

@@ -64,6 +64,11 @@ When you use it, you are assuming that:
 
 If dust absorbs some radiation, the measured F is too small, and the calculated distance is **too large**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-standard-candles--01-inverse-square-spreading.webp" width="900" height="570" alt="A source of luminosity L at the left. Its radiation spreads out in a cone and passes through screens at distances d, 2d and 3d. The screens have areas A, 4A and 9A, so the radiant flux intensity falls from F to F over 4 and F over 9. The equation is F equals L over 4 pi d squared." loading="lazy">
+  <figcaption>The same power L spreads over an area proportional to d², so doubling the distance divides the radiant flux intensity F by 4 and trebling it divides F by 9.</figcaption>
+</figure>
+
 ## Worked example 1: the Sun at the Earth
 
 The Sun's luminosity is 3.8 × 10²⁶ W and the Earth-Sun distance is 1.5 × 10¹¹ m. Calculate the radiant flux intensity at the Earth.

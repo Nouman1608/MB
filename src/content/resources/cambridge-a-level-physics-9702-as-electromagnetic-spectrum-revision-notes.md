@@ -61,6 +61,11 @@ Supporting facts:
 - X-ray and γ-ray ranges **overlap**; the name usually reflects the origin (γ-rays from nuclei).
 - Wavelength decreases down the table; frequency increases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-electromagnetic-spectrum--01-wavelength-ranges-log-scale.webp" width="900" height="620" alt="Seven horizontal bars on a logarithmic wavelength axis from 10 to the minus 13 metres up to 10 to the 3 metres: radio, microwave, infrared, visible, ultraviolet, X-ray and gamma-ray, each labelled with its approximate range. The X-ray and gamma-ray bars overlap, and the visible bar is very narrow." loading="lazy">
+  <figcaption>Wavelength decreases from radio waves down to γ-rays; the visible band, 400–700 nm, is a very narrow slice, and the X-ray and γ-ray ranges overlap.</figcaption>
+</figure>
+
 ## The visible band
 
 - 400 nm (violet) to 700 nm (red), in free space.

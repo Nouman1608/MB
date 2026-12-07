@@ -82,6 +82,11 @@ m₁c₁(θ₁ – θ) = m₂c₂(θ – θ₂)        (θ₁ hotter, θ₂ cool
 
 The final temperature must lie between θ₁ and θ₂. If your answer does not, a sign has gone wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-thermal-equilibrium--01-mixing-and-equilibrium-temperature.webp" width="900" height="600" alt="Left: temperature against time for a 0.20 kg copper block starting at 95 degrees Celsius and 0.30 kg of water starting at 20 degrees, both curves meeting at a dashed line at 24 degrees Celsius. Right: bar chart of energy needed per kelvin, 77 joules per kelvin for the copper and 1260 joules per kelvin for the water." loading="lazy">
+  <figcaption>A 0.20 kg copper block at 95 °C placed in 0.30 kg of water at 20 °C reaches thermal equilibrium at 24 °C, much nearer the water’s starting temperature because the water needs 1260 J K⁻¹ compared with 77 J K⁻¹.</figcaption>
+</figure>
+
 ## Worked example 1: a hot block in water
 
 A copper block of mass 0.20 kg at 95 °C is placed in 0.30 kg of water at 20 °C in an insulated container of negligible heat capacity. The specific heat capacities of copper and water are 385 J kg⁻¹ K⁻¹ and 4200 J kg⁻¹ K⁻¹. Calculate the final temperature.

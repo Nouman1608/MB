@@ -53,6 +53,11 @@ E = ΔV / Δd          unit: V m⁻¹
 
 Because E is constant, the potential changes **linearly** with distance between the plates. With one plate at 0 V and the other at +600 V, 40 mm apart, the potential rises by 15 V for every millimetre: 150 V at 10 mm, 300 V halfway, 450 V at 30 mm. Equipotentials are planes parallel to the plates, evenly spaced.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-uniform-electric-fields--01-potential-gap-and-deflection.webp" width="900" height="590" alt="Left: graph of potential against distance across the gap for plates at 0 V and 600 V that are 40 mm apart. The potential rises along a straight line with constant gradient equal to E, 15 volts per millimetre, passing through 150 V at 10 mm. Right: an electron entering the gap at right angles to the field between a plate at plus 600 V above and a plate at 0 V below. The field points down from the positive plate to the negative plate, the electron is pushed up toward the positive plate along a parabola and leaves in a straight line." loading="lazy">
+  <figcaption>Between parallel plates the potential changes linearly (E = ΔV/Δd), and an electron entering at right angles follows a parabola towards the positive plate.</figcaption>
+</figure>
+
 ### How E responds to changes
 
 | Change (other things constant) | Effect on E |

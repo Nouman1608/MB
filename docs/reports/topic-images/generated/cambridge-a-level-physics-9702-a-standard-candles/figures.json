@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-physics-9702-a-standard-candles--01-inverse-square-spreading.webp",
+  "width": 900,
+  "height": 570,
+  "after": "## Where F = L/(4πd²) comes from",
+  "alt": "A source of luminosity L at the left. Its radiation spreads out in a cone and passes through screens at distances d, 2d and 3d. The screens have areas A, 4A and 9A, so the radiant flux intensity falls from F to F over 4 and F over 9. The equation is F equals L over 4 pi d squared.",
+  "caption": "The same power L spreads over an area proportional to d², so doubling the distance divides the radiant flux intensity F by 4 and trebling it divides F by 9.",
+  "bytes": 54964
+ }
+]

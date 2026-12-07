@@ -99,6 +99,11 @@ The combined capacitance in series is always **smaller than the smallest** indiv
 
 These rules are the **reverse** of the rules for resistors, a point examiners like to test.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-capacitors-and-capacitance--01-series-capacitors-example.webp" width="900" height="580" alt="Circuit of a 12 V supply with a 2.0 microfarad and a 6.0 microfarad capacitor in series. Each capacitor carries the same charge of 18 microcoulombs. The p.d. across the 2.0 microfarad capacitor is 9.0 V and across the 6.0 microfarad capacitor is 3.0 V, which add to 12 V. The combined capacitance is 1.5 microfarad." loading="lazy">
+  <figcaption>Capacitors in series carry the same charge but unequal p.d.s: 9.0 V across 2.0 μF and 3.0 V across 6.0 μF on a 12 V supply (1.5 μF in total).</figcaption>
+</figure>
+
 ## Working through a network
 
 1. Reduce parallel groups to single values by adding.

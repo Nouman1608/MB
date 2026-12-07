@@ -55,6 +55,11 @@ In the experiment carried out by Geiger and Marsden and interpreted by Rutherfor
 
 The experiment is done in a **vacuum** so that α-particles are not absorbed or deflected by air, and the foil is **very thin** so that each α-particle is deflected by at most one nucleus. A nucleus is of the order of 10⁻¹⁵ to 10⁻¹⁴ m across, while an atom is of the order of 10⁻¹⁰ m, so the nucleus is tens of thousands of times smaller than the atom.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-atoms-nuclei-and-radiation--01-alpha-scattering-gold-foil.webp" width="900" height="560" alt="A beam of alpha particles travels from the left towards a thin vertical gold foil containing small nuclei. One path passes straight through, one is deflected slightly after passing close to a nucleus, and one is repelled through a large angle and turns back." loading="lazy">
+  <figcaption>Most α-particles pass straight through or are deflected slightly, so the atom is mostly empty space; the very few that are deflected through large angles were repelled by a tiny, concentrated, positive nucleus.</figcaption>
+</figure>
+
 ## The nuclear atom and nuclide notation
 
 The simple nuclear model: a tiny nucleus containing **protons** (charge +e) and **neutrons** (no charge), surrounded by **orbital electrons** (charge −e). In a neutral atom, the number of electrons equals the number of protons.

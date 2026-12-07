@@ -94,6 +94,11 @@ Kelvin temperatures are written "300 K", not "300 °K"; the symbol is T for ther
 
 **Absolute zero**, 0 K or –273.15 °C, is the **lowest possible temperature**. There are no negative kelvin temperatures. In terms of the ideal-gas model, it is the temperature at which the volume of a gas at constant pressure (or the pressure at constant volume) would extrapolate to zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-temperature-scales--01-kelvin-scale-and-absolute-zero.webp" width="900" height="600" alt="Left: Celsius and kelvin scales side by side joined by dashed lines at absolute zero (minus 273.15 degrees Celsius, 0 K), the ice point (0 degrees Celsius, 273.15 K) and 100 degrees Celsius (373.15 K). Right: graph of gas volume against Celsius temperature with measured points 250 cubic centimetres at 20.0 degrees and 318 at 100.0 degrees, and a dashed extrapolation to zero volume at about minus 274 degrees Celsius." loading="lazy">
+  <figcaption>T / K = θ / °C + 273.15, so absolute zero is –273.15 °C. Extrapolating the gas data (250 cm³ at 20.0 °C, 318 cm³ at 100.0 °C) to zero volume gives about –274 °C.</figcaption>
+</figure>
+
 ## Worked example 2: finding absolute zero from gas data
 
 *Invented data.* A fixed mass of gas at constant pressure has volume 250 cm³ at 20.0 °C and 318 cm³ at 100.0 °C. Assuming volume varies linearly with temperature, estimate absolute zero in °C.

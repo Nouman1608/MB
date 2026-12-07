@@ -108,6 +108,11 @@ The equation relies on D being much larger than a, so that the angles to the fri
 
 **One slit covered.** There is no second source, so there is no interference; the screen shows only the single-slit diffraction pattern, a broad central patch.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-interference--01-double-slit-geometry.webp" width="900" height="580" alt="A barrier with two narrow slits separated by a on the left and a screen on the right at distance D. Two rays from the slits meet at the central bright fringe, and five bright fringes on the screen are separated by the fringe spacing x." loading="lazy">
+  <figcaption>In the double-slit experiment λ = ax / D, where a is the slit separation, x is the fringe spacing and D is the slit-to-screen distance.</figcaption>
+</figure>
+
 ## Worked example 1: measuring a wavelength
 
 A student uses slits of separation 0.80 mm and a screen 2.00 m away. She measures the distance across **ten** fringe spacings as 13.5 mm. Calculate the wavelength.

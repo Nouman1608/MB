@@ -108,6 +108,11 @@ wave, phase changes steadily along the wave.
 A stationary wave does not transfer energy along its length: the two
 component waves carry equal energy in opposite directions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-stationary-waves--01-nodes-antinodes-spacing.webp" width="900" height="580" alt="A stretched string showing a stationary wave with three loops. Nodes N lie on the axis at equal spacing, with antinodes A halfway between them. Dimension lines show node to node is half a wavelength and node to antinode is a quarter of a wavelength." loading="lazy">
+  <figcaption>In a stationary wave the distance between neighbouring nodes (or antinodes) is λ/2 and from a node to the next antinode is λ/4.</figcaption>
+</figure>
+
 ## Experiment 1: microwaves
 
 A microwave transmitter faces a flat metal plate, which reflects the

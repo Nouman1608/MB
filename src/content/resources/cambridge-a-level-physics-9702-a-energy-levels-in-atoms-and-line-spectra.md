@@ -77,6 +77,11 @@ Because only certain gaps exist, only certain photon energies, and so only certa
 
 **Counting lines.** If electrons are excited to a level, they can fall back directly or in steps through every level below. With levels labelled 1 to n, the number of different downward transitions is n(n − 1)/2. Electrons excited to n = 4 can therefore produce 4 × 3 / 2 = 6 different lines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-energy-levels-in-atoms-and-line-spectra--01-hydrogen-levels-and-transitions.webp" width="900" height="600" alt="Energy level diagram for hydrogen with levels at minus 13.6, minus 3.40, minus 1.51 and minus 0.85 electronvolts and zero for a free electron. A downward arrow from n equals 3 to n equals 2 is labelled 1.89 electronvolts, 658 nanometres, visible red. A downward arrow from n equals 2 to n equals 1 is labelled 10.2 electronvolts, 122 nanometres, ultraviolet. An upward arrow from the ground state to zero is the ionisation energy of 13.6 electronvolts." loading="lazy">
+  <figcaption>Each transition emits or absorbs one photon whose energy equals the gap between two levels: 3 → 2 gives 1.89 eV (658 nm, red), 2 → 1 gives 10.2 eV (122 nm, ultraviolet), and 13.6 eV ionises hydrogen from the ground state.</figcaption>
+</figure>
+
 ## Emission line spectra
 
 **Appearance:** a series of separate **bright coloured lines on a dark background**, each at a definite wavelength. The pattern is unique to the element, which is why it acts like a fingerprint.

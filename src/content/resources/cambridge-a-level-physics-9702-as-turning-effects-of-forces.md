@@ -93,6 +93,11 @@ clockwise moment of the weight about A    = 90 x x
 
 The centre of gravity is nearer A, which is why support A carries the larger force.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-turning-effects-of-forces--01-moment-force-at-angle.webp" width="900" height="580" alt="A spanner of length 0.25 m pivoted at one end. A 60 N force acts at its far end at 70 degrees to the spanner. A dashed line shows the perpendicular distance from the pivot to the force’s line of action, and the working gives a moment of 14 N m." loading="lazy">
+  <figcaption>A 60 N force at 70° to a 0.25 m spanner gives a moment of F d sin θ = 60 × 0.25 × sin 70° = 14 N m, less than the 15 N m at 90°.</figcaption>
+</figure>
+
 ## Couples and torque
 
 A **couple** is a pair of forces that are **equal in magnitude, opposite in direction and parallel, with lines of action that do not coincide**. Because the forces are equal and opposite, the resultant force is zero, so the couple produces no change in linear motion. Because their lines of action are separated, they produce a turning effect: **rotation only**.

@@ -44,6 +44,11 @@ E = ΔV / Δd       (V m⁻¹ ≡ N C⁻¹)
 - Equipotentials: planes parallel to the plates, equally spaced for equal steps of V.
 - Example: 0 V and 600 V plates 40 mm apart → 15 V per mm; 150 V at 10 mm from the 0 V plate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-uniform-electric-fields--01-potential-gap-and-deflection.webp" width="900" height="590" alt="Left: graph of potential against distance across the gap for plates at 0 V and 600 V that are 40 mm apart. The potential rises along a straight line with constant gradient equal to E, 15 volts per millimetre, passing through 150 V at 10 mm. Right: an electron entering the gap at right angles to the field between a plate at plus 600 V above and a plate at 0 V below. The field points down from the positive plate to the negative plate, the electron is pushed up toward the positive plate along a parabola and leaves in a straight line." loading="lazy">
+  <figcaption>Between parallel plates the potential changes linearly (E = ΔV/Δd), and an electron entering at right angles follows a parabola towards the positive plate.</figcaption>
+</figure>
+
 ## Force and acceleration
 
 ```

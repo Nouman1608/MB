@@ -60,6 +60,11 @@ Condensed for the final weeks. For the full explanation and worked examples, use
 
 **Recall example:** 7.0 N and 9.0 N with 120° between them: R² = 49 + 81 + 2(7.0)(9.0) cos 120° = 67; R = 8.2 N, smaller than the 9.0 N force alone, because at 120° the two forces partly oppose.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-scalars-and-vectors--01-two-forces-120-degrees.webp" width="900" height="560" alt="Two force vectors of 7.0 N and 9.0 N drawn from the same point with 120 degrees between them, completed into a parallelogram by dashed lines. The diagonal from the common point is the resultant, 8.2 N." loading="lazy">
+  <figcaption>The resultant of 7.0 N and 9.0 N with 120° between them is found with the cosine rule: R² = 49 + 81 + 2(7.0)(9.0) cos 120° = 67, so R = 8.2 N.</figcaption>
+</figure>
+
 ## Subtracting vectors
 
 **a − b = a + (−b)**: reverse b, then add tip to tail.

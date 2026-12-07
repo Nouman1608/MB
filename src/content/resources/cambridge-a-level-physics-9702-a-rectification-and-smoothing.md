@@ -77,6 +77,11 @@ In both half-cycles the current passes through the load **from P to N**: the sam
 
 Because the peak is the same in both, you cannot tell them apart by height: count the pulses and look for gaps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-rectification-and-smoothing--01-half-full-and-smoothed.webp" width="900" height="800" alt="Three traces on the same time axis, each with the input a.c. as a dashed sine wave. Top: half-wave rectified output, one hump per cycle with flat zero sections between. Middle: full-wave rectified output, a hump in every half-cycle all above the axis with no gaps. Bottom: full-wave output with a smoothing capacitor, which follows each rising pulse to the peak then falls gently as the capacitor discharges until the next pulse; the small difference between maximum and minimum is the ripple." loading="lazy">
+  <figcaption>Half-wave rectification gives one hump per cycle with gaps, full-wave gives two humps per cycle with no gaps, and a smoothing capacitor in parallel with the load leaves only a small ripple.</figcaption>
+</figure>
+
 ## Smoothing with a single capacitor
 
 A capacitor is connected **in parallel with the load**.

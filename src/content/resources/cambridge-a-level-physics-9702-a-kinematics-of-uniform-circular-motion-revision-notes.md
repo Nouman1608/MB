@@ -62,6 +62,11 @@ Subtopic 12.1 of Cambridge International AS & A Level Physics 9702 (2025–2027)
 - **rpm → rad s⁻¹:** divide by 60, multiply by 2π. Example: 3000 rpm = 50 rev s⁻¹ = 314 rad s⁻¹.
 - **Period from ω:** T = 2π/ω.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-kinematics-of-uniform-circular-motion--01-radian-and-angular-speed.webp" width="900" height="580" alt="Left: a circle of radius r with an arc of length s equal to r marked on it; the angle at the centre that it subtends is one radian, about 57.3 degrees, from theta equals s over r. Right: an object moving anticlockwise on a circle of radius r with angle theta turned through, the velocity v along the tangent, angular speed omega equals delta theta over delta t equals 2 pi over T, and linear speed v equals r omega." loading="lazy">
+  <figcaption>One radian is the angle at the centre when the arc equals the radius (θ = s/r); an object in uniform circular motion has ω = Δθ/Δt and a tangential speed v = rω.</figcaption>
+</figure>
+
 ## Linear speed
 
 ```

@@ -67,6 +67,11 @@ depth of boundary d = ct / 2
 | Intensity of echo | How different the two tissues are (Z mismatch), after attenuation |
 | Many echoes from a scan | Positions of boundaries, built into an image |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-a-production-and-use-of-ultrasound--01-pulse-and-echo-depth.webp" width="900" height="600" alt="A transducer on the skin with a layer of coupling gel sends a pulse down into the body to a boundary between two tissues; the echo returns to the transducer. The depth d of the boundary is the speed of ultrasound times the echo time divided by two." loading="lazy">
+  <figcaption>An ultrasound pulse travels to a boundary and the echo returns; the time delay t gives the depth d = ct/2.</figcaption>
+</figure>
+
 ## Reflection: key comparisons
 
 | Boundary | Z mismatch | Fraction reflected | Consequence |

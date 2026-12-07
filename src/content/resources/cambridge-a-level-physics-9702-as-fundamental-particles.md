@@ -143,6 +143,11 @@ charge: +⅔ = −⅓ + 1 + 0  ✓
 
 In both cases the other two quarks are unchanged, and charge is conserved at the quark level as well as the nuclear level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-fundamental-particles--01-beta-minus-quark-level.webp" width="900" height="560" alt="A neutron containing up, down and down quarks changes into a proton containing up, down and up quarks, plus an electron and an electron antineutrino. A ring marks the quark that changes from down to up." loading="lazy">
+  <figcaption>In β⁻ decay a down quark in a neutron (udd) changes to an up quark, giving a proton (uud) and emitting an electron and an electron antineutrino; charge is conserved: −⅓ = +⅔ − 1 + 0.</figcaption>
+</figure>
+
 ## Worked example 2: classifying a list
 
 Classify each particle as a fundamental particle (quark or lepton) or a hadron (baryon or meson): electron, neutron, up quark, neutrino, positron, a particle with composition u d̄.

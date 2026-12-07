@@ -49,6 +49,11 @@ for the whole topic, see the [Waves revision notes](/resources/as-physics-waves-
 - Water waves in a ripple tank: treated as transverse.
 - A spring carries either type: sideways shake → transverse; push-pull along the axis → longitudinal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-physics-9702-as-transverse-and-longitudinal-waves--01-transverse-and-longitudinal-compared.webp" width="900" height="600" alt="Two rows. The top row is a transverse wave drawn as a sine curve with particles moving up and down, perpendicular to the direction of travel. The bottom row is a longitudinal wave drawn as vertical lines bunched into compressions and spread into rarefactions, with particles moving along the direction of travel." loading="lazy">
+  <figcaption>In a transverse wave the particles oscillate perpendicular to the energy transfer (crests and troughs); in a longitudinal wave they oscillate parallel to it (compressions and rarefactions).</figcaption>
+</figure>
+
 ## Which graph is which?
 
 | Graph | Horizontal axis | Shows | Read off |
