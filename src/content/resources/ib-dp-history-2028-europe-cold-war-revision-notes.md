@@ -130,7 +130,7 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 
 - **Social:** east-west divide; unemployment and migration west; arrivals in 2015; rise of the AfD.
 - **Economic:** Treuhand; transfers; Hartz reforms; strong exports.
-- **Cultural:** capital moved to Berlin (1999); memorials; World Cup 2006.
+- **Cultural:** Berlin became the capital (1990) and the government moved there (1999); memorials; World Cup 2006.
 - **Europe:** euro and enlargement supporter; austerity criticism.
 
 ## Worked example: planning an essay

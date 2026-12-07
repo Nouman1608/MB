@@ -47,7 +47,7 @@ featured: false
 
 *Significance of the Russo-Japanese War.* The war of 1904 to 1905 ended in defeat, with the fall of Port Arthur and the destruction of the Baltic fleet at Tsushima. It exposed the weakness of the regime and removed troops from the cities, so it was a trigger rather than the only cause.
 
-*Course.* On **Bloody Sunday** (22 January 1905 by the old calendar; 9 January by the western one) troops fired on a peaceful workers' march led by Father Gapon in St Petersburg. This broke the image of the Tsar as protector. Strikes, peasant revolts and mutinies (such as the battleship *Potemkin*) followed, and a St Petersburg Soviet of workers' deputies formed.
+*Course.* On **Bloody Sunday** (9 January 1905 by the old calendar; 22 January by the western one) troops fired on a peaceful workers' march led by Father Gapon in St Petersburg. This broke the image of the Tsar as protector. Strikes, peasant revolts and mutinies (such as the battleship *Potemkin*) followed, and a St Petersburg Soviet of workers' deputies formed.
 
 *Political factors.* The October Manifesto (October 1905), drafted by Witte, promised civil liberties and an elected Duma with real law-making power. It split the opposition: liberals were satisfied, while radicals were not. The army remained loyal and crushed the Moscow uprising in December. The **Fundamental Laws** of 1906 kept the Tsar's autocratic powers: he appointed ministers, controlled foreign policy and the army, could dissolve the Duma and could rule by decree when it was not sitting.
 
@@ -55,7 +55,7 @@ featured: false
 
 *Dumas.* The first two Dumas (1906, 1907) were radical and were dissolved. The Tsar then changed the electoral law in June 1907 to favour landowners, producing a more conservative Third Duma that lasted its full term. The Duma showed that a constitutional element survived, but it had little control.
 
-*Role of Stolypin.* **Pyotr Stolypin**, prime minister from 1906 to 1911, combined repression and reform. He used field courts-martial against revolutionaries (the "Stolypin necktie"). His agrarian reforms ended redemption payments, helped peasants leave the commune and set up private farms, and encouraged settlement in Siberia, hoping to create a class of prosperous farmers loyal to the regime. Results were mixed: a minority of peasants benefited, while most stayed in communes. He was assassinated in 1911.
+*Role of Stolypin.* **Pyotr Stolypin**, prime minister from 1906 to 1911, combined repression and reform. He used field courts-martial against revolutionaries (the "Stolypin necktie"). Redemption payments had already been cancelled, from 1907, by a decree of November 1905. His agrarian reforms helped peasants leave the commune and set up private farms, and encouraged settlement in Siberia, hoping to create a class of prosperous farmers loyal to the regime. Results were mixed: a minority of peasants benefited, while most stayed in communes. He was assassinated in 1911.
 
 *Industrial reform and unrest.* Industry grew fast from 1909, but workers' conditions stayed poor, and the Lena goldfields shooting in 1912 led to a new wave of strikes.
 
@@ -72,7 +72,7 @@ featured: false
 *Roles of Lenin and Trotsky.* **Lenin** returned in April 1917 and issued the April Theses, demanding "Peace, Land and Bread" and "All power to the Soviets". He pushed his party to take power. **Trotsky**, chairman of the Petrograd Soviet from September and head of its Military Revolutionary Committee, organised the seizure of the key points. On 25 October (7 November), the Bolsheviks took the Winter Palace almost without resistance. Historians argue between a "coup" view (Pipes, and others) and a "mass movement" view (such as Rabinowitch and later social historians), and between stress on Lenin's leadership and stress on circumstances.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="666" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power: Provisional Government against Petrograd Soviet; Order No. 1. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="691" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power (March and April 1917): Provisional Government and Petrograd Soviet share authority; Order No. 1; Lenin's April Theses. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
   <figcaption>The stages in order. How far the October takeover was a coup or had mass support is debated.</figcaption>
 </figure>
 

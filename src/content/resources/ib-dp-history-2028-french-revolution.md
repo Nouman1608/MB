@@ -96,7 +96,7 @@ If you studied a different country, use these four questions to test your exampl
 *Hundred Days and Waterloo.* After defeat at Leipzig in 1813 and abdication in 1814, Napoleon returned from Elba in March 1815. He was beaten at Waterloo on 18 June by Wellington and Blücher and exiled to St Helena.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-french-revolution--01-four-regimes.webp" width="900" height="553" alt="Flow diagram: France, 1789 to 1814: four regimes. 1789 to 1791: constitutional monarchy: Danger: divisions over Church and king. 1792 to 1794: republic, then Terror: Dangers: war, civil war, factions. 1795 to 1799: Directory: Dangers: weakness, reliance on the army. 1799 to 1814: Consulate and Empire: Danger: endless war." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-french-revolution--01-four-regimes.webp" width="900" height="553" alt="Flow diagram: France, 1789 to 1814: four regimes. 1789 to 1792: constitutional monarchy: Danger: divisions over Church and king. 1792 to 1794: republic, then Terror: Dangers: war, civil war, factions. 1795 to 1799: Directory: Dangers: weakness, reliance on the army. 1799 to 1814: Consulate and Empire: Danger: endless war." loading="lazy">
   <figcaption>Each regime faced a different main danger.</figcaption>
 </figure>
 

@@ -70,10 +70,10 @@ These revision notes are for **higher level (HL) only**. The People's Republic o
 | 2001 | China joins the WTO |
 | 2012 to 2013 | Xi Jinping becomes leader |
 | 2013 | Belt and Road Initiative |
-| 2018 | Term limit abolished |
+| 2018 | Presidential term limit abolished |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-peoples-republic-of-china--01-mao-and-after.webp" width="900" height="839" alt="Timeline: The People's Republic of China. Under Mao: 1949: People's Republic proclaimed. 1950 to 1952: Land reform. 1953 to 1957: First Five-Year Plan. 1958 to 1962: Great Leap Forward. 1966 to 1976: Cultural Revolution. 1976: Mao dies; Gang of Four arrested. After Mao: 1978: Deng leads; Four Modernizations and Opening Up. 1989: Tiananmen Square. 1997: Hong Kong returns. 2001: China joins the WTO. 2012 to 2013: Xi Jinping becomes leader. 2018: Term limit abolished." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-peoples-republic-of-china--01-mao-and-after.webp" width="900" height="839" alt="Timeline: The People's Republic of China. Under Mao: 1949: People's Republic proclaimed. 1950 to 1952: Land reform. 1953 to 1957: First Five-Year Plan. 1958 to 1962: Great Leap Forward. 1966 to 1976: Cultural Revolution. 1976: Mao dies; Gang of Four arrested. After Mao: 1978: Deng leads; Four Modernizations and Opening Up. 1989: Tiananmen Square. 1997: Hong Kong returns. 2001: China joins the WTO. 2012 to 2013: Xi Jinping becomes leader. 2018: Presidential term limit abolished." loading="lazy">
   <figcaption>A frame for comparing political, economic and social change before and after 1976.</figcaption>
 </figure>
 
@@ -111,7 +111,7 @@ These revision notes are for **higher level (HL) only**. The People's Republic o
 | Tiananmen 1989 | Student-led protests; martial law; army clears the square on 3 to 4 June |
 | Jiang Zemin | Stability and growth; Three Represents |
 | Hu Jintao | "Harmonious society"; continued growth |
-| Xi Jinping | Anti-corruption campaign; stronger Party control; term limit abolished |
+| Xi Jinping | Anti-corruption campaign; stronger Party control; presidential term limit abolished |
 
 ## Economic and social change after 1976
 

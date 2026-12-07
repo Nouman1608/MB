@@ -65,7 +65,7 @@ These revision notes are for **higher level (HL) only**. Indigenous societies an
 | 1962 | Federal vote for Aboriginal people |
 | 1967 | Australian referendum on Aboriginal people |
 | 1975 | Waitangi Tribunal; Māori land march |
-| 1984 to 1987 | New Zealand nuclear-free policy; ANZUS rift |
+| 1984 to 1987 | New Zealand adopts a nuclear-free policy and makes it law (1987); ANZUS rift |
 | 1992 | Mabo decision |
 | 1997 | Bringing Them Home report |
 | 2008 | Australian national apology |
@@ -87,13 +87,13 @@ These revision notes are for **higher level (HL) only**. Indigenous societies an
 
 ## Treaty of Waitangi: key points
 
-- The English text: Māori cede sovereignty to the Crown.
+- The English text: Māori cede sovereignty to the Crown, and are guaranteed possession of their lands, forests and fisheries.
 - The Māori text: *kāwanatanga* to the Crown, with *tino rangatiratanga* guaranteed.
 - Cause of later disputes: the two texts do not say the same thing.
 - Revival: Waitangi Tribunal (1975, wider from 1985) and settlements.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-indigenous-societies-australia-and-new-zealand--01-treaty-texts.webp" width="900" height="427" alt="Card diagram: The Treaty of Waitangi (1840): two texts. English text: Māori cede sovereignty to the Crown. Māori text: Kāwanatanga (governance) to the Crown, with tino rangatiratanga (chiefly authority) guaranteed. An arrow leads to Later disputes. The difference between the texts is a cause of later disputes. The Waitangi Tribunal (1975, wider from 1985) and settlements revived the Treaty." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-indigenous-societies-australia-and-new-zealand--01-treaty-texts.webp" width="900" height="427" alt="Card diagram: The Treaty of Waitangi (1840): two texts. English text: Māori cede sovereignty to the Crown, and are guaranteed possession of their lands, forests and fisheries. Māori text: Kāwanatanga (governance) to the Crown, with tino rangatiratanga (chiefly authority) guaranteed. An arrow leads to Later disputes. The difference between the texts is a cause of later disputes. The Waitangi Tribunal (1975, wider from 1985) and settlements revived the Treaty." loading="lazy">
   <figcaption>The difference between the two texts lies behind later disputes.</figcaption>
 </figure>
 
@@ -122,7 +122,7 @@ These revision notes are for **higher level (HL) only**. Indigenous societies an
 
 - **Society:** welfare state; Pacific and Asian immigration; dawn raids; Māori urbanisation; equal pay (1972).
 - **Māori milestones:** land march (1975); Bastion Point; Tribunal; Māori language made official (1987); Ngāi Tahu settlement (1998).
-- **Foreign policy:** ANZUS; SEATO; Korea; Vietnam; nuclear-free policy (1984 to 1987); Rainbow Warrior (1985); closer economic relations with Australia (1983).
+- **Foreign policy:** ANZUS; SEATO; Korea; Vietnam; nuclear-free policy (from 1984; law in 1987); Rainbow Warrior (1985); closer economic relations with Australia (1983).
 
 ## Perspectives
 
@@ -159,7 +159,7 @@ These revision notes are for **higher level (HL) only**. Indigenous societies an
 7. Which treaty bound Australia, New Zealand and the United States?
 8. Why did the United States suspend its ANZUS obligations towards New Zealand?
 
-**Answers:** 1. A legal doctrine that Australia belonged to no one before settlement. 2. 6 February 1840. 3. The Eureka Stockade at Ballarat. 4. The Commonwealth of Australia came into being. 5. It became the founding story of shared sacrifice, remembered each year on ANZAC Day. 6. That terra nullius did not apply and native title could exist. 7. ANZUS (1951). 8. New Zealand barred nuclear-armed or nuclear-powered ships from 1984 to 1987.
+**Answers:** 1. A legal doctrine that Australia belonged to no one before settlement. 2. 6 February 1840. 3. The Eureka Stockade at Ballarat. 4. The Commonwealth of Australia came into being. 5. It became the founding story of shared sacrifice, remembered each year on ANZAC Day. 6. That terra nullius did not apply and native title could exist. 7. ANZUS (1951). 8. New Zealand barred nuclear-armed or nuclear-powered ships from 1984, and made the ban law in 1987.
 
 ## Frequently asked questions
 

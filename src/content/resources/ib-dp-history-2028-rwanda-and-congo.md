@@ -81,7 +81,7 @@ featured: false
 - **Justice and reconciliation.** The International Criminal Tribunal for Rwanda (1994, at Arusha), national trials and the *gacaca* community courts (from 2002). Debates continue on fairness, on the ethnic policies of the RPF-led government, and on how to teach this history.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-rwanda-and-congo--01-road-to-1994.webp" width="900" height="533" alt="Card diagram: Rwanda: the road to the 1994 genocide. Purges and discrimination: 1959 to 1964 violence; quotas favouring northern Hutu. Economy and environment: Land shortage, coffee price collapse (late 1980s), famine. War: RPF invasion in 1990; fear of Tutsi return. Politics: Arusha power-sharing opposed by &quot;Hutu Power&quot; extremists. An arrow leads to Trigger: 6 April 1994 plane crash. Genocide from April to July 1994: about 800,000 killed (estimates vary), in about 100 days." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-rwanda-and-congo--01-road-to-1994.webp" width="900" height="533" alt="Card diagram: Rwanda: the road to the 1994 genocide. Purges and discrimination: 1959 to 1964 violence; quotas favouring northern Hutu. Economy and environment: Land shortage, coffee price collapse (late 1980s), famine. War: RPF invasion in 1990; fear of Tutsi return. Politics: Arusha power-sharing opposed by &quot;Hutu Power&quot; extremists. An arrow leads to Trigger: 6 April 1994, plane shot down. Genocide from April to July 1994: about 800,000 killed, mostly Tutsi (estimates vary), in about 100 days. Who shot down the plane is disputed." loading="lazy">
   <figcaption>Longer-term causes came before the trigger.</figcaption>
 </figure>
 

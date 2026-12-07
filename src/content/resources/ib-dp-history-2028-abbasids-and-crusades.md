@@ -49,7 +49,7 @@ The guide lists six inquiry topics for this study: the rise of the Abbasid Calip
 | 1291 | Mamluks take Acre, ending the Crusader presence on the mainland |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-abbasids-and-crusades--01-key-dates.webp" width="900" height="941" alt="Timeline: Abbasids and Crusades, 750 to 1291. Abbasid rise and rule: 750: Battle of the Zab; first Abbasid caliph. 762: Al-Mansur founds Baghdad. 836: Capital moved to Samarra. 945: Buyids in Baghdad. 1055: Seljuks in Baghdad. Crusades and the Mongols: 1095: Clermont. 1099: Crusaders take Jerusalem. 1144: Edessa falls to Zengi. 1187: Hattin. 1192: Truce after the Third Crusade. 1204: Fourth Crusade sacks Constantinople. 1258: Mongols sack Baghdad. 1260: Mamluks beat the Mongols at Ain Jalut. 1291: Acre falls." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-abbasids-and-crusades--01-key-dates.webp" width="900" height="941" alt="Timeline: Abbasids and Crusades, 750 to 1291. Abbasid rise and loss of power: 750: Battle of the Zab; first Abbasid caliph. 762: Al-Mansur founds Baghdad. 836: Capital moved to Samarra. 945: Buyids in Baghdad. 1055: Seljuks in Baghdad. Crusades and the Mongols: 1095: Clermont. 1099: Crusaders take Jerusalem. 1144: Edessa falls to Zengi. 1187: Hattin. 1192: Truce after the Third Crusade. 1204: Fourth Crusade sacks Constantinople. 1258: Mongols sack Baghdad. 1260: Mamluks beat the Mongols at Ain Jalut. 1291: Acre falls." loading="lazy">
   <figcaption>Key turning points from the Abbasid revolution to the fall of Acre.</figcaption>
 </figure>
 

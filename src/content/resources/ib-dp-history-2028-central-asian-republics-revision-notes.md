@@ -66,7 +66,7 @@ These revision notes are for **higher level (HL) only**. The emergence of Centra
 | 1989 | Ferghana Valley violence |
 | March 1991 | Referendum on preserving the USSR |
 | Aug to Dec 1991 | Declarations of independence; USSR dissolved 26 December |
-| 1997 | Capital moved to Astana |
+| 1997 | Capital moved to Akmola (renamed Astana in 1998) |
 | 2019 | Nazarbayev resigns |
 
 ## Civil war period: who resisted and why

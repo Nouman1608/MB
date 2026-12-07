@@ -134,7 +134,7 @@ Two 15-mark essays, each from a different regional study. Questions ask you to w
 
 ## Worked example: planning an answer
 
-Question: "To what extent did enslaved people themselves bring about the end of slavery in the Americas to 1830?"
+Question: "To what extent did enslaved people themselves drive the challenge to slavery in the Americas to 1830?"
 
 1. Line: their actions were essential in some places (Haiti) and a strong pressure everywhere, but abolitionist politics and economics also mattered.
 2. Evidence for: day-to-day resistance, maroon communities, Tacky's War, Demerara, the Haitian Revolution and its effect on planters' fear.

@@ -78,7 +78,7 @@ The specified content is religious, cultural and social impact, and the experien
 Specified content: opposition, resistance and civil wars; foreign challenges; economic factors; and the trade in enslaved people.
 
 - **Mali:** disputes over succession, revolts of tributary peoples, and the rise of Songhai under Sunni Ali, who took Timbuktu in 1468. Changing trade routes later shifted wealth toward the Atlantic coast.
-- **Ashanti:** wars with Britain, including 1824, 1874 (when British forces entered Kumasi), 1896 (annexation) and 1900 (the War of the Golden Stool, led by Yaa Asantewaa); British protection of coastal peoples; and the decline of the slave trade, which weakened income. Ashanti became part of the Gold Coast colony in 1902.
+- **Ashanti:** wars with Britain, including 1824, 1874 (when British forces entered Kumasi), 1896 (when British forces occupied Kumasi without a battle and exiled the Asantehene) and 1900 (the War of the Golden Stool, led by Yaa Asantewaa); British protection of coastal peoples; and the decline of the slave trade, which weakened income. Ashanti became part of the Gold Coast colony in 1902.
 - **Zulu:** civil conflict between Cetshwayo's supporters and rivals, then war with Britain in 1879. The Zulu won at Isandlwana in January but were beaten at Ulundi in July. Britain divided the kingdom and later annexed it in 1887.
 - **Others:** Kongo lost power after defeat by Portugal at Mbwila in 1665 and civil wars. Ethiopia under Menelik II defeated Italy at Adwa in 1896, one of the few African states to resist conquest, and was briefly occupied by Italy from 1936 until 1941.
 
