@@ -84,6 +84,11 @@ Time from the maximum to the reorder level = (650 − 350) ÷ 40 = 7.5 days. A f
 
 To draw the chart, put time on the horizontal axis and stock on the vertical axis. Draw a line sloping down from 650 to 150 at a steady 40 a day, and a vertical line up to 650 on delivery. Mark horizontal lines for the buffer (150) and the reorder level (350), and show the lead time as the gap between the order and the delivery.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-stock-control--01-stock-chart.webp" width="900" height="762" alt="Stock control chart for Hendry Paints with time in days on the horizontal axis and stock in tins on the vertical axis. Stock falls at 40 tins a day from a maximum of 650 to a buffer of 150 over 12.5 days, then jumps back to 650 on delivery, and the cycle repeats. The reorder level is 350, reached on day 7.5 when the order is placed. The lead time is 5 days, from day 7.5 to day 12.5." loading="lazy">
+  <figcaption>Stock control chart: buffer 150, reorder level 350, maximum 650, lead time 5 days.</figcaption>
+</figure>
+
 ### Interpreting the chart
 
 The chart rests on assumptions: steady usage and a reliable lead time. In real businesses neither is certain.

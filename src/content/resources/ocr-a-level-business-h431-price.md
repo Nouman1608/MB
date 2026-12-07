@@ -70,6 +70,11 @@ Orbis Tech launches a smart speaker. The variable cost is **£50** per unit. Man
 
 **Interpretation.** Skimming earns £70,000 more contribution (570,000 − 500,000) and recovers development costs sooner. Penetration sells 29,000 units against 12,000, building a large customer base and market share that might support future sales of accessories and make it hard for rivals to enter. The better choice depends on the objective: profit and payback favour skimming; share and market dominance favour penetration. The figures are forecasts, so a lower response to the £60 launch price would remove its advantage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-price--01-skim-penet.webp" width="900" height="626" alt="Two stacked bars of contribution for Orbis Tech with a variable cost of £50. Skimming: £120 times 3,000 units gives £210,000, then £90 times 9,000 units gives £360,000, a total of £570,000 on 12,000 units. Penetration: £60 times 15,000 units gives £150,000, then £75 times 14,000 units gives £350,000, a total of £500,000 on 29,000 units." loading="lazy">
+  <figcaption>Orbis Tech: contribution from skimming and penetration pricing (invented figures).</figcaption>
+</figure>
+
 ### Worked example 2: cost-plus and marginal pricing
 
 Brisk Bicycles makes a helmet. The variable cost is **£14** per unit, fixed overheads are **£180,000** a year and normal output is **12,000** helmets.

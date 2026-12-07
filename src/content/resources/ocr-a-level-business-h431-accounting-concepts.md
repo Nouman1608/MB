@@ -89,6 +89,11 @@ Penrose Printing has these figures for the year ended 31 December.
 
 The accruals profit is £8,300 higher than the cash figure, mostly because £8,000 of sales have not yet been paid. This shows why profit and cash differ, and why accruals gives a fairer picture of the year's trading.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-accounting-concepts--01-cash-accruals.webp" width="900" height="676" alt="Waterfall chart for Penrose Printing. Cash profit 29,200 pounds, plus 8,000 for sales earned but unpaid, minus 2,400 for electricity accrued, plus 2,700 for insurance prepaid for the next year, gives accruals profit of 37,500 pounds, which is 8,300 pounds higher than cash profit." loading="lazy">
+  <figcaption>Penrose Printing: moving from cash profit (£29,200) to accruals profit (£37,500).</figcaption>
+</figure>
+
 ## Worked example 2: prudence and objectivity
 
 Penrose holds 500 reams of specialist paper that cost £12 each (£6,000). A water leak damages the stock. It can now be sold for £10 a ream, with £1 a ream of selling cost, so the net realisable value (NRV) is £9.

@@ -94,6 +94,11 @@ Raise price, cut variable cost, cut fixed cost, change the product mix. Each has
 
 Cobb Candles (invented): price £12, variable cost £5, fixed costs £42,000, planned sales 8,000. Contribution £7; break-even 6,000 candles (£72,000 revenue); margin of safety 2,000 (25%); profit £14,000; target profit £21,000 needs 9,000 candles. Fixed costs up to £49,000 give break-even 7,000. A special order of 1,500 candles at £8 adds 1,500 × £3 = £4,500 of contribution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-break-even-analysis--01-cobb-graph.webp" width="900" height="805" alt="Break-even chart for Cobb Candles with output in candles on the horizontal axis and costs and revenue in pounds on the vertical axis. Fixed cost is a horizontal line at 42,000 pounds. The total cost line starts at 42,000 and rises by 5 pounds per candle. The total revenue line starts at the origin and rises by 12 pounds per candle. They cross at the break-even point of 6,000 candles and 72,000 pounds. Left of that is a loss area and right of it a profit area. Planned sales of 8,000 candles give a margin of safety of 2,000 candles and a profit of 14,000 pounds." loading="lazy">
+  <figcaption>Break-even chart for Cobb Candles: break-even at 6,000 candles (£72,000), planned sales of 8,000, margin of safety 2,000 candles.</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Calculate the margin of safety":** state break-even output, subtract it from actual output, and give the result in units and as a percentage.

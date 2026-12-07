@@ -62,6 +62,11 @@ Condensed notes on the **Leadership** content (5.11 on this site) in the Area of
 | 5, 5 | Middle of the road |
 | 9, 9 | Team management |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-leadership--01-grid.webp" width="900" height="606" alt="Managerial grid with concern for production on the horizontal axis and concern for people on the vertical axis, each from 1 to 9. Five positions are marked: country club at 1, 9 (top left), team management at 9, 9 (top right, the aim), middle of the road at 5, 5 (centre), impoverished at 1, 1 (bottom left) and authority-compliance at 9, 1 (bottom right)." loading="lazy">
+  <figcaption>Blake and Mouton’s managerial grid: five positions scored on concern for production and for people.</figcaption>
+</figure>
+
 ### The four styles
 
 | Style | Who decides | Best when | Main problem |

@@ -95,6 +95,11 @@ Net book value (NBV) = cost − accumulated depreciation. Use one method consist
 
 Alder Engineering plc (invented): non-current assets £450,000 (cost £640,000 less £190,000); current assets £215,000; current liabilities £90,000; working capital £125,000; total assets less current liabilities £575,000; loan £180,000; net assets £395,000 = share capital £150,000 + retained earnings £245,000. A £90,000 machine with £10,000 residual and five years: straight line £16,000 a year; reducing balance at 30%: £27,000, £18,900, £13,230 (NBV £63,000, £44,100, £30,870).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-statement-of-financial-position--01-layout.webp" width="900" height="691" alt="Statement of financial position for Alder Engineering plc. Non-current assets 450,000. Current assets 215,000. Current liabilities 90,000. Working capital 125,000. Total assets less current liabilities 575,000. Non-current liabilities, a loan, 180,000. Net assets 395,000. Share capital 150,000 plus retained earnings 245,000 gives total shareholders' equity of 395,000, equal to net assets." loading="lazy">
+  <figcaption>Alder Engineering plc: net assets equal total shareholders' equity.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -102,6 +102,11 @@ Most useful at the start of a decision; least useful for the final choice.
 
 Halden Ice Cream (invented), £400,000 to invest, target £150,000 extra profit: A penetration £250,000 for £60,000 (4.2 years); B market development £180,000 for £75,000 (2.4 years); C product development £220,000 for £80,000 (2.75 years); D related diversification £400,000 for £110,000 (3.6 years). B and C together cost £400,000 and add £155,000, spreading risk across two different gaps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-ansoffs-matrix--01-matrix-halden.webp" width="900" height="722" alt="Ansoff matrix with existing and new products across and existing and new markets down. Market penetration (existing products, existing markets): Halden option A costs 250,000 pounds for 60,000 a year, payback 4.2 years. Product development (new products, existing markets): option C costs 220,000 for 80,000 a year, payback 2.75 years. Market development (existing products, new markets): option B costs 180,000 for 75,000 a year, payback 2.4 years. Diversification (new products, new markets): option D, related, costs 400,000 for 110,000 a year, payback 3.6 years. Options B and C together cost 400,000 and add 155,000 a year." loading="lazy">
+  <figcaption>Ansoff's matrix: the four Halden Ice Cream options sit in the four quadrants, and B plus C meets the £150,000 profit target.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

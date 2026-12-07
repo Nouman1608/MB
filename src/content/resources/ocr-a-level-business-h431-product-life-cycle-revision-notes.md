@@ -94,6 +94,11 @@ Zest Fizz (invented) sales £000: 120, 480, 1,150, 2,100, 2,900, 3,350, 3,420, 3
 
 Extension: new flavour costs £300,000 and adds £500,000 sales at 35%, so £175,000 contribution and payback 1.71 years. New country costs £600,000 and adds £900,000 at 30%, so £270,000 and payback 2.22 years. At half the forecast, paybacks are 3.43 and 4.44 years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-product-life-cycle--01-zest-fizz-plc.webp" width="900" height="692" alt="Line chart of Zest Fizz annual sales in thousands of pounds for years 1 to 10: 120, 480, 1,150, 2,100, 2,900, 3,350, 3,420, 3,380, 3,100 and 2,550. Year 1 is shaded introduction, years 2 to 5 growth, years 6 to 8 maturity and years 9 to 10 decline. Year-on-year changes are shown under the axis: plus 300.0, 139.6, 82.6, 38.1, 15.5, 2.1 percent, then minus 1.2, 8.3 and 17.7 percent." loading="lazy">
+  <figcaption>Zest Fizz sales over its life cycle, with the year-on-year percentage change and the stage given to each year.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

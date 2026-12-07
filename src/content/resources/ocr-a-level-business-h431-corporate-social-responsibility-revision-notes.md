@@ -51,6 +51,11 @@ Condensed notes on the Corporate social responsibility (CSR) content (1.4 on thi
 | Ethical | No: CSR | Pay suppliers on time; refuse exploitative suppliers |
 | Discretionary | No: CSR | Volunteering days, local sponsorship |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-corporate-social-responsibility--01-layers.webp" width="900" height="690" alt="Four layers of responsibility stacked from top to bottom. Discretionary, for example volunteering days and local sponsorship, and ethical, for example paying suppliers on time or refusing exploitative suppliers, are not required and are CSR. Legal, for example meeting health and safety law, and economic, making a profit and paying staff to survive, are required and are not CSR." loading="lazy">
+  <figcaption>The four layers of responsibility: only the top two, ethical and discretionary, are CSR.</figcaption>
+</figure>
+
 ### Two views
 
 - Shareholder view: business should maximise profit within the law (Milton Friedman, 1970). CSR must pay its way.

@@ -78,6 +78,11 @@ Hobbs Plastics (invented).
 - Base profit £150,000 − £39,600 − £33,333 = **£77,067**: two changes together almost halve profit.
 - Waste-water rule: £45,000 plus £6,000 a year, so £75,000 over five years. Energy equipment £60,000 saving £14,000 a year: payback **4.3 years**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-operations-management--01-profit-bridge.webp" width="900" height="600" alt="Profit bridge for Hobbs Plastics. Base profit 150,000 pounds; a 6 percent minimum wage rise on a 660,000 pound wage bill takes off 39,600 pounds; a fall in the pound from 1.20 to 1.10 euros raises the 440,000 euro resin bill from 366,667 pounds to 400,000 pounds, taking off 33,333 pounds; profit after both changes is 77,067 pounds." loading="lazy">
+  <figcaption>Hobbs Plastics: a wage rise and a falling pound together cut profit from £150,000 to £77,067.</figcaption>
+</figure>
+
 ## Interactions between influences
 
 - A fall in the pound (economic) makes imported materials dearer, which may push a business towards UK suppliers (international) or technology to cut waste (technological).

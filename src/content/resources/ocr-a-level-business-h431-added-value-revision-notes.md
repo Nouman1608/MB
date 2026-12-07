@@ -84,6 +84,11 @@ Organic flour: bought-in £1.10; price £3.30; added value £2.20 (66.7%). At 92
 
 Chairs: Value Chairs £60 − £35 = £25 (41.7%). Atelier Chairs £420 − £150 = £270 (64.3%).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-added-value--01-hearth-bakery.webp" width="900" height="638" alt="Two stacked bars for Hearth Bakery. A loaf sells for 2 pounds 80: bought-in costs 90 pence and added value 1 pound 90, which is 67.9 percent of the price. Over 100,000 loaves the total added value is 190,000 pounds, which pays wages 110,000, overheads 50,000 and profit 30,000. Added value per employee with 8 employees is 23,750 pounds." loading="lazy">
+  <figcaption>Hearth Bakery: the selling price splits into bought-in cost and added value, and the total added value pays wages, overheads and profit.</figcaption>
+</figure>
+
 ## Services and make-or-buy
 
 - Services: price minus bought-in items (products, laundry). Staff time is paid out of added value, so percentages are high.

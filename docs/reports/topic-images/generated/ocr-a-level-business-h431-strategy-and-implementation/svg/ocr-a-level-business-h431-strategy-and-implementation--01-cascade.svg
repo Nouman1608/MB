@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 788" width="900" height="788" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="788" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From objective to tactics</text>
+
+<rect x="50" y="100" width="600" height="78" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="350" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Corporate objective</text><text x="350" y="161" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Where the business wants to be (measurable, time-bound)</text>
+<line x1="350" y1="181" x2="350" y2="205" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="208" width="600" height="78" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="350" y="242" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Corporate strategy</text><text x="350" y="269" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">The long-term route to the objective</text>
+<line x1="350" y1="289" x2="350" y2="313" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="316" width="600" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="350" y="350" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Functional strategies</text><text x="350" y="377" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Each department's part of the route: marketing, operations, HR,</text><text x="350" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">finance</text>
+<line x1="350" y1="419" x2="350" y2="443" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="446" width="600" height="78" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="350" y="480" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Tactics</text><text x="350" y="507" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Short-term actions that deliver the strategy</text>
+<line x1="350" y1="527" x2="350" y2="551" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="554" width="600" height="78" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="350" y="588" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Results</text><text x="350" y="615" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">The outcome of the tactics, compared with the objective</text>
+<path d="M653 593 H700 V139 H656" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="716" y="366" font-size="17" font-weight="700" fill="#b5602e">Results feed</text>
+<text x="716" y="388" font-size="17" font-weight="700" fill="#b5602e">back upwards</text>
+<rect x="50" y="660" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="696" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">If tactics work but the objective is still missed, suspect the strategy.</text><text x="70" y="726" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Strategy: long term, hard to reverse. Tactic: short term, easy to stop.</text>
+</svg>

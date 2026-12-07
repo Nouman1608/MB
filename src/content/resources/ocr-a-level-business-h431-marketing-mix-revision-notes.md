@@ -93,6 +93,11 @@ A balanced answer: standardise the core brand and adapt the details.
 
 Bramble & Co (invented): hamper costs £22.00. UK: 22.00 × 1.40 × 1.20 = £36.96. Abroad via distributor: landed cost 22 + 3 + 8% of 25 (£2.00) = £27.00; × 1.30 = £35.10; × 1.40 = £49.14; × 1.20 = £58.97. That is £22.01 (about 60%) more than the UK price. Direct online with a 25% margin: 27.00 × 1.25 × 1.20 = £40.50, which is £18.47 lower.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-mix--01-export-price.webp" width="900" height="810" alt="Bar chart building up the price of a hamper sold abroad through a distributor. Cost £22.00; cost plus £3.00 shipping £25.00; landed cost £27.00 after an 8 percent tariff on £25.00; after a distributor margin of times 1.30 £35.10; after a retailer margin of times 1.40 £49.14; with sales tax times 1.20 £58.97. For comparison the UK price is £36.96 and selling direct online abroad with a 25 percent margin is £40.50." loading="lazy">
+  <figcaption>Bramble &amp; Co: how an export price builds up step by step (invented figures).</figcaption>
+</figure>
+
 ## Price build-up in an export market
 
 1. Start with the cost, then add shipping to give the cost plus shipping.

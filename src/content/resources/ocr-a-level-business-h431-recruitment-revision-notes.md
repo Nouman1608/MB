@@ -93,6 +93,11 @@ Trevelyan Hotels (invented), receptionist post paying £26,000, managers' time �
 - External, agency at 18%: £4,680 + £180 + £1,000 + £1,000 = **£6,860**.
 - Internal is £1,660 cheaper than own external and £4,780 cheaper than the agency, but needs a suitable internal candidate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-recruitment--01-cost-compare.webp" width="900" height="642" alt="Bar chart of the cost of filling a receptionist post at Trevelyan Hotels. Internal promotion: 2,080 pounds. External recruitment with own advertising: 3,740 pounds. External recruitment through an agency at 18 percent: 6,860 pounds. Internal is 1,660 pounds cheaper than own external and 4,780 pounds cheaper than the agency." loading="lazy">
+  <figcaption>Trevelyan Hotels: total cost of three ways to fill one vacancy, with each cost added up.</figcaption>
+</figure>
+
 ## Recommending a method
 
 | Situation | Likely best method |

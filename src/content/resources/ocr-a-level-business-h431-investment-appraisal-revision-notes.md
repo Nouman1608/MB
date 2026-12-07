@@ -79,6 +79,11 @@ Strategic fit, risk and reliability of forecasts, staff, brand and customers, en
 
 Calder Print (invented): Project A, cost £120,000, inflows £30,000, £35,000, £45,000, £40,000, £30,000 (total £180,000). Payback 3 + 10,000 ÷ 40,000 = 3.25 years. ARR = 60,000 ÷ 5 ÷ 120,000 = 10%. NPV at 8% = £143,335 − £120,000 = +£23,335; at 12% = +£9,175. Project B (same cost, inflows £60,000 to £10,000) pays back in 2.33 years, ARR 8.3%, NPV at 8% +£23,740.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-investment-appraisal--01-calder.webp" width="900" height="550" alt="Project A cumulative net cash inflow bars: 30,000 after year 1, 65,000, 110,000, 150,000 and 180,000 after year 5, against a dashed cost line at 120,000 pounds; after year 3 £10,000 is still to recover and year 4 brings 40,000, so payback is 3.25 years. Table: Project A payback 3.25 years, ARR 10 percent, NPV at 8 percent plus 23,335 pounds; Project B payback 2.33 years, ARR 8.3 percent, NPV at 8 percent plus 23,740 pounds. At 12 percent Project A NPV is plus 9,175 pounds." loading="lazy">
+  <figcaption>Calder Print: payback, ARR and NPV for Project A, with Project B alongside.</figcaption>
+</figure>
+
 ## Method checklist for each calculation
 
 ### Payback

@@ -90,6 +90,11 @@ Tamsin Components (invented).
 - Cost per unit £14.20 against benchmark £12.80: gap £1.40, or 1.40 ÷ 12.80 × 100 = **10.9%** above the benchmark.
 - Target £13.50 on 50,000 units saves 0.70 × 50,000 = **£35,000** a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-quality-standards--01-tamsin.webp" width="900" height="560" alt="Two panels for Tamsin Components. Left: a contract worth 120,000 pounds a year at a 12 percent margin gives 14,400 pounds; less 4,000 pounds audit fees leaves 10,400 pounds a year; set-up cost of 14,000 pounds divided by 10,400 gives a payback of 1.3 years. Right: bars of cost per unit, Tamsin now 14.20 pounds, Tamsin target 13.50 pounds, benchmark 12.80 pounds; the gap of 1.40 pounds is 10.9 percent above the benchmark, and the target saves 35,000 pounds a year on 50,000 units." loading="lazy">
+  <figcaption>Tamsin Components: certification payback, and the cost gap to the benchmark.</figcaption>
+</figure>
+
 ## Evaluating: points to include
 
 1. What the standard or benchmark covers.

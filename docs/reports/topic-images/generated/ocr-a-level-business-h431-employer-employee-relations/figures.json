@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ocr-a-level-business-h431-employer-employee-relations--01-strike-cost.webp",
+  "width": 900,
+  "height": 541,
+  "after": "### Worked example 1: the cost of poor relations",
+  "alt": "Table of the cost of a 3-day strike at Corrin Metals. Lost contribution is 3 days times 120 units times 450 pounds, 162,000 pounds. Wages not paid are 200 staff times 110 pounds times 3 days, 66,000 pounds. Net cost to the business is 162,000 minus 66,000, 96,000 pounds.",
+  "caption": "Corrin Metals: the net cost of a 3-day strike is lost contribution less the wages not paid.",
+  "bytes": 84488
+ },
+ {
+  "file": "ocr-a-level-business-h431-employer-employee-relations--02-pay-floor.webp",
+  "width": 900,
+  "height": 639,
+  "after": "### Worked example 3: the impact of a pay floor",
+  "alt": "Table of the effect of a minimum wage rise from 11.40 to 12.00 pounds an hour on Larchmoor Cafés. The rise is 0.60 pounds an hour, 936 pounds per person a year for 15 staff working 30 hours a week, 14,040 pounds in total, which is 5.3 percent of the 266,760 pound wage bill.",
+  "caption": "Larchmoor Cafés: the cost of a minimum wage rise as a share of the wage bill.",
+  "bytes": 89038
+ }
+]

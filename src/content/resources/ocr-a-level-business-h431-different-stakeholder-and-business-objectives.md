@@ -42,6 +42,11 @@ Exam cases rarely label their objectives. Use four tests, in this order.
 
 A target can change level depending on the organisation. "Open a second shop by next summer" is strategic for a sole trader with one shop, because it commits most of the owner's capital and changes the direction of the business. For a chain with 300 shops, the same target is tactical: one regional manager's project. **State which test you used**, because the reasoning is what earns marks, not the label.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-different-stakeholder-and-business-objectives--01-four-tests.webp" width="900" height="645" alt="Table of the hierarchy of objectives tested by who sets it, scope, time span and resources at stake. Aim: owners and board, whole organisation, open-ended, none directly. Corporate objective: board, whole business and measurable, several years, large. Strategic objective: senior managers, direction for the business or a major part, medium to long term, large and hard to reverse. Tactical objective: middle managers, one department or function, months to a year, moderate. Operational objective: supervisors and team leaders, one team, person or process, days to weeks, small." loading="lazy">
+  <figcaption>The hierarchy of objectives classified by four tests: who sets it, scope, time span and resources at stake.</figcaption>
+</figure>
+
 ## SMART objectives tested with numbers
 
 SMART is usually read as specific, measurable, achievable, realistic and time-bound. The "measurable" and "achievable" tests often need a calculation.

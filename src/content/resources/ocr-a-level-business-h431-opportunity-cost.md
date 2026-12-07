@@ -79,6 +79,11 @@ The order earns £19,200 but costs £21,600 of contribution forgone, so acceptin
 
 **Interpreting.** On these figures Thornfield should decline, unless something not in the numbers changes the balance: the hotel might bring regular future work, there might be a gap in staircase orders that leaves hours unused, or Thornfield could rent extra capacity. If the workshop had 480 spare hours, the opportunity cost of those hours would be close to zero, and the order would add £19,200 of contribution. **The same order can be a good or a bad decision depending on the opportunity cost of the resources it uses.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-opportunity-cost--01-order-cost.webp" width="900" height="621" alt="Bar chart for Thornfield Joinery at full capacity. A 120-door order brings £19,200 of contribution but uses 480 hours, which would otherwise make 8 staircases worth £2,700 each, a contribution of £21,600 lost. At full capacity accepting reduces profit by £2,400; with spare hours the order would add £19,200." loading="lazy">
+  <figcaption>Thornfield Joinery: the order earns £19,200 but its opportunity cost at full capacity is £21,600 (invented figures).</figcaption>
+</figure>
+
 ## Worked example 2: the owner's forgone income
 
 Ruth owns Dalby Garden Centre. Its accounts show a profit of £40,000 for the year. Ruth has £200,000 of her own money invested in the business and works full time in it, taking no salary beyond the profit.

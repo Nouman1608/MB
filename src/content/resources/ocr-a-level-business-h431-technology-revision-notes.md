@@ -46,6 +46,11 @@ The specification names no particular technologies, so any that fit the case may
 | Selling and service | E-commerce, online booking, customer records, chat | Sales and service outside normal hours |
 | Management information | Sales and machine data | Better forecasting and capacity planning |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-technology--01-where-applied.webp" width="900" height="653" alt="Table of where technology is applied in operations. Design: CAD and 3D printing for prototypes give faster, cheaper development and easy changes. Production: CAM, automation and robots give higher output, consistent quality and less waste. Stock and supply: barcodes, radio-frequency tags and stock software give real-time records, automatic reorders and support just in time. Quality: sensors, cameras and machine data mean every item is checked and faults predicted. Selling and service: e-commerce, online booking, customer records and chat give sales and service outside normal hours. Management information: sales and machine data give better forecasting and capacity planning." loading="lazy">
+  <figcaption>Where technology is applied in operations and its effect at each stage.</figcaption>
+</figure>
+
 ### Benefits
 
 - Higher productivity (output per worker).

@@ -74,6 +74,11 @@ Wren Outdoor sells tents and walking gear. Its sales are **£3.0 million** and i
 
 So a 10% shortfall in sales cuts the return from 200% to 20%. This shows how sensitive the benefit is to the accuracy of the sales target, and why monitoring is an essential part of a strategy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-strategy--01-return.webp" width="900" height="720" alt="Table comparing two outcomes for Wren Outdoor, which plans to raise sales from £3.0m by 20 percent with £60,000 extra spend at a 30 percent margin. If the target of £3.6m is met, extra contribution is £180,000, net gain £120,000 and return 200 percent. If the year ends at £3.24m, extra contribution is £72,000, net gain £12,000 and return 20 percent. Below, halfway monitoring: target £1.8m, actual £1.62m, variance minus £0.18m, 90 percent achieved." loading="lazy">
+  <figcaption>Wren Outdoor: return on extra marketing spend, and the halfway variance (invented figures).</figcaption>
+</figure>
+
 ## Worked example 2: comparing strategic options
 
 Wren considers three strategies and scores them against criteria. The weights total 100, and each option is scored from 1 (poor) to 5 (excellent).

@@ -125,6 +125,11 @@ Evaluation:
 
 **Judgement.** Redundancy may be justified if demand has fallen permanently, but it is more costly than the first figures suggest. Pelham should consult, offer voluntary options first, communicate openly and support those leaving.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-redundancy-and-dismissal--01-pelham-cost.webp" width="900" height="748" alt="Waterfall chart for Pelham Plastics making 10 redundancies. Annual wage saving of 270,400 pounds, less redundancy pay of 62,400 pounds, less notice pay of 20,800 pounds, less 180,000 pounds of lost output from the 90 remaining staff, leaves a net first-year benefit of 7,200 pounds." loading="lazy">
+  <figcaption>Pelham Plastics: the wage saving from 10 redundancies, less direct costs and lost output, leaves a net first-year benefit of £7,200.</figcaption>
+</figure>
+
 ### Wider impact of dismissal
 
 For the business, dismissal of a poor performer or a person guilty of misconduct protects standards, safety and the morale of other workers. Poor handling brings tribunal risk and damages the reputation of the business as an employer. For the employee, it means loss of income and often difficulty finding another job. Colleagues are affected by how the dismissal is handled: a fair process builds trust, while an unfair one lowers morale.

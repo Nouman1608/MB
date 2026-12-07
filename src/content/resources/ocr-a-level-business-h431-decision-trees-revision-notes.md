@@ -96,6 +96,11 @@ Most useful: costly one-off decisions with evidence-based probabilities. Least u
 
 Westerby Foods (invented): Option 1 costs £120,000, 0.6 × £300,000 and 0.4 × £80,000, so net gain £92,000; economic outcomes +£180,000 or −£40,000. Option 2 costs £50,000, 0.7 × £140,000 and 0.3 × £60,000, so net gain £66,000; outcomes +£90,000 or +£10,000. Option 2 becomes better if the chance of high demand falls below about 0.48.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-trees--01-westerby-tree.webp" width="900" height="856" alt="Decision tree for Westerby Foods. Option 1 costs 120,000 pounds: high demand with probability 0.6 pays 300,000 pounds, an economic outcome of plus 180,000 pounds; low demand with probability 0.4 pays 80,000 pounds, an outcome of minus 40,000 pounds. Option 2 costs 50,000 pounds: good sales with probability 0.7 pay 140,000 pounds, an outcome of plus 90,000 pounds; weak sales with probability 0.3 pay 60,000 pounds, an outcome of plus 10,000 pounds. Expected value of payoffs less cost gives a net gain of 92,000 pounds for Option 1 and 66,000 pounds for Option 2." loading="lazy">
+  <figcaption>Westerby Foods: a decision tree for Options 1 and 2, with payoffs, economic outcomes and net gain.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

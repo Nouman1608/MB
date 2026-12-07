@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 598" width="900" height="598" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="598" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cardew Engineering: short against full process</text>
+
+<text x="60" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Short process (screen and interview)</text>
+<rect x="60" y="156" width="275.92891760904683" height="48" rx="0" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="197.96445880452342" y="187" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£1,220</text>
+<rect x="335.92891760904683" y="156" width="424.07108239095317" height="48" rx="0" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="547.9644588045235" y="187" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£1,875</text>
+<text x="774" y="187" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Total £3,095</text>
+<text x="60" y="230" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Process cost: £500 + £720 = £1,220</text>
+<text x="60" y="250" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Expected cost of a poor appointment: 25% risk × £7,500 = £1,875</text>
+<text x="60" y="292" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Full process (screen, test, interview, trial)</text>
+<rect x="60" y="306" width="452.34248788368336" height="48" rx="0" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="286.1712439418417" y="337" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£2,000</text>
+<rect x="512.3424878836834" y="306" width="135.702746365105" height="48" rx="0" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="580.1938610662359" y="337" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£600</text>
+<text x="662.0452342487883" y="337" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Total £2,600</text>
+<text x="60" y="380" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Process cost: £500 + £360 + £720 + £420 = £2,000</text>
+<text x="60" y="400" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Expected cost of a poor appointment: 8% risk × £7,500 = £600</text>
+<rect x="60" y="430" width="24" height="18" rx="3" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="92" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Cost of running the process</text>
+<rect x="380" y="430" width="24" height="18" rx="3" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="412" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Expected cost of a poor appointment</text>
+<rect x="50" y="470" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Net benefit of the full process = £3,095 − £2,600 = £495</text><text x="70" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">This relies on the estimates: at an 18% risk the full process would cost £3,350.</text>
+</svg>

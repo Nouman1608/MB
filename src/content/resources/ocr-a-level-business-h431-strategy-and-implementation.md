@@ -68,6 +68,11 @@ The relationship runs both ways. Objectives set the destination; strategy choose
 
 A useful check: if the business could stop it next month with little loss, it is a tactic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-strategy-and-implementation--01-cascade.webp" width="900" height="788" alt="Flow chart from top to bottom: corporate objective, corporate strategy, functional strategies (marketing, operations, HR, finance), tactics, and results. An arrow on the right leads from results back up to the corporate objective, showing that results feed back upwards." loading="lazy">
+  <figcaption>The cascade from corporate objective to tactics, with results feeding back upwards.</figcaption>
+</figure>
+
 ## Evaluating a current or proposed strategy: three tests
 
 A widely used approach, which the specification does not name, judges a strategy against three tests.

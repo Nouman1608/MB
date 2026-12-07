@@ -111,6 +111,11 @@ Payback = cost ÷ forecast extra annual profit. For B: 180,000 ÷ 75,000 = 2.4 y
 
 **Condition.** The recommendation depends on the forecasts. If restaurant demand is weaker than expected, B could be scaled back and C would still be supported by existing shop customers. Halden should trial B with a small number of restaurants first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-ansoffs-matrix--01-matrix-halden.webp" width="900" height="722" alt="Ansoff matrix with existing and new products across and existing and new markets down. Market penetration (existing products, existing markets): Halden option A costs 250,000 pounds for 60,000 a year, payback 4.2 years. Product development (new products, existing markets): option C costs 220,000 for 80,000 a year, payback 2.75 years. Market development (existing products, new markets): option B costs 180,000 for 75,000 a year, payback 2.4 years. Diversification (new products, new markets): option D, related, costs 400,000 for 110,000 a year, payback 3.6 years. Options B and C together cost 400,000 and add 155,000 a year." loading="lazy">
+  <figcaption>Ansoff's matrix: the four Halden Ice Cream options sit in the four quadrants, and B plus C meets the £150,000 profit target.</figcaption>
+</figure>
+
 ## Usefulness
 
 **Strengths.** The matrix is simple and quick. It sets out the full range of growth options. It links each option to a type and source of risk, which helps managers ask the right questions. It works well as a first step before detailed analysis.

@@ -92,6 +92,11 @@ Condensed notes on the Opportunity cost content (1.8 on this site) in Business o
 
 Thornfield Joinery (invented), at full capacity: a 120-door order gives £19,200 contribution but uses 480 hours, displacing 8 staircases worth £2,700 each, £21,600. Accepting reduces profit by £2,400. With spare hours, the order would add £19,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-opportunity-cost--01-order-cost.webp" width="900" height="621" alt="Bar chart for Thornfield Joinery at full capacity. A 120-door order brings £19,200 of contribution but uses 480 hours, which would otherwise make 8 staircases worth £2,700 each, a contribution of £21,600 lost. At full capacity accepting reduces profit by £2,400; with spare hours the order would add £19,200." loading="lazy">
+  <figcaption>Thornfield Joinery: the order earns £19,200 but its opportunity cost at full capacity is £21,600 (invented figures).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

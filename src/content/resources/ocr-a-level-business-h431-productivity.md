@@ -136,6 +136,11 @@ Orchard's output is **52,000** units a year with **40** employees (labour produc
 
 **Interpretation.** Training pays back fastest among the one-off options and raises labour productivity at no extra capital. The machinery earns the largest yearly gain but takes longer to pay back and lowers capital productivity, so the business gets more output per worker but less from each pound invested. Over five years B would earn 5 × £62,400 − £120,000 = **£192,000**, against A's 5 × £24,960 − £30,000 = **£94,800**, so B is more profitable if the machine lasts and the extra output can be sold. The bonus loses money as designed and would need a lower cost or a higher gain. The extra output also has to be sold: if demand is flat, higher productivity means fewer staff are needed, which has consequences for employees.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-productivity--01-methods.webp" width="900" height="531" alt="Table comparing three ways to raise productivity at Orchard Joinery, with base output 52,000 units and contribution 8 pounds a unit. Training costs 30,000 pounds once, raises output 6 percent, adds 24,960 pounds contribution a year and pays back in 1.20 years. New machinery costs 120,000 pounds once, raises output 15 percent, adds 62,400 pounds a year and pays back in 1.92 years. An annual bonus costs 18,000 pounds a year, raises output 4 percent, adds 16,640 pounds and makes a net loss of 1,360 pounds a year." loading="lazy">
+  <figcaption>Orchard Joinery: extra contribution and payback for training, machinery and a bonus scheme.</figcaption>
+</figure>
+
 ## Applying the formulas
 
 - Labour productivity per employee is output ÷ employees; per hour it is output ÷ (employees × hours each).

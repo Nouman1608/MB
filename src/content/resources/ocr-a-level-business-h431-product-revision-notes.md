@@ -101,6 +101,11 @@ Kestrel Foods (invented): relative share Oat Crunch 18 ÷ 9 = 2.0 with market gr
 
 Aria kettle: price £50, cost £28. Removing a £6 app feature that 12% value: cost £22, margin 44% to 56%. Sales 20,000 fall 3% to 19,400. Contribution £440,000 becomes 19,400 × £28 = £543,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-product--01-kestrel-boston.webp" width="900" height="652" alt="Boston matrix for Kestrel Foods. High growth, high relative share: Oat Crunch, a star, growth 12 percent, relative share 18 divided by 9 equals 2.0. High growth, low share: Fruit Bites, a question mark, growth 9 percent, relative share 4 divided by 20 equals 0.2. Low growth, high share: Classic Muesli, a cash cow, growth 2 percent, relative share 30 divided by 15 equals 2.0. Low growth, low share: Rice Cakes, a dog, growth minus 1 percent, relative share 3 divided by 25 equals 0.12." loading="lazy">
+  <figcaption>Kestrel Foods products placed on the Boston matrix using market growth and relative market share.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

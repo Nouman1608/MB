@@ -94,6 +94,11 @@ Hartwell Insurance (invented), 240 front-line staff.
 - Posts removed: 22; at £45,000 each saves **£990,000**. Redundancy at £25,000 each is £550,000: recovered in 550,000 ÷ 990,000 = **0.56 years**.
 - Round up at each level; every level needs a whole number of managers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-organisation--01-span-layers.webp" width="900" height="636" alt="Two stacks of management layers above 240 front-line staff at Hartwell Insurance. With a span of control of 6 there are 40, then 7, then 2, then 1 managers: 50 managers in 4 layers. With a span of 10 there are 24, then 3, then 1 managers: 28 managers in 3 layers. 22 posts are removed, saving £990,000 a year at £45,000 each; redundancy at £25,000 each costs £550,000, recovered in 0.56 years." loading="lazy">
+  <figcaption>Hartwell Insurance: a wider span of control removes a layer and 22 management posts (invented figures).</figcaption>
+</figure>
+
 ## Evaluating a structure: checklist
 
 1. Fit with size and activity.

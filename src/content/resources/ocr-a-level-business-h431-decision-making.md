@@ -54,6 +54,11 @@ A decision is a choice between alternatives. Its purpose is to move the business
 
 The objective shapes every later stage. It decides what information is relevant, which options are worth considering and which criteria are used to compare them. A business whose objective is survival will rate options on cash; one whose objective is growth will rate them on sales or market share. The review closes the loop: if the decision did not move the business towards its objective, the next decision changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-making--01-stages.webp" width="900" height="731" alt="Six numbered steps joined by arrows: set the objective, gather information, identify options including doing nothing, evaluate, choose and implement, review. The objective sets the criteria for every later stage; the review checks whether the decision moved the business towards its objective." loading="lazy">
+  <figcaption>The stages of a structured decision, from setting the objective to review.</figcaption>
+</figure>
+
 ## Why effective decisions matter
 
 Effective decisions use scarce resources well, so the impact reaches every stakeholder: owners through profit, employees through job security, customers through products and prices, suppliers and lenders through prompt payment, and the community through jobs. Importance rises with the size of the commitment and how hard it is to reverse. A poor choice of weekly rota costs little; a poor choice of factory site can cost a business its future.
@@ -130,6 +135,11 @@ Rowan Hill Hotels set five objectives for the year. Revenue last year was £4.2 
 **Usefulness of the measures.** Financial measures show the result for owners but not its causes. Non-financial measures (turnover, satisfaction, occupancy) explain the financial result and can warn earlier. Neither set alone gives the full picture.
 
 **Judgement.** Rowan Hill is a partial success: successful with customers, less successful in converting that into profit. The answer depends on the stakeholder: shareholders may be disappointed by the margin, while guests are satisfied. The most important issue to act on is staff turnover, because it links the weak financial result to a future risk to guest satisfaction.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-making--02-rowan-hill.webp" width="900" height="536" alt="Scorecard for Rowan Hill Hotels. Revenue growth 11 percent against a target of 8 percent: met. Net profit margin 9.0 percent against 12 percent: missed. Room occupancy 84 percent against 80 percent: met. Staff turnover 31 percent against a target below 20 percent: missed. Guest satisfaction 4.6 out of 5 against 4.5: met. Three of five targets met, a partial success." loading="lazy">
+  <figcaption>Rowan Hill Hotels: results against targets show a partial success.</figcaption>
+</figure>
 
 ## Common mistakes
 

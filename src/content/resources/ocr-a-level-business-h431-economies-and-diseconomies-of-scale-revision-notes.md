@@ -88,6 +88,11 @@ Brackwell Biscuits (invented): fixed costs £150,000; variable cost £0.50 a pac
 
 The fall of £0.29 is 29% of £1.00. Adding a second site (extra £90,000 fixed, variable cost back to £0.50) at 1,800,000 packs gives total cost £1,140,000 and average cost £0.633, above the £0.585 at 1,200,000 packs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-economies-and-diseconomies-of-scale--01-avg-cost-bars.webp" width="900" height="800" alt="Bar chart of Brackwell Biscuits average cost per pack. At 300,000 packs average cost is 1 pound; at 600,000 packs it is 0.71 pounds; at 1,200,000 packs it is 0.585 pounds. With a second site at 1,800,000 packs it rises to 0.633 pounds, above the cost at 1,200,000 packs." loading="lazy">
+  <figcaption>Brackwell Biscuits: average cost per pack falls as output grows, then rises when a second site is added.</figcaption>
+</figure>
+
 ## Evaluating costs and benefits: a checklist
 
 1. Name the type and its cause.

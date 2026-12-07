@@ -114,6 +114,11 @@ Harbrook Bakery (invented): market £8,000,000 growing 4% a year; share 5% (sale
 
 Conflict: price £5.00, variable cost £3.50, 40,000 units. Contribution £60,000. At £4.50 the unit contribution is £1.00, so 60,000 units are needed to match £60,000, an increase of 50%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-objectives--01-chain-share.webp" width="900" height="678" alt="Left: a chain of four steps from corporate objective to marketing objective, then marketing strategy and mix, then team targets and budgets. Right: the Harbrook Bakery example. The market of £8,000,000 grows 4 percent a year to £8,652,800 in two years. Raising share from 5 percent to 7.5 percent gives sales of £648,960, up 62.24 percent from £400,000, while the market itself grows only about 8.2 percent." loading="lazy">
+  <figcaption>The chain of objectives, and the Harbrook Bakery market share target (invented figures).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

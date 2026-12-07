@@ -104,6 +104,11 @@ Tarn Interiors (invented).
 - In-house fleet: fixed £132,000, fuel £0.75 a delivery. External £7.20 a delivery. Break-even = 132,000 ÷ (7.20 − 0.75) = **20,465 deliveries**.
 - Offshore unit cost £9.50 + £1.80 + £0.57 + £0.35 = **£12.22** against £14.00 in the UK; saving £71,200 on 40,000 units; payback on £150,000 set-up = **2.1 years**. With 4% extra defects, payback is **2.7 years**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-location-and-logistics--01-fleet-breakeven.webp" width="900" height="708" alt="Line graph of annual cost against deliveries a year. The in-house fleet line starts at £132,000 and rises by £0.75 a delivery. The external provider line starts at zero and rises by £7.20 a delivery. The lines cross at the break-even point of 20,465 deliveries. Below it the external provider is cheaper; above it the in-house fleet is cheaper." loading="lazy">
+  <figcaption>In-house fleet against external provider: break-even at 20,465 deliveries (Tarn Interiors, invented figures).</figcaption>
+</figure>
+
 ## Recommending: a four-step method
 
 1. Identify what matters most to this business (customers, cost, skills, speed).

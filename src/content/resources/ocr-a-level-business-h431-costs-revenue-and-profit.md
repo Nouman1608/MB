@@ -67,6 +67,11 @@ Tarn Furniture makes oak tables. Fixed costs are £60,000 a year. Each table has
 
 Interpretation: each table sold covers its own variable cost and leaves £160 towards fixed costs and profit. Average cost (£206.67) is below the price of £300, so the business is profitable. Average cost falls as output rises, because fixed costs are spread over more tables: at 1,200 tables, total cost is £60,000 + £168,000 = £228,000, so average cost is £190.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-costs-revenue-and-profit--01-tarn-costs.webp" width="900" height="611" alt="Table of Tarn Furniture workings with fixed costs 60,000 pounds, variable cost 140 pounds a table, price 300 pounds and output 900 tables. Total variable cost 126,000 pounds; total cost 186,000 pounds; average cost 206.67 pounds; total revenue 270,000 pounds; average revenue 300 pounds, equal to the price; profit 84,000 pounds." loading="lazy">
+  <figcaption>Tarn Furniture: total cost, average cost, revenue and profit for 900 tables.</figcaption>
+</figure>
+
 ## Direct, indirect and overhead costs
 
 - **Direct costs** can be traced to a particular product or service: the oak and the wages of the people who build the table.
@@ -127,6 +132,11 @@ Overheads are £58,500 a year.
 | Good for | Setting prices that cover all costs; long-run decisions | Short-run decisions, special orders, break-even |
 | Weakness | Arbitrary allocation; may make a product look unprofitable | May lead to prices that never cover overheads |
 | Effect on stakeholders | Managers judged on allocated costs may reject worthwhile orders | Owners see contribution; but they must still cover fixed costs overall |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-costs-revenue-and-profit--02-ashby-methods.webp" width="900" height="576" alt="Table comparing Ashby Joinery products. Overheads of 58,500 pounds over 3,900 labour hours give 15 pounds per labour hour. Under absorption costing a table is charged 45 pounds overhead, has full cost 185 pounds and profit 115 pounds; a chair is charged 7.50 pounds, has full cost 45.50 pounds and profit 24.50 pounds. Under marginal costing contribution is 160 pounds per table and 32 pounds per chair. Total profit is 162,300 pounds either way." loading="lazy">
+  <figcaption>Ashby Joinery: absorption costing and marginal costing give different product figures but the same total profit.</figcaption>
+</figure>
 
 ## Worked example 3: when costs change
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Skimming against penetration pricing</text>
+
+<text x="50" y="104" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Orbis Tech: variable cost £50 a unit. Contribution = (price − £50) × units</text>
+<text x="50" y="138" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Skimming</text>
+<rect x="50" y="150" width="280" height="70" rx="0" fill="#2e6b62" stroke="#ffffff" stroke-width="2"/>
+<text x="190" y="178" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">First: £120 × 3,000</text>
+<text x="190" y="204" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£210,000</text>
+<rect x="330" y="150" width="480" height="70" rx="0" fill="#2b5a9a" stroke="#ffffff" stroke-width="2"/>
+<text x="570" y="178" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Then: £90 × 9,000</text>
+<text x="570" y="204" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£360,000</text>
+<text x="50" y="246" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Total contribution £570,000; 12,000 units sold</text>
+<text x="50" y="290" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Penetration</text>
+<rect x="50" y="302" width="200" height="70" rx="0" fill="#b5602e" stroke="#ffffff" stroke-width="2"/>
+<text x="150" y="330" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">First: £60 × 15,000</text>
+<text x="150" y="356" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£150,000</text>
+<rect x="250" y="302" width="466.66666666666663" height="70" rx="0" fill="#8a6d0d" stroke="#ffffff" stroke-width="2"/>
+<text x="483.3333333333333" y="330" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Then: £75 × 14,000</text>
+<text x="483.3333333333333" y="356" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">£350,000</text>
+<text x="50" y="398" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Total contribution £500,000; 29,000 units sold</text>
+<rect x="50" y="438" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="474" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Skimming earns £70,000 more contribution (570,000 − 500,000).</text><text x="70" y="504" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Penetration sells 29,000 units against 12,000, building share.</text><text x="70" y="534" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The better choice depends on the objective:</text><text x="70" y="564" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">profit favours skimming; share favours penetration.</text>
+</svg>

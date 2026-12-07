@@ -142,6 +142,11 @@ The next step is to find **why** the gap exists. If the benchmark firm has a low
 
 **Judgement.** Benchmarking is most useful when a business has no clear idea of how good its performance is. It should be combined with its own ideas and with customer feedback.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-quality-standards--01-tamsin.webp" width="900" height="560" alt="Two panels for Tamsin Components. Left: a contract worth 120,000 pounds a year at a 12 percent margin gives 14,400 pounds; less 4,000 pounds audit fees leaves 10,400 pounds a year; set-up cost of 14,000 pounds divided by 10,400 gives a payback of 1.3 years. Right: bars of cost per unit, Tamsin now 14.20 pounds, Tamsin target 13.50 pounds, benchmark 12.80 pounds; the gap of 1.40 pounds is 10.9 percent above the benchmark, and the target saves 35,000 pounds a year on 50,000 units." loading="lazy">
+  <figcaption>Tamsin Components: certification payback, and the cost gap to the benchmark.</figcaption>
+</figure>
+
 ## Evaluating the impact and importance
 
 A strong answer:

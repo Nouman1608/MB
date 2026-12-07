@@ -90,6 +90,11 @@ Points to plot:
 
 The lines cross at 6,000 candles and £72,000. The vertical gap between revenue and total cost at 8,000 candles is £14,000, which is the profit. The graph shows the profit or loss at any output at a glance, which a formula does not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-break-even-analysis--01-cobb-graph.webp" width="900" height="805" alt="Break-even chart for Cobb Candles with output in candles on the horizontal axis and costs and revenue in pounds on the vertical axis. Fixed cost is a horizontal line at 42,000 pounds. The total cost line starts at 42,000 and rises by 5 pounds per candle. The total revenue line starts at the origin and rises by 12 pounds per candle. They cross at the break-even point of 6,000 candles and 72,000 pounds. Left of that is a loss area and right of it a profit area. Planned sales of 8,000 candles give a margin of safety of 2,000 candles and a profit of 14,000 pounds." loading="lazy">
+  <figcaption>Break-even chart for Cobb Candles: break-even at 6,000 candles (£72,000), planned sales of 8,000, margin of safety 2,000 candles.</figcaption>
+</figure>
+
 ## Worked example 2: changes in costs and price
 
 Starting with break-even of 6,000 candles (contribution £7):

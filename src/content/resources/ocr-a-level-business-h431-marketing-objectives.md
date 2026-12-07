@@ -81,6 +81,11 @@ Objectives work as a chain. Each level supports the one above.
 
 **What this shows.** The marketing objective, "raise market share from 5% to 7.5% in two years", is specific, measurable and time-bound. It also tells managers how big the challenge is. Winning 2.5 percentage points of share from competitors is demanding, so the objective may need to be judged against the budget and the competitors' likely response. This is the sense in which objectives are **important in achieving business objectives**: if the share target is missed, the profit target is likely to be missed too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-objectives--01-chain-share.webp" width="900" height="678" alt="Left: a chain of four steps from corporate objective to marketing objective, then marketing strategy and mix, then team targets and budgets. Right: the Harbrook Bakery example. The market of £8,000,000 grows 4 percent a year to £8,652,800 in two years. Raising share from 5 percent to 7.5 percent gives sales of £648,960, up 62.24 percent from £400,000, while the market itself grows only about 8.2 percent." loading="lazy">
+  <figcaption>The chain of objectives, and the Harbrook Bakery market share target (invented figures).</figcaption>
+</figure>
+
 ## Why clarity matters
 
 The specification asks you to explain the need for clear objectives. Clear objectives:

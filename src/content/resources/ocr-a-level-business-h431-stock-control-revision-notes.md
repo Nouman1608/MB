@@ -106,6 +106,11 @@ Hendry Paints (invented): usage 40 tins a day, lead time 5 days, buffer 150, reo
 - Total cost at 500: £1,600 + £625 = £2,225. At 800: £1,000 + £1,000 = £2,000.
 - If lead time rises to 8 days, usage in the wait is 320 and the reorder level should be 470.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-stock-control--01-stock-chart.webp" width="900" height="762" alt="Stock control chart for Hendry Paints with time in days on the horizontal axis and stock in tins on the vertical axis. Stock falls at 40 tins a day from a maximum of 650 to a buffer of 150 over 12.5 days, then jumps back to 650 on delivery, and the cycle repeats. The reorder level is 350, reached on day 7.5 when the order is placed. The lead time is 5 days, from day 7.5 to day 12.5." loading="lazy">
+  <figcaption>Stock control chart: buffer 150, reorder level 350, maximum 650, lead time 5 days.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

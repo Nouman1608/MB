@@ -78,6 +78,11 @@ Fenwick Cabinets (invented): job £20,000 + £45 a unit; batch £60,000 + £32; 
 
 Division of labour: 8 workers, 32 minutes a unit, 480-minute day: 120 units, labour £6.40 a unit at £96 a day. Specialised, 24 minutes: 160 units if balanced, 144 at 90% efficiency (+20%); labour £5.33.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-methods-of-production--01-method-cost.webp" width="900" height="885" alt="Line graph of total cost against units made for three production methods at Fenwick Cabinets. Job: £20,000 fixed plus £45 a unit. Batch: £60,000 plus £32 a unit. Flow: £300,000 plus £18 a unit. Job and batch cost the same at 3,077 units; batch and flow cost the same at 17,143 units. A table gives unit costs: at 2,000 units job £55, batch £62, flow £168; at 10,000 units £47, £38, £48; at 50,000 units £45.40, £33.20, £24." loading="lazy">
+  <figcaption>Fenwick Cabinets: total cost of job, batch and flow production, and unit costs at three outputs (invented figures).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
