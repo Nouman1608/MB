@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Support centre: sizing a service team</text>
+
+<text x="60" y="160" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Daily demand</text>
+<rect x="60" y="172" width="640" height="42" rx="0" fill="#4a5568" stroke="#4a5568" stroke-width="0"/>
+<text x="380" y="200" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">600 calls</text>
+<text x="60" y="238" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">600 calls a day, 6 minutes each</text>
+<text x="60" y="276" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Capacity with 9 agents</text>
+<rect x="60" y="288" width="640" height="42" rx="0" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="380" y="316" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">9 × 66.7 = 600 calls</text>
+<text x="60" y="354" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Daily cost 9 × £120 = £1,080, which is £1.80 a call</text>
+<text x="60" y="392" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Capacity with 8 agents</text>
+<rect x="60" y="404" width="568.5333333333333" height="42" rx="0" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="344.26666666666665" y="432" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">8 × 66.7 = 533 calls</text>
+<text x="60" y="470" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">About 67 calls a day are missed</text>
+<rect x="628.5333333333333" y="404" width="71.46666666666667" height="42" rx="0" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="664.2666666666667" y="432" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">67</text>
+<text x="60" y="118" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each agent handles 400 ÷ 6 = 66.7 calls a day (400 productive minutes)</text>
+<rect x="50" y="512" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="548" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Agents needed = 600 ÷ 66.7 = 9</text><text x="70" y="578" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A service cannot be stored, so missed capacity means waiting or lost customers.</text>
+</svg>

@@ -34,6 +34,11 @@ This guide goes deeper into four content areas of **External influences** in OCR
 
 Every factor ends with the same task: evaluate the **impact and importance** of changes for a business **and its stakeholders**. "Impact" is what happens; "importance" is how much it matters compared with other influences.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-political-economic-social-and-technological-factors--01-pest-glance.webp" width="900" height="668" alt="Four panels. Political: three levels (local, national, international), uncertainty, instability and the benefits of stability. Economic: five key indicators (GDP growth, inflation, unemployment, interest rates, exchange rates), direct and indirect taxes, monetary, fiscal and supply-side policy, and the business cycle. Social: population size and age, migration, household make-up, lifestyle, attitudes and fashion, usually slow and persistent. Technological: new products, automation and robotics, CAD/CAM, online selling, databases and cloud systems, with advantages and disadvantages." loading="lazy">
+  <figcaption>Political, economic, social and technological factors at a glance.</figcaption>
+</figure>
+
 ## Political factors in depth
 
 Political factors come from the decisions of governments at three levels.

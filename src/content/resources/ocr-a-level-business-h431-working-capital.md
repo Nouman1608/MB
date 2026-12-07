@@ -100,6 +100,11 @@ Fenn's revenue is £1,095,000 and its cost of sales is £730,000.
 
 Fenn pays its suppliers 30 days after buying, but does not receive cash from customers until 75 days after that payment. It must finance 75 days of operations from its own resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-working-capital--01-cycle.webp" width="900" height="658" alt="Six stages of the working capital cycle in order: cash paid for materials, materials held as inventory, production, finished goods held, goods sold usually on credit, customer pays and cash returns. Below, a timeline for Fenn Furniture: inventory is held for 60 days, receivables take a further 45 days to be paid, and suppliers are paid after 30 days. The working capital cycle runs from the day suppliers are paid to the day customers pay and is 60 plus 45 minus 30, which is 75 days." loading="lazy">
+  <figcaption>The six stages of the working capital cycle, and Fenn Furniture's 75-day cycle.</figcaption>
+</figure>
+
 ## Managing the cycle
 
 Fenn considers three changes.

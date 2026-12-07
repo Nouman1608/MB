@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 708" width="900" height="708" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="708" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Juniper &amp; Moss: testing the forecast</text>
+
+<line x1="110" y1="450" x2="820" y2="450" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="110" y1="170" x2="110" y2="490" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="102" y1="450" x2="110" y2="450" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="455" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<line x1="102" y1="390" x2="110" y2="390" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="395" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">2,000</text>
+<line x1="102" y1="330" x2="110" y2="330" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="335" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">4,000</text>
+<line x1="102" y1="270" x2="110" y2="270" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="275" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">6,000</text>
+<line x1="102" y1="210" x2="110" y2="210" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="215" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">8,000</text>
+<text x="70" y="152" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Closing cash balance (£)</text>
+<rect x="140" y="345" width="70" height="105" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="175" y="337" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">3,500</text>
+<rect x="216" y="381" width="70" height="69" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="251" y="373" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">2,300</text>
+<text x="213" y="480" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Month 1</text>
+<rect x="330" y="345" width="70" height="105" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="365" y="337" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">3,500</text>
+<rect x="406" y="435" width="70" height="15" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="441" y="427" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">500</text>
+<text x="403" y="480" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Month 2</text>
+<rect x="520" y="300" width="70" height="150" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="555" y="292" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">5,000</text>
+<rect x="596" y="450" width="70" height="6" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="631" y="442" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">−200</text>
+<text x="593" y="480" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Month 3</text>
+<rect x="710" y="195" width="70" height="255" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="745" y="187" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">8,500</text>
+<rect x="786" y="435" width="70" height="15" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="821" y="427" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">500</text>
+<text x="783" y="480" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Month 4</text>
+<rect x="140" y="96" width="20" height="16" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2"/><text x="166" y="110" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Planned closing balance</text>
+<rect x="400" y="96" width="20" height="16" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2"/><text x="426" y="110" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Receipts 20% lower, payments unchanged</text>
+<rect x="50" y="520" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Planned: cash never runs out; the lowest balance is £3,500.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">With receipts one fifth lower the balance is −£200 in month 3.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The business opens with £15,000 in cash.</text><text x="70" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">So arrange an overdraft facility before opening.</text>
+</svg>

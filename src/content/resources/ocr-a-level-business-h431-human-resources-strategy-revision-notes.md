@@ -99,6 +99,11 @@ Condensed notes on **The strategy** content (5.15 on this site) in the Area of S
 
 Kestrel Home Care (invented): 120 staff, revenue £6,000,000, labour cost £3,000,000, turnover 25% (30 leavers at £5,500 each, £165,000). Strategy cost £146,000 (training £48,000, 2% pay rise £60,000, coordinator £38,000). Benefits: turnover to 15% saves 12 × £5,500 = £66,000; 5% more revenue at 25% contribution gives £75,000; total £141,000. Year 1 net −£5,000; year 2 (training halves) net +£19,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-human-resources-strategy--01-kestrel.webp" width="900" height="572" alt="Costs and benefits of the Kestrel Home Care strategy. Year 1 costs: training 48,000, pay rise 60,000 and coordinator 38,000 pounds, total 146,000. Year 1 benefits: turnover saving 66,000 and extra contribution 75,000, total 141,000. Net effect minus 5,000 pounds. In year 2 training halves to 24,000, costs are 122,000, benefits stay at 141,000 and the net effect is plus 19,000 pounds." loading="lazy">
+  <figcaption>Kestrel Home Care: the strategy costs £5,000 more than it earns in year 1 and earns £19,000 more in year 2.</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Evaluate the importance of a human resources strategy":** link it to objectives, give a measure such as turnover or productivity, name two stakeholders and judge when it matters most.

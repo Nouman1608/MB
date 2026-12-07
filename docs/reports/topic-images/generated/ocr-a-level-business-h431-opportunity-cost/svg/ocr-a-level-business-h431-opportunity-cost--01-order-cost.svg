@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 621" width="900" height="621" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="621" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Opportunity cost: accept the order?</text>
+
+<text x="50" y="104" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Thornfield Joinery at full capacity: a 120-door order uses 480 hours</text>
+<text x="50" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Contribution from the 120-door order</text>
+<rect x="50" y="158" width="497.77777777777777" height="36" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="559.7777777777778" y="184" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£19,200</text>
+<text x="50" y="236" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Contribution lost: 8 staircases at £2,700 each (the opportunity cost)</text>
+<rect x="50" y="248" width="560" height="36" rx="6" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="622" y="274" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£21,600</text>
+<rect x="50" y="310" width="390" height="99" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="245" y="343" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Full capacity</text><text x="245" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">£19,200 − £21,600 = −£2,400</text><text x="245" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Accepting reduces profit by £2,400</text><rect x="460" y="310" width="390" height="99" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="655" y="343" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Spare hours</text><text x="655" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">No staircases displaced</text><text x="655" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">The order adds £19,200</text>
+<rect x="50" y="433" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="469" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Opportunity cost is the next best alternative given up.</text><text x="70" y="499" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It is not the total of all the rejected options.</text><text x="70" y="529" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The same order can be a good or a bad decision depending on capacity.</text><text x="70" y="559" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Thornfield Joinery (invented figures).</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sunbeam Juice: cost per sale</text>
+
+<text x="40" y="118" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Option and workings</text>
+<text x="470" y="118" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Cost per sale</text>
+<rect x="30" y="132" width="840" height="84" rx="8" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<text x="46" y="160" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Television</text>
+<text x="46" y="184" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">2,000,000 reached × 0.4% = 8,000 sales</text>
+<text x="46" y="204" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">£70,000 ÷ 8,000 sales</text>
+<rect x="470" y="150" width="320.8333333333333" height="40" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="802.8333333333333" y="177" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£8.75</text>
+<rect x="30" y="224" width="840" height="84" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="46" y="252" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Social media</text>
+<text x="46" y="276" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">400,000 reached × 1.5% = 6,000 sales</text>
+<text x="46" y="296" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">£30,000 ÷ 6,000 sales</text>
+<rect x="470" y="242" width="183.33333333333331" height="40" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="665.3333333333333" y="269" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£5.00</text>
+<rect x="30" y="316" width="840" height="84" rx="8" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<text x="46" y="344" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Coupons and sampling in store</text>
+<text x="46" y="368" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">25,000 reached × 12% = 3,000 sales</text>
+<text x="46" y="388" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">£20,000 ÷ 3,000 sales</text>
+<rect x="470" y="334" width="244.56666666666663" height="40" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="726.5666666666666" y="361" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£6.67</text>
+<rect x="30" y="408" width="840" height="84" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="46" y="436" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Email (drip series)</text>
+<text x="46" y="460" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">50,000 reached × 2.4% = 1,200 sales</text>
+<text x="46" y="480" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">£6,000 ÷ 1,200 sales</text>
+<rect x="470" y="426" width="183.33333333333331" height="40" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="665.3333333333333" y="453" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">£5.00</text>
+<line x1="470" y1="128" x2="470" y2="492" stroke="#1e2a44" stroke-width="3"/>
+<rect x="50" y="512" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="548" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Cost per sale = cost ÷ sales; sales = people reached × purchase rate</text><text x="70" y="578" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cost per sale does not capture awareness or brand value.</text><text x="70" y="608" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The best mix depends on the objective.</text>
+</svg>

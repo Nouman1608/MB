@@ -81,6 +81,11 @@ Source → message → media → receiver, with **barriers** on the way and **fe
 - Barriers: jargon or language; wrong medium; overload; noise or distance; technology failure; status gaps; lack of trust; unclear or too long message.
 - Useful for diagnosing failure and showing why feedback matters; simplifies real two-way communication.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-communication--01-comm-model.webp" width="900" height="597" alt="Diagram of the communication model. Source leads to message, then media, then receiver. Barriers, such as jargon, wrong medium, overload, noise or distance, technology failure, status gaps, lack of trust and an unclear or too long message, can block or distort the message on the way. Feedback returns from the receiver to the source and tells the source whether the message was understood." loading="lazy">
+  <figcaption>The communication model: source, message, media and receiver, with barriers on the way and feedback returning to the source.</figcaption>
+</figure>
+
 ### Impact of poor communication
 
 Mistakes and rework; low motivation and trust; conflict; poor service; slow decisions; absence and turnover; damage to reputation.

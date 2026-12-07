@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 538" width="900" height="538" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="538" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Linden Day Spa: perishable capacity</text>
+
+<rect x="60" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="110" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="160" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="210" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="260" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="310" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="360" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="410" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="460" y="120" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="60" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="110" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="160" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="210" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="260" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="310" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="360" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="410" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="460" y="170" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="60" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="110" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="160" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="210" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="260" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="310" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="360" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="410" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="460" y="220" width="44" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<rect x="60" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="110" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="160" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="210" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="260" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="310" y="270" width="44" height="44" rx="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="360" y="270" width="44" height="44" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<rect x="410" y="270" width="44" height="44" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<rect x="460" y="270" width="44" height="44" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<rect x="530" y="128" width="26" height="26" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<text x="568" y="146" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">27 slots used (75%)</text>
+<text x="568" y="168" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">27 × £48 = £1,296 revenue</text>
+<rect x="530" y="214" width="26" height="26" rx="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="568" y="232" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">6 slots filled by the discount</text>
+<text x="568" y="254" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">25% off peak = £36; 6 × £36 = £216</text>
+<rect x="530" y="312" width="26" height="26" rx="6" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<text x="568" y="330" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">3 slots still empty</text>
+<text x="568" y="276" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Variable cost £9 each</text>
+<text x="568" y="298" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">6 × (£36 − £9) = £162 contribution</text>
+<text x="60" y="372" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">36 treatment slots a day at £48. The 9 empty slots are worth £432.</text>
+<rect x="50" y="410" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">An unused slot cannot be stored for tomorrow, so its revenue is lost.</text><text x="70" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Regular customers may switch to off-peak times and pay less.</text>
+</svg>

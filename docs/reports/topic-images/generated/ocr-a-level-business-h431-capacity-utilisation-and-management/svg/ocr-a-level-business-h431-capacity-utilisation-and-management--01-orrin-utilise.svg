@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 674" width="900" height="674" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="674" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Orrin Print: capacity utilisation and profit</text>
+
+<text x="50" y="108" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Maximum 12,000 units a month; fixed costs £48,000; price £11; variable cost £6</text>
+<rect x="675" y="144" width="25" height="322" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="687.5" y="136" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">85% to 90%: efficient with some room (a guide)</text>
+<text x="40" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">9,000 units</text>
+<text x="40" y="216" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">75% utilisation</text>
+<rect x="250" y="170" width="500" height="54" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="250" y="170" width="375" height="54" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="766" y="194" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">−£3,000</text>
+<text x="766" y="216" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">loss</text>
+<text x="40" y="270" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">9,600 units</text>
+<text x="40" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">80% utilisation</text>
+<rect x="250" y="246" width="500" height="54" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="250" y="246" width="400" height="54" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="766" y="270" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">£0</text>
+<text x="766" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">break-even</text>
+<text x="40" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">10,200 units</text>
+<text x="40" y="368" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">85% utilisation</text>
+<rect x="250" y="322" width="500" height="54" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="250" y="322" width="425" height="54" rx="6" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="766" y="346" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">+£3,000</text>
+<text x="766" y="368" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">profit</text>
+<text x="40" y="422" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">12,000 units</text>
+<text x="40" y="444" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">100% utilisation</text>
+<rect x="250" y="398" width="500" height="54" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="250" y="398" width="500" height="54" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="766" y="422" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">No spare</text>
+<text x="766" y="444" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">capacity</text>
+<line x1="650" y1="144" x2="650" y2="474" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="650" y="494" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Break-even: 9,600 units, 80%</text>
+<rect x="50" y="516" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="552" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Break-even output = £48,000 ÷ £5 = 9,600 units, which is 80% utilisation.</text><text x="70" y="582" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Contribution is £5 a unit (£11 − £6); below 80% there is a loss.</text><text x="70" y="612" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 100% there is no room for rush orders or maintenance.</text>
+</svg>

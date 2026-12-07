@@ -51,6 +51,11 @@ Condensed notes on the Functions of management content (5.10 on this site) in th
 
 The functions form a cycle: control results feed into the next plan.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-functions-of-management--01-cycle.webp" width="900" height="572" alt="Cycle of the functions of management. Planning leads to organising, then commanding, then controlling, and the results of controlling feed the next plan. Coordinating sits in the centre and makes the parts work together. Each function has an example: next quarter’s sales target and staffing; kitchen stations and rotas; briefing the team and setting priorities; budget variance review." loading="lazy">
+  <figcaption>The functions of management as a cycle: control results feed the next plan.</figcaption>
+</figure>
+
 ### Budget variances
 
 - **Variance** = actual − planned.

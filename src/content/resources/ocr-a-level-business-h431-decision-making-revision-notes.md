@@ -44,6 +44,11 @@ Set objective → gather information → identify options (including doing nothi
 - The objective sets the criteria for every later stage.
 - The review checks the decision moved the business towards its objective.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-making--01-stages.webp" width="900" height="731" alt="Six numbered steps joined by arrows: set the objective, gather information, identify options including doing nothing, evaluate, choose and implement, review. The objective sets the criteria for every later stage; the review checks whether the decision moved the business towards its objective." loading="lazy">
+  <figcaption>The stages of a structured decision, from setting the objective to review.</figcaption>
+</figure>
+
 ### Importance of effective decisions
 
 - Impact reaches owners (profit), employees (jobs), customers (products and prices), suppliers and lenders (payment), community (jobs).
@@ -98,6 +103,11 @@ Set objective → gather information → identify options (including doing nothi
 ## Quick worked reminder
 
 Rowan Hill Hotels (invented): revenue up 11% (target 8%); net margin 9.0% (target 12%); occupancy 84% (target 80%); staff turnover 31% (target below 20%); satisfaction 4.6 (target 4.5). A partial success: strong with customers, weak in converting sales to profit; staff turnover is the priority.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-making--02-rowan-hill.webp" width="900" height="536" alt="Scorecard for Rowan Hill Hotels. Revenue growth 11 percent against a target of 8 percent: met. Net profit margin 9.0 percent against 12 percent: missed. Room occupancy 84 percent against 80 percent: met. Staff turnover 31 percent against a target below 20 percent: missed. Guest satisfaction 4.6 out of 5 against 4.5: met. Three of five targets met, a partial success." loading="lazy">
+  <figcaption>Rowan Hill Hotels: results against targets show a partial success.</figcaption>
+</figure>
 
 ## Key terms
 

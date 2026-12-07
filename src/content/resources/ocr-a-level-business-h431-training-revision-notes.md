@@ -92,6 +92,11 @@ Haddow Print (invented), 30 staff.
 - Training everyone in both areas would cost 30 × £420 + 30 × £150 = **£17,100**; the TNA saves **£8,190**.
 - On-the-job per trainee: £352 supervisor + £540 lost output = **£892**. Off-the-job: £650 + £270 + £60 = **£980**. Difference £88.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-training--01-tna-payback.webp" width="900" height="602" alt="Two tables for Haddow Print. Costs: digital training for 18 staff at 420 pounds is 7,560 pounds, health and safety training for 9 staff at 150 pounds is 1,350 pounds, total 8,910 pounds. Estimated annual benefits: fewer errors, 40 percent of 14,000 pounds, is 5,600 pounds; fewer accidents, 50 percent of 4,200 pounds, is 2,100 pounds; total 7,700 pounds. Payback is 8,910 divided by 7,700, which is 1.2 years. Training all 30 staff in both areas would cost 17,100 pounds, so the training needs analysis saves 8,190 pounds." loading="lazy">
+  <figcaption>Haddow Print: cost, estimated benefit and payback of training chosen by a TNA.</figcaption>
+</figure>
+
 ## Recommending: six steps
 
 1. Start from the gap in the TNA.

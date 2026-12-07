@@ -97,6 +97,11 @@ Condensed notes on the Conflicts in business decision making content (1.16 on th
 
 Kestle Leisure (invented), £500,000 trampoline park: tree net gain £280,000 (yes); payback 3.56 years against a 3-year target (no); ARR 11.2% against 15% (no); NPV +£73,840 at 10%, +£480 at 15% (marginal); Ansoff related diversification (caution). The tree ignores timing; NPV shows the value depends on the cost of finance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-conflicts-in-business-decision-making--01-kestle-tools.webp" width="900" height="682" alt="Table of results for Kestle Leisure's 500,000 pound trampoline park. Decision tree: net gain 280,000 pounds, points to yes. Payback: 3.56 years against a 3-year target, no. ARR: 11.2 percent against a 15 percent target, no. NPV at 10 percent: plus 73,840 pounds, yes. NPV at 15 percent: plus 480 pounds, marginal. Ansoff matrix: related diversification, caution. A final column lists what each tool leaves out." loading="lazy">
+  <figcaption>Kestle Leisure: five decision-making tools give different answers because each measures something different.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

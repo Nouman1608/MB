@@ -89,6 +89,11 @@ Variances should be investigated by significance, not all equally.
 
 Hollin Foods (invented): budget revenue £150,000, actual £141,000 (£9,000 adverse, 6%); materials £60,000 against £63,600 (£3,600 adverse); labour £35,000 against £33,800 (£1,200 favourable); overheads £25,000 against £25,500 (£500 adverse). Budgeted profit £30,000, actual £18,100: £11,900 adverse (39.7%). With sales 6% down, materials should have been about £56,400, so the real overspend is £7,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-budgets-and-variances--01-hollin-table.webp" width="900" height="624" alt="Variance table for Hollin Foods. Revenue budget 150,000 pounds, actual 141,000, variance 9,000 adverse. Materials budget 60,000, actual 63,600, variance 3,600 adverse. Labour budget 35,000, actual 33,800, variance 1,200 favourable. Overheads budget 25,000, actual 25,500, variance 500 adverse. Profit budget 30,000, actual 18,100, variance 11,900 adverse. The item variances add to the profit variance." loading="lazy">
+  <figcaption>Hollin Foods: item variances (actual minus budget, labelled by effect on profit) add up to the £11,900 adverse profit variance.</figcaption>
+</figure>
+
 ## Layout for a variance table
 
 Use five columns: item, budget, actual, variance and label (favourable or adverse). Work down the table in the order revenue, costs, profit.

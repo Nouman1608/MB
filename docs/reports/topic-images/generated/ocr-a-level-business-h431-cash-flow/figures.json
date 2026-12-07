@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ocr-a-level-business-h431-cash-flow--01-marlow-bikes.webp",
+  "width": 900,
+  "height": 717,
+  "after": "### Worked example 1: a six-month forecast",
+  "alt": "Bar chart of Marlow Bikes forecast closing cash balance by month, January to June: 7,000, 7,000, 6,000, 0, 0 and minus 5,000 pounds, after equipment costing 12,000 pounds is paid in April. If sales in March to May fall 10 percent, June closes at minus 14,400 pounds. Leasing the equipment at 1,000 pounds a month would turn June into plus 4,000 pounds.",
+  "caption": "Marlow Bikes: forecast closing balances, falling to −£5,000 in June after the April equipment purchase.",
+  "bytes": 92670
+ },
+ {
+  "file": "ocr-a-level-business-h431-cash-flow--02-hartwell.webp",
+  "width": 900,
+  "height": 658,
+  "after": "### Worked example 3: the cash-flow statement",
+  "alt": "Waterfall chart for Hartwell Joinery. Profit before tax 60,000 pounds. Depreciation added back and working capital changes reduce it by 6,000 to cash from operations of 54,000. Equipment bought minus 40,000, new loan plus 20,000 and dividends paid minus 10,000 leave a net increase in cash of 24,000 pounds.",
+  "caption": "Hartwell Joinery: profit of £60,000 becomes a cash increase of only £24,000.",
+  "bytes": 78158
+ }
+]

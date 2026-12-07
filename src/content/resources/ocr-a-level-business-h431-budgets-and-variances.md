@@ -83,6 +83,11 @@ Hollin Foods produces a monthly budget and compares it with actual results.
 
 Working. Budgeted profit = 150,000 − 60,000 − 35,000 − 25,000 = £30,000. Actual profit = 141,000 − 63,600 − 33,800 − 25,500 = £18,100. Profit variance = 18,100 − 30,000 = −£11,900, adverse. This equals the sum of the item variances: −9,000 − 3,600 + 1,200 − 500 = −£11,900, which checks the work. Percentages: 9,000 ÷ 150,000 = 6%; 3,600 ÷ 60,000 = 6%; 1,200 ÷ 35,000 = 3.4%; 500 ÷ 25,000 = 2%; 11,900 ÷ 30,000 = 39.7%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-budgets-and-variances--01-hollin-table.webp" width="900" height="624" alt="Variance table for Hollin Foods. Revenue budget 150,000 pounds, actual 141,000, variance 9,000 adverse. Materials budget 60,000, actual 63,600, variance 3,600 adverse. Labour budget 35,000, actual 33,800, variance 1,200 favourable. Overheads budget 25,000, actual 25,500, variance 500 adverse. Profit budget 30,000, actual 18,100, variance 11,900 adverse. The item variances add to the profit variance." loading="lazy">
+  <figcaption>Hollin Foods: item variances (actual minus budget, labelled by effect on profit) add up to the £11,900 adverse profit variance.</figcaption>
+</figure>
+
 ## Analysing variances
 
 Calculating is the first step. **Analysis** asks: how big is it, what caused it, who is responsible and what should be done?

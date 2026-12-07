@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four layers of responsibility</text>
+
+<rect x="40" y="108" width="820" height="194" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="60" y="122" width="540" height="78" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="80" y="154" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Discretionary</text>
+<text x="80" y="182" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Example: Volunteering days, local sponsorship</text>
+<rect x="60" y="210" width="540" height="78" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="80" y="242" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Ethical</text>
+<text x="80" y="270" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Example: Pay suppliers on time; refuse exploitative suppliers</text>
+<text x="730" y="201" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Not required:</text>
+<text x="730" y="227" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">this is CSR</text>
+<text x="730" y="255" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Voluntary, beyond the law</text>
+<rect x="40" y="318" width="820" height="194" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="60" y="332" width="540" height="78" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="364" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Legal</text>
+<text x="80" y="392" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Example: Meet health and safety law</text>
+<rect x="60" y="420" width="540" height="78" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="452" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Economic</text>
+<text x="80" y="480" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Example: Make a profit, pay staff (to survive)</text>
+<text x="730" y="411" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Required</text>
+<text x="730" y="437" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Not CSR</text>
+<rect x="50" y="532" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="568" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A teaching model, not named in the specification.</text><text x="70" y="598" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only the ethical and discretionary layers are CSR in the strict sense.</text><text x="70" y="628" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Obeying a minimum wage law is not CSR; paying above it by choice is.</text>
+</svg>

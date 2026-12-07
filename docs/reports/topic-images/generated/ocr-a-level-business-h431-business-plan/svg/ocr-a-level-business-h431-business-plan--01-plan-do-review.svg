@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 502" width="900" height="502" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="502" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The Plan-Do-Review cycle</text>
+
+<rect x="60" y="130" width="230" height="118" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="175" y="166" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">Plan</text>
+<text x="175" y="196" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Set objectives,</text>
+<text x="175" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">targets and budgets</text>
+<rect x="335" y="130" width="230" height="118" rx="14" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="166" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">Do</text>
+<text x="450" y="196" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Carry out the plan</text>
+<rect x="610" y="130" width="230" height="118" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="725" y="166" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">Review</text>
+<text x="725" y="196" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Compare actual with plan,</text>
+<text x="725" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">find the causes, feed</text>
+<text x="725" y="240" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">lessons into the next plan</text>
+<line x1="294" y1="189" x2="329" y2="189" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="569" y1="189" x2="604" y2="189" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<path d="M 725 252 L 725 304 L 175 304 L 175 256" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" marker-end="url(#ahT)"/>
+<text x="450" y="292" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Lessons go into the next plan: a repeating loop</text>
+<rect x="50" y="344" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="380" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">It improves performance: targets are measurable and causes are found.</text><text x="70" y="410" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The next plan then acts on those causes.</text><text x="70" y="440" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It fails if reviews are skipped, data is poor or staff are blamed.</text>
+</svg>

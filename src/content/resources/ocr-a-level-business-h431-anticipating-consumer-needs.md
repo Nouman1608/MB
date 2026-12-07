@@ -96,6 +96,11 @@ Overall conversion = 900 ÷ 100,000 = **0.9%**. Cost per purchase = £15,000 ÷ 
 
 **Usefulness and limits.** The models are simple, give a common framework and encourage measurable goals (especially DAGMAR). But real buyers do not always move in order: impulse buyers skip stages, and the models say little about social influence, price or competitors. They suit advertising planning better than predicting behaviour exactly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-anticipating-consumer-needs--01-aida-funnel.webp" width="900" height="676" alt="Funnel for an AIDA campaign costing 15,000 pounds. Attention: 100,000 people see it. Interest: 12 percent of 100,000 gives 12,000. Desire: 25 percent of 12,000 gives 3,000. Action: 30 percent of 3,000 gives 900 purchases. Overall conversion is 0.9 percent and the cost per purchase is 16 pounds 67. If interest rose to 15 percent there would be 1,125 purchases at 13 pounds 33 each." loading="lazy">
+  <figcaption>AIDA: a £15,000 campaign seen by 100,000 people ends in 900 purchases, a conversion of 0.9%.</figcaption>
+</figure>
+
 ## Orientation and customer service
 
 A **customer-oriented** business starts with what customers want and designs the product to fit, using research and feedback. A **product-oriented** business starts with what it can make well, then looks for buyers.

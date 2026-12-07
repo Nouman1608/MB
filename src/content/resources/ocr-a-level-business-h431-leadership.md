@@ -72,6 +72,11 @@ Behavioural theory looks at what leaders do, not what they are, so leadership ca
 
 The grid suggests that 9, 9 is the best position, whatever the situation. That is its main strength (a clear target for training) and its main weakness (it ignores context).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-leadership--01-grid.webp" width="900" height="606" alt="Managerial grid with concern for production on the horizontal axis and concern for people on the vertical axis, each from 1 to 9. Five positions are marked: country club at 1, 9 (top left), team management at 9, 9 (top right, the aim), middle of the road at 5, 5 (centre), impoverished at 1, 1 (bottom left) and authority-compliance at 9, 1 (bottom right)." loading="lazy">
+  <figcaption>Blake and Mouton’s managerial grid: five positions scored on concern for production and for people.</figcaption>
+</figure>
+
 ### Contingency theory: Lewin, and Tannenbaum and Schmidt
 
 Contingency theory says there is **no single best style**; the right one depends on the situation, the task, the people and the time available.

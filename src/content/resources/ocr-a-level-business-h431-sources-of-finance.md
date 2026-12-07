@@ -69,6 +69,11 @@ Use it with the [sources of finance revision notes](/resources/ocr-a-level-busin
 
 Short-term finance suits short-term needs such as paying suppliers before customers pay. Long-term finance suits assets that last for years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-sources-of-finance--01-classify.webp" width="900" height="648" alt="A two by two grid classifying sources of finance. Internal and short-term: collecting receivables faster. Internal and long-term: retained profit, sale of assets and owner's capital. External and short-term: overdraft, trade credit and factoring. External and long-term: bank loan, leasing, share issue, venture capital and debentures. Government grants are external and their term varies, so they are not placed in the grid." loading="lazy">
+  <figcaption>Sources of finance classified as internal or external and short-term or long-term.</figcaption>
+</figure>
+
 ## Factors affecting the choice
 
 **Time.** The finance should match how long the money is needed (the matching principle). Using a short-term overdraft to buy a machine that lasts ten years risks the bank withdrawing support before the machine has paid for itself. Speed also matters: an overdraft is available at once, whereas a share issue takes months.

@@ -45,6 +45,11 @@ Condensed notes on the Services content (4.15 on this site) in the area of study
 | Variable | Quality depends on who delivers and when | Hard to keep consistent |
 | Perishable | Cannot be stored | Unused capacity is lost revenue |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-services-productive-quality--01-four-features.webp" width="900" height="495" alt="Four cards showing the features of a service and the consequence of each. Intangible: cannot be touched or inspected beforehand, so customers rely on reputation and reviews. Inseparable: produced and consumed together, so staff behaviour is part of the product. Variable: quality depends on who delivers it and when, so it is hard to keep consistent. Perishable: cannot be stored, so unused capacity is lost revenue." loading="lazy">
+  <figcaption>The four features of a service and what each means for the business.</figcaption>
+</figure>
+
 ### The service process
 
 1. Booking or enquiry.

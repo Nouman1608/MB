@@ -102,6 +102,11 @@ Working: 625,000 − 95,000 − 180,000 + 10,000 = 360,000. 360,000 − 24,000 =
 
 Interpretation: for every £1 of revenue, 50p is left after the direct cost of goods; 28.8p after running costs; and 20.2p after interest and tax. The gap between gross and operating margin (21.2 percentage points) shows how much of revenue goes on running costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-income-statements--01-brunel.webp" width="900" height="628" alt="Income statement for Brunel Cycles plc. Revenue 1,250,000 pounds; cost of sales 625,000 (opening inventory 80,000 plus purchases 640,000 less closing inventory 95,000); gross profit 625,000, margin 50.0 percent; distribution costs 95,000, administrative expenses 180,000 and other operating income 10,000 give operating profit 360,000, margin 28.8 percent; interest 24,000 gives profit before tax 336,000; tax at 25 percent 84,000 gives profit for the year 252,000, margin 20.2 percent; dividends 100,000 leave retained profit 152,000." loading="lazy">
+  <figcaption>Brunel Cycles plc: the income statement from revenue to retained profit, with the three margins.</figcaption>
+</figure>
+
 ### Worked example 2: analysing the statement year on year
 
 Last year Brunel's results were: revenue £1,100,000, gross profit £520,000, operating profit £280,000, profit for the year £190,000.

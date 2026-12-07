@@ -68,6 +68,11 @@ B has the higher expected value, by £12,000, but there is a 60% chance it makes
 
 A judgement: A is the better choice for a business that cannot afford a loss, because its worst case is still a gain of £50,000; B suits a business with reserves and a growth objective, provided the 0.4 chance of success is based on research rather than hope.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-risk-and-uncertainty--01-ashcombe-ev.webp" width="900" height="716" alt="Chart comparing two options for Ashcombe Print on a scale of net gain from minus 20,000 pounds to plus 80,000 pounds. Option A has expected value 60,000 pounds and a worst case of a gain of 50,000 pounds, so it cannot make a loss. Option B has a higher expected value of 72,000 pounds but a 60 percent chance of a loss and a worst case of minus 20,000 pounds." loading="lazy">
+  <figcaption>Ashcombe Print: option B has the higher expected value and the higher risk; option A cannot make a loss on these figures.</figcaption>
+</figure>
+
 ## Quantifiable or not
 
 A **quantifiable risk** can be measured from data: the business can estimate how likely it is and how much it would cost, so it can be insured, provided for or priced in. An **unquantifiable risk** has no reliable basis for a number, so it can only be managed by flexibility, reserves and planning for several scenarios.

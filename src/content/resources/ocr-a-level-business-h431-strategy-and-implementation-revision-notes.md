@@ -47,6 +47,11 @@ Corporate objective → corporate strategy → functional strategies (marketing,
 - Tactic: a short-term action that delivers the strategy.
 - If tactics work but the objective is still missed, suspect the strategy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-strategy-and-implementation--01-cascade.webp" width="900" height="788" alt="Flow chart from top to bottom: corporate objective, corporate strategy, functional strategies (marketing, operations, HR, finance), tactics, and results. An arrow on the right leads from results back up to the corporate objective, showing that results feed back upwards." loading="lazy">
+  <figcaption>The cascade from corporate objective to tactics, with results feeding back upwards.</figcaption>
+</figure>
+
 ### Strategy or tactic?
 
 | Test | Strategy | Tactic |

@@ -79,6 +79,11 @@ Total sales are 4.5 + 6.0 + 1.2 + 0.8 = £12.5 million. Classic Muesli provides 
 
 **Limits of the matrix.** It reduces a product to two measures; market definition changes the result (a narrow market makes share look larger); it ignores links between products and does not show how to improve a product. Use it with other tools.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-product--01-kestrel-boston.webp" width="900" height="652" alt="Boston matrix for Kestrel Foods. High growth, high relative share: Oat Crunch, a star, growth 12 percent, relative share 18 divided by 9 equals 2.0. High growth, low share: Fruit Bites, a question mark, growth 9 percent, relative share 4 divided by 20 equals 0.2. Low growth, high share: Classic Muesli, a cash cow, growth 2 percent, relative share 30 divided by 15 equals 2.0. Low growth, low share: Rice Cakes, a dog, growth minus 1 percent, relative share 3 divided by 25 equals 0.12." loading="lazy">
+  <figcaption>Kestrel Foods products placed on the Boston matrix using market growth and relative market share.</figcaption>
+</figure>
+
 ### Worked example 2: value analysis
 
 Value analysis (and value engineering) examines each feature of a product to see whether its cost is justified by what customers value. Aria sells an electric kettle for £50. The unit cost is £28. A survey of 500 customers asked which features they considered important.

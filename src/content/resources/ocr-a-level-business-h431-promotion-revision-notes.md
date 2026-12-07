@@ -95,6 +95,11 @@ Sunbeam Juice (invented): TV £70,000, 2,000,000 reached, 0.4% buy, 8,000 sales,
 
 AED: spend £40,000 to £50,000 (+25%); sales 80,000 to 88,000 (+10%); AED 0.40. Contribution £6 a carton: extra £48,000 less £10,000 gives +£38,000. Next step AED 0.17 and +£8,000; then AED 0.07 and −£4,000, so stop.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-promotion--01-cost-per-sale.webp" width="900" height="670" alt="Bar chart of cost per sale for four Sunbeam Juice promotion options. Television: 70,000 pounds for 8,000 sales, 8.75 pounds each. Social media: 30,000 pounds for 6,000 sales, 5.00 pounds. Coupons and sampling in store: 20,000 pounds for 3,000 sales, 6.67 pounds. Email drip series: 6,000 pounds for 1,200 sales, 5.00 pounds." loading="lazy">
+  <figcaption>Sunbeam Juice: sales and cost per sale for four promotion options.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

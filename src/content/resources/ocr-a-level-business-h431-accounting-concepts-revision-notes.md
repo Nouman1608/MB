@@ -90,6 +90,11 @@ Condensed notes on the **Accounting concepts** content (6.3 on this site) in the
 
 Penrose Printing (invented): sales earned £180,000 (£8,000 unpaid); cash costs £142,800. Cash profit £29,200. Accruals: electricity accrual £2,400 added and £2,700 of insurance carried forward as a prepayment, so costs are £142,500 and profit £37,500, which is £8,300 higher. Stock cost £6,000 with NRV £9 × 500 = £4,500 gives a £1,500 write-down; a £6,000 doubtful debt gives a total profit reduction of £7,500.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-accounting-concepts--01-cash-accruals.webp" width="900" height="676" alt="Waterfall chart for Penrose Printing. Cash profit 29,200 pounds, plus 8,000 for sales earned but unpaid, minus 2,400 for electricity accrued, plus 2,700 for insurance prepaid for the next year, gives accruals profit of 37,500 pounds, which is 8,300 pounds higher than cash profit." loading="lazy">
+  <figcaption>Penrose Printing: moving from cash profit (£29,200) to accruals profit (£37,500).</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Apply the prudence convention":** state the rule, apply it to the figures (for example a write-down or provision), and give the effect on profit and assets.
