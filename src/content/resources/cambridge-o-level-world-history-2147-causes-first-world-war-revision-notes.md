@@ -108,6 +108,11 @@ practice is in the [First World War causes practice questions](/resources/cambri
 | Bosnian Crisis and Balkan Wars | Short-term | Left Russia unwilling to back down again |
 | Assassination | Trigger | Gave Austria-Hungary a reason to crush Serbia |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-causes-first-world-war--01-causes-layers.webp" width="900" height="975" alt="Causes of the First World War in three layers. Long-term: Balkan rivalry between Austria-Hungary and Russia, alliances and military plans, and the naval race. Short-term: the Moroccan crises, and the Bosnian Crisis and Balkan Wars. Trigger: the assassination. Below, the July 1914 chain from Sarajevo on 28 June to the British declaration of war on 4 August." loading="lazy">
+  <figcaption>Sort the causes into three layers, then show how each step of the July crisis led to the next.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **"The alliances made war automatic."** Italy stayed out in 1914 and joined the other side in 1915; Britain decided

@@ -129,6 +129,11 @@ expansion. Britain was now better rearmed, especially with modern fighters and r
 opinion had hardened. When Germany invaded Poland on 1 September 1939 and ignored an ultimatum to withdraw, Britain
 declared war on 3 September, followed by France the same day.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-hitlers-foreign-policy--01-factors-for-war.webp" width="900" height="711" alt="Concept diagram of factors behind war in 1939: Hitler's aims and actions, the consequences of the Treaty of Versailles, the failures of the League, appeasement and the Nazi-Soviet Pact, all pointing to war in September 1939." loading="lazy">
+  <figcaption>Five factors to weigh in a 'how far was Hitler to blame' answer.</figcaption>
+</figure>
+
 ## Annotated model answer: a (b) question
 
 *Why did Britain change its policy towards Germany in 1939? Explain your answer.*

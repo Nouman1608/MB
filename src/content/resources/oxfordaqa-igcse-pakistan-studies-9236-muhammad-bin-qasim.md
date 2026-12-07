@@ -102,6 +102,11 @@ In 714 Hajjaj died, and in 715 Caliph al-Walid died. The new Caliph, **Sulaiman*
 Hajjaj and his family, and he recalled Muhammad bin Qasim. The young commander was imprisoned in Iraq
 and died there in 715. His campaigns ended with the conquests already made.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-muhammad-bin-qasim--01-campaign-sequence.webp" width="900" height="544" alt="Sequence of the campaign: march through Makran and capture of Debal, Nerun surrenders, Sehwan taken and the Indus crossed, Dahir killed near Raor, Brahmanabad and Alor captured, Multan taken, then the deaths of Hajjaj and al-Walid and the recall of Muhammad bin Qasim." loading="lazy">
+  <figcaption>From Debal to Multan, then recall: the conquest ended for political reasons, not defeat of the commander.</figcaption>
+</figure>
+
 ## Religious impact
 
 The specification asks specifically about religious impact.

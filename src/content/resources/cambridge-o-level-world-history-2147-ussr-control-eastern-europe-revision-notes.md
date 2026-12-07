@@ -111,6 +111,11 @@ practice, use the [USSR control of Eastern Europe practice questions](/resources
 | November–December 1989 | Velvet Revolution in Czechoslovakia; fall of Ceaușescu in Romania |
 | 1991 | Warsaw Pact dissolved; USSR breaks up |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-ussr-control-eastern-europe-revision-notes--01-challenges-to-control.webp" width="900" height="668" alt="Timeline of challenges to Soviet control: East German rising 1953 crushed; Hungary 1956 crushed; Berlin Wall 1961 stops the exodus; Prague Spring 1968 ended by invasion; Solidarity 1980 recognised then banned under martial law in 1981 but surviving; and 1989, when Solidarity won elections, the Wall opened and communist rule ended in Czechoslovakia and Romania." loading="lazy">
+  <figcaption>Force or barriers held the bloc in 1953, 1956, 1961 and 1968; the 1980s exposed its weakness.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

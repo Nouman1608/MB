@@ -157,6 +157,11 @@ Asia, such as Thailand, did not fall.
 | Escalation | Kept the war inside Korea by sacking MacArthur; no direct war with the USSR | Nuclear war avoided | Avoided direct war with China or the USSR |
 | Credibility | Showed the USA would fight | Showed it could face down the USSR | Showed the limits of US power |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-containment-communism--01-three-case-studies.webp" width="900" height="689" alt="Table comparing containment in Korea 1950-53, Cuba 1959-62 and Vietnam 1955-75 by aim, key actions, outcome and whether the aim was achieved: Korea partly, Cuba partly, Vietnam no." loading="lazy">
+  <figcaption>Korea and Cuba were partial successes for containment; Vietnam was a failure.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating Korea as a pure success. The push to the Yalu failed.

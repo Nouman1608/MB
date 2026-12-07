@@ -124,6 +124,11 @@ the prestige of Russia as a Great Power. Neither could give way without appearin
 The chain shows how the long-term causes worked: the Balkan quarrel provided the spark, the alliances spread the war,
 and military plans left little time for diplomacy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-causes-first-world-war--01-causes-layers.webp" width="900" height="975" alt="Causes of the First World War in three layers. Long-term: Balkan rivalry between Austria-Hungary and Russia, alliances and military plans, and the naval race. Short-term: the Moroccan crises, and the Bosnian Crisis and Balkan Wars. Trigger: the assassination. Below, the July 1914 chain from Sarajevo on 28 June to the British declaration of war on 4 August." loading="lazy">
+  <figcaption>Sort the causes into three layers, then show how each step of the July crisis led to the next.</figcaption>
+</figure>
+
 ## Annotated model answer: a (b) question
 
 *Why did Britain declare war on Germany in August 1914? Explain your answer.*

@@ -86,6 +86,11 @@ Austrian troops had crushed risings in 1821 and 1831, so Austria was the main ob
 | 1866 | Venetia gained after the war of Prussia and Italy against Austria |
 | September 1870 | Italian troops enter Rome |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-unification-italy--01-stages-of-unity.webp" width="900" height="581" alt="Stages of Italian unification: Lombardy gained in 1859 after war with French help; central states annexed by plebiscite in 1860; Sicily and Naples taken by Garibaldi in 1860; Kingdom of Italy proclaimed in 1861; Venetia gained in 1866 through the Prussian war against Austria; Italian troops enter Rome in 1870." loading="lazy">
+  <figcaption>The kingdom proclaimed in 1861 was still missing Venetia and Rome.</figcaption>
+</figure>
+
 ## Key people
 
 | Person | Role in one line |

@@ -64,6 +64,11 @@ Remember: Hobson (1902) put economic motives first; critics point out that many 
 - Critics: George Washington Williams (1890), Roger Casement's report (1904), E. D. Morel's Congo Reform Association.
 - Belgian state took over in 1908.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-overseas-empires--01-three-systems.webp" width="900" height="616" alt="Table comparing French direct rule in Senegal under Faidherbe, British indirect rule in Northern Nigeria under Lugard, and Leopold the Second's private rule of the Congo Free State, by system, methods and impact." loading="lazy">
+  <figcaption>Direct rule in Senegal, indirect rule in Northern Nigeria and private rule in the Congo.</figcaption>
+</figure>
+
 ## India, 1857
 
 | Causes | Events | Results |

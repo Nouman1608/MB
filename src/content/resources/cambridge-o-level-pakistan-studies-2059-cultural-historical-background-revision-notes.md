@@ -129,6 +129,11 @@ The syllabus says the two focus points on British expansion do not need detailed
   - Punjabi: most speakers; Sufi poetry (Waris Shah, Bulleh Shah); taught at university, used in literature, film and broadcasting; least official support.
   - All: Radio Pakistan and PTV broadcasts; regional newspapers and magazines; Pakistan Academy of Letters, 1976; 1973 Constitution lets provinces promote their languages alongside Urdu.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-pakistan-studies-2059-cultural-historical-background-revision-notes--01-section-1-timeline.webp" width="900" height="962" alt="Timeline from 1707 to 1920 colour-coded by Key Question: religious thinkers (1761, 1826, 1831), Mughal decline and British expansion (1707, 1739, 1757, 1849, 1856), the War of 1857-58 and its results (1857, 1858, 1861), and Sir Syed and the language question (1867, 1875, 1885, 1900, 1920)." loading="lazy">
+  <figcaption>The main dated events from Key Questions 1 to 4 in order, with the language question starting in 1867.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Confusing Syed Ahmad Barelvi (Jihad Movement) with Sir Syed Ahmad Khan (Aligarh Movement).

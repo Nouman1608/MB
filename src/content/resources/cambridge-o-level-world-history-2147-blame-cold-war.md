@@ -120,6 +120,11 @@ Stalin lifted the blockade in **May 1949**.
 When West Germany joined NATO in 1955, the USSR and its satellites formed the **Warsaw Pact**. Europe was now divided
 into two armed alliances.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1042" alt="Two-column timeline of moves from 1945 to 1949. Western side: atomic bomb August 1945, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
+  <figcaption>Western and Soviet moves side by side: use pairs of events as evidence when you argue about blame.</figcaption>
+</figure>
+
 ## Who was more to blame?
 
 Historians have argued about this in three broad schools:
