@@ -100,13 +100,13 @@ Total 24 marks, 1 hour 15 minutes.
 |---|---|---|
 | Cause | End of a world war | End of a long war and communist takeover |
 | Scale | Millions | Over a million resettled, many more displaced |
-| Main agencies | UNRRA, IRO | UNHCR, with national governments |
+| Main agencies | UNRRA, IRO, then UNHCR | UNHCR, with national governments |
 | Route | Mainly by land | By land and by sea (boat people) |
 | Solutions | Repatriation, resettlement | Camps, resettlement, Orderly Departure Program |
 | Long-term effect | Shaped post-war refugee law | Tested international burden-sharing |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-conflict-and-displacement--01-two-cases.webp" width="900" height="548" alt="Table: Two cases of mass displacement. Cause: Europe, 1945 to 1960, End of a world war; Indochina, 1975 to 1990, End of a long war and communist takeover. Scale: Europe, 1945 to 1960, Millions; Indochina, 1975 to 1990, Over a million resettled, many more displaced. Main agencies: Europe, 1945 to 1960, UNRRA, IRO; Indochina, 1975 to 1990, UNHCR, with national governments. Route: Europe, 1945 to 1960, Mainly by land; Indochina, 1975 to 1990, By land and by sea (boat people). Solutions: Europe, 1945 to 1960, Repatriation, resettlement; Indochina, 1975 to 1990, Camps, resettlement, Orderly Departure Program. Long-term effect: Europe, 1945 to 1960, Shaped post-war refugee law; Indochina, 1975 to 1990, Tested international burden-sharing." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-conflict-and-displacement--01-two-cases.webp" width="900" height="548" alt="Table: Two cases of mass displacement. Cause: Europe, 1945 to 1960, End of a world war; Indochina, 1975 to 1990, End of a long war and communist takeover. Scale: Europe, 1945 to 1960, Millions; Indochina, 1975 to 1990, Over a million resettled, many more displaced. Main agencies: Europe, 1945 to 1960, UNRRA, IRO, then UNHCR; Indochina, 1975 to 1990, UNHCR, with national governments. Route: Europe, 1945 to 1960, Mainly by land; Indochina, 1975 to 1990, By land and by sea (boat people). Solutions: Europe, 1945 to 1960, Repatriation, resettlement; Indochina, 1975 to 1990, Camps, resettlement, Orderly Departure Program. Long-term effect: Europe, 1945 to 1960, Shaped post-war refugee law; Indochina, 1975 to 1990, Tested international burden-sharing." loading="lazy">
   <figcaption>The same headings show what the two cases share and where they differ.</figcaption>
 </figure>
 

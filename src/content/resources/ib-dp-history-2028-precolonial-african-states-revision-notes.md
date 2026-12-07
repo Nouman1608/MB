@@ -53,7 +53,7 @@ featured: false
 - **Economy:** gold, kola, enslaved people; imports of cloth, guns and metal; control of roads to the coast.
 - **Authority:** Asantehene, council of chiefs, queen mothers, matrilineal clans; Osei Bonsu (1804 to 1824).
 - **Impact:** goldwork, kente, court ceremony; war and slavery shaped society.
-- **Decline:** wars with Britain (1824, 1874, 1896, 1900); annexation in 1902.
+- **Decline:** wars with Britain (1824, 1874, 1900); British occupation of Kumasi without a battle (1896); annexation in 1902.
 
 ### Zulu Kingdom (1816 to 1887)
 
@@ -97,7 +97,7 @@ featured: false
 
 - Choose Ashanti. State the claim: changes in trade weakened the state.
 - Evidence for: the end of the slave trade reduced revenue; British control of the coast cut access to firearms and markets.
-- Evidence against: military defeat in 1874 and 1896, quarrels over succession, rebellion by tributary peoples, and British political aims.
+- Evidence against: military defeat in 1874 and 1900, the British occupation of 1896, quarrels over succession, rebellion by tributary peoples, and British political aims.
 - Perspective: one historian view stresses economic change; another stresses colonial aggression.
 - Judgement: trade change was a background cause that made the state vulnerable, but conquest finished it.
 

@@ -54,7 +54,7 @@ Two 15-mark essays from different regional studies in two hours. Aim for an in-d
 | 1881 | Alexander II assassinated |
 | 1892 to 1903 | Witte as finance minister |
 | 1898 and 1903 | Social Democratic Party founded; split |
-| 22 Jan 1905 | Bloody Sunday |
+| 9 Jan 1905 (22 Jan western) | Bloody Sunday |
 | Oct 1905 | October Manifesto |
 | 1906 | Fundamental Laws; first Duma |
 | 1906 to 1911 | Stolypin in office |
@@ -86,7 +86,7 @@ Two 15-mark essays from different regional studies in two hours. Aim for an in-d
 ## 1905 to 1917
 
 - **Dumas:** radical first two dissolved; the June 1907 law produced a conservative Third.
-- **Stolypin:** field courts-martial; ended redemption payments; private farms; Siberian settlement; killed in 1911.
+- **Stolypin:** field courts-martial; helped peasants leave the commune; private farms; Siberian settlement; killed in 1911.
 - **Okhrana:** infiltration and arrests kept revolutionaries weak.
 - **Debate:** optimists (reform could have worked) against pessimists (revolution was likely).
 
@@ -96,12 +96,12 @@ Two 15-mark essays from different regional studies in two hours. Aim for an in-d
 |---|---|
 | War | Defeats, retreat, inflation, hunger; Tsar in command; Rasputin |
 | February | Women's Day protests, mutinies, abdication |
-| Dual Power | Provisional Government against Petrograd Soviet; Order No. 1 |
+| Dual Power | Provisional Government and Petrograd Soviet share authority; Order No. 1; Lenin's April Theses |
 | Failures | War continued; June offensive; land delay; Kornilov |
-| Bolsheviks | April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace |
+| Bolsheviks | Trotsky and the Military Revolutionary Committee; Winter Palace |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="666" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power: Provisional Government against Petrograd Soviet; Order No. 1. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="691" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power (March and April 1917): Provisional Government and Petrograd Soviet share authority; Order No. 1; Lenin's April Theses. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
   <figcaption>The stages in order. How far the October takeover was a coup or had mass support is debated.</figcaption>
 </figure>
 

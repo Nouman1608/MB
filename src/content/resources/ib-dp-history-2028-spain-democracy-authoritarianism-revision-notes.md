@@ -74,7 +74,7 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 ## 1920s and early 1930s
 
 - **Weaknesses:** rigged elections; Church, army and landowners against reform; regional nationalism; strong anarchist and socialist unions.
-- **Primo de Rivera:** coup 1923; ended Rif War 1925; public works; alienated officers and Catalans; resigned 1930.
+- **Primo de Rivera:** coup 1923; ended the Rif War with French help (1926 to 1927); public works; alienated officers and Catalans; resigned 1930.
 - **Republic:** constitution of 1931; Azaña's reforms on army, Church, land and Catalonia; Sanjurjo coup (1932).
 - **Polarization:** right wins 1933; Asturias 1934; Popular Front 1936; centre collapses.
 

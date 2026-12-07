@@ -93,7 +93,7 @@ featured: false
 
 | Type | Example | Effect |
 |---|---|---|
-| Political and legal | RDA, NCNC, KAU, unions | Reforms and independence 1960 to 1962 |
+| Political and legal | RDA, NCNC, KAU, unions | Reforms and independence 1960 to 1963 |
 | Cultural | Négritude; independent churches | Identity and confidence |
 | Day-to-day | Tax avoidance, flight, slow work | Limited colonial control, little change in policy |
 | Armed | Mau Mau (1952 to 1960); FRELIMO (1964 to 1974) | Military defeat for Mau Mau but political pressure; success in Mozambique after Portugal's 1974 revolution |
