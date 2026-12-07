@@ -207,7 +207,7 @@ Applications (AO2), for example:
 - The Qur'an was **revealed in Ramadhan**, on Laylat ul-Qadr.
 - **Taraweeh** often completes the Qur'an across the month; many Muslims read it in full.
 - **Itikaaf** gives time for recitation and reflection.
-- **Against the statement:** the passage gives taqwa as the purpose of fasting; other aims include self-discipline, gratitude, empathy and forgiveness; Ramadhan is also about obedience to the fourth pillar.
+- **Against the statement:** the passage gives taqwa as the purpose of fasting; other aims include self-discipline, gratitude, empathy and forgiveness; Ramadhan is also about obedience to the fourth pillar in the usual order.
 - **Balanced view:** closeness to the Qur'an and taqwa support each other: the Qur'an guides, fasting trains the self to follow it.
 
 *Use of the passage*

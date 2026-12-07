@@ -55,7 +55,7 @@ As leader of Makkah, Abdul Mutalib gave Muhammad (pbuh) a place of honour. He se
 
 ### Abu Talib
 
-After Abdul Mutalib's death, Abu Talib took care of Muhammad (pbuh) as his own son. Although Abu Talib never accepted Islam, he protected the Prophet (pbuh) for many years against the Quraysh, which is why his death in the tenth year of the mission was so severe a loss. Abu Talib also introduced him to trade by taking him on a caravan journey.
+After Abdul Mutalib's death, Abu Talib took care of Muhammad (pbuh) as his own son. Sunni Muslims hold that Abu Talib never accepted Islam, while Shi'a Muslims hold that he believed. He protected the Prophet (pbuh) for many years against the Quraysh, which is why his death in the tenth year of the mission was so severe a loss. Abu Talib also introduced him to trade by taking him on a caravan journey.
 
 ### Bahira
 
@@ -108,7 +108,7 @@ When the Prophet (pbuh) later called people to Islam, the Quraysh could not accu
 ## Common mistakes
 
 - **Mixing up the guardians.** The order is mother Aminah, then grandfather Abdul Mutalib, then uncle Abu Talib.
-- **Saying that Abu Talib became a Muslim.** He protected the Prophet (pbuh) but did not accept Islam.
+- **Treating one view of Abu Talib's faith as agreed by all.** He protected the Prophet (pbuh). Sunni Muslims hold that he did not accept Islam; Shi'a Muslims hold that he believed.
 - **Treating the Bahira story as Qur'anic.** It is a historical tradition.
 - **Listing qualities without examples.** Link each quality to an event.
 - **Placing the marriage after the call to prophethood.** It took place about fifteen years before.

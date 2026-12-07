@@ -57,7 +57,7 @@ featured: false
 | Aminah | Mother | Raised him until her death at Abwa |
 | Halimah | Wet-nurse | Cared for him in the desert; Banu Sa'd |
 | Abdul Mutalib | Grandfather | Chief of Makkah; kept the Zamzam well; gave him honour; died when he was about eight |
-| Abu Talib | Uncle | Guardian; took him to Syria; protected him; never accepted Islam |
+| Abu Talib | Uncle | Guardian; took him to Syria; protected him; Sunni view: never accepted Islam (Shi'a Muslims hold that he believed) |
 | Bahira | Monk of Busra | Recognised signs of prophethood; warned Abu Talib to protect the boy |
 | Khadija (RA) | Wife | Wealthy trader; hired him; proposed; first believer |
 | Maysarah | Khadija's (RA) servant | Travelled with him and reported on his honesty |
@@ -127,12 +127,12 @@ The clans rebuilt the Ka'aba and argued over who should lift the Black Stone. Th
 2. Say what happened.
 3. Explain the effect on his life or character.
 
-**Mini example (Khadija (RA), RA):** "Khadija (RA) hired him to trade because she had heard of his honesty [1]. His success and his honest dealing led to their marriage [1]."
+**Mini example (Khadija (RA)):** "Khadija (RA) hired him to trade because she had heard of his honesty [1]. His success and his honest dealing led to their marriage [1]."
 
 ## Exam traps
 
 - Guardians in order: **Aminah, Abdul Mutalib, Abu Talib**.
-- Abu Talib protected the Prophet (pbuh) but **did not accept Islam**.
+- Abu Talib protected the Prophet (pbuh). Sunni Muslims hold that he **did not accept Islam**; Shi'a Muslims hold that he believed.
 - Bahira's story is a **tradition**, not a Qur'an verse.
 - The marriage came **before** the call to prophethood by about fifteen years.
 - Give a **reason or example** for each quality.

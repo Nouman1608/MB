@@ -149,7 +149,7 @@ featured: false
 
 - **Boycott**: in Makkah, in the valley; **Ta'if**: a journey to another town.
 - The Year of Sorrow = deaths of **Abu Talib and Khadija (RA)**.
-- Abu Talib **protected** but **did not accept Islam**.
+- Abu Talib **protected** him. Sunni Muslims hold that he **did not accept Islam**; Shi'a Muslims hold that he believed.
 - Sumayyah is the **first martyr**.
 - Surah 111 is about **Abu Lahab**, the Prophet's (pbuh) uncle.
 - Give more than one type of reason (religious, economic, political, social).

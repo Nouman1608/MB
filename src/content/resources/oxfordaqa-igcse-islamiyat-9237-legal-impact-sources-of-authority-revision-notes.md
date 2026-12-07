@@ -64,8 +64,8 @@ featured: false
 
 - **Qur'an:** a bequest for parents and relatives (2:180); fixed shares (4:11-12).
 - **Hadith:** do not let two nights pass without a written will (Bukhari). Sa'd (RA): one-third, and one-third is much (Bukhari).
-- **Limit:** up to one-third, for people or causes who are not already heirs.
-- **No bequest to an heir** who already has a fixed share.
+- **Limit:** up to one-third of the estate.
+- **Not to an heir (Sunni rule):** the Sunni schools do not allow a bequest to an heir. Ja'fari law allows a bequest to an heir within the one-third.
 
 **Order of payment:** (1) funeral costs and debts, (2) the will (up to one-third), (3) fixed shares (faraid).
 
@@ -82,7 +82,7 @@ featured: false
 | Check | £48,000 + £12,000 + £56,000 + £28,000 | £144,000 |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="615" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third, then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-legal-impact-sources-of-authority--01-order-of-payment.webp" width="900" height="644" alt="Order of payment from an estate: funeral costs and debts, then a will of up to one-third (Sunni rule: not to an heir; Ja'fari law allows it), then fixed shares. Example of £144,000: £48,000 to charity, £12,000 to the wife, £56,000 to the son and £28,000 to the daughter." loading="lazy">
   <figcaption>Debts, then the will, then fixed shares, with the worked example for a wife, son and daughter.</figcaption>
 </figure>
 
@@ -134,7 +134,7 @@ Model: the Prophet's (pbuh) rule in Madinah and the first four caliphs. Muslims 
 ## Exam traps
 
 - Interest is forbidden; trade and profit are permitted.
-- A will is limited to one-third for non-heirs.
+- A will is limited to one-third. In the Sunni schools it cannot be made to an heir; Ja'fari law allows this within the one-third.
 - Debts and funeral costs are paid first.
 - False testimony is a major sin; concealing testimony is also wrong.
 - State the principles of an Islamic state, not one political system.

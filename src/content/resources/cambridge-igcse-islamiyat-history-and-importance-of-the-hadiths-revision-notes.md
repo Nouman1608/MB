@@ -46,7 +46,7 @@ major themes; use in law with the Qur'an, ijma' and qiyas; significance in thoug
 | Musannaf | Collection arranged by subject |
 | Musnad | Collection arranged by narrating companion |
 | Sahih | Sound, fully reliable |
-| Hasan (RA) | Good, acceptable |
+| Hasan | Good, acceptable |
 | Da'if | Weak |
 | Mawdu' | Fabricated |
 | Ijma' | Consensus of scholars |

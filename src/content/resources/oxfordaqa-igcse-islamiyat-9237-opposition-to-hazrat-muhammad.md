@@ -109,7 +109,7 @@ Allah informed the Prophet (pbuh) through Jibril (AS). That night he left with A
 
 - **Giving one reason only, such as "they did not believe him".** Use religious, economic, political and social reasons.
 - **Mixing up the boycott and Ta'if.** The boycott was in Makkah, in the valley; Ta'if was a journey to another town.
-- **Saying that Abu Talib became Muslim.** He protected the Prophet (pbuh) but did not accept Islam.
+- **Treating one view of Abu Talib's faith as agreed by all.** He protected the Prophet (pbuh). Sunni Muslims hold that he did not accept Islam; Shi'a Muslims hold that he believed.
 - **Forgetting the Year of Sorrow.** It links the boycott to Ta'if.
 - **Not applying the passage.** Quote and explain it.
 

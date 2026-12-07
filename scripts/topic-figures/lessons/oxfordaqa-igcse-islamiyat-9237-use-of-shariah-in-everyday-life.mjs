@@ -12,8 +12,8 @@ export const figures = [{
       ['Makruh', 'Disliked', 'Wasting water'],
       ['Haram', 'Forbidden', 'Pork, alcohol, interest'],
     ],
-    note: 'Basic rule: everything is halal unless a text forbids it.',
+    note: ['Basic rule: everything is halal unless a text forbids it.', 'The Hanafi school distinguishes fard from wajib.'],
   }),
-  alt: 'The five grades of action from required to forbidden: wajib or fard, mustahabb, mubah, makruh and haram, each with an example.',
+  alt: 'The five grades of action from required to forbidden: wajib or fard, mustahabb, mubah, makruh and haram, each with an example. The Hanafi school distinguishes fard from wajib.',
   caption: 'The scale used to judge everyday actions.',
 }];

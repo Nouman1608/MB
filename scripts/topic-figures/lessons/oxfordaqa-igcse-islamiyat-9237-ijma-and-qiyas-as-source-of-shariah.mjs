@@ -9,8 +9,8 @@ export const figures = [{
       { head: 'Far\': the new case', text: 'A modern drug with no ruling in the text; it shares the same cause' },
       { head: 'Hukm: the ruling is carried across', text: 'The drug is forbidden, as wine is' },
     ],
-    note: 'Order of the sources: Qur\'an, Sunnah, Ijma, Qiyas. Qiyas must never contradict the first two.',
+    note: ['Sunni order of the sources: Qur\'an, Sunnah, Ijma, Qiyas. Qiyas must never contradict the first two.', 'The Ja\'fari school uses reason (\'aql) instead of Sunni qiyas.'],
   }),
-  alt: 'Qiyas worked example: the original case is wine (Qur\'an 5:90); the cause is that it clouds the mind and harms the person; a modern drug shares that cause; so the same ruling applies and it is forbidden.',
+  alt: 'Qiyas worked example: the original case is wine (Qur\'an 5:90); the cause is that it clouds the mind and harms the person; a modern drug shares that cause; so the same ruling applies and it is forbidden. The order of sources shown is the Sunni one; the Ja\'fari school uses reason (\'aql) instead of Sunni qiyas.',
   caption: 'The four parts of Qiyas applied to wine and a modern drug.',
 }];
