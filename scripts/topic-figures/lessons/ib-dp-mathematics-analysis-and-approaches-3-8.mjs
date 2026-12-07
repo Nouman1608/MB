@@ -18,7 +18,7 @@ o.push(xlabs(g, [[0, '0'], [Math.PI / 6, piStr(1, 6)], [Math.PI / 2, piStr(1, 2)
 o.push(ylabs(g, [[1, '1'], [0.5, '1/2'], [0, '0'], [-1, '−1']]));
 o.push(halo(X(6.55), Y(0.5) - 8, 'y = 1/2', { size: 16, weight: 700, fill: C.blue, anchor: 'end' }));
 o.push(halo(X(6.55), Y(-1) - 8, 'y = −1', { size: 16, weight: 700, fill: C.tealDark, anchor: 'end' }));
-o.push(halo(X(3.3), Y(0.85), 'y = sin x', { size: 17, weight: 700, fill: C.rust }));
+o.push(halo(X(2.4), Y(0.8), 'y = sin x', { size: 17, weight: 700, fill: C.rust }));
 o.push(steps(94, 470, 760, '2sin²x + sin x − 1 = 0 for 0 ≤ x ≤ 2π', [
   ['(2 sin x − 1)(sin x + 1) = 0, so sin x = 1/2 or sin x = −1', { size: 18 }],
   ['sin x = 1/2: x = π/6 and 5π/6', { size: 18, weight: 700, fill: C.tealDark }],

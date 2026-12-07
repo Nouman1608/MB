@@ -30,13 +30,16 @@
 <rect x="270" y="150" width="360" height="46" rx="3" fill="#efdfa8" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="256" y="170" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Simple interest</text>
 <text x="256" y="190" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">4000 + 3 × 200</text>
-<text x="642" y="180" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">£4600.00 in total</text>
+<text x="642" y="170" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">interest £600.00</text>
+<text x="642" y="191" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">total £4600.00</text>
 <rect x="270" y="220" width="378.3000000000005" height="46" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="256" y="240" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Compound, yearly</text>
 <text x="256" y="260" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">4000 × 1.05<tspan dy="-0.45em" font-size="0.8em">3</tspan><tspan dy="0.45em">&#8203;</tspan></text>
-<text x="660.3000000000005" y="250" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">£4630.50 in total</text>
+<text x="660.3000000000005" y="240" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">interest £630.50</text>
+<text x="660.3000000000005" y="261" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">total £4630.50</text>
 <rect x="270" y="290" width="383.2642037109361" height="46" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="256" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Compound, half-yearly</text>
 <text x="256" y="330" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">4000 × 1.025<tspan dy="-0.45em" font-size="0.8em">6</tspan><tspan dy="0.45em">&#8203;</tspan></text>
-<text x="665.264203710936" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">£4638.77 in total</text>
+<text x="665.264203710936" y="310" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">interest £638.77</text>
+<text x="665.264203710936" y="331" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">total £4638.77</text>
 </svg>

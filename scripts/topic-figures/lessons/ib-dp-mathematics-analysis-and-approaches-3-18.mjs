@@ -18,7 +18,7 @@ const bEnd = pol(P[0], P[1], 200, bAng);
 o.push(arrow(P[0], P[1], ...pol(P[0], P[1], 188, bAng), { color: C.blue, w: 5, marker: 'ah' }));
 const nEnd = [P[0], P[1] - 200];
 o.push(arrow(P[0], P[1], nEnd[0], nEnd[1] + 12, { color: C.olive, w: 5, marker: 'ahO' }));
-o.push(rightMark(P, nEnd, [P[0] + 40, P[1]], 16, C.ink));
+o.push(rightMark(P, nEnd, [P[0] - 40, P[1]], 16, C.ink));
 o.push(arc(P[0], P[1], 90, 0, bAng, C.tealDark, 3.5));
 o.push(arc(P[0], P[1], 130, bAng, nAng, C.blue, 3.5));
 o.push(dot(P[0], P[1], '#ffffff', 6));

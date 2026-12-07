@@ -13,7 +13,7 @@
 <line x1="248.0847955711008" y1="457.35764363510464" x2="506.1176895221332" y2="276.6810661845251" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
 <line x1="330" y1="400" x2="484.00058432633045" y2="292.16762996600335" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
 <line x1="330" y1="400" x2="330" y2="212" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
-<polyline points="330,384 346,384 346,400" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="330,384 314,384 314,400" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M420,400 A90,90 0 0 0 403.72,348.38" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
 <path d="M436.49,325.44 A130,130 0 0 0 330,270" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
 <circle cx="330" cy="400" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>

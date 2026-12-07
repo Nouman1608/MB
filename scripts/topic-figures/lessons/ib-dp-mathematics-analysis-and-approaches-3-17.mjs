@@ -17,7 +17,7 @@ const bEnd = [A[0] + bv[0], A[1] + bv[1]], cEnd = [A[0] + cv[0], A[1] + cv[1]];
 o.push(arrow(A[0], A[1], ...sh(A, bEnd), { color: C.blue, w: 4, marker: 'ah' }));
 o.push(arrow(A[0], A[1], ...sh(A, cEnd), { color: C.tealDark, w: 4, marker: 'ahT' }));
 o.push(arrow(A[0], A[1], ...sh(A, R, 14), { color: C.rust, w: 4, marker: 'ahR' }));
-o.push(rightMark(A, [A[0], A[1] - 40], [A[0] + 40, A[1]], 14, C.ink));
+o.push(rightMark(A, [A[0], A[1] - 40], [A[0] - 40, A[1]], 14, C.ink));
 o.push(dot(A[0], A[1], '#ffffff', 6), dot(R[0], R[1], '#ffffff', 6));
 o.push(t(A[0] - 18, A[1] + 26, 'A', { size: 21, weight: 700, anchor: 'end' }), t(R[0] + 14, R[1] - 8, 'R', { size: 21, weight: 700 }));
 o.push(halo(A[0] + 14, nEnd[1] + 12, 'n (normal)', { size: 18, weight: 700, fill: C.olive }));

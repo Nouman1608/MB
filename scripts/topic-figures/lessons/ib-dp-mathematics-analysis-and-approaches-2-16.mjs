@@ -17,7 +17,7 @@ o.push(gp.clipped(
 o.push(dot(X(0), Y(-9), '#ffffff', 8), dot(X(0), Y(9), C.mustard, 8), dot(X(-3), Y(0), C.mustard, 7), dot(X(3), Y(0), C.mustard, 7));
 o.push(gp.labels);
 o.push(halo(X(0) + 14, Y(9) - 8, 'maximum (0, 9)', { size: 17, weight: 700, fill: C.rust }));
-o.push(halo(X(0) + 18, Y(-9) + 6, 'minimum (0, −9) of f', { size: 16, weight: 700, fill: '#5a6678' }));
+o.push(halo(X(0.15), Y(-11), 'minimum (0, −9) of f', { size: 16, weight: 700, fill: '#5a6678' }));
 o.push(halo(X(-2.9), Y(14), 'y = |f(x)|', { size: 17, weight: 700, fill: C.tealDark }));
 o.push(steps(535, 130, 335, 'f(x) = x² − 9', [
   ['Keep the parts of f on or', { size: 16 }],

@@ -13,8 +13,11 @@ const R = 170, c = [450, 320];
 const o = [];
 o.push(`<circle cx="${c[0]}" cy="${c[1]}" r="${R}" fill="#ffffff" stroke="${C.ink}" stroke-width="3"/>`);
 o.push(line(c[0] - R - 30, c[1], c[0] + R + 30, c[1], C.ink, 2.5), line(c[0], c[1] - R - 30, c[0], c[1] + R + 30, C.ink, 2.5));
-o.push(halo(c[0] + R + 8, c[1] + 22, '1', { size: 16 }), halo(c[0] - R - 8, c[1] + 22, '−1', { size: 16, anchor: 'end' }));
-o.push(halo(c[0] + 12, c[1] - R - 8, '1', { size: 16 }), halo(c[0] + 12, c[1] + R + 24, '−1', { size: 16 }));
+for (const sg of [1, -1]) {
+  o.push(line(c[0] + sg * R, c[1] - 8, c[0] + sg * R, c[1] + 8, C.ink, 2.5), line(c[0] - 8, c[1] - sg * R, c[0] + 8, c[1] - sg * R, C.ink, 2.5));
+  o.push(halo(c[0] + sg * R + (sg === 1 ? 6 : -6), c[1] + 26, sg === 1 ? '1' : '−1', { size: 16, anchor: sg === 1 ? 'start' : 'end' }));
+  o.push(halo(c[0] + 14, c[1] - sg * R + (sg === 1 ? -9 : 24), sg === 1 ? '1' : '−1', { size: 16 }));
+}
 for (const [a, lab, txt] of pts) {
   const p = pol(c[0], c[1], R, a);
   o.push(line(c[0], c[1], p[0], p[1], C.rust, 3));

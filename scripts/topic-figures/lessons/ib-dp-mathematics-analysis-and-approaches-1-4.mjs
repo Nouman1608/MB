@@ -18,7 +18,7 @@ rows.forEach(([name, bal, how, col], i) => {
   const gain = bal - PV, y = 150 + i * 70;
   o.push(rect(x0, y, gain * sc, 46, col, C.ink, 2.5, 3));
   o.push(t(x0 - 14, y + 20, name, { size: 18, weight: 700, anchor: 'end' }), t(x0 - 14, y + 40, how, { size: 16, anchor: 'end', fill: C.muted }));
-  o.push(halo(x0 + gain * sc + 12, y + 30, `£${bal.toFixed(2)} in total`, { size: 18, weight: 700 }));
+  o.push(halo(x0 + gain * sc + 12, y + 20, `interest £${gain.toFixed(2)}`, { size: 17, weight: 700 }), halo(x0 + gain * sc + 12, y + 41, `total £${bal.toFixed(2)}`, { size: 16, fill: C.muted }));
 });
 export const figures = [ibfig('01-compound-vs-simple', '## Question type 1: find the future value',
   S(430, '£4000 at 5% for 3 years', o.join('\n')),
