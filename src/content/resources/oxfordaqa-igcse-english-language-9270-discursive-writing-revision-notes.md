@@ -51,6 +51,11 @@ The specification's wording "argumentative and/or discursive" means some tasks b
 2. **Alternating**: each paragraph weighs both sides of one aspect. Usually the strongest.
 3. **Thematic**: paragraphs by theme (individuals, families, society), each weighed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-discursive-writing--01-three-structures.webp" width="900" height="637" alt="Three paragraph layouts. Block: all of side A, then all of side B, then a conclusion. Alternating: three aspects, each weighing view A against view B, then a conclusion. Thematic: themes such as individuals, families and society, each weighed, then a conclusion." loading="lazy">
+  <figcaption>Block, alternating and thematic structures compared.</figcaption>
+</figure>
+
 ## Paragraph engine
 
 ```

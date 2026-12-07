@@ -69,6 +69,11 @@ These notes cover **Exercise 1, Short-answer questions**, of 3248 Paper 1: "cand
 
 Signals for reasons: *کیونکہ*، *اس لیے*، *تاکہ*، *کی وجہ سے*. Signals for advice: *مشورہ*، *چاہیے*، *بہتر ہے*. Signals for conditions: *اگر*، *صرف*، *شرط*، *بشرطیکہ*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-1-short-answer-questions--01-question-words.webp" width="900" height="819" alt="Table of Urdu question words with their English meanings and the kind of answer each needs: what, when, where, who or which, how much or how many, why and how." loading="lazy">
+  <figcaption>Read the question word before you look for the answer.</figcaption>
+</figure>
+
 ## Answer length
 
 | Do | Do not |

@@ -114,6 +114,11 @@ A good question is **specific**, **answerable from the data** and uses **at leas
 
 These timings are a guide to adjust to your own writing speed. They add up to 150 minutes, the length of the paper.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-language-9670-written-unit--01-time-plan.webp" width="900" height="608" alt="Suggested time plan drawn to scale over 150 minutes: read the data 10, choose question and frameworks 20, write aim and method 20, write analysis 80, write conclusion 15, check 5." loading="lazy">
+  <figcaption>A suggested split of the 2 hours 30 minutes; adjust it to your writing speed.</figcaption>
+</figure>
+
 ## Sentence frames for each part
 
 - Aim: "The aim is to investigate how [data] uses [feature] to [purpose]."

@@ -81,6 +81,11 @@ A strong presentation has five parts. They match the five headings that fit on a
 
 Include at least one **opinion** and one **reason**. The assessment grid for Part 1 rewards "thorough coverage of the topic", "ideas well sequenced and linked", and a range of "factual information, ideas and opinions".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-1-presentation--01-five-part-structure.webp" width="900" height="880" alt="Five-part structure for the Part 1 presentation, in order: opening, background, detail, opinion and close, each with its purpose and an Urdu phrase to use. A note says one cue card only, in Urdu, with at most five headings." loading="lazy">
+  <figcaption>The five parts of the presentation, with Urdu language for each.</figcaption>
+</figure>
+
 ## Worked example: the mushaira
 
 The topic is *مشاعرہ* (a poetry gathering). The cue card has five headings only.

@@ -57,6 +57,11 @@ These notes cover the **report**, one of the five forms the syllabus names for P
 | Findings 3 (optional) | 40–60 | practical issues or costs |
 | Conclusion and recommendations | 60–80 | judgement + two or three specific actions |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-report--01-report-skeleton.webp" width="900" height="660" alt="Report skeleton with suggested word counts: title; purpose 20 to 30; first findings section 70 to 80; second findings section 70 to 80; optional third section 40 to 60; conclusion and recommendations 60 to 80. Findings are grouped by theme." loading="lazy">
+  <figcaption>A report plan: purpose, themed findings, then conclusion and recommendations.</figcaption>
+</figure>
+
 ## Grouping by theme, not by source
 
 | By source (weak) | By theme (strong) |

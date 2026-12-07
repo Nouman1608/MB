@@ -53,6 +53,11 @@ Describe precisely: **position, size, colour, gaze, expression**.
 | 4. Colour, light, typography | What stands out? What associations? | Emphasis, mood, tone |
 | 5. Image and words | Does the caption fix or change the image? | Anchorage of one reading |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-brief-and-visual-texts--01-five-layers.webp" width="900" height="773" alt="Five layers for analysing a visual text in order: salience, composition, gaze and angle, colour, light and typography, and image with words. Evidence is given by describing position, size, colour, gaze and expression precisely." loading="lazy">
+  <figcaption>Five layers of questions to ask of an image.</figcaption>
+</figure>
+
 ## Charts and infographics
 
 - **Selection**: what is measured, what is missing?

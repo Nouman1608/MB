@@ -82,6 +82,11 @@ A simple structure for a 200-word piece:
 | Paragraph 3 | 40 to 50 words | third prompt |
 | Closing | 20 to 30 words | summary, appeal, or good wishes |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-3-extended-writing-exercise--01-paragraph-map.webp" width="900" height="629" alt="Plan for the extended writing task: first identify purpose, format and audience, then write an opening of 20 to 30 words, three prompt paragraphs of 50 to 60, 50 to 60 and 40 to 50 words, and a closing of 20 to 30 words." loading="lazy">
+  <figcaption>Purpose, format and audience first; then five parts making about 200 words.</figcaption>
+</figure>
+
 ## Worked example
 
 **Task.** *آپ اسکول میگزین کے لیے ایک مضمون لکھ رہے ہیں جس کا مقصد طلبہ کو ماحول دوست عادتیں اپنانے پر آمادہ کرنا ہے۔ تقریباً 200 الفاظ میں لکھیے۔ ان نکات کو شامل کیجیے:* ہمارے اسکول میں کون سی عادتیں اپنائی جا سکتی ہیں؟ ان کے کیا فائدے ہوں گے؟ طلبہ اس مہم میں کیسے حصہ لے سکتے ہیں؟

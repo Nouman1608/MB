@@ -65,6 +65,11 @@ Underline every audience and every purpose verb. Then ask four questions.
 | Sympathetic and sceptical | A speech to supporters and doubters of a scheme | Encourage one, answer the other |
 | Different ages | A leaflet for children and their parents | Clear, friendly tone that respects adults |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-multiple-audiences-and-purposes--01-kinds-of-audience.webp" width="900" height="581" alt="Table of five kinds of multiple audience with an example and demand for each: two named groups, primary and secondary readers, expert and non-expert, sympathetic and sceptical, and different ages." loading="lazy">
+  <figcaption>Each mix of readers makes its own demand on the writing.</figcaption>
+</figure>
+
 ## Kinds of multiple purpose
 
 | Combination | Order that usually works | Example |

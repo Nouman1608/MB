@@ -84,6 +84,11 @@ These notes cover the **article**, one of the five forms the syllabus names for 
 
 **Topic sentence** → **source point** (own words or brief attributed quotation) → **development** (example, consequence, link to readers) → **evaluation** (how convincing, whose interest).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-article--01-body-paragraph-recipe.webp" width="900" height="687" alt="Article body paragraph recipe in order: topic sentence, source point in your own words or a brief attributed quotation, development with an example or consequence, and evaluation. The article opens with a headline and hook and ends with a memorable line." loading="lazy">
+  <figcaption>Topic sentence, source point, development, evaluation.</figcaption>
+</figure>
+
 ## Mini example: one body paragraph (original)
 
 > The council insists that the new sports hall will be "open to everyone". It is a welcome promise,

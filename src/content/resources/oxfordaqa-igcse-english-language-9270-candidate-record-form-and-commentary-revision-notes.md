@@ -39,6 +39,11 @@ for the NEA as a whole, see the
 | 3. Note-making example | "one example of their note-making method" | Shows selection, not copying |
 | 4. Commentary | Reasons for including or rejecting; organisation; presentational and stylistic features | All three focuses covered |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-candidate-record-form-and-commentary--01-four-requirements.webp" width="900" height="702" alt="Checklist of the four requirements: details of at least five sources, how and why they were chosen and the process used, one note-making example, and a commentary covering inclusion and rejection, organisation, and presentational and stylistic features." loading="lazy">
+  <figcaption>The four things the form must contain, with a check for each.</figcaption>
+</figure>
+
 ## Why it is assessed
 
 - Every reading band includes "five sources cited on Candidate record form".

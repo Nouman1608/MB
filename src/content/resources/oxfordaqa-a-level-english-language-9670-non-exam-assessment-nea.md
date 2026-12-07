@@ -120,6 +120,11 @@ The word count of approximately 2,500 excludes the data. A possible split for 2,
 | Analysis | 1,600 |
 | Conclusion | 400 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-language-9670-non-exam-assessment-nea--01-six-report-sections.webp" width="900" height="616" alt="Six sections of the investigation report with a suggested word split: aims 150, method 350, analysis 1,600 and conclusion 400, totalling 2,500. References and the data appendix are outside the word count." loading="lazy">
+  <figcaption>Analysis takes the largest share; references and data are not counted.</figcaption>
+</figure>
+
 ## How the work is marked
 
 The 50 marks are split between the three assessment objectives, with the marks given in the specification's criteria: AO1 out of 20, AO2 out of 20 and AO3 out of 10.

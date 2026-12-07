@@ -108,6 +108,11 @@ Original: *استاد نے طلبہ کو نیا سبق پڑھایا۔* Prompt: *
 4. Write: *طلبہ کو نیا سبق پڑھایا گیا۔*
 5. Check: the verb agrees with *سبق* (masculine singular), the meaning is the same and the sentence ends with *۔*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-1-sentence-transformation--01-active-to-passive.webp" width="900" height="964" alt="An Urdu active sentence meaning the teacher taught the students a new lesson is made passive: the students and the new lesson are kept, the verb changes to its passive form, the teacher as agent can be dropped, and the meaning stays the same." loading="lazy">
+  <figcaption>One transformation: decide what stays, what changes, then check.</figcaption>
+</figure>
+
 ## Common faults
 
 - Meaning changed.

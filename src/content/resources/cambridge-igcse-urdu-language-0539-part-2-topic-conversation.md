@@ -79,6 +79,11 @@ If there is time, add a fourth part: a **contrast** or a **future** idea.
 | جی ہاں۔ | جی ہاں، مجھے لگتا ہے کہ یہ ضروری ہے، کیونکہ اس سے ہماری زبان زندہ رہتی ہے۔ مثال کے طور پر میرے دادا آج بھی ہر روز شعر پڑھتے ہیں۔ |
 | مجھے پسند ہے۔ | مجھے یہ اس لیے پسند ہے کہ اس میں پورا خاندان اکٹھا ہوتا ہے۔ پچھلی عید پر ہم سب نے مل کر کھانا بنایا تھا۔ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-2-topic-conversation--01-answer-reason-example.webp" width="900" height="963" alt="The ARE answer method as a downward sequence: Answer, then Reason, then Example, then an extra step if there is time, each with Urdu sentence starters. Aim for 20 to 40 seconds on an opinion question and 10 to 15 seconds on a factual one." loading="lazy">
+  <figcaption>Answer, give a reason, add an example, and extend if there is time.</figcaption>
+</figure>
+
 ## Question types and how to answer
 
 | Type | Typical Urdu question | Starter for your answer |

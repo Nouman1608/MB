@@ -58,6 +58,11 @@ These notes cover the **letter**, one of the five forms the syllabus names for P
 
 Memory aid: **s**urname, **s**incerely; unnamed, faithfully.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-letter--01-salutation-sign-off.webp" width="900" height="520" alt="Table pairing salutations with sign-offs: a named person with &quot;Yours sincerely&quot;; &quot;Dear Sir or Madam&quot; and &quot;Dear Editor&quot; with &quot;Yours faithfully&quot;; a friend or relative with &quot;Best wishes&quot; or &quot;With love&quot;." loading="lazy">
+  <figcaption>Surname, sincerely; unnamed, faithfully.</figcaption>
+</figure>
+
 ## Register by recipient
 
 | Recipient | Register | Tone |

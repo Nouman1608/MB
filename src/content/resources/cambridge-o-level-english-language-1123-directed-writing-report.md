@@ -49,6 +49,11 @@ Reports are naturally **discursive**: they set out both sides of an issue before
 
 **Recommendations** can be written in sentences or as a short numbered list, but each must be specific and must follow from the findings. "Further research is needed" is weak; "Survey parents about home internet access before deciding" is strong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-report--01-report-skeleton.webp" width="900" height="660" alt="Report skeleton with suggested word counts: title; purpose 20 to 30; first findings section 70 to 80; second findings section 70 to 80; optional third section 40 to 60; conclusion and recommendations 60 to 80. Findings are grouped by theme." loading="lazy">
+  <figcaption>A report plan: purpose, themed findings, then conclusion and recommendations.</figcaption>
+</figure>
+
 ## Writing the findings
 
 The findings are where most reading marks are earned. Group the source material by theme, not by source. A section headed "Costs" might combine a figure from one text with a concern from another. In each section:

@@ -144,6 +144,11 @@ Five original sentences, with the prompt in brackets, followed by a model transf
 4. **Write the new sentence** in full.
 5. **Check** meaning, agreement, tense and punctuation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-1-sentence-transformation--01-active-to-passive.webp" width="900" height="964" alt="An Urdu active sentence meaning the teacher taught the students a new lesson is made passive: the students and the new lesson are kept, the verb changes to its passive form, the teacher as agent can be dropped, and the meaning stays the same." loading="lazy">
+  <figcaption>One transformation: decide what stays, what changes, then check.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Changing the meaning.** The most serious fault.

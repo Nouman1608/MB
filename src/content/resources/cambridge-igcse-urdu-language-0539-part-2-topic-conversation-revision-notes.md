@@ -66,6 +66,11 @@ Language    Urdu throughout; recorded; no dictionaries
 
 Aim for 20 to 40 seconds for an opinion question and 10 to 15 seconds for a simple factual one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-2-topic-conversation--01-answer-reason-example.webp" width="900" height="963" alt="The ARE answer method as a downward sequence: Answer, then Reason, then Example, then an extra step if there is time, each with Urdu sentence starters. Aim for 20 to 40 seconds on an opinion question and 10 to 15 seconds on a factual one." loading="lazy">
+  <figcaption>Answer, give a reason, add an example, and extend if there is time.</figcaption>
+</figure>
+
 ## Question types
 
 | Type | Example | Starter |
