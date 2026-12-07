@@ -56,6 +56,11 @@ The guide names six inquiry topics: the initial impact of European exploration; 
 
 **The Columbian Exchange.** This term describes the movement of plants, animals, people and diseases between the hemispheres. Maize, potatoes, tomatoes, cacao and tobacco spread to Europe and beyond. Wheat, sugar cane, horses, cattle and pigs spread to the Americas. Disease spread too, and Indigenous populations fell sharply, in some regions by a large majority over about a century. Historians disagree about the exact figures, and about how far to blame disease as opposed to violence, forced labour and famine. The older "Black Legend" overstated Spanish cruelty as unique. Some later writers have overstated disease to minimise human responsibility. A good answer holds both in view.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-colonialism-and-slavery--01-columbian-exchange.webp" width="900" height="439" alt="Card diagram: The Columbian Exchange. Out of the Americas: Maize; Potatoes; Tobacco; Cacao. Into the Americas: Wheat; Sugar cane; Horses; Cattle; Pigs; Disease. Indigenous population collapse was large and regionally uneven. Weigh disease, violence, forced labour and famine." loading="lazy">
+  <figcaption>Crops, animals and disease crossed the Atlantic.</figcaption>
+</figure>
+
 ## Early treatment of Indigenous peoples
 
 **Labour systems.** The Spanish crown granted **encomiendas** to settlers: the right to collect tribute and labour from a community, in return for protection and instruction in Christianity. In practice, abuse was widespread. The Laws of Burgos (1512) and the New Laws (1542) tried to limit it, influenced by critics such as the friar Bartolomé de las Casas. In the Andes, the **mita** adapted the Inca labour draft for colonial mining, notably at Potosí, from the 1570s. **Yanaconaje** referred to dependent servants who were tied to a landholder or mine owner (in the Andes, the term came from the Inca era). In Mexico, **repartimiento** was a similar rotating draft system. Over time, many Indigenous workers were replaced or supplemented by wage workers, debt-bonded labourers and enslaved Africans.

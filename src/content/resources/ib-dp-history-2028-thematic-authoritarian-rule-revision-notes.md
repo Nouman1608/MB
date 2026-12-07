@@ -51,6 +51,11 @@ Authoritarian rule: the concentration of political power within a small group or
 | How did authoritarian rule affect people's lives? | Economic effects; social effects; experiences of women; experiences of marginalised groups |
 | How was authoritarian rule challenged? | Internal opposition; popular resistance; impact of policies; external threats |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-authoritarian-rule--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Authoritarian rule: inquiry map. Why did it emerge?: Role of ideas; Social factors; Role of conflict; Economic factors. How was it maintained?: Legal methods; Use of force; Propaganda; Popular support. How did it affect lives?: Economic effects; Social effects; Experiences of women; Experiences of marginalised groups. How was it challenged?: Internal opposition; Popular resistance; Impact of policies; External threats. Authoritarian rule: the concentration of political power within a small group or an individual." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## Example bank (illustrative)
 
 | Example | Key facts |

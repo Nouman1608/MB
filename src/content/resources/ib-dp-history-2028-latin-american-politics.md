@@ -107,6 +107,11 @@ The six inquiry topics are: the reasons for the Cuban Revolution; Castro's maint
 
 **Transitional justice.** President Raúl Alfonsín (1983 to 1989) set up CONADEP, whose report *Nunca Más* (1984) exposed the abuses. In 1985, the Trial of the Juntas convicted Videla and Admiral Massera. Alfonsín then faced military unrest, and laws limiting prosecutions (Full Stop, 1986, and Due Obedience, 1987) were passed. President Menem pardoned the leaders in 1989 and 1990. The laws were annulled in 2003 to 2005, and trials resumed. In Chile, the 1988 plebiscite rejected Pinochet's continued rule, and the Rettig Commission (1991) investigated killings. Historians debate whether truth commissions, trials or amnesties best serve justice and stability.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-latin-american-politics--01-argentina.webp" width="900" height="688" alt="Timeline: Argentina: populism, dictatorship, democracy. 1946 to 1955: Perón in power, until the 1955 coup. 1962 and 1966: Further coups. 1973 to 1974: Perón's return, then death. March 1976: Military coup. 1982: Falklands/Malvinas defeat. 1983: Elections. 1984: CONADEP report, Nunca Más. 1985: Trial of the Juntas. 1986 to 1987: Full Stop and Due Obedience laws. 1989 to 1990: Pardons. 2003 to 2005: Full Stop and Due Obedience laws annulled." loading="lazy">
+  <figcaption>Democracy returned in 1983; the argument over justice continued for two more decades.</figcaption>
+</figure>
+
 ## Arguments for Paper 3
 
 - Was the Cuban Revolution a popular revolution or a military victory over a collapsing regime?

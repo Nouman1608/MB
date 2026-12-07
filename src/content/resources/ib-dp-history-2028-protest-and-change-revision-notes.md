@@ -94,6 +94,11 @@ Total 24 marks, 1 hour 15 minutes.
 | Main achievements | Legal protections (Title IX, Roe) | Regime change and constitution |
 | Limits | Backlash, unratified ERA, exclusion of some women | Economic hardship, terrorism |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-protest-and-change--01-two-movements.webp" width="900" height="498" alt="Table: Two protest movements compared. Authority challenged: USA, Laws, institutions and social norms; Tunisia, An authoritarian regime. Form: USA, Organisations, lobbying, protest; Tunisia, Mass street protest, rapid collapse of regime. Role of media: USA, Print, television, magazines; Tunisia, Satellite TV, social media. Main achievements: USA, Legal protections (Title IX, Roe); Tunisia, Regime change and constitution. Limits: USA, Backlash, unratified ERA, exclusion of some women; Tunisia, Economic hardship, terrorism." loading="lazy">
+  <figcaption>Compare target, method, media, achievements and limits.</figcaption>
+</figure>
+
 ## Skills checklist
 
 **Question 1.** Use both sources and pick specific content. A single source caps the mark at 3.

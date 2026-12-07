@@ -61,6 +61,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-indigenous-societ
 
 **The Treaty of Waitangi (1840).** Signed by Captain William Hobson for the Crown and many Māori chiefs, it exists in English and Māori versions. The English text cedes sovereignty to the Crown; the Māori text uses *kāwanatanga* (governance) for the Crown while guaranteeing chiefly authority (*tino rangatiratanga*) over lands and treasures. Differences between the texts caused lasting disputes. Australia had no treaty with Aboriginal peoples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-indigenous-societies-australia-and-new-zealand--01-treaty-texts.webp" width="900" height="427" alt="Card diagram: The Treaty of Waitangi (1840): two texts. English text: Māori cede sovereignty to the Crown. Māori text: Kāwanatanga (governance) to the Crown, with tino rangatiratanga (chiefly authority) guaranteed. An arrow leads to Later disputes. The difference between the texts is a cause of later disputes. The Waitangi Tribunal (1975, wider from 1985) and settlements revived the Treaty." loading="lazy">
+  <figcaption>The difference between the two texts lies behind later disputes.</figcaption>
+</figure>
+
 ## Reasons for the emergence of the two nations
 
 **Constitutional developments.** The Australian colonies won self-government in the 1850s. New Zealand did so in 1852 and had a unified Parliament from 1876, with four Māori seats from 1867.

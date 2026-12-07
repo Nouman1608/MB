@@ -70,6 +70,11 @@ featured: false
 - **Kongo (1400 to 1914):** Afonso I and Christianity; slave trade pressure; defeat at Mbwila, 1665.
 - **Ethiopian Empire (1850 to 1945):** Menelik II beats Italy at Adwa, 1896; Haile Selassie; Italian occupation 1936 to 1941.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-precolonial-african-states--01-three-states.webp" width="900" height="544" alt="Table: Three pre-colonial African states. Origin: Mali, Sundiata Keita wins at Kirina, about 1235; Ashanti, Osei Tutu and Okomfo Anokye unite Akan clans, about 1701; Zulu, Shaka builds on Mthethwa power (kingdom from 1816). Wealth: Mali, Gold, salt, copper, kola; trans-Saharan caravans; Ashanti, Gold, kola, enslaved people; roads to the coast; Zulu, Cattle, land and royal control of labour. Authority: Mali, Mansa, provincial governors, tribute; Ashanti, Asantehene, council of chiefs, queen mothers; Zulu, Personal rule of the king. Decline: Mali, Succession disputes, revolts; Songhai takes Timbuktu (1468); Ashanti, Wars with Britain; annexation in 1902; Zulu, War with Britain (1879); division; annexation in 1887." loading="lazy">
+  <figcaption>Compare the three states on the same four points.</figcaption>
+</figure>
+
 ## Arguments to practise
 
 | Argument | Support | Challenge |

@@ -56,6 +56,11 @@ featured: false
 | Religion | Khomeini; mosque networks; velayat-e faqih |
 | Coalition | Bazaar, liberals, left, workers join |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-middle-east-revolution-reform--01-iran-causes.webp" width="900" height="485" alt="Card diagram: Why revolution in Iran? Political repression: SAVAK; no real opposition. Economic: Oil wealth uneven; inflation; urban migration. Foreign influence: 1953 coup; US arms and advisers. Religion: Khomeini; mosque networks; velayat-e faqih. An arrow leads to The 1979 Revolution. Bazaar, liberals, left and workers joined the coalition. The Shah left in January 1979 and Khomeini returned in February." loading="lazy">
+  <figcaption>Several kinds of grievance came together in a broad coalition.</figcaption>
+</figure>
+
 ## Post-revolution Iran
 
 - **Political:** Supreme Leader; Guardian Council; elected president and Majlis; Revolutionary Guards.

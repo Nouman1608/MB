@@ -54,6 +54,11 @@ The crisis in 1978 grew from the economic strain after the oil boom (inflation, 
 
 **Argument to weigh:** "The revolution was caused mainly by religion." Support: Khomeini's leadership and the role of the clergy. Challenge: a broad coalition of liberals, leftists, merchants and workers joined; economic and political grievances were widely shared.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-middle-east-revolution-reform--01-iran-causes.webp" width="900" height="485" alt="Card diagram: Why revolution in Iran? Political repression: SAVAK; no real opposition. Economic: Oil wealth uneven; inflation; urban migration. Foreign influence: 1953 coup; US arms and advisers. Religion: Khomeini; mosque networks; velayat-e faqih. An arrow leads to The 1979 Revolution. Bazaar, liberals, left and workers joined the coalition. The Shah left in January 1979 and Khomeini returned in February." loading="lazy">
+  <figcaption>Several kinds of grievance came together in a broad coalition.</figcaption>
+</figure>
+
 ## 2. Impact of post-revolution Iran
 
 - **Political and economic developments.** The 1979 constitution created a Supreme Leader above elected bodies, a Guardian Council and a Majlis. Liberal and leftist allies were sidelined, and President Bani-Sadr was removed in 1981. The Revolutionary Guards became a major force. Oil income remained central to the economy, which was hurt by war, mismanagement and sanctions. Later presidents (Rafsanjani, Khatami, Ahmadinejad, Rouhani) differed on reform and the economy.

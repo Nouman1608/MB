@@ -60,6 +60,11 @@ Paper 3 is two hours long. You write two essays, each from a different regional 
 | 843 | Treaty of Verdun |
 | 887 | Charles the Fat deposed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-medieval-kingdoms-empires--01-carolingian-dates.webp" width="900" height="688" alt="Timeline: The Carolingian case: key dates. 751: Pippin III crowned king of the Franks. 756: Donation of Pippin. 768: Charlemagne becomes king. 772 to about 804: Saxon wars. 774: Conquest of the Lombard kingdom. 789: Admonitio generalis, a programme of reform. 800: Charlemagne crowned emperor in Rome. 814: Death of Charlemagne; Louis the Pious succeeds. 840: Death of Louis the Pious. 843: Treaty of Verdun. 887: Charles the Fat deposed." loading="lazy">
+  <figcaption>Emergence, expansion, rule and decline of the Carolingian empire.</figcaption>
+</figure>
+
 ## Inquiry topic 1: emergence and expansion
 
 - **Political and dynastic:** mayors of the palace overshadowed weak kings; papal approval for Pippin in 751; control of army and estates.

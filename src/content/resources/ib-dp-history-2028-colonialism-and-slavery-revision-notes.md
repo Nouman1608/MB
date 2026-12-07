@@ -70,6 +70,11 @@ Two 15-mark essays, each from a different regional study. Questions ask you to w
 - Columbian Exchange: maize, potatoes, tobacco and cacao out; wheat, sugar cane, horses, cattle, pigs and disease in.
 - Population collapse: large, regionally uneven. Weigh disease, violence, forced labour and famine.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-colonialism-and-slavery--01-columbian-exchange.webp" width="900" height="439" alt="Card diagram: The Columbian Exchange. Out of the Americas: Maize; Potatoes; Tobacco; Cacao. Into the Americas: Wheat; Sugar cane; Horses; Cattle; Pigs; Disease. Indigenous population collapse was large and regionally uneven. Weigh disease, violence, forced labour and famine." loading="lazy">
+  <figcaption>Crops, animals and disease crossed the Atlantic.</figcaption>
+</figure>
+
 ## Treatment of Indigenous peoples
 
 - Encomienda, mita, yanaconaje, repartimiento.

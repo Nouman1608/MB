@@ -112,6 +112,11 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 - **External support and social factors:** European and US encouragement; middle class and secularisation; fear of repeating the Civil War.
 - **Tests:** ETA violence; 23 February 1981.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-spain-democracy-authoritarianism--01-transition.webp" width="900" height="433" alt="Timeline: Spain's transition to democracy. Nov 1975: Franco dies; Juan Carlos becomes king. 1976: Suárez appointed; Law for Political Reform. 1977: Communist Party legalised; first free elections; Moncloa Pacts. 1978: Constitution. Feb 1981: Attempted coup. 1982: NATO membership; PSOE election victory." loading="lazy">
+  <figcaption>Reform came through negotiation and was tested by violence and a coup attempt.</figcaption>
+</figure>
+
 ## 1982 to 2020
 
 | Theme | Points |

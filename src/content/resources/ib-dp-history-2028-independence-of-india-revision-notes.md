@@ -97,6 +97,11 @@ These revision notes are for **higher level (HL) only**. The independence of Ind
 | Quit India | 1942 | Leaders jailed; widespread unrest; harsh repression |
 | Negotiation | 1946 to 1947 | Cabinet Mission; Mountbatten plan |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-independence-of-india--01-methods.webp" width="900" height="522" alt="Table: Methods used to win Indian independence. Non-cooperation: Example, 1920 to 1922; Result, Mass involvement; ended after Chauri Chaura. Civil disobedience: Example, 1930 to 1934; Result, Salt March; jail for tens of thousands; Gandhi–Irwin Pact. Constitutional: Example, 1937 elections, ministries; Result, Congress ministries; resigned in 1939. Quit India: Example, 1942; Result, Leaders jailed; widespread unrest; harsh repression. Negotiation: Example, 1946 to 1947; Result, Cabinet Mission; Mountbatten plan." loading="lazy">
+  <figcaption>Different methods were used at different stages, with different results.</figcaption>
+</figure>
+
 ## Leaders: one-paragraph profiles
 
 - **Gandhi:** mass mobilisation and non-violence; his symbols (cloth, salt) reached the poor; criticised for being too religious in language and for calling off campaigns.

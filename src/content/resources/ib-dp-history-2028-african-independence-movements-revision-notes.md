@@ -46,6 +46,11 @@ featured: false
 | Method | Positive Action, elections | Union strikes, "No" vote 1958 | Elections, negotiation | War from 1 Nov 1954 | Rising 1961; guerrilla war | PLAN from 1966; UN diplomacy |
 | Independence | 6 March 1957 | 2 October 1958 | 9 December 1961 | 5 July 1962 | 11 November 1975 | 21 March 1990 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-african-independence-movements--01-six-movements.webp" width="900" height="572" alt="Table: Six independence movements. Ghana: Leader and party, Nkrumah; CPP; Method, Positive Action, elections; Independence, 6 March 1957. Guinea: Leader and party, Sékou Touré; PDG; Method, Union strikes, &quot;No&quot; vote 1958; Independence, 2 October 1958. Tanganyika: Leader and party, Nyerere; TANU; Method, Elections, negotiation; Independence, 9 December 1961. Algeria: Leader and party, Ben Bella and FLN leaders; FLN; Method, War from 1 November 1954; Independence, 5 July 1962. Angola: Leader and party, Neto, Roberto, Savimbi; MPLA, FNLA, UNITA; Method, Rising 1961; guerrilla war; Independence, 11 November 1975. Namibia: Leader and party, Nujoma; SWAPO; Method, PLAN from 1966; UN diplomacy; Independence, 21 March 1990." loading="lazy">
+  <figcaption>Leaders, methods and independence dates for the six prescribed cases.</figcaption>
+</figure>
+
 ## Domestic causes
 
 - **Social:** settler privilege in Algeria; assimilado system in Angola; apartheid extended to Namibia.

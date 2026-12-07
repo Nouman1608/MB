@@ -69,6 +69,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-challenges-to-imp
 
 **Impact.** Politically, China lost control of its tariffs and law in treaty ports. Economically, foreign goods and shipping entered, and treaty-port cities such as Shanghai grew. Culturally, missionaries spread Christianity and Western learning, and anger towards foreigners rose. The wars also exposed Qing military weakness and encouraged rebellion. Take care with the phrase "century of humiliation", which is a later nationalist idea and should be treated as a perspective.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-challenges-to-imperial-rule-in-china--01-unequal-treaties.webp" width="900" height="474" alt="Table: Treaties forced on Qing China. Nanjing 1842: Hong Kong ceded; five treaty ports; indemnity; end of the Co-hong. Tianjin 1858: More ports; foreign envoys in Beijing; missionary freedom; opium legalised under a tariff. Beijing 1860: Kowloon ceded; more indemnity; Tianjin opened. Shimonoseki 1895: Taiwan and the Pescadores ceded; Korean independence; large indemnity. Boxer Protocol 1901: 450 million taels; legation guards; punishments." loading="lazy">
+  <figcaption>Foreign rights and Chinese losses accumulated from one settlement to the next.</figcaption>
+</figure>
+
 ## The Taiping Rebellion (1850 to 1864)
 
 **Causes.** In Guangxi, population pressure, floods and famine, official corruption and hostility between local people and Hakka migrants created unrest. Defeat in the Opium War had damaged Qing prestige and led to unemployment among transport workers in the south.

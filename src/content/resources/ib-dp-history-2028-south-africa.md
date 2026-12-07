@@ -70,6 +70,11 @@ The discovery of diamonds near Kimberley (from 1867) and gold on the Witwatersra
 - **Grand apartheid:** the Population Registration Act (1950), the Group Areas Act (1950), the Bantu Authorities Act (1951), Bantu Education Act (1953), and the creation of "homelands" (Promotion of Bantu Self-Government Act, 1959). Africans were made citizens of homelands, and forced removals such as Sophiatown (1955) and District Six (from 1966) displaced many thousands.
 - **Subjugation and violence.** Security laws such as the Suppression of Communism Act (1950), detention without trial, and police violence. Hendrik Verwoerd, prime minister from 1958, is seen as the leading theorist of the system.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-south-africa--01-segregation-laws.webp" width="900" height="558" alt="Table: Segregation and apartheid laws. Segregation before 1948: Natives Land Act 1913; Urban Areas Act 1923; removal of Cape African voters 1936. Petty apartheid: Prohibition of Mixed Marriages 1949; Immorality Amendment 1950; Separate Amenities 1953. Grand apartheid: Population Registration 1950; Group Areas 1950; Bantu Authorities 1951; Bantu Education 1953; Homelands 1959. Control: Suppression of Communism Act 1950; pass laws; detention without trial. The National Party won a narrow majority of seats in 1948. Apartheid built on earlier segregation but legislated on a new scale." loading="lazy">
+  <figcaption>Earlier segregation laws and the apartheid laws passed after 1948.</figcaption>
+</figure>
+
 ## 4. Growth and development of resistance to apartheid
 
 - **ANC and Mandela.** The ANC (founded 1912) was joined by a Youth League in 1944 whose members included Nelson Mandela, Walter Sisulu and Oliver Tambo. The Defiance Campaign (1952) and Freedom Charter (1955) used mass non-violent methods. The Treason Trial (1956 to 1961) tried 156 leaders.

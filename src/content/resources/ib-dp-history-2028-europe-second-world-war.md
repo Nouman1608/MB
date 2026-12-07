@@ -47,6 +47,11 @@ featured: false
 
 *Nazi-Soviet Pact and Poland.* In March 1939 Britain and France guaranteed Poland. On 23 August 1939 Germany and the USSR signed a non-aggression pact, with a secret protocol dividing eastern Europe. Germany invaded Poland on 1 September; Britain and France declared war on 3 September. The USSR invaded eastern Poland on 17 September.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-second-world-war--01-road-to-war.webp" width="900" height="484" alt="Timeline: The road to war in Europe, 1935 to 1939. 1935 to 1936: Abyssinia; sanctions; Rhineland remilitarized. March 1938: Anschluss. Sept 1938: Munich. March 1939: Czechoslovakia occupied; guarantee to Poland. 23 Aug 1939: Nazi-Soviet Pact. 1 Sept 1939: Invasion of Poland. 3 Sept 1939: Britain and France declare war." loading="lazy">
+  <figcaption>A sequence is not an explanation: weigh Nazi aims, appeasement and the actions of other powers.</figcaption>
+</figure>
+
 ## Axis defeat and Allied victory
 
 *Political leadership.* The Grand Alliance of Britain, the USA and the USSR was formed after Germany invaded the USSR (June 1941) and Japan attacked Pearl Harbor (December 1941). Leaders **Churchill, Roosevelt and Stalin** met at Tehran (1943), Yalta (February 1945) and Potsdam (July 1945). They agreed to demand unconditional surrender. The alliance had tensions, but common aims held until the victory. Hitler, by contrast, took close control of strategy and often ignored advice. Italy and Germany coordinated poorly.

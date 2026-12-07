@@ -71,6 +71,11 @@ featured: false
 
 *Roles of Lenin and Trotsky.* **Lenin** returned in April 1917 and issued the April Theses, demanding "Peace, Land and Bread" and "All power to the Soviets". He pushed his party to take power. **Trotsky**, chairman of the Petrograd Soviet from September and head of its Military Revolutionary Committee, organised the seizure of the key points. On 25 October (7 November), the Bolsheviks took the Winter Palace almost without resistance. Historians argue between a "coup" view (Pipes, and others) and a "mass movement" view (such as Rabinowitch and later social historians), and between stress on Lenin's leadership and stress on circumstances.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-russian-revolution--01-road-to-october.webp" width="900" height="666" alt="Flow diagram: The road to October 1917. War (from 1914): Defeats, retreat, inflation, hunger; Tsar in command; Rasputin. February/March 1917: Women's Day protests, mutinies, abdication. Dual Power: Provisional Government against Petrograd Soviet; Order No. 1. Failures of the Provisional Government: War continued; June offensive; land delay; Kornilov. Bolsheviks take power (October 1917): April Theses; Trotsky and the Military Revolutionary Committee; Winter Palace." loading="lazy">
+  <figcaption>The stages in order. How far the October takeover was a coup or had mass support is debated.</figcaption>
+</figure>
+
 ## Survival and consolidation of Bolshevik rule
 
 *Treaty of Brest-Litovsk (March 1918).* Lenin accepted harsh terms to end the war: Russia lost Poland, the Baltic lands, Ukraine and Finland, a large share of its population (about a third by some counts) and much of its industry. It was a gamble to save the revolution; opponents inside the party and the SRs bitterly objected.

@@ -36,6 +36,11 @@ The guide defines authoritarian rule as the concentration of political power wit
 
 Paper 2 lasts 1 hour 45 minutes and is worth 25 marks. Section A (6 marks) asks you to analyse a specified concept using an example from your thematic study. In section B you answer one question with part (a), a short response (4 marks), and part (b), an essay (15 marks) using examples from at least two regions: Africa and the Middle East, the Americas, Asia and Oceania, or Europe. The top essay band needs consistent analysis, a reasoned judgement and well-developed connections between examples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-authoritarian-rule--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Authoritarian rule: inquiry map. Why did it emerge?: Role of ideas; Social factors; Role of conflict; Economic factors. How was it maintained?: Legal methods; Use of force; Propaganda; Popular support. How did it affect lives?: Economic effects; Social effects; Experiences of women; Experiences of marginalised groups. How was it challenged?: Internal opposition; Popular resistance; Impact of policies; External threats. Authoritarian rule: the concentration of political power within a small group or an individual." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## A bank of illustrative examples
 
 | Example | Region | Type | Useful for |

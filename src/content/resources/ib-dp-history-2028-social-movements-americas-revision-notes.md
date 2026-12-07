@@ -83,6 +83,11 @@ featured: false
 | Social and cultural | End of legal segregation; Black Arts; pride | De facto segregation; northern riots (1965 to 1967) |
 | Economic | Growth of Black middle class | Poverty and wealth gaps |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-social-movements-americas--01-extent-of-change.webp" width="900" height="424" alt="Table: Civil rights: how far did things change? Courts: Achievement, Brown v. Board of Education (1954); Limit, Slow implementation. Legislation: Achievement, Civil Rights Act (1964); Voting Rights Act (1965); Fair Housing Act (1968); Limit, Enforcement and resistance. Social and cultural: Achievement, End of legal segregation; Black Arts; pride; Limit, De facto segregation; riots (1965 to 1967). Economic: Achievement, Growth of Black middle class; Limit, Poverty and wealth gaps." loading="lazy">
+  <figcaption>Weigh each achievement against its limit before judging the extent of change.</figcaption>
+</figure>
+
 ## Second movement: Chicano movement and UFW
 
 - Emergence: discrimination and segregated schools; low-paid farm labour outside labour law; civil rights example; heritage and Catholic social teaching.

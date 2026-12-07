@@ -69,6 +69,11 @@ featured: false
 | Social / religious | Local assemblies; Protestant networks | Criollo resentment; clergy split | Planters, free people of colour, enslaved people |
 | Ideas | Locke, Paine | Enlightenment, US and French models | Rights of man, abolition |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-independence-movements--01-causes.webp" width="900" height="472" alt="Table: Why independence movements emerged. Colonial power: United States, Taxes after 1763; Coercive Acts; Spanish America, Bourbon reforms; crisis of 1808; Haiti, French control; racial divisions. Economic: United States, Trade limits, debt; Spanish America, Trade monopoly, taxation; Haiti, Plantation wealth, slavery. Social or religious: United States, Local assemblies; Protestant networks; Spanish America, Criollo resentment; clergy split; Haiti, Planters, free people of colour, enslaved people. Ideas: United States, Locke, Paine; Spanish America, Enlightenment, US and French models; Haiti, Rights of man, abolition." loading="lazy">
+  <figcaption>Similar kinds of cause took different forms in each place.</figcaption>
+</figure>
+
 ## Leaders
 
 - Intellectual: Jefferson, Paine, Bolívar (*Jamaica Letter*, 1815).

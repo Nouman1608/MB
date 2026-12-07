@@ -68,6 +68,11 @@ The guide names six inquiry topics: reasons for the outbreak; the impact of revo
 
 **Venustiano Carranza.** A former Díaz-era senator and governor, he led the Constitutionalists under the Plan of Guadalupe. He prevailed through the military skill of Obregón and by controlling revenue from ports and oil. He accepted social reform reluctantly, but under pressure agreed to the 1917 Constitution. He was overthrown and killed in 1920.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-mexican-revolution--01-leaders.webp" width="900" height="548" alt="Table: Leaders of the Mexican Revolution. Madero: Role, Started revolt; president 1911; Limits, No land reform; kept old army; murdered 1913. Huerta: Role, Military dictator, 1913 to 1914; Limits, United opponents against him. Villa: Role, Division of the North; Chihuahua; Limits, No national programme; lost at Celaya. Zapata: Role, Plan of Ayala; Morelos; village lands; Limits, Regional; killed 1919. Carranza: Role, Plan of Guadalupe; 1917 Constitution; Limits, Cautious on reform; killed 1920. Obregón: Role, Military victor; president 1920 to 1924; Limits, Modest land reform." loading="lazy">
+  <figcaption>Weigh each leader by both contribution and limits.</figcaption>
+</figure>
+
 ## Impact of the 1917 Constitution
 
 The Constitution of 1917 was among the most radical of its time.

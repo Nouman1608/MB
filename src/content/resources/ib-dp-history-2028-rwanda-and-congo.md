@@ -80,6 +80,11 @@ featured: false
 - **Response of the international community.** UNAMIR, led by General Roméo Dallaire, was cut back after the killing of ten Belgian peacekeepers, and the UN Security Council delayed action. France led Opération Turquoise in June. Later leaders, including Western ones, acknowledged failure.
 - **Justice and reconciliation.** The International Criminal Tribunal for Rwanda (1994, at Arusha), national trials and the *gacaca* community courts (from 2002). Debates continue on fairness, on the ethnic policies of the RPF-led government, and on how to teach this history.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-rwanda-and-congo--01-road-to-1994.webp" width="900" height="533" alt="Card diagram: Rwanda: the road to the 1994 genocide. Purges and discrimination: 1959 to 1964 violence; quotas favouring northern Hutu. Economy and environment: Land shortage, coffee price collapse (late 1980s), famine. War: RPF invasion in 1990; fear of Tutsi return. Politics: Arusha power-sharing opposed by &quot;Hutu Power&quot; extremists. An arrow leads to Trigger: 6 April 1994 plane crash. Genocide from April to July 1994: about 800,000 killed (estimates vary), in about 100 days." loading="lazy">
+  <figcaption>Longer-term causes came before the trigger.</figcaption>
+</figure>
+
 ## 6. Reasons for, and impact of, the Second Congo War (1998 to 2003)
 
 - **Armed intervention by neighbouring states.** In 1998 Kabila turned against his Rwandan and Ugandan allies. Rwanda and Uganda backed rebel groups, while Angola, Zimbabwe and Namibia sent troops to support Kabila. Kabila was assassinated in January 2001 and succeeded by his son Joseph. The Lusaka ceasefire (1999) and later agreements ended the main fighting by 2003.

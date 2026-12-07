@@ -104,6 +104,11 @@ Causes of polarisation: partisan media, social media, gerrymandering, campaign m
 - FLQ and October Crisis (1970): Cross and Laporte kidnapped; Laporte killed; War Measures Act; about 450 arrests.
 - Referendums: 1980 (about 60 per cent No); 1995 (No by about 1 per cent).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-usa-and-canada-politics--01-quiet-revolution.webp" width="900" height="603" alt="Flow diagram: Quebec's Quiet Revolution. Causes: Rural, church-led society; English control of economy; new French-speaking middle class; Lesage's &quot;maîtres chez nous&quot;. Effects: State control of education and health; Hydro-Québec nationalised; secularisation; nationalism. Political expression: Parti Québécois formed 1968, elected 1976; Bill 101 (1977). Tests of unity: October Crisis (1970); referendums in 1980 and 1995, both No." loading="lazy">
+  <figcaption>From the causes of change in Quebec to its political consequences.</figcaption>
+</figure>
+
 ## Canada, 1993 to 2020
 
 - Conservative Party formed in 2003; Harper in power 2006 to 2015.

@@ -43,6 +43,11 @@ The guide names six inquiry topics: the Truman and Eisenhower presidencies; the 
 - 1981 to 1989: Reagan and the Contras; Iran-Contra revealed 1986.
 - 1991: end of the Cold War.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-americas-cold-war--01-chronology.webp" width="900" height="688" alt="Timeline: The Americas and the Cold War, 1947 to 1986. 1947: Truman Doctrine; Rio Pact. 1948: OAS founded. 1954: Guatemala coup; McCarthy censured. 1959: Castro takes power. 1961: Bay of Pigs; Alliance for Progress. 1962: Cuban Missile Crisis; Cuba excluded from OAS. 1965: Dominican Republic intervention; Vietnam escalation. 1973: Pinochet's coup in Chile. 1977: Panama Canal Treaties. 1979: Sandinistas in power. 1986: Iran-Contra revealed." loading="lazy">
+  <figcaption>US policy, the Cuban Revolution and Latin American events in one sequence.</figcaption>
+</figure>
+
 ## Truman and Eisenhower
 
 **Truman's containment.** The policy, set out in the Truman Doctrine (1947) and supported by the Marshall Plan and NSC-68, aimed to stop the spread of communism. In the Americas, it led to the Rio Pact (1947), a mutual defence treaty, and the OAS (1948). Latin American governments expected economic aid. They received much less than Europe, which caused resentment.
