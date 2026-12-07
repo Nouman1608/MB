@@ -50,7 +50,7 @@ AQA's second phrase gives you four levels of "human organisation":
 Strong answers trace a line through at least two of these levels.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-smaller-world-and-larger-world--01-levels-of-organisation.webp" width="900" height="569" alt="Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages Louisa’s marriage at home." loading="lazy">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-smaller-world-and-larger-world--01-levels-of-organisation.webp" width="900" height="569" alt="Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages the Gradgrind family and Louisa’s marriage." loading="lazy">
   <figcaption>Connect a smaller world to a larger one, and name the method that links them.</figcaption>
 </figure>
 
@@ -75,8 +75,8 @@ and the court's demands expose Falstaff's evasions.
 
 **Hard Times.** Dickens builds a chain from schoolroom to nation. Gradgrind's classroom of facts, in
 which Sissy Jupe is "girl number twenty" and Bitzer defines a horse in Latinate terms, produces the
-minds that run Coketown's factories; Gradgrind himself enters Parliament. The domestic world of the
-Gradgrind home, especially Louisa's marriage, shows the same philosophy damaging private life. The
+minds that run Coketown's factories; Gradgrind himself enters Parliament. In private life, the same
+philosophy damages the Gradgrind family and Louisa's marriage to Bounderby. The
 novel's protest depends on the reader seeing that the same idea governs a child's lesson, a worker's
 wage and a daughter's marriage.
 

@@ -14,10 +14,10 @@ s += t(450, y + 14, 'Barber on Shakespeare’s festive comedies: “through rele
 y += 36;
 const tb = table(y, { head: ['Text', 'Misrule or confusion', 'Resolution device'], widths: [200, 312, 312], rows: [
   ['Twelfth Night', 'Sir Toby’s revels against Malvolio’s rule; Viola’s disguise', 'Sebastian’s arrival turns one figure into two'],
-  ['She Stoops to Conquer', 'A house taken for an inn', 'Morning discovery; Tony learns he is of age'],
+  ['She Stoops to Conquer', 'A house taken for an inn', 'Late-night discoveries; Tony learns he is of age'],
   ['The Importance of Being Earnest', 'Bunburying and double identities', 'The handbag, Miss Prism, and Jack’s real name'],
 ] });
 s += tb.svg; y += tb.h;
 export const figures = [{ name: '01-comic-pattern', after: '## Disorder to order: the reverse of tragedy', svg: finish('The comic pattern: disorder to order', s, y),
-  alt: 'Comic pattern: obstacle or broken order, then misrule, confusion or competition (release), then discovery and a new order often marked by marriage (clarification). Examples of misrule and resolution: Twelfth Night, revels and disguise resolved by Sebastian’s arrival; She Stoops to Conquer, a house taken for an inn resolved by morning discovery; The Importance of Being Earnest, double identities resolved by the handbag.',
+  alt: 'Comic pattern: obstacle or broken order, then misrule, confusion or competition (release), then discovery and a new order often marked by marriage (clarification). Examples of misrule and resolution: Twelfth Night, revels and disguise resolved by Sebastian’s arrival; She Stoops to Conquer, a house taken for an inn resolved by late-night discoveries; The Importance of Being Earnest, double identities resolved by the handbag.',
   caption: 'Place a passage in the pattern first, then ask whether the clarification is complete.' }];
