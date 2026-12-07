@@ -88,7 +88,7 @@ In May 1939 Germany and Italy signed the **Pact of Steel**, a military alliance.
 **Responsibility.** The main responsibility lies with Hitler, whose aims led to war. But the failure of the League, the harshness of Versailles, appeasement, and Stalin's pact all played a part.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-hitlers-foreign-policy-second-world-war--01-step-and-response.webp" width="900" height="687" alt="Table of Hitler steps and responses: leaving the League, conscription, Naval Agreement, Rhineland, Anschluss, Munich, occupation of the rest of Czechoslovakia and invasion of Poland, each with the response or effect." loading="lazy">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-hitlers-foreign-policy-second-world-war--01-step-and-response.webp" width="900" height="763" alt="Table of Hitler steps and responses: leaving the League, conscription, Naval Agreement, Rhineland, Anschluss, Munich, occupation of the rest of Czechoslovakia, the Nazi-Soviet Pact and invasion of Poland, each with the response or effect." loading="lazy">
   <figcaption>Appeasement ends after March 1939 with a guarantee to Poland; war follows the invasion of Poland.</figcaption>
 </figure>
 

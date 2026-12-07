@@ -8,7 +8,7 @@ export const figures = H.figure({
 }, (add) => {
   add((y) => H.flow(y, [
     { title: 'Boom, the 1920s', items: ['Low taxes, tariffs, mass production, credit and advertising', 'Not everyone gained: farmers, coal and textile workers, African Americans, immigrants'], tone: 'mustard' },
-    { title: 'Depression and New Deal, 1929-45', items: ['Wall Street Crash; about 25 per cent unemployment by 1933; Roosevelt and the alphabet agencies', 'The New Deal helped; war production ended mass unemployment'], tone: 'rust' },
-    { title: 'Post-war America, 1945-68', items: ['Prosperity and suburbs; McCarthyism; New Frontier and Great Society', 'Civil rights: Brown (1954), Civil Rights Act (1964), Voting Rights Act (1965)'], tone: 'teal' },
+    { title: 'Depression and New Deal, 1929-45', items: ['Wall Street Crash; about 25 per cent unemployment by 1933; Roosevelt and the alphabet agencies', 'Limits: unemployment still high in 1938; African Americans, women, Indigenous peoples and tenant farmers gained less', 'War production ended mass unemployment'], tone: 'rust' },
+    { title: 'Post-war America, 1945-68', items: ['Prosperity and suburbs; McCarthyism; New Frontier and Great Society', 'Civil rights: Brown (1954), Civil Rights Act (1964), Voting Rights Act (1965)', 'Limits: poverty remained among African Americans, in rural areas and in inner cities'], tone: 'teal' },
   ], { x: 40, w: 820 }));
 });

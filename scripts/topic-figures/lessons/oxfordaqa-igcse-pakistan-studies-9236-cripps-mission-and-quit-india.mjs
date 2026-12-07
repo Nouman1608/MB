@@ -14,7 +14,7 @@ export const figures = H.figure({
     ['March 1940', 'Lahore Resolution', 'teal'],
     ['August 1940', 'August Offer', 'blue'],
     ['February 1942', 'Fall of Singapore to Japan'],
-    ['March 1942', 'Cripps Mission: both Congress and the League reject it', 'blue'],
+    ['March-April 1942', 'Cripps Mission: both Congress and the League reject it', 'blue'],
     ['8 Aug 1942', 'Quit India resolution in Bombay', 'mustard'],
     ['9 Aug 1942', 'Gandhi and Congress leaders arrested', 'blue'],
   ]));

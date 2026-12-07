@@ -51,7 +51,7 @@ exam practice is in the [Cold War origins practice questions](/resources/cambrid
 - Merged Western zones of Germany and introduced the Deutschmark (June 1948).
 
 **Consequences of the Berlin Blockade**
-- Airlift June 1948 to May 1949; Stalin backed down.
+- Airlift June 1948 to September 1949; Stalin backed down and lifted the blockade in May 1949.
 - Germany divided: FRG (May 1949), GDR (October 1949).
 - NATO (April 1949); USA committed to Western Europe.
 - Berlin a lasting symbol and flashpoint.
@@ -85,8 +85,8 @@ exam practice is in the [Cold War origins practice questions](/resources/cambrid
 | May 1955 | West Germany joins NATO; Warsaw Pact formed |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1042" alt="Two-column timeline of moves from 1945 to 1949. Western side: atomic bomb August 1945, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
-  <figcaption>Western and Soviet moves side by side: use pairs of events as evidence when you argue about blame.</figcaption>
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-blame-cold-war--01-action-and-reaction.webp" width="900" height="1137" alt="Two-column timeline of moves and reports from 1945 to 1949. Western side: atomic bomb August 1945, Kennan's confidential Long Telegram February 1946, Iron Curtain speech March 1946, Truman Doctrine March 1947, Marshall Plan June 1947, Deutschmark June 1948, NATO April 1949, Federal Republic May 1949. Soviet side: Novikov's confidential telegram September 1946, rigged Polish elections January 1947, Cominform September 1947, Czech takeover February 1948, Berlin Blockade June 1948, Comecon January 1949, atomic test August 1949, German Democratic Republic October 1949." loading="lazy">
+  <figcaption>Western and Soviet moves and reports side by side: use pairs of events as evidence when you argue about blame.</figcaption>
 </figure>
 
 ## Key terms
@@ -149,6 +149,6 @@ containment of Soviet expansion. 4. Communists removing opponents step by step u
 Czechoslovakia. 6. Britain could no longer support Greece and Turkey, and he wanted to stop communism spreading there.
 7. Any two: rebuild Europe's economy; reduce poverty that helped communism; create markets for US goods; strengthen
 Western Europe. 8. "Dollar imperialism". 9. The introduction of the Deutschmark in the Western zones (and plans for a
-West German state). 10. The Berlin Airlift, supplying the city by air for about eleven months. 11. Any two: Germany
+West German state). 10. The Berlin Airlift, supplying the city by air through a blockade of about eleven months. 11. Any two: Germany
 divided into FRG and GDR; NATO formed; Berlin became a symbol of the Cold War; Western commitment to Europe confirmed.
 12. West Germany joined NATO.

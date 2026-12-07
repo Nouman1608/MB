@@ -2,8 +2,8 @@ import * as H from '../history-pakistan-helpers.mjs';
 export const slug = 'oxfordaqa-igcse-world-history-9245-origins-of-the-first-world-war';
 export const figures = H.figure({
   name: '01-two-armed-camps', after: "### The alliance system",
-  title: 'The two armed camps by 1907', sub: 'Alliances and ententes, with their dates',
-  alt: 'Diagram of two camps. Triple Alliance of 1882: Germany, Austria-Hungary and Italy. The other side: Franco-Russian Alliance of 1894, Entente Cordiale of Britain and France in 1904 and the Anglo-Russian Agreement of 1907.',
+  title: 'The alliance system by 1907', sub: 'Alliances and ententes, with their dates',
+  alt: 'Diagram of the alliance system. Triple Alliance of 1882: Germany, Austria-Hungary and Italy. Linking France, Russia and Britain: Franco-Russian Alliance of 1894, Entente Cordiale of Britain and France in 1904 and the Anglo-Russian Agreement of 1907.',
   caption: 'Britain made understandings with France and Russia that were not binding military alliances.',
 }, (add) => {
   add((y) => {

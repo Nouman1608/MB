@@ -8,10 +8,10 @@ export const figures = H.figure({
 }, (add) => {
   add((y) => H.legend(y, [['Success', 'teal'], ['Failure', 'rust']]), 18);
   add((y) => H.timeline(y, [
-    ['Vilna 1920', 'Failure: asked to withdraw, Poland kept Vilna', 'rust'],
-    ['Aaland Islands 1920-21', 'Success: islands to Finland, demilitarised; Swedish culture protected', 'teal'],
+    ['Vilna 1920', 'Failure: Poland kept Vilna; Britain and France would not act against a likely ally', 'rust'],
+    ['Aaland Islands 1920-21', 'Success: islands to Finland, demilitarised, Swedish culture protected; two small states accepted the ruling', 'teal'],
     ['Corfu 1923', "Failure: Conference of Ambassadors overruled the League; Greece paid Italy", 'rust'],
-    ['Bulgaria 1925', 'Success: Greece ordered out; it withdrew and paid compensation', 'teal'],
+    ['Bulgaria 1925', 'Success: Greece withdrew and paid compensation; it was a small power, and Britain and France backed the League', 'teal'],
     ['Manchuria 1931-33', 'Failure: Lytton Report condemned Japan, but no sanctions; Japan left the League', 'rust'],
     ['Abyssinia 1935-36', 'Failure: sanctions excluded oil and Suez stayed open; Italy conquered Abyssinia', 'rust'],
   ]));

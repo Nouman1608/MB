@@ -55,13 +55,13 @@ The USA decided on a policy of **containment**: stopping the spread of communism
 
 ### The division of Germany
 
-In 1948 the western powers merged their zones and introduced a new currency, the Deutsche Mark. Stalin responded by blockading West Berlin in June 1948, cutting land routes. The western powers organised the **Berlin Airlift**, flying in food and fuel until the Soviets lifted the Blockade in May 1949. The Blockade failed and boosted western resolve.
+In 1948 the western powers merged their zones and introduced a new currency, the Deutsche Mark. Stalin responded by blockading West Berlin in June 1948, cutting land routes. The western powers organised the **Berlin Airlift**, flying in food and fuel. The Soviets lifted the Blockade in May 1949, and flights continued until 30 September 1949. The Blockade failed and boosted western resolve.
 
 In 1949 two German states were created: the **Federal Republic** in the west (May) and the **German Democratic Republic** in the east (October). In April 1949 twelve countries formed **NATO**, a defensive alliance in which an attack on one member would be treated as an attack on all. The USSR exploded its first atomic bomb in 1949, which ended the American monopoly.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-development-of-the-cold-war--01-berlin-crisis.webp" width="900" height="679" alt="Flow: western zones merge and introduce a new currency in 1948; Stalin blockades West Berlin in June 1948; the West supplies it by airlift; the blockade ends in May 1949. Below, the 1949 results: NATO, the Federal Republic and the German Democratic Republic." loading="lazy">
-  <figcaption>The Blockade was a response to the new currency; the airlift supplied West Berlin until May 1949.</figcaption>
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-development-of-the-cold-war--01-berlin-crisis.webp" width="900" height="679" alt="Flow: western zones merge and introduce a new currency in 1948; Stalin blockades West Berlin in June 1948; the West supplies it by airlift; the blockade ends in May 1949, while flights continue to 30 September 1949. Below, the 1949 results: NATO, the Federal Republic and the German Democratic Republic." loading="lazy">
+  <figcaption>The Blockade was a response to the new currency; the airlift supplied West Berlin, and flights continued to 30 September 1949.</figcaption>
 </figure>
 
 ## The development of the Cold War, 1949-1960

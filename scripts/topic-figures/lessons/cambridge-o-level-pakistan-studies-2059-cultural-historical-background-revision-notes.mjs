@@ -21,7 +21,7 @@ export const figures = H.figure({
     ['1861', 'Indian Councils Act', 'blue'],
     ['1867', 'Hindi-Urdu Controversy begins in Benares', 'teal'],
     ['1875', "Sir Syed's college opens as a school", 'teal'],
-    ['1885', 'Congress founded; Sir Syed advises Muslims to stay out', 'teal'],
+    ['1885', 'Congress founded: the body Sir Syed advised Muslims to stay out of', 'teal'],
     ['1900', 'MacDonnell allows Hindi officially alongside Urdu', 'teal'],
     ['1920', 'The college becomes Aligarh Muslim University', 'teal'],
   ]));
