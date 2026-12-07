@@ -62,6 +62,11 @@ enjambment, end-stopping, any regular pattern).
 **Pass 4: shape and plan.** Decide how the poem moves from start to finish and choose four or five
 points that follow that movement. Write a one-sentence answer to the question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-unseen-poetry-commentary--01-four-pass-routine.webp" width="900" height="832" alt="Four reading passes: literal sense, giving two sentences of understanding; question focus, giving starred lines; methods, giving margin notes on effects; shape and plan, giving a one-sentence answer and a plan of four or five points." loading="lazy">
+  <figcaption>Read four times with a different purpose each time, and finish with a one-sentence answer.</figcaption>
+</figure>
+
 ## Interpreting without certainty
 
 On a seen poem, you have heard ideas discussed in class. On an unseen poem, you form your reading on

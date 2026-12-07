@@ -64,6 +64,11 @@ without a legal crime.
 | The reader | Dr Sheppard; Briony | The reader becomes judge |
 | No one | Sikes | Guilt turns inward and becomes haunting |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-guilt-remorse-and-confession--01-who-hears-the-confession.webp" width="900" height="661" alt="Table of confessors. God, Claudius at prayer: exposes the gap between words and will. A priest or holy man, the Hermit and Rose’s priest: ritual of absolution offered or withheld. A silent listener, the envoy in My Last Duchess: the Duke controls the conversation. The reader, Dr Sheppard and Briony: the reader becomes judge. No one, Sikes: guilt becomes haunting." loading="lazy">
+  <figcaption>Who hears a confession changes what it means.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -48,6 +48,11 @@ for the full explanation and a model paragraph see the
 | Function | Person, clue, symbol or plot device? |
 | Response | Pity, repugnance, suspense, guilty enjoyment? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-victims-and-suffering--01-six-questions-about-victims.webp" width="900" height="521" alt="Six questions about victims: voice (does the victim speak), innocence, visibility of suffering, range of victims, function as person, clue, symbol or device, and the reader’s response." loading="lazy">
+  <figcaption>Argue how a text treats its victims rather than listing them.</figcaption>
+</figure>
+
 ## Victims text by text
 
 | Text | Victims | Angle worth arguing |

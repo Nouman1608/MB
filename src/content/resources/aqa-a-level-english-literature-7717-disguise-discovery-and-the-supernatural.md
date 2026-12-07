@@ -43,6 +43,11 @@ take seriously, mock, or explain away.
 When you analyse any one of the four, ask where it sits in this sequence and what the audience knows
 that the characters do not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-disguise-discovery-and-the-supernatural--01-disguise-to-discovery.webp" width="900" height="598" alt="Sequence: disguise or concealment opens a gap between identity and appearance, escape moves a character out of danger or ordinary rules, discovery closes the gap and allows resolution. The supernatural sits alongside, adding the unexplained. At every stage ask who knows, who does not and what the audience knows." loading="lazy">
+  <figcaption>Place any moment in the sequence, then ask who knows what.</figcaption>
+</figure>
+
 ## Disguise
 
 **Disguise of gender.** In *Twelfth Night*, Viola's disguise as Cesario makes her the go-between in

@@ -45,6 +45,11 @@ For the paper's format, route and timing, see the
 | 3. Methods | Imagery, sound, structure, form | Margin notes on effects |
 | 4. Shape and plan | How the poem moves; four or five points | A one-sentence answer and a plan |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-unseen-poetry-commentary--01-four-pass-routine.webp" width="900" height="832" alt="Four reading passes: literal sense, giving two sentences of understanding; question focus, giving starred lines; methods, giving margin notes on effects; shape and plan, giving a one-sentence answer and a plan of four or five points." loading="lazy">
+  <figcaption>Read four times with a different purpose each time, and finish with a one-sentence answer.</figcaption>
+</figure>
+
 ## Key terms and their effects
 
 | Term | Meaning | Typical effect to explain |

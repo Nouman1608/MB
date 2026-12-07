@@ -103,6 +103,11 @@ heroic violence in the past and questions it.
 5. **End on the audience.** Shock, pity, unease, complicity: the specification's "pity and fear"
    may be redirected towards social or psychological causes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-violence-and-revenge--01-four-forms-of-violence.webp" width="900" height="652" alt="Physical violence, such as Stanley hitting Stella; psychological or verbal violence, such as Stanley exposing Blanche’s past; institutional or economic violence, such as Howard dismissing Willy; and violence against the self, such as Hedda’s suicide. Each has a question to ask. Then ask what has replaced revenge." loading="lazy">
+  <figcaption>Name the form of violence, then ask where it happens and what it means.</figcaption>
+</figure>
+
 ## Worked example on an original scene
 
 The scene below is **original**, written for this guide in the style of a modern domestic tragedy.

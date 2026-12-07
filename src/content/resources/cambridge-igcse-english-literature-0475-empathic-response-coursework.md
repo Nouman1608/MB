@@ -101,6 +101,11 @@ A strong empathic piece moves somewhere. A useful structure:
 4. **Where the character ends:** a decision, a fear, a resolution or an unresolved question,
    consistent with what happens next in the text.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-empathic-response-coursework--01-planning-and-shape.webp" width="900" height="631" alt="Before drafting: choose the moment, fix what the character knows and does not know, make a voice sheet and select five or six details. Shape the piece as reaction, memory, struggle and where the character ends. Check that the ending fits what happens next in the text." loading="lazy">
+  <figcaption>A strong piece moves somewhere while staying inside what the character knows.</figcaption>
+</figure>
+
 ## Worked example: an invented novel
 
 *The Salt Road* is an invented novel used for this example. Its central character, Leila, has

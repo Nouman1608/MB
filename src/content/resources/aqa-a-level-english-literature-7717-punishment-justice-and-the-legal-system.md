@@ -45,6 +45,11 @@ precise.
 AQA's list moves from "punishment" and "justice" to "injustice" and "accusation". The pairing matters:
 many of these texts are more interested in the failures of justice than in its success.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-punishment-justice-and-the-legal-system--01-three-kinds-of-justice.webp" width="900" height="538" alt="Legal justice: courts, police and prisons, as in Oliver Twist, Atonement and The Ballad of Reading Gaol. Retributive or private justice: revenge or a detective outside the courts, as in Hamlet, The Laboratory and The Murder of Roger Ackroyd. Moral or divine justice: God, fate, conscience or the narrative, as in The Rime of the Ancient Mariner. Essay frame: define, locate, analyse, weigh, judge." loading="lazy">
+  <figcaption>Name which kind of justice the question means, then set a second kind against it.</figcaption>
+</figure>
+
 ## The legal system on the page
 
 **Oliver Twist.** Dickens attacks the legal system as well as criminals. When Oliver is wrongly

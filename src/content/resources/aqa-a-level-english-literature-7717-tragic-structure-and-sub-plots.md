@@ -79,6 +79,11 @@ Maiden" to "Fulfilment". The titles impose a pattern on Tess's life, and the fin
 ironic, since her "fulfilment" is execution. Analysing the phase titles is a precise way to discuss
 Hardy's structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-tragic-structure-and-sub-plots--01-structural-shapes.webp" width="900" height="800" alt="Four schematic tragic shapes. Othello rises to a central hinge at Act 3 Scene 3. King Lear runs a double plot, Lear and Gloucester, that converges through Edmund. Richard II is a see-saw: Richard falls as Bolingbroke rises. La Belle Dame Sans Merci is circular: the ending returns to the opening." loading="lazy">
+  <figcaption>Name the shape, then say what it makes the audience or reader feel and when.</figcaption>
+</figure>
+
 ## Order and disorder
 
 AQA's phrase "from order to disorder" invites you to define the order first. In *King Lear* the

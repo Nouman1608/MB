@@ -54,6 +54,11 @@ Most poems in the selections set up one of these relationships, and many shift b
 4. **Nature as indifferent force.** The natural world goes on without caring for human hopes, or
    destroys them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-natural-world-and-despoliation--01-four-relationships.webp" width="900" height="627" alt="Nature as teacher shapes mind and conscience (Tintern Abbey); as mirror it reflects mood, loss or an age (Neutral Tones, Desert Places, The Darkling Thrush); as victim it is damaged by people (Nutting, A Brook in the City); as indifferent force it ignores or defeats human hopes (The Convergence of the Twain, The Wood-Pile)." loading="lazy">
+  <figcaption>Use the relationship as the shared question that links your poems.</figcaption>
+</figure>
+
 ## The four poets
 
 **Wordsworth.** In "Lines composed a few miles above Tintern Abbey" the remembered landscape of the
