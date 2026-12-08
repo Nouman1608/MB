@@ -48,6 +48,11 @@ featured: false
 
 **Total: 17.** (2 + 4 + 4 + 3 + 4.) Fard means compulsory; sunnah and nafl prayers are extra.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-salah--01-five-daily-prayers.webp" width="900" height="614" alt="The five daily prayers with times and compulsory rak'ahs: Fajr 2, Zuhr 4, Asr 4, Maghrib 3, Isha 4, a total of 17. Jummah replaces Zuhr on Friday." loading="lazy">
+  <figcaption>Times and compulsory units of the five daily prayers.</figcaption>
+</figure>
+
 ## Why Muslims pray (say it in seven)
 
 1. Obedience to Allah.

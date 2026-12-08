@@ -67,6 +67,11 @@ Jihad is **effort for the sake of Allah**. It is not a synonym for war. Most of 
 
 **Importance:** the heart is the base because sincerity gives value to every other effort.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-jihad--01-four-types.webp" width="900" height="632" alt="Four types of Jihad: with the heart (inner struggle), with the tongue (speaking truth and teaching), with the hand (action and effort) and with the sword (armed defence within the rules, as a last resort), with examples and sources." loading="lazy">
+  <figcaption>Meaning, an example and a source for each of the four types.</figcaption>
+</figure>
+
 ## Rules of Kitaal
 
 | Rule | Detail | Source |

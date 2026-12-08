@@ -90,6 +90,11 @@ By his death, then, the Qur'an existed in two forms, memory and writing, held by
 | First compilation | Abu Bakr (RA) and Zayd (RA) | Deaths at Yamama | One checked set of sheets |
 | Standard copies | Uthman (RA) | Differences in recitation | Copies sent to regions |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-revelation-and-compilation-of-the-quran--01-revelation-to-standard-copies.webp" width="900" height="792" alt="Sequence: first revelation about 610 CE; about 23 years of revelation, writing and memorising; two reviews with Jibril (AS) in the final Ramadhan; the Prophet (pbuh) dies in 11 AH; collection under Abu Bakr (RA); standard copies under Uthman (RA)." loading="lazy">
+  <figcaption>The order of revelation, preservation, collection and standard copies.</figcaption>
+</figure>
+
 ## Why this matters for Muslims
 
 - **Authority.** A text so carefully checked can be the first source of Shariah.

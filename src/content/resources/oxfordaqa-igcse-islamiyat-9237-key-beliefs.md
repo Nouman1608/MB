@@ -103,6 +103,11 @@ This does **not** mean that Allah likes or commands evil. Muslims draw three poi
 
 A useful way to remember them is that they form a chain: *Allah* sends *angels* with *books* to *messengers*, who warn of the *Last Day*, and everything happens by Allah's *decree*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-key-beliefs--01-six-beliefs-chain.webp" width="900" height="892" alt="Memory chain of the six key beliefs: Allah (Tawhid) sends angels (Malaikah) with books (Kutub) to messengers (Risalah), who warn of the Last Day (Yaum e Akhirah), and all is by decree (Al-Qadr)." loading="lazy">
+  <figcaption>A memory chain linking the six beliefs in order.</figcaption>
+</figure>
+
 ## The prescribed passage: Qur'an 2:285-286
 
 The passage works well because it includes the key beliefs and then shows what belief does to a person.

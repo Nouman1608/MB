@@ -48,6 +48,11 @@ featured: false
 
 **Memory aid:** **K**nows, **W**rites, **W**ills, **C**reates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-belief-in-predestination-al-qadr--01-four-levels.webp" width="900" height="574" alt="The four levels of Al-Qadr: Ilm, Allah knows everything; Kitabah, it is recorded in the Preserved Tablet; Mashee'ah, nothing happens unless Allah wills; Khalq, Allah creates all things and means. Humans still choose and are responsible." loading="lazy">
+  <figcaption>The four levels, read alongside the point that humans still choose and are responsible.</figcaption>
+</figure>
+
 ## Free will and justice: the key answers
 
 1. Knowing is not forcing.

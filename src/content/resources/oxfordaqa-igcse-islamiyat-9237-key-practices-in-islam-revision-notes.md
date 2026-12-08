@@ -41,6 +41,11 @@ featured: false
 
 **Order:** this table follows the order of the specification (3.1.2.2 to 3.1.2.6). The Hadith of Ibn Umar (RA) lists them as Shahadah, prayer, Zakah, Hajj, fasting. Any order is fine in an answer if all five are correct.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-key-practices-in-islam--01-five-pillars.webp" width="900" height="506" alt="Table of the Five Pillars with the act and role of each: Shahadah, Salah, Sawm, Zakah and Hajj, in the order of the specification." loading="lazy">
+  <figcaption>What each pillar is and what it does for a Muslim.</figcaption>
+</figure>
+
 ## Why the pillars matter (six headings)
 
 1. **Foundation:** "Islam is built upon five".

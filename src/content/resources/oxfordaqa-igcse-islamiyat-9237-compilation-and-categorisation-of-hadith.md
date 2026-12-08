@@ -80,6 +80,11 @@ Weak Hadith are not all the same: some are slightly weak and some are very weak.
 
 **Worked example of grading.** Suppose a report has a chain of five narrators. Four are known for honesty and excellent memory, and each met the one before. The fifth is known to be honest but sometimes mistaken. The report is *Hasan*, because the chain is complete and the narrators are upright, but one has a slightly weaker memory. If the third narrator is not known to have met the fourth, the chain is broken and the report is *Da'if*. If a fourth narrator is known to have invented reports, the report is likely *Maudu'*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-compilation-and-categorisation-of-hadith--01-four-categories.webp" width="900" height="543" alt="Table of Hadith categories. Sahih (sound): complete chain and excellent narrators; used for rulings. Hasan (good): one narrator slightly weaker in memory; used for rulings. Da'if (weak): a condition missing; not used for belief or halal and haram. Maudu' (fabricated): invented; rejected." loading="lazy">
+  <figcaption>What separates the four grades, and how each may be used.</figcaption>
+</figure>
+
 ## The main compilers
 
 ### Imam al-Bukhari
