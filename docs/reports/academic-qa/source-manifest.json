@@ -147,6 +147,42 @@
       "verificationStatus": "downloaded from official URL; PDF header checked",
       "sha256": "62c18939b91b53a160cb039bae5fd57615c62f7337c967d476face31f22957cb",
       "bytes": 1229822
+    },
+    {
+      "title": "IB Diploma Programme Subject Brief - Sciences: Biology (first assessment 2025)",
+      "subject": "biology",
+      "code": "DP Biology",
+      "officialUrl": "",
+      "localFile": "../study guides/dp_sciences_biology_subject-brief_jan_2022_e.pdf",
+      "purpose": "OQ-7 context only: course overview. Too short for the IB pilot assessment, which needs the full DP Biology guide.",
+      "sha256": "f0c170e258d77d64eb872a6c0a6b5c453d54d4e11324c1ffe2ffcbf75beda572",
+      "bytes": 340789,
+      "source": "International Baccalaureate Organization",
+      "board": "ib",
+      "qualification": "ib-dp",
+      "series": "first assessment 2025",
+      "downloadedDate": "unknown (recorded 2026-12-08)",
+      "fileType": "pdf",
+      "licence": "IB copyright (2022). Reference use only; not republished.",
+      "verificationStatus": "saved by the owner; hash, size, page count and printed title read on the owner's laptop 8 Dec 2026. Subject brief only (4-5 pages), NOT the subject guide."
+    },
+    {
+      "title": "IB Diploma Programme Subject Brief - Sciences: Chemistry (first assessment 2025)",
+      "subject": "chemistry",
+      "code": "DP Chemistry",
+      "officialUrl": "",
+      "localFile": "../study guides/dp_sciences_chemistry_subject-brief_jan_2022_e.pdf",
+      "purpose": "OQ-7 context only: course overview. Too short for the IB pilot assessment, which needs the full DP Chemistry guide.",
+      "sha256": "cd3bb86f75bae44360cee9a22a4375d73df5d40fc85412823df717125fa69786",
+      "bytes": 314363,
+      "source": "International Baccalaureate Organization",
+      "board": "ib",
+      "qualification": "ib-dp",
+      "series": "first assessment 2025",
+      "downloadedDate": "unknown (recorded 2026-12-08)",
+      "fileType": "pdf",
+      "licence": "IB copyright (2022). Reference use only; not republished.",
+      "verificationStatus": "saved by the owner; hash, size, page count and printed title read on the owner's laptop 8 Dec 2026. Subject brief only (4-5 pages), NOT the subject guide."
     }
   ]
 }
