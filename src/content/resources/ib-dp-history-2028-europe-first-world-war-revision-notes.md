@@ -93,6 +93,11 @@ Two 15-mark essays from two different regional studies in two hours. The top ban
 - **Short-term:** Sarajevo, blank cheque, ultimatum, mobilisations, Belgium.
 - **Debate:** Fischer (German aims); Clark (shared responsibility); primacy of domestic policy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-first-world-war--01-causes-by-time.webp" width="900" height="436" alt="Table: Causes of the First World War. Long-term: Alliance blocs, naval and army rivalry, Balkan nationalism, imperial competition. Medium-term: Crises of 1905 to 1913. Short-term (1914): Sarajevo, blank cheque, ultimatum, mobilisations, Belgium. Historians disagree about responsibility: Fischer stresses German aims; Clark argues for shared responsibility." loading="lazy">
+  <figcaption>Sort causes by time scale first, then rank them.</figcaption>
+</figure>
+
 ## Why the Central Powers lost
 
 - **Strategy:** Schlieffen Plan failed; two fronts; attrition.

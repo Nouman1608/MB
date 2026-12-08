@@ -36,6 +36,11 @@ The guide defines an **innovation** as the introduction of something new in a sp
 
 Paper 2 lasts 1 hour 45 minutes and carries 25 marks. Section A (6 marks) asks you to analyse a specified concept using an example from your thematic study. Section B has two questions on each thematic study; you answer one, with part (a), a short response (4 marks), and part (b), an essay (15 marks) using examples from at least two regions. The four regions are Africa and the Middle East, the Americas, Asia and Oceania, and Europe. The essay's top markband needs consistent analysis, a reasoned judgement and well-developed connections between examples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-innovation-transformation--01-inquiry-map.webp" width="900" height="569" alt="Card diagram: Innovation and transformation: inquiry map. Why did innovations emerge?: Social factors; Economic factors; Political factors; Environmental factors. How did they transform societies?: Economic change; Political change; Environmental change; Cultural change. How were they resisted?: Established authorities; Popular resistance; Resilience of traditional ideas; Competing innovations. How did they affect lives?: Experiences of innovators; Experiences of social elites; Experiences of women; Experiences of marginalised groups. Innovation: the introduction of something new in a specific context. Transformative: bringing a major change to the form or function of aspects of a society." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## A bank of illustrative examples
 
 | Example | Region | Type | Useful for |

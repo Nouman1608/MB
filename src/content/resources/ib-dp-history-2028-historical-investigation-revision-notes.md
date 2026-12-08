@@ -48,6 +48,11 @@ Revision notes for the **historical investigation** (internal assessment) in IB 
 
 The word split is a suggestion. Criterion C is worth half the marks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-historical-investigation--01-three-sections.webp" width="900" height="509" alt="Table: The historical investigation: three sections. 1. Historical inquiry question: Criterion and marks, A: 6 marks; Suggested words, 400; What is assessed, Formulating an appropriate, conceptual question. 2. Sources and perspectives: Criterion and marks, B: 6 marks; Suggested words, 400; What is assessed, Identifying and choosing sources with diverse perspectives. 3. Synthesis and evaluation: Criterion and marks, C: 12 marks; Suggested words, 1,400; What is assessed, Synthesising evidence, evaluating sources and reaching a reasoned judgement. The word split is a suggestion. Use a maximum of seven sources." loading="lazy">
+  <figcaption>Criterion C is worth half the marks.</figcaption>
+</figure>
+
 ## Criterion A: what to do
 
 1. **State** the inquiry question clearly.

@@ -86,9 +86,14 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-central-asian-rep
 
 **Collapse of the USSR.** Most Central Asian leaders did not seek independence. In a March 1991 referendum, a large majority in the region voted to keep a reformed union. After the failed coup in Moscow in August 1991, republics declared independence one by one: Kyrgyzstan and Uzbekistan (31 August), Tajikistan (9 September), Turkmenistan (27 October), and Kazakhstan, last of all, on 16 December 1991. The USSR was dissolved on 26 December. The local party leaders, such as Nursultan Nazarbayev and Islam Karimov, became presidents.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-central-asian-republics--01-independence-1991.webp" width="900" height="519" alt="Timeline: Independence in 1991. 31 August: Kyrgyzstan declares independence. 31 August: Uzbekistan declares independence. 9 September: Tajikistan declares independence. 27 October: Turkmenistan declares independence. 16 December: Kazakhstan declares independence. 26 December: USSR dissolved. All five declarations came after the August 1991 coup in Moscow, which weakened the centre." loading="lazy">
+  <figcaption>All dates are in 1991. Whether independence came from popular nationalism or an elite decision is debated.</figcaption>
+</figure>
+
 ## Challenges and successes of nation-building (1991 to 2020)
 
-**Economic and social policies (Kazakhstan).** Oil and gas fields such as Tengiz attracted foreign investment. Growth was high in the 2000s, and the new capital, Astana, was built from 1997. But wealth was unequal, and the economy depended on energy prices. Uzbekistan kept state control of cotton and the economy.
+**Economic and social policies (Kazakhstan).** Oil and gas fields such as Tengiz attracted foreign investment. Growth was high in the 2000s, and the capital moved in 1997 to Akmola, renamed Astana in 1998, which was then rebuilt. But wealth was unequal, and the economy depended on energy prices. Uzbekistan kept state control of cotton and the economy.
 
 **Political leadership and opposition.** Presidents tended to stay in office for long periods: Nazarbayev until 2019, Karimov until 2016. Opposition was restricted, elections were not seen as free, and protest was repressed (for example at Zhanaozen in 2011 and Andijan in Uzbekistan in 2005). Tajikistan fell into a civil war (1992 to 1997). Kyrgyzstan was the most open but had revolutions in 2005 and 2010.
 

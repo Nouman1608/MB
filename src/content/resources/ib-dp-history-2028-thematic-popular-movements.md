@@ -36,6 +36,11 @@ The guide defines popular movements as the collective efforts of a group of peop
 
 Paper 2 lasts 1 hour 45 minutes and is worth 25 marks. Section A (6 marks) asks you to analyse a specified concept using an example from your thematic study. In section B you answer one question: part (a) is a short response (4 marks) and part (b) is an essay (15 marks) using examples from at least two regions (Africa and the Middle East, the Americas, Asia and Oceania, Europe). The top essay band needs consistent analysis, a reasoned judgement and well-developed connections between examples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-popular-movements--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Popular movements: inquiry map. Why did they emerge?: Political factors; Economic factors; Role of ideas; Social factors. How did they create change?: Political participation; Non-violent methods; Cultural influence; Violent methods. How were they challenged?: Political opposition; Divisions within the movement; Violent opposition; Resilience of traditional ideas. What was their impact?: Political change; Social change; Experiences of women; Experiences of marginalised groups. Popular movements: the collective efforts of a group of people to bring about a change." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## A bank of illustrative examples
 
 | Example | Region | Type | Useful for |

@@ -90,6 +90,11 @@ Disputes between the powers were settled by treaty. At Fashoda in 1898, a French
 - **Social factors.** Resistance could draw on religion, as in Mahdist Sudan, or on spiritual beliefs, as in the Maji Maji rising in German East Africa. Collaboration could benefit chiefs, traders and mission-educated Africans.
 - **Impact of colonial rule.** Hut and poll taxes, forced labour, land taken for settlers or companies, and, in the Congo, brutal rubber collection. These caused later rebellions, such as the Herero and Nama uprising (1904) in German South West Africa, which was crushed in a campaign that most historians regard as genocide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-partition-of-africa--01-responses.webp" width="900" height="524" alt="Table: African responses to European power. Samori Toure: Approach, Fought France for years; Outcome, Captured 1898. Menelik II: Approach, Weapons, diplomacy, army; Outcome, Won at Adwa, 1896. Khama, Lewanika: Approach, Negotiated protection; Outcome, Retained some autonomy, under British oversight. Buganda chiefs: Approach, Collaboration; Outcome, Gained influence. Maji Maji (1905 to 1907): Approach, Rising against German rule; Outcome, Crushed, with heavy loss of life. Herero and Nama (1904 to 1908): Approach, Armed revolt; Outcome, Crushed; widely regarded as genocide." loading="lazy">
+  <figcaption>Choices varied with leadership, weapons, geography and what leaders thought possible.</figcaption>
+</figure>
+
 ## 6. Successes and failures of African responses
 
 - **Military responses.** Adwa (1896) was a rare success for an African army. Most others failed because of weapons gaps, though guerrilla methods prolonged resistance. Maji Maji (1905 to 1907) was crushed with heavy loss of life from famine.

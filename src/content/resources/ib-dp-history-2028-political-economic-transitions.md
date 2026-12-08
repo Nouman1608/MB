@@ -78,6 +78,11 @@ The grounding content names the Soviet coup attempt (1991) and the constitutiona
 
 In August 1991 hardliners in the party and security services tried to remove Gorbachev. The coup collapsed within days, with Yeltsin as a symbol of resistance in Moscow. In September 1993 Yeltsin dissolved the parliament, which opposed his reforms, and the parliament's leaders, including Aleksandr Rutskoy and Ruslan Khasbulatov, resisted from the White House building. In early October the army shelled the building and the leaders were arrested. Economic hardship was severe: prices rose quickly, wages and pensions were often delayed, and strikes and protests, including miners' strikes, occurred. Organised crime and corruption grew as state controls weakened. In December 1994 Yeltsin sent troops into Chechnya, which had declared independence, and the First Chechen War ended in 1996 with a ceasefire and Russian withdrawal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-political-economic-transitions--01-two-transitions.webp" width="900" height="596" alt="Table: Meiji Japan and Russia compared. Starting point: Meiji Japan, Feudal-style shogunate under foreign pressure; Russia, Centrally planned economy and one-party state. Who led: Meiji Japan, Small oligarchy in the emperor's name; Russia, Gorbachev, then Yeltsin. Economic route: Meiji Japan, State-led industrialisation, then private sale; Russia, Rapid liberalisation and privatisation. Political outcome: Meiji Japan, Limited constitutional monarchy (1889); Russia, Strong presidential republic (1993). Main challenge: Meiji Japan, Rebellion and unrest; expansion abroad; Russia, Economic hardship, crime, war in Chechnya. Pace: Meiji Japan, Over decades; Russia, Within a few years." loading="lazy">
+  <figcaption>The same headings show how differently the two transitions ran.</figcaption>
+</figure>
+
 ## Using sources
 
 - For Japan, sources include Perry's expedition records, the Charter Oath, Iwakura Mission reports, woodblock prints and the Constitution. A Japanese official, a peasant protest petition and a Western diplomat give different perspectives.

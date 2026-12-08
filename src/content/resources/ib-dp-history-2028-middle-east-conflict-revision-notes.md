@@ -96,6 +96,11 @@ featured: false
 | Camp David 2000 | No agreement | Jerusalem, refugees, borders; blame disputed |
 | Arab Peace Initiative 2002 | Offer of normal relations for withdrawal | Not accepted by Israel; limited follow-up |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-middle-east-conflict--01-peace-attempts.webp" width="900" height="496" alt="Table: Peace attempts compared. Egypt-Israel, 1979: Outcome, Treaty; Sinai returned; Why it succeeded or failed, Carter's mediation; Sadat and Begin; a bilateral deal that left the Palestinian issue open. Oslo, 1993: Outcome, Mutual recognition; interim self-rule; Why it succeeded or failed, Final status issues left for later; settlements, violence, Rabin's murder. Camp David, 2000: Outcome, No agreement; Why it succeeded or failed, Jerusalem, refugees, borders; blame disputed. Arab Peace Initiative, 2002: Outcome, Offer of normal relations for withdrawal; Why it succeeded or failed, Not accepted by Israel; limited follow-up." loading="lazy">
+  <figcaption>Compare what each attempt achieved and what it left unresolved.</figcaption>
+</figure>
+
 ## Arguments to practise
 
 1. "The Balfour Declaration caused the conflict." For: promised a home without consulting the Arab majority. Against: Zionism, immigration and Arab nationalism were already growing.

@@ -70,6 +70,11 @@ Two 15-mark essays, each from a different regional study. Questions ask you to w
 - Columbian Exchange: maize, potatoes, tobacco and cacao out; wheat, sugar cane, horses, cattle, pigs and disease in.
 - Population collapse: large, regionally uneven. Weigh disease, violence, forced labour and famine.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-colonialism-and-slavery--01-columbian-exchange.webp" width="900" height="439" alt="Card diagram: The Columbian Exchange. Out of the Americas: Maize; Potatoes; Tobacco; Cacao. Into the Americas: Wheat; Sugar cane; Horses; Cattle; Pigs; Disease. Indigenous population collapse was large and regionally uneven. Weigh disease, violence, forced labour and famine." loading="lazy">
+  <figcaption>Crops, animals and disease crossed the Atlantic.</figcaption>
+</figure>
+
 ## Treatment of Indigenous peoples
 
 - Encomienda, mita, yanaconaje, repartimiento.
@@ -129,7 +134,7 @@ Two 15-mark essays, each from a different regional study. Questions ask you to w
 
 ## Worked example: planning an answer
 
-Question: "To what extent did enslaved people themselves bring about the end of slavery in the Americas to 1830?"
+Question: "To what extent did enslaved people themselves drive the challenge to slavery in the Americas to 1830?"
 
 1. Line: their actions were essential in some places (Haiti) and a strong pressure everywhere, but abolitionist politics and economics also mattered.
 2. Evidence for: day-to-day resistance, maroon communities, Tacky's War, Demerara, the Haitian Revolution and its effect on planters' fear.

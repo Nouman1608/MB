@@ -83,6 +83,11 @@ featured: false
 | Indigenismo | Valued Indigenous culture, often led from outside |
 | Nativism | Quotas (1924); Klan revival after 1915 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-formation-of-modern-nations--01-ideas-and-effects.webp" width="900" height="476" alt="Table: Ideas that shaped modern nations. Liberalism: Free trade and property rights. Progressivism: Regulation and reform (Theodore Roosevelt, La Follette, Wilson). Social Darwinism: Defended inequality, empire and restriction. Expansionism: Frontier settlement; overseas ambitions in the 1890s. Indigenismo: Valued Indigenous culture, often led from outside. Nativism: Immigration quotas (1924); Klan revival after 1915." loading="lazy">
+  <figcaption>Some ideas drove reform; others justified inequality and exclusion.</figcaption>
+</figure>
+
 ## Politics and society
 
 - Reforms: 16th to 19th Amendments; Pendleton Act; Sáenz Peña law.

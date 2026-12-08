@@ -76,7 +76,7 @@ The six topics are: US politics 1961 to 1977; US politics 1977 to 2001; US polit
 
 **Economic policies.** Pearson signed the Auto Pact (1965) with the US. Trudeau faced inflation, introduced wage and price controls (1975) and the National Energy Program (1980), which angered the West. Brian Mulroney negotiated the Canada-US Free Trade Agreement (1988), privatised public firms and introduced the Goods and Services Tax (1991), which was unpopular.
 
-**Collapse of the Progressive Conservative Party.** Joe Clark's minority government (1979 to 1980) fell within months. Mulroney won a huge majority in 1984 but his party was damaged by failed constitutional deals (the Meech Lake and Charlottetown Accords), the GST, recession and regional division. In 1993 the Progressive Conservatives fell to two seats, as Reform (West) and the Bloc Québécois (Quebec) rose.
+**Collapse of the Progressive Conservative Party.** Joe Clark's minority government (1979 to 1980) fell within months. Mulroney won a huge majority in 1984 but his party was damaged by failed constitutional deals (the Meech Lake and Charlottetown Accords), the GST, recession and regional division. In 1993, led by his successor Kim Campbell, the Progressive Conservatives fell to two seats, as Reform (West) and the Bloc Québécois (Quebec) rose.
 
 **Roles of leaders.** Pearson: consensus-building. Trudeau: intellectual, strong on national unity and rights. Clark: short-lived. Mulroney: ambitious, controversial.
 
@@ -84,11 +84,16 @@ The six topics are: US politics 1961 to 1977; US politics 1977 to 2001; US polit
 
 **Causes.** Quebec was largely rural and Catholic, with English-speaking minorities controlling much of the economy. Post-war urbanisation, television and education created a new French-speaking middle class that wanted change. Premier Jean Lesage's Liberals (elected 1960) promised to become "masters in our own house" (*maîtres chez nous*).
 
-**Effects.** Government took over education and health from the Church. Hydro-Québec was nationalised (1962 to 1963), and the state became an economic actor. Church attendance and the birth rate fell. The rise of **Quebec nationalism** led to demands for a special status or independence. The Parti Québécois, led by René Lévesque, was founded in 1968 and won in 1976, introducing Bill 101 (1977) to protect French.
+**Effects.** Government took over education and health from the Church. Private electricity companies were nationalised into Hydro-Québec (1962 to 1963), and the state became an economic actor. Church attendance and the birth rate fell. The rise of **Quebec nationalism** led to demands for a special status or independence. The Parti Québécois, led by René Lévesque, was founded in 1968 and won in 1976, introducing Bill 101 (1977) to protect French.
 
 **The FLQ and the October Crisis (1970).** The Front de libération du Québec carried out bombings from 1963. In October 1970, it kidnapped British trade commissioner James Cross and Quebec minister Pierre Laporte, who was found dead. Trudeau invoked the War Measures Act, with troops and about 450 arrests. Public opinion largely supported him at the time, but later critics condemned the use of emergency powers. The FLQ lost support, and separatism moved into the electoral arena.
 
 **Separatism.** In the 1980 referendum, about 60 per cent voted No. In 1995, the No side won by a margin of about 1 per cent.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-usa-and-canada-politics--01-quiet-revolution.webp" width="900" height="515" alt="Flow diagram: Quebec's Quiet Revolution. Causes: Rural, church-led society; English control of economy; new French-speaking middle class; Lesage's &quot;maîtres chez nous&quot;. Effects: State control of education and health; private electricity companies nationalised into Hydro-Québec; secularisation; nationalism. Later political events, in date order: Parti Québécois formed (1968); October Crisis (1970); Parti Québécois elected (1976); Bill 101 (1977); referendums in 1980 and 1995, both No." loading="lazy">
+  <figcaption>From the causes of change in Quebec to its political consequences.</figcaption>
+</figure>
 
 ## Canada, 1993 to 2020
 

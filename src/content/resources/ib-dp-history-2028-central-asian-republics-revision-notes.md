@@ -66,7 +66,7 @@ These revision notes are for **higher level (HL) only**. The emergence of Centra
 | 1989 | Ferghana Valley violence |
 | March 1991 | Referendum on preserving the USSR |
 | Aug to Dec 1991 | Declarations of independence; USSR dissolved 26 December |
-| 1997 | Capital moved to Astana |
+| 1997 | Capital moved to Akmola (renamed Astana in 1998) |
 | 2019 | Nazarbayev resigns |
 
 ## Civil war period: who resisted and why
@@ -118,6 +118,11 @@ These revision notes are for **higher level (HL) only**. The emergence of Centra
 | Tajikistan | 9 September |
 | Turkmenistan | 27 October |
 | Kazakhstan | 16 December |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-central-asian-republics--01-independence-1991.webp" width="900" height="519" alt="Timeline: Independence in 1991. 31 August: Kyrgyzstan declares independence. 31 August: Uzbekistan declares independence. 9 September: Tajikistan declares independence. 27 October: Turkmenistan declares independence. 16 December: Kazakhstan declares independence. 26 December: USSR dissolved. All five declarations came after the August 1991 coup in Moscow, which weakened the centre." loading="lazy">
+  <figcaption>All dates are in 1991. Whether independence came from popular nationalism or an elite decision is debated.</figcaption>
+</figure>
 
 ## Nation-building: strengths and weaknesses (Kazakhstan)
 

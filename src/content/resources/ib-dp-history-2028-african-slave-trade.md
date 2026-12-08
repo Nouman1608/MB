@@ -82,6 +82,11 @@ British pressure gradually followed, with treaties limiting the sultan's trade a
 - **Political and legal factors.** The British Slave Trade Act of 1807 banned the trade in British ships, and the 1824 Act strengthened enforcement by treating slave trading as piracy. A navy patrol, the West Africa Squadron, was established. The United States banned the import of enslaved people in 1808. Slavery itself was abolished in the British Empire in 1833 and in Brazil as late as 1888.
 - **The expansion of European colonialism.** Antislavery became a reason given for the occupation of African territory in the late nineteenth century, though colonial rule often kept forced labour in other forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-african-slave-trade--01-trade-and-abolition.webp" width="900" height="688" alt="Timeline: The slave trade and abolition: key dates. 1400s: Portuguese begin taking captives from Africa. 1526: Afonso I of Kongo writes to Portugal to protest. 1700s: Peak of the Atlantic trade. 1787: Abolition society founded in Britain. 1791 to 1804: Haitian Revolution. 1807: British Slave Trade Act. 1808: US import ban. 1833: Slavery abolished in the British Empire (in force 1834). 1873: Zanzibar slave market closed. 1888: Slavery ends in Brazil. 1897: Legal status of slavery ended in Zanzibar." loading="lazy">
+  <figcaption>Ending the trade and ending slavery were separate steps, taken at different times in different places.</figcaption>
+</figure>
+
 ## Worked example: a Paper 3 plan
 
 *Question:* "Economic factors were the main reason for the abolition of the slave trade." Evaluate this claim.

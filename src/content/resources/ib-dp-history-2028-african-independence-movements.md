@@ -37,6 +37,11 @@ featured: false
 | Angola | Portugal | 1975 | Armed struggle by three movements |
 | Namibia | South Africa | 1990 | Armed struggle plus UN diplomacy (SWAPO) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-african-independence-movements--01-six-movements.webp" width="900" height="572" alt="Table: Six independence movements. Ghana: Leader and party, Nkrumah; CPP; Method, Positive Action, elections; Independence, 6 March 1957. Guinea: Leader and party, Sékou Touré; PDG; Method, Union strikes, &quot;No&quot; vote 1958; Independence, 2 October 1958. Tanganyika: Leader and party, Nyerere; TANU; Method, Elections, negotiation; Independence, 9 December 1961. Algeria: Leader and party, Ben Bella and FLN leaders; FLN; Method, War from 1 November 1954; Independence, 5 July 1962. Angola: Leader and party, Neto, Roberto, Savimbi; MPLA, FNLA, UNITA; Method, Rising 1961; guerrilla war; Independence, 11 November 1975. Namibia: Leader and party, Nujoma; SWAPO; Method, PLAN from 1966; UN diplomacy; Independence, 21 March 1990." loading="lazy">
+  <figcaption>Leaders, methods and independence dates for the six prescribed cases.</figcaption>
+</figure>
+
 ## 1. Domestic reasons for the emergence of independence movements
 
 - **Social factors, including racial discrimination and oppression.** In Algeria, about one million European settlers (*pieds-noirs*) held the best land and political power, while the Muslim majority lived under legal inequality. In Angola, the Portuguese system divided people into "assimilados" and a majority subject to forced labour. In Namibia, South Africa extended apartheid policies. In Tanganyika and Ghana, racial barriers in government and education bred resentment.

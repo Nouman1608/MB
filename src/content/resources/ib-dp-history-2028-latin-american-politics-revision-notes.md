@@ -110,6 +110,11 @@ featured: false
 | Social | Mothers of the Plaza de Mayo; churches; human rights groups |
 | Transitional justice | CONADEP and *Nunca Más* (1984); Trial of the Juntas (1985); Full Stop (1986), Due Obedience (1987); pardons (1989 to 1990); laws annulled 2003 to 2005 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-latin-american-politics--01-argentina.webp" width="900" height="688" alt="Timeline: Argentina: populism, dictatorship, democracy. 1946 to 1955: Perón in power, until the 1955 coup. 1962 and 1966: Further coups. 1973 to 1974: Perón's return, then death. March 1976: Military coup. 1982: Falklands/Malvinas defeat. 1983: Elections. 1984: CONADEP report, Nunca Más. 1985: Trial of the Juntas. 1986 to 1987: Full Stop and Due Obedience laws. 1989 to 1990: Pardons. 2003 to 2005: Full Stop and Due Obedience laws annulled." loading="lazy">
+  <figcaption>Democracy returned in 1983; the argument over justice continued for two more decades.</figcaption>
+</figure>
+
 ## Debates
 
 - Cuba: popular revolution or collapse of a weak regime?

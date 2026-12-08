@@ -37,6 +37,11 @@ featured: false
 | Senegal | France | Assimilation | Four Communes; groundnuts; Dakar; Senghor |
 | Uganda | Britain | Indirect rule through kingdoms | Buganda; smallholder cotton; Baganda agents |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-colonialism-in-six-african-states--01-six-states.webp" width="900" height="524" alt="Table: Colonial rule in six African states. Côte d'Ivoire: Power and rule, France; direct; Main exports, Cocoa, coffee; Independence, 1960. Kenya: Power and rule, Britain; settler; Main exports, Coffee, tea, sisal; Independence, 1963. Mozambique: Power and rule, Portugal; direct, companies; Main exports, Cotton, sugar, labour; Independence, 1975. Nigeria: Power and rule, Britain; indirect; Main exports, Palm oil, cocoa, groundnuts, tin; Independence, 1960. Senegal: Power and rule, France; assimilation; Main exports, Groundnuts; Independence, 1960. Uganda: Power and rule, Britain; indirect through kingdoms; Main exports, Cotton, coffee; Independence, 1962." loading="lazy">
+  <figcaption>The same colonial power could rule in different ways in different territories.</figcaption>
+</figure>
+
 ## 1. Methods used to establish and maintain colonial political authority
 
 - **Assimilation.** France's policy in Senegal gave residents of the Four Communes (Saint-Louis, Gorée, Dakar and Rufisque) some citizenship rights. Blaise Diagne was elected as the first African deputy in the French parliament in 1914. In practice few people were granted citizenship, and most were "subjects" under a separate legal code (the *indigénat*). Portugal's *assimilado* status in Mozambique was open to a very small minority who met standards of education and culture.

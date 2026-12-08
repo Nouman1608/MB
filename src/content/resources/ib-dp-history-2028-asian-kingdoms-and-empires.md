@@ -102,6 +102,11 @@ Chinggis Khan was a brilliant organiser, but do not make him the only explanatio
 - **Conflict and rebellions.** Rebel movements, including the Red Turban rebels, grew in the 1350s. Zhu Yuanzhang took Beijing in 1368 and founded the Ming dynasty.
 - **Environmental.** Famine, floods on the Yellow River and the plague pandemic of the fourteenth century all hurt the Yuan and other khanates. The Black Death spread along trade routes the empire had made safer. At Angkor, historians use tree-ring evidence of drought and heavy monsoon years in the fourteenth and fifteenth centuries to argue that the water system came under strain, alongside the shift to Buddhism, pressure from Ayutthaya (which captured Angkor in 1431) and the rise of sea trade.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-asian-kingdoms-and-empires--01-three-declines.webp" width="900" height="401" alt="Card diagram: Why three Asian powers declined. Mongol Empire: Four-way division; Princely rivalry; Over-issue of paper money (Yuan); Ethnic resentment (Yuan) and rebellion; Floods, famine and the Black Death. Angkor: Drought and flood evidence; Shift to Phnom Penh; Sea-trade routes; Pressure from Ayutthaya. Kamakura Japan: No new land to reward warriors after the Mongol defence; Debts of vassals; Rebellion in 1333." loading="lazy">
+  <figcaption>Each decline had several causes. Compare them rather than relying on one explanation.</figcaption>
+</figure>
+
 ## The Kamakura shogunate: a short comparison
 
 After the Genpei War (1180 to 1185), Minamoto no Yoritomo set up a warrior government at Kamakura, and in 1192 he took the title of shogun. After his death the Hōjō family ruled as regents. The emperor and court in Kyoto kept symbolic authority. The shogunate defeated an attempt by the retired emperor to restore court power (the Jōkyū War of 1221). The Mongol invasions of 1274 and 1281 were repelled, but the defence brought no new land to reward warriors. Discontent among the *gokenin* (vassals) helped bring down the shogunate in 1333. This is a good example of power based on a warrior class and land grants, set against the Mongols' use of a bureaucracy and trade.

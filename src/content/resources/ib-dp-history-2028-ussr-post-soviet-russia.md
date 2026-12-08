@@ -37,6 +37,11 @@ featured: false
 
 *Prisoners of war.* The experiences of Soviet prisoners returning from German captivity contrasted with the labour of Axis prisoners in the USSR, who worked on rebuilding; many died of hunger and disease, and the last were released in the mid-1950s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-ussr-post-soviet-russia--01-leaders.webp" width="900" height="682" alt="Table: USSR and Russia: leaders compared. Stalin (1945 to 1953): Stalinist control; heavy industry rebuilt; agriculture neglected. Khrushchev (1953 to 1964): Secret Speech and Thaw; Virgin Lands and housing; Sputnik. Brezhnev (from 1964): Stability of cadres; 1977 constitution; détente but also Czechoslovakia and Afghanistan; slowing growth. Gorbachev (1985 to 1991): Perestroika, glasnost, democratization; withdrawal from Eastern Europe. Yeltsin (1991 to 1999): Shock therapy and privatisation; 1993 clash with parliament; 1998 default. Putin (2000 to 2020): Vertical of power; oil-led growth; state control of media; Crimea (2014). Main leaders only: the leaderships between Brezhnev and Gorbachev are not shown. Medvedev was president from 2008 to 2012, with Putin as prime minister." loading="lazy">
+  <figcaption>Use the same criteria for each leader: politics, economy, society and control.</figcaption>
+</figure>
+
 ## Khrushchev (1953 to 1964)
 
 *Secret Speech and de-Stalinization.* After Stalin died in March 1953, Beria was arrested and shot, and **Nikita Khrushchev** emerged as First Secretary. In February 1956, at the 20th Party Congress, he gave the **Secret Speech**, denouncing Stalin's crimes and the cult of personality. Many Gulag prisoners were freed and rehabilitated, censorship eased in a "Thaw", and Solzhenitsyn's *One Day in the Life of Ivan Denisovich* was published in 1962. But reform was limited: the party kept its monopoly, and Soviet tanks crushed the Hungarian rising in 1956. The speech also shook Communist parties elsewhere.

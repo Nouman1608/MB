@@ -90,6 +90,11 @@ featured: false
 
 **Why choose resistance?** Strong leaders, firearms, a defendable homeland and resentment of taxes or forced labour. **Why collaborate?** Hope of protection, gains for elites, an assessment that resistance was hopeless.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-partition-of-africa--01-responses.webp" width="900" height="524" alt="Table: African responses to European power. Samori Toure: Approach, Fought France for years; Outcome, Captured 1898. Menelik II: Approach, Weapons, diplomacy, army; Outcome, Won at Adwa, 1896. Khama, Lewanika: Approach, Negotiated protection; Outcome, Retained some autonomy, under British oversight. Buganda chiefs: Approach, Collaboration; Outcome, Gained influence. Maji Maji (1905 to 1907): Approach, Rising against German rule; Outcome, Crushed, with heavy loss of life. Herero and Nama (1904 to 1908): Approach, Armed revolt; Outcome, Crushed; widely regarded as genocide." loading="lazy">
+  <figcaption>Choices varied with leadership, weapons, geography and what leaders thought possible.</figcaption>
+</figure>
+
 ## Impact of colonial rule
 
 - Hut and poll taxes; forced labour; land loss.

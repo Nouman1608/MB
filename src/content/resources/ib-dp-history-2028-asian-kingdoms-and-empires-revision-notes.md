@@ -105,9 +105,14 @@ Read the fuller [study guide](/resources/ib-dp-history-2028-asian-kingdoms-and-e
 ## Maintenance of power and decline
 
 - **Maintenance:** local officials, taxation, tolerance, terror as a deterrent, ideology of heavenly mandate.
-- **Decline (Mongols):** four-way division, princely rivalry, over-issue of paper money, ethnic resentment, rebellion, floods, famine and the Black Death.
+- **Decline (Mongols):** four-way division, princely rivalry, over-issue of paper money and ethnic resentment in Yuan China, rebellion, floods, famine and the Black Death.
 - **Decline (Angkor):** drought and flood evidence, shift to Phnom Penh, sea-trade routes, Ayutthaya's pressure.
 - **Decline (Kamakura):** no new land to reward warriors after the Mongol defence, debts of vassals, rebellion in 1333.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-asian-kingdoms-and-empires--01-three-declines.webp" width="900" height="401" alt="Card diagram: Why three Asian powers declined. Mongol Empire: Four-way division; Princely rivalry; Over-issue of paper money (Yuan); Ethnic resentment (Yuan) and rebellion; Floods, famine and the Black Death. Angkor: Drought and flood evidence; Shift to Phnom Penh; Sea-trade routes; Pressure from Ayutthaya. Kamakura Japan: No new land to reward warriors after the Mongol defence; Debts of vassals; Rebellion in 1333." loading="lazy">
+  <figcaption>Each decline had several causes. Compare them rather than relying on one explanation.</figcaption>
+</figure>
 
 ## Perspectives to cite
 

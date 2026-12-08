@@ -47,6 +47,11 @@ featured: false
 | Resistance | RDA, planters' union | KAU, Mau Mau | FRELIMO | NCNC, women's protest | Four Communes politics | Riots 1945 and 1949, parties |
 | Independence | 1960 | 1963 | 1975 | 1960 | 1960 | 1962 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-colonialism-in-six-african-states--01-six-states.webp" width="900" height="524" alt="Table: Colonial rule in six African states. Côte d'Ivoire: Power and rule, France; direct; Main exports, Cocoa, coffee; Independence, 1960. Kenya: Power and rule, Britain; settler; Main exports, Coffee, tea, sisal; Independence, 1963. Mozambique: Power and rule, Portugal; direct, companies; Main exports, Cotton, sugar, labour; Independence, 1975. Nigeria: Power and rule, Britain; indirect; Main exports, Palm oil, cocoa, groundnuts, tin; Independence, 1960. Senegal: Power and rule, France; assimilation; Main exports, Groundnuts; Independence, 1960. Uganda: Power and rule, Britain; indirect through kingdoms; Main exports, Cotton, coffee; Independence, 1962." loading="lazy">
+  <figcaption>The same colonial power could rule in different ways in different territories.</figcaption>
+</figure>
+
 ## Establishing authority
 
 - **Assimilation:** Four Communes of Senegal; Blaise Diagne, deputy 1914; *indigénat* for subjects; Portuguese *assimilado* status.
@@ -88,7 +93,7 @@ featured: false
 
 | Type | Example | Effect |
 |---|---|---|
-| Political and legal | RDA, NCNC, KAU, unions | Reforms and independence 1960 to 1962 |
+| Political and legal | RDA, NCNC, KAU, unions | Reforms and independence 1960 to 1963 |
 | Cultural | Négritude; independent churches | Identity and confidence |
 | Day-to-day | Tax avoidance, flight, slow work | Limited colonial control, little change in policy |
 | Armed | Mau Mau (1952 to 1960); FRELIMO (1964 to 1974) | Military defeat for Mau Mau but political pressure; success in Mozambique after Portugal's 1974 revolution |

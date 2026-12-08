@@ -51,6 +51,11 @@ Popular movements: the collective efforts of a group of people to bring about a 
 | How were popular movements challenged? | Political opposition; divisions within the movement; violent opposition; resilience of traditional ideas |
 | What was the impact of popular movements? | Political change; social change; experiences of women; experiences of marginalised groups |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-popular-movements--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Popular movements: inquiry map. Why did they emerge?: Political factors; Economic factors; Role of ideas; Social factors. How did they create change?: Political participation; Non-violent methods; Cultural influence; Violent methods. How were they challenged?: Political opposition; Divisions within the movement; Violent opposition; Resilience of traditional ideas. What was their impact?: Political change; Social change; Experiences of women; Experiences of marginalised groups. Popular movements: the collective efforts of a group of people to bring about a change." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## Example bank (illustrative)
 
 | Example | Key facts |

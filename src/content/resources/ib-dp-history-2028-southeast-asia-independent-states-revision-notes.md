@@ -64,7 +64,7 @@ These revision notes are for **higher level (HL) only**. The emergence of indepe
 | 1955 | First general election; Bandung Conference |
 | 1957 to 1958 | Regional rebellions; Guided Democracy |
 
-## Comparison grid: four paths to independence
+## Comparison grid: five paths to independence
 
 | State | Colonial ruler | Main method | Date of independence |
 |---|---|---|---|
@@ -73,6 +73,11 @@ These revision notes are for **higher level (HL) only**. The emergence of indepe
 | Burma | Britain | Negotiation after mass mobilisation | 4 January 1948 |
 | Philippines | United States | Negotiated transfer | 4 July 1946 |
 | Malaya | Britain | Negotiation by moderate parties | 31 August 1957 |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-southeast-asia-independent-states--01-five-paths.webp" width="900" height="522" alt="Table: Paths to independence in Southeast Asia. Indonesia: Colonial ruler, Netherlands; Main method, Armed and diplomatic struggle; Independence, Proclaimed 1945; recognised 1949. Vietnam: Colonial ruler, France; Main method, War led by the Viet Minh; Independence, Declared 1945; Geneva 1954. Burma: Colonial ruler, Britain; Main method, Negotiation after mass mobilisation; Independence, 4 January 1948. Philippines: Colonial ruler, United States; Main method, Negotiated transfer; Independence, 4 July 1946. Malaya: Colonial ruler, Britain; Main method, Negotiation by moderate parties; Independence, 31 August 1957." loading="lazy">
+  <figcaption>Some states fought for independence; others negotiated it.</figcaption>
+</figure>
 
 ## Impact of colonialism: a checklist
 

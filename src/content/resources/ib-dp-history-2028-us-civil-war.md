@@ -72,6 +72,11 @@ The guide names six inquiry topics: the impact of slavery on the USA; long-term 
 - **Harpers Ferry (1859)**: John Brown's raid, intended to arm enslaved people, shocked the South, which feared further attacks.
 - **The election of 1860**: the Democratic Party split, and Lincoln won with about 40 per cent of the popular vote, with no southern electoral votes. Seven states seceded before he took office, and four more after Fort Sumter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-us-civil-war--01-short-term-causes.webp" width="900" height="458" alt="Timeline: The road to the Civil War. 1850: Compromise of 1850: the Fugitive Slave Act angered the North. 1854: Kansas-Nebraska Act: repealed the Missouri line; violence in Kansas; Republican Party formed. 1857: Dred Scott: denied Black citizenship; opened all territories to slavery. 1859: Harpers Ferry: raised southern fear of slave revolt. 1860: Lincoln won without southern support; secession began. 1861: Fort Sumter." loading="lazy">
+  <figcaption>Disputes over slavery and its expansion run through the events of the 1850s.</figcaption>
+</figure>
+
 ## Reasons for the outcome of the war
 
 **Strengths and weaknesses.** The Union had about 22 million people against about 9 million in the Confederacy (including about 3.5 million enslaved people). It held most of the industry, railways and shipping. The Confederacy had fine officers, strong motivation to defend its territory and the advantage of fighting on interior lines, but lacked industry and finance, and its states' rights principles made central direction hard. A naval blockade cut its trade.

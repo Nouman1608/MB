@@ -92,6 +92,11 @@ Catherine, born a German princess, took the throne in a coup against her husband
 - **Joseph II** (sole ruler 1780 to 1790) issued the Edict of Toleration (1781), abolished personal serfdom, and reformed church and law, but his rapid changes provoked revolts in Hungary and the Austrian Netherlands.
 - **Charles III of Spain** (1759 to 1788) carried out administrative and economic reform and expelled the Jesuits in 1767, though the Esquilache riots of 1766 showed popular opposition.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-enlightenment-absolutism--01-four-rulers.webp" width="900" height="486" alt="Table: Four enlightened rulers compared. Catherine II: Strongest reform, Provincial Reform; education; Main limit, Serfdom, noble privilege. Frederick II: Strongest reform, Toleration; legal reform; Main limit, Army-based state, nobles. Joseph II: Strongest reform, Toleration; end of personal serfdom; Main limit, Revolts against rapid change. Charles III: Strongest reform, Administration, economy; Main limit, Popular riots (1766). Whether &quot;enlightened despotism&quot; is a real category or a label for ordinary state-building is debated." loading="lazy">
+  <figcaption>Compare what each ruler changed with what stood in the way.</figcaption>
+</figure>
+
 ## Interpretations to use
 
 Historians disagree about whether "enlightened despotism" is a useful label. Some argue rulers used Enlightenment ideas as decoration for state-building and war. Others say the ideas shaped real reforms, especially in law and religion. A strong essay judges how far the ruler was driven by principle and how far by power and need.

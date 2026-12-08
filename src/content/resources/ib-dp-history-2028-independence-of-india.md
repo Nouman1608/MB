@@ -67,6 +67,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-independence-of-i
 
 **Political negotiation.** Elections under the 1935 Act (1937) gave Congress control of most provinces. The Cabinet Mission (1946) proposed a loose federation. Talks between Britain, Congress and the Muslim League decided the final settlement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-independence-of-india--01-methods.webp" width="900" height="522" alt="Table: Methods used to win Indian independence. Non-cooperation: When or example, 1920 to 1922; What happened, Mass involvement; ended after Chauri Chaura. Civil disobedience: When or example, 1930 to 1934; What happened, Salt March; jail for tens of thousands; Gandhi–Irwin Pact. Constitutional: When or example, 1937 elections, ministries; What happened, Congress ministries; resigned in 1939. Quit India: When or example, 1942; What happened, Leaders jailed; widespread unrest; harsh repression. Negotiation: When or example, 1946 to 1947; What happened, Cabinet Mission; Mountbatten plan." loading="lazy">
+  <figcaption>Different methods were used at different stages, with different results.</figcaption>
+</figure>
+
 ## Leaders and their importance
 
 - **Gandhi:** turned the Congress into a mass movement through non-violence (*satyagraha*), village symbols such as spinning, and the idea that all communities could unite. Critics say his religious language alienated some Muslims, and that his campaigns often ended in compromise.

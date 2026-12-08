@@ -31,6 +31,11 @@ A concept is a powerful, pervasive and debatable idea that focuses historical in
 
 The course is organised into four inquiry contexts: the focused study, the thematic study, the regional study (HL only) and the historical investigation. The concepts are not a stand-alone unit and are not an introduction to the course. They are threaded through all four. They are also not the only concepts you can use. The guide suggests others, such as conflict, revolution, nation, power and identity, and the historical investigation lets you explore a concept beyond the four specified ones.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-concepts--01-four-concepts.webp" width="900" height="496" alt="Table: The four historical concepts. Cause and consequence: Definition, The interplay of multiple reasons for, and results of, events; Historian's question, Why did it happen, and what resulted? Continuity and change: Definition, Societies becoming different and keeping similarity across time and place; Historian's question, What changed and what stayed the same? Perspectives: Definition, Diverse points of view from and about the past; Historian's question, Who has a view on these events? Significance: Definition, Value judgements about people and events; Historian's question, Which stories should be told?" loading="lazy">
+  <figcaption>Match the wording of a question to the concept it is testing.</figcaption>
+</figure>
+
 ## How the concepts are assessed
 
 Paper 2, section A has two questions on the specified concepts, and you answer one. It is worth 6 marks. You are assessed on your **analysis** of a historical concept, illustrated with an understanding of a relevant example from your thematic study. The published markband rewards three things:

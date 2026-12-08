@@ -67,6 +67,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-japan-politics-an
 
 **Empire and alliances.** In 1940 Japan announced the **Greater East Asia Co-Prosperity Sphere**, an Asian bloc led by Japan, which in practice meant Japanese control of the resources of Southeast Asia. In September 1940 it signed the **Tripartite Pact** with Germany and Italy, and in 1940 and 1941 it occupied French Indochina.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-japan-politics-and-economy--01-path-to-militarism.webp" width="900" height="691" alt="Flow diagram: Japan's path to militarism. 1. Resentment of Western powers: Racial equality clause rejected; naval ratio. 2. The Depression: Rural distress; anger at parties and business. 3. Ultra-nationalism: Ideas and societies. 4. Political violence and army initiative (1930s): Assassinations and coups (1930 to 1936), ending party government; the army's initiative in Manchuria (1931) and China (1937). 5. Isolation: Tripartite Pact and the search for resources." loading="lazy">
+  <figcaption>The steps overlap in time rather than following strictly one after another.</figcaption>
+</figure>
+
 ## Reasons for Japanese defeat in the Second World War
 
 **The embargo and Pearl Harbor.** The USA reacted to Japanese expansion by restricting exports of scrap metal and fuel from 1940, freezing Japanese assets in July 1941 and halting oil exports in August 1941. Japan imported most of its oil, so the army and navy saw a choice between a humiliating retreat from China and a war to seize the oil of the Dutch East Indies. The government decided to attack the American fleet at Pearl Harbor on 7 December 1941, hoping to win a short war and negotiate a settlement.
