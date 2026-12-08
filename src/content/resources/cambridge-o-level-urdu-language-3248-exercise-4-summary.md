@@ -62,6 +62,11 @@ A summary:
 7. **Count the words** and cut to 100 or fewer.
 8. **Check** grammar, punctuation and spelling.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-4-summary--01-eight-step-method.webp" width="900" height="886" alt="Eight steps for the summary in order: underline the aspect, find the points, choose the main ones, order them, rewrite in your own words, link them, count to 100 words or fewer, and check accuracy." loading="lazy">
+  <figcaption>Eight steps from the question to a checked summary.</figcaption>
+</figure>
+
 ## Worked example
 
 The article below is original, written for this guide.

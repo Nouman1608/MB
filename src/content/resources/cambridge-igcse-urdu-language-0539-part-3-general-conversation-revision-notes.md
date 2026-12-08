@@ -58,6 +58,11 @@ Language    Urdu throughout; recorded; no dictionaries
 
 Memory aid: **A** is about me at home, **B** is about me with others, **C** is about around me, **D** is about work after school, **E** is about the wider world.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-urdu-language-0539-part-3-general-conversation--01-five-topic-areas.webp" width="900" height="688" alt="The five topic areas in two groups with Urdu vocabulary starters. Group one: A everyday activities and B personal and social life. Group two: C the world around us, D the world of work and E the international world. At least one topic comes from each group." loading="lazy">
+  <figcaption>One topic comes from Areas A and B, and one from Areas C, D and E.</figcaption>
+</figure>
+
 ## Vocabulary starters
 
 | Area | Words |

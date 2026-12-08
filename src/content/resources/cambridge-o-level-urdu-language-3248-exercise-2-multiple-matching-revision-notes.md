@@ -62,6 +62,11 @@ These notes cover **Exercise 2, Multiple matching**, of 3248 Paper 1: "candidate
 | سردیوں میں جلدی اٹھنا مشکل ہے | موسم کے باعث صبح کی دشواری | detail becomes general reason |
 | پہلے گھبراتے ہیں، پھر اعتماد بڑھتا ہے | وقت کے ساتھ تبدیلی آتی ہے | story becomes summary |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-2-multiple-matching--01-paraphrase-patterns.webp" width="900" height="860" alt="Three Urdu paraphrase pairs from paragraph to matching sentence: an uncle becomes a relative (specific to general), postage cost becomes a money shortage (cause to category), and three hundred books becomes hundreds of items (number to approximation)." loading="lazy">
+  <figcaption>The matching sentence carries the same idea in different words.</figcaption>
+</figure>
+
 ## Clue words
 
 | Word or phrase | Think |

@@ -76,6 +76,11 @@ A caption can **anchor** the meaning, fixing one reading of an image that could 
 A photograph of a crowded beach could mean holiday fun or environmental pressure until a caption
 tells you which.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-brief-and-visual-texts--01-five-layers.webp" width="900" height="773" alt="Five layers for analysing a visual text in order: salience, composition, gaze and angle, colour, light and typography, and image with words. Evidence is given by describing position, size, colour, gaze and expression precisely." loading="lazy">
+  <figcaption>Five layers of questions to ask of an image.</figcaption>
+</figure>
+
 ## Charts and infographics
 
 A chart or infographic is a visual text with a perspective, even when it looks neutral.

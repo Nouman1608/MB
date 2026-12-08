@@ -78,6 +78,11 @@ Each short paragraph should have one job. A useful order for a discursive or rec
 
 Because paragraphs are short, linking words matter: "On the other hand", "However", "For these reasons", "With that in mind".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-email--01-email-paragraph-jobs.webp" width="900" height="768" alt="Six parts of a directed writing email in order: greeting and purpose, first point with the source developed, second point with the source evaluated, recommendation or answer to the other side, request or next step, and sign-off with name." loading="lazy">
+  <figcaption>Give each short paragraph a single job.</figcaption>
+</figure>
+
 ## Worked example
 
 Sources (original, shortened):

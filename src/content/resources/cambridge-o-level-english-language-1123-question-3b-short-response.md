@@ -82,6 +82,11 @@ Vague labels such as "positive" or "negative" are a start, not an answer. Build 
 
 Short quotations work best. A phrase of two to five words lets you point to the exact word doing the work; a long quotation hides it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-question-3b-short-response--01-four-step-method.webp" width="900" height="661" alt="Four steps for Question 3b in order: find the target, gather two or three short clues, name the attitude and prove it with a brief quotation and explanation, and check for a change or qualification." loading="lazy">
+  <figcaption>Target, clues, name and prove, turn.</figcaption>
+</figure>
+
 ## Worked example
 
 The extract below is original, written for this guide in the style of a Text B passage.
