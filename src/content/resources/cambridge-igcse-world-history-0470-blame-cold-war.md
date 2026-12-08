@@ -18,7 +18,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -120,7 +120,8 @@ into **Bizonia** (1947), and in June 1948 the western zones introduced a new cur
 Soviet agreement.
 
 On 24 June 1948 Stalin cut all road, rail and canal links to West Berlin. The West answered with the **Berlin
-Airlift**, flying in food and fuel for almost a year. Stalin lifted the blockade on 12 May 1949.
+Airlift**, flying in food and fuel. Stalin lifted the blockade on 12 May 1949, after almost eleven months, and the
+flights continued until 30 September 1949.
 
 **Consequences.** The blockade was a propaganda defeat for Stalin and showed the USA would stay in Europe. It hardened
 the division of Germany: the Federal Republic (West Germany) was set up in May 1949 and the German Democratic Republic
