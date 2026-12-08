@@ -84,6 +84,11 @@ These notes cover **Question 3b, the Short response task**, on Paper 1: "Candida
 3. **Name and prove:** precise attitude word + brief quotation + how the wording shows it.
 4. **Turn:** note any change or qualification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-question-3b-short-response--01-four-step-method.webp" width="900" height="661" alt="Four steps for Question 3b in order: find the target, gather two or three short clues, name the attitude and prove it with a brief quotation and explanation, and check for a change or qualification." loading="lazy">
+  <figcaption>Target, clues, name and prove, turn.</figcaption>
+</figure>
+
 ## Sentence frames
 
 - "The writer is [attitude] towards X, shown by the word '...', which suggests..."

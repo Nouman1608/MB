@@ -54,6 +54,11 @@ for Section B as a whole, see the
 | Sympathetic and sceptical | Supporters and doubters | Encourage one, answer the other |
 | Different ages | Children and parents | Friendly, but respectful to adults |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-english-language-9270-multiple-audiences-and-purposes--01-kinds-of-audience.webp" width="900" height="581" alt="Table of five kinds of multiple audience with an example and demand for each: two named groups, primary and secondary readers, expert and non-expert, sympathetic and sceptical, and different ages." loading="lazy">
+  <figcaption>Each mix of readers makes its own demand on the writing.</figcaption>
+</figure>
+
 ## Purpose combinations and order
 
 - **Inform → persuade**: explain the scheme, then argue for it.

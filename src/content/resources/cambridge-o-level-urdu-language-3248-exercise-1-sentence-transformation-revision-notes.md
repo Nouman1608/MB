@@ -96,7 +96,7 @@ Check each time, because the right change depends on the sentence.
 | An instruction (*مجہول جملہ لکھیے*) | change the voice and nothing else |
 | A change of respect (*احترام کے ساتھ*) | change pronoun and verb |
 
-Always keep every idea of the original: time, place, object and reason. If a detail has no place in the new structure, find a way to keep it.
+Always keep every idea of the original: time, place, object and reason. If a detail has no place in the new structure, find a way to keep it. The exception shown below is the doer in a passive sentence, which can be left out.
 
 ## One sentence in slow motion
 
@@ -107,6 +107,11 @@ Original: *استاد نے طلبہ کو نیا سبق پڑھایا۔* Prompt: *
 3. Keep: *طلبہ کو*، *نیا سبق*. Change: the verb becomes *پڑھایا گیا*, and the agent *استاد نے* can be dropped.
 4. Write: *طلبہ کو نیا سبق پڑھایا گیا۔*
 5. Check: the verb agrees with *سبق* (masculine singular), the meaning is the same and the sentence ends with *۔*.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-urdu-language-3248-exercise-1-sentence-transformation--01-active-to-passive.webp" width="900" height="964" alt="An Urdu active sentence meaning the teacher taught the students a new lesson is made passive: the students and the new lesson are kept, the verb changes to its passive form, the teacher as agent can be dropped, and the meaning stays the same." loading="lazy">
+  <figcaption>One transformation: decide what stays, what changes, then check.</figcaption>
+</figure>
 
 ## Common faults
 

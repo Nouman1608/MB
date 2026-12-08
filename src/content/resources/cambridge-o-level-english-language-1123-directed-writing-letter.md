@@ -53,6 +53,11 @@ The syllabus does not mention addresses or dates; your marks come from the conte
 
 **The closing paragraph** should state what you want the reader to do, and why it is reasonable. For example: *"I would therefore ask the company to delay its decision until passengers have been consulted."* Then thank them briefly, and sign off.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-letter--01-salutation-sign-off.webp" width="900" height="520" alt="Table pairing salutations with sign-offs: a named person with &quot;Yours sincerely&quot;; &quot;Dear Sir or Madam&quot; and &quot;Dear Editor&quot; with &quot;Yours faithfully&quot;; a friend or relative with &quot;Best wishes&quot; or &quot;With love&quot;." loading="lazy">
+  <figcaption>Surname, sincerely; unnamed, faithfully.</figcaption>
+</figure>
+
 ## Polite firmness
 
 A letter that complains or objects must stay courteous: rudeness weakens an argument and loses register marks. Firmness comes from evidence and clear requests, not from insults.

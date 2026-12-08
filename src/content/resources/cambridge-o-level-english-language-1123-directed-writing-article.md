@@ -81,6 +81,11 @@ An article needs a **viewpoint**: even a balanced article reaches a judgement. E
 
 Short quotations, clearly attributed, are a natural feature of articles ("as the head teacher put it, 'a habit for life'"). Keep them brief: the reading marks reward your use and evaluation of the material, not copying.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-article--01-body-paragraph-recipe.webp" width="900" height="687" alt="Article body paragraph recipe in order: topic sentence, source point in your own words or a brief attributed quotation, development with an example or consequence, and evaluation. The article opens with a headline and hook and ends with a memorable line." loading="lazy">
+  <figcaption>Topic sentence, source point, development, evaluation.</figcaption>
+</figure>
+
 ## Endings
 
 A strong ending gives the reader something to remember. Options:

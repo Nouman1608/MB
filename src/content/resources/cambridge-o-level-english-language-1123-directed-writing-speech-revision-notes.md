@@ -91,6 +91,11 @@ Writing designed to be **heard once** by a **named audience** on a **particular 
 3. Question its evidence, bias or completeness.
 4. Turn it into spoken rhythm: a question, a short sentence, a direct appeal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-english-language-1123-directed-writing-speech--01-rework-a-source-point.webp" width="900" height="815" alt="Four steps for reworking a source point in a speech: state it briefly in your own words, apply it to the audience, question its evidence, and give it spoken rhythm. An example turns a ten per cent canteen price rise into three sentences to classmates that end by questioning the plan." loading="lazy">
+  <figcaption>Rework source material so that it sounds spoken to this audience.</figcaption>
+</figure>
+
 ## Weak to strong
 
 | Weak | Strong |
@@ -139,7 +144,7 @@ Writing designed to be **heard once** by a **named audience** on a **particular 
 7. A persuasive speech takes a side and aims to move the audience; a discursive speech weighs both sides before recommending.
 8. Answering the strongest opposing point makes the speaker more credible.
 9. "Dear..." and "Yours sincerely" (or "Yours faithfully").
-10. For example: "From next term, your lunch will cost ten per cent more. For some of us, that is the difference between a meal and an empty stomach."
+10. For example: "The canteen is planning to put its prices up by ten per cent. For those of us who eat there every day, that soon adds up. But has anyone shown us why it is needed?"
 11. About 250–350 words.
 12. W5, accurate spelling, punctuation and grammar; the speech is still marked as a written answer.
 
