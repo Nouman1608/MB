@@ -45,6 +45,11 @@ the wider climate content is in the
 5. A calm **eye** forms; the **eye wall** has the strongest winds and rain.
 6. Over land or cool water the cyclone loses heat and moisture, and **weakens**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-tropical-cyclones--01-formation-steps.webp" width="900" height="664" alt="Six-step flow: warm sea evaporates water; warm moist air rises creating low pressure; condensation releases latent heat; air spirals inward anticlockwise; a calm eye and a violent eye wall form; over land or cool water the cyclone weakens." loading="lazy">
+  <figcaption>The six steps of cyclone formation in the northern hemisphere.</figcaption>
+</figure>
+
 ## The Arabian Sea pattern
 
 | Feature | Detail |

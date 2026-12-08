@@ -53,6 +53,11 @@ featured: false
 | 1965 | Voting Rights Act; Watts riots; Malcolm X killed |
 | 1968 | King assassinated; Civil Rights Act on housing |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-life-in-the-usa--01-three-periods.webp" width="900" height="634" alt="Flow of three periods: the Boom of the 1920s, the Depression and New Deal from 1929 to 1945, and post-war America from 1945 to 1968, each with what drove it and who gained less or what limits remained." loading="lazy">
+  <figcaption>Boom, bust and post-war change: learn the key facts and the limits in each period.</figcaption>
+</figure>
+
 ## The Boom of the 1920s
 
 - **Causes:** laissez-faire Republican governments, low taxes, tariffs; mass production (Ford); new industries; credit; advertising.

@@ -62,6 +62,11 @@ the optional topic as a whole is in the
 | 714 | Death of Hajjaj |
 | 715 | Death of al-Walid; Sulaiman recalls Muhammad bin Qasim; he dies in prison in Iraq |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-muhammad-bin-qasim--01-campaign-sequence.webp" width="900" height="544" alt="Sequence of the campaign: march through Makran and capture of Debal, Nerun surrenders, Sehwan taken and the Indus crossed, Dahir killed near Raor, Brahmanabad and Alor captured, Multan taken, then the deaths of Hajjaj and al-Walid and the recall of Muhammad bin Qasim." loading="lazy">
+  <figcaption>From Debal to Multan, then recall: the conquest ended for political reasons, not defeat of the commander.</figcaption>
+</figure>
+
 ## Why he succeeded
 
 - Well-equipped army, with cavalry by land and siege engines by sea.

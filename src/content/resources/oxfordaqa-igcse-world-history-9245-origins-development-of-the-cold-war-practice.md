@@ -69,7 +69,7 @@ Content tested: "Rivalry between the USA and USSR, 1945-1949" and "The developme
 
 **1.** Any three, [1] each: the USA was capitalist and the USSR communist; the USA was a democracy and the USSR a one-party state; the USSR wanted a buffer zone of friendly states in eastern Europe; the USA wanted free elections and free trade; the USA had the atomic bomb; they disagreed over the future of Germany and reparations.
 
-**2.** Any three, [1] each: it supplied West Berlin by air during the Soviet blockade; it lasted from June 1948 to May 1949 (the Blockade ended in May 1949); American and British aircraft flew in food, fuel and other goods; planes landed at short intervals day and night; it showed western determination without using force; it increased support for a separate West German state and NATO.
+**2.** Any three, [1] each: it supplied West Berlin by air during the Soviet blockade; it began in June 1948 and flights continued to 30 September 1949, after the Blockade ended in May 1949; American and British aircraft flew in food, fuel and other goods; planes landed at short intervals day and night; it showed western determination without using force; it increased support for a separate West German state and NATO.
 
 **3.** Any three, [1] each: North Korea invaded South Korea in June 1950; the UN sent a force, mostly American, under General MacArthur; China entered the war when UN forces approached its border; the war became a stalemate near the 38th parallel; Truman dismissed MacArthur in 1951; an armistice in July 1953 left Korea divided.
 

@@ -67,6 +67,11 @@ the wider topic is in the
 | Lower | Braided channel | Heavy load and seasonal flow | Indus in the plains |
 | Mouth | Delta | Sediment deposited at the sea | Indus delta, with mangroves |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-rivers-and-glaciers--01-landforms-by-course.webp" width="900" height="668" alt="Flow from upper course to mouth: upper course V-shaped valleys, gorges and interlocking spurs; middle and lower course meanders and oxbow lakes; lower course flood plains, levees and braided channels; mouth the Indus delta." loading="lazy">
+  <figcaption>Name the landform, the process that forms it and a Pakistani example.</figcaption>
+</figure>
+
 ## Glaciers
 
 - **Formation:** snow compressed into **firn**, then **glacier ice**.

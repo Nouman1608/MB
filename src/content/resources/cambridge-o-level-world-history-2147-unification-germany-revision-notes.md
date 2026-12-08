@@ -54,6 +54,11 @@ exam practice, use the [Germany practice questions](/resources/cambridge-o-level
 - Against: Prussian industry and the Zollverein, Roon's army reforms, Moltke's generalship, the mistakes of Austria
   and France, nationalism in the south, non-intervention of Russia and Britain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-unification-germany--01-three-wars.webp" width="900" height="639" alt="Flow of three wars: 1864 against Denmark over Schleswig-Holstein, taking the duchies; 1866 against Austria, excluding it from Germany; 1870-71 against France, bringing the southern states in, creating the German Empire and taking Alsace and much of Lorraine." loading="lazy">
+  <figcaption>Denmark in 1864, Austria in 1866 and France in 1870-71: three wars, three results.</figcaption>
+</figure>
+
 ## Timeline to learn
 
 | Date | Event |

@@ -89,6 +89,11 @@ The election was therefore significant in three ways: it was the **trigger** for
 Carolina in December 1860; it showed the **sectional division of politics** was complete; and it placed in power a
 president who would refuse to let the Union break up, so secession led to war rather than separation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-us-civil-war--01-road-to-war.webp" width="900" height="691" alt="Timeline of crises from the Missouri Compromise in 1820 through the Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Dred Scott, John Brown, the election of Lincoln, secession and Fort Sumter in April 1861." loading="lazy">
+  <figcaption>Crises over slavery led up to the election of Lincoln, secession and then the first fighting at Fort Sumter.</figcaption>
+</figure>
+
 ## Why was the North able to win?
 
 The North's resources are well known, but the exam rewards explaining *why the South could not overcome them*. Five

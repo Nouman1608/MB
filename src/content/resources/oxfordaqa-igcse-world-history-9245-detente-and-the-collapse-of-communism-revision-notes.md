@@ -49,6 +49,11 @@ featured: false
 | July 1991 | START treaty |
 | December 1991 | Gorbachev resigns; USSR ends |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-detente-and-the-collapse-of-communism--01-four-phases.webp" width="900" height="598" alt="Flow of four phases: détente from 1969 to 1979 with ABM, SALT I and Helsinki; collapse from late 1979 with Afghanistan, boycotts and SDI; the return of détente from 1985 with summits and the INF Treaty; and the end of the Cold War from 1989 to 1991." loading="lazy">
+  <figcaption>Détente, its collapse, its return and the end of the Cold War.</figcaption>
+</figure>
+
 ## Reasons for détente
 
 | State | Motive |

@@ -65,6 +65,11 @@ practice is in the [Hitler's foreign policy practice questions](/resources/cambr
 - Better rearmed by 1939; public opinion hardened.
 - German invasion of Poland on 1 September; ultimatum ignored; war declared on 3 September.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-hitlers-foreign-policy--01-factors-for-war.webp" width="900" height="711" alt="Concept diagram of factors behind war in 1939: Hitler's aims and actions, the consequences of the Treaty of Versailles, the failures of the League, appeasement and the Nazi-Soviet Pact, all pointing to war in September 1939." loading="lazy">
+  <figcaption>Five factors to weigh in a 'how far was Hitler to blame' answer.</figcaption>
+</figure>
+
 ## Timeline to learn
 
 | Date | Event |

@@ -57,6 +57,11 @@ Test yourself with the [Revolutions of 1848 practice questions](/resources/cambr
 | Jul-Aug 1849 | Italy | French troops end Roman Republic; Venice surrenders |
 | Aug 1849 | Hungary | Defeated by Austria with Russian help |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-revolutions-1848--01-gains-and-outcomes.webp" width="900" height="653" alt="Table for France, the Austrian Empire, Italy and Germany showing the early gains of 1848 and what had happened by the end of 1848 or in 1849." loading="lazy">
+  <figcaption>Quick concessions in spring 1848 were mostly reversed, although some changes lasted.</figcaption>
+</figure>
+
 ## Key people
 
 | Person | Role |

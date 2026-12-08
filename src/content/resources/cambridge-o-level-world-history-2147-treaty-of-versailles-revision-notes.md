@@ -54,6 +54,11 @@ for exam practice, use the [Treaty of Versailles practice questions](/resources/
 - No: Keynes's *The Economic Consequences of the Peace* (1919); German rejection of war guilt; French critics who
   thought it too weak.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-treaty-of-versailles--01-aims-and-compromises.webp" width="900" height="641" alt="Diagram showing the aims of Wilson, Clemenceau and Lloyd George, which clashed, leading to compromises on the Rhineland, Danzig, Upper Silesia and reparations." loading="lazy">
+  <figcaption>The aims of Wilson, Clemenceau and Lloyd George clashed, so the Treaty contained compromises.</figcaption>
+</figure>
+
 ## The terms by category
 
 | Category | Terms |

@@ -83,6 +83,11 @@ Passed with the support of all the main parties, the 18th Amendment was the larg
   Leader of the Opposition.
 - **Third term.** The bar on anyone serving a third term as Prime Minister was removed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-eighteenth-amendment-and-2013-elections--01-eighteenth-amendment.webp" width="900" height="551" alt="Concept diagram of the 18th Amendment in four areas: President and Prime Minister, the provinces, rights and the constitution, and judges." loading="lazy">
+  <figcaption>The 18th Amendment shifted power to the Prime Minister and parliament and devolved subjects to the provinces.</figcaption>
+</figure>
+
 ### The 19th Amendment (2010-11)
 
 The Supreme Court raised concerns about the new method of appointing judges. Parliament responded

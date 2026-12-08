@@ -64,6 +64,11 @@ Cyclones form only where several conditions occur together.
 6. Steering winds move the cyclone across the sea. Over land or cooler water it loses its supply of
    heat and moisture, and friction slows the winds, so it weakens.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-tropical-cyclones--01-formation-steps.webp" width="900" height="664" alt="Six-step flow: warm sea evaporates water; warm moist air rises creating low pressure; condensation releases latent heat; air spirals inward anticlockwise; a calm eye and a violent eye wall form; over land or cool water the cyclone weakens." loading="lazy">
+  <figcaption>The six steps of cyclone formation in the northern hemisphere.</figcaption>
+</figure>
+
 ## Why the Arabian Sea's season is unusual
 
 Cyclones over the Arabian Sea occur mainly in two periods: **before the monsoon (May and June)** and

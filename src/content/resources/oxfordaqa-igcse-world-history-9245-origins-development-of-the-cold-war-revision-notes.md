@@ -77,10 +77,15 @@ featured: false
 
 - 1948: western zones merge; new currency.
 - **Blockade** (June 1948): Stalin cuts land routes into West Berlin.
-- **Airlift:** supplies by air until May 1949.
+- **Airlift:** supplies by air from June 1948; the Blockade was lifted in May 1949 and flights continued to 30 September 1949.
 - 1949: Federal Republic (May); GDR (October).
 - **NATO** (April 1949): twelve states; collective defence.
 - USSR's atomic bomb (1949).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-origins-development-of-the-cold-war--01-berlin-crisis.webp" width="900" height="679" alt="Flow: western zones merge and introduce a new currency in 1948; Stalin blockades West Berlin in June 1948; the West supplies it by airlift; the blockade ends in May 1949, while flights continue to 30 September 1949. Below, the 1949 results: NATO, the Federal Republic and the German Democratic Republic." loading="lazy">
+  <figcaption>The Blockade was a response to the new currency; the airlift supplied West Berlin, and flights continued to 30 September 1949.</figcaption>
+</figure>
 
 ## 1949-60
 

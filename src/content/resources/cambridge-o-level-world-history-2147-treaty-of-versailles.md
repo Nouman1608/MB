@@ -80,6 +80,11 @@ Wilson gained the League of Nations, written into the Treaty, but at home the Se
 the USA never joined. Clemenceau was criticised in France for being too soft. Each leader went home with less than he
 had promised.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-treaty-of-versailles--01-aims-and-compromises.webp" width="900" height="641" alt="Diagram showing the aims of Wilson, Clemenceau and Lloyd George, which clashed, leading to compromises on the Rhineland, Danzig, Upper Silesia and reparations." loading="lazy">
+  <figcaption>The aims of Wilson, Clemenceau and Lloyd George clashed, so the Treaty contained compromises.</figcaption>
+</figure>
+
 ## The terms
 
 - **Article 231:** Germany accepted responsibility for causing the loss and damage of the war (the "war guilt"

@@ -76,6 +76,11 @@ practice is in the [League of Nations practice questions](/resources/cambridge-o
 | Outcome | Manchukuo; Japan left League; attack on Jehol followed | Addis Ababa captured, May 1936; sanctions dropped, July 1936 |
 | Consequence | Showed aggression by a great power would go unpunished | Destroyed the League's credibility; Italy moved towards Germany |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-league-of-nations-success--01-six-test-cases.webp" width="900" height="696" alt="Six League of Nations cases. Successes: Aaland Islands 1920-21 and Bulgaria 1925. Failures: Vilna 1920, Corfu 1923, Manchuria 1931-33 and Abyssinia 1935-36, each with the reason." loading="lazy">
+  <figcaption>Two successes and two failures in the 1920s disputes, then failure in both great crises of the 1930s.</figcaption>
+</figure>
+
 ## Key dates
 
 | Date | Event |

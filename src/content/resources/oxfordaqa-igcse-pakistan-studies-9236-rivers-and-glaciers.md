@@ -100,6 +100,11 @@ during floods, where it enters a lake or reservoir, and at the coast.
   The Indus delta is shrinking because dams and barrages hold back water and silt, so less sediment
   reaches the coast and seawater moves inland.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-rivers-and-glaciers--01-landforms-by-course.webp" width="900" height="668" alt="Flow from upper course to mouth: upper course V-shaped valleys, gorges and interlocking spurs; middle and lower course meanders and oxbow lakes; lower course flood plains, levees and braided channels; mouth the Indus delta." loading="lazy">
+  <figcaption>Name the landform, the process that forms it and a Pakistani example.</figcaption>
+</figure>
+
 ## Glacier formation and processes
 
 A glacier forms where more snow falls in winter than melts in summer. Layers of snow are compressed

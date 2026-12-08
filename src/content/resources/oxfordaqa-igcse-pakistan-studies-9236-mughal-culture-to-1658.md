@@ -38,6 +38,11 @@ ruled. Wealth from a large, stable empire paid for buildings, books and artists,
 culture to display power and legitimacy. When you explain a cultural development, ask what it showed
 about the emperor's aims.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-mughal-culture-to-1658--01-three-traditions.webp" width="900" height="644" alt="Three boxes for the Persian, Central Asian Turkic and Indian traditions with arrows into Mughal court culture, followed by examples from literature, music, painting and architecture." loading="lazy">
+  <figcaption>Mughal culture combined Persian, Central Asian Turkic and Indian traditions.</figcaption>
+</figure>
+
 ## Religion
 
 **Babur and Humayun** were Sunni Muslims. Humayun's long exile in Safavid Persia (1540s-1555) brought
