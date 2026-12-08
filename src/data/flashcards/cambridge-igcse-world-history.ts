@@ -119,7 +119,7 @@ export const DECK_CAMBRIDGE_IGCSE_WORLD_HISTORY: FlashcardDeck = {
       { n: 2, f: 'Yalta vs Potsdam (1945)', b: 'Yalta (February): Roosevelt, Churchill and Stalin agreed to divide Germany and to hold free elections in Eastern Europe.\nPotsdam (July-August): Truman and Attlee met Stalin amid growing suspicion, including over Poland and the atomic bomb.' },
       { n: 3, f: 'How did the USSR extend control over Eastern Europe by 1948?', b: 'Through the Red Army’s presence and communist parties that took power step by step, removing rivals ("salami tactics"), ending with the communist takeover in Czechoslovakia in 1948.' },
       { n: 4, f: 'Truman Doctrine vs Marshall Plan (1947)', b: 'Truman Doctrine: a promise to support free peoples resisting communism (containment).\nMarshall Plan: American economic aid to rebuild Europe, which Stalin saw as dollar imperialism.' },
-      { n: 5, f: 'What was the Berlin Blockade (1948-49), and why did it fail?', b: 'Stalin cut land routes to West Berlin to force the Western powers out. The Berlin Airlift supplied the city by air for nearly a year, and the blockade was lifted in May 1949.' },
+      { n: 5, f: 'What was the Berlin Blockade (1948-49), and why did it fail?', b: 'Stalin cut land routes to West Berlin to force the Western powers out. The Berlin Airlift supplied the city by air; the blockade was lifted in May 1949, and the flights continued to September 1949.' },
       { n: 6, f: 'NATO vs the Warsaw Pact', b: 'NATO (1949): the Western military alliance led by the USA.\nWarsaw Pact (1955): the Soviet-led alliance of Eastern European states.' },
     ]),
     ...sub(OPB, 'containment-communism-0470', '2.5', [
