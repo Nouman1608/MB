@@ -17158,3 +17158,10 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Cookie banner.** From 640px the button rises above the banner by the banner's height (`--mb-fab-lift`, set by a ResizeObserver on `[data-consent-banner]`, 0 once it is hidden or removed). Phones keep the D-439 layout.
 - **Motion.** The button fades and drops 12px over 200ms when it hides. With reduced motion on, the global rule (D-557) keeps the 200ms fade and drops the movement: translate and scale are not in its transition list, so the 12px drop and the hover grow are instant.
 - **Unchanged.** Size, colour, label, prefilled message and GA4 `whatsapp_click` tracking.
+
+## D-560 - OQ-10 closed: Cambridge Psychology reviewer and 9990 syllabus were already in place (8 Dec 2026)
+
+- **Owner, 8 Dec 2026:** "Miss kanwal Aslam is the psychology teacher", and approved fetching the 2027-2029 Cambridge 9990 syllabus.
+- **Checked.** Both parts of OQ-10 were already done after the question was written (15 Nov, D-465): the reviewer profile `src/content/authors/kanwal-aslam.md` (Psychology on AQA, OxfordAQA, Cambridge and IB; D-477, 16 Nov) and the 2027 record as `current`, with 2028-2030 in `KNOWN_OTHER_SERIES` as `future` (D-498, 18 Nov). Cambridge publishes 9990 for 2027 and for 2028-2030; there is no 2027-2029 edition, so nothing was fetched.
+- **Changed.** `OPEN_QUESTIONS.md`: OQ-10 moved to the answered table as A14. No profile, taxonomy or resource file changed.
+- **OQ-7 still open.** The owner saved the IB DP Biology and Chemistry guides in `Papers 2025/study guides` on the laptop (8 Dec). They could not be read from here yet, so the source manifest has no entry for them.
