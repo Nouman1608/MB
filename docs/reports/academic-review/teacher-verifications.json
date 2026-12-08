@@ -14,7 +14,7 @@
       "findings": "what was found, including 'no errors'",
       "corrections": "commits or descriptions of corrections required/made ([] if none)",
       "approval": "approved | approved-after-corrections | changes-requested",
-      "evidence": "where the teacher's own record is kept (e.g. signed form reference, email date); never a placeholder",
+      "evidence": "where the approval is evidenced: the teacher's own note, an email date, or the owner's report in a project working session that the teacher reviewed and approved the page (enough on its own; no signed copy needed, owner decision D-561, 8 Dec 2026); never a placeholder",
       "contentSha256": "sha256 of the resource as checked: LF line endings, without the reviewNote, featured and order frontmatter lines (npm run qa:review-pack prints it). Added by D-465: a later edit makes the approval stale (REVERIFICATION_REQUIRED in the Academic QA scorecard)."
     }
   },
@@ -96,6 +96,23 @@
       "approval": "approved",
       "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 18 Nov 2026, after PR 204 merged: \"the teacher has rechecked 4(b), mark it reviewed\". Kanwal Aslam re-checked the replaced 4(b) mark guidance (a summary of Cambridge Table B); the rest of the page is byte-identical to the version she approved under D-502. The AI system that recorded this did not see the teacher's own note. If a dated note from the teacher is later produced, cite it here by replacing this record with a new one.",
       "contentSha256": "6ba404edf47d64d2a2bea90560bb8cc024f25942a699cfeefeb7436967ad2f1c"
+    },
+    {
+      "resource": "igcse-chemistry-0620-elements-atomic-structure-and-isotopes",
+      "reviewer": "farhat-ul-ain-sehgal",
+      "board": "cambridge",
+      "syllabusCode": "0620",
+      "syllabusSeries": "2026-2028",
+      "date": "2026-12-08",
+      "scope": "whole page",
+      "sources": [
+        "https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf"
+      ],
+      "findings": "No error was reported to the AI system. This is a second, independent check of the page beside the credited teacher's (nouman-ahmed, 22 Nov 2026), done on the page text as it is live, with the corrected boron/magnesium figure (QA-0020).",
+      "corrections": [],
+      "approval": "approved",
+      "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 8 Dec 2026 (9 Dec, Pakistan time): \"she has reviewed and approved\", in answer to the review form for this page sent to Farhat ul Ain Sehgal that day. Under D-561 the owner's report is enough; no signed copy was asked for.",
+      "contentSha256": "1e0a36a5473da04e27efd72ed51c94d10ced68090f57475ef83528545ece268a"
     }
   ]
 }

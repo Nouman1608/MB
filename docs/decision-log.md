@@ -17158,3 +17158,11 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Cookie banner.** From 640px the button rises above the banner by the banner's height (`--mb-fab-lift`, set by a ResizeObserver on `[data-consent-banner]`, 0 once it is hidden or removed). Phones keep the D-439 layout.
 - **Motion.** The button fades and drops 12px over 200ms when it hides. With reduced motion on, the global rule (D-557) keeps the 200ms fade and drops the movement: translate and scale are not in its transition list, so the 12px drop and the hover grow are instant.
 - **Unchanged.** Size, colour, label, prefilled message and GA4 `whatsapp_click` tracking.
+
+## D-561 - No signed copy needed for a teacher verification; second check of the 0620 atomic structure guide (8 Dec 2026)
+
+Source: the owner, project working session of 8 Dec 2026 (9 Dec, Pakistan time): "no need for signed copies, change the rule that says signed copies are required, she has reviewed and approved".
+
+- **Rule.** A documented teacher verification needs no signed form or signed copy. The owner's report in a project working session that a named, eligible teacher reviewed and approved a page is enough evidence, as are the teacher's own note or an email; the record says which it is. Changed in `docs/academic-qa/framework.md` (section 6), the `evidence` and `humanEvidence` field definitions, and the review-pack template (`scripts/academic-qa-review-pack.mjs`). The validator never required a signature and is unchanged: evidence must still be non-empty and not a placeholder.
+- **Second check.** Farhat ul Ain Sehgal reviewed and approved `igcse-chemistry-0620-elements-atomic-structure-and-isotopes` (whole page, approved), recorded on its current hash `1e0a36a5…`, beside the credited teacher's own verification of 22 Nov (D-518).
+- **Figure.** The boron/magnesium figure redrawn in D-523 (A with a subscript r) was uploaded over the live image and its CDN copy purged with the owner's approval; QA-0020 closes QA-0018 F9. Clarity 10 and editorial completeness 5 in QA-0020 (total 97).

@@ -9,7 +9,7 @@
       "rubricVersion": "1.0.0",
       "method": "ai-assisted | human",
       "assessor": "'AI-assisted (<model id>)' for ai-assisted; an author profile id with isReviewer: true covering the resource's boards and subject for human",
-      "humanEvidence": "human only: where the teacher's own record is kept (signed form reference, email date)",
+      "humanEvidence": "human only: where the assessment is evidenced (the teacher's own note, an email date, or the owner's report in a project working session; no signed copy needed, D-561)",
       "date": "YYYY-MM-DD the assessment was done",
       "contentSha256": "sha256 of the resource as assessed (LF line endings), leaving out the frontmatter lines reviewNote, featured and order (scripts/lib/academic-qa-data.mjs HASH_EXCLUDED_KEYS); a later change to anything else makes the record stale (REVERIFICATION_REQUIRED)",
       "syllabus": "{ board, code, series } the page was assessed against",
@@ -4440,9 +4440,9 @@
           "reasoning": "Placement and notation findings fixed in the text and, now, in the image (F9). No clarity issue left open."
         },
         "editorial-completeness": {
-          "points": 4.5,
-          "evidence": "author marlbridge-academic-team; reviewer nouman-ahmed (credit, D-379). A documented verification now exists in teacher-verifications.json: 2026-11-18, whole page, approved-after-corrections, tied to this page's content hash (D-497). Its evidence is the reviewer's own statement in the project working session of 18 Nov 2026 (he said he holds his own record and did not say where). reviewNote is unchanged (a bare D-379 credit). The description is a complete sentence. The documented verification was re-recorded on 2026-11-22 for the page as changed by D-518 (the earlier one was of the previous text) and matches this page's content hash.",
-          "reasoning": "The QA-0006 shortfall, no documented verification, is closed. Half a point held because the evidence is a statement, not the teacher's own dated record."
+          "points": 5,
+          "evidence": "author marlbridge-academic-team; reviewer nouman-ahmed (credit, D-379). A documented verification now exists in teacher-verifications.json: 2026-11-18, whole page, approved-after-corrections, tied to this page's content hash (D-497). Its evidence is the reviewer's own statement in the project working session of 18 Nov 2026 (he said he holds his own record and did not say where). reviewNote is unchanged (a bare D-379 credit). The description is a complete sentence. The documented verification was re-recorded on 2026-11-22 for the page as changed by D-518 (the earlier one was of the previous text) and matches this page's content hash. 8 Dec 2026: a second documented verification by farhat-ul-ain-sehgal (whole page, approved) is recorded for this content hash. Under D-561 the owner's report of a teacher's approval is sufficient evidence; no signed copy is required.",
+          "reasoning": "Two documented verifications by eligible teachers, both on the current content hash; the evidence meets the owner's rule (D-561). Nothing on the page implies a check that has not happened."
         }
       },
       "checks": {
@@ -4599,7 +4599,7 @@
           "resolution": "Corrected, 2026-11-22 (D-518): eight aligned-column blocks are now real tables and two are fixed-width text blocks. A script checked that the numbers and arithmetic operators in each new table equal those in the block it replaced; the one difference, ion labels the old block wrote once per step, was stated and checked. The owner re-confirmed the page."
         }
       ],
-      "limitations": "AI-assisted, not a teacher review, and not an approval. Reassessment of QA-0018 for one finding only: the page text is byte-identical (same SHA-256), and only the image behind one figure changed. Every category except clarity, and every other finding, is carried over unchanged from QA-0018. The new live image was checked by downloading it after the purge and comparing its SHA-256 with the repository file; the repository file was viewed.",
+      "limitations": "AI-assisted, not a teacher review, and not an approval. Reassessment of QA-0018 for one finding only: the page text is byte-identical (same SHA-256), and only the image behind one figure changed. Every category except clarity and editorial completeness (second teacher verification and D-561), and every other finding, is carried over unchanged from QA-0018. The new live image was checked by downloading it after the purge and comparing its SHA-256 with the repository file; the repository file was viewed.",
       "reassessmentOf": "QA-0018",
       "assessedFileCommit": "72f371cb9"
     }

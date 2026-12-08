@@ -111,6 +111,8 @@ All of these are internal. Validator rule [Q9] fails the build if a page, compon
 
 Restrictions: nobody records approval on a teacher's behalf. Being eligible is not the same as being assigned or having accepted. No record is backdated. A teacher credit (kind C) is never converted into a verification (kind E). The validator rejects records that break these rules.
 
+Evidence of approval (owner decision, D-561, 8 Dec 2026): no signed form or signed copy is required. The owner's report in a project working session that a named, eligible teacher reviewed and approved the page is enough evidence for a verification record, as are the teacher's own note or an email. The record says which it is.
+
 ## 7. Risk-based queue
 
 Lower tier = sooner. The tier is decided by the first rule that matches:
