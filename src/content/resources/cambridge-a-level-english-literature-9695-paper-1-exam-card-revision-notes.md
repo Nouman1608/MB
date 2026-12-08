@@ -33,6 +33,11 @@ featured: false
 | Allowed | No set texts; no dictionaries |
 | Weight | 50 per cent of AS Level; 25 per cent of A Level |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-english-literature-9695-paper-1-exam-card-revision-notes--01-paper-1-structure.webp" width="900" height="666" alt="Paper 1 is 2 hours and 50 marks with no copies of set texts or dictionaries allowed. Section A Drama and Section B Poetry are 25 marks each: one question from each, choosing (a) or (b), where (b) is based on a passage or poem on the paper. AO1 to AO4 are 25 per cent each. Paragraph check: point, evidence, named choice, effect, link to the question." loading="lazy">
+  <figcaption>One drama answer and one poetry answer, 25 marks each.</figcaption>
+</figure>
+
 ## Assessment objectives (each 25 per cent of the paper)
 
 - **AO1** Knowledge and understanding, with appreciation of relevant contexts

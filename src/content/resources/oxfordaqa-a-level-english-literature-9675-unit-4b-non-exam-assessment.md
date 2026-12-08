@@ -107,6 +107,11 @@ For an essay of about 1,400 words, a possible plan is (a suggestion):
 
 Each body section can follow this pattern: **claim**, **evidence** from the text, **method** and its effect, **context** where relevant to the text, and an **alternative reading**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-unit-4b-non-exam-assessment--01-essay-plan.webp" width="900" height="492" alt="A suggested essay of about 1,400 words drawn to scale: introduction 120 words, four sections of 290 words each and conclusion 120 words. Each section follows claim, evidence, method and effect, context, alternative reading and link to the task. There are two essays of 1,250 to 1,500 words, 25 marks each." loading="lazy">
+  <figcaption>A suggested word plan; each essay must stay within 1,250 to 1,500 words.</figcaption>
+</figure>
+
 ### Worked example: building a paragraph
 
 Imagine the poem "Hand-me-downs" (the original poem from the [Unit 4a guide](/resources/oxfordaqa-a-level-english-literature-9675-unit-4a-examination/)) is one of the poems in a single-author collection. The task is the childhood example above.

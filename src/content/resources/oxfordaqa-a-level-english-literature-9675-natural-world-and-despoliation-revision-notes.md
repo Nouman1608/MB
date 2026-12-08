@@ -46,6 +46,11 @@ the full discussion and a model paragraph are in the
 | Victim | Human action damages the place | "Nutting", "A Brook in the City" |
 | Indifferent force | Nature ignores or defeats human hopes | "The Convergence of the Twain", "The Wood-Pile" |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-natural-world-and-despoliation--01-four-relationships.webp" width="900" height="627" alt="Nature as teacher shapes mind and conscience (Tintern Abbey); as mirror it reflects mood, loss or an age (Neutral Tones, Desert Places, The Darkling Thrush); as victim it is damaged by people (Nutting, A Brook in the City); as indifferent force it ignores or defeats human hopes (The Convergence of the Twain, The Wood-Pile)." loading="lazy">
+  <figcaption>Use the relationship as the shared question that links your poems.</figcaption>
+</figure>
+
 ## Key poems by poet
 
 **Wordsworth**

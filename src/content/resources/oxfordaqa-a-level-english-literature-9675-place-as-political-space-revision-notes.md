@@ -47,6 +47,11 @@ The full explanation and a model paragraph are in the
 | Who names it? | Maps, signs, official titles, histories |
 | What does it stand for? | A room or building as a nation, empire or market |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-place-as-political-space--01-five-questions-of-place.webp" width="900" height="556" alt="Five questions for reading a place politically: who owns it, who governs it, who may enter, who names it and what it stands for, each with details to look for such as deeds, police, gates, maps, or a building standing for a nation." loading="lazy">
+  <figcaption>Anchor every point about power in a specific place and how it is written.</figcaption>
+</figure>
+
 ## Methods that politicise place
 
 - **Juxtaposition**: rich beside poor, metropolis beside colony.

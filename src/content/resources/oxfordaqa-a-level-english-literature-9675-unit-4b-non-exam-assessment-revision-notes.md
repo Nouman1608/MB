@@ -93,6 +93,11 @@ Childhood. War. Women and men. Race, class and culture. They are not prescribed 
 
 **Claim. Evidence. Method and effect. Context. Alternative reading. Link to the task.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-unit-4b-non-exam-assessment--01-essay-plan.webp" width="900" height="492" alt="A suggested essay of about 1,400 words drawn to scale: introduction 120 words, four sections of 290 words each and conclusion 120 words. Each section follows claim, evidence, method and effect, context, alternative reading and link to the task. There are two essays of 1,250 to 1,500 words, 25 marks each." loading="lazy">
+  <figcaption>A suggested word plan; each essay must stay within 1,250 to 1,500 words.</figcaption>
+</figure>
+
 ## Mark bands (out of 25 for each essay)
 
 | Band | Marks | Words that describe it |

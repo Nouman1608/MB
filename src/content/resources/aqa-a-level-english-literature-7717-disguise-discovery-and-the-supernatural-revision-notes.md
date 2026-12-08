@@ -38,6 +38,11 @@ explain away.
 
 Always ask: who knows, who does not, and what does the audience know?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-disguise-discovery-and-the-supernatural--01-disguise-to-discovery.webp" width="900" height="598" alt="Sequence: disguise or concealment opens a gap between identity and appearance, escape moves a character out of danger or ordinary rules, discovery closes the gap and allows resolution. The supernatural sits alongside, adding the unexplained. At every stage ask who knows, who does not and what the audience knows." loading="lazy">
+  <figcaption>Place any moment in the sequence, then ask who knows what.</figcaption>
+</figure>
+
 ## Disguise by type
 
 | Type | Example | What it reveals |
@@ -78,7 +83,7 @@ Escapes are comic when narrow, undignified or overtaken by discovery.
 | Mistaken identity | Confusion caused by one character being taken for another |
 | Recognition (anagnorisis) | Discovery of true identity; in comedy it brings joy |
 | Recognition token | An object that proves identity, such as the handbag |
-| Breeches role | A female character disguised as a man |
+| Breeches role | A part an actress plays in male dress: a disguised woman or a male character |
 | Mock-heroic | Treating a trivial subject in grand style, as in the cockerel's dream debate |
 | Farce | Comedy of improbable action and near-collision |
 | Go-between | A character who carries messages between lovers |

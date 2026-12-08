@@ -82,6 +82,11 @@ paragraphs) → conclusion drawing both together.
 Either is acceptable. Sequential is easier to control; integrated can produce a more developed
 argument.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-poetry-and-short-story-coursework--01-sequential-or-integrated.webp" width="900" height="822" alt="Sequential structure: introduction, piece one, linking sentence, piece two, conclusion drawing both together. Integrated structure: introduction, three aspects each covering both pieces, conclusion. Sequential is easier to control; integrated can give a more developed argument. Comparison is not required." loading="lazy">
+  <figcaption>Both structures need one shared argument across the pieces.</figcaption>
+</figure>
+
 ## Writing about short stories rather than poems
 
 - Treat each story's **whole shape**: opening, turning point and ending, since the syllabus expects

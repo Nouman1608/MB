@@ -46,6 +46,11 @@ The terms overlap. Retribution means punishment as repayment for a wrong; it can
 private. Justice is broader, including fairness to victims and the innocent as well as punishment of
 the guilty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-punishment-and-justice--01-four-kinds-of-justice.webp" width="900" height="737" alt="Legal justice through courts and police, for example Oliver Twist; divine or supernatural justice through God, spirits or fate, for example The Rime of the Ancient Mariner; private justice through an avenger or detective, for example The Murder of Roger Ackroyd; internal justice through conscience, for example Poe’s compulsive confessors." loading="lazy">
+  <figcaption>Ask who punishes, whether the law appears and whether order is restored.</figcaption>
+</figure>
+
 ## Key questions
 
 - Is the criminal punished, and by whom?

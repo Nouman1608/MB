@@ -61,6 +61,11 @@ carefully and answer the aspect named.
 6. **Space and movement.** Who may enter which room, street or country; who serves and who is
    served; who migrates and who stays.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-representations-of-race-class-culture--01-six-things-to-look-for.webp" width="900" height="574" alt="Six things to look for: viewpoint (inside or outside the group), markers such as clothes and food, voice and dialect, the gaze, stereotype repeated or broken, and space, meaning who enters, serves, moves or stays." loading="lazy">
+  <figcaption>Each feature is a question about how the text builds its picture of people.</figcaption>
+</figure>
+
 ## Reading the date and other information
 
 In 4a the unseen text is usually given with an author and date of first publication. Use it

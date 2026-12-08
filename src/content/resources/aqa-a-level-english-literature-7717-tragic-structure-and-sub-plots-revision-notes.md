@@ -55,6 +55,11 @@ Treat each pair as a claim to test. Some texts begin in disorder; some resolutio
 | "The Convergence of the Twain" | Two movements meeting | Form enacts the collision it describes |
 | "'Out, out…'" | Sudden fall, abrupt ending | The survivors turning back to their affairs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-tragic-structure-and-sub-plots--01-structural-shapes.webp" width="900" height="800" alt="Four schematic tragic shapes. Othello rises to a central hinge at Act 3 Scene 3. King Lear runs a double plot, Lear and Gloucester, that converges through Edmund. Richard II is a see-saw: Richard falls as Bolingbroke rises. La Belle Dame Sans Merci is circular: the ending returns to the opening." loading="lazy">
+  <figcaption>Name the shape, then say what it makes the audience or reader feel and when.</figcaption>
+</figure>
+
 ## What a sub-plot does
 
 1. **Mirror**: repeats the main pattern so the theme becomes general (Gloucester and his sons).

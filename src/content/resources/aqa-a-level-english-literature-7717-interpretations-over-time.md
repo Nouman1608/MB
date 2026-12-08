@@ -65,6 +65,11 @@ Two interpretations can differ for several reasons, and only some of them meet t
 The safest approach is to identify at least two **moments** in a text's reception and explain why
 readers at each moment saw the text differently.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-interpretations-over-time--01-what-counts-over-time.webp" width="900" height="918" alt="Counts: a first-reception reading set against a later one; a reading from a critical movement that arose after the text, with the change explained; a later rewriting used as evidence of changed reading. Does not count: two modern critics who disagree, on their own, or a list of critics with no explanation of change. Paragraph frame: reading and moment, why, later reading and moment, what changed, your judgement." loading="lazy">
+  <figcaption>The difference must come from different moments in the text’s reception, and you must explain the change.</figcaption>
+</figure>
+
 ## Moments of reception
 
 A useful frame for most texts written before the late twentieth century:

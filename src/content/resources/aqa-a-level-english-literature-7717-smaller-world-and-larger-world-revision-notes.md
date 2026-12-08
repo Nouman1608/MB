@@ -40,6 +40,11 @@ cover the whole option.
 
 Trace a line through at least two levels in every answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-smaller-world-and-larger-world--01-levels-of-organisation.webp" width="900" height="569" alt="Four levels of organisation: domestic (home, marriage, family), workplace (factory, mill, bank, farm), local government (town, parish, village, landowner) and national government (court, state, regime, war). A chain of cause in Hard Times runs from Gradgrind’s schoolroom to Coketown’s factories to Parliament, and the same philosophy damages the Gradgrind family and Louisa’s marriage." loading="lazy">
+  <figcaption>Connect a smaller world to a larger one, and name the method that links them.</figcaption>
+</figure>
+
 ## Six methods that connect scales
 
 | Method | Definition | Example |
@@ -127,7 +132,8 @@ Trace a line through at least two levels in every answer.
 4. Falstaff and Hal take turns playing the king and the prince in Act 2 Scene 4, staging a mock
    court.
 5. Gradgrind's schoolroom of facts shapes the minds that run Coketown's factories, and Gradgrind
-   enters Parliament; the same philosophy damages Louisa's marriage at home.
+   enters Parliament; the same philosophy damages the Gradgrind family and Louisa's
+   marriage.
 6. It makes the state's control of reproduction a domestic ritual inside one household.
 7. It places Offred's account in a larger history and questions how scholarship treats individual
    suffering.

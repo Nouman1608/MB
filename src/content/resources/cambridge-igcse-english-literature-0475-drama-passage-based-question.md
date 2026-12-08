@@ -59,6 +59,11 @@ Begin with two sentences that place the moment. Ask:
 This is not a summary of the plot. It is a lens: it tells the examiner why the details you analyse
 are significant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-drama-passage-based-question--01-passage-method.webp" width="900" height="597" alt="Place the extract in two sentences: what has the audience just seen, who knows what, and what kind of moment it is. Then split the extract into two or three stages, mark the turning point and read to the last lines. Build each point as point, quotation, method, effect on the audience and link to the key word." loading="lazy">
+  <figcaption>Place the moment briefly, then analyse this extract as something performed.</figcaption>
+</figure>
+
 ## Step 2: read the extract as a performance
 
 A play is written to be watched and heard. As you annotate, picture the stage.

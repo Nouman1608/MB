@@ -48,6 +48,11 @@ out**. Five questions open almost any setting:
 Political does not mean only governments and elections. In Unit 2 it includes empire, migration law,
 property development, class hierarchy inside a house and the politics of race in a city.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-place-as-political-space--01-five-questions-of-place.webp" width="900" height="556" alt="Five questions for reading a place politically: who owns it, who governs it, who may enter, who names it and what it stands for, each with details to look for such as deeds, police, gates, maps, or a building standing for a nation." loading="lazy">
+  <figcaption>Anchor every point about power in a specific place and how it is written.</figcaption>
+</figure>
+
 ## Methods that make place political
 
 - **Juxtaposition of spaces.** Two places side by side expose an inequality: a mansion beside a slum,

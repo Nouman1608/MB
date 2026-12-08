@@ -62,6 +62,11 @@ distraction from "the real story" misses how the playwright designed the tragedy
 When you write about a sub-plot, name which job it is doing at that moment. Most strong paragraphs
 use one or two of these, not all five.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-plots-and-sub-plots--01-five-jobs-of-a-sub-plot.webp" width="900" height="656" alt="Five jobs of a sub-plot: mirror repeats the tragic error; contrast or parody shows a nobler, lower or comic version; complicate makes sub-plot characters causes; widen the damage shows suffering beyond the hero; pace and feeling delays, builds suspense or releases tension. Each has a question to ask." loading="lazy">
+  <figcaption>Name the job the sub-plot is doing at that moment instead of retelling it.</figcaption>
+</figure>
+
 ## The five Section A plays
 
 **King Lear.** Gloucester's story runs closely alongside Lear's. Both fathers misjudge which child

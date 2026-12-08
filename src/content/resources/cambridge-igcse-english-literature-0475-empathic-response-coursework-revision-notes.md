@@ -76,6 +76,11 @@ The two levers are **voice** and **detail**.
 5. **Shape the piece:** reaction → memory → struggle → where the character ends.
 6. **Check consistency:** the ending must fit what happens next in the text.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-empathic-response-coursework--01-planning-and-shape.webp" width="900" height="631" alt="Before drafting: choose the moment, fix what the character knows and does not know, make a voice sheet and select five or six details. Shape the piece as reaction, memory, struggle and where the character ends. Check that the ending fits what happens next in the text." loading="lazy">
+  <figcaption>A strong piece moves somewhere while staying inside what the character knows.</figcaption>
+</figure>
+
 ## What a high-level piece shows
 
 - A voice recognisable as **this** character and no other.
