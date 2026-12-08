@@ -17,7 +17,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the names, relationships and facts given for each person in these notes. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the names, relationships and facts given for each person in these notes. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-12-08: Abu Talib's faith given as the Sunni view, with the Shi'a view beside it (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -171,7 +171,7 @@ al-Zubayr ibn al-Awwam (RA) · Abd al-Rahman ibn Awf (RA) · Sa'd ibn Abi Waqqas
 ## Exam traps
 
 - A caliph question in Paper 1 means **before 632**; conquests and government are Paper 2.
-- **Abu Talib** protected the Prophet (pbuh) but is not counted among the Companions who accepted Islam.
+- **Abu Talib** protected the Prophet (pbuh). Sunni Muslims hold that he did not accept Islam; Shi'a Muslims hold that he believed. Do not present one view as agreed by all.
 - **Zaynab bint Khuzayma (RA)** and **Zaynab bint Jahsh (RA)** are different wives; **Zaynab** the daughter is
   different again.
 - Name facts, not virtues alone: "Uthman (RA) was generous" needs the well of Ruma or Tabuk.

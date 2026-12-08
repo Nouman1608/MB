@@ -17,7 +17,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the names, relationships and life details of the people covered, including the Shi'a Imams list. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-11-24: (RA) added after Hasan and Husayn."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the names, relationships and life details of the people covered, including the Shi'a Imams list. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-11-24: (RA) added after Hasan and Husayn. 2026-12-08: Abu Talib's faith given as the Sunni view, with the Shi'a view beside it (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -112,7 +112,7 @@ Awf, Sa'd ibn Abi Waqqas (RA), Sa'id ibn Zayd (RA) and Abu Ubayda ibn al-Jarrah 
 at the Prophet's (pbuh) request to handle correspondence; others included Ubayy ibn Ka'b (RA), Ali (RA) and Uthman (RA).
 
 **Major characters of his ministry** (choose by question):
-- **Supporters:** Abu Talib (protector, never accepted Islam); Hamza (RA) (the "Lion of God", martyred at
+- **Supporters:** Abu Talib (protector; Sunni Muslims hold that he never accepted Islam, Shi'a Muslims hold that he believed); Hamza (RA) (the "Lion of God", martyred at
   Uhud); Bilal (RA) (first mu'adhdhin); Mus'ab ibn Umayr (RA) (first teacher sent to Yathrib, martyred at Uhud);
   Zayd ibn Haritha (RA) (freed and adopted by the Prophet (pbuh), the only Companion named in the Qur'an, Sura
   33.37); Salman al-Farsi (RA) (suggested the trench).

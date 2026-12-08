@@ -33,7 +33,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-08
-reviewNote: "2026-11-08 recheck: FAQ added; description brought to 140-160 characters; please re-review; previously reviewed by azam-siddique on 2026-09-29; 2026-11-08: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17)."
+reviewNote: "2026-11-08 recheck: FAQ added; description brought to 140-160 characters; please re-review; previously reviewed by azam-siddique on 2026-09-29; 2026-11-08: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17). 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-09-02
 featured: false
 ---
@@ -130,7 +130,8 @@ key questions in the final stretch of revision.
 - **Occupation of Germany** and the **Berlin Blockade** — the
   flashpoint that hardened the division of Europe. The Soviet blockade
   aimed to force the Western powers out of West Berlin, but the
-  **Berlin Airlift** supplied the city by air for nearly a year,
+  **Berlin Airlift** supplied the city by air until Stalin lifted the
+  blockade in May 1949 (the flights continued to September 1949),
   widely seen as a clear Western victory and Soviet failure — and as
   proof that neither side was yet willing to risk direct military
   conflict over it.
