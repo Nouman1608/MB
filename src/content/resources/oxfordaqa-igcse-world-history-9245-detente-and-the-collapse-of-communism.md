@@ -90,6 +90,11 @@ Nationalism grew in the Soviet republics. In August 1991 hardliners attempted a 
 
 **The effect on the USA.** The USA became the only superpower, with greater influence in the world, though it also faced the problem of defining its role without an opponent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-detente-and-the-collapse-of-communism--01-four-phases.webp" width="900" height="598" alt="Flow of four phases: détente from 1969 to 1979 with ABM, SALT I and Helsinki; collapse from late 1979 with Afghanistan, boycotts and SDI; the return of détente from 1985 with summits and the INF Treaty; and the end of the Cold War from 1989 to 1991." loading="lazy">
+  <figcaption>Détente, its collapse, its return and the end of the Cold War.</figcaption>
+</figure>
+
 ## Writing the answers
 
 **Worked example: a 9-mark answer.**

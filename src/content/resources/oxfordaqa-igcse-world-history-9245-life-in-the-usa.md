@@ -121,6 +121,11 @@ Fear of communism grew with the Cold War. Senator **Joseph McCarthy** claimed in
 - **The media.** Television showed viewers the violence used against peaceful protesters, which won support for civil rights.
 - **Presidents and the federal government.** Eisenhower used troops at Little Rock; Kennedy supported a civil rights bill in 1963; Johnson passed the **Civil Rights Act of 1964** banning discrimination in public places and jobs, the Voting Rights Act of 1965 and the Civil Rights Act of 1968 on housing, passed after King was assassinated in April 1968.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-world-history-9245-life-in-the-usa--01-three-periods.webp" width="900" height="634" alt="Flow of three periods: the Boom of the 1920s, the Depression and New Deal from 1929 to 1945, and post-war America from 1945 to 1968, each with what drove it and who gained less or what limits remained." loading="lazy">
+  <figcaption>Boom, bust and post-war change: learn the key facts and the limits in each period.</figcaption>
+</figure>
+
 ## Writing the answers
 
 **Worked example: a 6-mark answer.**

@@ -145,6 +145,11 @@ of 1864–66, when he worked with Austria before turning on it, and of 1870, whe
 crisis by chance, suits the second view better: he had a clear aim, Prussian dominance of north Germany, and great
 skill in using events.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-unification-germany--01-three-wars.webp" width="900" height="639" alt="Flow of three wars: 1864 against Denmark over Schleswig-Holstein, taking the duchies; 1866 against Austria, excluding it from Germany; 1870-71 against France, bringing the southern states in, creating the German Empire and taking Alsace and much of Lorraine." loading="lazy">
+  <figcaption>Denmark in 1864, Austria in 1866 and France in 1870-71: three wars, three results.</figcaption>
+</figure>
+
 ## Annotated model answer: a (b) question
 
 *Why was the Frankfurt Parliament unable to unify Germany? Explain your answer.*

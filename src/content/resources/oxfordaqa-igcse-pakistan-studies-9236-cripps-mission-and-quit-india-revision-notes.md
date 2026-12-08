@@ -45,6 +45,11 @@ the wider Pakistan movement is in the
 | 8 Aug 1942 | Quit India resolution in Bombay |
 | 9 Aug 1942 | Gandhi and Congress leaders arrested |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-cripps-mission-and-quit-india--01-war-years-timeline.webp" width="900" height="705" alt="Timeline from September 1939 to August 1942: Linlithgow declares India at war, Congress ministries resign, Day of Deliverance, Lahore Resolution, August Offer, fall of Singapore, Cripps Mission, Quit India resolution and arrest of Congress leaders." loading="lazy">
+  <figcaption>British, Congress and Muslim League steps from the declaration of war to Quit India.</figcaption>
+</figure>
+
 ## The August Offer (1940): three points
 
 - More Indians on the Viceroy's Executive Council.
@@ -98,7 +103,7 @@ Muslims could later cite as accepting the principle of Pakistan.
 |---|---|
 | Lord Linlithgow | Viceroy 1936-43; declared war for India; August Offer |
 | Muhammad Ali Jinnah | Called the Day of Deliverance; led League rejection of Cripps |
-| Sir Stafford Cripps | Labour minister who brought the 1942 proposals |
+| Sir Stafford Cripps | War Cabinet minister who brought the 1942 proposals |
 | Gandhi | Rejected Cripps; launched Quit India with "do or die" |
 | A. K. Fazlul Haq | Moved the Lahore Resolution in 1940 |
 | Lord Wavell | Viceroy from 1943; called the Simla Conference in 1945 |

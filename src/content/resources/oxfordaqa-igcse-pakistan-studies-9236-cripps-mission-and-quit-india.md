@@ -66,7 +66,7 @@ The war made Britain need Indian soldiers, supplies and political calm. Several 
 
 In early 1942 Japan captured Singapore and advanced through Burma towards India's eastern border.
 Britain needed Indian support urgently, and the United States pressed for a political settlement.
-The War Cabinet sent **Sir Stafford Cripps**, a Labour minister known to sympathise with Indian
+The War Cabinet sent **Sir Stafford Cripps**, a left-wing minister known to sympathise with Indian
 demands, with new proposals.
 
 **What Cripps offered:**
@@ -118,6 +118,11 @@ inherit power over the whole of India and that Muslims would be dominated; Leagu
   with Congress's challenge, and British officials took the League's claims more seriously.
 - **Independence came closer.** The scale of the rising showed that Britain could not rule India
   indefinitely against Congress opposition once the war was over.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-cripps-mission-and-quit-india--01-war-years-timeline.webp" width="900" height="705" alt="Timeline from September 1939 to August 1942: Linlithgow declares India at war, Congress ministries resign, Day of Deliverance, Lahore Resolution, August Offer, fall of Singapore, Cripps Mission, Quit India resolution and arrest of Congress leaders." loading="lazy">
+  <figcaption>British, Congress and Muslim League steps from the declaration of war to Quit India.</figcaption>
+</figure>
 
 ## Linking forward to 1944-47
 

@@ -79,6 +79,11 @@ In March 1848 rulers across the German states granted reforms. In **Berlin**, st
 
 The Parliament debated for months. It argued over whether Germany should include Austria (*Grossdeutschland*) or exclude it (*Kleindeutschland*). It had no army of its own: when it opposed Denmark over Schleswig-Holstein, Prussia made peace (the armistice of Malmö, August 1848) without its consent. It drew up Fundamental Rights and, in 1849, a constitution, and offered the crown of a united Germany to Frederick William IV. In **April 1849 he refused** a crown offered by an elected assembly. The Parliament broke up in 1849. Meanwhile Frederick William had dissolved the Prussian assembly in December 1848 and imposed his own constitution, which kept power with the king.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-revolutions-1848--01-gains-and-outcomes.webp" width="900" height="653" alt="Table for France, the Austrian Empire, Italy and Germany showing the early gains of 1848 and what had happened by the end of 1848 or in 1849." loading="lazy">
+  <figcaption>Quick concessions in spring 1848 were mostly reversed, although some changes lasted.</figcaption>
+</figure>
+
 ## Answering the focus points
 
 **Did the revolutions have anything in common?** Most shared liberal demands (constitutions, parliaments, a free press), a nationalist element (except in France), a role for the economic crisis, urban leadership by the middle classes and students with support from workers, and a similar timing, breaking out within weeks of Paris. But aims differed: in France the issue was the form of government and the workers' demands; in Italy and Germany unity; in the Austrian Empire independence or autonomy for nationalities, which divided them.

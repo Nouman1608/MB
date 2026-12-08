@@ -53,6 +53,11 @@ Using the table, you can turn a descriptive answer into an analytical one: the m
 
 **The effect of relationships between bystanders.** In **Latané and Rodin's (1969)** study, participants heard a female researcher fall and cry out in pain in the next room. Participants alone helped most often; those with a passive confederate helped least. Pairs of friends helped more often than pairs of strangers, perhaps because friends feel less embarrassed in front of each other and can talk about what is happening. This suggests the effect depends on who the other bystanders are, not just on how many there are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bystanderism--01-decision-model.webp" width="900" height="751" alt="Flow of the five decision stages: notice, interpret, take responsibility, decide how, act. Pluralistic ignorance can block stage two, diffusion of responsibility stage three, and audience inhibition stage five." loading="lazy">
+  <figcaption>Each inhibiting process acts at a particular stage; name the process, not just the bystander effect.</figcaption>
+</figure>
+
 ## The arousal: cost-reward model
 
 Piliavin and colleagues developed the **arousal: cost-reward model** to explain helping in field settings. Seeing someone in distress causes unpleasant arousal, which the bystander is motivated to reduce. The bystander weighs:

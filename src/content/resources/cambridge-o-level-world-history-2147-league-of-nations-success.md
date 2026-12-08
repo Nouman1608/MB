@@ -125,6 +125,11 @@ appealed to the League in person in June 1936; sanctions were dropped in July.
 the Rhineland in March 1936 while attention was on Abyssinia. After 1936 the League played almost no part in the
 crises that led to war.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-world-history-2147-league-of-nations-success--01-six-test-cases.webp" width="900" height="696" alt="Six League of Nations cases. Successes: Aaland Islands 1920-21 and Bulgaria 1925. Failures: Vilna 1920, Corfu 1923, Manchuria 1931-33 and Abyssinia 1935-36, each with the reason." loading="lazy">
+  <figcaption>Two successes and two failures in the 1920s disputes, then failure in both great crises of the 1930s.</figcaption>
+</figure>
+
 ## Annotated model answer: a (c) question
 
 *"The League of Nations failed because of weaknesses in its structure." How far do you agree? Explain your answer.*

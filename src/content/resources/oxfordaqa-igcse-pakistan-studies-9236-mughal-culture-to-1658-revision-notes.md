@@ -36,6 +36,11 @@ the political narrative is in the
 - **Central Asian Turkic:** Babur's heritage and memoir.
 - **Indian:** music, Sanskrit learning, local building styles, Rajput alliances.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-pakistan-studies-9236-mughal-culture-to-1658--01-three-traditions.webp" width="900" height="644" alt="Three boxes for the Persian, Central Asian Turkic and Indian traditions with arrows into Mughal court culture, followed by examples from literature, music, painting and architecture." loading="lazy">
+  <figcaption>Mughal culture combined Persian, Central Asian Turkic and Indian traditions.</figcaption>
+</figure>
+
 ## Religion by reign
 
 | Emperor | Key points |
