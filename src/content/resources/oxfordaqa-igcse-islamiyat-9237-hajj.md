@@ -89,6 +89,11 @@ After sunset pilgrims travel to Muzdalifah, where they pray Maghrib and Isha tog
 
 After the stoning and the sacrifice, men shave their heads or cut their hair short (women trim a small amount). This marks leaving Ihram. Pilgrims then return to Makkah for the second Tawaf, called *Tawaf al-Ifadah*, which is a required part of Hajj. Before leaving Makkah they make a farewell Tawaf.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-hajj--01-rites-in-order.webp" width="900" height="930" alt="Flow of the Hajj rites: Ihram, Tawaf and Sa'i at Makkah; 8th Mina; 9th Arafat; night at Muzdalifah; 10th stoning, sacrifice, hair cutting and Tawaf al-Ifadah; 11th to 13th stoning at Mina; farewell Tawaf." loading="lazy">
+  <figcaption>Where pilgrims go and what they do, day by day.</figcaption>
+</figure>
+
 ## Umrah
 
 Umrah is the "lesser pilgrimage". It can be made at any time of the year. Its rites are shorter: Ihram at the Meeqat, Tawaf around the Ka'aba, Sa'i between Safa and Marwa, then shaving or trimming the hair. It does not include Arafat, Muzdalifah or Mina. Scholars differ on whether Umrah is obligatory; most agree it is highly recommended and carries great reward. The Prophet (pbuh) said that one Umrah to the next wipes out the sins between them.

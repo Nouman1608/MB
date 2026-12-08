@@ -103,6 +103,11 @@ Zubair was the Prophet's (pbuh) cousin, the son of Safiyyah (RA), the Prophet's 
 | Talha (RA) | Early convert from the Quraysh | Shielded the Prophet (pbuh) at Uhud | Sacrifice |
 | Zubair (RA) | Cousin | Early convert; fought in many battles; called the Prophet's (pbuh) *hawari* | Readiness to serve |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-supporters-of-hazrat-muhammad--01-four-companions.webp" width="900" height="504" alt="Four companions: Abu Ayyub al-Ansari (RA), host in Madinah, hospitality; Hamza (RA), martyred at Uhud, courage; Talha (RA), shielded the Prophet (pbuh) at Uhud, sacrifice; Zubair (RA), cousin and early convert, readiness to serve." loading="lazy">
+  <figcaption>Link, main deed and quality for each of the four companions.</figcaption>
+</figure>
+
 ## The prescribed passage: Jami at-Tirmidhi 3675
 
 Umar ibn al-Khattab (RA) reported that the Prophet (pbuh) ordered the Muslims to give charity. Umar (RA) had some wealth and thought, "Today I will outdo Abu Bakr (RA)." He brought half of his wealth. The Prophet (pbuh) asked, "What have you left for your family?" Umar (RA) replied, "The same amount." Then Abu Bakr (RA) brought everything he had. When asked what he had left for his family, he said, "Allah and His Messenger." Umar (RA) said, "By Allah, I will never do better than Abu Bakr (RA)."

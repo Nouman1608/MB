@@ -47,6 +47,11 @@ featured: false
 
 **Key point:** Makki surahs build belief; Madni surahs build a way of life on that belief. The division is by time (before or after the Hijrah), not strictly by place.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-features-and-use-of-the-quran--01-makki-and-madni.webp" width="900" height="581" alt="Comparison of Makki surahs (before the Hijrah, persecuted minority, belief themes, short and powerful) and Madni surahs (after the Hijrah, community and state, law and rulings, longer and detailed), with examples." loading="lazy">
+  <figcaption>Setting, themes, style and examples of Makki and Madni surahs.</figcaption>
+</figure>
+
 ## Miracle (i'jaz): six lines of evidence
 
 1. **Eloquence:** unlike poetry or ordinary speech to the Arabs.

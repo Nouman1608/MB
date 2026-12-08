@@ -34,7 +34,7 @@ featured: false
 - **Sawm** = abstaining from food, drink and sexual relations from true dawn to sunset, with intention.
 - **Ramadhan** = ninth lunar month; 29 or 30 days; the month in which the Qur'an was revealed (2:185).
 - **Aim:** "that you may become righteous" (2:183): taqwa.
-- Fasting is the fourth item in the specification's order of the Five Pillars.
+- Fasting is usually counted as the fourth of the Five Pillars; the specification lists it third.
 
 ## Calendar facts (check by calculation)
 
@@ -57,6 +57,11 @@ featured: false
 | Lying, backbiting, anger | Do not break it technically but ruin the reward |
 
 **Day structure:** suhoor → intention → fast (Fajr to Maghrib) → iftar (dates and water) → Isha and Taraweeh.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-sawm--01-who-fasts.webp" width="900" height="503" alt="Rulings on fasting: healthy adults must fast; the temporarily ill, travellers and those menstruating or bleeding after birth make up the days (qada); the permanently ill or very old give fidya; pregnant or breastfeeding women may delay; children are not obliged before puberty." loading="lazy">
+  <figcaption>Who must fast, who makes up days later (qada) and who gives fidya.</figcaption>
+</figure>
 
 ## Benefits in three columns
 

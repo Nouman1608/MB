@@ -84,6 +84,11 @@ Every adult Muslim of sound mind who is **physically and financially able**, onc
 6. **11th to 13th: Mina** (stone the three pillars).
 7. **Farewell Tawaf** before leaving.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-hajj--01-rites-in-order.webp" width="900" height="930" alt="Flow of the Hajj rites: Ihram, Tawaf and Sa'i at Makkah; 8th Mina; 9th Arafat; night at Muzdalifah; 10th stoning, sacrifice, hair cutting and Tawaf al-Ifadah; 11th to 13th stoning at Mina; farewell Tawaf." loading="lazy">
+  <figcaption>Where pilgrims go and what they do, day by day.</figcaption>
+</figure>
+
 ## What each site means
 
 | Site | Action | Meaning |

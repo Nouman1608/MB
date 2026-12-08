@@ -41,6 +41,13 @@ Shariah means "the path". It covers worship, but also food, dress, work, family 
 | **Makruh** | Disliked; reward for avoiding | Wasting water |
 | **Haram** | Forbidden; sin for doing | Eating pork, drinking alcohol |
 
+The Hanafi school distinguishes *fard* from *wajib*.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-use-of-shariah-in-everyday-life--01-five-grades.webp" width="900" height="564" alt="The five grades of action from required to forbidden: wajib or fard, mustahabb, mubah, makruh and haram, each with an example. The Hanafi school distinguishes fard from wajib." loading="lazy">
+  <figcaption>The scale used to judge everyday actions.</figcaption>
+</figure>
+
 ## Halal and Haram
 
 **Halal** means lawful and permitted. **Haram** means unlawful and forbidden. The basic rule is that everything is halal unless a text forbids it. The Qur'an says that Allah has made lawful the good things (5:4) and forbids what is impure (7:157).

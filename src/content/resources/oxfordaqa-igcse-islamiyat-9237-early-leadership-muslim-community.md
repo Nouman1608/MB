@@ -101,6 +101,11 @@ Towards the end of his rule, critics complained about some governors, and rebels
 
 **Importance:** his reign is remembered for learning, justice and a modest lifestyle. For Shi'a Muslims he is the first Imam, and for Sunnis the fourth Rightly Guided Caliph.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-leadership-muslim-community--01-caliphs-timeline.webp" width="900" height="786" alt="Timeline to scale of the first four Caliphs, the Rashidun in the Sunni account: Abu Bakr (RA) 632-634, consultation and public pledge; Umar (RA) 634-644, nominated by Abu Bakr (RA); Uthman (RA) 644-656, committee of six; Ali (RA) 656-661, pledge by the people of Madinah. Shi'a Muslims believe Ali (RA) was named at Ghadir Khumm as the first Imam." loading="lazy">
+  <figcaption>Length of each Caliphate to scale, with how each was chosen in the Sunni account.</figcaption>
+</figure>
+
 ## Why the four Caliphs are important
 
 1. **They were taught by the Prophet (pbuh).** All four lived with him and learned directly from him.

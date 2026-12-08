@@ -257,7 +257,7 @@ Applications (AO2), for example:
 
 *Points of significance*
 
-- Zakah is the **third pillar**, an "obligation [imposed] by Allah", so paying it is obedience and
+- Zakah is the **third pillar** in the usual order, an "obligation [imposed] by Allah", so paying it is obedience and
   worship.
 - It **purifies wealth** and the soul, removing greed and reminding Muslims that wealth belongs to
   Allah.

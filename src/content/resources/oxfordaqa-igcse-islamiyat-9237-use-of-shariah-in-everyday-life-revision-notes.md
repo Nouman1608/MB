@@ -37,6 +37,13 @@ featured: false
 | Makruh | Disliked | Wasting water |
 | Haram | Forbidden | Pork, alcohol, interest |
 
+The Hanafi school distinguishes *fard* from *wajib*.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-use-of-shariah-in-everyday-life--01-five-grades.webp" width="900" height="564" alt="The five grades of action from required to forbidden: wajib or fard, mustahabb, mubah, makruh and haram, each with an example. The Hanafi school distinguishes fard from wajib." loading="lazy">
+  <figcaption>The scale used to judge everyday actions.</figcaption>
+</figure>
+
 ## Halal and Haram
 
 - **Halal:** lawful. **Haram:** unlawful.

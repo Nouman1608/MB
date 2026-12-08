@@ -35,6 +35,8 @@ featured: false
 
 ## The three types of Tawhid
 
+This is one common classification, used especially in the Sunni tradition.
+
 | Type | Arabic | Meaning | Key phrase | Proof |
 |---|---|---|---|---|
 | Lordship | Tawhid ar-Rububiyyah | Allah alone creates, owns and sustains | "Is there a creator other than Allah?" | 35:3 |
@@ -45,6 +47,11 @@ featured: false
 
 - Some books add Tawhid al-Hakimiyyah (Allah's authority to legislate). Mention it only as an extra.
 - The people of Makkah accepted Rububiyyah but mixed in idols, which is why the Prophet (pbuh) stressed Uluhiyyah.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-oneness-of-god-tawhid--01-types-of-tawhid.webp" width="900" height="517" alt="Tawhid, the oneness of Allah, is commonly classified, especially by Sunnis, into three types: Rububiyyah (lordship, 35:3), Uluhiyyah (worship, 1:5) and Asma wa as-Sifat (names and qualities, 42:11). Shirk is giving any part of this to another." loading="lazy">
+  <figcaption>The three types of Tawhid with meaning and Qur'an reference.</figcaption>
+</figure>
 
 ## Surah al-Ikhlas (Qur'an 112:1-4), line by line
 

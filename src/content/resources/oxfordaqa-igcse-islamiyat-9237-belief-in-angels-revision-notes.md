@@ -58,6 +58,11 @@ featured: false
 | **Malak-al-Mowth** | Takes souls at the appointed time | 32:11 | Death is decreed |
 | **Kiraman Katibeen** | Record deeds, one on each shoulder | 82:10-12; 50:17-18 | Accountability |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-belief-in-angels--01-five-angels.webp" width="900" height="588" alt="Table of five named angels with role, Qur'an reference and importance: Jibril (revelation), Mika'il (rain and provision, by tradition), Isra'fil (the trumpet), Malak-al-Mowth (taking souls) and Kiraman Katibeen (recording deeds)." loading="lazy">
+  <figcaption>Role, evidence and importance for each of the five angels named in the specification.</figcaption>
+</figure>
+
 ## Other roles
 
 - Praise Allah and ask forgiveness for believers (40:7).

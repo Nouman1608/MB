@@ -43,6 +43,11 @@ featured: false
 
 Some dates are approximate. Examiners expect the order of events, not exact days.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-the-hijrah-and-the-madni-period--01-cause-and-effect.webp" width="900" height="930" alt="Chain of events: loss of protection and rejection at Ta'if; contact at Aqaba; two pledges; Muslims leave in groups and the Quraysh plot; the Prophet (pbuh) and Abu Bakr (RA) depart; arrival at Quba and Madinah; mosque, brotherhood and Charter." loading="lazy">
+  <figcaption>The chain from loss of protection in Makkah to a community in Madinah.</figcaption>
+</figure>
+
 ## Stage 1: why Makkah had become impossible
 
 Before the Hijrah, the Prophet (pbuh) had endured insults, the boycott and the rejection at Ta'if. With Abu Talib gone, he had no strong tribal protector. Each pilgrimage season he met visiting tribes and offered them the message. Most refused, and some demanded a price in power. He needed a place where Muslims could worship in safety and build a community.

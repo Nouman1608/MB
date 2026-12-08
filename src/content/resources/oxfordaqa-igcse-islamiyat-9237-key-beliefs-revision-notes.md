@@ -44,6 +44,11 @@ featured: false
 
 **Memory aid:** use the chain. *Allah* sends *angels* with *books* to *messengers*, who warn of the *Last Day*, and all is by *decree*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-key-beliefs--01-six-beliefs-chain.webp" width="900" height="892" alt="Memory chain of the six key beliefs: Allah (Tawhid) sends angels (Malaikah) with books (Kutub) to messengers (Risalah), who warn of the Last Day (Yaum e Akhirah), and all is by decree (Al-Qadr)." loading="lazy">
+  <figcaption>A memory chain linking the six beliefs in order.</figcaption>
+</figure>
+
 ## Where the list comes from
 
 | Source | What it gives |

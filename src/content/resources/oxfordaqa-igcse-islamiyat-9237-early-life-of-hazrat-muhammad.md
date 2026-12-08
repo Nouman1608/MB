@@ -34,6 +34,11 @@ Muhammad (pbuh) was born in Makkah in about 570 CE, in the **Year of the Elephan
 
 **His parents.** His father, **Abdullah**, son of Abdul Mutalib, died before he was born, or soon after, while returning from a trading journey to Syria. His mother, **Aminah bint Wahb**, was left to bring him up alone. He was an orphan from the start, and Muslims often say this explains why he later showed such care for orphans.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-life-of-hazrat-muhammad--01-early-life-timeline.webp" width="900" height="798" alt="Timeline of the early life by age: father dies before birth; born about 570 CE; wet-nurse Halimah; mother dies at about six; grandfather Abdul Mutalib; uncle Abu Talib at about eight; Syria and Bahira at twelve; marriage to Khadija (RA) at twenty-five; Black Stone at thirty-five; call at forty." loading="lazy">
+  <figcaption>The order of events from before his birth to the call to prophethood.</figcaption>
+</figure>
+
 ## Upbringing: the people who cared for him
 
 | Person | Role |
@@ -50,7 +55,7 @@ As leader of Makkah, Abdul Mutalib gave Muhammad (pbuh) a place of honour. He se
 
 ### Abu Talib
 
-After Abdul Mutalib's death, Abu Talib took care of Muhammad (pbuh) as his own son. Although Abu Talib never accepted Islam, he protected the Prophet (pbuh) for many years against the Quraysh, which is why his death in the tenth year of the mission was so severe a loss. Abu Talib also introduced him to trade by taking him on a caravan journey.
+After Abdul Mutalib's death, Abu Talib took care of Muhammad (pbuh) as his own son. Sunni Muslims hold that Abu Talib never accepted Islam, while Shi'a Muslims hold that he believed. He protected the Prophet (pbuh) for many years against the Quraysh, which is why his death in the tenth year of the mission was so severe a loss. Abu Talib also introduced him to trade by taking him on a caravan journey.
 
 ### Bahira
 
@@ -103,7 +108,7 @@ When the Prophet (pbuh) later called people to Islam, the Quraysh could not accu
 ## Common mistakes
 
 - **Mixing up the guardians.** The order is mother Aminah, then grandfather Abdul Mutalib, then uncle Abu Talib.
-- **Saying that Abu Talib became a Muslim.** He protected the Prophet (pbuh) but did not accept Islam.
+- **Treating one view of Abu Talib's faith as agreed by all.** He protected the Prophet (pbuh). Sunni Muslims hold that he did not accept Islam; Shi'a Muslims hold that he believed.
 - **Treating the Bahira story as Qur'anic.** It is a historical tradition.
 - **Listing qualities without examples.** Link each quality to an event.
 - **Placing the marriage after the call to prophethood.** It took place about fifteen years before.

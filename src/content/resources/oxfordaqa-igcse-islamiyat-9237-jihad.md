@@ -71,6 +71,11 @@ This means striving through action and effort. Earning an honest living to suppo
 
 This is armed fighting, the last resort. It is the only type that involves force, and it is the one with the most rules.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-jihad--01-four-types.webp" width="900" height="632" alt="Four types of Jihad: with the heart (inner struggle), with the tongue (speaking truth and teaching), with the hand (action and effort) and with the sword (armed defence within the rules, as a last resort), with examples and sources." loading="lazy">
+  <figcaption>Meaning, an example and a source for each of the four types.</figcaption>
+</figure>
+
 ## The rules for armed warfare (Kitaal)
 
 The prescribed passage is Qur'an 2:190: "Fight in the way of Allah those who fight against you but do not transgress. Indeed, Allah does not like transgressors." It contains the main principles in one verse.

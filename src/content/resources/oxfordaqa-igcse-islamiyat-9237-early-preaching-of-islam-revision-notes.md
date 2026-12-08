@@ -50,6 +50,11 @@ featured: false
 | Reason | Community small; risk of attack; time to teach | Allah's command (26:214; 15:94) |
 | Response | Close family and friends believed | Insults from Abu Lahab; growing opposition |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-early-preaching-of-islam--01-private-and-public.webp" width="900" height="475" alt="Comparison of private and public preaching: private lasted about three years with personal invitations and secret meetings; public began on Allah's command with a family meal, the call from Mount Safa and preaching at the Ka'aba, and met growing opposition." loading="lazy">
+  <figcaption>How the two phases differed in length, method, reason and response.</figcaption>
+</figure>
+
 ## The first believers
 
 - **Khadija (RA):** first.

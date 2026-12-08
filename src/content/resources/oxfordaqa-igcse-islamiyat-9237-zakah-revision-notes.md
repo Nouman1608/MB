@@ -32,7 +32,7 @@ featured: false
 
 | Term | Meaning |
 |---|---|
-| Zakah | The third Pillar; compulsory yearly giving from qualifying wealth; means purification and growth |
+| Zakah | Usually counted as the third Pillar (fourth in the specification's order); compulsory yearly giving from qualifying wealth; means purification and growth |
 | Ushr | "A tenth": Zakah on farm produce, paid at harvest |
 | Sadaqah | Voluntary charity at any time, any amount |
 | Nisaab | The minimum wealth a Muslim must hold before Zakah is due |
@@ -120,6 +120,11 @@ Zakah is **worship through money**. It is a duty from Allah, it purifies the giv
 
 **Example:** wealth 9,500 minus debt 500 = 9,000; 9,000 x 0.025 = 225.
 **Ushr example:** 2,000 kg of rain-fed crop x 0.10 = 200 kg; 2,000 kg of pump-irrigated crop x 0.05 = 100 kg.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-zakah--01-calculating-zakah.webp" width="900" height="666" alt="Four steps to calculate Zakah: add qualifying wealth (9,500), subtract debts (9,000), compare with the Nisaab, multiply by 0.025 (225). Ushr on crops is 10 or 5 per cent depending on watering." loading="lazy">
+  <figcaption>The calculation method, with the different rates for crops.</figcaption>
+</figure>
 
 ## Exam traps
 

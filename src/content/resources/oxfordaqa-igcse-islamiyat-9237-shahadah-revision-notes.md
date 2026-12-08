@@ -72,9 +72,14 @@ featured: false
 | Hardship | Repeated as trust in Allah |
 | Dying | Encouraged as the last words |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-shahadah--01-where-used.webp" width="900" height="559" alt="Table of moments when the Shahadah is used: conversion, birth, the Azaan and Iqamah, each prayer, the Friday sermon, hardship and at death." loading="lazy">
+  <figcaption>The Shahadah across a Muslim's life and daily worship.</figcaption>
+</figure>
+
 ## Shi'a note
 
-Shi'a Muslims often add a statement about Ali (RA) as the friend (*wali*) of Allah in the Azaan or prayer. Many Shi'a scholars say this addition is not part of the Shahadah itself. Sunni Muslims do not add it. Both groups agree on the two core statements.
+Shi'a Muslims often add a statement about Ali (RA) as the friend (*wali*) of Allah in the Azaan and Iqamah. Many Shi'a scholars say this addition is not part of the Shahadah itself. Sunni Muslims do not add it. Both groups agree on the two core statements.
 
 ## The passage: Qur'an 3:18-19
 

@@ -48,6 +48,11 @@ Read the events in order and a pattern appears. At Badr the Muslims survive. At 
 
 Numbers and dates are traditional and approximate; learn the order and rough scale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-battles-fought-by-hazrat-muhammad--01-sequence.webp" width="900" height="939" alt="Sequence of events: Badr 2 AH, Uhud 3 AH, the Trench 5 AH, Hudaibiyah 6 AH, Khaibar 7 AH, Fath-e-Makkah 8 AH, Hunayn 8 AH, Aam ul wafood 9 AH and the Farewell Pilgrimage 10 AH, each with its outcome." loading="lazy">
+  <figcaption>The order of the nine events with the outcome or importance of each.</figcaption>
+</figure>
+
 ## Badr and Uhud: survival and discipline
 
 **Badr.** The Muslims set out to meet a Makkan caravan, but it escaped, and a Makkan army marched out instead. The Prophet (pbuh) consulted his companions. The Ansar, who had pledged only to protect him inside Madinah, said they would follow him wherever he went. The Muslims won, and the Qur'an later called the day the *Furqan*, the "criterion" between truth and falsehood (Qur'an 8:41). The captives were treated with kindness, and the literate among them could win their release by teaching Muslim children to read.

@@ -62,6 +62,11 @@ featured: false
 | Quality | Hospitality | Courage | Sacrifice | Readiness to serve |
 | Title | | Lion of Allah; Master of the Martyrs | Talha (RA) the Generous | The Prophet's (pbuh) hawari |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-supporters-of-hazrat-muhammad--01-four-companions.webp" width="900" height="504" alt="Four companions: Abu Ayyub al-Ansari (RA), host in Madinah, hospitality; Hamza (RA), martyred at Uhud, courage; Talha (RA), shielded the Prophet (pbuh) at Uhud, sacrifice; Zubair (RA), cousin and early convert, readiness to serve." loading="lazy">
+  <figcaption>Link, main deed and quality for each of the four companions.</figcaption>
+</figure>
+
 ## Why each matters
 
 - **Abu Ayyub (RA):** first host in Madinah; shows the welcome of the Ansaar.

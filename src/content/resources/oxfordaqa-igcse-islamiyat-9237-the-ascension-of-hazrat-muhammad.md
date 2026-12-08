@@ -74,6 +74,11 @@ When Abu Bakr (RA) heard the news, he said, "If he said it, then it is true." He
 
 Scholars have different views on whether the journey was in body and spirit, or in a vision or dream. The majority hold that it took place in both body and spirit, and they point out that the wording "took His Servant" (17:1) suggests the whole person, not only a dream.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-the-ascension-of-hazrat-muhammad--01-isra-and-miraj.webp" width="900" height="977" alt="Sequence of the Isra and Mi'raj: Jibril (AS) comes; journey from al-Masjid al-Haram to al-Masjid al-Aqsa; prayer with the prophets; ascent through seven heavens; Sidrat al-Muntaha; five daily prayers; return to Makkah." loading="lazy">
+  <figcaption>The night journey and the ascent in order.</figcaption>
+</figure>
+
 ## Why the Isra and Mi'raj matter
 
 | Importance | Explanation |

@@ -66,6 +66,11 @@ The Prophet (pbuh) described the structure of Islam in a Hadith narrated by Abdu
 
 Sunni Muslims speak of the Five Pillars. Twelver Shi'a Muslims commonly teach ten practices of religion (*Furu' ad-Din*), which include prayer, fasting, Zakah and Hajj and also Khums (a one-fifth contribution), Jihad, enjoining good, forbidding evil, love for the Prophet's (pbuh) family and disassociation from their enemies. The practices overlap strongly. Mention the difference only if asked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-key-practices-in-islam--01-five-pillars.webp" width="900" height="506" alt="Table of the Five Pillars with the act and role of each: Shahadah, Salah, Sawm, Zakah and Hajj, in the order of the specification." loading="lazy">
+  <figcaption>What each pillar is and what it does for a Muslim.</figcaption>
+</figure>
+
 ## Amr bil maroof and Nahi annil munkar
 
 *Amr bil maroof* means "commanding what is good" and *Nahi annil munkar* means "forbidding what is wrong". *Ma'ruf* is what is known to be good and accepted in Islamic teaching and by sound human nature, such as honesty and kindness to parents. *Munkar* is what is known to be wrong, such as theft and cruelty.

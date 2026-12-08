@@ -65,6 +65,11 @@ Quote: Ibn al-Mubarak is reported to have said that the Isnad is part of the rel
 
 **Remember:** Sahih and Hasan can be used for rulings; Da'if is not used for belief or halal and haram; Maudu' is rejected.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-islamiyat-9237-compilation-and-categorisation-of-hadith--01-four-categories.webp" width="900" height="543" alt="Table of Hadith categories. Sahih (sound): complete chain and excellent narrators; used for rulings. Hasan (good): one narrator slightly weaker in memory; used for rulings. Da'if (weak): a condition missing; not used for belief or halal and haram. Maudu' (fabricated): invented; rejected." loading="lazy">
+  <figcaption>What separates the four grades, and how each may be used.</figcaption>
+</figure>
+
 ## Compilers: Bukhari and Muslim
 
 | Feature | Sahih al-Bukhari | Sahih Muslim |
@@ -102,7 +107,7 @@ Quote: Ibn al-Mubarak is reported to have said that the Isnad is part of the rel
 | Chain description | Likely grade |
 |---|---|
 | All narrators upright, excellent memory, met in sequence | Sahih |
-| All upright and met, one slightly weaker in memory | Hasan (RA) |
+| All upright and met, one slightly weaker in memory | Hasan |
 | One link is missing or unknown | Da'if |
 | A narrator is known to have invented reports | Maudu' |
 
@@ -131,7 +136,7 @@ Quote: Ibn al-Mubarak is reported to have said that the Isnad is part of the rel
 1. What is the Isnad?
 2. What is the Matn?
 3. Give two things scholars checked about each narrator.
-4. What is a Hasan (RA) Hadith?
+4. What is a Hasan Hadith?
 5. What is a Maudu' Hadith?
 6. In which city was Imam Bukhari born?
 7. Whose student was Imam Muslim?
