@@ -85,6 +85,11 @@ let the conclusion draw both together.
 pieces. This produces a more developed argument, but demands control; it is a form of comparison,
 which the syllabus allows without requiring.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-poetry-and-short-story-coursework--01-sequential-or-integrated.webp" width="900" height="822" alt="Sequential structure: introduction, piece one, linking sentence, piece two, conclusion drawing both together. Integrated structure: introduction, three aspects each covering both pieces, conclusion. Sequential is easier to control; integrated can give a more developed argument. Comparison is not required." loading="lazy">
+  <figcaption>Both structures need one shared argument across the pieces.</figcaption>
+</figure>
+
 ## Worked example: two original poems
 
 The two poems below were written for this guide. Imagine them as two pieces from a wider collection

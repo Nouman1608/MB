@@ -86,6 +86,11 @@ Most short-story questions reward reading between the lines. Use this pattern:
 - **Method:** how the writer creates that implication (an object, a gesture, silence in dialogue).
 - **Effect:** what the reader feels because it is left unsaid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-short-story-set-texts--01-reading-implication.webp" width="900" height="564" alt="Four steps for analysing implication in a short story: quote the clue, such as as if someone might need it; state the inference about feeling or situation; name the method, such as an object, gesture or silence; and explain the effect of leaving it unsaid." loading="lazy">
+  <figcaption>Short stories imply much: move from clue to inference, method and effect.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Wrong story.** A quotation from the right writer but the wrong story still costs AO1 credit.

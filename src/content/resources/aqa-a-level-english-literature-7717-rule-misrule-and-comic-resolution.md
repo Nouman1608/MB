@@ -41,6 +41,11 @@ discomfort: the structure promises that the disorder is temporary. AQA's phrase 
 will end well" names this promise. Analysing *when* the audience first senses it, and how the writer
 keeps it alive through moments of danger, is an effective way to write about structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-rule-misrule-and-comic-resolution--01-comic-pattern.webp" width="900" height="614" alt="Comic pattern: obstacle or broken order, then misrule, confusion or competition (release), then discovery and a new order often marked by marriage (clarification). Examples of misrule and resolution: Twelfth Night, revels and disguise resolved by Sebastian’s arrival; She Stoops to Conquer, a house taken for an inn resolved by late-night discoveries; The Importance of Being Earnest, double identities resolved by the handbag." loading="lazy">
+  <figcaption>Place a passage in the pattern first, then ask whether the clarification is complete.</figcaption>
+</figure>
+
 ## Rule and misrule
 
 "Misrule" refers to a festive tradition in which ordinary authority is turned upside down for a
@@ -56,8 +61,8 @@ clarification", which is a useful summary of the pattern.
   play also asks what happens when release turns into cruelty.
 - **She Stoops to Conquer.** Goldsmith's subtitle, "The Mistakes of a Night", announces a structure
   of temporary confusion. Tony Lumpkin's trick turns a gentleman's house into an "inn" for one night,
-  so the rules of hospitality and rank are suspended: Marlow treats his host as a landlord. Morning
-  brings discovery and the restoration of proper relations.
+  so the rules of hospitality and rank are suspended: Marlow treats his host as a landlord.
+  Discoveries later the same night restore proper relations.
 - **The Importance of Being Earnest.** Here misrule is a habit rather than a festival. "Bunburying",
   inventing a person or a self in order to escape obligations, lets Algernon and Jack live double
   lives. Lady Bracknell embodies rule, and her interrogation of Jack's origins sets the obstacle the

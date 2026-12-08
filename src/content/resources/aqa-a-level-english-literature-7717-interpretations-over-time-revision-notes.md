@@ -54,6 +54,11 @@ interpretations, including over time".
 - **Does not count on its own**: two modern critics who simply disagree.
 - **Does not count**: a list of critics' names with no explanation of change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-english-literature-7717-interpretations-over-time--01-what-counts-over-time.webp" width="900" height="918" alt="Counts: a first-reception reading set against a later one; a reading from a critical movement that arose after the text, with the change explained; a later rewriting used as evidence of changed reading. Does not count: two modern critics who disagree, on their own, or a list of critics with no explanation of change. Paragraph frame: reading and moment, why, later reading and moment, what changed, your judgement." loading="lazy">
+  <figcaption>The difference must come from different moments in the text’s reception, and you must explain the change.</figcaption>
+</figure>
+
 ## Four moments of reception
 
 1. **First reception**: how readers responded when the text appeared.

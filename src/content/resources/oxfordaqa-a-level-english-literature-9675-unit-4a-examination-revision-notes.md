@@ -111,6 +111,11 @@ Example sentence frames:
 
 The total is 150 minutes. Each question is worth the same number of marks, so give them equal time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-unit-4a-examination--01-timing-and-paragraph.webp" width="900" height="484" alt="A suggested 150-minute plan drawn to scale: 10 minutes reading and planning, 65 minutes on Section A prose, 65 minutes on Section B poetry and 10 minutes checking. Paragraph pattern: claim, quotation, method, effect, other reading, link. The two questions use different areas." loading="lazy">
+  <figcaption>The two questions carry equal marks, so give them equal time. The timing is a suggestion.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Retelling the plot or paraphrasing the poem.

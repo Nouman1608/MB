@@ -63,6 +63,11 @@ something, a calm scene is interrupted. Divide the passage into three or four se
 heading that describes what is happening to the focus of the question. This gives your commentary its
 structure and stops it becoming a list of devices.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-unseen-prose-commentary--01-section-the-passage.webp" width="900" height="550" alt="Divide the passage into three or four sections with headings, for example ordinary day, silent reaction, displaced feeling and suppressed emotion. The headings become the paragraph plan. Inside each paragraph: point, short quotation, method, effect on the reader and link to the key word." loading="lazy">
+  <figcaption>Headings that track the change stop a commentary turning into retelling.</figcaption>
+</figure>
+
 ## Methods to analyse in prose
 
 - **Narrative perspective:** whose view we share, and what that hides.

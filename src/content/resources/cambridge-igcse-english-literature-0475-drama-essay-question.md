@@ -79,6 +79,11 @@ Arrange the moments so that the argument develops. Three common structures work 
 
 Each paragraph should open with a topic sentence that answers the question, not with a plot event.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-drama-essay-question--01-three-argument-structures.webp" width="900" height="543" alt="Chronological development suits changing or develops questions but risks plot retelling. Contrasting views suits to what extent and sympathy questions but risks sitting on the fence. Organising by method suits explore the ways questions but risks losing the key word. Open every paragraph by answering the question." loading="lazy">
+  <figcaption>Let the wording of the title choose the shape of the argument.</figcaption>
+</figure>
+
 ## Worked example: an invented play
 
 *Harbour Lights* is an invented play used only for this example. Its main character, Agnes, runs a

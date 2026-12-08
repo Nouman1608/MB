@@ -47,6 +47,11 @@ the full discussion and a model paragraph are in the
 | Private | Avenger, detective, victim | Law absent, slow or unfit |
 | Internal | Conscience | Guilt as the true sentence |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-english-literature-9675-punishment-and-justice--01-four-kinds-of-justice.webp" width="900" height="737" alt="Legal justice through courts and police, for example Oliver Twist; divine or supernatural justice through God, spirits or fate, for example The Rime of the Ancient Mariner; private justice through an avenger or detective, for example The Murder of Roger Ackroyd; internal justice through conscience, for example Poe’s compulsive confessors." loading="lazy">
+  <figcaption>Ask who punishes, whether the law appears and whether order is restored.</figcaption>
+</figure>
+
 ## Text by text
 
 | Text | Main kind of justice | Point to argue |
@@ -123,8 +128,8 @@ the full discussion and a model paragraph are in the
 7. That God has not said a word; the silence leaves judgement to the reader.
 8. That the law is "a ass", when told that the law assumes a wife acts under her husband's direction.
 9. Any two: Fagin is tried and condemned; the Artful Dodger is transported; Sikes dies in flight.
-10. Their own compulsion betrays them: one shrieks a confession, the other's rapping on the wall
-    reveals the hidden body.
+10. Their own compulsion betrays them: one shrieks a confession; the other raps on the wall that
+    hides the body, provoking a cry from the walled-up cat that gives him away.
 11. He gives the murderer the chance to end his own life and spare his sister a public trial.
 12. The suspect has political protection, so the investigation must navigate Party power as well as
     evidence.

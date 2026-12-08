@@ -76,6 +76,11 @@ important in the play?"
 | Contrasting views | "To what extent", "sympathy", "How far do you agree" | Sitting on the fence at the end |
 | By method | "Explore the ways", "dramatic" | Losing the key word in a list of techniques |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-english-literature-0475-drama-essay-question--01-three-argument-structures.webp" width="900" height="543" alt="Chronological development suits changing or develops questions but risks plot retelling. Contrasting views suits to what extent and sympathy questions but risks sitting on the fence. Organising by method suits explore the ways questions but risks losing the key word. Open every paragraph by answering the question." loading="lazy">
+  <figcaption>Let the wording of the title choose the shape of the argument.</figcaption>
+</figure>
+
 ## Methods you can use without a printed passage
 
 - **Structure:** where revelations are placed; how acts and scenes end.
