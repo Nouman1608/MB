@@ -86,6 +86,11 @@ The grounding content names the independence constitution (1963) and the move to
 
 The 1963 independence constitution created a regional (majimbo) system, but this was soon replaced by a strongly centralised state. KADU dissolved in 1964 and Kenya became a republic with Kenyatta as president. A second party, the Kenya People's Union, formed in 1966 under Oginga Odinga and was banned in 1969, which left KANU as the only effective party; one-party rule was made legal in 1982. Education expanded, and the self-help (harambee) movement built schools. National unity was emphasised, and Swahili was promoted alongside English. Land reform was a central issue: schemes funded by Britain and others transferred former settler land to Africans, but many Kenyans criticised the process for favouring the elite and those close to the government.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-independence-and-identity--01-haiti-kenya.webp" width="900" height="474" alt="Table: Haiti and Kenya compared. Colonial power: Haiti, France; Kenya, Britain. Nature of resistance: Haiti, Slave rebellion and war, ending in independence by arms; Kenya, Guerrilla war plus negotiation and constitutional politics. Independence: Haiti, 1804; Kenya, 1963. Leaders: Haiti, Toussaint, Dessalines; Kenya, Kenyatta. Problems after independence: Haiti, Debt and inequality; Kenya, Land, centralisation, one-party rule." loading="lazy">
+  <figcaption>Compare how independence was won and what remained unresolved.</figcaption>
+</figure>
+
 ## Using sources
 
 - Written sources for Haiti include the 1801 constitution, Toussaint's letters, the 1804 declaration and French official reports. A French planter's account and a Haitian general's proclamation will carry very different perspectives.

@@ -94,15 +94,20 @@ Causes of polarisation: partisan media, social media, gerrymandering, campaign m
 | Pearson | Canada Pension Plan, medicare, flag, Auto Pact |
 | P. Trudeau | Official Languages Act (1969), multiculturalism (1971), War Measures Act (1970), controls (1975), National Energy Program (1980), Constitution Act and Charter (1982) |
 | Clark | Short minority government, 1979 to 1980 |
-| Mulroney | 1984 landslide; Free Trade (1988); GST (1991); Meech Lake and Charlottetown failures; 1993 collapse to two seats |
+| Mulroney | 1984 landslide; Free Trade (1988); GST (1991); Meech Lake and Charlottetown failures; party collapses to two seats in 1993 under his successor, Kim Campbell |
 
 ## The Quiet Revolution
 
 - Causes: rural, church-led society; English control of economy; new French-speaking middle class; Lesage's "maîtres chez nous".
-- Effects: state control of education and health; Hydro-Québec nationalised; secularisation; nationalism.
+- Effects: state control of education and health; private electricity companies nationalised into Hydro-Québec; secularisation; nationalism.
 - Parti Québécois (1968; elected 1976); Bill 101 (1977).
 - FLQ and October Crisis (1970): Cross and Laporte kidnapped; Laporte killed; War Measures Act; about 450 arrests.
 - Referendums: 1980 (about 60 per cent No); 1995 (No by about 1 per cent).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-usa-and-canada-politics--01-quiet-revolution.webp" width="900" height="515" alt="Flow diagram: Quebec's Quiet Revolution. Causes: Rural, church-led society; English control of economy; new French-speaking middle class; Lesage's &quot;maîtres chez nous&quot;. Effects: State control of education and health; private electricity companies nationalised into Hydro-Québec; secularisation; nationalism. Later political events, in date order: Parti Québécois formed (1968); October Crisis (1970); Parti Québécois elected (1976); Bill 101 (1977); referendums in 1980 and 1995, both No." loading="lazy">
+  <figcaption>From the causes of change in Quebec to its political consequences.</figcaption>
+</figure>
 
 ## Canada, 1993 to 2020
 

@@ -31,7 +31,7 @@ featured: false
 
 *Political, social and economic factors.* Spain in 1920 was a constitutional monarchy under Alfonso XIII, but real politics was managed by local bosses (*caciques*) and elections were rigged. Society was deeply divided: great landowners and poor landless labourers in the south; industrial workers in Barcelona and the Basque country with strong anarchist and socialist unions; a powerful Church; an army with a political outlook; and regional nationalism in Catalonia and the Basque Country. Colonial war in Morocco, including the disaster at Annual in 1921, weakened the government.
 
-*Primo de Rivera regime (1923 to 1930).* General **Miguel Primo de Rivera** seized power in September 1923 with the king's backing. He suspended the constitution, banned strikes and suppressed Catalan symbols but won socialist cooperation by arbitration committees. The Rif War was ended with France in 1925, and public works expanded. But he alienated intellectuals, many officers and Catalans. The Depression and a falling peseta undermined support; he resigned in January 1930, and the monarchy was damaged by association with him.
+*Primo de Rivera regime (1923 to 1930).* General **Miguel Primo de Rivera** seized power in September 1923 with the king's backing. He suspended the constitution, banned strikes and suppressed Catalan symbols but won socialist cooperation by arbitration committees. The Rif War was won with French help (1926 to 1927), and public works expanded. But he alienated intellectuals, many officers and Catalans. The Depression and a falling peseta undermined support; he resigned in January 1930, and the monarchy was damaged by association with him.
 
 *The Second Republic and polarization.* After republican successes in the municipal elections of April 1931, Alfonso XIII left Spain and the **Second Republic** was proclaimed. The constitution of December 1931 was liberal and secular, and gave women the vote. Reforms divided Spain further.
 
@@ -74,6 +74,11 @@ featured: false
 *Role of individuals.* **Manuel Fraga Iribarne**, a former Franco minister, represented reform from within and later led the conservative Alianza Popular. Suárez, also from the regime, negotiated with the opposition. The Law for Political Reform (1976), approved by the Francoist Cortes and a referendum, opened the way to elections. The Communist Party was legalised in April 1977, and free elections in June 1977 were won by Suárez's UCD. The Moncloa Pacts (1977) agreed economic measures, and the constitution of 1978 was approved by referendum, creating a parliamentary monarchy with regional autonomies.
 
 *External support and social factors.* Western Europe and the USA encouraged democracy; Spain wished to join the European Community. Social change under late Francoism had created a larger middle class, secularisation and a desire for stability, and the Civil War memory made leaders cautious. Violence, notably ETA attacks and the attempted coup of 23 February 1981 by Colonel Tejero, tested the system. The king's television appearance helped end it.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-spain-democracy-authoritarianism--01-transition.webp" width="900" height="433" alt="Timeline: Spain's transition to democracy. Nov 1975: Franco dies; Juan Carlos becomes king. 1976: Suárez appointed; Law for Political Reform. 1977: Communist Party legalised; first free elections; Moncloa Pacts. 1978: Constitution. Feb 1981: Attempted coup. 1982: NATO membership; PSOE election victory." loading="lazy">
+  <figcaption>Reform came through negotiation and was tested by violence and a coup attempt.</figcaption>
+</figure>
 
 ## Successes and challenges (1982 to 2020)
 

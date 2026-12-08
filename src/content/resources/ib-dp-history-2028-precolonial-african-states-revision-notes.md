@@ -53,7 +53,7 @@ featured: false
 - **Economy:** gold, kola, enslaved people; imports of cloth, guns and metal; control of roads to the coast.
 - **Authority:** Asantehene, council of chiefs, queen mothers, matrilineal clans; Osei Bonsu (1804 to 1824).
 - **Impact:** goldwork, kente, court ceremony; war and slavery shaped society.
-- **Decline:** wars with Britain (1824, 1874, 1896, 1900); annexation in 1902.
+- **Decline:** wars with Britain (1824, 1874, 1900); British occupation of Kumasi without a battle (1896); annexation in 1902.
 
 ### Zulu Kingdom (1816 to 1887)
 
@@ -69,6 +69,11 @@ featured: false
 - **Swahili city-states (1000 to 1500):** Indian Ocean trade; Kilwa, Mombasa; Portuguese attacks from 1505.
 - **Kongo (1400 to 1914):** Afonso I and Christianity; slave trade pressure; defeat at Mbwila, 1665.
 - **Ethiopian Empire (1850 to 1945):** Menelik II beats Italy at Adwa, 1896; Haile Selassie; Italian occupation 1936 to 1941.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-precolonial-african-states--01-three-states.webp" width="900" height="544" alt="Table: Three pre-colonial African states. Origin: Mali, Sundiata Keita wins at Kirina, about 1235; Ashanti, Osei Tutu and Okomfo Anokye unite Akan clans, about 1701; Zulu, Shaka builds on Mthethwa power (kingdom from 1816). Wealth: Mali, Gold, salt, copper, kola; trans-Saharan caravans; Ashanti, Gold, kola, enslaved people; roads to the coast; Zulu, Cattle, land and royal control of labour. Authority: Mali, Mansa, provincial governors, tribute; Ashanti, Asantehene, council of chiefs, queen mothers; Zulu, Personal rule of the king. Decline: Mali, Succession disputes, revolts; Songhai takes Timbuktu (1468); Ashanti, Wars with Britain; annexation in 1902; Zulu, War with Britain (1879); division; annexation in 1887." loading="lazy">
+  <figcaption>Compare the three states on the same four points.</figcaption>
+</figure>
 
 ## Arguments to practise
 
@@ -92,7 +97,7 @@ featured: false
 
 - Choose Ashanti. State the claim: changes in trade weakened the state.
 - Evidence for: the end of the slave trade reduced revenue; British control of the coast cut access to firearms and markets.
-- Evidence against: military defeat in 1874 and 1896, quarrels over succession, rebellion by tributary peoples, and British political aims.
+- Evidence against: military defeat in 1874 and 1900, the British occupation of 1896, quarrels over succession, rebellion by tributary peoples, and British political aims.
 - Perspective: one historian view stresses economic change; another stresses colonial aggression.
 - Judgement: trade change was a background cause that made the state vulnerable, but conquest finished it.
 

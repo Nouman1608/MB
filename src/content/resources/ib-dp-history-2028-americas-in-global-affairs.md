@@ -64,6 +64,11 @@ The guide names six inquiry topics: reasons for US expansionist policy; its impa
 
 **Moral diplomacy.** Woodrow Wilson claimed to promote democracy and law, but he also intervened often. He sent troops to Veracruz in 1914, occupied Haiti (from 1915) and the Dominican Republic (from 1916). Historians debate whether his approach really differed from his predecessors'.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-americas-in-global-affairs--01-four-approaches.webp" width="900" height="496" alt="Table: Four US approaches to the hemisphere. Theodore Roosevelt: Approach, Roosevelt Corollary (1904): claim to act as &quot;police power&quot;; Examples, Dominican Republic customs (1905); Panama Canal. Taft: Approach, Dollar diplomacy: loans and investment; Examples, Marines in Nicaragua from 1912. Wilson: Approach, Moral diplomacy in name, but intervention in practice; Examples, Veracruz (1914); Haiti (from 1915); Dominican Republic (from 1916). Franklin Roosevelt: Approach, Good Neighbor Policy (from 1933): non-intervention; Examples, Haiti withdrawal (1934); Platt Amendment repealed; Mexican oil accepted (1938)." loading="lazy">
+  <figcaption>The stated approach changed over time. Whether the Good Neighbor Policy changed policy or only method is debated.</figcaption>
+</figure>
+
 ## Changing regional and global role of the USA
 
 **The First World War.** The US stayed neutral from 1914, though it traded mainly with the Allies. German submarine warfare, including the sinking of the *Lusitania* (1915) and the resumption of unrestricted attacks in 1917, and the Zimmermann Telegram, pushed it to declare war in April 1917. It sent about two million troops to Europe, and its supplies and finance were decisive in 1918.

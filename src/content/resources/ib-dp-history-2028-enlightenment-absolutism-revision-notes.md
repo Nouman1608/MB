@@ -147,6 +147,11 @@ Two 15-mark essays from different regional studies in two hours. Aim for a thoro
 | Joseph II | Toleration; end of personal serfdom | Revolts against rapid change |
 | Charles III | Administration, economy | Popular riots, Jesuit expulsion |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-enlightenment-absolutism--01-four-rulers.webp" width="900" height="486" alt="Table: Four enlightened rulers compared. Catherine II: Strongest reform, Provincial Reform; education; Main limit, Serfdom, noble privilege. Frederick II: Strongest reform, Toleration; legal reform; Main limit, Army-based state, nobles. Joseph II: Strongest reform, Toleration; end of personal serfdom; Main limit, Revolts against rapid change. Charles III: Strongest reform, Administration, economy; Main limit, Popular riots (1766). Whether &quot;enlightened despotism&quot; is a real category or a label for ordinary state-building is debated." loading="lazy">
+  <figcaption>Compare what each ruler changed with what stood in the way.</figcaption>
+</figure>
+
 ## Frequently asked questions
 
 **How many Enlightenment thinkers should I name?**

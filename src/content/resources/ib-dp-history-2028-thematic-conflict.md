@@ -41,6 +41,11 @@ Paper 2 lasts 1 hour 45 minutes and is worth 25 marks.
 
 The four regions are Africa and the Middle East, the Americas, Asia and Oceania, and Europe. An example may represent only one region in a response. For the essay, the top markband (13 to 15) needs consistently analytical writing, a reasoned judgement, relevant examples, and well-developed connections between examples that are integrated into the argument.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-thematic-conflict--01-inquiry-map.webp" width="900" height="545" alt="Card diagram: Conflict: inquiry map. Why did conflict emerge?: Economic factors; Political factors; Social factors; Environmental factors. What determined the outcome?: Role of leadership; Strategies and tactics; Mobilisation of resources; Role of technology. How did it affect lives?: Economic impact; Social impact; Experiences of women; Experiences of marginalised groups. How was peace established?: Military outcome; Political decision-making; Social factors; Post-conflict peace-building. Conflict: a situation where two or more groups use violence to resolve disputes." loading="lazy">
+  <figcaption>The structure of the thematic study. Plan examples against each line of inquiry.</figcaption>
+</figure>
+
 ## A bank of illustrative examples
 
 | Example | Region | Type | Useful for |

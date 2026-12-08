@@ -65,6 +65,11 @@ featured: false
 
 Historians: Galbraith (speculation and structure), Friedman and Schwartz (monetary failure), Kindleberger (no leader in the international system).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-great-depression-americas--01-causes.webp" width="900" height="497" alt="Card diagram: Causes of the Great Depression. Political: Weak regulation; high tariffs; Federal Reserve failed to stop the fall in the money supply. Economic: Bank failures; instalment credit; uneven income; gold standard spreading shocks. Agricultural: Overproduction, falling prices, farm debt; Dust Bowl; prairie drought in Canada. Reaction to the Crash: Hoover trusted in voluntary action and balanced budgets. Historians weigh causes differently: Galbraith (speculation and structure), Friedman and Schwartz (monetary failure), Kindleberger (no leader in the international system)." loading="lazy">
+  <figcaption>Group the causes, then decide which mattered most and why.</figcaption>
+</figure>
+
 ## Political impact in the USA
 
 - Party politics: Democrats dominant after 1932; New Deal coalition of South, urban workers, immigrants, Black voters and unions.

@@ -41,6 +41,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-peoples-republic-
 | Economic and social change after 1976 | Assess the Four Modernizations, WTO entry, rural–urban divide and population control |
 | Foreign policy after 1976 | Weigh regional relations, Russia, the USA and the Belt and Road Initiative |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-peoples-republic-of-china--01-mao-and-after.webp" width="900" height="839" alt="Timeline: The People's Republic of China. Under Mao: 1949: People's Republic proclaimed. 1950 to 1952: Land reform. 1953 to 1957: First Five-Year Plan. 1958 to 1962: Great Leap Forward. 1966 to 1976: Cultural Revolution. 1976: Mao dies; Gang of Four arrested. After Mao: 1978: Deng leads; Four Modernizations and Opening Up. 1989: Tiananmen Square. 1997: Hong Kong returns. 2001: China joins the WTO. 2012 to 2013: Xi Jinping becomes leader. 2018: Presidential term limit abolished." loading="lazy">
+  <figcaption>A frame for comparing political, economic and social change before and after 1976.</figcaption>
+</figure>
+
 ## Mao's consolidation and maintenance of power (1949 to 1976)
 
 **Control of the CCP and the PLA.** The People's Republic was proclaimed on 1 October 1949. The Communist Party controlled the state at every level, and the People's Liberation Army (PLA) was an instrument of the Party, not of the government. Mao's prestige as the victor of the revolution made him the dominant figure. Rivals such as Liu Shaoqi and Zhou Enlai held high office but depended on his approval.

@@ -36,6 +36,11 @@ These notes condense the four specified historical concepts of IB DP History (fi
 
 Cause and consequence, and continuity and change, are interrelated pairs. All four must be taught and should be returned to throughout the course. They are not an isolated unit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-concepts--01-four-concepts.webp" width="900" height="496" alt="Table: The four historical concepts. Cause and consequence: Definition, The interplay of multiple reasons for, and results of, events; Historian's question, Why did it happen, and what resulted? Continuity and change: Definition, Societies becoming different and keeping similarity across time and place; Historian's question, What changed and what stayed the same? Perspectives: Definition, Diverse points of view from and about the past; Historian's question, Who has a view on these events? Significance: Definition, Value judgements about people and events; Historian's question, Which stories should be told?" loading="lazy">
+  <figcaption>Match the wording of a question to the concept it is testing.</figcaption>
+</figure>
+
 ## Cause and consequence
 
 **Three conceptual understandings.**

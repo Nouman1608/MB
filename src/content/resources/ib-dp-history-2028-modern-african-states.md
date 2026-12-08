@@ -37,6 +37,11 @@ featured: false
 | Zambia | Independence 1964 | Kaunda | One-party state 1972 to 1991; copper; liberation base |
 | Zimbabwe | Independence 1980 | Mugabe | Land reform; hyperinflation; coup 2017 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-modern-african-states--01-six-countries.webp" width="900" height="596" alt="Table: Six modern African states: key dates. Ethiopia: 1974 revolution; Red Terror 1977; famine 1983 to 1985; EPRDF victory 1991; constitution 1995. Niger: Independence 1960; Diori overthrown 1974; national conference 1991; coups 1996, 1999, 2010. Somalia: Independence 1960; Barre coup 1969; state collapse 1991; UN and US intervention 1992 to 1995. Tunisia: Independence 1956; Bourguiba president for life 1975; Ben Ali 1987; revolution January 2011. Zambia: Independence 1964; one-party state 1972; MMD wins 1991 election. Zimbabwe: Independence 1980; Gukurahundi 1983 to 1987; land seizures from 2000; hyperinflation 2008; coup November 2017." loading="lazy">
+  <figcaption>Use these dates to anchor comparisons of authoritarian rule, reform and conflict.</figcaption>
+</figure>
+
 ## 1. Reasons for the emergence of authoritarian rule
 
 - **Impact of colonial legacies.** Colonial states were built for control and extraction, with few democratic habits. Borders joined or divided peoples. In Somalia, the union of the British and Italian territories in 1960 left deep clan divisions. In Zimbabwe, white-minority rule and the Rhodesian war left a culture of violence and mistrust. In Ethiopia, the empire's centralised monarchy ruled diverse peoples.

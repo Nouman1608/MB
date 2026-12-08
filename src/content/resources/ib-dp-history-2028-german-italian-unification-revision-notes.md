@@ -76,6 +76,11 @@ Two 15-mark essays from different regional studies in two hours. The top band wa
 | 1867 | North German Confederation |
 | 1870 to 1871 | Franco-Prussian War; Sedan; Empire proclaimed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-german-italian-unification--01-parallel-dates.webp" width="900" height="718" alt="Table: Italian and German unification. 1815: Italy, Congress of Vienna; Austria dominant; Germany, German Confederation. 1831 to 1834: Italy, Mazzini founds Young Italy (1831); Germany, Zollverein covers most states (1834). 1848 to 1849: Italy, War with Austria; Roman Republic falls; Germany, Frankfurt Parliament; crown refused. 1850 to 1859: Italy, Cavour prime minister (1852); war with Austria (1859); Germany, Olmütz (1850). 1860 to 1862: Italy, Garibaldi and the Thousand (1860); Kingdom of Italy (1861); Germany, Bismarck minister-president (1862). 1864 to 1867: Italy, Venetia gained (1866); Germany, War against Denmark (1864); Austro-Prussian War (1866); North German Confederation (1867). 1870 to 1871: Italy, Rome taken and made capital; Germany, Franco-Prussian War; Empire proclaimed." loading="lazy">
+  <figcaption>Read across to compare the two movements in the same years.</figcaption>
+</figure>
+
 ## Congress System: points to learn
 
 - **Vienna:** Austria gained Lombardy and Venetia; German Confederation of 39 states; Prussia enlarged in the Rhineland.

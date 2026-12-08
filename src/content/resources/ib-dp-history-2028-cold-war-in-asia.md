@@ -41,6 +41,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-cold-war-in-asia-
 | Reasons for conflict in Afghanistan (1979 to 1992) | Explain tensions, the Saur Revolution, the mujahideen and the great powers |
 | Impact of the conflict in Afghanistan (to 2002) | Assess the invasion, civilians, withdrawal, civil war and the Taliban |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-cold-war-in-asia--01-three-conflicts.webp" width="900" height="991" alt="Timeline: Three Cold War conflicts in Asia. Korea: 1945: Divided at the 38th parallel. June 1950: North Korea invades the south. Oct 1950: China enters the war. July 1953: Armistice. Vietnam: 1954: Điện Biên Phủ falls; Geneva Accords. 1965: US combat troops arrive; Rolling Thunder. 1968: Tet Offensive. 1973: Paris Peace Accords. 1975: Fall of Saigon. Afghanistan: 1978: Saur Revolution. 1979: Soviet invasion. 1989: Soviet withdrawal complete. 1996: Taliban take Kabul. 2001: US-led intervention; Taliban removed." loading="lazy">
+  <figcaption>Each conflict has its own sequence. Keep them separate before comparing causes and impact.</figcaption>
+</figure>
+
 ## Reasons for the Korean War (1950 to 1953)
 
 **Division of Korea.** After Japan's surrender in 1945, American and Soviet forces occupied the south and north of Korea, divided at the 38th parallel. Talks on a united government failed. The USA took the issue to the United Nations, which supervised elections in the south in May 1948. The Soviet Union refused entry to the UN commission in the north. The Republic of Korea (south) was proclaimed in August 1948 and the Democratic People's Republic (north) in September. Both claimed the whole country, and border clashes were frequent.

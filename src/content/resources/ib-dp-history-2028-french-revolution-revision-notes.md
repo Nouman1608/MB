@@ -104,7 +104,7 @@ Two 15-mark essays from two different regional studies in two hours. Top-band es
 | Political | Joseph Bonaparte (1808); Cadiz Constitution (1812); Ferdinand VII restores absolutism (1814) |
 | Social | Inquisition and feudal dues abolished; resentment of the attack on the Church; guerrilla violence |
 | Economic | War damage; loss of colonial control |
-| Marginalized groups | Other territories: Jews gained legal equality; Haiti's enslaved people won freedom |
+| Marginalized groups | Other territories: Jews gained legal equality; Saint-Domingue's enslaved people won freedom by revolt, then fought Napoleon's attempt to restore slavery |
 
 ## Decline
 
@@ -153,10 +153,15 @@ Two 15-mark essays from two different regional studies in two hours. Top-band es
 
 | Period | Government | Main danger |
 |---|---|---|
-| 1789 to 1791 | Constitutional monarchy | Divisions over Church and king |
+| 1789 to 1792 | Constitutional monarchy | Divisions over Church and king |
 | 1792 to 1794 | Republic, then Terror | War, civil war, factions |
 | 1795 to 1799 | Directory | Weakness, army reliance |
 | 1799 to 1814 | Consulate and Empire | Endless war |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-french-revolution--01-four-regimes.webp" width="900" height="553" alt="Flow diagram: France, 1789 to 1814: four regimes. 1789 to 1792: constitutional monarchy: Danger: divisions over Church and king. 1792 to 1794: republic, then Terror: Dangers: war, civil war, factions. 1795 to 1799: Directory: Dangers: weakness, reliance on the army. 1799 to 1814: Consulate and Empire: Danger: endless war." loading="lazy">
+  <figcaption>Each regime faced a different main danger.</figcaption>
+</figure>
 
 ## Frequently asked questions
 

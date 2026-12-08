@@ -81,6 +81,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-emergence-of-mode
 
 **Yan'an.** From 1936 the CCP based itself at Yan'an. Mao developed his theory that the peasants could be the main revolutionary force. The Yan'an Soviet used moderate land policies (rent reduction), village schools, and a "mass line" of listening to the peasants, along with rectification campaigns to enforce party discipline.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-emergence-of-modern-china--01-rise-of-communism.webp" width="900" height="458" alt="Timeline: The rise of communism in China. 1927: Shanghai massacre; urban strategy fails. 1931: Jiangxi Soviet: land redistribution and guerrilla methods. 1934: The fifth Encirclement Campaign (five ran from 1930 to 1934) drives the CCP out. 1934 to 1935: Long March: about 86,000 set out; a small fraction arrived. 1935: Zunyi Conference; Mao's rise. 1936 to 1945: Yan'an: mass line, rectification, expansion in the war." loading="lazy">
+  <figcaption>From urban defeat to a rural base, then survival and expansion.</figcaption>
+</figure>
+
 ## Impact of the Second Sino-Japanese War (1937 to 1945)
 
 **Political impact.** In December 1936, in the **Xi'an Incident**, two generals kidnapped Jiang to force him to fight Japan rather than the Communists. After talks involving Zhou Enlai, he agreed to the **Second United Front**. Full war began in July 1937 with the Marco Polo Bridge Incident. Japan took Shanghai, then Nanjing in December 1937 where its troops committed mass killing and rape (the Nanjing massacre, with estimates in the hundreds of thousands, which are disputed in detail).

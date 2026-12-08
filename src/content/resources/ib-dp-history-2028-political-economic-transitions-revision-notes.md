@@ -95,6 +95,11 @@ Total 24 marks in 1 hour 15 minutes. You use the grounding content to understand
 | Main challenge | Rebellion and unrest; expansion abroad | Economic hardship, crime, war in Chechnya |
 | Pace | Over decades | Within a few years |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-political-economic-transitions--01-two-transitions.webp" width="900" height="596" alt="Table: Meiji Japan and Russia compared. Starting point: Meiji Japan, Feudal-style shogunate under foreign pressure; Russia, Centrally planned economy and one-party state. Who led: Meiji Japan, Small oligarchy in the emperor's name; Russia, Gorbachev, then Yeltsin. Economic route: Meiji Japan, State-led industrialisation, then private sale; Russia, Rapid liberalisation and privatisation. Political outcome: Meiji Japan, Limited constitutional monarchy (1889); Russia, Strong presidential republic (1993). Main challenge: Meiji Japan, Rebellion and unrest; expansion abroad; Russia, Economic hardship, crime, war in Chechnya. Pace: Meiji Japan, Over decades; Russia, Within a few years." loading="lazy">
+  <figcaption>The same headings show how differently the two transitions ran.</figcaption>
+</figure>
+
 ## Skills checklist
 
 **Question 1.** Use both sources. Pick specific points from each and link them to the inquiry question. A single source caps the mark at 3.

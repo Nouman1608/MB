@@ -85,6 +85,11 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 | Soviet role | Collective security attempts; excluded from Munich; Pact buys time |
 | Poland | Guarantee in March 1939; invasion 1 September 1939 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-second-world-war--01-road-to-war.webp" width="900" height="484" alt="Timeline: The road to war in Europe, 1935 to 1939. 1935 to 1936: Abyssinia; sanctions; Rhineland remilitarized. March 1938: Anschluss. Sept 1938: Munich. March 1939: Czechoslovakia occupied; guarantee to Poland. 23 Aug 1939: Nazi-Soviet Pact. 1 Sept 1939: Invasion of Poland. 3 Sept 1939: Britain and France declare war." loading="lazy">
+  <figcaption>A sequence is not an explanation: weigh Nazi aims, appeasement and the actions of other powers.</figcaption>
+</figure>
+
 ## Allied victory: ranking factors
 
 - **Leadership:** Grand Alliance and unconditional surrender; Hitler's interference; poor Axis coordination.

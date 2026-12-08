@@ -61,6 +61,11 @@ The unification of Germany in 1871 created a powerful state at the centre of Eur
 
 *Debate.* Fritz Fischer argued in 1961 that Germany pursued a deliberate bid for world power and bore main responsibility. Christopher Clark's *The Sleepwalkers* (2012) stressed shared responsibility and the multi-sided decisions of leaders in several capitals. A strong essay weighs long-term causes against the July decisions, and ranks responsibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-first-world-war--01-causes-by-time.webp" width="900" height="436" alt="Table: Causes of the First World War. Long-term: Alliance blocs, naval and army rivalry, Balkan nationalism, imperial competition. Medium-term: Crises of 1905 to 1913. Short-term (1914): Sarajevo, blank cheque, ultimatum, mobilisations, Belgium. Historians disagree about responsibility: Fischer stresses German aims; Clark argues for shared responsibility." loading="lazy">
+  <figcaption>Sort causes by time scale first, then rank them.</figcaption>
+</figure>
+
 ## Reasons for the defeat of the Central Powers
 
 *Strategy.* The Schlieffen Plan failed at the Marne in September 1914, leaving Germany in a long two-front war. Attrition on the Western Front, such as Verdun and the Somme in 1916, wore out both sides. Germany's last offensives in spring 1918 failed to win a decision.

@@ -89,6 +89,11 @@ Use it with the [revision notes](/resources/ib-dp-history-2028-mughal-empire-and
 | 1799 | Defeat and death of Tipu Sultan of Mysore |
 | 1803 | The Company takes Delhi in the Second Anglo-Maratha War; the emperor becomes a pensioner |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-mughal-empire-and-east-india-company--01-company-rule.webp" width="900" height="484" alt="Timeline: From Company power to Crown rule. 1757: Plassey: Company gains a puppet ruler in Bengal. 1764: Buxar: Company shows military superiority. 1765: Diwani: revenue of Bengal, Bihar and Odisha. 1798 to 1805: Wellesley: subsidiary alliances. 1848 to 1856: Dalhousie: doctrine of lapse; Punjab and Awadh annexed. 1857: Rebellion begins at Meerut. 1858: Company rule ends; direct Crown rule." loading="lazy">
+  <figcaption>Military victory, revenue, treaties and annexation built Company power before 1857.</figcaption>
+</figure>
+
 ## The end of the Company and direct rule
 
 **Failures of Company rule.** High revenue demands, famine in Bengal (1769 to 1770), disruption of Indian crafts, interference in customs, and a perception of arrogance caused growing resentment.

@@ -112,6 +112,11 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 - **Czechoslovakia 1968:** Dubček, "socialism with a human face"; invasion; Brezhnev Doctrine.
 - **Poland:** Solidarity; martial law; Round Table (1989).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-cold-war--01-opposition.webp" width="900" height="472" alt="Table: Opposition to Soviet control. Yugoslavia, 1948: What happened, Tito's break with Moscow; Outcome or response, Self-management, non-alignment, Western aid. Hungary, 1956: What happened, Nagy; promise to leave the Warsaw Pact; Outcome or response, Soviet invasion. Czechoslovakia, 1968: What happened, Dubček: &quot;socialism with a human face&quot;; Outcome or response, Invasion; Brezhnev Doctrine. Poland, 1980 to 1989: What happened, Solidarity, an independent trade union; Outcome or response, Martial law, then the Round Table (1989)." loading="lazy">
+  <figcaption>Compare the form each challenge took and how it ended.</figcaption>
+</figure>
+
 ## Integration to 2020
 
 | Theme | Points |
@@ -125,7 +130,7 @@ Two 15-mark essays from different regional studies in two hours. Aim for in-dept
 
 - **Social:** east-west divide; unemployment and migration west; arrivals in 2015; rise of the AfD.
 - **Economic:** Treuhand; transfers; Hartz reforms; strong exports.
-- **Cultural:** capital moved to Berlin (1999); memorials; World Cup 2006.
+- **Cultural:** Berlin became the capital (1990) and the government moved there (1999); memorials; World Cup 2006.
 - **Europe:** euro and enlargement supporter; austerity criticism.
 
 ## Worked example: planning an essay

@@ -71,6 +71,11 @@ featured: false
 
 *Other challenges.* In 1953 East German workers rose and were suppressed. In 1956 Hungary's revolt under Imre Nagy, who promised to leave the Warsaw Pact, was crushed by Soviet troops in November, with thousands killed and some 200,000 refugees. In 1968 the Prague Spring under Dubček sought "socialism with a human face"; Warsaw Pact forces invaded in August, and the Brezhnev Doctrine claimed the right to intervene. In Poland, the **Solidarity** movement led by Lech Wałęsa emerged in 1980 and was banned under martial law in 1981 but remained influential, and it negotiated the Round Table talks of 1989.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-europe-cold-war--01-opposition.webp" width="900" height="472" alt="Table: Opposition to Soviet control. Yugoslavia, 1948: What happened, Tito's break with Moscow; Outcome or response, Self-management, non-alignment, Western aid. Hungary, 1956: What happened, Nagy; promise to leave the Warsaw Pact; Outcome or response, Soviet invasion. Czechoslovakia, 1968: What happened, Dubček: &quot;socialism with a human face&quot;; Outcome or response, Invasion; Brezhnev Doctrine. Poland, 1980 to 1989: What happened, Solidarity, an independent trade union; Outcome or response, Martial law, then the Round Table (1989)." loading="lazy">
+  <figcaption>Compare the form each challenge took and how it ended.</figcaption>
+</figure>
+
 ## European political integration after the Cold War (to 2020)
 
 *EU and expansion after 1990.* The Maastricht Treaty (1992) created the European Union, with plans for a single currency, the euro, introduced in 1999 for accounting and in 2002 as cash. Ten states, mostly from the former communist bloc, joined in 2004, Bulgaria and Romania in 2007 and Croatia in 2013.

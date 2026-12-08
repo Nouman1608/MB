@@ -103,6 +103,11 @@ These revision notes are for **higher level (HL) only**. Emergence of Modern Chi
 5. **1935:** Zunyi Conference; Mao's rise.
 6. **1936 to 1945:** Yan'an; mass line; rectification; expansion in the war.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-history-2028-emergence-of-modern-china--01-rise-of-communism.webp" width="900" height="458" alt="Timeline: The rise of communism in China. 1927: Shanghai massacre; urban strategy fails. 1931: Jiangxi Soviet: land redistribution and guerrilla methods. 1934: The fifth Encirclement Campaign (five ran from 1930 to 1934) drives the CCP out. 1934 to 1935: Long March: about 86,000 set out; a small fraction arrived. 1935: Zunyi Conference; Mao's rise. 1936 to 1945: Yan'an: mass line, rectification, expansion in the war." loading="lazy">
+  <figcaption>From urban defeat to a rural base, then survival and expansion.</figcaption>
+</figure>
+
 ## The war with Japan: effects
 
 | Area | GMD | CCP |
