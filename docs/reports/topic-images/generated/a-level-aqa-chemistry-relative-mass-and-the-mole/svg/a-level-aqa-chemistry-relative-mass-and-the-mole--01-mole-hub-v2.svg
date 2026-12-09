@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 996" width="900" height="996" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="996" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The mole at the centre</text>
+
+<rect x="250" y="110" width="400" height="140" rx="12" fill="#fbf1d2" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="150.25" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Mass</text>
+<text xml:space="preserve" x="450" y="173.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">22.0 g of CO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="450" y="196.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">m = n × M</text>
+<text xml:space="preserve" x="450" y="219.10000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">M(CO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">) = 44.0 g mol</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">−1</tspan></text>
+<rect x="30" y="375" width="230" height="180" rx="12" fill="#d9e4f3" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="145" y="426.2" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Particles</text>
+<text xml:space="preserve" x="145" y="447.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">3.01 × 10<tspan xml:space="preserve" dy="-6.4" font-size="12.48">23</tspan></text>
+<text xml:space="preserve" x="145" y="469.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">molecules</text>
+<text xml:space="preserve" x="145" y="491" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">N = n × L</text>
+<text xml:space="preserve" x="145" y="512.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">L = 6.02 × 10<tspan xml:space="preserve" dy="-6.4" font-size="12.48">23</tspan><tspan xml:space="preserve" dy="6.4"> mol</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<rect x="340" y="390" width="220" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="442.425" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Amount n</text>
+<text xml:space="preserve" x="450" y="470.77500000000003" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="middle">0.50 mol</text>
+<text xml:space="preserve" x="450" y="499.125" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="middle">of CO<tspan xml:space="preserve" dy="4.2" font-size="16.38">2</tspan></text>
+<rect x="640" y="375" width="230" height="180" rx="12" fill="#e8f1e4" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="755" y="437" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Gas volume</text>
+<text xml:space="preserve" x="755" y="458.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">12.0 dm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4"> at RTP</tspan></text>
+<text xml:space="preserve" x="755" y="480.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">V = n × 24.0 dm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4"> mol</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<text xml:space="preserve" x="755" y="501.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">or pV = nRT</text>
+<rect x="250" y="680" width="400" height="140" rx="12" fill="#f6e3da" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="720.25" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Solution</text>
+<text xml:space="preserve" x="450" y="743.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">n = c × V</text>
+<text xml:space="preserve" x="450" y="766.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2.00 mol dm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">−3</tspan><tspan xml:space="preserve" dy="6.8"> × 0.250 dm</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="450" y="789.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">= 0.50 mol</text>
+<line x1="450" y1="258" x2="450" y2="382" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text xml:space="preserve" x="545" y="312" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">n → m: × M</text>
+<text xml:space="preserve" x="545" y="340" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">m → n: ÷ M</text>
+<line x1="332" y1="465" x2="268" y2="465" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="568" y1="465" x2="632" y2="465" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line x1="450" y1="548" x2="450" y2="672" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text xml:space="preserve" x="545" y="602" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">c → n: × V</text>
+<text xml:space="preserve" x="545" y="630" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">n → c: ÷ V</text>
+<text xml:space="preserve" x="145" y="330" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">n → N: × L</text>
+<text xml:space="preserve" x="145" y="358" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">N → n: ÷ L</text>
+<text xml:space="preserve" x="755" y="330" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">n → V: × 24.0</text>
+<text xml:space="preserve" x="755" y="358" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">V → n: ÷ 24.0</text>
+<rect x="50" y="852" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="884" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Every route goes through moles: convert what you are given to n first, then from n to what</text>
+<text xml:space="preserve" x="70" y="910" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">you need. Here 0.50 mol of CO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> is 22.0 g, 3.01 × 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">23</tspan><tspan xml:space="preserve" dy="6.6"> molecules and 12.0 dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> of gas at</tspan></text>
+<text xml:space="preserve" x="70" y="936" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">RTP. For a gas under other conditions use pV = nRT (p in Pa, V in m<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">, T in K).</tspan></text>
+</svg>
