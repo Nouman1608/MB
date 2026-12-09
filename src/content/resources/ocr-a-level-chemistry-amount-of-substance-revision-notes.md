@@ -55,7 +55,7 @@ M_r = mass / n = 0.44 / 1.01x10^-2 = 43.6 -> 44 (likely CO2)
 Converting cm³ to m³ and kPa to Pa **before** substituting is what makes this answer come out right rather than a factor of a thousand or more out.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/a-level-aqa-chemistry-relative-mass-and-the-mole--01-mole-hub.webp" width="900" height="1050" alt="A hub with the amount in moles (0.50 mol of CO2) in the centre and four double-headed arrows to mass (22.0 g), particles (3.01 x 10^23), gas volume (12.0 dm3) and solution concentration times volume. Each box shows the formula linking it to moles. The gas-volume route is tagged OCR and Edexcel." loading="lazy">
+  <img src="https://img.marlbridge.com/a-level-aqa-chemistry-relative-mass-and-the-mole--01-mole-hub-v2.webp" width="900" height="996" alt="A hub with the amount in moles (0.50 mol of CO2) in the centre and four double-headed arrows to mass (22.0 g), particles (3.01 x 10^23), gas volume (12.0 dm3) and solution concentration times volume. Each box shows the formula linking it to moles. The gas-volume route is tagged OCR and Edexcel." loading="lazy">
   <figcaption>The mole is the bridge between mass, particle number, gas volume and solution quantities.</figcaption>
 </figure>
 
