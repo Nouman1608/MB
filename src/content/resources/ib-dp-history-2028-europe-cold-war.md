@@ -20,7 +20,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-20
-reviewNote: "2026-11-20: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-20: a historian should confirm the Germany case study after 1990 (Treuhand, 2015 arrivals, Agenda 2010, dates) and the Hungary 1956 and Berlin Wall figures, which are given as approximate. The main Cold War narrative is well established but written from memory."
+reviewNote: "2026-11-20: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-20: a historian should confirm the Germany case study after 1990 (Treuhand, 2015 arrivals, Agenda 2010, dates) and the Hungary 1956 and Berlin Wall figures, which are given as approximate. The main Cold War narrative is well established but written from memory. 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-20
 featured: false
 ---
@@ -39,7 +39,7 @@ featured: false
 
 ## Impact of the Cold War on Germany (1945 to 1991)
 
-*Berlin Blockade (1949).* Germany was divided into four occupation zones, and Berlin was also divided. The Western powers merged their zones and introduced a new currency, the Deutschmark, in June 1948. The USSR blockaded West Berlin from June 1948. The Western allies supplied the city by an **airlift** until the blockade was lifted in May 1949. It strengthened Western unity, and led to the founding of the Federal Republic (West Germany) in May 1949 and the German Democratic Republic (East Germany) in October 1949. NATO followed in April 1949.
+*Berlin Blockade (1948-49).* Germany was divided into four occupation zones, and Berlin was also divided. The Western powers merged their zones and introduced a new currency, the Deutschmark, in June 1948. The USSR blockaded West Berlin from June 1948. The Western allies supplied the city by an **airlift**. The blockade was lifted in May 1949, and the flights continued until September 1949. It strengthened Western unity, and led to the founding of the Federal Republic (West Germany) in May 1949 and the German Democratic Republic (East Germany) in October 1949. NATO followed in April 1949.
 
 *Berlin Wall Crisis (1961).* Millions had left East Germany for the West, many of them skilled workers (about 2.7 million between 1949 and 1961). After a long crisis that began with Khrushchev's demand in 1958 that the West leave Berlin, the East German government, under Walter Ulbricht and with Soviet approval, built the **Berlin Wall** on 13 August 1961. It stopped the exodus but damaged the East's image. Kennedy's "Ich bin ein Berliner" speech (1963) affirmed support for West Berlin. At least 140 people died trying to cross.
 
