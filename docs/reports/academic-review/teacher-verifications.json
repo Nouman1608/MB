@@ -39,25 +39,6 @@
       "contentSha256": "1e0a36a5473da04e27efd72ed51c94d10ced68090f57475ef83528545ece268a"
     },
     {
-      "resource": "a-level-aqa-chemistry-relative-mass-and-the-mole",
-      "reviewer": "nouman-ahmed",
-      "board": "aqa",
-      "syllabusCode": "7405",
-      "syllabusSeries": "2015-onwards",
-      "date": "2026-11-22",
-      "scope": "whole page",
-      "sources": [
-        "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF"
-      ],
-      "findings": "The reviewer reported no error. This is a re-check of the page after formatting-only changes (D-518, PR 215): the three-relationship block is now a table, and the page text is otherwise unchanged. The open findings of the latest AI-assisted assessment stay open in docs/reports/academic-qa/assessments.json unless a later assessment closes them; this check does not withdraw them.",
-      "corrections": [
-        "72f371cb9"
-      ],
-      "approval": "approved",
-      "evidence": "Statement by the reviewer (Nouman Ahmed, project owner and credited Chemistry teacher) in the project working session of 2026-11-22: \"Yes, approved\", in answer to whether he had read the two changed guides (PR 215) and approved them. He holds his own record and did not say where. Recorded at his instruction by the AI system that made the changes. This record replaces the one of 2026-11-18 (D-497), which was of the text before these changes; that record is in git history.",
-      "contentSha256": "6fe0e87c36aa72f9ad162e780d5f39bf56f3cd0aa3b7e6f271fdefbd3bb3b921"
-    },
-    {
       "resource": "atomic-structure-practice",
       "reviewer": "farhat-ul-ain-sehgal",
       "board": "cambridge",
@@ -79,25 +60,6 @@
       "contentSha256": "7904a9229b86514d70155614265bbe1907a04a378690311c72e558931797d76e"
     },
     {
-      "resource": "a-level-psychology-clinical-psychology-practice",
-      "reviewer": "kanwal-aslam",
-      "board": "cambridge",
-      "syllabusCode": "9990",
-      "syllabusSeries": "2024-2026",
-      "date": "2026-11-18",
-      "scope": "answer 4(b) mark guidance, re-check after the D-503 edit (rest of the page unchanged since the D-502 check)",
-      "sources": [
-        "https://www.cambridgeinternational.org/Images/634461-2024-2026-syllabus.pdf",
-        "https://www.cambridgeinternational.org/Images/721433-2027-syllabus.pdf",
-        "https://www.cambridgeinternational.org/Images/634528-2024-specimen-mark-scheme-paper-3.pdf"
-      ],
-      "findings": "No error was reported to the AI system. Open findings of the latest AI-assisted assessment stay open in docs/reports/academic-qa/assessments.json unless a later assessment closes them; this check does not withdraw them.",
-      "corrections": [],
-      "approval": "approved",
-      "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 18 Nov 2026, after PR 204 merged: \"the teacher has rechecked 4(b), mark it reviewed\". Kanwal Aslam re-checked the replaced 4(b) mark guidance (a summary of Cambridge Table B); the rest of the page is byte-identical to the version she approved under D-502. The AI system that recorded this did not see the teacher's own note. If a dated note from the teacher is later produced, cite it here by replacing this record with a new one.",
-      "contentSha256": "6ba404edf47d64d2a2bea90560bb8cc024f25942a699cfeefeb7436967ad2f1c"
-    },
-    {
       "resource": "igcse-chemistry-0620-elements-atomic-structure-and-isotopes",
       "reviewer": "farhat-ul-ain-sehgal",
       "board": "cambridge",
@@ -113,6 +75,46 @@
       "approval": "approved",
       "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 8 Dec 2026 (9 Dec, Pakistan time): \"she has reviewed and approved\", in answer to the review form for this page sent to Farhat ul Ain Sehgal that day. Under D-561 the owner's report is enough; no signed copy was asked for.",
       "contentSha256": "1e0a36a5473da04e27efd72ed51c94d10ced68090f57475ef83528545ece268a"
+    },
+    {
+      "resource": "a-level-aqa-chemistry-relative-mass-and-the-mole",
+      "reviewer": "nouman-ahmed",
+      "board": "aqa",
+      "syllabusCode": "7405",
+      "syllabusSeries": "2015-onwards",
+      "date": "2026-12-09",
+      "scope": "whole page, re-confirmed after the P17 heading rename (ab707ff44)",
+      "sources": [
+        "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF"
+      ],
+      "findings": "No error was reported. Re-confirmation after audit P17 (ab707ff44, 24 Nov 2026), which retitled one section heading; the page text is otherwise unchanged since the previous verification of 2026-11-22. Open findings of the latest AI-assisted assessment stay open unless a later assessment closes them.",
+      "corrections": [
+        "ab707ff44"
+      ],
+      "approval": "approved",
+      "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 9 Dec 2026: \"teachers have confirmed it\", in answer to the list item asking the teachers to re-confirm the two pilot pages after the heading rename. Under D-561 the owner's report is enough. This record replaces the one of 2026-11-22, which was of the text before the rename; that record is in git history.",
+      "contentSha256": "bc4641b278150a151c87b472f5250a3d5380d1ae07ad7c3ad1499d6c441c9a53"
+    },
+    {
+      "resource": "a-level-psychology-clinical-psychology-practice",
+      "reviewer": "kanwal-aslam",
+      "board": "cambridge",
+      "syllabusCode": "9990",
+      "syllabusSeries": "2024-2026",
+      "date": "2026-12-09",
+      "scope": "whole page as it is now, re-confirmed after the P17 heading rename (ab707ff44)",
+      "sources": [
+        "https://www.cambridgeinternational.org/Images/634461-2024-2026-syllabus.pdf",
+        "https://www.cambridgeinternational.org/Images/721433-2027-syllabus.pdf",
+        "https://www.cambridgeinternational.org/Images/634528-2024-specimen-mark-scheme-paper-3.pdf"
+      ],
+      "findings": "No error was reported. Re-confirmation after audit P17 (ab707ff44, 24 Nov 2026), which retitled one section heading; the page text is otherwise unchanged since the previous verification of 2026-11-18. Open findings of the latest AI-assisted assessment stay open unless a later assessment closes them.",
+      "corrections": [
+        "ab707ff44"
+      ],
+      "approval": "approved",
+      "evidence": "Reported by the project owner (Nouman Ahmed) in the project working session of 9 Dec 2026: \"teachers have confirmed it\", in answer to the list item asking the teachers to re-confirm the two pilot pages after the heading rename. Under D-561 the owner's report is enough. This record replaces the one of 2026-11-18, which was of the text before the rename; that record is in git history.",
+      "contentSha256": "04802eaafa7cdb82e6313ded6a4b67ead8ace5aa76d155b8630b9845521e4e3b"
     }
   ]
 }
