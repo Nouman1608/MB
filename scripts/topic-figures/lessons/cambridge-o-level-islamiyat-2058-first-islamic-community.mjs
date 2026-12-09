@@ -348,9 +348,9 @@ F('04-twelve-imams', 'The twelve Imams of Twelver Shi\'a Muslims', 'A direct lin
 'Twelve Imams in one line, from Ali to Muhammad al-Mahdi.', H2.desc);
 
 // 05 Supporters and opponents
-F('05-supporters-and-opponents', 'Major characters of the ministry', 'Choose the people the question asks about', [
+F('05-supporters-and-opponents-v2', 'Major characters of the ministry', 'Choose the people the question asks about', [
   (y) => {
-    const sup = [['Abu Talib', 'protector; never accepted Islam'], ['Hamza', '"Lion of God"; martyred at Uhud'], ['Bilal', 'first mu\'adhdhin'], ['Mus\'ab ibn Umayr', 'first teacher sent to Yathrib; martyred at Uhud'], ['Zayd ibn Haritha', 'freed and adopted; the only Companion named in the Qur\'an (Sura 33.37)'], ['Salman al-Farsi', 'suggested the trench']];
+    const sup = [['Abu Talib', 'protector; Sunni view: never accepted Islam; Shi\'a view: he believed'], ['Hamza', '"Lion of God"; martyred at Uhud'], ['Bilal', 'first mu\'adhdhin'], ['Mus\'ab ibn Umayr', 'first teacher sent to Yathrib; martyred at Uhud'], ['Zayd ibn Haritha', 'freed and adopted; the only Companion named in the Qur\'an (Sura 33.37)'], ['Salman al-Farsi', 'suggested the trench']];
     const opp = [['Abu Lahab', ''], ['Abu Jahl', 'killed at Badr'], ['Abu Sufyan', 'led the Quraysh; accepted Islam at the conquest of Makka'], ['Khalid ibn al-Walid', 'led the cavalry at Uhud; accepted Islam after Hudaybiyya; "Sword of God"']];
     const col = (x, w, head, f, e, list) => {
       let s = '', cy = y + 50;
@@ -362,7 +362,7 @@ F('05-supporters-and-opponents', 'Major characters of the ministry', 'Choose the
     return { s: a.s + b.s, h: Math.max(a.h, b.h) };
   },
 ],
-'Two columns of name cards. Supporters: Abu Talib, Hamza, Bilal, Mus\'ab ibn Umayr, Zayd ibn Haritha and Salman al-Farsi, each with a key fact. Opponents: Abu Lahab, Abu Jahl, Abu Sufyan and Khalid ibn al-Walid, the last two of whom later accepted Islam.',
+'Two columns of name cards. Supporters: Abu Talib (protector; Sunni Muslims hold that he never accepted Islam, Shi\'a Muslims that he believed), Hamza, Bilal, Mus\'ab ibn Umayr, Zayd ibn Haritha and Salman al-Farsi, each with a key fact. Opponents: Abu Lahab, Abu Jahl, Abu Sufyan and Khalid ibn al-Walid, the last two of whom later accepted Islam.',
 'Know one key fact for each supporter and opponent; two opponents later accepted Islam.', H2.comp);
 
 // 06 Emigrants and Helpers
