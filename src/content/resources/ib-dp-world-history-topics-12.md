@@ -18,7 +18,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -56,7 +56,7 @@ The second and third parts explain why Paper 2 questions on this topic often say
 | 1945 | Yalta (February) and Potsdam (July-August) conferences | Disputes over Poland and Germany; atomic bomb used against Japan |
 | 1946 | Kennan's "Long Telegram"; Churchill's "iron curtain" speech | A Western interpretation of Soviet behaviour takes shape |
 | 1947 | Truman Doctrine (March); Marshall Plan announced (June) | Containment becomes US policy |
-| 1948-49 | Berlin Blockade and airlift (June 1948 to May 1949) | Germany divided; NATO formed (April 1949) |
+| 1948-49 | Berlin Blockade (June 1948 to May 1949) and airlift (June 1948 to September 1949) | Germany divided; NATO formed (April 1949) |
 | 1949 | Soviet atomic test (August); People's Republic of China (October) | Rivalry extends to nuclear weapons and Asia |
 
 ### Containment, co-existence and détente
