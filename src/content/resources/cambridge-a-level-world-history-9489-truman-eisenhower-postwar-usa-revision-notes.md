@@ -19,7 +19,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -62,7 +62,7 @@ featured: false
 | March 1947 | Truman Doctrine; Loyalty Program |
 | June 1947 | Taft-Hartley Act passed over veto |
 | Oct 1947 | HUAC Hollywood hearings; *To Secure These Rights* published |
-| June 1948-May 1949 | Berlin blockade and airlift |
+| June 1948-May 1949 | Berlin blockade (the airlift ran from June 1948 to September 1949) |
 | July 1948 | Executive Order 9981 |
 | Nov 1948 | Truman defeats Dewey |
 | 1949 | Fair Deal named; Housing Act; NATO; Soviet bomb; communist China |
