@@ -23,7 +23,7 @@ import {
   THREE_DECIMAL_CURRENCIES, ibConversionFor, isIndicative, formatFee, INDICATIVE_NOTE,
 } from '../../data/pricing.ts';
 
-export type Format = 'group' | 'one-to-one' | 'ib' | 'one-to-one-only';
+export type Format = 'group' | 'one-to-one' | 'ib' | 'ap' | 'one-to-one-only';
 export type Tier = 'igcse' | 'aLevel';
 
 export interface CalcInput {
@@ -128,7 +128,7 @@ export function calculateFee(input: CalcInput): CalcResult {
   }
 
   // D-335: OCR courses and OxfordAQA Islamiyat / Pakistan Studies -- one-to-one only, per class, no discounts.
-  if (input.format === 'one-to-one-only') {
+  if (input.format === 'ap' || input.format === 'one-to-one-only') {
     let currency = ONE_TO_ONE_ONLY_PRICING.currency as string;
     let perClass = ONE_TO_ONE_ONLY_PRICING.perClass as number;
     let indicative = false;
