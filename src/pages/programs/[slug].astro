@@ -190,7 +190,7 @@ const jsonLd = [
       <span class="text-small text-ink-mute">One-to-one only &middot; {IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} per 1-hour class in {IB_PRICING.region}</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && isAp && (
-      <span class="text-small text-ink-mute">One-to-one only &middot; {apFeeLine} (<a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
+      <span class="text-small text-ink-mute">One-to-one only &middot; {apFeeLine} (<a href="/pricing/?program=ap#fee-calc-heading" class="underline decoration-teal-500 underline-offset-2">Calculate AP fees</a> · <a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && feeOnEnquiry && (
       <span class="text-small text-ink-mute">Fee confirmed on enquiry</span>

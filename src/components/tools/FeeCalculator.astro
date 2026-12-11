@@ -27,6 +27,7 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
         <label class={choice}><input type="radio" name="format" value="group" checked class="h-4 w-4" />Group classes</label>
         <label class={choice}><input type="radio" name="format" value="one-to-one" class="h-4 w-4" />One-to-one</label>
         <label class={choice}><input type="radio" name="format" value="ib" class="h-4 w-4" />IB (one-to-one)</label>
+        <label class={choice}><input type="radio" name="format" value="ap" class="h-4 w-4" />AP® (one-to-one)</label>
         <label class={choice}><input type="radio" name="format" value="one-to-one-only" class="h-4 w-4" />OCR, or OxfordAQA Islamiyat / Pakistan Studies (one-to-one)</label>
       </div>
     </fieldset>
@@ -119,10 +120,13 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
       // Carry the chosen format to the trial form, which shows it and lets the family change it.
       const q = new URLSearchParams({ source: 'pricing' });
       if (format === 'group') q.set('format', 'group');
-      else { q.set('format', 'one-to-one'); if (format === 'ib') q.set('program', 'ib'); }
+      else { q.set('format', 'one-to-one'); if (format === 'ib' || format === 'ap') q.set('program', format); }
       trial.href = `/trial/?${q.toString()}`;
       trial.textContent = format === 'group' ? 'Request a free group trial class' : 'Request a free one-to-one trial class';
     };
+    if (new URLSearchParams(location.search).get('program') === 'ap') {
+      form.querySelector<HTMLInputElement>('input[name="format"][value="ap"]')!.checked = true;
+    }
     form.addEventListener('input', render);
     form.addEventListener('change', render);
     render();

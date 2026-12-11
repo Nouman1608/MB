@@ -28,7 +28,7 @@ export const SCHOOL_NEED_LABEL: Record<(typeof SCHOOL_NEEDS)[number], string> = 
   'exam-year-revision': 'Revision classes for an exam year',
   'teacher-cover': 'Teacher cover for a subject',
   'cohort-online-classes': 'Online classes for a cohort',
-  'resources-licence': 'Study resources licence',
+  'resources-licence': 'Licence to adapt study resources',
   other: 'Other',
 };
 /**

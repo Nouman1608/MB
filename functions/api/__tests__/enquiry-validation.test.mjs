@@ -544,7 +544,7 @@ test('validateEnquiry: schools keeps only allow-listed needs, de-duplicated, in 
     const body = renderEmailBody('schools', r.data);
     assert.ok(body.startsWith('School register-interest form via marlbridge.com'));
     assert.ok(body.includes('School: Example Grammar School'));
-    assert.ok(body.includes('What the school needs: Revision classes for an exam year, Study resources licence, Other'));
+    assert.ok(body.includes('What the school needs: Revision classes for an exam year, Licence to adapt study resources, Other'));
   }
 });
 

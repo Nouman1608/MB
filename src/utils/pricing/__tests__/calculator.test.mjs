@@ -185,3 +185,10 @@ test('visitor region: time zone first, then a listed country in the browser lang
     assert.ok(regions.includes(guessVisitorRegion({ timeZone: zone }, regions)), zone);
   }
 });
+
+test('eight AP classes in Pakistan use the specialist fee, including when a sibling is enrolled', () => {
+  const result = calculateFee({ region: 'Pakistan', format: 'ap', classes: 8, sibling: true });
+  assert.equal(result.currency, 'PKR');
+  assert.equal(result.total, 48000);
+  assert.equal(result.discountPercent, 0);
+});
