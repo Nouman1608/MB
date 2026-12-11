@@ -43,5 +43,8 @@ for (const s of data.EXAM_SERIES_KEY_DATES) {
 assert.ok(data.EXAM_SERIES_KEY_DATES.some((s) => s.seriesLabel === 'May/June 2027'));
 assert.deepEqual(data.examSeriesProblems(), [], 'exam-calendar.ts record problems');
 const rows = data.EXAM_SERIES_KEY_DATES.map((s) => s);
-assert.deepEqual(seriesLabels('2026-11-23', rows).map((x) => x.label), ['Exams over, results pending', 'Next series', 'Later series']);
+assert.deepEqual(seriesLabels('2026-11-23', rows).map((x) => x.label), ['Exams over, results pending', 'Next series', 'Later series', 'Later series']);
+const june = data.EXAM_SERIES_KEY_DATES.find((s) => s.seriesSlug === 'june-2027');
+assert.ok(june.finalEntriesDeadline && june.resultsReleased.length === 2 && !june.partialNote, 'june-2027 key dates filled');
+assert.deepEqual(deadlineWarnings('2027-02-15', june).map((x) => x.text.includes('21 February 2027')), [true]);
 console.log('exam-calendar data compiles; all series valid');

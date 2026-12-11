@@ -110,37 +110,20 @@ export interface ExamSeriesKeyDates {
  * page is built (and in scripts/test-exam-calendar-status.mjs once wired).
  *
  * ---------------------------------------------------------------------------
- * HOW TO COMPLETE MAY/JUNE 2027 (audit 3 item 44, 25 Nov 2026)
+ * ADDING A LATER SERIES (audit 3 item 44; June and November 2027 filled
+ * from Cambridge's key-dates PDFs on 2026-12-07)
  * ---------------------------------------------------------------------------
- * The 'june-2027' record below holds only the timetabled weeks. When
- * Cambridge publishes its "Key dates for the June 2027 series
- * (International)" document (the November 2026 one is 746006, linked in the
- * first record), edit ONLY that record, copying every value from the PDF:
- *
- *   finalEntriesDeadline: '<D Month YYYY>',   finalEntriesDeadlineIso: '<YYYY-MM-DD>',
- *   lateEntriesDeadline: '<D Month YYYY>',    lateEntriesDeadlineIso: '<YYYY-MM-DD>',
- *   resultsReleased: [
- *     { qualificationGroup: 'Cambridge International AS & A Level', date: '<D Month YYYY>' },
- *     { qualificationGroup: 'Cambridge IGCSE and Cambridge O Level', date: '<D Month YYYY>' },
- *   ],
- *   resultsIso: '<YYYY-MM-DD of the EARLIEST results date>',
- *   enquiriesAboutResultsDeadline: '<D Month YYYY>',   // only if the PDF gives one
- *   accessToScriptsDeadline: '<D Month YYYY>',          // only if the PDF gives one
- *   officialSourceUrl: '<the key-dates PDF>',
- *   sourceScope: 'International centres; UK centres have a separate document',
- *   verifiedOn: '<the day you read it, YYYY-MM-DD>',
- * and DELETE partialNote, sourceDocument, officialSourceLabel and
- * extraSources (they describe the zone timetables). Keep examPeriodStart/End
- * and examStartIso/EndIso unless the key-dates PDF gives other dates.
+ * When Cambridge publishes the next "Key dates for ... series
+ * (International)" PDF (listed on its "Exam Series Key Dates and
+ * Activities" page in the Exams Officers' Guide), add one record at the end
+ * in the same shape as 'june-2027', copying every value from the PDF. The
+ * PDFs give days and months only: take the year from the series order.
+ * A series with only a timetable so far may use partialNote,
+ * sourceDocument, officialSourceLabel and extraSources; delete them once
+ * the key-dates PDF is in. Do not fill any field before Cambridge
+ * publishes it. Update the page's title and description in
+ * src/pages/exam-calendar/index.astro if they name the series.
  * Then run: node --experimental-strip-types scripts/test-exam-calendar-status.mjs
- * The page heading, status labels ("Next series", "Exams in progress now"),
- * the entry-deadline warning and the results card all follow from the record.
- * Do not fill any field before Cambridge publishes it.
- *
- * A LATER SERIES (e.g. October/November 2027): add one record at the end,
- * in the same shape as 'november-2026'. Update the page's title and
- * description in src/pages/exam-calendar/index.astro only if they name the
- * series (they name November 2026 to May/June 2027).
  */
 export const EXAM_SERIES_KEY_DATES: readonly ExamSeriesKeyDates[] = [
   {
@@ -197,34 +180,70 @@ export const EXAM_SERIES_KEY_DATES: readonly ExamSeriesKeyDates[] = [
     resultsIso: '2027-05-13',
   },
   /**
-   * May/June 2027 -- ONLY the timetabled weeks, read on 2026-11-23 from
-   * Cambridge's final June 2027 exam timetables (Version 1, November 2026).
-   * Entry deadlines and results dates are NOT listed: Cambridge's key-dates
-   * page shows no June 2027 key-dates document yet, so none is invented.
-   * Weekly views: Zones 1-5 run 26 April to 11 June 2027 (Zone 5 first week
-   * 26 April to 1 May); Zone 6 runs 26 April to 12 June 2027.
+   * May/June 2027 -- read on 2026-12-07 from Cambridge's "Key dates for
+   * June 2027 series (International)" (766680). The PDF gives days and
+   * months only; years follow the series order (estimated entries
+   * 10 October 2026, then everything else in 2027). Exam window 26 April to
+   * 11 June 2027 matches the key-dates PDF; the zone timetables (766278-
+   * 766284, read 2026-11-23) add a 12 June paper for Zone 6, so that is kept
+   * in examPeriodEnd/examEndIso.
    */
   {
     seriesLabel: 'May/June 2027',
     seriesSlug: 'june-2027',
+    finalEntriesDeadline: '21 February 2027',
+    lateEntriesDeadline: '17 April 2027',
     examPeriodStart: '26 April 2027',
     examPeriodEnd: '11 June 2027 (12 June for Zone 6)',
-    resultsReleased: [],
-    officialSourceUrl: 'https://www.cambridgeinternational.org/Images/766278-june-2027-zone-1-timetable.pdf',
-    sourceScope: 'final June 2027 exam timetables by administrative zone; only the timetabled weeks are listed, no entry or results dates yet',
-    verifiedOn: '2026-11-23',
+    resultsReleased: [
+      { qualificationGroup: 'Cambridge International AS & A Level', date: '28 July 2027' },
+      { qualificationGroup: 'Cambridge IGCSE and Cambridge O Level', date: '17 August 2027' },
+    ],
+    enquiriesAboutResultsDeadline: '20 September 2027',
+    accessToScriptsDeadline: '4 October 2027',
+    officialSourceUrl: 'https://www.cambridgeinternational.org/Images/766680-key-dates-for-june-2027-series-international-.pdf',
+    sourceScope: 'International centres; UK centres have a separate document',
+    verifiedOn: '2026-12-07',
+    finalEntriesDeadlineIso: '2027-02-21',
+    lateEntriesDeadlineIso: '2027-04-17',
     examStartIso: '2027-04-26',
     examEndIso: '2027-06-12',
-    sourceDocument: 'final exam timetables',
-    officialSourceLabel: 'Zone 1',
-    partialNote: 'Only the exam window is listed so far. Cambridge has not yet published the key-dates document for the June 2027 series, so entry deadlines and results dates are not shown here. Confirm them with your exams officer.',
-    extraSources: [
-      { label: 'Zone 2', url: 'https://www.cambridgeinternational.org/Images/766279-june-2027-zone-2-timetable.pdf' },
-      { label: 'Zone 3', url: 'https://www.cambridgeinternational.org/Images/766281-june-2027-zone-3-timetable.pdf' },
-      { label: 'Zone 4', url: 'https://www.cambridgeinternational.org/Images/766282-june-2027-zone-4-timetable.pdf' },
-      { label: 'Zone 5', url: 'https://www.cambridgeinternational.org/Images/766283-june-2027-zone-5-timetable.pdf' },
-      { label: 'Zone 6', url: 'https://www.cambridgeinternational.org/Images/766284-june-2027-zone-6-timetable.pdf' },
+    resultsIso: '2027-07-28',
+  },
+  /**
+   * October/November 2027 -- read on 2026-12-07 from Cambridge's "Key dates
+   * for November 2027 series (International)" (766681). Same layout as the
+   * November 2026 document, but the results dates are given only as "Early
+   * January" (AS & A Level) and "Mid-January" (IGCSE and O Level), so they
+   * are shown as written. The PDF also gives a 21 September 2027 final
+   * entries deadline for June 2027 retake candidates only; first-time
+   * entries close 16 August 2027.
+   */
+  {
+    seriesLabel: 'October/November 2027',
+    seriesSlug: 'november-2027',
+    finalEntriesDeadline: '16 August 2027',
+    lateEntriesDeadline: '21 September 2027',
+    examPeriodStart: 'Late September 2027',
+    examPeriodEnd: 'Mid-November 2027',
+    resultsReleased: [
+      { qualificationGroup: 'Cambridge International AS & A Level', date: 'Early January 2028' },
+      { qualificationGroup: 'Cambridge IGCSE and Cambridge O Level', date: 'Mid-January 2028' },
     ],
+    enquiriesAboutResultsDeadline: '26 February 2028',
+    accessToScriptsDeadline: '12 March 2028',
+    officialSourceUrl: 'https://www.cambridgeinternational.org/Images/766681-key-dates-for-november-2027-series-international-.pdf',
+    sourceScope: 'International centres; UK centres have a separate document',
+    verifiedOn: '2026-12-07',
+    finalEntriesDeadlineIso: '2027-08-16',
+    lateEntriesDeadlineIso: '2027-09-21',
+    // Source gives month parts only ("Late September", "Mid-November",
+    // "Early January"); bounding days used for labels only. resultsIso is
+    // the END of early January so the label never says "Results released"
+    // before Cambridge does. Replace with exact days if Cambridge updates.
+    examStartIso: '2027-09-21',
+    examEndIso: '2027-11-20',
+    resultsIso: '2028-01-10',
   },
 ] as const;
 
