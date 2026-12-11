@@ -235,7 +235,7 @@ if (d.syllabusSeries) alignedToText += `, ${d.syllabusSeries}`;
 alignedToText += '.';
 
 /**
- * When the "Reviewed by" line shows. Since D-379 that line names the subject
+ * When the "Responsible teacher" line shows. Since D-379 that line names the subject
  * teacher accountable for the page (editorial policy), not a dated check, and
  * since D-380 it feeds no structured data. It shows only when reviewStatus is
  * 'reviewed', the reviewer resolves to a real profile and that profile is
@@ -448,7 +448,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
       <div class="m-0" data-spec-check={d.specCheck!.scope}><dt class="m-0 inline mb-label text-teal-700">Checked by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(specCheckEntry.id)} class="underline decoration-rule underline-offset-2">{specCheckEntry.data.name}</a>, against {d.specCheck!.scope === 'official-specification' ? 'the official specification' : "the board's public course documents"}, <time datetime={d.specCheck!.date.toISOString()}>{formatDate(d.specCheck!.date)}</time> <a href="/legal/editorial-policy/#specification-check" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
     )}
     {genuinelyReviewed && (
-      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Reviewed by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(reviewerEntry!.id)} class="underline decoration-rule underline-offset-2">{reviewerEntry!.data.name}</a> <a href="/legal/editorial-policy/#academic-review-policy" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
+      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Responsible teacher </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(reviewerEntry!.id)} class="underline decoration-rule underline-offset-2">{reviewerEntry!.data.name}</a> <a href="/legal/editorial-policy/#academic-review-policy" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
     )}
   </dl>
 
@@ -459,7 +459,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
       block (Flagship Dominance/Trust programme, D-092) was RESCINDED by
       explicit owner decision 2026-09-05 -- see docs/decision-log.md D-134 and
       reviewedByTeachers in src/content.config.ts. No blanket or non-attributed
-      review claim is made; this block is independent of the "Reviewed by"
+      review claim is made; this block is independent of the "Responsible teacher"
       line above, which names the accountable subject teacher (D-379). */}
   <div slot="hero-extra" data-testid="resource-provenance" class="mt-6 max-w-[62ch] rounded-sm border border-rule bg-ivory px-5 py-4 text-small leading-relaxed text-ink-mute">
     <p class="m-0">

@@ -53,7 +53,7 @@ const visible = apVisibleName(c);
 const topicLabel = topics.map((t) => `${t.number} ${t.title}`).join('; ');
 const reviewed = d.editorialStatus === 'reviewed' || d.editorialStatus === 'published';
 /**
- * D-448 (owner decision, 15 Nov 2026): the AP "Reviewed by" line means what it
+ * D-448 (owner decision, 15 Nov 2026): the AP "Responsible teacher" line means what it
  * means on the main site since D-379 -- the named subject teacher accountable
  * for the page -- so it links that teacher's profile and the policy, and shows
  * no date (reviewedDate is when the credit was applied, not a review event).
@@ -142,7 +142,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
             <div><dt class="font-semibold text-navy-800">Framework</dt><dd class="m-0">{d.framework.schoolYear} school year, {d.framework.examSeries} exam</dd></div>
             <div><dt class="font-semibold text-navy-800">Written by</dt><dd class="m-0">{author?.data.name ?? 'Marlbridge Academic Team'}</dd></div>
             {reviewed && d.reviewer && reviewerProfile
-              ? <div><dt class="font-semibold text-navy-800">Reviewed by</dt><dd class="m-0"><a href={routes.author(reviewerProfile.id)} class="underline decoration-teal-500 underline-offset-2">{reviewerProfile.data.name}</a> (<a href="/legal/editorial-policy/#academic-review-policy" class="underline decoration-teal-500 underline-offset-2">what this means</a>)</dd></div>
+              ? <div><dt class="font-semibold text-navy-800">Responsible teacher</dt><dd class="m-0"><a href={routes.author(reviewerProfile.id)} class="underline decoration-teal-500 underline-offset-2">{reviewerProfile.data.name}</a> (<a href="/legal/editorial-policy/#academic-review-policy" class="underline decoration-teal-500 underline-offset-2">what this means</a>)</dd></div>
               : checker && d.checkedDate
                 ? <div><dt class="font-semibold text-navy-800">Checked by</dt><dd class="m-0">{checker.data.name}, against the 2026–27 course framework, {formatDay(d.checkedDate)} (<a href="/legal/editorial-policy/#specification-check" class="underline decoration-teal-500 underline-offset-2">what this means</a>)</dd></div>
                 : <div><dt class="font-semibold text-navy-800">Status</dt><dd class="m-0">{apStatusLabel[d.editorialStatus]}</dd></div>}
