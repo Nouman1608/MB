@@ -128,7 +128,7 @@ export const TUITION_PAGES: readonly TuitionPage[] = [
     subjectSlug: 'business',
     programSlug: 'a-levels',
     audience:
-      'Students taking Cambridge International AS & A Level Business (9609), in the AS year or the full A Level, who want live lessons from a named Business teacher, online from anywhere or in person at the academy in Lahore.',
+      'Students taking Cambridge International AS & A Level Business (9609), in the AS year or the full A Level, who want live lessons from a named Business teacher, live online from anywhere.',
     approach:
       'Classes are taught against the 9609 syllabus. Between classes, students can use the free 9609 study guides, revision notes and practice questions, and the printable syllabus checklist.',
     showLearnersAcademyEvidence: true,
