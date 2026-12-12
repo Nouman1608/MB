@@ -259,6 +259,23 @@ for (const [from, to] of [
   lines.push(`${pad(from)}${to}  301`);
 }
 
+// Search Console, December 2026. These routes were retired when the IB
+// syllabus changed. History now has several regional decks for HL students.
+lines.push('', '# Retired IB decks and legacy resource links');
+for (const [from, to] of [
+  ['/chemistry-9701/chemical-energetics', '/resources/as-chemical-energetics-hess-law-and-enthalpy-cycles/'],
+  ['/authors/ameer-hamza/resources', '/authors/ameer-hamza/'],
+  ['/flashcards/ib/ib-dp/psychology/ib-dp-psychology-psychology-of-human-relationships', '/flashcards/ib/ib-dp/psychology/ib-dp-psychology-2027-human-relationships/'],
+  ['/flashcards/ib/ib-dp/psychology/ib-dp-psychology-health-psychology', '/flashcards/ib/ib-dp/psychology/ib-dp-psychology-2027-health-and-well-being/'],
+  ['/flashcards/ib/ib-dp/psychology/ib-dp-psychology-cognitive-approach', '/flashcards/ib/ib-dp/psychology/ib-dp-psychology-2027-cognitive-approach/'],
+  ['/flashcards/ib/ib-dp/psychology/ib-dp-psychology-sociocultural-approach', '/flashcards/ib/ib-dp/psychology/ib-dp-psychology-2027-sociocultural-approach/'],
+  ['/flashcards/ib/ib-dp/world-history/ib-dp-world-history-prescribed-subjects', '/flashcards/ib/ib-dp/world-history/ib-dp-history-2028-focused-study/'],
+  ['/flashcards/ib/ib-dp/world-history/ib-dp-world-history-world-history-topics', '/flashcards/ib/ib-dp/world-history/ib-dp-history-2028-thematic-study/'],
+  ['/flashcards/ib/ib-dp/world-history/ib-dp-world-history-hl-options-depth-studies', '/flashcards/ib/ib-dp/world-history/'],
+]) {
+  lines.push(`${pad(`${from}/`)}${to}  301`, `${pad(from)}${to}  301`);
+}
+
 // D-454 -- /sitemap.xml is the address crawlers and SEO tools try first, and
 // it returned the 404 page (the real file is /sitemap-index.xml, which
 // robots.txt already names). One rule sends it to the real index.
