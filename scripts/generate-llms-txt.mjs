@@ -111,7 +111,7 @@ for (const file of subjectFiles) {
   const status = teachesMatch && teachesMatch[1] === 'teaching'
     ? (ONLINE_ONLY_SUBJECTS.includes(slug)
       ? 'Taught by Marlbridge (live online only); free study resources.'
-      : 'Taught by Marlbridge (online, and in person in Lahore); free study resources.')
+      : 'Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.')
     : 'Free study resources only; Marlbridge does not currently offer classes in this subject.';
   subjectLines.push(`- [${title}](${SITE_URL}/subjects/${slug}/): ${[levels, status].filter(Boolean).join(' ')}`);
 }
@@ -235,7 +235,7 @@ for (const course of await readdir(apDir)) {
 }
 const SITE_DESCRIPTION =
   `Marlbridge is an online tutoring service for IGCSE, O Level, GCSE, AS & A Level and IB students, operated by Learners Academy in Lahore, Pakistan. ` +
-  `Subject teachers teach live classes one-to-one or in small groups of up to ${PRICING_TERMS.maxGroupSize}, online for students anywhere and in person in Lahore; the first trial class is free. ` +
+  `Subject teachers teach live classes one-to-one or in small groups of up to ${PRICING_TERMS.maxGroupSize}, online worldwide, with in-person classes in Lahore for IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English; the first trial class is free. ` +
   `Classes are offered in ${taughtCombos.length} board, qualification and subject combinations (Cambridge, Pearson Edexcel, AQA, OxfordAQA, OCR and IB), ` +
   `and the site publishes ${publishedResources.toLocaleString('en-GB')} free study resources for these boards, ${apResources.toLocaleString('en-GB')} advanced-course (US curriculum) study pages, printable syllabus checklists and exam tools. Marlbridge has no office outside Pakistan.`;
 
@@ -313,7 +313,7 @@ const lines = [
   `- [Programs](${SITE_URL}/programs/): Marlbridge's programs by qualification; each program page says whether it is taught now.`,
   `- [Tutoring](${SITE_URL}/tutoring/): the teachers and how classes work; each teacher's profile is listed under "Teachers" below.`,
   `- [Pricing](${SITE_URL}/pricing/): group fees per subject per month by region, one-to-one and IB fees per class, discounts and the free trial class.`,
-  `- [International online tutoring](${SITE_URL}/international-tutoring/): all classes are taught live online from Lahore, Pakistan (in person in Lahore too); class times by time zone and fees by country. Marlbridge has no office outside Pakistan.`,
+  `- [International online tutoring](${SITE_URL}/international-tutoring/): all classes are taught live online from Lahore, Pakistan (selected subjects also available on campus); class times by time zone and fees by country. Marlbridge has no office outside Pakistan.`,
   `- Country pages: [Pakistan](${SITE_URL}/pakistan/), [United Kingdom](${SITE_URL}/uk/), [United Arab Emirates](${SITE_URL}/uae/), [Qatar](${SITE_URL}/qatar/), [Malaysia](${SITE_URL}/malaysia/), [Singapore](${SITE_URL}/singapore/), [Oman](${SITE_URL}/oman/), [Gulf: Saudi Arabia, Kuwait, Bahrain and overview](${SITE_URL}/gulf/), [Europe](${SITE_URL}/europe/).`,
   `- [For Schools](${SITE_URL}/schools/)`,
   `- [About Marlbridge](${SITE_URL}/about/): Marlbridge is the international branch of Learners Academy (https://learnersacademy.com.pk), which operates it; its teachers teach under the Marlbridge name.`,
