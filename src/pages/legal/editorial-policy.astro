@@ -4,10 +4,9 @@ import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import { FALLBACK_EMAIL } from '../../utils/forms/submit';
 import { getResources, getArticles, getPublishedResourceTotal } from '../../utils/content/collections';
-// D-448: the dated, per-resource check record the review ledger reads.
-import verification from '../../../docs/reports/academic-review/pending-review-2026-10-04.json';
+import { recordedChecks } from '../../utils/academic/recorded-checks';
 const mailto = 'mailto:' + FALLBACK_EMAIL;
-const lastUpdated = '17 November 2026';
+const lastUpdated = '12 December 2026';
 
 /**
  * Round 42 (E938 (10)): the authorship and review statements below are
@@ -25,8 +24,7 @@ const teamPercent = totalResources > 0 ? Math.round((teamResources / totalResour
 const namedAuthorCount = new Set(allResources.map((r) => r.data.author?.id).filter((id) => id && id !== TEAM_ID)).size;
 const practice = allResources.filter((r) => r.data.resourceType === 'practice-questions');
 const namedPractice = practice.filter((r) => r.data.author?.id !== TEAM_ID).length;
-const verifiedSlugs = new Set((verification as { results: { slug: string }[] }).results.map((r) => r.slug));
-const recordedCheckResources = allResources.filter((r) => verifiedSlugs.has(r.id)).length;
+const recordedCheckResources = allResources.filter((r) => recordedChecks.has(r.id)).length;
 const reviewedResources = allResources.filter((r) => r.data.reviewStatus === 'reviewed' && r.data.reviewer).length;
 const reviewedArticles = allArticles.filter((a) => a.data.reviewStatus === 'reviewed' && a.data.reviewer).length;
 const teamArticles = allArticles.filter((a) => a.data.author.id === TEAM_ID).length;
@@ -71,9 +69,11 @@ const reviewedSummary = reviewedResources === 0 && reviewedArticles === 0
           Marlbridge does not state a blanket, non-attributed claim that every published resource has been
           reviewed by a teacher. Every resource is written against the official syllabus document for the
           board, qualification and syllabus code it declares, whichever byline it carries (see "Editorial policy"
-          above and "Copyright and original questions" below). A dated check of a resource against that document
-          is recorded resource by resource in our review ledger; at present {plural(recordedCheckResources, 'resource has', 'resources have')} such
-          a record, out of {totalResources.toLocaleString('en-US')}. The others rely on the accountable teacher named on the page, where
+          above and "Copyright and original questions" below).
+          Our review ledger records syllabus checks for {recordedCheckResources.toLocaleString('en-US')} of
+          {totalResources.toLocaleString('en-US')} resources. Each dated entry describes the version checked
+          at the time. The count includes partial checks where some claims could not be verified from public
+          sources. Resources without a dated check rely on the accountable teacher named on the page, where
           there is one, and on the corrections process below. Separately, many resources name a subject teacher in a "Responsible teacher" line. On
           Marlbridge, that line means the named teacher is the subject teacher accountable for that page's
           accuracy: they answer questions and corrections about it, and the page is theirs to put right. It
@@ -89,7 +89,7 @@ const reviewedSummary = reviewedResources === 0 && reviewedArticles === 0
 
         <h3 id="specification-check">"Checked by Marlbridge Academic Team"</h3>
         <p>
-          Some resources that are still awaiting a "Responsible teacher" teacher carry a separate line,
+          Some resources awaiting a responsible teacher carry a separate line,
           "Checked by Marlbridge Academic Team", with a date. It means that on that date the page was checked
           against its official specification: its content, terminology and tier or stage labels were compared
           with the awarding body's published specification, every calculation and worked answer was re-worked,
