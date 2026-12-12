@@ -16,7 +16,8 @@
   },
   "results": [
     {
-      "slug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics",
+      "slug": "ocr-as-level-economics-h060-development",
+      "originalSlug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics",
       "specSourceUsed": "https://www.ocr.org.uk/Images/536454-specification-accredited-as-level-gce-economics-h060.pdf",
       "specIdentity": "PASS",
       "academicContent": "PASS",
@@ -51,7 +52,8 @@
       ]
     },
     {
-      "slug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics-revision-notes",
+      "slug": "ocr-as-level-economics-h060-development-revision-notes",
+      "originalSlug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics-revision-notes",
       "specSourceUsed": "https://www.ocr.org.uk/Images/536454-specification-accredited-as-level-gce-economics-h060.pdf",
       "specIdentity": "PASS",
       "academicContent": "PASS",
@@ -76,7 +78,8 @@
       ]
     },
     {
-      "slug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics-practice",
+      "slug": "ocr-as-level-economics-h060-development-practice",
+      "originalSlug": "ocr-as-level-economics-h060-development-ocr-aslevel-economics-practice",
       "specSourceUsed": "https://www.ocr.org.uk/Images/536454-specification-accredited-as-level-gce-economics-h060.pdf",
       "specIdentity": "PASS",
       "academicContent": "PASS",
@@ -163,7 +166,8 @@
       ]
     },
     {
-      "slug": "ib-ib-dp-geography-fieldwork-internal-assessment-practice",
+      "slug": "ib-dp-geography-fieldwork-internal-assessment-practice",
+      "originalSlug": "ib-ib-dp-geography-fieldwork-internal-assessment-practice",
       "specSourceUsed": "No public official source available: the IB DP Geography guide and subject brief on ibo.org block automated access, so they were not used. The page was checked against the repository fieldwork study guide (src/content/resources/ib-ib-dp-geography-fieldwork-study-guide.md), which cites only the IB subject guide, and the IB Geography syllabus guide and assessment revision notes. Statistical critical values were derived exactly in Python.",
       "specIdentity": "PARTIAL",
       "academicContent": "PASS",
