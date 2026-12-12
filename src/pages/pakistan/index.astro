@@ -62,7 +62,7 @@ const taught = taughtOnly().length;
 const faqs = [
   {
     question: 'Where is the academy?',
-    answer: `In-person classes are at the academy: ${site.about.address}. Students elsewhere in Pakistan are taught live online.`,
+    answer: `The campus is at ${site.about.address}. In-person tuition covers IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English. The campus also offers Grades 2–8 classes and Aitchison entrance test preparation.`,
   },
   {
     question: 'Can I study online from another city in Pakistan?',
@@ -95,11 +95,11 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
 ---
 <PageLayout
   title="O Level, IGCSE & A Level Tutors in Lahore and Online"
-  description="O Level, IGCSE, A Level and IB tuition in Pakistan: in person at our Lahore academy, or live online from Karachi, Islamabad and anywhere else. Fees in PKR, first class free."
+  description="Live online O Level, IGCSE, A Level and IB tuition across Pakistan. Selected IGCSE and A Level subjects are also taught in Lahore. Fees in PKR, first class free."
   path={path}
   eyebrow="Pakistan"
   heading="Marlbridge in Pakistan"
-  lead="Marlbridge is the international branch of Learners Academy in Lahore. Students in Pakistan can be taught in person at the academy or live online, in group or one-to-one classes. IB is taught one-to-one only, OCR is not offered by Learners Academy directly, and SAT preparation is not yet offered."
+  lead="Marlbridge is the international branch of Learners Academy in Lahore. Students across Pakistan can join live online classes. The Lahore campus also offers IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English. IB is taught one-to-one only, OCR is not offered by Learners Academy directly, and SAT preparation is not yet offered."
   breadcrumbs={[{ label: 'Home', href: routes.home }, { label: 'International tutoring', href: '/international-tutoring/' }, { label: 'Pakistan', href: path }]}
   jsonLd={jsonLd}
 >
@@ -136,7 +136,7 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
 
   <TutorBySubject
     heading="O Level, IGCSE and A Level tutors by subject"
-    intro="Courses taught in person at the Lahore academy and live online for students in Karachi, Islamabad, Rawalpindi, Faisalabad and the rest of Pakistan. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in."
+    intro="These courses are available live online throughout Pakistan. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in."
     courses={tutorCourses}
   />
 
