@@ -37,10 +37,11 @@ Eligibility is not assignment: nobody has accepted this page until a record exis
 - QA-0006 (2026-11-17, ai-assisted, AI-assisted (claude-fable-5-2)) — **stale: the page has changed since**
 - QA-0015 (2026-11-22, ai-assisted, AI-assisted (claude-fable-5-2)) — **stale: the page has changed since**
 - QA-0018 (2026-11-22, ai-assisted, AI-assisted (claude-fable-5-2))
+- QA-0020 (2026-12-08, ai-assisted, AI-assisted (claude-opus-5-5))
 
-Open findings in QA-0018 (an AI-assisted finding is a lead to check, not a conclusion):
+Open findings in QA-0020 (an AI-assisted finding is a lead to check, not a conclusion):
 
-- **F9** check 6, advisory — Figure "Relative atomic mass from abundances" (boron and magnesium): Inside the image, the number-line labels read "Ar = 10.8" and "Ar = 24.3" with a full-size r, the form the text now reserves for argon. _Evidence:_ Image igcse-chemistry-0620-elements-atomic-structure-and-isotopes--01-ar-percentages-boron-magnesium.webp, viewed 17 Nov 2026. The chlorine figure uses a subscript r.
+- None.
 
 ## Checklist — the ten checks
 
@@ -87,7 +88,7 @@ Worked answers may be "not applicable" only when the page has no questions, answ
   "findings": "<what you found, or 'no errors'>",
   "corrections": [],
   "approval": "<approved | approved-after-corrections | changes-requested>",
-  "evidence": "<signed form reference or email date>",
+  "evidence": "<where the approval is evidenced, e.g. the owner's report in a project session, an email date or the teacher's note; no signed copy needed (D-561)>",
   "contentSha256": "1e0a36a5473da04e27efd72ed51c94d10ced68090f57475ef83528545ece268a"
 }
 ```

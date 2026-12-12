@@ -116,7 +116,7 @@ Worked answers may be "not applicable" only when the page has no questions, answ
   "findings": "<what you found, or 'no errors'>",
   "corrections": [],
   "approval": "<approved | approved-after-corrections | changes-requested>",
-  "evidence": "<signed form reference or email date>",
+  "evidence": "<where the approval is evidenced, e.g. the owner's report in a project session, an email date or the teacher's note; no signed copy needed (D-561)>",
   "contentSha256": "${r.sha256}"
 }
 \`\`\`
