@@ -6,6 +6,7 @@ import Container from '../../components/layout/Container.astro';
 import ResourceCard from '../../components/cards/ResourceCard.astro';
 import ArticleCard from '../../components/cards/ArticleCard.astro';
 import RelatedGrid from '../../components/layout/RelatedGrid.astro';
+import { recordedChecks } from '../../utils/academic/recorded-checks';
 import { getResources, resourceCategoryMeta, formatDate, resourceLevelLabel } from '../../utils/content/collections';
 import { boardBySlug } from '../../data/academic/boards';
 import { qualificationBySlug } from '../../data/academic/qualifications';
@@ -245,6 +246,7 @@ alignedToText += '.';
 const reviewerEntry = d.reviewer ? await getEntry(d.reviewer) : undefined;
 const genuinelyReviewed = d.reviewStatus === 'reviewed' && !!reviewerEntry && reviewerEntry.data.isReviewer === true;
 const specCheckEntry = !genuinelyReviewed && d.specCheck ? await getEntry(d.specCheck.by) : undefined;
+const recordedCheck = !specCheckEntry && recordedChecks.get(resource.id);
 /** `archived` content stays reachable (no dead links) but must not be indexed. */
 const pageNoindex = d.noindex || d.reviewStatus === 'archived';
 
@@ -446,6 +448,15 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Updated </dt><dd class="m-0 inline text-ink-mute"><time datetime={(d.updatedDate ?? d.publishedDate).toISOString()}>{formatDate(d.updatedDate ?? d.publishedDate)}</time></dd></div>
     {specCheckEntry && (
       <div class="m-0" data-spec-check={d.specCheck!.scope}><dt class="m-0 inline mb-label text-teal-700">Checked by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(specCheckEntry.id)} class="underline decoration-rule underline-offset-2">{specCheckEntry.data.name}</a>, against {d.specCheck!.scope === 'official-specification' ? 'the official specification' : "the board's public course documents"}, <time datetime={d.specCheck!.date.toISOString()}>{formatDate(d.specCheck!.date)}</time> <a href="/legal/editorial-policy/#specification-check" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
+    )}
+    {recordedCheck && (
+      <div class="m-0">
+        <dt class="m-0 inline mb-label text-teal-700">Syllabus check </dt>
+        <dd class="m-0 inline text-ink-mute">
+          {recordedCheck.label}, <time datetime={recordedCheck.date}>{formatDate(new Date(recordedCheck.date))}</time>
+          {' '}<a href="/legal/editorial-policy/#academic-review-policy" class="text-label underline decoration-rule underline-offset-2">(what this means)</a>
+        </dd>
+      </div>
     )}
     {genuinelyReviewed && (
       <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Responsible teacher </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(reviewerEntry!.id)} class="underline decoration-rule underline-offset-2">{reviewerEntry!.data.name}</a> <a href="/legal/editorial-policy/#academic-review-policy" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
