@@ -249,6 +249,67 @@ The output was `2 of 12`.
 - **"A 2D array can be resized."** The size is fixed when it is created.
 - **"A valid column index is `arr.length - 1`."** That is the last valid row index, unless the table happens to be square.
 
+## Worked example 3: a non-square table, a row alias and the last cell
+
+**Task.** Trace the code, then give the contents of both rows and the value of the final expression.
+
+```java
+int[][] t = new int[2][3];
+t[0][2] = 4;
+t[1][0] = t[0][2] * 2;
+t[1][2] = t[1][0] + t[0][2];
+int[] last = t[t.length - 1];
+last[1] = 5;
+System.out.println(t[1][0] + " " + t[1][1] + " " + t[1][2] + " " + t.length + " " + t[0].length + " " + t[t.length - 1][t[0].length - 1]);
+System.out.println(t[0][0] + " " + t[0][1] + " " + t[0][2]);
+```
+
+**Step 1: the shape.** `new int[2][3]` creates 2 rows of 3 zeros. Because the table is not square, the two sizes differ: `t.length` is 2 (rows) and `t[0].length` is 3 (columns).
+
+| | col 0 | col 1 | col 2 |
+|---|---|---|---|
+| row 0 | 0 | 0 | 0 |
+| row 1 | 0 | 0 | 0 |
+
+**Step 2: three assignments.** `t[0][2] = 4;` fills row 0, column 2. `t[1][0] = t[0][2] * 2;` reads the 4 and stores 8 at row 1, column 0. `t[1][2] = t[1][0] + t[0][2];` adds 8 and 4 and stores 12 at row 1, column 2.
+
+| | col 0 | col 1 | col 2 |
+|---|---|---|---|
+| row 0 | 0 | 0 | 4 |
+| row 1 | 8 | 0 | 12 |
+
+**Step 3: the row alias.** `t.length - 1` is 1, so `last = t[1]` is a reference to the second row array, not a copy. Then `last[1] = 5;` writes into that shared array, so `t[1][1]` becomes 5. Row 1 is now `{8, 5, 12}`.
+
+**Step 4: the last cell.** The expression `t[t.length - 1][t[0].length - 1]` is `t[1][2]`, the bottom-right cell, which is 12. This idiom reaches the last cell of any rectangular table, whatever its size.
+
+**Step 5: the output.** The first line is `8 5 12 2 3 12` and the second is `0 0 4`, as the compiled program confirmed.
+
+**Check.** Using the wrong size would fail here. `t[t[0].length - 1]` would mean `t[2]`, a row that does not exist, and would throw an `ArrayIndexOutOfBoundsException`, because the table has only two rows.
+
+## Reading the question
+
+Questions on 2D arrays check whether you can keep the two indices straight. A typical item gives a declaration with an initializer list or `new`, a few assignments, and asks for the value of one cell, for `arr.length`, or for `arr[0].length`. Others ask which statement throws an exception.
+
+Draw the grid, label the rows down the side and the columns across the top, and update it after each statement. When the array is built with `new int[a][b]`, write `a` rows and `b` columns straight away. When it is built from an initializer list, count the inner lists for rows and the entries of one inner list for columns.
+
+Typical traps:
+
+- Reading `arr[2][0]` as column 2, row 0. The first index is always the row.
+- Giving `arr.length` as the number of cells or of columns.
+- Using `arr[r].length` where `arr.length` is needed, or the reverse, in a non-square table. A square table hides the error.
+- Forgetting that `arr[r]` is a reference to a whole row, so storing it in an `int[]` variable creates an alias.
+- Expecting `""` in an unfilled `String[][]`, when the elements are `null`.
+
+In a written answer, give the two dimensions as "rows by columns" and name which index you are moving. Writing "3 rows, 4 columns, so valid rows are 0 to 2 and valid columns 0 to 3" shows the reasoning and protects you from an off-by-one slip.
+
+## Check yourself
+
+1. How many rows and columns does `int[][] g = { {1, 2}, {3, 4}, {5, 6} };` have? *Answer: 3 rows and 2 columns.*
+2. In that array, what is `g[2][1]`? *Answer: 6.*
+3. What does `new boolean[2][2]` hold? *Answer: four elements, each `false`.*
+4. For `new String[3][5]`, which expression gives the number of columns? *Answer: `names[0].length`, which is 5.*
+5. Why does `g[3][0]` throw an exception for the array in question 1? *Answer: valid rows are 0 to 2, so row 3 does not exist.*
+
 ## Where this leads
 
 Next, Topic 4.12 traverses 2D arrays with nested loops in row-major and column-major order; Topic 4.13 applies the standard algorithms (sum, maximum, count, shift) to rows, columns and whole tables; and 2D arrays also appear in the free-response section of the exam. Practise with the [Topic 4.11 practice questions](/advanced-course-resources/computer-science-a/4-11-2d-array-creation-access-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-11-2d-array-creation-access-revision-notes/) and tick off the [checklist](/advanced-course-resources/computer-science-a/4-11-2d-array-creation-access-checklist/). Next: the [Topic 4.12 study guide on 2D array traversals](/advanced-course-resources/computer-science-a/4-12-2d-array-traversals-study-guide/).

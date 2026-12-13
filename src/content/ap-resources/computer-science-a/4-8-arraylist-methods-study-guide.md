@@ -208,6 +208,61 @@ On `[p, q, r, s]` it produces `[s, q, r, p]` (run and confirmed). The guard for 
 - **"Assigning a list copies it."** Only the reference is copied; both variables see the same list.
 - **"You can use `[ ]` or `.length` on an ArrayList."** Use `get(i)`, `set(i, x)` and `size()`.
 
+## Worked example 3: using the returned values of remove and set
+
+**Task.** Four of the six methods hand something back. Use those values and give the final list, the two variables and the size.
+
+```java
+ArrayList<String> q = new ArrayList<String>();
+q.add("a");
+q.add("b");
+q.add("c");
+q.add("d");
+String r1 = q.remove(0);
+q.add(q.size(), r1);
+String r2 = q.set(q.size() - 1, "z");
+q.add(1, q.get(3));
+System.out.println(q + " " + r1 + r2 + " " + q.size());
+```
+
+| Statement | Working | `q` afterwards |
+|---|---|---|
+| four `add` calls | append each | `[a, b, c, d]` |
+| `r1 = q.remove(0)` | removes `"a"`, which is returned; the rest shift left | `[b, c, d]`, `r1` is `"a"` |
+| `q.add(q.size(), r1)` | `size()` is 3, so this appends (an allowed index) | `[b, c, d, a]` |
+| `r2 = q.set(q.size() - 1, "z")` | index 3 holds `"a"`, which is returned and replaced | `[b, c, d, z]`, `r2` is `"a"` |
+| `q.add(1, q.get(3))` | `get(3)` is `"z"`; insert it at index 1; later elements shift right | `[b, z, c, d, z]` |
+
+The print statement joins the list text, a space, `r1 + r2` (which is the String `"aa"`) and the size. The output is `[b, z, c, d, z] aa 5`, which the compiled program confirmed.
+
+**Why `add(q.size(), r1)` is legal but `get(q.size())` is not.** For `add` with an index, the range is 0 to `size()` inclusive, because the position just past the end is where an append would go. For `get`, `set` and `remove` the range stops at `size() - 1`. With the list at size 6, `add(6, "y")` is fine, while `get(6)` throws an `IndexOutOfBoundsException`.
+
+**Check.** The same string `"z"` now sits at two indices. The list stores references, so duplicates are normal and `remove(1)` would remove only the one at index 1.
+
+## Reading the question
+
+Questions on this topic nearly always give a list of three to six calls and ask for the final contents, the size, or the value returned by one call. The command words are "what is the list after the code executes", "what is printed", and "which call throws an exception".
+
+Draw the list as a row of slots and rewrite the whole row after every statement. For each call decide first whether it changes the size (`add` and `remove` do, `set` does not), then which elements move, then what it returns. Return values matter whenever the result is assigned or printed.
+
+Typical traps:
+
+- Applying an index to the list as it was before an earlier insertion or removal. Indices refer to the list as it stands at that moment.
+- Assuming `set(i, x)` makes the list longer.
+- Calling `remove` and forgetting that it returns the removed element, not `true`.
+- Using the array habit `list[i]` or `list.length`. Neither compiles.
+- Declaring `ArrayList<int>`, which is rejected because the element type must be a class.
+
+In a written answer, state the exception type (`IndexOutOfBoundsException`) and the value of `size()` at that moment. A statement such as "the index is 4 but the list has 4 elements, so the valid indices stop at 3" earns the mark more reliably than "it is out of range".
+
+## Check yourself
+
+1. After `ArrayList<Integer> n = new ArrayList<Integer>(); n.add(5); n.add(7); n.add(1, 6);`, what is `n`? *Answer: `[5, 6, 7]`.*
+2. What does `n.set(0, 9)` return, and what is the list afterwards? *Answer: it returns the old element 5, and the list is `[9, 6, 7]`.*
+3. For a list of size 3, which of `get(3)`, `add(3, x)` and `remove(3)` is legal? *Answer: only `add(3, x)`.*
+4. What is the size after `add`, `add`, `remove(0)`, `set(0, v)` on an empty list? *Answer: 1.*
+5. If `ArrayList<String> c = a;` and then `c.add("x");`, why does `a` change? *Answer: the two variables hold the same reference, so there is only one list.*
+
 ## Where this leads
 
 Topic 4.9 traverses lists with loops, where you meet the two classic dangers: skipping elements when you remove during a traversal, and index errors. Topic 4.10 builds the standard algorithms (sum, maximum, count, shift, reverse, remove) on top of these six methods. Practise with the [Topic 4.8 practice questions](/advanced-course-resources/computer-science-a/4-8-arraylist-methods-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-8-arraylist-methods-revision-notes/) and use the [checklist](/advanced-course-resources/computer-science-a/4-8-arraylist-methods-checklist/). Next: the [Topic 4.9 study guide on ArrayList traversals](/advanced-course-resources/computer-science-a/4-9-arraylist-traversals-study-guide/).

@@ -281,6 +281,103 @@ The compiler reports:
 - **"`final` and `private` do the same thing."** `private` limits who can use a variable; `final` limits whether it can be changed.
 - **"A constructor should reset the class variable."** Doing so would erase the shared count each time an object is built; the constructor should only update it.
 
+## Worked example 3: a shared limit that two objects compete for
+
+**Task.** A lift can carry at most three riders at once, no matter how many `Lift` objects a building has. The class below keeps the current number of riders in a class variable and counts each object's own trips in an instance variable.
+
+```java
+public class Lift
+{
+    private static int riders = 0;
+    private static final int CAPACITY = 3;
+    private int trips;
+
+    public boolean board()
+    {
+        if (riders < CAPACITY)
+        {
+            riders++;
+            trips++;
+            return true;
+        }
+        return false;
+    }
+
+    public void leave()
+    {
+        if (riders > 0)
+        {
+            riders--;
+        }
+    }
+
+    public int getTrips()
+    {
+        return trips;
+    }
+
+    public static int getRiders()
+    {
+        return riders;
+    }
+}
+```
+
+```java
+Lift x = new Lift();
+Lift y = new Lift();
+x.board();
+x.board();
+y.board();
+boolean r = y.board();
+System.out.println(r + " " + Lift.getRiders());
+x.leave();
+boolean s = y.board();
+System.out.println(s + " " + x.getTrips() + " " + y.getTrips() + " " + Lift.getRiders());
+```
+
+**Step 1.** Both objects start with `trips` equal to 0, and the single shared `riders` is 0.
+
+**Step 2.** Trace the four `board` calls before the first print.
+
+| Call | Test `riders < 3` | `riders` after | `x.trips` | `y.trips` | Returns |
+|---|---|---|---|---|---|
+| `x.board()` | 0 < 3, true | 1 | 1 | 0 | `true` |
+| `x.board()` | 1 < 3, true | 2 | 2 | 0 | `true` |
+| `y.board()` | 2 < 3, true | 3 | 2 | 1 | `true` |
+| `y.board()` | 3 < 3, false | 3 | 2 | 1 | `false` |
+
+**Step 3.** The first print shows `r`, which is `false`, and `Lift.getRiders()`, which is 3. The fourth call failed even though `y` had only boarded once, because the limit belongs to the class and `x` had already used two places.
+
+**Step 4.** `x.leave()` lowers the shared count to 2. The next `y.board()` passes the test `2 < 3`, so `riders` returns to 3, `y.trips` becomes 2, and `s` is `true`.
+
+**Step 5.** The second print is `true 2 2 3`. Both the compiler output and the trace agree.
+
+**Check.** The count of trips is different for each object, but the count of riders is the same value whichever object you ask through. Notice also that `leave` is an instance method that changes a class variable, which is allowed: instance methods can use both kinds of variable. Only class methods are limited.
+
+## Reading the question
+
+Class-variable questions usually give you a short class and a few lines of client code, then ask for the printed output or for the value of one variable. The reliable method is a table with one column per object and one extra column for each class variable. Update the table after every constructor call and every method call, and never give an object its own copy of a static variable.
+
+Typical command words are "determine the output", "what is the value of ... after the code segment executes", and "which of the following would cause a compile-time error". For the last one, check each static method in turn for an instance variable or instance method used without an object, and check every assignment to a `final` variable.
+
+Frequent traps:
+
+- A constructor that sets a class variable back to its starting value, which throws away the shared count.
+- A class method that returns an instance variable by name with no object in sight.
+- Calling a private class variable from another class with `Member.nextId`. Access modifiers still apply.
+- Treating `static final` as a variable that can be updated once per object.
+
+In a free-response answer, marks usually go to declaring the shared variable with `static`, updating it inside the constructor, and reading it from a class method. Writing the identifier as an instance variable by mistake gives every object the same starting value instead of a running count.
+
+## Check yourself
+
+1. In the `Member` class, if four members have been created, what does `Member.getCount()` return? *Answer: 4, because `nextId` is 5 and the method returns `nextId - 1`.*
+2. A class declares `private static int total;` and `private int mine;`. Which can a class method read without being given an object? *Answer: only `total`.*
+3. Why is `public static final double RATE = 0.2;` read as `Shop.RATE` rather than `someShop.RATE`? *Answer: it belongs to the class, so the class name is the clearest way to reach it.*
+4. What happens if a constructor contains `nextId = 1;` as its first line? *Answer: every new object gets the id 1 and the count never grows.*
+5. Can an instance method change a class variable? *Answer: yes; instance methods may use both instance variables and class variables.*
+
 ## Where this leads
 
 Class variables for counting and identification are a staple of class-design problems. The next topic, [Scope and Access](/advanced-course-resources/computer-science-a/3-8-scope-access-study-guide/), looks at where each kind of variable can be used. Work on the [practice questions](/advanced-course-resources/computer-science-a/3-7-class-variables-methods-practice/), read the [revision notes](/advanced-course-resources/computer-science-a/3-7-class-variables-methods-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/3-7-class-variables-methods-checklist/). If you need the instance-method rules again, see [Methods: How to Write Them](/advanced-course-resources/computer-science-a/3-5-methods-how-write-them-study-guide/).

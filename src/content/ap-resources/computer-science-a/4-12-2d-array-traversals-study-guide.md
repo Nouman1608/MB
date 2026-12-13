@@ -295,6 +295,94 @@ For `{ {1, 2, 3}, {4, 5, 6} }` this produced a 3-row, 2-column array `1 4 | 2 5 
 - **"`m[c][r]` is the same as `m[r][c]`."** Reversing the indices reads a different cell, and fails on non-square arrays.
 - **"A diagonal needs nested loops."** One loop with a computed column is enough.
 
+## Worked example 3: comparing neighbours without leaving the array
+
+**Task.** For the table `m` below, count the places where the value to the right of a cell is greater than the cell, row by row. Then count the places where the value below a cell is greater.
+
+```java
+int[][] m = { {2, 5, 3, 8}, {9, 1, 4, 4}, {6, 7, 1, 0} };
+```
+
+```java
+int total = 0;
+for (int r = 0; r < m.length; r++)
+{
+    int rises = 0;
+    for (int c = 0; c < m[r].length - 1; c++)
+    {
+        if (m[r][c + 1] > m[r][c])
+        {
+            rises++;
+        }
+    }
+    System.out.print(rises + " ");
+    total += rises;
+}
+System.out.println("total " + total);
+
+int down = 0;
+for (int c = 0; c < m[0].length; c++)
+{
+    for (int r = 0; r < m.length - 1; r++)
+    {
+        if (m[r + 1][c] > m[r][c])
+        {
+            down++;
+        }
+    }
+}
+System.out.println(down);
+```
+
+**Step 1: why the bounds are shortened.** Each test reads a cell **and its neighbour**. In the first loop the neighbour is `m[r][c + 1]`, so `c` must stop one column early, at `m[r].length - 2`; the condition `c < m[r].length - 1` does this. If the loop ran to the last column, `c + 1` would be 4 and the access would throw an `ArrayIndexOutOfBoundsException`.
+
+**Step 2: the row-major count.** Each row has three adjacent pairs.
+
+| Row | Pairs compared | Rises | `rises` |
+|---|---|---|---|
+| 0 | 2 to 5 (yes), 5 to 3 (no), 3 to 8 (yes) | 2 | 2 |
+| 1 | 9 to 1 (no), 1 to 4 (yes), 4 to 4 (no, equal) | 1 | 1 |
+| 2 | 6 to 7 (yes), 7 to 1 (no), 1 to 0 (no) | 1 | 1 |
+
+The first line printed is `2 1 1 total 4`. The equal pair in row 1 does not count, because the test is strict.
+
+**Step 3: the column-major count.** Now the neighbour is `m[r + 1][c]`, so `r` must stop one row early; the condition `r < m.length - 1` does this. The outer loop runs over all four columns, since no column index is shifted.
+
+| Column | Cells down the column | Pairs that rise | Count |
+|---|---|---|---|
+| 0 | 2, 9, 6 | 2 to 9 | 1 |
+| 1 | 5, 1, 7 | 1 to 7 | 1 |
+| 2 | 3, 4, 1 | 3 to 4 | 1 |
+| 3 | 8, 4, 0 | none | 0 |
+
+The second line printed is `3`. Both outputs were confirmed by compiling and running the code.
+
+**Check.** The shortened bound goes with whichever index is shifted. A loop that compares `m[r][c + 1]` shortens the **column** bound; a loop that compares `m[r + 1][c]` shortens the **row** bound. Shortening the wrong one either skips cells or fails at run time.
+
+## Reading the question
+
+Traversal questions give a short nested loop and a small table, then ask for the output, for the final value of a counter, or for the number of times the inner body executes. Others ask you to write a loop that visits a row, a column or an order such as every second row.
+
+For a trace, write down the loop headers first and evaluate their bounds from the table, for example "rows 0 to 2, columns 0 to 2 because of `length - 1`". Then list the pairs of `(r, c)` in the order they will occur. Row-major means the right-hand index changes fastest; column-major means the left-hand one does, if the outer loop is over columns. Only then compute values.
+
+Typical traps:
+
+- Mixing up which loop is outside, and so listing the visiting order wrongly.
+- Using the row count as the column bound on a non-square table.
+- Missing the extra shortening when the body looks at `c + 1` or `r + 1`.
+- Expecting an enhanced `for` loop to give you indices, or to change the cells when you assign to the inner variable.
+- Counting executions of the inner body as the number of rows or columns instead of the product, after shortened bounds are applied.
+
+For a counting question, the inner body runs once per visited cell, so with a 3 by 4 table and a full traversal it runs 12 times. With the shortened bounds above it runs 3 by 3, which is 9 times. A free-response answer earns credit for correct bounds on both loops, the right order of nesting, and correct use of `m[r][c]` with the row first.
+
+## Check yourself
+
+1. For a table with 4 rows and 5 columns, how many times does the body of a full nested traversal run? *Answer: 20.*
+2. Which loop is outside in a column-major traversal? *Answer: the loop over columns.*
+3. What types do the two variables of a nested enhanced `for` loop over an `int[][]` have? *Answer: `int[]` for the outer variable and `int` for the inner one.*
+4. A loop compares `a[r][c]` with `a[r][c - 1]`. Where should `c` start? *Answer: at 1, so that `c - 1` is never negative.*
+5. A 3 by 3 table is traversed row-major and a 3 by 3 table is traversed column-major. Do both visit the same cells? *Answer: yes, the same nine cells, in a different order.*
+
 ## Where this leads
 
 Topic 4.13 builds the standard algorithms (maximum, sum, count, any, all, duplicates, shift, reverse) on row, column and whole-table traversals. The sort and search topics that follow work on 1D collections, and a 2D linear search simply searches each row in turn. 2D traversal is also directly tested as a free-response question. Practise with the [Topic 4.12 practice questions](/advanced-course-resources/computer-science-a/4-12-2d-array-traversals-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-12-2d-array-traversals-revision-notes/) and tick off the [checklist](/advanced-course-resources/computer-science-a/4-12-2d-array-traversals-checklist/). Next: the [Topic 4.13 study guide on 2D array algorithms](/advanced-course-resources/computer-science-a/4-13-implementing-2d-array-algorithms-study-guide/).

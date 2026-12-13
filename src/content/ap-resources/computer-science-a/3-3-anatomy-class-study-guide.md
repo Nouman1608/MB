@@ -288,6 +288,121 @@ The program printed `tied` and then `home`.
 - **"A private method is useless because nothing can call it."** The class's own methods can, and that is what helper methods are for.
 - **"The constructor and a method are the same."** A constructor sets the initial state when an object is created; a method is a behaviour that can be called afterwards.
 
+## Worked example 3: a private helper that protects the state
+
+**Task.** A `Thermostat` keeps a target temperature and the current temperature. The target must always stay between 10 and 30, so any value outside that range is replaced by the nearest limit. The thermostat starts at a current temperature of 15. Its `warm` method raises the current temperature by 1 only while the heating is on, and the heating is on when the current temperature is below the target.
+
+**Step 1: choose the members.** Two `private int` instance variables, `target` and `current`. Outside code never touches them directly. Public methods are the behaviours: `setTarget`, `heatingOn`, `warm` and two getters. The range rule is needed in two places, the constructor and `setTarget`, so it goes in a `private` helper, `clamp`.
+
+**Step 2: write the class.**
+
+```java
+public class Thermostat
+{
+    private int target;
+    private int current;
+
+    public Thermostat(int start)
+    {
+        target = clamp(start);
+        current = 15;
+    }
+
+    public void setTarget(int t)
+    {
+        target = clamp(t);
+    }
+
+    public boolean heatingOn()
+    {
+        return current < target;
+    }
+
+    public void warm()
+    {
+        if (heatingOn())
+        {
+            current++;
+        }
+    }
+
+    public int getCurrent()
+    {
+        return current;
+    }
+
+    public int getTarget()
+    {
+        return target;
+    }
+
+    private int clamp(int t)
+    {
+        if (t < 10)
+        {
+            return 10;
+        }
+        if (t > 30)
+        {
+            return 30;
+        }
+        return t;
+    }
+}
+```
+
+**Step 3: trace a client.**
+
+```java
+Thermostat t = new Thermostat(40);
+System.out.println(t.getTarget());
+t.warm();
+t.warm();
+t.warm();
+System.out.println(t.getCurrent() + " " + t.heatingOn());
+t.setTarget(18);
+t.warm();
+System.out.println(t.getCurrent() + " " + t.heatingOn());
+t.setTarget(5);
+System.out.println(t.getTarget() + " " + t.heatingOn());
+```
+
+| Statement | `target` | `current` | Note |
+|---|---|---|---|
+| `new Thermostat(40)` | 30 | 15 | `clamp(40)` returns 30, the upper limit |
+| three calls of `warm()` | 30 | 18 | 15 < 30 each time, so the heating is on |
+| `setTarget(18)` | 18 | 18 | `clamp(18)` returns 18 unchanged |
+| `warm()` | 18 | 18 | 18 < 18 is false, so nothing happens |
+| `setTarget(5)` | 10 | 18 | `clamp(5)` returns 10, the lower limit |
+
+The prints are `30`, then `18 true`, then `18 false`, then `10 false`, which the compiled program confirmed.
+
+**Check.** No client code can set `target` to 45, because the only routes to it are the constructor and `setTarget`, and both pass through `clamp`. This is the benefit of private instance variables: the class controls every change. A call such as `t.clamp(5)` from the client would not compile, since `clamp` is private, and neither would `t.target = 45;`.
+
+## Reading the question
+
+On this topic you are asked to **read** a class and trace objects, or to **write** a class from a short specification. Tracing questions give a class and some client code, and the command words are "what is printed" or "what is the state of object a after the code runs". Writing questions list attributes and behaviours in a sentence or two and expect a complete class.
+
+When you trace, keep one column per object, as in the tables above, and change only the object named before the dot. When you write, work down the four parts in order: header, private instance variables, public constructor, methods. Match every method name, parameter list and return type to the specification exactly, since a differently named method cannot be called by the code that was written against the specification.
+
+Typical traps:
+
+- Declaring instance variables `public`, which loses the protection the question is usually testing.
+- Giving the constructor a return type, so it silently becomes an ordinary method.
+- Declaring a variable inside the constructor with its type, as in `int target = 5;`, which creates a local variable and leaves the instance variable at its default.
+- Making a helper method `public` when only the class itself needs it.
+- Assuming that changing one object changes another that was built from the same class.
+
+Marks on a class-writing question typically go to the header, the private variables, a constructor that initialises the state as described, and each method with the correct signature and a correct body. A neat, complete skeleton with a small mistake in one body is worth more than a clever body inside a class missing its constructor.
+
+## Check yourself
+
+1. Which keyword do the instance variables normally carry in this course? *Answer: `private`.*
+2. What distinguishes a constructor's header from a method's header? *Answer: it has the class's name and no return type, not even `void`.*
+3. Two `Parcel` objects are built. Does `a.markDelivered()` change `b`? *Answer: no, each object has its own copy of every instance variable.*
+4. What error does the compiler give for `p.weightKg = 30.0;` written in another class? *Answer: `weightKg has private access in Parcel`.*
+5. Why might a class contain a `private` method? *Answer: to hold a step that only the class's own methods need, such as a validity check.*
+
 ## Where this leads
 
 Next you will look closely at constructors in [Constructors](/advanced-course-resources/computer-science-a/3-4-constructors-study-guide/), then at writing methods in [Methods: How to Write Them](/advanced-course-resources/computer-science-a/3-5-methods-how-write-them-study-guide/). To check yourself on this topic, work through the [practice questions](/advanced-course-resources/computer-science-a/3-3-anatomy-class-practice/), skim the [revision notes](/advanced-course-resources/computer-science-a/3-3-anatomy-class-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/3-3-anatomy-class-checklist/). If the design vocabulary is hazy, revisit [Abstraction and Program Design](/advanced-course-resources/computer-science-a/3-1-abstraction-program-design-study-guide/).

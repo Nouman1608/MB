@@ -296,6 +296,88 @@ The compiler listed exactly three errors (for `i`, `doubled` and `temp`) and non
 - **"Giving a local variable the same name as an instance variable changes the instance variable."** It creates a separate variable that hides it for the length of the block.
 - **"Scope is the same as private."** Scope is about which block a name belongs to. Access (`public` / `private`) is about which classes may use a class member.
 
+## Worked example 3: a loop that reads and updates an instance variable
+
+**Task.** Trace two calls on the same object, then explain which names are in scope at each line.
+
+```java
+public class Tracker
+{
+    private int count = 10;
+
+    public int run(int n)
+    {
+        int result = 0;
+        for (int i = 0; i < n; i++)
+        {
+            int step = i + count;
+            result += step;
+        }
+        count = result;
+        return count;
+    }
+}
+```
+
+```java
+Tracker t = new Tracker();
+System.out.println(t.run(3));
+System.out.println(t.run(2));
+```
+
+**Step 1: names in scope.** The instance variable `count` is usable on every line. The parameter `n` and the local `result` are usable from their declaration to the end of the method. The loop variable `i` and the local `step` exist only inside the loop, and `step` is created afresh on every pass.
+
+**Step 2: the first call, `run(3)`.** `count` starts at 10 and `result` at 0. Pass by pass:
+
+| Pass | `i` | `step = i + count` | `result` after |
+|---|---|---|---|
+| 1 | 0 | 0 + 10 = 10 | 10 |
+| 2 | 1 | 1 + 10 = 11 | 21 |
+| 3 | 2 | 2 + 10 = 12 | 33 |
+
+The loop ends, `count = result;` stores 33 in the instance variable, and 33 is returned.
+
+**Step 3: the second call, `run(2)`.** Now `count` is 33, because the first call changed the object's state. The passes give `0 + 33 = 33` and `1 + 33 = 34`, so `result` is 67. The instance variable becomes 67 and 67 is returned.
+
+The compiled program printed `33` and `67`.
+
+**Check.** The locals `result`, `i` and `step` were rebuilt from nothing in the second call, but the instance variable `count` carried its value from one call to the next. That difference in lifetime is the practical meaning of scope.
+
+**A related compile-time rule.** A local variable may not reuse the name of a parameter or of another local variable whose scope is still open. In this class
+
+```java
+public int run(int n)
+{
+    int n = 5;
+    return n;
+}
+```
+
+the compiler reports `variable n is already defined in method run(int)`, and the same message appears for `int k = 2;` placed inside an `if` block while an earlier `int k` is still in scope. Only an **instance variable** may be hidden by a local variable or parameter. Two locals cannot hide each other.
+
+## Reading the question
+
+Scope questions appear in two common forms. In a **trace**, a parameter or local has the same name as an instance variable, and you are asked what a later call returns or prints. In a **find-the-error** question you must decide whether a segment compiles, and if it does not, which line is at fault and why.
+
+A dependable method is to underline every variable use and draw a line back to its declaration. If you cannot reach a declaration whose block still contains the use, the compiler will say `cannot find symbol`. When a name has two possible declarations, take the nearest one inside the method, because it hides the instance variable.
+
+Typical traps:
+
+- Believing an assignment to a hidden parameter changes the object's state. It changes only the parameter.
+- Missing that a loop variable declared in the `for` header is gone after the loop.
+- Treating `public` or `private` as if they affected a local variable. They cannot be written there at all.
+- Thinking a second declaration with the same name is "redeclaring" the variable and so is harmless. For a local, it is a compile-time error.
+
+In a written answer, say which kind of variable each name is (instance, parameter or local) and where its block ends. Naming the category is often what earns the mark, since the final value alone does not show you understood the hiding.
+
+## Check yourself
+
+1. A method has the parameter `score` and the class has an instance variable `score`. Inside the method, `score = 0;` runs. Which variable is changed? *Answer: the parameter only.*
+2. After a `for` loop whose header is `for (int i = 0; i < 4; i++)`, can the next statement use `i`? *Answer: no; `i` ended with the loop.*
+3. Can two methods of one class each declare their own local variable called `temp`? *Answer: yes; each is a separate variable in its own method.*
+4. Is `private int z = 3;` allowed inside a method body? *Answer: no; local variables take no access modifier.*
+5. In `Tracker`, why does the second call to `run` start its loop from a different value? *Answer: the instance variable `count` keeps the value stored by the first call, while the locals are recreated.*
+
 ## Where this leads
 
 The `this` keyword in [this Keyword](/advanced-course-resources/computer-science-a/3-9-this-keyword-study-guide/) solves the same-name problem directly. Check this topic with the [practice questions](/advanced-course-resources/computer-science-a/3-8-scope-access-practice/), read the [revision notes](/advanced-course-resources/computer-science-a/3-8-scope-access-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/3-8-scope-access-checklist/). To remind yourself how constructors set instance variables, see [Constructors](/advanced-course-resources/computer-science-a/3-4-constructors-study-guide/).
