@@ -489,8 +489,68 @@ export const SYLLABUS_VERSIONS: readonly SyllabusVersion[] = [
   },
   {
     boardSlug: 'cambridge', qualificationSlug: 'o-level', subjectSlug: 'economics',
+    syllabusCode: '2281', syllabusSeries: '2027-2029',
+    effectiveFrom: '2027', effectiveTo: '2029', status: 'current',
+    tiered: false,
+    source: 'Cambridge Assessment International Education — official syllabus PDF',
+    sourceUrl: 'https://www.cambridgeinternational.org/Images/718206-2027-2029-syllabus.pdf', verifiedDate: '2026-12-14',
+    notes: 'D-569: the Subject content section of the 2027-2029 PDF, numbers and names as printed (topic numbers 1 to 6 unchanged; several subtopics renumbered). A subtopic keeps the slug of the 2026 record it continues, so existing pages stay listed. The 2026 record is kept as superseded: pages and flashcards written for it still cite its numbers.',
+    subtopicsComplete: true,
+    topics: [
+      { number: 1, name: 'The basic economic problem', slug: 'the-basic-economic-problem', subtopics: [
+        { number: '1.1', name: 'The nature of the basic economic problem', slug: 'the-nature-of-the-economic-problem' },
+        { number: '1.2', name: 'Factors of production', slug: 'the-factors-of-production' },
+        { number: '1.3', name: 'Opportunity cost', slug: 'opportunity-cost' },
+        { number: '1.4', name: 'Production possibility curve (PPC) diagrams', slug: 'production-possibility-curve-ppc-diagrams' },
+      ] },
+      { number: 2, name: 'The allocation of resources', slug: 'the-allocation-of-resources', subtopics: [
+        { number: '2.1', name: 'The role of markets in allocating resources', slug: 'the-role-of-markets-in-allocating-resources' },
+        { number: '2.2', name: 'Demand', slug: 'demand' },
+        { number: '2.3', name: 'Supply', slug: 'supply' },
+        { number: '2.4', name: 'Price determination', slug: 'price-determination' },
+        { number: '2.5', name: 'Price changes', slug: 'price-changes' },
+        { number: '2.6', name: 'Price elasticity of demand (PED)', slug: 'price-elasticity-of-demand-ped' },
+        { number: '2.7', name: 'Price elasticity of supply (PES)', slug: 'price-elasticity-of-supply-pes' },
+        { number: '2.8', name: 'Market economic system', slug: 'market-economic-system' },
+        { number: '2.9', name: 'Market failure', slug: 'market-failure' },
+        { number: '2.10', name: 'Mixed economic system', slug: 'mixed-economic-system' },
+      ] },
+      { number: 3, name: 'Microeconomic decision-makers', slug: 'microeconomic-decision-makers', subtopics: [
+        { number: '3.1', name: 'Money and banking', slug: 'money-and-banking' },
+        { number: '3.2', name: 'Households', slug: 'households' },
+        { number: '3.3', name: 'Workers', slug: 'workers' },
+        { number: '3.4', name: 'Firms', slug: 'firms' },
+        { number: '3.5', name: 'Firms and production', slug: 'firms-and-production' },
+        { number: '3.6', name: "Firms' costs, revenue and objectives", slug: 'firms-costs-revenue-and-objectives' },
+        { number: '3.7', name: 'Types of markets', slug: 'market-structure' },
+      ] },
+      { number: 4, name: 'Government and the macroeconomy', slug: 'government-and-the-macroeconomy', subtopics: [
+        { number: '4.1', name: 'Government macroeconomic intervention', slug: 'the-macroeconomic-aims-of-government' },
+        { number: '4.2', name: 'Fiscal policy', slug: 'fiscal-policy' },
+        { number: '4.3', name: 'Monetary policy', slug: 'monetary-policy' },
+        { number: '4.4', name: 'Supply-side policy', slug: 'supply-side-policy' },
+        { number: '4.5', name: 'Economic growth', slug: 'economic-growth' },
+        { number: '4.6', name: 'Employment and unemployment', slug: 'employment-and-unemployment' },
+        { number: '4.7', name: 'Inflation', slug: 'inflation-and-deflation' },
+      ] },
+      { number: 5, name: 'Economic development', slug: 'economic-development', subtopics: [
+        { number: '5.1', name: 'Living standards', slug: 'living-standards' },
+        { number: '5.2', name: 'Poverty', slug: 'poverty' },
+        { number: '5.3', name: 'Population', slug: 'population' },
+        { number: '5.4', name: 'Differences in economic development between countries', slug: 'differences-in-economic-development-between-countries' },
+      ] },
+      { number: 6, name: 'International trade and globalisation', slug: 'international-trade-and-globalisation', subtopics: [
+        { number: '6.1', name: 'Specialisation and free trade', slug: 'international-specialisation' },
+        { number: '6.2', name: 'Globalisation and trade restrictions', slug: 'globalisation-free-trade-and-protection' },
+        { number: '6.3', name: 'Foreign exchange rates', slug: 'foreign-exchange-rates' },
+        { number: '6.4', name: 'Current account of the balance of payments', slug: 'current-account-of-balance-of-payments' },
+      ] },
+    ],
+  },
+  {
+    boardSlug: 'cambridge', qualificationSlug: 'o-level', subjectSlug: 'economics',
     syllabusCode: '2281', syllabusSeries: '2026',
-    effectiveFrom: '2026', effectiveTo: '2026', status: 'current',
+    effectiveFrom: '2026', effectiveTo: '2026', status: 'superseded',
     tiered: false,
     source: 'Cambridge Assessment International Education — official syllabus PDF',
     sourceUrl: 'https://www.cambridgeinternational.org/Images/697295-2026-syllabus.pdf', verifiedDate: '2026-11-20',
@@ -3131,8 +3191,68 @@ export const SYLLABUS_VERSIONS: readonly SyllabusVersion[] = [
 
   {
     boardSlug: 'cambridge', qualificationSlug: 'igcse', subjectSlug: 'economics',
+    syllabusCode: '0455', syllabusSeries: '2027-2029',
+    effectiveFrom: '2027', effectiveTo: '2029', status: 'current',
+    tiered: false,
+    source: 'Cambridge Assessment International Education — official syllabus PDF',
+    sourceUrl: 'https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf', verifiedDate: '2026-12-14',
+    notes: 'D-569: the Subject content section of the 2027-2029 PDF, numbers and names as printed (topic numbers 1 to 6 unchanged; several subtopics renumbered). A subtopic keeps the slug of the 2026 record it continues, so existing pages stay listed. The 2026 record is kept as superseded: pages and flashcards written for it still cite its numbers.',
+    subtopicsComplete: true,
+    topics: [
+      { number: 1, name: 'The basic economic problem', slug: 'the-basic-economic-problem-cambridge-igcse-economics', subtopics: [
+        { number: '1.1', name: 'The nature of the basic economic problem', slug: 'the-nature-of-the-economic-problem-cambridge-igcse-economics' },
+        { number: '1.2', name: 'Factors of production', slug: 'the-factors-of-production-cambridge-igcse-economics' },
+        { number: '1.3', name: 'Opportunity cost', slug: 'opportunity-cost-cambridge-igcse-economics' },
+        { number: '1.4', name: 'Production possibility curve (PPC) diagrams', slug: 'production-possibility-curve-diagrams-cambridge-igcse-economics' },
+      ] },
+      { number: 2, name: 'The allocation of resources', slug: 'the-allocation-of-resources-cambridge-igcse-economics', subtopics: [
+        { number: '2.1', name: 'The role of markets in allocating resources', slug: 'the-role-of-markets-in-allocating-resources-cambridge-igcse-economics' },
+        { number: '2.2', name: 'Demand', slug: 'demand-cambridge-igcse-economics' },
+        { number: '2.3', name: 'Supply', slug: 'supply-cambridge-igcse-economics' },
+        { number: '2.4', name: 'Price determination', slug: 'price-determination-cambridge-igcse-economics' },
+        { number: '2.5', name: 'Price changes', slug: 'price-changes-cambridge-igcse-economics' },
+        { number: '2.6', name: 'Price elasticity of demand (PED)', slug: 'price-elasticity-of-demand-cambridge-igcse-economics' },
+        { number: '2.7', name: 'Price elasticity of supply (PES)', slug: 'price-elasticity-of-supply-cambridge-igcse-economics' },
+        { number: '2.8', name: 'Market economic system', slug: 'market-economic-system-cambridge-igcse-economics' },
+        { number: '2.9', name: 'Market failure', slug: 'market-failure-cambridge-igcse-economics' },
+        { number: '2.10', name: 'Mixed economic system', slug: 'mixed-economic-system-cambridge-igcse-economics' },
+      ] },
+      { number: 3, name: 'Microeconomic decision-makers', slug: 'microeconomic-decision-makers-cambridge-igcse-economics', subtopics: [
+        { number: '3.1', name: 'Money and banking', slug: 'money-and-banking-cambridge-igcse-economics' },
+        { number: '3.2', name: 'Households', slug: 'households-cambridge-igcse-economics' },
+        { number: '3.3', name: 'Workers', slug: 'workers-cambridge-igcse-economics' },
+        { number: '3.4', name: 'Firms', slug: 'firms-cambridge-igcse-economics' },
+        { number: '3.5', name: 'Firms and production', slug: 'firms-production-cambridge-igcse-economics' },
+        { number: '3.6', name: "Firms' costs, revenue and objectives", slug: 'firms-costs-revenue-and-objectives-cambridge-igcse-economics' },
+        { number: '3.7', name: 'Types of markets', slug: 'market-structure-cambridge-igcse-economics' },
+      ] },
+      { number: 4, name: 'Government and the macroeconomy', slug: 'government-and-the-macroeconomy-cambridge-igcse-economics', subtopics: [
+        { number: '4.1', name: 'Government macroeconomic intervention', slug: 'the-macroeconomic-aims-of-government-cambridge-igcse-economics' },
+        { number: '4.2', name: 'Fiscal policy', slug: 'fiscal-policy-cambridge-igcse-economics' },
+        { number: '4.3', name: 'Monetary policy', slug: 'monetary-policy-cambridge-igcse-economics' },
+        { number: '4.4', name: 'Supply-side policy', slug: 'supply-side-policy-cambridge-igcse-economics' },
+        { number: '4.5', name: 'Economic growth', slug: 'economic-growth-cambridge-igcse-economics' },
+        { number: '4.6', name: 'Employment and unemployment', slug: 'employment-and-unemployment-cambridge-igcse-economics' },
+        { number: '4.7', name: 'Inflation', slug: 'inflation-and-deflation-cambridge-igcse-economics' },
+      ] },
+      { number: 5, name: 'Economic development', slug: 'economic-development-cambridge-igcse-economics', subtopics: [
+        { number: '5.1', name: 'Living standards', slug: 'living-standards-cambridge-igcse-economics' },
+        { number: '5.2', name: 'Poverty', slug: 'poverty-cambridge-igcse-economics' },
+        { number: '5.3', name: 'Population', slug: 'population-cambridge-igcse-economics' },
+        { number: '5.4', name: 'Differences in economic development between countries', slug: 'differences-in-economic-development-between-countries-cambridge-igcse-economics' },
+      ] },
+      { number: 6, name: 'International trade and globalisation', slug: 'international-trade-and-globalisation-cambridge-igcse-economics', subtopics: [
+        { number: '6.1', name: 'Specialisation and free trade', slug: 'international-specialisation-cambridge-igcse-economics' },
+        { number: '6.2', name: 'Globalisation and trade restrictions', slug: 'globalisation-free-trade-and-protection-cambridge-igcse-economics' },
+        { number: '6.3', name: 'Foreign exchange rates', slug: 'foreign-exchange-rates-cambridge-igcse-economics' },
+        { number: '6.4', name: 'Current account of the balance of payments', slug: 'current-account-of-balance-of-payments-cambridge-igcse-economics' },
+      ] },
+    ],
+  },
+  {
+    boardSlug: 'cambridge', qualificationSlug: 'igcse', subjectSlug: 'economics',
     syllabusCode: '0455', syllabusSeries: 'For examination in 2026',
-    effectiveFrom: '2026', effectiveTo: '2026', status: 'current',
+    effectiveFrom: '2026', effectiveTo: '2026', status: 'superseded',
     tiered: false,
     source: 'Cambridge International -- official IGCSE Economics (0455) syllabus PDF, Version 2, published December 2025',
     sourceUrl: 'https://www.cambridgeinternational.org/Images/697154-2026-syllabus.pdf', verifiedDate: '2026-11-20',
@@ -8496,6 +8616,16 @@ export const KNOWN_OTHER_SERIES = [
 export const topicsFor = (boardSlug: string, qualificationSlug: string, subjectSlug: string = 'chemistry'): SyllabusVersion | undefined =>
   SYLLABUS_VERSIONS.find((s) =>
     s.boardSlug === boardSlug && s.qualificationSlug === qualificationSlug && s.subjectSlug === subjectSlug && s.status === 'current');
+
+/**
+ * D-569: the record a flashcard deck was written for (its own series), so a
+ * deck not yet revised keeps its own numbering and topic list. Falls back to
+ * the current record.
+ */
+export const versionForSeries = (boardSlug: string, qualificationSlug: string, subjectSlug: string, series: string): SyllabusVersion | undefined =>
+  SYLLABUS_VERSIONS.find((s) =>
+    s.boardSlug === boardSlug && s.qualificationSlug === qualificationSlug && s.subjectSlug === subjectSlug && s.status !== 'future' && s.syllabusSeries === series)
+  ?? topicsFor(boardSlug, qualificationSlug, subjectSlug);
 
 /** Back-compat alias. */
 export const SYLLABUS_TOPICS = SYLLABUS_VERSIONS;
