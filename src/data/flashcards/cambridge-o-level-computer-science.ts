@@ -55,7 +55,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
   syllabusCode: '2210',
   syllabusSeries: '2026-2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '2210-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -100,12 +100,14 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Why was Unicode introduced?', b: 'ASCII could not represent non-Latin writing systems such as Arabic, Chinese or Urdu, so a larger character set was needed.' },
       { n: 3, f: 'Resolution and colour depth of a bitmap image', b: 'Resolution: the number of pixels. Colour depth: bits per pixel; n bits give 2ⁿ colours. Higher values give better quality but larger files.', src: DR },
       { n: 4, f: 'Sample rate and bit depth of a sound file', b: 'Sample rate: samples per second (Hz). Bit depth (sample resolution): bits per sample. Raising either records the wave more accurately but increases file size.', src: DR },
+      { n: 5, f: 'How many colours can a colour depth of 8 bits show, and of 24 bits?', b: '8 bits: 2⁸ = 256 colours. 24 bits: 2²⁴, about 16.7 million colours. Each extra bit doubles the number of colours, and the file size grows in proportion to the colour depth.' },
     ]),
     ...sub('data-representation-2210', 'data-storage-and-compression-2210', '1.3', [
       { n: 1, f: 'An image is 800 × 600 pixels with 24-bit colour. What is its file size in MiB?', b: '800 × 600 × 24 = 11,520,000 bits ÷ 8 = 1,440,000 bytes ÷ 1024 = 1406.25 KiB ÷ 1024 ≈ 1.37 MiB.' },
       { n: 2, f: 'List the 2210 storage units from bit to exbibyte', b: 'Bit, nibble (4 bits), byte (8 bits), KiB, MiB, GiB, TiB, PiB, EiB. From the kibibyte (1024 bytes) up, each unit is 1024 times the one before.' },
       { n: 3, f: 'When must lossless compression be used, and what does lossy compression do?', b: 'Lossless is needed where every bit matters (text, program files, spreadsheets), as the original is fully recovered. Lossy permanently removes data, e.g. by reducing resolution, colour depth or sample rate; used for images, audio, video.' },
       { n: 4, f: 'Can run-length encoding make a file larger?', b: 'Yes. RLE stores each run as a value and a count, so on noisy or photographic data with few repeated adjacent values it can produce a file larger than the original.' },
+      { n: 5, f: 'File size of a sound file: sample rate 8000 Hz, resolution 16 bits, length 64 s. Give it in KiB.', b: '8000 × 16 × 64 = 8,192,000 bits ÷ 8 = 1,024,000 bytes ÷ 1024 = 1000 KiB. The formula is sample rate × sample resolution × length in seconds.', src: 'cambridge-o-level-computer-science-2210-data-storage-and-compression-revision-notes' },
     ]),
 
     // 2 Data transmission
@@ -129,6 +131,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Symmetric vs asymmetric encryption', b: 'Symmetric: the same key encrypts and decrypts, so it must be shared securely. Asymmetric: a linked public/private key pair; the public key encrypts and only the matching private key decrypts.' },
       { n: 3, f: 'Does encryption stop data being intercepted?', b: 'No. It makes intercepted data meaningless to anyone without the key, so it cannot be understood or used.' },
       { n: 4, f: 'What is the risk with symmetric encryption?', b: 'The key has to be sent to the receiver. If the key is intercepted, anyone holding it can decrypt the data.' },
+      { n: 5, f: 'A patient sends symptoms to a clinic using asymmetric encryption. Which keys are used?', b: 'The patient encrypts with the clinic’s public key, and the clinic decrypts with its own private key. The receiver’s keys protect a message to the receiver, and the private key is never transmitted.', src: 'cambridge-o-level-computer-science-2210-encryption-revision-notes' },
     ]),
 
     // 3 Hardware
@@ -200,6 +203,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'How does a user reach a fake website in phishing and in pharming?', b: 'Phishing: the user clicks a link in a legitimate-looking email or message. Pharming: malicious code on the computer or a DNS server redirects them, even when they type the correct URL.' },
       { n: 2, f: 'What is social engineering?', b: 'Manipulating people into giving away confidential information or access, e.g. by pretending to be a technician. Staff training and clear procedures help prevent it.' },
       { n: 3, f: 'Spyware vs ransomware', b: 'Spyware secretly records what the user does, such as key presses, and sends it to a third party. Ransomware encrypts or locks the user\'s data and demands payment to release it.' },
+      { n: 4, f: 'Virus vs worm vs Trojan horse', b: 'A virus attaches to a host file and spreads when the file is run or shared. A worm spreads by itself across a network, with no host file. A Trojan horse pretends to be useful so that the user installs it.', src: 'cambridge-o-level-computer-science-2210-cyber-security-revision-notes' },
+      { n: 5, f: 'What is a DDoS attack, and what is its aim?', b: 'Many computers in a botnet send a flood of requests to one server at the same time. The aim is to overload it so that the website or service becomes unavailable to genuine users.', src: 'cambridge-o-level-computer-science-2210-cyber-security-revision-notes' },
     ]),
 
     // 6 Automated and emerging technologies
@@ -207,16 +212,22 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'Describe how a sensor-based automated heating system works', b: 'A temperature sensor continually takes readings; an ADC converts them to digital; the microprocessor compares them with stored values; if too cold it signals an actuator to switch the heater on. This repeats continuously.' },
       { n: 2, f: 'Sensor, microprocessor or actuator: which one decides what happens?', b: 'The microprocessor. A sensor only measures, and an actuator only carries out the physical action it is told to.' },
       { n: 3, f: 'Give three areas where automated systems are used', b: 'Any three of: industry (production lines), transport (automatic braking, traffic lights), agriculture (greenhouses, irrigation), weather monitoring, gaming, lighting, science.' },
+      { n: 4, f: 'Two advantages and two disadvantages of an automated system', b: 'Advantages: works 24 hours a day; fast, accurate and consistent; can work in dangerous places.\nDisadvantages: high cost to install; a faulty sensor gives wrong actions; it stops in a power cut and cannot cope with unexpected situations.', src: 'cambridge-o-level-computer-science-2210-automated-systems-revision-notes' },
+      { n: 5, f: 'Which sensor and actuator are used for automatic greenhouse watering, and for a street light?', b: 'Watering: a moisture sensor, with a pump as the actuator.\nStreet light: a light sensor, with the lamp as the actuator, switched on at dusk.', src: 'cambridge-o-level-computer-science-2210-automated-systems-revision-notes' },
     ]),
     ...sub('automated-and-emerging-technologies-2210', 'robotics-2210', '6.2', [
       { n: 1, f: 'Name the electrical components of a robot', b: 'Sensors, microprocessors and actuators (such as motors). Arms, wheels and legs belong to its mechanical structure, not its electrical components.' },
       { n: 2, f: 'Give two characteristics that make a machine a robot', b: 'It has a mechanical structure or framework, and it is programmable. It also has electrical components such as sensors and actuators.' },
       { n: 3, f: 'Give an advantage and a disadvantage of a remotely controlled robot, with reasons', b: 'Advantage: the operator need not be near the hazard, so they are kept safe. Disadvantage: the network connection could be lost or delayed, so the robot cannot be controlled and work stops.' },
+      { n: 4, f: 'How does a robot differ from an automated system?', b: 'Both use sensors, a microprocessor and actuators under program control. A robot also has a mechanical structure, often moves or handles objects, and can be reprogrammed. Every robot contains an automated system, but not every automated system is a robot.', src: 'cambridge-o-level-computer-science-2210-robotics-revision-notes' },
+      { n: 5, f: 'Two advantages and two disadvantages of using robots', b: 'Advantages: they do dangerous or unpleasant jobs, and repeat tasks accurately without tiring, day and night.\nDisadvantages: high cost to buy and maintain, workers may lose jobs, and they cannot cope with unexpected problems.', src: 'cambridge-o-level-computer-science-2210-robotics-revision-notes' },
     ]),
     ...sub('automated-and-emerging-technologies-2210', 'artificial-intelligence-2210', '6.3', [
       { n: 1, f: 'What do the knowledge base and the rule base of an expert system hold?', b: 'The knowledge base is a database of facts about the subject, gathered from human experts. The rule base is a set of IF ... THEN rules used to draw conclusions from those facts.' },
       { n: 2, f: 'What does the inference engine do in an expert system?', b: 'It compares the user\'s answers with the knowledge base, applies the rules in the rule base to reach a conclusion, and decides which question to ask next.' },
       { n: 3, f: 'How does machine learning differ from a system given fixed rules?', b: 'A machine-learning system improves its performance by finding patterns in the data it is trained on, rather than following only rules written by a programmer. Poor or biased data gives poor decisions.' },
+      { n: 4, f: 'What are the main characteristics of AI in the 2210 syllabus?', b: 'It collects data and has rules for using that data; it can reason, drawing conclusions from the data and rules; and it can include the ability to learn and adapt, though not every AI system does.', src: 'cambridge-o-level-computer-science-2210-artificial-intelligence-revision-notes' },
+      { n: 5, f: 'Strengths and limits of an expert system', b: 'Strengths: available at any time, gives consistent answers, stores more facts than one person, usable by non-experts.\nLimits: knows only what was entered, wrong facts or rules give wrong answers, and experts are needed to build and update it.', src: 'cambridge-o-level-computer-science-2210-artificial-intelligence-revision-notes' },
     ]),
 
     // 7 Algorithm design and problem-solving

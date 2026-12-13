@@ -41,6 +41,8 @@ const INH = 'o-level-biology-5090-inheritance-revision-notes';
 const REL = 'o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env-revision-notes';
 const RESP = 'o-level-biology-5090-respiration-revision-notes';
 const TRH = 'o-level-biology-5090-transport-in-humans-revision-notes';
+/** The single-subtopic 5090 revision-notes pages, e.g. N5090('diet'). */
+const N5090 = (slug: string) => `cambridge-o-level-biology-5090-${slug}-revision-notes`;
 
 export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
   boardSlug: 'cambridge',
@@ -49,7 +51,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: '5090',
   syllabusSeries: '2026-2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '5090-subtopics-2026-11-20',
@@ -119,6 +121,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Binomial system', b: 'An internationally agreed system in which the scientific name of an organism has two parts showing the genus and species, e.g. Panthera leo. Genus has a capital letter; species is lower case; italics in print, underlined by hand.' },
       { n: 3, f: 'Dichotomous key: what it is, and how many couplets for n organisms?', b: 'A key in which each step splits the organisms into two groups using one identifiable feature. n organisms need n − 1 couplets.' },
       { n: 4, f: 'Why should colour or size not be used in a dichotomous key?', b: 'They vary between individuals of the same species, so they are not reliable. Use clear features such as number of legs, wings present or absent, or leaf veins parallel or branching.' },
+      { n: 5, f: 'Horses and donkeys mate to produce mules. Are horses and donkeys one species?', b: 'No. Mules are sterile, so horses and donkeys do not produce fertile offspring and are different species. Mating on its own does not make two organisms the same species.', src: N5090('concept-and-use-of-a-classification-system') },
     ]),
     ...sub('classification', 'features-of-organisms', '2.2', [
       { n: 1, f: 'Prokaryote kingdom: main features', b: 'Single cells with no nucleus; circular DNA free in the cytoplasm, plasmids, ribosomes and a cell wall.' },
@@ -212,6 +215,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Pathway of water through a plant', b: 'Root hair cells → root cortex cells → xylem → mesophyll cells. Water then evaporates into the air spaces and diffuses out through the stomata.' },
       { n: 3, f: 'Position of xylem and phloem in a non-woody dicot root and stem', b: 'Root: xylem in the centre in a star shape, phloem between its arms.\nStem: bundles in a ring; xylem on the inner side, phloem on the outer side of each bundle.' },
       { n: 4, f: 'Features of xylem vessels and their functions', b: 'Thick lignified walls: strength and support. No cell contents: unobstructed water flow. Joined end to end with no cross walls: a continuous tube. Functions: transport of water and mineral ions, and support.' },
+      { n: 5, f: 'Why does water enter a root hair cell by osmosis?', b: 'Sugars and ions in the cell sap give it a lower water potential than the soil water, so water moves into the cell down the water potential gradient, through the partially permeable membrane.', src: N5090('uptake-and-transport-of-water-and-ions') },
     ]),
     ...sub('transport-in-flowering-plants', 'transpiration-and-translocation', '7.2', [
       { n: 1, f: 'Transpiration', b: 'The loss of water vapour from leaves.' },
@@ -229,6 +233,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Balanced diet', b: 'A diet with all the nutrients in the correct proportions and enough energy for the person\'s needs (which vary with age, sex, activity and pregnancy).' },
       { n: 2, f: 'Vitamin C and vitamin D: why needed, and deficiency diseases', b: 'Vitamin C: collagen for healthy gums, skin and blood vessels; lack causes scurvy.\nVitamin D: absorbing calcium for bones and teeth; lack causes rickets.' },
       { n: 3, f: 'Calcium and iron: why needed, and deficiency', b: 'Calcium: hard bones and teeth (also clotting, muscle contraction); lack can cause rickets.\nIron: haemoglobin to carry oxygen; lack causes anaemia (tiredness, pale skin).' },
+      { n: 4, f: 'Why is dietary fibre needed?', b: 'Fibre, from vegetables, fruit and wholemeal bread, adds bulk to the food in the gut, so the muscles of the gut wall can move it along by peristalsis.', src: N5090('diet') },
+      { n: 5, f: 'Which nutrients does a pregnant woman need more of, and why?', b: 'More protein and calcium, for the growth of the baby and its bones, and more iron, to make haemoglobin for the extra blood of mother and fetus.', src: N5090('diet') },
     ]),
     ...sub('human-nutrition', 'human-digestive-system', '8.2', [
       { n: 1, f: 'Physical vs chemical digestion', b: 'Physical: breakdown of food into smaller pieces without chemical change, increasing surface area for enzymes.\nChemical: breakdown of large insoluble molecules into small soluble ones that can be absorbed.' },
@@ -242,6 +248,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Absorption vs assimilation', b: 'Absorption: movement of nutrients from the intestines into the cells lining the gut and then into the blood.\nAssimilation: uptake and use by cells of nutrients from the blood.' },
       { n: 2, f: 'Features of a villus that help absorption', b: 'Villi and microvilli give a large surface area; epithelium one cell thick gives a short diffusion distance; capillaries absorb glucose and amino acids; the lacteal absorbs fatty acids and glycerol.' },
       { n: 3, f: 'Where is most water absorbed, and where do absorbed nutrients go?', b: 'Most water is absorbed in the small intestine (some in the colon). The hepatic portal vein carries absorbed molecules from the ileum to the liver.' },
+      { n: 4, f: 'Three processes by which nutrients and water are absorbed in the small intestine', b: 'Diffusion: glucose and amino acids move down a concentration gradient into the blood.\nOsmosis: water moves from the gut lumen into the cells.\nActive transport: glucose taken up against its gradient, using energy from respiration.', src: N5090('absorption-and-assimilation') },
+      { n: 5, f: 'How does the capillary network in a villus keep absorption fast?', b: 'Blood flowing through the capillaries carries absorbed glucose, amino acids and ions away, keeping their concentration in the blood low, so a steep concentration gradient for diffusion is maintained.', src: N5090('absorption-and-assimilation') },
     ]),
 
     // 9 Human gas exchange
@@ -263,6 +271,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Respiration (definition)', b: 'The chemical reactions in all living cells that release energy from glucose.' },
       { n: 2, f: 'Aerobic and anaerobic respiration (definitions)', b: 'Aerobic: the release of a relatively large amount of energy by the breakdown of glucose in the presence of oxygen.\nAnaerobic: the release of a relatively small amount of energy by the breakdown of glucose without using oxygen.' },
       { n: 3, f: 'Seven uses of energy released in respiration', b: 'Muscle contraction, protein synthesis, cell division, active transport, growth, passage of electrical impulses along neurones, maintenance of a constant body temperature.' },
+      { n: 4, f: 'How is respiration different from breathing?', b: 'Respiration: chemical reactions in all living cells that release energy from glucose.\nBreathing: movement of air into and out of the lungs, which supplies oxygen and removes carbon dioxide.', src: N5090('respiration') },
+      { n: 5, f: 'How can you investigate the effect of temperature on respiration in yeast?', b: 'Put equal amounts of yeast and glucose solution in water baths at different temperatures and measure the rate of carbon dioxide production, for example bubbles per minute. Repeat at each temperature and calculate a mean.', src: N5090('respiration') },
     ]),
     ...sub('respiration', 'aerobic-respiration', '10.2', [
       { n: 1, f: 'Aerobic respiration: word and balanced equations', b: 'glucose + oxygen → carbon dioxide + water\nC₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O' },
@@ -284,12 +294,15 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Double circulation', b: 'Blood passes through the heart twice for each complete circuit of the body.' },
       { n: 2, f: 'Pulmonary circuit', b: 'Right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium. Low pressure.', src: TRH },
       { n: 3, f: 'Systemic circuit', b: 'Left ventricle → aorta → body organs → vena cava → right atrium. High pressure.', src: TRH },
+      { n: 4, f: 'Why does the double circulation have one low-pressure and one high-pressure circuit?', b: 'Low pressure in the pulmonary circuit protects the delicate lungs. High pressure in the systemic circuit delivers blood quickly to all the body tissues.', src: TRH },
+      { n: 5, f: 'Circulatory system (definition)', b: 'A system of blood vessels with a pump (the heart) and valves that ensure the one-way flow of blood around the body.', src: TRH },
     ]),
     ...sub('transport-in-humans', 'heart', '11.2', [
       { n: 1, f: 'Septum', b: 'Separates left and right sides, so oxygenated and deoxygenated blood do not mix.', src: TRH },
       { n: 2, f: 'Why is the left ventricle wall thicker than the right?', b: 'It pumps blood round the whole body at high pressure; the right ventricle pumps only to the nearby lungs.' },
       { n: 3, f: 'Valves during one heartbeat', b: 'Ventricles contract: atrioventricular valves close (no backflow to atria) and semilunar valves open. Ventricles relax: semilunar valves close (no backflow to ventricles).' },
       { n: 4, f: 'Coronary heart disease: cause and risk factors', b: 'A coronary artery is blocked (fatty deposits, clot), so heart muscle is short of oxygen and glucose. Risk factors: diet, sedentary lifestyle, stress, smoking, genetic predisposition, age, gender.' },
+      { n: 5, f: 'What causes the two heart sounds heard through a stethoscope?', b: 'The first sound is the atrioventricular valves closing as the ventricles contract. The second sound is the semilunar valves closing as the ventricles relax.', src: TRH },
     ]),
     ...sub('transport-in-humans', 'blood-vessels', '11.3', [
       { n: 1, f: 'Artery vs vein vs capillary', b: 'Artery: high pressure, thick muscular elastic wall, narrow lumen, no valves.\nVein: low pressure, thin wall, wide lumen, valves.\nCapillary: wall one cell thick, short diffusion distance.' },
@@ -302,6 +315,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Functions of the blood components', b: 'Red cells: oxygen transport. Lymphocytes: produce antibodies. Phagocytes: engulf pathogens. Platelets: clotting. Plasma: transports cells, ions, glucose, amino acids, hormones, carbon dioxide, urea, vitamins and plasma proteins.' },
       { n: 2, f: 'Blood clotting', b: 'Soluble fibrinogen is converted to insoluble fibrin threads, forming a clot that stops blood loss and the entry of pathogens.' },
       { n: 3, f: 'Tissue fluid', b: 'Fluid from plasma that is forced out of capillaries and bathes the cells. Oxygen, glucose and amino acids pass to the cells; carbon dioxide and urea pass back. Much of it returns to the capillaries.' },
+      { n: 4, f: 'Adaptations of red blood cells for carrying oxygen', b: 'Haemoglobin carries oxygen; no nucleus, leaving more room for haemoglobin; a biconcave disc with a large surface area to volume ratio; small and flexible, so it squeezes through capillaries.', src: N5090('blood') },
+      { n: 5, f: 'How do you tell a lymphocyte from a phagocyte on a blood slide?', b: 'Lymphocyte: round, with a large round nucleus filling most of the cell and little cytoplasm.\nPhagocyte: larger, with a lobed or irregular nucleus and granular cytoplasm.', src: N5090('blood') },
     ]),
 
     // 12 Disease and immunity
@@ -326,6 +341,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How vaccination gives long-term immunity', b: 'Weakened pathogens or their antigens are given. The antigens stimulate lymphocytes to produce antibodies, and memory cells are produced, giving long-term immunity.' },
       { n: 3, f: 'How antibodies destroy pathogens', b: 'Antibodies with a shape complementary to the pathogen\'s antigens bind to them. This directly destroys the pathogen or marks it for destruction by phagocytes.' },
       { n: 4, f: 'Effect of HIV on the immune system', b: 'It reduces the number of lymphocytes, so fewer antibodies are produced and the immune system is weakened.' },
+      { n: 5, f: 'How does vaccinating most of a population protect people who are not vaccinated?', b: 'The pathogen finds few susceptible hosts, so it spreads poorly through the population and unvaccinated people are less likely to meet it. This is herd immunity.', src: N5090('immunity') },
     ]),
 
     // 13 Excretion
@@ -341,6 +357,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Route of fluid through a nephron', b: "Bowman's capsule → first coiled tubule → loop of Henle → second coiled tubule → collecting duct → ureter. The glomerulus is the knot of capillaries inside the capsule." },
       { n: 3, f: 'What happens in the nephron (outline)', b: "Filtration at the glomerulus: water, glucose, urea and ions enter the Bowman's capsule; blood cells and large proteins stay in the blood. Reabsorption: all the glucose, some ions and most water return to the blood. Urea, excess water and ions form urine." },
       { n: 4, f: 'Why is urea more concentrated in urine than in plasma?', b: 'Urea is filtered but not reabsorbed, while most of the water is reabsorbed, so the urea is left in a much smaller volume of water.' },
+      { n: 5, f: 'Are protein, glucose and urea found in the filtrate and in the urine of a healthy person?', b: 'Protein: in neither; too large to be filtered.\nGlucose: in the filtrate but not the urine, because all of it is reabsorbed.\nUrea: in both, more concentrated in the urine.', src: N5090('urinary-system') },
     ]),
 
     // 14 Coordination and control
@@ -355,6 +372,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Functions of the cornea, lens, retina and fovea', b: 'Cornea: refracts light. Lens: focuses light onto the retina. Retina: light receptors, some sensitive to different colours. Fovea: greatest density of light receptors.' },
       { n: 2, f: 'Pupil reflex in bright light', b: 'Circular muscles of the iris contract and radial muscles relax, so the pupil constricts and less light enters. (In dim light the reverse: radial contract, pupil dilates.)' },
       { n: 3, f: 'Accommodation: focusing on a near object', b: 'Ciliary muscles contract, suspensory ligaments slacken, the lens becomes fatter and refracts light more. For a distant object: muscles relax, ligaments taut, lens thinner.' },
+      { n: 4, f: 'What is the blind spot, and why does it not detect light?', b: 'The place on the retina where the optic nerve leaves the eye. It has no light receptors, so light falling on it starts no impulses.', src: N5090('mammalian-sense-organs') },
+      { n: 5, f: 'Why are the circular and radial muscles of the iris called antagonistic?', b: 'They work in opposition: when one set contracts, the other relaxes. Together they make the pupil smaller in bright light or larger in dim light.', src: N5090('mammalian-sense-organs') },
     ]),
     ...sub('coordination-and-control', 'mammalian-hormones', '14.3', [
       { n: 1, f: 'Hormones from the pituitary, pancreas and adrenal glands', b: 'Pituitary: FSH and LH. Pancreas: insulin and glucagon. Adrenal glands: adrenaline.' },
@@ -403,6 +422,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Roles of mitosis and of meiosis', b: 'Mitosis: growth, repair, replacing dying cells, asexual reproduction.\nMeiosis: making gametes.' },
       { n: 3, f: 'Stem cells', b: 'Unspecialised cells that divide by mitosis to give daughter cells that can become specialised.', src: DEV },
       { n: 4, f: 'Diploid nucleus', b: 'Two sets of chromosomes; a pair of each type. Human diploid cells: 23 pairs.', src: DEV },
+      { n: 5, f: 'The diploid number is 20. How many chromosomes are in each gamete and in the zygote?', b: 'Meiosis halves the number, so each gamete has 20 ÷ 2 = 10. Fertilisation fuses two gametes, so the zygote has 10 + 10 = 20, the diploid number again.', src: DEV },
     ]),
     ...sub('development-of-organisms-and-continuity-of-life', 'asexual-and-sexual-reproduction', '16.2', [
       { n: 1, f: 'Asexual vs sexual reproduction: one advantage of each', b: 'Asexual: no mate or pollinator needed; fast; good features kept.\nSexual: variation, so the population can respond to environmental change.' },
@@ -416,11 +436,14 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Insect- vs wind-pollinated flowers (O Level)', b: 'Insect: large coloured scented petals, nectar; anthers and sticky stigma inside; larger sticky or spiky pollen.\nWind: small dull petals; anthers on long filaments and feathery stigmas outside; small light smooth pollen in huge amounts.' },
       { n: 3, f: 'From pollen to seed', b: 'Pollen lands on the stigma; a pollen tube grows down the style and enters an ovule through the micropyle; the male nucleus fuses with the female nucleus. The ovule becomes the seed; the ovary becomes the fruit.' },
       { n: 4, f: 'Germination: conditions and what water does', b: 'Water, oxygen and a suitable temperature (not light). Water activates enzymes: amylase breaks starch to maltose and proteases break protein to amino acids, for respiration and growth of the embryo.' },
+      { n: 5, f: 'Self-pollination vs cross-pollination', b: 'Self: pollen from the same flower or plant; less variation, so less able to respond to environmental change, but little reliance on pollinators.\nCross: pollen from another plant of the same species; more variation, but relies on pollinators.', src: DEV },
     ]),
     ...sub('development-of-organisms-and-continuity-of-life', 'sexual-reproduction-in-humans', '16.4', [
       { n: 1, f: 'Sperm', b: 'Flagellum (swims); mitochondria (energy for swimming); acrosome enzymes (digest jelly coat).', src: DEV },
       { n: 2, f: 'Menstrual cycle hormones: FSH, LH, oestrogen and progesterone', b: 'FSH (pituitary): egg develops; ovary makes oestrogen. Oestrogen: rebuilds lining; inhibits FSH; triggers LH. LH (pituitary): ovulation. Progesterone (empty follicle): keeps lining thick; inhibits FSH and LH.' },
       { n: 3, f: 'Placenta', b: 'O₂ and dissolved nutrients to fetus; CO₂ and urea to mother. Bloods do not mix.', src: DEV },
+      { n: 4, f: 'Adaptations of the egg cell', b: 'Energy stores supply the early embryo, and the jelly coat changes at fertilisation so that no other sperm can enter. Eggs are larger than sperm, not motile, and usually one is released per cycle.', src: DEV },
+      { n: 5, f: 'Effects of testosterone and of oestrogen at puberty', b: 'Testosterone: facial and body hair, deeper voice, muscle growth, sperm production starts.\nOestrogen: breasts develop, hips widen, the menstrual cycle starts.', src: DEV },
     ]),
 
     // 17 Inheritance
@@ -428,11 +451,15 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Continuous v discontinuous', b: 'Range v categories; genes and environment v genes only.', src: INH },
       { n: 2, f: 'Gene mutation v chromosome mutation', b: 'Base sequence v chromosome number or structure.', src: INH },
       { n: 3, f: 'Sickle cell anaemia and Down\'s syndrome', b: "Sickle cell anaemia: a gene mutation in the haemoglobin gene changes the amino acid sequence and the haemoglobin shape.\nDown's syndrome: a chromosome mutation, 47 chromosomes instead of 46." },
+      { n: 4, f: 'Which graph shows continuous variation, and which shows discontinuous variation?', b: 'Continuous (e.g. leaf length): group measurements into equal classes and draw a histogram, bars touching.\nDiscontinuous (e.g. pea seed shape): count each category and draw a bar chart, bars separate.', src: INH },
+      { n: 5, f: 'Variation (definition) and four sources of genetic variation', b: 'Variation: differences between individuals of the same species. Genetic variation comes from mutation, meiosis, random mating and random fertilisation.', src: INH },
     ]),
     ...sub('inheritance', 'dna', '17.2', [
       { n: 1, f: 'Structure of DNA (O Level)', b: 'Two strands coiled into a double helix. Each strand is a chain of nucleotides, each with a base (A, T, C or G). Bonds between pairs of bases hold the strands together: A with T, C with G.' },
       { n: 2, f: 'In a DNA molecule 18% of bases are G. What percentage are A?', b: 'C = 18%, so A + T = 100 − 36 = 64%, and A = 32%.' },
       { n: 3, f: 'How does DNA control the cell?', b: 'A gene is a length of DNA that codes for a protein. Its base sequence sets the amino acid sequence, which sets the protein\'s shape and function. DNA controls cell function by controlling protein production, including enzymes.' },
+      { n: 4, f: 'Write the complementary DNA strand to T A G G C T A', b: 'A T C C G A T. Each base is replaced by its partner on the other strand: A pairs with T, and C pairs with G.', src: N5090('dna') },
+      { n: 5, f: 'How many bases are in a length of DNA with 15 base pairs?', b: '30. Each base pair is one base on each strand, so there are 15 bases on each of the two strands, 15 × 2 = 30 in total.', src: N5090('dna') },
     ]),
     ...sub('inheritance', 'inheritance-content', '17.3', [
       { n: 1, f: 'Allele', b: 'An alternative form of a gene.', src: INH },
@@ -463,6 +490,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How GM bacteria produce human insulin', b: 'The gene for human insulin is inserted into bacterial DNA. The bacteria multiply in fermenters and make human insulin, which is extracted for people with diabetes.' },
       { n: 3, f: 'Three reasons genes are inserted into crop plants', b: 'Resistance to herbicides, resistance to insect pests, and additional vitamins (e.g. Golden Rice makes beta-carotene, converted to vitamin A).' },
       { n: 4, f: 'Advantages and risks of GM crops', b: 'Advantages: higher yields, less insecticide used, more nutritious crops.\nRisks: genes spread to wild relatives by pollen, pests become resistant to the toxin, non-pest insects harmed, seed costs for farmers.' },
+      { n: 5, f: 'Plasmid, and its use in making human insulin', b: 'A small ring of DNA in bacteria. It is cut open, the human insulin gene is inserted, and the plasmid is put back into bacteria, which make insulin and are grown in a fermenter.', src: N5090('genetic-modification') },
     ]),
 
     // 19 Relationships of organisms with one another and with the environment

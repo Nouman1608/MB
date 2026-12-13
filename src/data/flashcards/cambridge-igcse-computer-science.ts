@@ -53,7 +53,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
   syllabusCode: '0478',
   syllabusSeries: '2026-2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '0478-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -131,6 +131,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What is symmetric encryption?', b: 'One shared key is used both to encrypt and to decrypt the data. The key must be sent to the receiver, and if it is intercepted the data can be read.' },
       { n: 3, f: 'What is asymmetric encryption?', b: 'A mathematically linked public key and private key are used. Data encrypted with the receiver\'s public key can only be decrypted with the matching private key, which is never shared.' },
       { n: 4, f: 'Why is asymmetric encryption more secure than symmetric for sending data?', b: 'The private key never has to be transmitted, so there is no shared key that could be intercepted. Anyone can have the public key, but it cannot decrypt the data.' },
+      { n: 5, f: 'With asymmetric encryption, which keys protect a confidential message sent to a bank?', b: 'Encrypt with the bank\'s public key; the bank decrypts with its own private key. The receiver owns both keys used to protect a message sent to them.', src: 'cambridge-igcse-computer-science-0478-encryption-revision-notes' },
     ]),
 
     // 3 Hardware
@@ -182,6 +183,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Compiler vs interpreter', b: 'Compiler: translates the whole program before it runs, creating an executable; reports all errors after translation; runs fast without the translator. Interpreter: translates and runs one statement at a time; stops at the first error; needed every run.' },
       { n: 3, f: 'What does an assembler do?', b: 'It translates assembly language (mnemonics such as LDA and ADD) into machine code.' },
       { n: 4, f: 'Name four features of an IDE', b: 'Any four of: code editor (with syntax highlighting, auto-completion, auto-correction and pretty printing); error diagnostics; run-time environment; translator; debugging tools such as breakpoints, stepping and variable watching.' },
+      { n: 5, f: 'When is a compiler the better choice, and when an interpreter?', b: 'Compiler: for a finished program to distribute, because the executable runs fast without the translator. Interpreter: during development, because it stops at the first error, making errors easier to find and fix.' },
     ]),
 
     // 5 The internet and its uses
@@ -204,6 +206,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Phishing vs pharming', b: 'Phishing: fake emails or messages pretending to be from a trusted source trick the user into giving personal data. Pharming: malicious code redirects the user to a fake website even when the correct URL is typed.' },
       { n: 3, f: 'What is a brute-force attack, and how is it prevented?', b: 'Trying many passwords or keys in turn until one works. Prevent it with long, complex passwords, a limit on login attempts and two-factor authentication.' },
       { n: 4, f: 'Name five types of malware', b: 'Any five of: virus, worm, trojan horse, spyware, adware, ransomware.' },
+      { n: 5, f: 'What is social engineering?', b: 'Manipulating or tricking a person, rather than attacking the computer system itself, into giving away passwords, access or money.', src: 'cambridge-igcse-computer-science-0478-cyber-security-revision-notes' },
     ]),
 
     // 6 Automated and emerging technologies
@@ -212,6 +215,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Why does an automated system need an ADC?', b: 'Sensors usually produce analogue signals that vary continuously, but the microprocessor can only process digital data, so an analogue-to-digital converter is needed between them.' },
       { n: 3, f: 'Describe the feedback loop in an automated system', b: 'The sensor takes a reading, which is converted to digital. The processor compares it with the preset value and, if action is needed, signals an actuator. The next reading reflects the effect, and the loop repeats continuously.' },
       { n: 4, f: 'Give two advantages and two disadvantages of automated systems', b: 'Advantages: work continuously; consistent quality; faster response; remove people from danger. Disadvantages: high set-up and maintenance cost; job losses; need skilled technicians; a fault can be repeated at speed.' },
+      { n: 5, f: 'Automated greenhouse watering: name a suitable sensor and actuator, and what the microprocessor does', b: 'Sensor: soil moisture sensor. Actuator: a pump or sprinkler. The microprocessor compares the moisture reading with a stored value and switches the pump on if the soil is too dry.', src: 'cambridge-igcse-computer-science-0478-automated-systems-revision-notes' },
     ]),
     ...sub('automated-and-emerging-technologies', 'robotics-0478', '6.2', [
       { n: 1, f: 'What are the characteristics of a robot?', b: 'It has a mechanical structure (such as arms, wheels or legs), electrical components (sensors, motors, a processor), and it is programmable.' },
@@ -224,6 +228,8 @@ export const DECK_CAMBRIDGE_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is artificial intelligence (AI)?', b: 'The ability of a computer system to carry out tasks that normally need human intelligence. An AI system collects data, uses rules to reason about it, and can adapt its behaviour.' },
       { n: 2, f: 'Knowledge base, rule base and inference engine', b: 'Knowledge base: stores the facts. Rule base: stores the rules, usually IF condition THEN conclusion. Inference engine: applies the rules to the facts to reach a conclusion.' },
       { n: 3, f: 'What is machine learning?', b: 'A branch of AI in which the system improves its performance by learning from data, rather than being given every rule by a programmer, e.g. a spam filter trained on labelled emails.' },
+      { n: 4, f: 'Three characteristics of artificial intelligence', b: 'The collection of data and the rules for using it, and the ability to reason, are always present. The ability to learn and adapt can be included, but not every AI system has it.', src: 'cambridge-igcse-computer-science-0478-artificial-intelligence-revision-notes' },
+      { n: 5, f: 'Expert system vs machine learning: where do the rules come from?', b: 'Expert system: rules come from human experts and are stored in the rule base. Machine learning: the program finds patterns in large amounts of data and automatically adapts its own processes or data.', src: 'cambridge-igcse-computer-science-0478-artificial-intelligence-revision-notes' },
     ]),
 
     // 7 Algorithm design and problem-solving

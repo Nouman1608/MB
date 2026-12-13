@@ -46,7 +46,7 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
   syllabusCode: '9225',
   syllabusSeries: 'First teaching September 2020, first examined May/June 2022',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
@@ -84,6 +84,8 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Needs, wants and opportunity cost', b: 'Needs are essential; wants are desirable but not essential.\nOpportunity cost is the next best alternative given up when a choice is made.' },
       { n: 2, f: 'Added value', b: 'Added value = selling price − cost of bought-in materials. It is not profit: wages, rent and overheads still have to be paid from it.' },
       { n: 3, f: 'The three business sectors and how they depend on each other', b: 'Primary (extraction), secondary (manufacturing), tertiary (services). They are interdependent: a manufacturer needs primary raw materials and tertiary transport, retail and finance.' },
+      { n: 4, f: 'The four factors of production and their rewards', b: 'Land (natural resources and sites) earns rent. Labour (people doing the work) earns wages. Capital (machinery, vehicles, buildings and equipment) earns interest. Enterprise (taking the risk) earns profit.', src: 'oxfordaqa-igcse-business-9225-the-purpose-and-nature-of-businesses-revision-notes' },
+      { n: 5, f: 'Enterprise and entrepreneur', b: 'Enterprise is the willingness to take a risk to set up and run a business. An entrepreneur is the person who takes the risk, organises the resources and aims to earn a profit.', src: 'oxfordaqa-igcse-business-9225-the-purpose-and-nature-of-businesses-revision-notes' },
     ]),
     ...sub('business-in-the-real-world-oxfordaqa-igcse-business', 'business-ownership-oxfordaqa-igcse-business', '3.1.2', [
       { n: 1, f: 'Unlimited and limited liability', b: 'Unlimited liability: the owner’s personal assets can be taken to pay business debts.\nLimited liability: the owner can lose only the amount invested.' },
@@ -132,6 +134,8 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Horizontal and conglomerate integration', b: 'Horizontal: same industry, same stage, such as buying a competitor.\nConglomerate: an unrelated industry, which spreads risk.', src: RW },
       { n: 2, f: 'Vertical forward and vertical backward integration', b: 'Forward: towards the customer, such as buying a retailer.\nBackward: towards the supplier, securing inputs.', src: RW },
       { n: 3, f: 'Economies and diseconomies of scale', b: 'Economies of scale reduce average cost as output rises (purchasing, technical, financial, marketing, managerial). Diseconomies raise average cost when a firm grows too large (poor communication, weak coordination, falling motivation).' },
+      { n: 4, f: 'Internal (organic) and external growth', b: 'Internal (organic) growth: new outlets, new products or new markets; slower, but the owners keep control and it is lower risk. External growth: joining with another business through a merger or takeover.', src: 'igcse-oxfordaqa-business-real-world-revision-notes' },
+      { n: 5, f: 'Do economies of scale reduce total costs?', b: 'No. They reduce average cost, the cost per unit, as output rises. Total costs still rise with output, so saying economies of scale cut total costs is a common mistake.', src: 'igcse-oxfordaqa-business-real-world-revision-notes' },
     ]),
 
     // 2 Influences on business
@@ -208,11 +212,15 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'JIT and buffer stock compared', b: 'JIT: lower storage costs and less cash tied up, but more deliveries, lost bulk discounts, and production stops if a delivery is late.\nBuffer stock: spare stock to meet unexpected demand, but storage, insurance and cash tied up.' },
       { n: 2, f: 'Factors in choosing a supplier', b: 'Price (the total cost once delivery, discounts and credit terms are included), quality, and reliability.' },
       { n: 3, f: 'A supplier charges 3.60 but 10% of its goods are unusable. What is the cost per usable unit?', b: '3.60 ÷ 0.90 = 4.00 per usable unit.' },
+      { n: 4, f: 'Holding costs', b: 'The costs of keeping stock: storage, insurance, security, waste and the cost of money tied up in it. They are the main drawback of holding buffer stock.', src: 'oxfordaqa-igcse-business-9225-the-role-of-procurement-revision-notes' },
+      { n: 5, f: 'When does JIT suit a business, and when does it not?', b: 'It suits perishable goods, reliable local suppliers and steady demand. It is poor with unreliable or distant suppliers or uncertain demand, because a late delivery or a sudden rise in demand cannot be covered.', src: 'oxfordaqa-igcse-business-9225-the-role-of-procurement-revision-notes' },
     ]),
     ...sub('business-operations-oxfordaqa-igcse-business', 'the-concept-of-quality-oxfordaqa-igcse-business', '3.3.3', [
       { n: 1, f: 'Total quality management (TQM): what it is, one advantage and one disadvantage', b: 'Every employee in every department is responsible for quality, and faults are prevented at each stage.\nFor: fewer defects and less waste.\nAgainst: training and time to introduce, and it needs managers’ commitment.' },
       { n: 2, f: 'Consequences of poor quality', b: 'Refunds and replacements, lost sales, a damaged reputation, lost loyalty, low staff morale and possible legal problems.' },
       { n: 3, f: 'Why can quality be harder to keep as a business grows?', b: 'Managers are further from daily work; with outsourcing there is less control over the other firm’s standards; with franchising one weak outlet can damage the brand.' },
+      { n: 4, f: 'Quality control and quality assurance', b: 'Quality control inspects products and rejects the faulty ones. Quality assurance sets standards at every stage of production to prevent faults from happening in the first place.', src: 'oxfordaqa-igcse-business-9225-the-concept-of-quality-revision-notes' },
+      { n: 5, f: 'A factory makes 15,000 items and 450 are faulty. What is the defect rate?', b: 'Defect rate = faulty items ÷ total items × 100 = 450 ÷ 15,000 × 100 = 3%. A rising defect rate signals a quality problem.', src: 'oxfordaqa-igcse-business-9225-the-concept-of-quality-revision-notes' },
     ]),
     ...sub('business-operations-oxfordaqa-igcse-business', 'good-customer-services-oxfordaqa-igcse-business', '3.3.4', [
       { n: 1, f: 'Elements of good customer service', b: 'Product knowledge, customer engagement (greeting, listening, quick problem handling) and post-sales services (user training, help lines, servicing).' },
@@ -228,6 +236,7 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Delegation and delayering', b: 'Delegation: passing authority for a task, and the right to decide about it, to someone lower down.\nDelayering: removing one or more levels from the structure.' },
       { n: 3, f: 'Tall and flat structures', b: 'Tall: many levels, narrow spans, slower communication, close supervision, higher management cost.\nFlat: few levels, wide spans, faster communication, more freedom, managers stretched.' },
       { n: 4, f: 'Centralised and decentralised structures', b: 'Centralised: decisions at the top; consistent and tightly controlled, but slow.\nDecentralised: decisions lower down; quick and local, but less control and risk of inconsistency.' },
+      { n: 5, f: 'Levels and roles in an organisational structure', b: 'Directors at the top set aims, strategy and major decisions. Managers make plans and budgets and manage supervisors. Supervisors organise staff day to day. Workers carry out the tasks.', src: 'oxfordaqa-igcse-business-9225-organisational-structures-revision-notes' },
     ]),
     ...sub('human-resources-oxfordaqa-igcse-business', 'recruitment-and-selection-of-employees-oxfordaqa-igcse-business', '3.4.2', [
       { n: 1, f: 'Internal and external recruitment', b: 'Internal: cheaper, quicker, a known person, promotion motivates; but a small choice and no new ideas.\nExternal: wider choice and new skills; but slower, dearer and riskier.' },
@@ -240,6 +249,8 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Salary, wage, commission and profit sharing', b: 'Salary: fixed yearly pay. Wage: pay per hour or week.\nCommission: a percentage of own sales. Profit sharing: a share of the business’s profit.' },
       { n: 2, f: 'Non-financial methods of motivation in the specification', b: 'Styles of management (consulting and trusting staff), training, greater responsibility, and fringe benefits such as discounts, meals or health cover.' },
       { n: 3, f: 'A business with 30 employees makes £180,000 profit and shares 4% of it equally. What does each employee get?', b: '0.04 × 180,000 = £7,200 ÷ 30 = £240 each.' },
+      { n: 4, f: 'Why does employee motivation matter to a business?', b: 'Motivated staff bring higher productivity and lower unit costs, better retention (saving recruitment and training costs), better quality and customer service, lower absence, and easier recruitment.', src: 'oxfordaqa-igcse-business-9225-motivating-employees-revision-notes' },
+      { n: 5, f: 'Autocratic and democratic management styles', b: 'Autocratic: the manager decides and tells staff what to do. Democratic: the manager consults staff before deciding, a non-financial method that can motivate them by making them feel valued.', src: 'oxfordaqa-igcse-business-9225-motivating-employees-revision-notes' },
     ]),
     ...sub('human-resources-oxfordaqa-igcse-business', 'training-oxfordaqa-igcse-business', '3.4.4', [
       { n: 1, f: 'Induction, on-the-job and off-the-job training', b: 'Induction: introduces new starters to the business, rules and job.\nOn the job: learning at work, such as shadowing; cheap and practical, but bad habits may pass on.\nOff the job: away from work, such as a course; specialist teaching, but fees and time away.' },
@@ -271,6 +282,8 @@ export const DECK_OXFORDAQA_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Purposes of market research', b: 'To identify market opportunities, gain insight into customers and competitors, and reduce the risk of launching the wrong product.' },
       { n: 2, f: 'Primary and secondary research; quantitative and qualitative data', b: 'Primary: first-hand and new. Secondary: existing information collected by others.\nQuantitative: numbers and counts. Qualitative: opinions and reasons.' },
       { n: 3, f: 'Why can market research be inaccurate?', b: 'A sample too small or unrepresentative, leading or unclear questions, dishonest or biased answers, out-of-date data, and misreading the results.' },
+      { n: 4, f: 'Focus group and test marketing', b: 'Focus group: a small group discussing a product, led by a researcher, which gives qualitative data. Test marketing: selling a product in a limited area before a full launch.', src: 'oxfordaqa-igcse-business-9225-the-purpose-and-methods-of-market-research-revision-notes' },
+      { n: 5, f: 'What makes a market research sample representative?', b: 'It matches the target market in features such as age, gender and location. A sample that is not representative gives biased results that can misinform the business.', src: 'oxfordaqa-igcse-business-9225-the-purpose-and-methods-of-market-research-revision-notes' },
     ]),
     ...sub('marketing-oxfordaqa-igcse-business', 'the-elements-of-the-marketing-mix-price-product-promotion-and-place-4ps-oxfordaqa-igcse-business', '3.5.4', [
       { n: 1, f: 'Pricing methods in the notes', b: 'Cost-plus (unit cost plus a mark-up), skimming (start high, cut later), penetration (start low to gain share), competitive (near rivals) and loss-leader (below cost to bring in shoppers).' },

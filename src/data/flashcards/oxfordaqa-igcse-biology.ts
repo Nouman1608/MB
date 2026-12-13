@@ -57,7 +57,7 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
   syllabusCode: '9201',
   syllabusSeries: 'Version 5.2, for exams May/June 2018 onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '9201-subtopics-2026-11-20',
@@ -96,6 +96,7 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Functions of mitochondria and ribosomes', b: 'Mitochondria: where most energy is released in respiration.\nRibosomes: where protein synthesis occurs.', src: ORG },
       { n: 3, f: 'Structures plant cells have that animal cells lack', b: 'Chloroplasts (absorb light energy to make food), a permanent vacuole filled with cell sap, and a cell wall made of cellulose, which strengthens the cell.' },
       { n: 4, f: 'How does a bacterial cell differ from a plant or animal cell?', b: 'It is prokaryotic: the genes are not in a distinct nucleus, and some genes are in small circular structures called plasmids. It has cytoplasm and a membrane surrounded by a cell wall.' },
+      { n: 5, f: 'How is the structure of a root hair cell linked to its job?', b: 'Its long, thin extension gives a large surface area for absorbing water and mineral ions. It has many mitochondria to release energy for active transport of ions, and no chloroplasts because it is underground.' },
     ]),
     ...sub('organisation-oxfordaqa-igcse-biology', 'principles-of-organisation-oxfordaqa-igcse-biology', '3.1.2', [
       { n: 1, f: 'Tissue, organ and organ system', b: 'Tissue: a group of cells with similar structure and function.\nOrgan: made of tissues; one organ may contain several different tissues.\nOrgan system: a group of organs that perform a particular function.', src: ORG },
@@ -108,6 +109,8 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Muscular, glandular and epithelial tissue', b: 'Muscular: contracts to bring about movement.\nGlandular: produces substances such as enzymes and hormones.\nEpithelial: covers some parts of the body.', src: ORG },
       { n: 2, f: 'Why is the stomach an organ?', b: 'It contains several tissues working together: muscular tissue moves the contents, glandular tissue produces digestive juices, and epithelial tissue covers the outside and the inside.' },
       { n: 3, f: 'Roles of the liver, small intestine and large intestine in the digestive system', b: 'Liver: produces bile.\nSmall intestine: digestion, and where soluble food is absorbed.\nLarge intestine: water is absorbed from the undigested food, producing faeces.', src: ORG },
+      { n: 4, f: 'Which glands produce digestive juices, and where in the digestive system does digestion occur?', b: 'Glands such as the pancreas and the salivary glands produce digestive juices. Digestion occurs in the stomach and the small intestine.', src: ORG },
+      { n: 5, f: 'Why is the digestive system called an organ system?', b: 'It is a group of organs (glands, stomach, liver, small and large intestines) working together to perform one function: digesting food and absorbing the soluble products.', src: ORG },
     ]),
     ...sub('organisation-oxfordaqa-igcse-biology', 'plant-tissues-organs-and-systems-oxfordaqa-igcse-biology', '3.1.4', [
       { n: 1, f: 'Plant tissues: epidermal, palisade mesophyll, spongy mesophyll, xylem and phloem', b: 'Epidermal: covers the plant. Palisade mesophyll: carries out photosynthesis. Spongy mesophyll: air spaces help gases diffuse. Xylem and phloem: transport substances around the plant.', src: ORG },
@@ -120,6 +123,8 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Diffusion, osmosis and active transport: what moves, which way, and is energy used?', b: 'Diffusion: particles in solution or of a gas, higher → lower concentration, no energy.\nOsmosis: water through a partially permeable membrane, dilute → more concentrated solution, no energy.\nActive transport: against a concentration gradient, energy from respiration.', src: ORG },
       { n: 2, f: 'Isotonic, hypotonic and hypertonic solutions: effect on a cell', b: 'Isotonic: no net movement of water. Hypotonic (more dilute): water enters the cell. Hypertonic (more concentrated): water leaves. A plant cell that takes in water is turgid; one that loses a lot shrinks from its wall (plasmolysis).' },
       { n: 3, f: 'Features that make an exchange surface effective', b: 'A large surface area that is thin, giving a short diffusion path; in animals, an efficient blood supply; and for gas exchange in animals, ventilation. Examples: villi in the small intestine, alveoli in the lungs, root hair cells.' },
+      { n: 4, f: 'Why does oxygen diffuse into respiring cells, and what makes diffusion faster?', b: 'Respiring cells use oxygen, so its concentration inside is lower than outside and there is a net movement inwards. The greater the concentration difference, the faster the rate of diffusion.', src: ORG },
+      { n: 5, f: 'Why are the lungs ventilated when the small intestine is not?', b: 'The lungs exchange gases with air: without fresh air, alveolar air would reach the same concentrations as the blood and diffusion would stop. The small intestine exchanges dissolved substances, and blood flow alone keeps its gradient steep.', src: ORG },
     ]),
 
     // 2 Bioenergetics
@@ -202,12 +207,14 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Why is about 90% of biomass not passed on?', b: 'Waste materials (faeces, urine) carry materials and energy away; respiration supplies energy for life processes such as movement, and much ends up as heat in the surroundings; some parts are not eaten.' },
       { n: 3, f: 'Light energy is 3.2 × 10⁶ kJ per m². Energy reaching secondary consumers?', b: 'Producers store 1%: 3.2 × 10⁴ kJ. Primary consumers 10%: 3.2 × 10³ kJ. Secondary consumers 10%: 320 kJ.' },
       { n: 4, f: 'Why is a short food chain more efficient for food production?', b: 'About 90% of the biomass is lost at every extra stage, so eating a crop directly gives more of the producers\' biomass to humans than feeding it to livestock (for example 7500 MJ against 750 MJ).' },
+      { n: 5, f: 'What is a pyramid of biomass, and why is each bar smaller than the one below it?', b: 'A diagram of the biomass at each trophic level of a food chain, drawn to scale. Only about 10% of the biomass at each level is transferred to the level above, so each bar is much smaller.', src: R('9201-energy-transferred-in-ecosystems') },
     ]),
     ...sub('ecology-oxfordaqa-igcse-biology', 'adaptations-interdependence-and-competition-oxfordaqa-igcse-biology', '3.3.2', [
       { n: 1, f: 'Competition vs interdependence', b: 'Competition is for scarce resources (plants: light, space, water, mineral ions; animals: food, mates, territory). Interdependence is reliance on other organisms, such as flowers on pollinators.', src: EN },
       { n: 2, f: 'Structural, behavioural and functional adaptations: examples', b: 'Structural: white fur in snow, a thick waxy cuticle.\nBehavioural: migration, huddling, burrowing.\nFunctional: concentrated urine, many eggs, hibernation.' },
       { n: 3, f: 'Extremophiles', b: 'Organisms that live where conditions are very extreme: high salt, high temperature or high pressure. Examples: archaea in salt lakes, Thermus aquaticus in hot springs.' },
       { n: 4, f: 'How is a tapeworm adapted to life in the intestine?', b: 'Hooks and suckers hold it to the gut wall; a thick covering resists digestive enzymes; it is flat and long to absorb digested food; it produces many eggs.' },
+      { n: 5, f: 'Seedlings grown more densely have a lower mean mass (1.50 g falls to 0.30 g). Find the percentage decrease and explain it.', b: 'Decrease = (1.50 − 0.30) ÷ 1.50 × 100 = 80%. Crowded seedlings compete for the same light, water and mineral ions, so each one gets less and grows less.', src: EN },
     ]),
     ...sub('ecology-oxfordaqa-igcse-biology', 'decay-and-the-carbon-cycle-oxfordaqa-igcse-biology', '3.3.3', [
       { n: 1, f: 'Conditions for fast decay, and the role of detritus feeders', b: 'Warm (enzymes faster, but too hot stops decay), moist and with oxygen. Detritus feeders such as earthworms and woodlice break dead material into small pieces, giving microorganisms a larger surface area.' },
@@ -247,6 +254,8 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Jobs of the liver in removing waste and poisons', b: 'Excess amino acids are deaminated to form ammonia, which is converted into urea; poisons are detoxified; old red blood cells are broken down and the iron is stored.', src: WAT },
       { n: 2, f: 'How does a healthy kidney make urine?', b: 'Blood is filtered (water, glucose, ions, urea; not cells or large proteins); all the glucose, the needed ions and as much water as needed are reabsorbed; urea, excess ions and excess water are released as urine.' },
       { n: 3, f: 'ADH and negative feedback when blood water content is too low', b: 'The pituitary gland releases more ADH; the kidneys reabsorb more water; a small volume of concentrated urine is made; blood water content rises, so less ADH is released.' },
+      { n: 4, f: 'How does the body lose water, urea and ions, and which loss is regulated?', b: 'Lungs: water in the breath. Skin: water, urea and ions in sweat. Kidneys: urea, excess water and excess ions in urine. Only the kidney loss is adjusted to keep the water balance.', src: WAT },
+      { n: 5, f: 'How does the body respond when the blood water content is too high?', b: 'The pituitary gland releases less ADH, so the kidneys reabsorb less water and more water is lost in a larger volume of dilute urine. Blood water content falls back towards normal: negative feedback.', src: WAT },
     ]),
     ...sub('organisms-interaction-with-the-environment-oxfordaqa-igcse-biology', 'temperature-control-oxfordaqa-igcse-biology', '3.4.4', [
       { n: 1, f: 'What information reaches the thermoregulatory centre?', b: 'Impulses from receptors in the centre itself, sensitive to the temperature of blood flowing through the brain (core temperature), and from temperature receptors in the skin.' },
@@ -273,6 +282,8 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Three ways white blood cells defend the body', b: 'Phagocytosis (ingesting pathogens); producing antibodies that destroy particular bacteria or viruses; producing antitoxins that counteract toxins.', src: INF },
       { n: 2, f: 'How does vaccination give immunity, and what is herd immunity?', b: 'Dead or inactive pathogen is injected; white blood cells make specific antibodies; if the real pathogen arrives, the correct antibody is made rapidly. If a large proportion of people are immune, spread is very much reduced.' },
       { n: 3, f: 'How does an antibiotic-resistant strain such as MRSA spread?', b: 'A mutation produces a resistant strain; the antibiotic kills non-resistant bacteria; resistant ones survive and reproduce; the strain spreads rapidly because people are not immune and there is no effective treatment. Overuse speeds this up.' },
+      { n: 4, f: 'How do bacteria and viruses make you ill?', b: 'Bacteria reproduce rapidly inside the body and may produce toxins that make you feel ill. Viruses live and reproduce inside cells, and making new viruses damages those cells.', src: INF },
+      { n: 5, f: 'Why are antibiotics not used to treat viral infections?', b: 'Antibiotics such as penicillin kill infective bacteria but cannot kill viruses. Viruses live inside body cells, so it is difficult to make drugs that kill them without damaging body tissue.', src: INF },
     ]),
 
     // 5 Inheritance
@@ -287,6 +298,8 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Mitosis vs meiosis', b: 'Mitosis: a body cell divides once into two genetically identical cells with the full set in pairs; for growth and replacement.\nMeiosis: a cell in a reproductive organ divides twice into four gametes with a single set (human 46 → 23).' },
       { n: 2, f: 'Stem cells and therapeutic cloning', b: 'Stem cells from human embryos or adult bone marrow can be made to differentiate into many types of human cell, possibly to treat conditions such as paralysis. In therapeutic cloning the embryo carries the patient\'s genes, so the cells are not rejected.', src: RCD },
       { n: 3, f: 'Benign vs malignant tumours, and carcinogens', b: 'Both are abnormal, uncontrolled cell growth. Benign: does not invade healthy tissue. Malignant: invades tissue, cells may enter the blood and form secondary tumours. Carcinogens: tobacco smoke chemicals, asbestos, ionising radiation.' },
+      { n: 4, f: 'A horse body cell has 64 chromosomes. How many pairs, and how many in a sperm and in a fertilised egg?', b: '32 pairs. A sperm is a gamete with one chromosome from each pair, so 32. Fertilisation joins 32 + 32, so the fertilised egg has 64.', src: RCD },
+      { n: 5, f: 'Chromosomes, genes and alleles: how are they related?', b: 'Chromosomes are found in the nucleus, and each carries a large number of genes. A gene controls a characteristic. Alleles are different forms of the same gene and may produce a different characteristic.', src: RCD },
     ]),
     ...sub('inheritance-oxfordaqa-igcse-biology', 'genetic-variation-oxfordaqa-igcse-biology', '3.5.3', [
       { n: 1, f: 'Sex determination, and the chance that four children are all boys', b: 'Females XX, males XY; eggs all carry X, sperm half X and half Y, so P(boy) = 1/2 every time. Four boys: (1/2)⁴ = 1/16.' },
@@ -316,6 +329,7 @@ export const DECK_OXFORDAQA_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Cuttings from one plant grow to 19.0 cm with nitrate and 12.0 cm without. What causes the difference?', b: 'The environment. The cuttings are clones with identical genes, so the 7.0 cm difference is environmental.' },
       { n: 3, f: 'Mutation', b: 'A random change in a gene that makes a new allele. It is the original source of new alleles.', src: VNS },
       { n: 4, f: 'Continuous vs discontinuous variation', b: 'Continuous: a full range of values (height, leaf length). Discontinuous: separate groups (blood group).' },
+      { n: 5, f: 'Why must differences between identical twins be caused by the environment?', b: 'Identical twins have exactly the same genes, so any difference between them, such as a scar or a difference in body mass, cannot be genetic and must be environmental.' },
     ]),
     ...sub('variation-and-evolution-oxfordaqa-igcse-biology', 'natural-selection-oxfordaqa-igcse-biology', '3.6.2', [
       { n: 1, f: 'Natural selection vs Lamarck\'s theory', b: 'Natural selection: variation already exists in genes; the best-suited survive and breed, passing on their alleles.\nLamarck: changes acquired during a lifetime are inherited. In the vast majority of cases this cannot occur.' },

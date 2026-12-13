@@ -71,7 +71,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
   syllabusCode: '7405',
   syllabusSeries: 'For teaching from September 2015',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   // Re-filed under the new subtopics on 2026-11-20: old id -> new id for every card, so progress
   // saved before then follows each card. Cards that were already on a subtopic keep their id.
@@ -178,6 +178,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Relative molecular mass (Mr)', b: 'The weighted mean mass of a molecule on the carbon-12 scale; the sum of the Ar values of its atoms. Used for covalently bonded molecules.' },
       { n: 3, f: 'Relative formula mass is used for…', b: 'Ionic compounds (e.g. NaCl) — use this term, not Mr.', src: MOLE },
       { n: 4, f: 'Why do Ar and Mr have no units?', b: 'They are ratios: masses relative to one-twelfth of the mass of a carbon-12 atom, not actual masses.' },
+      { n: 5, f: 'Relative formula mass of Na₂CO₃·10H₂O (Na 23.0, C 12.0, O 16.0, H 1.0)', b: '(2 × 23.0 + 12.0 + 3 × 16.0) + 10 × 18.0 = 106.0 + 180.0 = 286.0. The water of crystallisation is added to the anhydrous part, not multiplied by it.', src: 'aqa-a-level-chemistry-7405-relative-atomic-mass-and-relative-molecular-mass-revision-notes' },
     ]),
     ...sub('amount-of-substance-7405', 'the-mole-and-the-avogadro-constant-7405', '3.1.2.2', [
       { n: 1, f: 'The three mole equations', b: 'moles = mass ÷ Mr\nmoles = concentration (mol dm⁻³) × volume (dm³)\nnumber of particles = moles × Avogadro constant' },
@@ -243,6 +244,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Order of repulsion between electron pairs, and its effect', b: 'Lone pair–lone pair > lone pair–bond pair > bond pair–bond pair. Each lone pair squeezes the bond angles.' },
       { n: 2, f: 'Shapes and bond angles: CH₄ or NH₄⁺, NH₃, H₂O', b: 'NH₄⁺/CH₄: tetrahedral, 109.5°.\nNH₃: trigonal pyramidal, about 107°.\nH₂O: bent, about 104.5°.\nEach lone pair reduces the angle.' },
       { n: 3, f: 'Shapes of SF₆, XeF₄, PCl₅ and ClF₃', b: 'SF₆: octahedral, 90°.\nXeF₄: square planar (2 lone pairs opposite each other).\nPCl₅: trigonal bipyramidal, 120° and 90°.\nClF₃: T-shaped (2 lone pairs).' },
+      { n: 4, f: 'Why does a lone pair repel more strongly than a bonding pair?', b: 'A lone pair is attracted by only one nucleus, so its charge cloud is larger and closer to the central atom. It therefore repels other electron pairs more strongly than a bonding pair does.', src: 'aqa-a-level-chemistry-7405-shapes-of-simple-molecules-and-ions-revision-notes' },
+      { n: 5, f: 'How is a double bond counted when predicting a shape? Use CO₂.', b: 'A double bond counts as one charge cloud. Carbon in CO₂ has two double bonds and no lone pairs, so two clouds arrange as far apart as possible: linear, 180°.', src: 'aqa-a-level-chemistry-7405-shapes-of-simple-molecules-and-ions-revision-notes' },
     ]),
     ...sub('bonding-7405', 'bond-polarity-7405', '3.1.3.6', [
       { n: 1, f: 'Electronegativity', b: 'The ability of an atom to draw the bonding pair of electrons towards itself in a covalent bond. It increases across a period and decreases down a group; fluorine is the most electronegative.' },
@@ -265,6 +268,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Standard enthalpy of combustion, ΔcH⦵', b: 'The enthalpy change when 1 mole of a substance is completely burned in oxygen under standard conditions, all reactants and products in their standard states.' },
       { n: 3, f: 'Standard enthalpy of formation, ΔfH⦵', b: 'The enthalpy change when 1 mole of a compound is formed from its elements under standard conditions, all reactants and products in their standard states.' },
       { n: 4, f: 'What is ΔfH⦵ of O₂(g), and of Br₂(g)?', b: 'O₂(g): zero, as an element in its standard state.\nBr₂(g): not zero, because bromine’s standard state is liquid.' },
+      { n: 5, f: 'Effect on ΔH of doubling or reversing an equation', b: 'Doubling the equation doubles ΔH: 2H₂(g) + O₂(g) → 2H₂O(l) has ΔH = 2 × (−286) = −572 kJ mol⁻¹. Reversing the equation keeps the size but changes the sign of ΔH.', src: 'aqa-a-level-chemistry-7405-enthalpy-change-revision-notes' },
     ]),
     ...sub('energetics-7405', 'calorimetry-7405', '3.1.4.2', [
       { n: 1, f: 'Calorimetry: the two equations, with units', b: 'q = mcΔT (m in g of water or solution, c in J g⁻¹ K⁻¹, ΔT in K; q in J).\nΔH = −q ÷ n, with q in kJ and n the moles of the limiting reactant.' },
@@ -339,6 +343,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'What changes the value of Kc?', b: 'Only temperature. Concentration, pressure and catalysts change the position or rate, not Kc.' },
       { n: 3, f: 'Forward reaction exothermic, temperature raised: effect on Kc', b: 'Equilibrium shifts left, so Kc decreases (and so does the yield).' },
       { n: 4, f: '2A ⇌ B: start with 1.00 mol A in 2.00 dm³; 0.200 mol B at equilibrium. Find Kc.', b: 'A used 0.400 mol, A left 0.600 mol. [A] = 0.300, [B] = 0.100 mol dm⁻³. Kc = 0.100 ÷ 0.300² = 1.11 mol⁻¹ dm³.' },
+      { n: 5, f: 'How does Kc change if the equation is reversed, or all its coefficients are doubled?', b: 'Reversing the equation gives a new Kc equal to 1 ÷ Kc, because products and reactants swap places. Doubling every coefficient doubles every power, so Kc is squared.', src: 'aqa-a-level-chemistry-7405-equilibrium-constant-kc-for-homogeneous-systems-revision-notes' },
     ]),
 
     // 7 Oxidation, reduction and redox equations (3.1.7)
@@ -382,6 +387,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Rate-determining step', b: 'The slowest step in a mechanism; it limits the overall rate.', src: RATE },
       { n: 2, f: 'Shapes of rate against [A] for orders 0, 1 and 2', b: 'Order 0: horizontal line.\nOrder 1: straight line through the origin.\nOrder 2: upward curve through the origin.' },
       { n: 3, f: 'What do the orders tell you about the rate-determining step?', b: 'Species in the rate equation take part in the rate-determining step (or a step before it). A zero-order reactant reacts after it.' },
+      { n: 4, f: 'Initial rates: doubling [A] doubles the rate; doubling [B] quadruples it. Write the rate equation.', b: 'First order in A and second order in B, so rate = k[A][B]². The overall order is 3, so the units of k are mol⁻² dm⁶ s⁻¹.' },
+      { n: 5, f: 'How is the rate at a given time found from a concentration–time graph?', b: 'Draw a tangent to the curve at that time and find its gradient. The rate is the size of the gradient (negative for a reactant); the tangent at t = 0 gives the initial rate.' },
     ]),
 
     // 10 Equilibrium constant Kp for homogeneous systems (3.1.10)
@@ -435,6 +442,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Kw: expression, value at 298 K and units', b: 'Kw = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at 298 K.' },
       { n: 2, f: 'Pure water at a higher temperature has a pH below 7. Is it acidic?', b: 'No, it is still neutral, because [H⁺] = [OH⁻]. Kw increases with temperature because the dissociation of water is endothermic.' },
       { n: 3, f: 'pH of 0.0100 mol dm⁻³ NaOH at 298 K', b: '[H⁺] = Kw ÷ [OH⁻] = 1.00 × 10⁻¹⁴ ÷ 0.0100 = 1.00 × 10⁻¹² mol dm⁻³, so pH = 12.00.' },
+      { n: 4, f: 'Derive Kw from the dissociation of water', b: 'H₂O ⇌ H⁺ + OH⁻, so Kc = [H⁺][OH⁻] ÷ [H₂O]. [H₂O] is effectively constant (about 55.5 mol dm⁻³), so Kc × [H₂O] is a new constant, Kw = [H⁺][OH⁻].', src: 'aqa-a-level-chemistry-7405-the-ionic-product-of-water-kw-revision-notes' },
+      { n: 5, f: 'pH of 0.0250 mol dm⁻³ Ba(OH)₂ at 298 K', b: '[OH⁻] = 2 × 0.0250 = 0.0500 mol dm⁻³, because each Ba(OH)₂ gives two OH⁻. [H⁺] = 1.00 × 10⁻¹⁴ ÷ 0.0500 = 2.00 × 10⁻¹³ mol dm⁻³, so pH = 12.70.', src: 'aqa-a-level-chemistry-7405-the-ionic-product-of-water-kw-revision-notes' },
     ]),
     ...sub('acids-and-bases-7405', 'weak-acids-and-bases-ka-for-weak-acids-7405', '3.1.12.4', [
       { n: 1, f: 'pH of a weak acid: the two assumptions', b: '[H⁺] = [A⁻], and [HA] at equilibrium equals the starting concentration (only slight dissociation). So [H⁺] = √(Ka × [HA]).' },
@@ -454,6 +463,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'pH of a buffer made from HA and its salt', b: '[H⁺] = Ka × [HA] ÷ [A⁻] (moles can be used, as the volume cancels), then pH = −log₁₀[H⁺]. At half-neutralisation pH = pKa.' },
       { n: 2, f: 'Buffer', b: 'A solution that keeps an approximately constant pH despite dilution or the addition of small amounts of acid or base.' },
       { n: 3, f: 'How does an acidic buffer (CH₃COOH / CH₃COO⁻) resist added acid and added alkali?', b: 'Added H⁺: H⁺ + A⁻ → HA.\nAdded OH⁻: OH⁻ + HA → A⁻ + H₂O.\nThe large reservoirs of HA and A⁻ mean the ratio [HA]/[A⁻] barely changes.' },
+      { n: 4, f: 'A basic buffer: its components and how it removes added acid and alkali', b: 'A weak base and a salt of that base, e.g. NH₃ and NH₄Cl.\nAdded H⁺: NH₃ + H⁺ → NH₄⁺.\nAdded OH⁻: NH₄⁺ + OH⁻ → NH₃ + H₂O.', src: 'aqa-a-level-chemistry-7405-buffer-action-revision-notes' },
+      { n: 5, f: 'Which conjugate pair buffers blood, and at about what pH?', b: 'Carbonic acid and hydrogencarbonate ions, H₂CO₃ and HCO₃⁻, keep blood at about pH 7.4. Other uses of buffers include foods and drinks, shampoos and skin products, and enzyme solutions.', src: 'aqa-a-level-chemistry-7405-buffer-action-revision-notes' },
     ]),
 
     // 13 Periodicity (3.2.1)
@@ -576,6 +587,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Homologous series: four features', b: 'Same general formula; successive members differ by CH₂; same functional group, so similar chemical properties; a gradual trend in physical properties.' },
       { n: 2, f: 'Functional group', b: 'An atom or group of atoms responsible for the typical reactions of a compound.' },
       { n: 3, f: 'Name CH₃COCH₂CH₂CH₃ and CH₂=CHCH(OH)CH₃', b: 'Pentan-2-one.\nBut-3-en-2-ol (–OH takes the suffix and the lower number).' },
+      { n: 4, f: 'How are substituent prefixes ordered and punctuated in a name?', b: 'In alphabetical order, ignoring di- and tri-, each with its position number. Commas go between numbers and hyphens between numbers and letters, e.g. 2-bromo-3-methylbutane.', src: 'aqa-a-level-chemistry-7405-nomenclature-revision-notes' },
+      { n: 5, f: 'Empirical, molecular and skeletal formulae: what does each show?', b: 'Empirical: the simplest whole-number ratio of atoms.\nMolecular: the actual number of atoms of each element.\nSkeletal: the carbon skeleton as lines, with functional groups shown.', src: 'aqa-a-level-chemistry-7405-nomenclature-revision-notes' },
     ]),
     ...sub('introduction-to-organic-chemistry-7405', 'reaction-mechanisms-7405', '3.3.1.2', [
       { n: 1, f: 'Curly arrow', b: 'Shows the movement of an electron pair. It starts at a lone pair or a covalent bond and ends where the new bond forms or at the atom that keeps the pair.' },
@@ -698,6 +711,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Required practical 6: test for a carboxylic acid', b: 'Add Na₂CO₃ or NaHCO₃: effervescence; the CO₂ turns limewater cloudy.' },
       { n: 2, f: 'How does acidified dichromate distinguish alcohols?', b: 'Primary and secondary alcohols turn it from orange to green. A tertiary alcohol leaves it orange.' },
       { n: 3, f: 'In a test sequence, why test for an aldehyde before using dichromate?', b: 'Aldehydes are also oxidised by dichromate (orange → green), so an aldehyde would be mistaken for an alcohol.' },
+      { n: 4, f: 'Tollens’ reagent and Fehling’s solution: positive results and what they distinguish', b: 'Warm with Tollens’ reagent: a silver mirror. Warm with Fehling’s solution: blue to a red precipitate. Only aldehydes give these results, so they distinguish an aldehyde from a ketone.', src: 'aqa-a-level-chemistry-7405-functional-group-test-tube-reactions-revision-notes' },
+      { n: 5, f: 'Required practical 6: test for an alkene', b: 'Shake with bromine water at room temperature. An alkene turns it from orange to colourless (electrophilic addition); an alkane leaves it orange.', src: 'aqa-a-level-chemistry-7405-functional-group-test-tube-reactions-revision-notes' },
     ]),
     ...sub('organic-analysis-7405', 'mass-spectrometry-7405', '3.3.6.2', [
       { n: 1, f: 'How does high-resolution mass spectrometry find a molecular formula?', b: 'Molecules with the same whole-number Mr have different precise masses. The m/z of the molecular ion to four decimal places matches only one formula.' },
@@ -711,6 +726,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'IR absorption range for C=O', b: '1680–1750 cm⁻¹, strong and sharp.' },
       { n: 3, f: 'Fingerprint region', b: 'The region below about 1500 cm⁻¹, with a pattern unique to each molecule. Comparing it with a known spectrum identifies the compound.' },
       { n: 4, f: 'Why do CO₂, methane and water vapour contribute to global warming?', b: 'Their bonds (C=O, C–H, O–H) absorb infrared radiation emitted by the Earth’s surface, and they re-emit energy, some back towards the surface.' },
+      { n: 5, f: 'A spectrum shows C=O and C–O absorptions but no O–H band. What type of compound is it?', b: 'An ester: a strong C=O absorption at 1680–1750 cm⁻¹ and C–O at 1000–1300 cm⁻¹, with no broad O–H absorption above 2500 cm⁻¹.', src: 'aqa-a-level-chemistry-7405-infrared-spectroscopy-revision-notes' },
     ]),
 
     // 25 Optical isomerism (3.3.7)
@@ -750,6 +766,7 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Name the mechanism for acyl chlorides with nucleophiles', b: 'Nucleophilic addition–elimination.' },
       { n: 3, f: 'Why is ethanoic anhydride used rather than ethanoyl chloride to make aspirin?', b: 'Its by-product is ethanoic acid, not corrosive HCl gas; it reacts less vigorously so it is easier to control; it is hydrolysed less readily, and is cheaper.' },
       { n: 4, f: 'Required practical 10: how do you recrystallise an impure organic solid?', b: 'Dissolve in the minimum volume of hot solvent, hot-filter if needed, cool to crystallise, filter under reduced pressure, wash with a little cold solvent and dry.' },
+      { n: 5, f: 'Why are acyl chlorides more reactive than acid anhydrides?', b: 'The carbonyl carbon of an acyl chloride is strongly δ+, being bonded to both O and Cl, and Cl⁻ is a good leaving group. Acyl chlorides react with weak nucleophiles at room temperature; anhydrides react more slowly and need warming.', src: 'aqa-a-level-chemistry-7405-acylation-revision-notes' },
     ]),
 
     // 28 Aromatic chemistry (3.3.10)
@@ -757,12 +774,15 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Bonding in benzene', b: 'A planar ring of six carbons, bond angles 120°. Each C has one p electron; the p orbitals overlap to form a ring of six delocalised electrons above and below the plane. All C–C bonds are the same length, between single and double.' },
       { n: 2, f: 'How does hydrogenation data show benzene’s extra stability?', b: 'Predicted ΔH for cyclohexa-1,3,5-triene = 3 × ΔH(cyclohexene). Benzene’s measured value is less exothermic, so benzene is more stable, because of delocalisation.' },
       { n: 3, f: 'Why does benzene undergo substitution rather than addition?', b: 'Addition would break the delocalised ring and lose its extra stability. Substitution keeps the delocalised ring.' },
+      { n: 4, f: 'C–C bond lengths: single bond, double bond and benzene', b: 'C–C 0.154 nm, C=C 0.134 nm, benzene C–C 0.140 nm. All six benzene bonds are equal and intermediate, whereas a Kekulé ring would have alternating long and short bonds.', src: 'aqa-a-level-chemistry-7405-benzene-bonding-revision-notes' },
+      { n: 5, f: 'ΔH hydrogenation: cyclohexene −120, benzene −208 kJ mol⁻¹. How much more stable is benzene than cyclohexa-1,3,5-triene?', b: 'Predicted for the triene: 3 × (−120) = −360 kJ mol⁻¹. Benzene is 360 − 208 = 152 kJ mol⁻¹ less exothermic, so it is 152 kJ mol⁻¹ more stable, because of delocalisation.', src: 'aqa-a-level-chemistry-7405-benzene-bonding-revision-notes' },
     ]),
     ...sub('aromatic-chemistry-7405', 'electrophilic-substitution-7405', '3.3.10.2', [
       { n: 1, f: 'Nitration of benzene: reagents and electrophile', b: 'Concentrated HNO₃ and concentrated H₂SO₄. Electrophile NO₂⁺: HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻' },
       { n: 2, f: 'Friedel–Crafts acylation: reagents and electrophile', b: 'An acyl chloride with an AlCl₃ catalyst (dry). Electrophile RCO⁺: RCOCl + AlCl₃ → RCO⁺ + AlCl₄⁻. The product is a phenyl ketone.' },
       { n: 3, f: 'Why is nitration of benzene important?', b: 'It is a step in the manufacture of explosives, and reducing nitrobenzene gives aromatic amines used to make dyes.' },
       { n: 4, f: 'Product of benzene with propanoyl chloride and AlCl₃', b: '1-phenylpropan-1-one, C₆H₅COCH₂CH₃, plus HCl.' },
+      { n: 5, f: 'Why is the nitration of benzene kept at about 50 °C?', b: 'Above about 55 °C more than one NO₂ group substitutes onto the ring. Keeping the temperature low limits the reaction to monosubstitution, giving mainly nitrobenzene, C₆H₅NO₂.', src: 'aqa-a-level-chemistry-7405-electrophilic-substitution-benzene-revision-notes' },
     ]),
 
     // 29 Amines (3.3.11)
@@ -770,6 +790,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Primary / secondary / tertiary amine', b: 'One / two / three carbons bonded to N (RNH₂, R₂NH, R₃N).', src: AMINE },
       { n: 2, f: 'Two ways to make a primary aliphatic amine', b: 'Halogenoalkane + excess NH₃ in ethanol, heated in a sealed container (gives a mixture by further substitution).\nReduction of a nitrile, e.g. LiAlH₄ or H₂ with a Ni catalyst (primary amine only).' },
       { n: 3, f: 'How is phenylamine made from nitrobenzene?', b: 'Reduction, e.g. Sn and concentrated HCl under reflux, then NaOH. C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O' },
+      { n: 4, f: 'Make butylamine from 1-bromopropane', b: 'Step 1: KCN in ethanol and water under reflux gives butanenitrile, adding one carbon. Step 2: reduce with LiAlH₄ (or H₂ with a Ni catalyst) to give butylamine, CH₃CH₂CH₂CH₂NH₂.', src: AMINE },
+      { n: 5, f: 'Why are two moles of NH₃ used per mole of halogenoalkane to make a primary amine?', b: 'The first NH₃ replaces the halogen; the second removes H⁺ from the intermediate, forming an ammonium salt: C₃H₇Cl + 2NH₃ → C₃H₇NH₂ + NH₄Cl.', src: AMINE },
     ]),
     ...sub('amines-7405', 'base-properties-7405', '3.3.11.2', [
       { n: 1, f: 'Base strength order: methylamine, ammonia, phenylamine', b: 'Methylamine > ammonia > phenylamine.' },
@@ -782,6 +804,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Quaternary ammonium ion', b: 'Four carbons bonded to N, R₄N⁺. Its salts are R₄N⁺X⁻.', src: AMINE },
       { n: 2, f: 'Cationic surfactant', b: 'A surfactant whose ionic head group is positive, e.g. a quaternary ammonium salt with one long hydrocarbon chain.', src: AMINE },
       { n: 3, f: 'Product of ethanoyl chloride with propylamine', b: 'N-propylethanamide, CH₃CONHCH₂CH₂CH₃ (plus propylammonium chloride with excess amine).' },
+      { n: 4, f: 'Amine + halogenoalkane: effect of excess ammonia vs excess halogenoalkane', b: 'Excess NH₃ gives mainly the primary amine. Excess halogenoalkane drives repeated substitution to the quaternary ammonium salt, R₄N⁺X⁻, where it stops because N has no lone pair left.', src: AMINE },
+      { n: 5, f: 'Why can amines act as nucleophiles?', b: 'The nitrogen atom has a lone pair of electrons that it can donate to a δ+ carbon, such as the carbon of C–X in a halogenoalkane or the C=O carbon of an acyl chloride.', src: AMINE },
     ]),
 
     // 30 Polymers (3.3.12)
@@ -796,6 +820,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Why are polyesters and polyamides biodegradable but polyalkenes not?', b: 'The ester and amide links have a polar C=O with a δ+ carbon that nucleophiles (H₂O, OH⁻) attack, so they can be hydrolysed. Polyalkenes have only non-polar C–C and C–H bonds and are inert.' },
       { n: 2, f: 'One advantage and one disadvantage of incinerating waste polymers', b: 'Advantage: less volume, and the energy can generate electricity.\nDisadvantage: CO₂ is released, and PVC gives toxic HCl that must be removed.' },
       { n: 3, f: 'Products of acid hydrolysis of a polyamide', b: 'The dicarboxylic acid and the ammonium salt of the diamine (not the free amine).' },
+      { n: 4, f: 'Landfill of waste polymers: advantages and disadvantages', b: 'Advantages: cheap, simple and needs little sorting.\nDisadvantages: uses land, polyalkenes persist, additives may leach out, and the raw material is wasted.', src: 'aqa-a-level-chemistry-7405-biodegradability-and-disposal-of-polymers-revision-notes' },
+      { n: 5, f: 'Feedstock recycling: what it is, plus one advantage and one disadvantage', b: 'Chemically breaking waste polymers into small molecules, such as monomers, for reuse. It can handle mixed or dirty plastic, but needs more energy and a complex plant.', src: 'aqa-a-level-chemistry-7405-biodegradability-and-disposal-of-polymers-revision-notes' },
     ]),
 
     // 31 Amino acids, proteins and DNA (3.3.13)
@@ -803,6 +829,8 @@ export const DECK_AQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Zwitterion', b: 'An ion with a positive and a negative charge and no overall charge, H₃N⁺–CHR–COO⁻.' },
       { n: 2, f: 'Form of an amino acid in acid and in alkaline solution', b: 'Acid: H₃N⁺–CHR–COOH (overall +1).\nAlkali: H₂N–CHR–COO⁻ (overall −1).' },
       { n: 3, f: 'How are colourless amino acids located on a TLC plate?', b: 'Spray with ninhydrin (purple spots) or use UV light on a fluorescent plate.' },
+      { n: 4, f: 'Why do amino acids have high melting points and dissolve in water?', b: 'In the solid they exist as zwitterions, so there are strong ionic attractions between them in the lattice. Their charged groups interact with water molecules, so they are soluble in water.', src: 'aqa-a-level-chemistry-7405-amino-acids-revision-notes' },
+      { n: 5, f: 'Which α-amino acid is not chiral, and why?', b: 'Glycine, H₂N–CH₂–COOH, whose R group is H. Its α-carbon carries two hydrogen atoms, so it does not have four different groups; the other amino acids are chiral and have optical isomers.', src: 'aqa-a-level-chemistry-7405-amino-acids-revision-notes' },
     ]),
     ...sub('amino-acids-proteins-and-dna-7405', 'proteins-7405', '3.3.13.2', [
       { n: 1, f: 'Primary, secondary and tertiary structure of a protein: what holds each?', b: 'Primary: the amino acid sequence, held by peptide links.\nSecondary: α-helix or β-pleated sheet, held by hydrogen bonds between peptide links.\nTertiary: the 3D fold, held by hydrogen bonds and S–S bonds between side chains.' },

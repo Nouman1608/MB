@@ -44,7 +44,7 @@ export const DECK_IB_IB_DP_ECONOMICS: FlashcardDeck = {
   syllabusCode: 'DP Economics',
   syllabusSeries: 'First assessment 2022',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // Unit 1 Introduction to economics
@@ -139,6 +139,7 @@ export const DECK_IB_IB_DP_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Why does the market fail to provide public goods?', b: 'Non-payers cannot be excluded, so people free ride: they use the good but pay nothing. Firms cannot earn enough revenue, so a good whose total benefit exceeds its cost may not be provided at all.' },
       { n: 3, f: 'Public good versus a good provided by the government, and versus a free good', b: 'A state school place is government-provided but rival and excludable, so not a public good.\nA free good has no opportunity cost; a public good uses scarce resources.' },
       { n: 4, f: 'Direct provision versus contracting out of public goods', b: 'Both are funded by compulsory taxation, removing free riding.\nDirect provision: a government agency produces the good.\nContracting out: a private firm chosen by tender produces it; competition can cut cost, but contracts are costly to write and monitor.' },
+      { n: 5, f: 'Four shops value a shared security camera at 120, 90, 80 and 60 a year, and it costs 300. Why does the market not provide it?', b: 'Total benefit is 350, more than the cost, so it is worth providing. But no single shop values it at 300 or more, and each can free ride if the others pay, so without collective action it is not installed.' },
     ]),
     ...sub(U2, 'ib-dp-economics-2-10', '2.10', [
       { n: 1, f: 'Asymmetric information', b: 'One side of a deal holds more relevant knowledge than the other, so the market may misallocate resources or shrink. (HL only)' },
@@ -162,6 +163,7 @@ export const DECK_IB_IB_DP_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'The four factor incomes', b: 'Wages (labour), rent (land), interest (capital), profit (enterprise). Rent, interest and profit are property income, going to owners of non-labour factors. (HL only)' },
       { n: 3, f: 'Using the circular flow, why does a free market produce unequal incomes?', b: 'Households sell factor services in the factor market. Income depends on how many units of each factor a household owns and on the price each factor earns. Those with only labour to sell earn wages alone; owners of land, capital and businesses also earn property income. (HL only)' },
       { n: 4, f: 'Why does inequality in wealth tend to widen inequality in income over time?', b: 'Wealth earns a return (interest, rent, profit). Richer households earn more from their wealth, save more, and so build more wealth, which earns still more income. The gap keeps moving in one direction. (HL only)' },
+      { n: 5, f: 'Equality vs equity', b: 'Equality means equal shares of income or wealth. Equity means fairness, which is a value judgement, so an equitable distribution need not be perfectly equal. (HL only)' },
     ]),
 
     // Unit 3 Macroeconomics

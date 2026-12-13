@@ -90,7 +90,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_ECONOMICS: FlashcardDeck = {
   syllabusCode: '9708',
   syllabusSeries: 'For examination in 2026, 2027 and 2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Basic economic ideas and resource allocation (AS)
@@ -255,6 +255,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'The main macroeconomic objectives at AS Level, with the problem and fiscal response for each', b: 'Price stability: demand-pull inflation; contractionary policy.\nLow unemployment: cyclical unemployment; expansionary policy.\nEconomic growth: weak growth; expansionary policy now, plus capital spending and incentives for capacity.' },
       { n: 3, f: 'The three types of macroeconomic policy', b: 'Fiscal policy (government spending and taxation), monetary policy (interest rates, money supply, credit rules) and supply-side policy (raising productive capacity).' },
       { n: 4, f: 'CPI rises from 120.0 to 123.6; 2.4 million are unemployed in a labour force of 40 million. Find inflation and the unemployment rate.', b: 'Inflation = 3.6 ÷ 120 × 100 = 3.0%. Unemployment rate = 2.4 ÷ 40 × 100 = 6.0%.' },
+      { n: 5, f: 'How is each AS macroeconomic objective measured, and what is it not?', b: 'Price stability: annual % change in the CPI; not zero inflation.\nLow unemployment: the unemployment rate; not zero unemployment.\nEconomic growth: annual % change in real GDP; not a rise in nominal GDP.', src: s('9708-government-macroeconomic-policy-objectives') },
     ]),
     ...sub(T5, 'fiscal-policy-as-cambridge-alevel-economics', '5.2', [
       { n: 1, f: 'Budget deficit, budget surplus and national debt', b: 'Deficit: spending greater than revenue (a flow per year).\nSurplus: revenue greater than spending.\nNational debt: total owed by the government from past borrowing (a stock).', src: MOF },

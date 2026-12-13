@@ -11,8 +11,8 @@
  * 20 Nov 2026 the Unit 4 cards were re-filed from the unit onto its two
  * subtopics, and `idMigration` below moves saved progress onto the new ids.
  *
- * Written from Marlbridge's 9670 study guides and revision notes; no
- * revision-notes page maps to a single section, so every card is authored.
+ * Written from Marlbridge's 9670 study guides and revision notes (including
+ * the single-section notes added later); every card is authored, with no source.
  * Not tiered.
  * Plain text only (see types.ts).
  */
@@ -43,7 +43,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
   syllabusCode: '9670',
   syllabusSeries: 'Version 5.2, for International AS exams from May/June 2018, A-level from May/June 2019',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '9670-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -74,6 +74,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'How do you transform material in directed writing?', b: 'Fix form, audience and purpose first; adjust the register; select only relevant material; rephrase rather than lift; and keep the form\'s conventions throughout.' },
       { n: 3, f: 'Which assessment objective dominates Unit 1?', b: 'AO3, using English in different ways for different purposes, which is why sustained style in the directed writing matters so much.' },
       { n: 4, f: 'What are field, tenor and mode?', b: 'The three components of register: field is the subject, tenor the relationship between participants, and mode whether the text is spoken, written or in between.' },
+      { n: 5, f: 'Directed writing: what changes when a written source becomes a spoken text?', b: 'Add signposting, repetition and direct address so that a listener can follow. Going the other way, from spoken to written, needs complete sentences and explicit reference in place of deixis.' },
     ]),
 
     // 2 Unit 2 Language and Society
@@ -89,6 +90,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'How should Section A be read with Section B in mind?', b: 'Note while analysing which observations could support the later argument, so the two sections work as one connected task.' },
       { n: 3, f: 'Which assessment objective weighs more in Unit 2 than Unit 1?', b: 'AO1, understanding of methods, terminology, concepts and issues, so precise named terminology matters as much as fluent style.' },
       { n: 4, f: 'What is code-switching?', b: 'Moving between languages or varieties within a conversation, often to signal identity, solidarity or a change of topic.' },
+      { n: 5, f: 'What are the components of an academic argument in Unit 2 Section B?', b: 'A thesis in the introduction; claims in topic sentences; evidence from the Section A data and research; analysis; a counter-argument; evaluation of how far the claim holds; and a conclusion giving a refined, direct answer.' },
     ]),
 
     // 3 Unit 3 Language Variation
@@ -113,6 +115,8 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 1, f: 'What are the two routes for 9670 Unit 4?', b: 'An examined paper on Language Exploration (2 hours 30 minutes, 50 marks) or a non-exam language investigation. Both are 30% of the A-level.' },
       { n: 2, f: 'What is accommodation theory?', b: 'Speakers adjust their speech towards others (convergence) to build rapport or away from them (divergence) to show distance or identity.' },
       { n: 3, f: 'What is face in politeness theory?', b: 'A person\'s public self-image. Positive face is the wish to be liked and approved of; negative face is the wish not to be imposed on. Politeness strategies protect both.' },
+      { n: 4, f: 'What four parts must a Unit 4 written-paper report have?', b: 'Aim(s): what you are investigating. Method: which data you chose and why, and how you will analyse them. Analysis: findings in categories, the longest part. Conclusion: linked back to the aim(s).' },
+      { n: 5, f: 'What makes a good research question on the Unit 4 written paper?', b: 'It is specific, answerable from the data given, and uses at least two of the texts or data sets. Prompts such as genre, function, attitudes and users help turn the data into a question.' },
     ]),
     ...sub('unit-4-language-exploration-9670', 'non-exam-assessment-nea-9670', '3.4.2', [
       { n: 1, f: 'What makes a good language investigation question?', b: 'It is specific, answerable with data you can collect, and connected to a language concept, for example how speakers in recorded meetings use interruptions and whether this varies with role.' },
