@@ -18,6 +18,7 @@ author: "marlbridge-academic-team"
 reviewStatus: "review-pending"
 reviewNote: "2026-11-26: Published awaiting an accountable teacher (D-546d, owner decision, after D-543i drafting). No reviewer credited, no specCheck, not a teacher review. Still to confirm by the teacher: That the original unseen texts and the indicative guidance are suitable for the course."
 publishedDate: 2026-11-26
+updatedDate: 2026-12-13
 featured: false
 ---
 > The two unseen texts are **original writing** created for practice and are not from any set text or published work.
@@ -52,7 +53,7 @@ featured: false
 
 **7.** Choose a short passage from your set text and write a plan for a (b)-style question: "Analyse how the writer creates tension in this passage and consider its importance in the novel or collection as a whole."
 
-## Guidance (indicative, not a mark scheme)
+## Indicative answers (not a mark scheme)
 
 **1.** 50 marks [1]; Section A 25 and Section B 25 [1].
 
