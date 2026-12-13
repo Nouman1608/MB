@@ -17,7 +17,8 @@ import { SUBJECTS } from '../src/data/academic/subjects.ts';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { SYLLABUS_VERSIONS } from '../src/data/academic/syllabus-topics.ts';
+import { SYLLABUS_VERSIONS, versionForSeries } from '../src/data/academic/syllabus-topics.ts';
+import { DECK_EXEMPTIONS } from '../src/data/academic/syllabus-currency-exemptions.ts';
 import { render as renderIndex } from './generate-flashcard-index.mjs';
 import { subjectCovered } from '../src/utils/content/subject-match.mjs';
 
@@ -69,7 +70,10 @@ for (const deck of FLASHCARD_DECKS) {
   if (seenDecks.has(key)) problems.push(`${at}: more than one deck for this course`);
   seenDecks.add(key);
 
-  const version = SYLLABUS_VERSIONS.find((v) => v.status === 'current' && v.boardSlug === deck.boardSlug && v.qualificationSlug === deck.qualificationSlug && v.subjectSlug === deck.subjectSlug);
+  const current = SYLLABUS_VERSIONS.find((v) => v.status === 'current' && v.boardSlug === deck.boardSlug && v.qualificationSlug === deck.qualificationSlug && v.subjectSlug === deck.subjectSlug);
+  // D-569: a deck listed in DECK_EXEMPTIONS is checked against the edition it names.
+  const pinned = DECK_EXEMPTIONS.some((e) => e.code === deck.syllabusCode && e.qualificationSlug === deck.qualificationSlug);
+  const version = current && pinned ? versionForSeries(deck.boardSlug, deck.qualificationSlug, deck.subjectSlug, deck.syllabusSeries) : current;
   if (!version) { problems.push(`${at}: no CURRENT syllabus version in syllabus-topics.ts for this course`); continue; }
   if (version.syllabusCode !== deck.syllabusCode) problems.push(`${at}: syllabusCode ${deck.syllabusCode} does not match the current version's ${version.syllabusCode}`);
   if (version.syllabusSeries !== deck.syllabusSeries) problems.push(`${at}: series '${deck.syllabusSeries}' is not the current series '${version.syllabusSeries}' — a deck must not silently span series`);
