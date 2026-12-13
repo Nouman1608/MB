@@ -57,7 +57,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
   syllabusCode: '9675',
   syllabusSeries: 'Version 5.3, for International AS exams from May/June 2018, A-level from May/June 2019',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '9675-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -96,6 +96,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 302, f: 'Which prose texts are set for 9675 Unit 2 Section A?', b: 'One of Heart of Darkness, The Great Gatsby, Americanah, Small Island, Last Man in Tower and The Remains of the Day.' },
       { n: 303, f: 'Name some angles on "place" that a Unit 2 essay can explore.', b: 'Specific locations; the setting in place and time; the natural world; social identity and class; place as a setting for relationships; place as a political space; home and homeland; the language used for place.' },
       { n: 304, f: 'Why should a Unit 2 essay range beyond geography?', b: '"Place" is left deliberately open, so strong essays use several angles, such as class, home or politics, not location alone.' },
+      { n: 305, f: 'What is a frame narrative, and which Unit 2 prose set text uses one?', b: 'A story told within another story. In Heart of Darkness, Marlow tells his Congo story to listeners on a boat on the Thames, so the reader sees the Congo only through his narration.' },
     ]),
     // 2 Unit 2 -- Section B
     ...sub(U2, 'unit-2-section-b-9675', '', [
@@ -103,6 +104,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 402, f: 'How do poets use the natural world to explore place?', b: 'Landscape can carry beauty, memory or loss, or show its despoliation, and often reflects the speaker\'s feelings or a wider social change.' },
       { n: 403, f: 'How should you prepare for an open-book poetry essay?', b: 'Know the selection well enough to find strong evidence quickly across several poems, and have links between poems ready by theme and method.' },
       { n: 404, f: 'What is a lyric poem?', b: 'A short poem expressing a single speaker\'s thoughts and feelings, often about a moment, place or memory.' },
+      { n: 405, f: 'Pastoral vs topographical poem', b: 'A pastoral poem idealises rural life. A topographical poem is about a specific place or view, such as Wordsworth\'s Composed Upon Westminster Bridge. Both labels help in a Unit 2 essay on place.' },
     ]),
 
     // 3 Unit 3 Elements of Crime and Mystery
