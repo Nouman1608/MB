@@ -109,9 +109,6 @@ Judgement: Ana should start the business if research shows enough workers would 
 **What is the difference between enterprise and entrepreneurship in OCR GCSE Business?**
 Enterprise is the process of spotting an opportunity, developing an idea and meeting customer needs. An entrepreneur is the person who does this and takes the risk in the hope of reward.
 
-**Which characteristics of an entrepreneur does the specification name?**
-It names four: creativity, risk taking, determination and confidence. Learn all four, because a question may ask for any of them or exclude one.
-
 **How do you write about risk and reward?**
 Name a specific risk, such as lost savings or lost salary, and a specific reward, such as profit or independence. Use figures from the case where you can, and say whether the reward seems worth the risk.
 
