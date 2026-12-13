@@ -6,7 +6,8 @@
  * the next unused n, never renumber.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 9709); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 9709, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * 9709 is not tiered, so no card is marked upper tier. Mechanics uses g = 10 m s⁻²,
  * as the syllabus and Marlbridge's 9709 notes do.

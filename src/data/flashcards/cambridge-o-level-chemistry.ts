@@ -464,7 +464,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Apparatus for an acid–base titration', b: 'Burette, volumetric pipette, conical flask and a suitable indicator.' },
       { n: 2, f: 'When do you stop adding from the burette, and how many runs do you need?', b: 'Stop when the indicator just changes colour (the end-point). Repeat until you have concordant titres.' },
       { n: 3, f: 'Why not use universal indicator in a titration?', b: 'It changes colour gradually across the pH range, so it gives no sharp end-point. Use methyl orange or thymolphthalein.' },
-      { n: 4, f: 'End-point colour change with methyl orange and with thymolphthalein (acid added to alkali)', b: 'Methyl orange: yellow to orange (the first permanent orange).\nThymolphthalein: blue to colourless.', src: TIT },
+      { n: 4, f: 'End-point colour change with methyl orange and with thymolphthalein (acid added to alkali)', b: 'Methyl orange: yellow to orange; stop at the first permanent orange colour.\nThymolphthalein: blue to colourless; stop when the blue just disappears for good.', src: TIT },
       { n: 5, f: 'How are titration results processed?', b: 'Titre = final reading − initial reading. Ignore the rough titre, then take the mean of the concordant titres (within 0.10 cm³). Record burette readings to two decimal places, ending in 0 or 5.', src: TIT },
     ]),
     ...sub('experimental-techniques-and-chemical-analysis', 'chromatography', '12.3', [
