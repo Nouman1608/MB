@@ -10,7 +10,8 @@
  *
  *   H420 is not tiered, so no card is upper tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs H420); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs H420, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for formulae.
  */
@@ -69,7 +70,7 @@ export const DECK_OCR_A_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: 'H420',
   syllabusSeries: 'Version 4.1 (April 2026), for first assessment in 2025',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // Module 1 Development of practical skills in biology
@@ -280,6 +281,7 @@ export const DECK_OCR_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Simpson's Index of Diversity for counts of 10, 5, 3 and 2", b: 'N = 20. n/N = 0.5, 0.25, 0.15, 0.1. Squares sum to 0.25 + 0.0625 + 0.0225 + 0.01 = 0.345. D = 1 − Σ(n/N)² = 1 − 0.345 = 0.655.' },
       { n: 3, f: 'Random, systematic and stratified sampling', b: 'Random: random-number coordinates; for a uniform area.\nSystematic: regular intervals, such as a transect; for a gradient.\nStratified: each distinct zone sampled in proportion to its size.' },
       { n: 4, f: 'In situ vs ex situ conservation, with examples', b: 'In situ: in the natural habitat, such as wildlife reserves and marine conservation zones.\nEx situ: away from it, such as zoos (captive breeding), botanic gardens and seed banks.' },
+      { n: 5, f: 'What is a keystone species?', b: 'A species whose effect on its community is far greater than its abundance suggests, so removing it changes many other species. Example: sea otters keep urchin numbers low, so kelp survives. It is defined by effect, not rarity.', src: 'ocr-a-level-biology-threats-to-biodiversity-and-conservation-revision-notes' },
     ]),
     ...sub(M4, 'classification-and-evolution-ocr-alevel-biology', '4.2.2', [
       { n: 1, f: 'Bacteria vs Archaea vs Eukarya', b: 'Bacteria: peptidoglycan wall, ester-linked lipids, no histones.\nArchaea: no peptidoglycan, ether-linked branched lipids, DNA with histones.\nBoth: no nucleus, 70S ribosomes.\nEukarya: nucleus, 80S ribosomes, linear DNA with histones.' },
@@ -296,6 +298,7 @@ export const DECK_OCR_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Responses of an endotherm that is too hot', b: 'Detected by the hypothalamus and skin receptors. Skin arterioles dilate (vasodilation), sweat glands secrete sweat that evaporates, hairs lie flat, no shivering, and metabolic rate is lowered.' },
       { n: 3, f: 'Cell signalling between adjacent and distant cells', b: 'Adjacent cells: neurones release neurotransmitters across synapses.\nDistant cells: endocrine glands release hormones into the blood, which act on target cells with complementary receptors.' },
       { n: 4, f: 'Ectotherm vs endotherm', b: 'Ectotherm: relies on external heat sources and mainly behavioural responses, such as basking (a lizard).\nEndotherm: generates heat from metabolism and uses physiological and behavioural responses to keep its core temperature fairly constant (a mammal).' },
+      { n: 5, f: 'How does vasoconstriction reduce heat loss in the cold?', b: 'Arterioles supplying the skin constrict, so less blood flows near the surface and less heat is lost by radiation. The vessels do not move towards or away from the skin; they narrow or widen.', src: 'ocr-a-level-biology-h420-communication-and-homeostasis-revision-notes' },
     ]),
     ...sub(M5, 'excretion-as-an-example-of-homeostatic-control-ocr-alevel-biology', '5.1.2', [
       { n: 1, f: 'Role of the loop of Henle', b: 'The ascending limb pumps ions out but is impermeable to water, so the medulla has a very low water potential; water leaves the descending limb. This gradient lets the collecting duct reabsorb water. Longer loops allow more concentrated urine.' },
@@ -332,6 +335,7 @@ export const DECK_OCR_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Light-dependent stage: what happens and what it makes', b: 'In the thylakoids: photolysis of water gives H⁺, electrons and oxygen; excited electrons pass along the electron transport chain; ATP is made by photophosphorylation (chemiosmosis) and NADP is reduced. Cyclic photophosphorylation makes ATP only.' },
       { n: 3, f: 'Calvin cycle in three steps', b: 'In the stroma: CO₂ combines with RuBP, catalysed by RuBisCO, giving two GP; GP is reduced to triose phosphate (TP) using ATP and reduced NADP; most TP regenerates RuBP using ATP, and the rest is used to make glucose, amino acids and lipids.' },
       { n: 4, f: 'Limiting factors of photosynthesis, and the effect of low light on the Calvin cycle', b: 'Light intensity, carbon dioxide concentration and temperature; the factor in shortest supply limits the rate. In low light less ATP and reduced NADP are made, so GP is not reduced: GP builds up while TP and RuBP fall.' },
+      { n: 5, f: 'Calvin cycle carbon count: for every 3 CO₂ fixed, how much TP leaves the cycle?', b: '3 RuBP (15 C) + 3 CO₂ (3 C) give 6 GP, reduced to 6 TP (18 C). One TP (3 C) leaves to make products such as glucose; five TP (15 C) regenerate 3 RuBP. So 1 in 6 TP leaves.', src: 'ocr-a-level-biology-photosynthesis-revision-notes' },
     ]),
     ...sub(M5, 'respiration-ocr-alevel-biology', '5.2.2', [
       { n: 1, f: 'Glycolysis: gross and net ATP', b: 'Glucose is phosphorylated, split into two triose phosphate and oxidised to two pyruvate. 4 ATP are made and 2 used, so the net gain is 2 ATP, with 2 reduced NAD.' },
@@ -376,12 +380,14 @@ export const DECK_OCR_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Efficiency of transfer between trophic levels', b: 'Efficiency = energy (or biomass) in the higher trophic level ÷ energy (or biomass) in the lower one × 100. Energy is lost as heat from respiration, in parts not eaten, in faeces and in excretory products.' },
       { n: 3, f: 'Primary succession', b: 'Pioneer species such as lichens colonise bare rock; their decay forms a thin soil; mosses, then grasses, shrubs and trees follow, until a stable climax community forms. Deflected succession: human activity, such as grazing, holds the community at a plagioclimax.' },
       { n: 4, f: 'Abiotic vs biotic factors in an ecosystem', b: 'Abiotic: non-living, such as light, temperature, water availability, pH and soil type.\nBiotic: living, such as predation, competition, parasites and disease.' },
+      { n: 5, f: 'Denitrification, and why waterlogged soil loses fertility', b: 'Denitrifying bacteria convert nitrate back to nitrogen gas in anaerobic conditions. Waterlogged soil is short of oxygen, so nitrification by Nitrosomonas and Nitrobacter falls and denitrification rises, leaving less nitrate for plants.', src: 'ocr-a-level-biology-ecosystems-biomass-transfer-and-succession-revision-notes' },
     ]),
     ...sub(M6, 'populations-and-sustainability-ocr-alevel-biology', '6.3.2', [
       { n: 1, f: 'Density-dependent vs density-independent factors, and carrying capacity', b: 'Density-dependent: effect strengthens as density rises (food, disease, predation, competition).\nDensity-independent: effect is unrelated to density (frost, flood, drought).\nCarrying capacity: the maximum population an environment can sustain long term.' },
       { n: 2, f: 'Interspecific vs intraspecific competition', b: 'Interspecific: between different species for the same resource; one species may outcompete the other.\nIntraspecific: between individuals of the same species; it keeps the population near the carrying capacity.' },
       { n: 3, f: 'Conservation vs preservation', b: 'Conservation: active management to maintain biodiversity, which can include sustainable use of the resource.\nPreservation: protecting an area by keeping it untouched by human activity.' },
       { n: 4, f: 'Sustainable management of timber and fish stocks', b: 'Timber: coppicing, selective felling and replanting.\nFish: quotas, minimum mesh sizes, closed seasons and fish farming.' },
+      { n: 5, f: 'Predator-prey cycles: why does the predator peak lag behind the prey peak?', b: 'More prey means more food, so more predators survive and breed, but finding prey, breeding and growing take time. More predators then eat more prey, so prey fall, then predators fall. The data show only a correlation.', src: 'ocr-a-level-biology-populations-interactions-and-sustainable-management-revision-notes' },
     ]),
   ],
 };

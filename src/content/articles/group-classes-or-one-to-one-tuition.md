@@ -25,7 +25,7 @@ understanding before comparing fees.
 **Group classes**
 
 - Small online classes, with at most 15 students.
-- 45 to 50 minutes per class, three classes a week, for each subject.
+- 50 minutes per class, three classes a week, for each subject.
 - Charged per subject, per month.
 - The group follows the course in order, with past-paper practice worked through in class.
 

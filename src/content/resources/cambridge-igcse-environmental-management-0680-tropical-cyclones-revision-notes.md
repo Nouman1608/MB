@@ -18,7 +18,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-13: 26.5 °C no longer listed as an exam trap; 27 °C kept as the syllabus value (D-562)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-13: 26.5 °C no longer listed as an exam trap; 27 °C kept as the syllabus value (D-563)."
 publishedDate: 2026-11-17
 updatedDate: 2026-12-13
 featured: false

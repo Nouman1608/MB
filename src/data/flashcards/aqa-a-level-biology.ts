@@ -57,6 +57,19 @@ const REG = 'aqa-a-level-biology-regulation-of-gene-expression-and-cancer-revisi
 const MITO = 'aqa-a-level-biology-cell-cycle-mitosis-and-required-practical-2-revision-notes';
 const TRANS = 'aqa-a-level-biology-transport-across-cell-membranes-revision-notes';
 const IMM = 'aqa-a-level-biology-cell-recognition-and-the-immune-system-revision-notes';
+const SAV = 'aqa-a-level-biology-7402-surface-area-to-volume-ratio-revision-notes';
+const DIG = 'aqa-a-level-biology-7402-digestion-and-absorption-revision-notes';
+const DGC = 'aqa-a-level-biology-7402-dna-genes-and-chromosomes-revision-notes';
+const DPS = 'aqa-a-level-biology-7402-dna-and-protein-synthesis-revision-notes';
+const SPT = 'aqa-a-level-biology-7402-species-and-taxonomy-revision-notes';
+const INV = 'aqa-a-level-biology-7402-investigating-diversity-revision-notes';
+const MUSC = 'aqa-a-level-biology-muscle-contraction-revision-notes';
+const HOMEO = 'aqa-a-level-biology-homeostasis-and-control-of-blood-glucose-revision-notes';
+const POPS = 'aqa-a-level-biology-7402-populations-revision-notes';
+const EVO = 'aqa-a-level-biology-7402-evolution-may-lead-to-speciation-revision-notes';
+const ALT = 'aqa-a-level-biology-7402-alteration-of-the-base-sequence-can-alter-protein-structure-revision-notes';
+const GENP = 'aqa-a-level-biology-7402-using-genome-projects-revision-notes';
+const GT = 'aqa-a-level-biology-7402-gene-technologies-revision-notes';
 
 const T1 = 'biological-molecules-aqa-alevel-biology';
 const T2 = 'cells-aqa-alevel-biology';
@@ -74,7 +87,7 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: '7402',
   syllabusSeries: 'For first teaching 2015',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Biological molecules
@@ -250,6 +263,8 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "Why do large organisms need specialised exchange surfaces and mass transport?", b: "Surface area to volume ratio falls as size increases, because volume grows faster than surface area. Diffusion across the body surface can no longer meet demand." },
       { n: 2, f: "Surface area to volume ratio of a 3 cm cube", b: "SA = 6 × 3 × 3 = 54 cm²; V = 3 × 3 × 3 = 27 cm³; SA:V = 54 ÷ 27 = 2 : 1." },
       { n: 3, f: "Why do small mammals have a high metabolic rate?", b: "A small animal has a large surface area to volume ratio, so it loses heat quickly. It needs a high rate of respiration to release enough heat to keep its body temperature constant." },
+      { n: 4, f: "Why is a flattened body shape, such as a flatworm's, an adaptation for exchange?", b: "It gives a large surface area to volume ratio and a short diffusion distance to every cell, so diffusion across the body surface can supply all the cells.", src: SAV },
+      { n: 5, f: "Compare the SA:V of spheres of radius 2 µm and 20 µm", b: "For a sphere SA:V = 3 ÷ r. Radius 2 µm gives 1.5 : 1; radius 20 µm gives 0.15 : 1. Ten times the radius gives one-tenth of the ratio.", src: SAV },
     ]),
     ...sub(T3, 'gas-exchange-aqa-alevel-biology', '3.3.2', [
       { n: 1, f: "Counter-current principle in fish gills", b: "Blood in the lamellae flows in the opposite direction to water. Water always meets blood with a lower oxygen concentration, so a diffusion gradient is kept along the whole lamella and more oxygen is absorbed than with parallel flow." },
@@ -263,6 +278,7 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Digestion of carbohydrates in mammals", b: "Amylases (in saliva and from the pancreas) hydrolyse starch to maltose. Membrane-bound disaccharidases on the ileum epithelium (maltase, sucrase, lactase) hydrolyse disaccharides to monosaccharides." },
       { n: 3, f: "Endopeptidases, exopeptidases and dipeptidases", b: "Endopeptidases hydrolyse peptide bonds within a polypeptide. Exopeptidases hydrolyse bonds at the ends, removing single amino acids. Membrane-bound dipeptidases hydrolyse dipeptides into two amino acids." },
       { n: 4, f: "How are monosaccharides and amino acids absorbed in the ileum?", b: "By co-transport with sodium ions: Na⁺ is actively pumped out of the epithelial cell into the blood, keeping its concentration low in the cell, so Na⁺ diffuses in from the lumen through a co-transporter protein, carrying glucose or amino acids with it." },
+      { n: 5, f: "Lipase: where it is made, the bond it hydrolyses and the products", b: "Lipase is made by the pancreas. It hydrolyses the ester bonds in triglycerides, giving monoglycerides and fatty acids. Bile salts first emulsify lipids into small droplets, increasing the surface area for lipase.", src: DIG },
     ]),
     ...sub(T3, 'mass-transport-aqa-alevel-biology', '3.3.4', [
       { n: 1, f: "Bohr effect", b: "A higher carbon dioxide concentration shifts the oxygen dissociation curve to the right, so haemoglobin unloads oxygen more readily at a given partial pressure (as in respiring tissue)." },
@@ -278,39 +294,49 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Three properties of the genetic code", b: "Universal: the same triplet codes for the same amino acid in all organisms.\nNon-overlapping: each base belongs to one triplet only.\nDegenerate: most amino acids are coded by more than one triplet." },
       { n: 3, f: "DNA in prokaryotes vs eukaryotes", b: "Prokaryotes: short, circular DNA not associated with proteins.\nEukaryotes: very long, linear DNA associated with histone proteins, forming chromosomes. DNA in mitochondria and chloroplasts is like prokaryotic DNA: short, circular, not associated with protein." },
       { n: 4, f: "Locus, introns and exons", b: "Locus: the fixed position of a gene on a DNA molecule. In eukaryotes much nuclear DNA does not code for polypeptides: genes contain introns (non-coding) separating exons (coding), and there are non-coding multiple repeats between genes." },
+      { n: 5, f: "Minimum number of DNA bases needed to code for a polypeptide of 150 amino acids", b: "Each amino acid is coded by a triplet, so 3 × 150 = 450 bases. Add three more (453) only if the question asks you to include a stop triplet.", src: DGC },
     ]),
     ...sub(T4, 'dna-and-protein-synthesis-aqa-alevel-biology', '3.4.2', [
       { n: 1, f: "Splicing of pre-mRNA in eukaryotes", b: "Transcription in the nucleus produces pre-mRNA. Introns (non-coding) are removed and exons joined to give mRNA, which leaves through a nuclear pore. Prokaryotes make mRNA directly, with no splicing." },
       { n: 2, f: "Genome and proteome", b: "Genome: the complete set of genes in a cell.\nProteome: the full range of proteins the cell is able to produce.", src: DNA },
       { n: 3, f: "Transcription in order", b: "DNA helicase breaks hydrogen bonds so the strands separate; free RNA nucleotides pair with complementary bases on the template strand; RNA polymerase joins them, forming pre-mRNA (in eukaryotes), which is then spliced to mRNA." },
       { n: 4, f: "Translation in order", b: "mRNA attaches to a ribosome. tRNA molecules, each carrying a specific amino acid, bind by their anticodons to complementary codons; peptide bonds form between adjacent amino acids, using ATP, until a stop codon is reached." },
+      { n: 5, f: "mRNA compared with tRNA", b: "mRNA: linear, no base pairing within the molecule, has codons; carries a copy of the gene to the ribosome.\ntRNA: folded (clover-leaf) shape held by base pairing, has an anticodon and an amino acid binding site; carries a specific amino acid.", src: DPS },
     ]),
     ...sub(T4, 'genetic-diversity-mutation-and-meiosis-aqa-alevel-biology', '3.4.3', [
       { n: 1, f: "Base substitution compared with base deletion", b: "Substitution changes one triplet: no change (degenerate code), one amino acid changed, or an early stop codon.\nDeletion shifts the reading frame, changing every triplet after it." },
       { n: 2, f: "Non-disjunction", b: "Failure of chromosomes (or chromatids) to separate in meiosis, giving gametes with one extra or one missing chromosome.", src: MUT },
       { n: 3, f: "Two ways meiosis produces genetic variation", b: "Independent segregation: homologous chromosomes go to either pole at random in meiosis I.\nCrossing over: non-sister chromatids of homologous chromosomes exchange DNA at chiasmata." },
       { n: 4, f: "A species has 2n = 20. How many genetically different gametes can independent segregation give (no crossing over)?", b: "n = 10 homologous pairs, so 2¹⁰ = 1024. Use the number of pairs, not the diploid number." },
+      { n: 5, f: "Gametes produced when non-disjunction happens in meiosis I compared with meiosis II", b: "Meiosis I (a homologous pair stays together): two gametes are n + 1 and two are n − 1.\nMeiosis II (sister chromatids stay together): one n + 1, one n − 1 and two normal gametes.", src: MUT },
     ]),
     ...sub(T4, 'genetic-diversity-and-adaptation-aqa-alevel-biology', '3.4.4', [
       { n: 1, f: "Genetic diversity", b: "The number of different alleles of genes in a population.", src: GDNS },
       { n: 2, f: "Directional and stabilising selection", b: "Directional: one extreme phenotype is favoured and the mean shifts (example: antibiotic resistance).\nStabilising: phenotypes near the mean are favoured; the mean stays the same and the range narrows (example: human birth weight)." },
       { n: 3, f: "How does natural selection change allele frequency?", b: "Random mutation produces new alleles. If an allele gives an advantage, individuals carrying it are more likely to survive and reproduce, passing it on, so its frequency rises over many generations." },
       { n: 4, f: "Required practical 6: testing antimicrobial substances", b: "Spread bacteria on agar using aseptic technique; place paper discs soaked in different antimicrobial substances (and a control disc) on the plate; incubate; measure the clear zone of inhibition around each disc." },
+      { n: 5, f: "Anatomical, physiological and behavioural adaptations", b: "Anatomical: a structure you can see or dissect, such as thick fur or a streamlined body.\nPhysiological: a process or chemistry, such as producing a toxin-breaking enzyme.\nBehavioural: an action, such as huddling or migration.", src: GDNS },
     ]),
     ...sub(T4, 'species-and-taxonomy-aqa-alevel-biology', '3.4.5', [
       { n: 1, f: "Species, and the role of courtship behaviour", b: "A species is a group of organisms able to interbreed to produce fertile offspring. Courtship is species-specific, so it allows species recognition and is a necessary precursor to successful mating.", src: SPEC },
       { n: 2, f: "The taxonomic hierarchy", b: "Domain, kingdom, phylum, class, order, family, genus, species. Each species is named by the binomial system: genus then species, for example Homo sapiens." },
       { n: 3, f: "Phylogenetic classification", b: "Classification that groups organisms according to their evolutionary origins and relationships, often shown as a phylogenetic tree. Each group is placed within a larger group, with no overlap." },
+      { n: 4, f: "Conventions for writing a binomial name", b: "Genus first with a capital letter, then species in lower case, both in italics (underline each word when handwritten), for example Ursus arctos. Binomials are universal, the same in every language.", src: SPT },
+      { n: 5, f: "How does immunological comparison of a protein show how closely species are related?", b: "Antibodies raised against one species' protein are mixed with the same protein from other species. More precipitate means a more similar protein shape, so a more similar amino acid and base sequence and a closer relationship.", src: SPT },
     ]),
     ...sub(T4, 'biodiversity-within-a-community-aqa-alevel-biology', '3.4.6', [
       { n: 1, f: "Index of diversity", b: "d = N(N − 1) ÷ Σn(n − 1), where N is the total number of organisms of all species and n the number of one species. A higher d means more species and a more even spread.", src: BIOD },
       { n: 2, f: "Species richness", b: "The number of different species in a community. It does not take account of how many individuals of each species there are, unlike the index of diversity." },
       { n: 3, f: "How does farming reduce biodiversity?", b: "Removing hedgerows, growing monocultures, using pesticides and herbicides, and filling in ponds reduce the number of habitats and species. Conservation schemes, such as keeping field margins, balance this against food production." },
+      { n: 4, f: "Calculate the index of diversity for a sample with species counts 8, 4 and 2", b: "N = 14, so N(N − 1) = 14 × 13 = 182. Σn(n − 1) = 56 + 12 + 2 = 70. d = 182 ÷ 70 = 2.6.", src: BIOD },
+      { n: 5, f: "Biodiversity, and the scales at which it is considered", b: "Biodiversity is the variety of living organisms. It can be considered from a small local habitat, such as a pond, through larger habitats and regions, up to the whole Earth.", src: BIOD },
     ]),
     ...sub(T4, 'investigating-diversity-aqa-alevel-biology', '3.4.7', [
       { n: 1, f: "How can genetic diversity within or between species be compared?", b: "By comparing the frequency of measurable or observable characteristics, the base sequence of DNA, the base sequence of mRNA, or the amino acid sequence of the proteins encoded by DNA and mRNA." },
       { n: 2, f: "Why has gene technology changed how diversity is investigated?", b: "It allows direct comparison of DNA base sequences and of proteins, rather than inferring diversity only from observable characteristics, which can be affected by the environment and by several genes." },
       { n: 3, f: "Sampling for investigating diversity: random sampling, mean and standard deviation", b: "Random sampling avoids bias, and a large sample reduces the effect of chance. The mean summarises the sample; the standard deviation shows the spread of the data about the mean." },
+      { n: 4, f: "Why is comparing DNA base sequences more sensitive than comparing amino acid sequences?", b: "The genetic code is degenerate, so different DNA triplets can code for the same amino acid. Some differences in DNA therefore do not show up as differences in the protein.", src: INV },
+      { n: 5, f: "Two means are plotted with ± 1 standard deviation error bars. How do you interpret overlap?", b: "If the ranges overlap, the difference between the means may be due to chance. If they do not overlap, the difference is more likely to be real, but a statistical test is still needed.", src: INV },
     ]),
 
     // 5 Energy transfers in and between organisms
@@ -319,6 +345,7 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Photoionisation", b: "Light energy makes chlorophyll lose electrons, so the chlorophyll becomes ionised.", src: PHOTO },
       { n: 3, f: "Photolysis of water: equation and use of the products", b: "H₂O → 2H⁺ + 2e⁻ + ½O₂. Electrons replace those lost from chlorophyll; protons help reduce NADP; oxygen is released." },
       { n: 4, f: "Light-independent reaction (Calvin cycle) in three steps", b: "1 CO₂ + RuBP, catalysed by rubisco, gives two GP.\n2 GP is reduced to TP using ATP and reduced NADP.\n3 Most TP regenerates RuBP (using ATP); some makes glucose and other organic substances." },
+      { n: 5, f: "Chemiosmosis in the light-dependent reaction", b: "Energy released as electrons pass along the electron transfer chain is used to pump protons into the thylakoid space. Protons flow back down their electrochemical gradient through ATP synthase, which makes ATP from ADP and Pi.", src: PHOTO },
     ]),
     ...sub(T5, 'respiration-aqa-alevel-biology', '3.5.2', [
       { n: 1, f: "Glycolysis: site and net products per glucose", b: "Cytoplasm. Glucose is phosphorylated, split into two triose phosphate and oxidised to 2 pyruvate. Net: 2 ATP (4 made, 2 used) and 2 reduced NAD." },
@@ -331,11 +358,15 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "Net primary production", b: "NPP = GPP − R, where R is respiratory loss. NPP is the chemical energy store in plant biomass after respiratory losses.", src: ETP },
       { n: 2, f: "Net production of consumers", b: "N = I − (F + R). I: chemical energy in ingested food; F: energy lost in faeces and urine; R: respiratory losses.", src: ETP },
       { n: 3, f: "Gross primary production (GPP), and how biomass is measured", b: "GPP: the chemical energy store in plant biomass in a given area or volume. Biomass is measured as mass of carbon or dry mass of tissue per unit area; its chemical energy store can be found by calorimetry." },
+      { n: 4, f: "Finding the chemical energy in dried biomass by calorimetry", b: "Burn a weighed sample of dry tissue under a known mass of water. Energy = mass of water × 4.18 × temperature rise; divide by the tissue mass. The result is an underestimate because of heat loss and incomplete combustion.", src: ETP },
+      { n: 5, f: "Primary productivity", b: "The rate of primary production: the biomass (or chemical energy) produced in a given area in a given time, for example in kJ ha⁻¹ year⁻¹, so that values can be compared fairly.", src: ETP },
     ]),
     ...sub(T5, 'nutrient-cycles-aqa-alevel-biology', '3.5.4', [
       { n: 1, f: "Ammonification, nitrification and denitrification", b: "Ammonification: saprobionts turn organic nitrogen compounds into ammonium ions.\nNitrification: ammonium → nitrite → nitrate (aerobic).\nDenitrification: nitrate → nitrogen gas (anaerobic).", src: NUT },
       { n: 2, f: "Role of mycorrhizae", b: "Associations between fungi and plant roots. The fungal hyphae increase the surface area for absorbing water and mineral ions, such as phosphate; the fungus receives carbohydrates from the plant." },
       { n: 3, f: "Leaching and eutrophication", b: "Leaching: water-soluble nutrients such as nitrates are washed out of soil into rivers. Eutrophication: algae grow rapidly and block light, plants below die, saprobionts decompose them using oxygen, and fish die from lack of oxygen." },
+      { n: 4, f: "How do saprobionts release nutrients from dead organic matter?", b: "They secrete enzymes onto the dead material (extracellular digestion), which hydrolyse large molecules into small soluble ones. They absorb these products and respire some, releasing ammonium and phosphate ions into the soil.", src: NUT },
+      { n: 5, f: "Nitrogen fixation", b: "Nitrogen gas is converted to ammonia, forming ammonium ions. It is carried out by free-living soil bacteria and by mutualistic bacteria in legume root nodules, which receive carbohydrate from the plant in return.", src: NUT },
     ]),
 
     // 6 Organisms respond to changes in their internal and external environments
@@ -358,12 +389,14 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Structure of a sarcomere", b: "The unit between two Z-lines. Thick myosin filaments form the A-band; thin actin filaments form the I-band; the H-zone holds only myosin. On contraction, the I-band and H-zone shorten, the A-band stays the same length." },
       { n: 3, f: "Slow-twitch vs fast-twitch muscle fibres", b: "Slow-twitch: contract slowly, for endurance; many mitochondria, much myoglobin and many capillaries; aerobic respiration.\nFast-twitch: contract quickly and powerfully but tire quickly; more glycogen and phosphocreatine; anaerobic respiration." },
       { n: 4, f: "Role of phosphocreatine", b: "It is stored in muscle and gives its phosphate to ADP, regenerating ATP quickly during short bursts of intense activity." },
+      { n: 5, f: "Antagonistic pair of muscles", b: "Two muscles whose actions oppose each other: one contracts while the other relaxes. Muscles can only pull, so a pair is needed to move a bone in both directions at a joint.", src: MUSC },
     ]),
     ...sub(T6, 'homeostasis-aqa-alevel-biology', '3.6.4', [
       { n: 1, f: "Second messenger model (adrenaline and glucagon)", b: "Hormone binds a surface receptor → adenylate cyclase activated → ATP converted to cyclic AMP (second messenger) → cAMP activates protein kinase → enzymes break down glycogen to glucose." },
       { n: 2, f: "Response to low blood water potential", b: "Osmoreceptors in the hypothalamus shrink; more ADH is released from the posterior pituitary. ADH makes the DCT and collecting duct insert more aquaporins, so more water is reabsorbed by osmosis: small volume of concentrated urine.", src: OSMO },
       { n: 3, f: "Glycogenesis, glycogenolysis and gluconeogenesis", b: "Glycogenesis: glucose → glycogen (stimulated by insulin).\nGlycogenolysis: glycogen → glucose (stimulated by glucagon and adrenaline).\nGluconeogenesis: glucose made from non-carbohydrates such as glycerol and amino acids (stimulated by glucagon)." },
       { n: 4, f: "Role of the loop of Henle", b: "The ascending limb actively transports Na⁺ and Cl⁻ out into the medulla, which lowers its water potential. Water leaves the descending limb and the collecting duct by osmosis, so it can be reabsorbed into the blood." },
+      { n: 5, f: "Type 1 compared with type 2 diabetes: cause and control", b: "Type 1: the immune system destroys beta cells, so little or no insulin is made; controlled by insulin injections.\nType 2: receptors lose responsiveness to insulin; controlled by diet, exercise and weight loss, sometimes drugs.", src: HOMEO },
     ]),
 
     // 7 Genetics, populations, evolution and ecosystems
@@ -379,18 +412,22 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "Hardy–Weinberg equations and conditions", b: "p + q = 1 and p² + 2pq + q² = 1 (p² homozygous dominant, 2pq heterozygous, q² homozygous recessive). Valid for a large population with random mating and no mutation, migration or selection.", src: POP },
       { n: 2, f: "A recessive condition affects 81 in 10 000 people. What proportion are carriers?", b: "q² = 0.0081, so q = 0.09 and p = 0.91. Carriers: 2pq = 2 × 0.91 × 0.09 = 0.1638 (1638 per 10 000)." },
       { n: 3, f: "Population, gene pool and allele frequency", b: "Population: all the organisms of one species in one area at the same time, able to interbreed. Gene pool: all the alleles of all the genes in a population. Allele frequency: how often an allele occurs in the gene pool." },
+      { n: 4, f: "Finding allele frequency from genotype counts (or codominance)", b: "Total alleles = 2 × number of individuals. Count one allele as 2 × its homozygotes + heterozygotes. Divide by the total to get p, then q = 1 − p.", src: POPS },
+      { n: 5, f: "Observed genotype frequencies differ from Hardy–Weinberg predictions. What does this show?", b: "At least one condition of the principle is not met: there may be selection, non-random mating, mutation or migration, or the population may be small enough for genetic drift.", src: POPS },
     ]),
     ...sub(T7, 'evolution-may-lead-to-speciation-aqa-alevel-biology', '3.7.3', [
       { n: 1, f: "Allopatric and sympatric speciation", b: "Allopatric: a geographical barrier separates populations.\nSympatric: no geographical barrier; reproductive isolation arises in the same area.\nEither way gene pools diverge until they cannot interbreed to give fertile offspring." },
       { n: 2, f: "Genetic drift", b: "Chance change in allele frequency, with no direction; important in small populations.", src: POP },
       { n: 3, f: "Disruptive selection", b: "Both extreme phenotypes are favoured over the intermediate, so the population may split into two groups; it can lead to speciation." },
       { n: 4, f: "How does reproductive isolation lead to a new species?", b: "Separated populations experience different mutations, selection pressures and genetic drift, so their allele frequencies change until they can no longer interbreed to produce fertile offspring." },
+      { n: 5, f: "Gene flow, and why it matters in speciation", b: "Gene flow is the transfer of alleles between populations by interbreeding. When populations are separated, gene flow stops, so their gene pools can diverge.", src: EVO },
     ]),
     ...sub(T7, 'populations-in-ecosystems-aqa-alevel-biology', '3.7.4', [
       { n: 1, f: "Mark-release-recapture: 36 animals marked; a second sample of 40 contains 9 marked. Estimate the population.", b: "N = (n₁ × n₂) ÷ m = (36 × 40) ÷ 9 = 160." },
       { n: 2, f: "Why does one community replace another during succession?", b: "Each stage changes the abiotic environment (soil depth, water, nutrients, light), making it less hostile and suitable for new species, which may out-compete the earlier ones. It ends in a relatively stable climax community.", src: ECO },
       { n: 3, f: "Community, ecosystem and niche", b: "Community: all the populations of different species in one area at the same time. Ecosystem: a community and the non-living components of its environment. Niche: the role of a species in its habitat; no two species occupy exactly the same niche." },
       { n: 4, f: "Carrying capacity, and what limits it", b: "The maximum population size an ecosystem can support. It is limited by abiotic factors (such as light and temperature) and biotic factors (interspecific and intraspecific competition, and predation)." },
+      { n: 5, f: "Estimating population size of a plant using random quadrats", b: "Mean per quadrat = total count ÷ number of quadrats. Density = mean per quadrat ÷ quadrat area in m². Population estimate = density × total area in m².", src: ECO },
     ]),
 
     // 8 The control of gene expression
@@ -398,6 +435,8 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "Which gene mutations cause a frame shift?", b: "Additions, deletions and duplications, unless the number of bases is a multiple of three. Substitutions and inversions do not change the reading frame." },
       { n: 2, f: "Types of gene mutation", b: "Addition, deletion, substitution, inversion, duplication and translocation of bases. Mutations arise spontaneously during DNA replication; the rate is increased by mutagenic agents such as ionising radiation and some chemicals." },
       { n: 3, f: "Why may a base substitution not change the polypeptide?", b: "The genetic code is degenerate, so the new triplet may code for the same amino acid. Even if the amino acid changes, it may not affect the tertiary structure or function of the protein." },
+      { n: 4, f: "Mutagenic agent", b: "Something that increases the rate of gene mutation, such as ionising radiation, UV light or certain chemicals. Mutagens raise the overall rate of mutation; they do not target a particular gene.", src: ALT },
+      { n: 5, f: "How can a change in base sequence stop an enzyme working?", b: "A changed codon gives a different amino acid, so the primary structure changes. Different R groups form different hydrogen bonds, ionic bonds or disulfide bridges, so the tertiary structure and active site change and the substrate no longer fits.", src: ALT },
     ]),
     ...sub(T8, 'gene-expression-is-controlled-by-a-number-of-features-aqa-alevel-biology', '3.8.2', [
       { n: 1, f: "Totipotent and pluripotent cells", b: "Totipotent: can divide and produce any type of body cell (early mammalian embryo, for a limited time).\nPluripotent: found in embryos; can form many cell types and divide without limit.", src: GMSC },
@@ -412,12 +451,15 @@ export const DECK_AQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "What do genome projects do?", b: "They sequence the whole genome (the complete set of bases in the DNA) of an organism, using automated sequencing methods." },
       { n: 2, f: "Why is the proteome easier to work out for prokaryotes than for eukaryotes?", b: "Prokaryotes have simple genomes with little non-coding DNA, so the proteome can be worked out from the genome. In complex eukaryotes non-coding DNA and regulatory genes make it hard to translate the genome into the proteome." },
       { n: 3, f: "Uses of determining the proteome of a pathogen", b: "Identifying the antigens of a pathogen helps in developing vaccines." },
+      { n: 4, f: "A bacterial gene has 1500 bases from start to stop triplet inclusive. How many amino acids does it code for?", b: "1500 ÷ 3 = 500 triplets. The stop triplet codes for no amino acid, so 500 − 1 = 499 amino acids. In a eukaryotic gene the introns would have to be removed first.", src: GENP },
+      { n: 5, f: "Why is a protein predicted from a pathogen's genome only a potential antigen?", b: "It may not be made in large amounts, may not be exposed on the pathogen's surface, or may not trigger a protective immune response, so each candidate must be produced and tested.", src: GENP },
     ]),
     ...sub(T8, 'gene-technologies-aqa-alevel-biology', '3.8.4', [
       { n: 1, f: "PCR: the three temperature stages", b: "Denature at about 95 °C (strands separate). Anneal at about 50–65 °C (primers bind). Extend at about 72 °C (Taq polymerase builds new strands). Each cycle doubles the DNA." },
       { n: 2, f: "How is cDNA made, and why is it useful?", b: "Reverse transcriptase makes single-stranded cDNA from mRNA; DNA polymerase makes the second strand. The mRNA has no introns, so bacteria can express the gene." },
       { n: 3, f: "DNA probe", b: "A short, single-stranded, labelled (radioactive or fluorescent) piece of DNA complementary to a target allele. It hybridises only where the complementary sequence is present." },
       { n: 4, f: "Genetic fingerprinting: what VNTRs are and how fragments are separated", b: "VNTRs are short sequences repeated in a row; the number of repeats varies between people. In gel electrophoresis DNA (negatively charged) moves to the positive electrode; shorter fragments move further." },
+      { n: 5, f: "Roles of restriction endonucleases and DNA ligase in making recombinant DNA", b: "Restriction endonucleases cut DNA at a specific recognition sequence, often leaving sticky ends. DNA ligase joins the sugar-phosphate backbones of the fragment and vector by forming phosphodiester bonds.", src: GT },
     ]),
   ],
 };

@@ -9,8 +9,9 @@
  * Paper 2 and Paper 3 notes). Vocabulary and sentences are taken from or kept to
  * the level of those pages. Theme 4 has no Marlbridge guide, so its cards use
  * only standard, common vocabulary and well-known historical facts. The prescribed
- * works carry identification, paper-structure and exam-approach cards only: no
- * plot, character or quotation is stated for any of them.
+ * works carry identification, paper-structure, exam-approach, title-meaning,
+ * technique and critical-vocabulary cards only (the last three from each work's
+ * revision notes): no plot, character or quotation is stated for any of them.
  *
  * Plain text only (see types.ts).
  */
@@ -41,7 +42,7 @@ export const DECK_EDEXCEL_A_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
   syllabusCode: '9UR0',
   syllabusSeries: '2018',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-16',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'farheen-zehra', reviewedOn: '2026-11-15' },
   cards: [
     // Theme 1: Evolving Pakistani society
@@ -159,33 +160,42 @@ export const DECK_EDEXCEL_A_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'Which Paper 2 section covers a literary text, and how many works do you study?', b: 'Section B, 45 marks, about 1 hour 5 minutes. You study two works: two literary texts, or one literary text and one film, never two films.' },
       { n: 3, f: 'What five angles should you prepare for آنگن?', b: 'Form and technique, key themes and issues, characterisation, plot structure, and social and cultural setting.' },
       { n: 4, f: 'How is an آنگن essay marked?', b: 'On AO4 (critical and analytical response, with cultural or social insight), range of language (AO3) and accuracy of language (AO3). There are no AO1 or AO2 marks on Paper 2.' },
+      { n: 5, f: 'What does the title آنگن mean, and how can it be read?', b: 'The courtyard at the centre of a traditional house, where the women of the family spend much of their lives. It can be read as a symbol of the limited space allowed to women, and of the household as a small version of society.' },
     ]),
     ...sub(T5, 'patras-ke-mazameen-ahmed-shah-patras-bukhari-9ur0', '5.2', [
       { n: 1, f: 'پطرس کے مضامین: author, year and form?', b: 'احمد شاہ پطرس بخاری, 2011, a collection of essays. It is a prescribed literary text in Appendix 1.' },
       { n: 2, f: 'Do you study the whole of پطرس کے مضامین?', b: 'No. Five essays are prescribed: سویرے جو کل آنکھ میری کھُلی؛ اُردو کی آخری کتاب؛ مُرید پُور کا پیر؛ مرحُوم کی یاد میں؛ لاہور کا جغرافیہ.' },
       { n: 3, f: 'How should you structure a works answer on these essays?', b: 'Position, evidence, cultural connection: state your stance, support it with two or three specific points from the essays (not a full retelling), then link it to a broader social or cultural theme.' },
       { n: 4, f: 'What counts as strong evidence in a literary essay answer?', b: 'Specific, well-chosen references to the text, explained in your own accurate Urdu. Retelling the story without connecting it to a theme weakens the AO4 mark.' },
+      { n: 5, f: 'Name the techniques of humour to analyse in پطرس کے مضامین', b: 'مزاح humour and طنز satire; مبالغہ exaggeration; تحریف parody; a mock-solemn tone; self-mockery by the first-person narrator. Name the technique, give a short example and explain its effect on the reader.' },
     ]),
     ...sub(T5, 'bisaat-basir-kazmi-9ur0', '5.3', [
       { n: 1, f: 'بساط: author, year and form?', b: 'باصر کاظمی, 1987, a play. It is a prescribed literary text in Appendix 1.' },
       { n: 2, f: 'Which section of Paper 2 covers بساط, and how is its language marked?', b: 'Section B, a literary-text response. Language is marked for range and accuracy, so write in controlled Urdu with correct agreement, tense and spelling.' },
       { n: 3, f: 'How do you answer a question about a play\'s form and technique?', b: 'Comment on how the writer presents ideas through the form: structure, scenes and dialogue. Link each point to a theme and give specific evidence, not general remarks.' },
       { n: 4, f: 'Can you choose a play and a film as your two works?', b: 'Yes. You may study one literary text (the novel, the essays or the play) and one film. You may not study two films.' },
+      { n: 5, f: 'What can the title بساط mean?', b: 'A spread cloth or carpet; a chessboard (شطرنج کی بساط); and, figuratively, one’s means or capacity (اپنی بساط کے مطابق). As you read, decide which meanings the play brings into play and how.' },
     ]),
     ...sub(T5, 'bin-roye-momina-duraid-9ur0', '5.4', [
       { n: 1, f: 'بن روئے: named person, year and type?', b: 'مومنہ دُرید, 2015, a prescribed film in Appendix 1. The specification gives each film as a name and a year only.' },
       { n: 2, f: 'Which section covers a film on Paper 2?', b: 'Section C, 45 marks, about 1 hour 5 minutes. You may choose one film only, together with one literary text.' },
       { n: 3, f: 'How do you approach a film response?', b: 'Use the same five angles as for a text: form and technique, themes and issues, characterisation, plot structure and social and cultural setting. Evaluate the film\'s treatment of an issue, not just the story.' },
+      { n: 4, f: 'What does the title بن روئے mean?', b: 'Without crying. Ask how the title relates to the film’s treatment of grief and of feelings that are held back: who cries, who does not, and what the film suggests about hiding or expressing emotion.' },
+      { n: 5, f: 'Vocabulary for writing about بن روئے: خاموشی، اظہار، غلط فہمی، کشمکش', b: 'خاموشی silence; اظہار expression; غلط فہمی misunderstanding; کشمکش inner conflict.' },
     ]),
     ...sub(T5, 'baaghban-ravi-chopra-9ur0', '5.5', [
       { n: 1, f: 'باغبان: named person, year and type?', b: 'روی چوپڑہ, 2003, a prescribed film in Appendix 1.' },
       { n: 2, f: 'What does a film answer need to show for the AO4 mark?', b: 'A critical and analytical response with cultural or social insight: connect the film\'s treatment of an issue to a broader social or cultural theme, supported by specific scenes.' },
       { n: 3, f: 'How do you prepare for a film essay without retelling the plot?', b: 'Work out your position, pick two or three specific scenes as evidence, and say what each shows about the theme. Practise writing it in accurate Urdu under the section timing.' },
+      { n: 4, f: 'What does the title باغبان mean?', b: 'Gardener. The image suggests parents who plant, water and protect their children as a gardener tends trees, expecting shade and fruit one day. Ask whether the film shows that expectation as fair.' },
+      { n: 5, f: 'Vocabulary for writing about باغبان: والدین، اولاد، بڑھاپا، قربانی، احسان فراموشی', b: 'والدین parents; اولاد children, offspring; بڑھاپا old age; قربانی sacrifice; احسان فراموشی ingratitude.' },
     ]),
     ...sub(T5, 'bajrangi-bhaijaan-kabir-khan-9ur0', '5.6', [
       { n: 1, f: 'بجرنگی بھائی جان: named person, year and type?', b: 'کبیر خان, 2015, a prescribed film in Appendix 1.' },
       { n: 2, f: 'What rule applies to the combination of works on Paper 2?', b: 'Every candidate writes exactly two extended responses: two literary texts, or one literary text and one film. Two films is never allowed.' },
       { n: 3, f: 'Timing across Paper 2', b: 'About 30 minutes for the Section A translation into Urdu and about 1 hour 5 minutes for each extended response. Do not let one section overrun, because the essays carry 45 marks each.' },
+      { n: 4, f: 'How does the title بجرنگی بھائی جان sum up the film’s message?', b: 'بجرنگی refers to devotion to Bajrang Bali, a name of the Hindu deity Hanuman; بھائی جان is a respectful, affectionate way to address an elder brother, common among South Asian Muslims. Together they suggest friendship across religious lines.' },
+      { n: 5, f: 'Vocabulary for writing about بجرنگی بھائی جان: سرحد، انسانیت، ہمدردی، مذہبی رواداری', b: 'سرحد border; انسانیت humanity; ہمدردی compassion, sympathy; مذہبی رواداری religious tolerance.' },
     ]),
   ],
 };

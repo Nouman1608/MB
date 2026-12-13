@@ -63,7 +63,7 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
   syllabusCode: 'H431',
   syllabusSeries: 'Version 2.1 (January 2026), for first assessment in 2017; final assessment summer 2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
@@ -164,6 +164,7 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Opportunity cost: method', b: 'List the realistic alternatives for the same resource, value each, rank them. The opportunity cost is the next best alternative only, not the total of all those rejected.' },
       { n: 3, f: '£40,000: a kiln earns £5,200 a year, training £4,600, a deposit £800. Opportunity cost of the kiln?', b: '£4,600 a year (the training, the next best). The kiln wins by £600 a year on these figures.' },
       { n: 4, f: 'Impact of opportunity cost on decision making', b: 'It forces comparison of options, shows that a positive return can still be a poor choice, applies to time as well as money, interacts with risk (the next best may be safer), and relies on estimates.' },
+      { n: 5, f: 'Sunk cost vs opportunity cost', b: 'A sunk cost has already been spent and cannot be recovered, so it should not affect the decision. An opportunity cost is the benefit of the next best alternative given up, and it should be weighed.', src: 'ocr-a-level-business-h431-opportunity-cost-revision-notes' },
     ]),
     ...sub(T1, 'contingency-planning-and-crisis-management-ocr-alevel-business', '1.9', [
       { n: 1, f: 'Contingency plan', b: 'A set of actions prepared in advance for an unexpected event that could disrupt the business. Standard definition.', src: CRISIS },
@@ -216,6 +217,7 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Why does risk rise across Ansoff\'s matrix?', b: 'Each step away from current products and customers adds uncertainty and usually cost. Penetration is lowest risk; diversification combines both uncertainties and is highest.' },
       { n: 3, f: 'Examples of market penetration and market development strategies', b: 'Penetration: promotion, price cuts, loyalty schemes, buying a rival.\nDevelopment: a new region, new customer segment, new use, exporting.' },
       { n: 4, f: 'Usefulness of Ansoff\'s matrix', b: 'Strengths: simple, shows every growth option, links strategy to risk. Limits: no financial figures, ignores the size of reward, resources and competitors\' reactions; real strategies mix quadrants. A framework for risk, not return.' },
+      { n: 5, f: 'Related vs unrelated diversification', b: 'Related diversification shares skills or customers with the existing business, including backward vertical (into the supplier’s stage) and forward vertical (into the customer’s stage) moves. Unrelated diversification shares neither, so it is riskier.', src: 'ocr-a-level-business-h431-ansoffs-matrix-revision-notes' },
     ]),
     ...sub(T1, 'conflicts-in-business-decision-making-ocr-alevel-business', '1.16', [
       { n: 1, f: 'Why can different decision tools give conflicting results?', b: 'They measure different things (speed, average profit, value of cash); treat time differently (payback and ARR do not discount, NPV does); depend on estimates; leave out qualitative factors; cover different time horizons.' },
@@ -292,6 +294,7 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Sampling methods: random, stratified, cluster, systematic, quota, convenience', b: 'Random: equal chance. Stratified: groups sampled in proportion. Cluster: whole groups such as towns. Systematic: every nth person. Quota: fill set numbers of each type. Convenience: whoever is easiest to reach (cheap but biased).' },
       { n: 3, f: 'Normal distribution', b: 'A symmetrical bell-shaped spread around the mean. Roughly 68% of observations fall within one standard deviation either side of the mean and roughly 95% within two (standard results).', src: MKT },
       { n: 4, f: 'Standard deviation of weekly sales 40, 44, 48, 52, 56', b: 'Mean 48. Squared deviations 64, 16, 0, 16, 64 total 160; ÷ 5 = 32; √32 ≈ 5.7. A low value means steady sales and easier stock planning.' },
+      { n: 5, f: 'Primary (field) vs secondary (desk) market research', b: 'Primary: new data gathered for the purpose (surveys, interviews, focus groups, observation); relevant and fresh but costly and slow.\nSecondary: existing data (government statistics, trade reports, sales records); cheaper and quicker but may be dated or not fit the question.', src: MKT },
     ]),
     ...sub('marketing-and-marketing-strategies-ocr-alevel-business', 'anticipating-consumer-needs-ocr-alevel-business', '3.4', [
       { n: 1, f: 'AIDA and ATR', b: 'AIDA: Attention, Interest, Desire, Action. ATR: Awareness, Trial, Reinforcement. Both describe how consumers move towards purchase, so promotion can be matched to the stage.' },
@@ -338,6 +341,8 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Cross elasticity (XED) and advertising elasticity (AED)', b: 'XED = % change in quantity of A ÷ % change in price of B: positive for substitutes, negative for complements.\nAED = % change in quantity ÷ % change in advertising spend (spend +25%, sales +7.5% → AED 0.3, weak).' },
       { n: 2, f: 'Price falls 5% and quantity rises 8%. PED?', b: '8 ÷ −5 = −1.6: elastic, so the price cut raises revenue.' },
       { n: 3, f: 'Marginal vs contribution pricing', b: 'Marginal: the price covers only the extra cost of one more unit; useful for extra orders. Contribution: price minus variable cost, which contributes to fixed costs and profit.' },
+      { n: 4, f: 'Skimming vs penetration pricing', b: 'Skimming: a high launch price, lowered later; suits a new, innovative product with few rivals.\nPenetration: a low launch price to win market share; suits a competitive market, but early profit is low and the price is hard to raise later.', src: 'ocr-a-level-business-h431-price-revision-notes' },
+      { n: 5, f: 'Full cost is £8 a unit and the mark-up is 25%. Cost-plus price, and the method’s main weakness?', b: 'Price = full cost × (1 + mark-up) = £8 × 1.25 = £10. Weakness: it ignores demand and rivals’ prices, so the price may be too high to sell well or lower than customers would pay.', src: 'ocr-a-level-business-h431-price-revision-notes' },
     ]),
     ...sub('marketing-and-marketing-strategies-ocr-alevel-business', 'place-ocr-alevel-business', '3.10', [
       { n: 1, f: 'What is meant by place, and what are the main channels of distribution?', b: 'How a product reaches the customer. Channels: direct (producer to consumer), via a retailer, via a wholesaler and retailer, or via an agent who sells for commission.', src: 'ocr-a-level-business-h431-place-revision-notes' },
@@ -453,6 +458,8 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Economic order quantity (EOQ): formula and example', b: 'EOQ = √(2 × annual demand × cost per order ÷ holding cost per unit). Demand 2,000, order cost £25, holding £2.50: √40,000 = 200 units.' },
       { n: 2, f: 'Reorder level and maximum stock', b: 'Reorder level = buffer + (usage per day × lead time). Maximum stock = reorder level + reorder quantity − usage in lead time. Buffer 100, usage 30, lead time 2, order 400 → reorder level 160, maximum 500.' },
       { n: 3, f: 'Fixed reorder level vs fixed time reordering; Kanban', b: 'Fixed reorder level: set quantity, variable timing. Fixed time reordering: set timing, variable quantity. Kanban: cards signal when to replace stock.' },
+      { n: 4, f: 'Costs of holding too much stock vs too little', b: 'Too much: storage, insurance, cash tied up, waste, damage and out-of-date goods.\nToo little: stock-outs, idle workers, lost sales and costly rush orders.', src: 'ocr-a-level-business-h431-stock-control-revision-notes' },
+      { n: 5, f: 'Reorder quantity 600 units, daily usage 40 units. How long between orders?', b: 'Time between orders = reorder quantity ÷ daily usage = 600 ÷ 40 = 15 days. A larger reorder quantity means fewer orders, but a higher maximum stock and higher holding costs.', src: 'ocr-a-level-business-h431-stock-control-revision-notes' },
     ]),
     ...sub('operational-strategy-ocr-alevel-business', 'lean-production-ocr-alevel-business', '4.11', [
       { n: 1, f: 'What is lean production, and what counts as waste?', b: 'Using fewer resources to make the same or more output by cutting waste at every stage while keeping quality. Waste is anything using time, money, space or effort without adding value the customer would pay for.', src: 'ocr-a-level-business-h431-lean-production-revision-notes' },
@@ -551,6 +558,8 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Workforce plan: 70 carers needed, 58 employed, 10% will leave. Recruits needed?', b: 'Leavers 5.8, so 52.2 remain; 70 − 52.2 = 17.8, so 18 recruits.' },
       { n: 2, f: 'Flexi-time, compressed hours and annualised hours', b: 'Flexi-time: staff choose hours around core times. Compressed hours: the same hours in fewer, longer days. Annualised hours: a yearly total spread to match demand.' },
       { n: 3, f: 'Pro rata holiday: 25 days for five days a week. Entitlement for two days a week?', b: 'Full entitlement × (days worked ÷ full-time days) = 25 × 2 ÷ 5 = 10 days.' },
+      { n: 4, f: 'The four steps of workforce planning', b: '1. Forecast demand for staff (forecast output ÷ output per employee).\n2. Forecast supply (current staff − expected leavers).\n3. Identify the gap: a shortage or a surplus.\n4. Act on the plan and review it.', src: 'ocr-a-level-business-h431-workforce-planning-revision-notes' },
+      { n: 5, f: 'How can a business deal with a staff surplus shown by its workforce plan?', b: 'Redeploy staff to other roles, stop recruiting so that leavers are not replaced, and retrain staff for areas of shortage. Redundancy should be a last resort.', src: 'ocr-a-level-business-h431-workforce-planning-revision-notes' },
     ]),
     ...sub('human-resources-ocr-alevel-business', 'recruitment-ocr-alevel-business', '5.5', [
       { n: 1, f: 'Job description vs person specification', b: 'Job description: the duties of the post. Person specification: the skills, qualifications and qualities of the person needed.' },
@@ -668,6 +677,8 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Cost centre vs profit centre', b: 'A cost centre collects costs. A profit centre earns revenue as well as incurring costs, so its profit can be measured.' },
       { n: 2, f: 'Full, absorption and marginal costing', b: 'Full costing: all costs charged to units. Absorption: overheads added using a rate (e.g. overheads ÷ total hours). Marginal: only variable costs per unit; fixed costs treated as a period cost.' },
       { n: 3, f: 'When should a business accept a special order?', b: 'If its contribution is positive, there is spare capacity, and regular sales and prices are unaffected.' },
+      { n: 4, f: 'Direct vs indirect vs overhead costs', b: 'Direct: traced to a product, such as oak for a table. Indirect: shared by products, such as a supervisor’s salary. Overhead: general running costs of the whole business, such as head office rent.', src: 'ocr-a-level-business-h431-costs-revenue-and-profit-revision-notes' },
+      { n: 5, f: 'Output 2,000 units, fixed costs £10,000, variable cost £6 a unit, price £13. Average cost and profit?', b: 'Total cost = £10,000 + (2,000 × £6) = £22,000. Average cost = £22,000 ÷ 2,000 = £11. Revenue = £26,000, so profit = £26,000 − £22,000 = £4,000.' },
     ]),
     ...sub('accounting-and-financial-considerations-ocr-alevel-business', 'break-even-analysis-ocr-alevel-business', '6.5', [
       { n: 1, f: 'Fixed costs £18,000, price £9, variable cost £5. Break-even, and margin of safety at 8,000 units?', b: 'Contribution £4; break-even 18,000 ÷ 4 = 4,500 units. At 8,000 units, margin of safety = 3,500 units (43.75%).' },
@@ -728,6 +739,8 @@ export const DECK_OCR_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Return on equity, earnings per share and price/earnings ratio', b: 'Return on equity = profit for the year ÷ equity × 100.\nEarnings per share = profit for the year ÷ number of shares.\nP/E ratio = share price ÷ earnings per share.' },
       { n: 2, f: 'Dividend yield and non-current asset turnover', b: 'Dividend yield = dividend per share ÷ share price × 100 (6p ÷ 150p = 4%).\nNon-current asset turnover = revenue ÷ non-current assets.' },
       { n: 3, f: 'Creditor days', b: 'Payables ÷ cost of sales × 365: how long the business takes to pay its suppliers.' },
+      { n: 4, f: 'Cost of sales £360,000, inventory £45,000, receivables £50,000, revenue £600,000. Stock turnover and debtor days?', b: 'Stock turnover = 360,000 ÷ 45,000 = 8 times a year.\nDebtor days = 50,000 ÷ 600,000 × 365 = 30 days (to the nearest day).' },
+      { n: 5, f: 'Limitations of ratio analysis', b: 'Ratios use past data, mean little without a comparison (past years, rivals or targets), can be distorted by different accounting policies or window dressing, and ignore non-financial factors such as staff, brand and the market.' },
     ]),
     ...sub('accounting-and-financial-considerations-ocr-alevel-business', 'external-influences-on-accounting-and-finance-ocr-alevel-business', '6.13', [
       { n: 1, f: 'The eight external influences on accounting and finance, with an example of each', b: 'Social (ethical investing, crowdfunding), legal (reporting and audit rules, tax law), ethical (honest reporting), environmental (green finance, environmental taxes), economic (interest rates, recession), political (tax rates, grants), technological (accounting software, online payments) and international (exchange rates).', src: 'ocr-a-level-business-h431-external-influences-on-finance-revision-notes' },

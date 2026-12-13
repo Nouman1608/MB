@@ -61,7 +61,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
   syllabusCode: '9645',
   syllabusSeries: '2024-onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '9645-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -117,23 +117,28 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Is a Python list static or dynamic?', b: 'Dynamic: it grows and shrinks as the program runs. Python has no built-in array type; the array module and numpy provide arrays.', src: ARR },
       { n: 3, f: 'Would you use a static or dynamic structure for a year of daily temperatures, and for game high scores?', b: 'Temperatures: static, because the count (365 or 366) is known and fixed. High scores: dynamic, because the count is unknown and growing.' },
       { n: 4, f: 'What is a two-dimensional array or list of lists?', b: 'A structure indexed by two coordinates, usually row and column, used for tabular or grid data. E.g. seating[2][5] is row index 2, seat index 5. Exam questions use no more than two dimensions.' },
+      { n: 5, f: 'May a 9645 programming exam answer use a Python list where the question says array?', b: 'Yes. Either lists or arrays may be used to solve a problem unless the question states which must be used, so an array question does not require the array module or numpy.', src: 'oxfordaqa-a-level-computer-science-arrays-lists-revision-notes' },
     ]),
     ...sub(T2, 'records-oxfordaqa-alevel-cs', '3.2.2', [
       { n: 1, f: 'What is a record?', b: 'A data structure holding fields of different data types about one entity, handled as a single item, e.g. a student with a name (string), age (integer) and fees paid (Boolean).' },
       { n: 2, f: 'Record vs array', b: 'A record groups fields of different types about one entity, accessed by field name. An array holds items of the same type, accessed by index.' },
       { n: 3, f: 'How can a record be stored in Python?', b: 'Python has no record type, so a class (or data class) with one attribute per field is commonly used, or a dictionary with one key per field. A list of records holds many entities.' },
+      { n: 4, f: 'Field vs record type', b: 'A field is one named data item within a record, with its own data type. A record type is the definition, or template, listing the fields and their types; each record is built from it.', src: 'oxfordaqa-a-level-computer-science-9645-records-revision-notes' },
+      { n: 5, f: 'Parallel arrays vs an array of records', b: 'Parallel arrays are separate arrays linked only by matching index, which is fragile: sorting or deleting in one breaks the link. An array of records models a table, keeping each entity\'s fields together in one record per row.', src: 'oxfordaqa-a-level-computer-science-9645-records-revision-notes' },
     ]),
     ...sub(T2, 'queues-oxfordaqa-alevel-cs', '3.2.3', [
       { n: 1, f: 'What is a queue?', b: 'A first in, first out (FIFO) structure: items are added (enqueued) at the rear and removed (dequeued) from the front.' },
       { n: 2, f: 'Give three uses of queues', b: 'Print spooling, process scheduling, keyboard and data buffers, and breadth-first search.' },
       { n: 3, f: 'Linear vs circular queue in a one-dimensional array', b: 'In a linear queue the front moves along as items leave, so space at the start is wasted. In a circular queue the rear pointer wraps round to the start, reusing freed space.' },
       { n: 4, f: 'Which tests and pointers does an array-based queue need?', b: 'Front and rear pointers (and usually a count). Test for empty before dequeuing and for full before enqueuing.' },
+      { n: 5, f: 'How do the pointers of a circular queue wrap round?', b: 'With MOD: rear = (rear + 1) MOD size when enqueuing and front = (front + 1) MOD size when dequeuing, so a pointer at the last index moves back to index 0.', src: 'oxfordaqa-a-level-computer-science-9645-queues-revision-notes' },
     ]),
     ...sub(T2, 'stacks-oxfordaqa-alevel-cs', '3.2.4', [
       { n: 1, f: 'What is a stack?', b: 'A last in, first out (LIFO) structure: items are pushed onto and popped off the top.' },
       { n: 2, f: 'Push vs pop vs peek', b: 'Push adds an item to the top. Pop removes and returns the top item. Peek returns the top item without removing it.' },
       { n: 3, f: 'Give three uses of stacks', b: 'The call stack for subroutines, undo in an application, evaluating expressions, and depth-first search.' },
       { n: 4, f: 'Stack overflow vs stack underflow', b: 'Overflow: trying to push onto a full stack. Underflow: trying to pop from an empty stack. Check full before pushing and empty before popping.' },
+      { n: 5, f: 'What is a stack frame?', b: 'The data pushed onto the call stack when a subroutine is called: its return address, parameters and local variables. The frame is popped when the subroutine returns.', src: 'oxfordaqa-a-level-computer-science-9645-stacks-revision-notes' },
     ]),
 
     // 3 Program design
@@ -167,6 +172,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Normal, boundary and erroneous test data', b: 'Normal: typical valid data that should be accepted. Boundary: values at the edges of the valid range and just outside them. Erroneous: data that should be rejected.' },
       { n: 3, f: 'Name the five aspects of software development', b: 'Analysis, design, implementation, testing and evaluation.' },
       { n: 4, f: 'Name three criteria for evaluating a system', b: 'Correctness, efficiency and maintainability.' },
+      { n: 5, f: 'Prototype vs agile approach in analysis', b: 'A prototype is a rough working model used to clarify requirements or design. An agile approach uses short development cycles with frequent user contact and regular working releases.', src: 'oxfordaqa-a-level-computer-science-9645-aspects-software-development-revision-notes' },
     ]),
 
     // 4 Searching and sorting algorithms
@@ -176,6 +182,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'How do worst-case comparisons grow for linear and binary search?', b: 'Linear: in step with the list length. Binary: by just one each time the list length doubles.' },
       { n: 3, f: 'Give the best and worst Big O for linear search, binary search and bubble sort', b: 'Linear search O(1) best, O(n) worst. Binary search O(1) best, O(log n) worst. Bubble sort O(n) best, O(n²) worst. Merge sort is O(n log n). (Big O is International A-level only.)' },
       { n: 4, f: 'Definite vs indefinite iteration', b: 'Definite iteration runs a fixed number of times (FOR). Indefinite iteration runs until a condition is met (WHILE).' },
+      { n: 5, f: 'How are low, high and mid updated in a binary search?', b: 'mid is the middle of the range low to high. If the item at mid is less than the target, low = mid + 1; if greater, high = mid − 1. Stop when found, or return -1 when low passes high.', src: 'oxfordaqa-a-level-computer-science-9645-searching-algorithms-revision-notes' },
     ]),
     // 3.4.2 Sorting algorithms
     ...sub('searching-and-sorting-algorithms', 'sorting-algorithms-oxfordaqa-alevel-cs', '3.4.2', [
@@ -183,6 +190,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What are the two improvements to the basic bubble sort?', b: 'Check one fewer item on each pass (the end is already sorted), and stop after a pass with no swaps.' },
       { n: 3, f: 'How does merge sort work?', b: 'Split the list into single-item lists, then repeatedly merge sorted lists in pairs until one list remains.' },
       { n: 4, f: 'Bubble sort vs merge sort: time and memory', b: 'Bubble sort is slow on large unsorted lists but sorts in place with one temporary variable and stops early on a nearly sorted list. Merge sort is much faster on large lists but needs extra memory for the sub-lists.' },
+      { n: 5, f: 'Why does bubble sort\'s time depend on how sorted the list is at the start?', b: 'With the stop-when-no-swaps improvement, an already sorted list needs only one pass, while a list in reverse order needs the maximum number of passes and swaps.', src: 'oxfordaqa-a-level-computer-science-9645-sorting-algorithms-revision-notes' },
     ]),
 
     // 5 Representing data
@@ -270,6 +278,8 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'Name the four types of system software on the 9645 specification', b: 'Operating system, utility programs, libraries and translators.' },
       { n: 2, f: 'What are libraries?', b: 'Collections of pre-written, tested subroutines that programs call, so code is not rewritten and errors are reduced.' },
       { n: 3, f: 'Name four functions of an operating system', b: 'Scheduling (which process uses the processor next), memory allocation, I/O device management through device drivers, and interrupt handling.' },
+      { n: 4, f: 'System software vs application software', b: 'System software manages the computer and supports other programs, e.g. an operating system, a virus checker or a compiler. Application software carries out a task for its own sake, e.g. a word processor, web browser or game.', src: 'oxfordaqa-a-level-computer-science-9645-software-revision-notes' },
+      { n: 5, f: 'What are utility programs? Give two examples', b: 'System programs that add functionality to help manage a computer system, such as a virus checker or a compression program. They are system software, not part of a user task.', src: 'oxfordaqa-a-level-computer-science-9645-software-revision-notes' },
     ]),
     // 3.6.3 Programming languages and translation software
     ...sub('computer-systems-9645', 'programming-languages-and-translation-software-oxfordaqa-alevel-cs', '3.6.3', [
@@ -287,6 +297,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'How much memory can 22 address lines address with 1 byte per location?', b: '2²² = 4,194,304 bytes = 4 MiB.' },
       { n: 3, f: 'What is the stored program concept?', b: 'The program sits in main memory as machine code, and the processor fetches and executes those instructions one at a time, in order.' },
       { n: 4, f: 'Von Neumann vs Harvard architecture', b: 'Von Neumann: shared memory and buses for instructions and data; simpler and cheaper, for general-purpose machines. Harvard: separate instruction and data memories and buses, accessed at once; used in embedded systems.' },
+      { n: 5, f: 'What does an I/O controller do?', b: 'It sits between a peripheral and the buses, managing the device and holding data until it is ready. A device asks for the processor\'s attention by setting an interrupt request on the control bus.', src: 'oxfordaqa-a-level-computer-science-9645-internal-hardware-components-computer-revision-notes' },
     ]),
     // 3.7.2 The processor and its components
     ...sub('computer-organisation-and-architecture', 'the-processor-and-its-components-oxfordaqa-alevel-cs', '3.7.2', [
@@ -348,6 +359,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Why is machine code processor specific?', b: 'It is written for one processor\'s instruction set (all the instructions it can carry out), so it is not generally usable on another processor type.' },
       { n: 3, f: 'Immediate vs direct vs indirect addressing', b: 'Immediate: the operand is the value itself (MOV R0, #12). Direct: the operand is the address or register holding the value (LDR R0, 12). Indirect: a register holds the memory address (LDR R0, [R4]).' },
       { n: 4, f: 'R4 holds 70 and location 70 holds 5. What do LDR R0, [R4] and MOV R0, R4 put in R0?', b: 'LDR R0, [R4] puts 5 in R0 (indirect). MOV R0, R4 puts 70 in R0.' },
+      { n: 5, f: 'Machine code vs assembly language', b: 'Machine code is instructions written as binary patterns. Assembly language writes the same instructions as mnemonics, short readable names for opcodes such as ADD and LDR.', src: 'oxfordaqa-a-level-computer-science-9645-instruction-format-revision-notes' },
     ]),
     // 3.8.2 Assembly language programming
     ...sub('machine-code-and-assembly-language', 'assembly-language-programming-oxfordaqa-alevel-cs', '3.8.2', [
@@ -364,12 +376,16 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'Class vs object', b: 'A class defines the attributes and methods common to a type of object; it is written once. An object is one instance of a class, with its own attribute values.' },
       { n: 2, f: 'What are instantiation and a constructor?', b: 'Instantiation is creating an object from a class. The constructor is called on instantiation and initialises the object to a given state.' },
       { n: 3, f: 'Why use the object-oriented paradigm?', b: 'It models problems as interacting objects, protects data behind methods, lets subclasses reuse tested code, and lets each class be built and tested separately.' },
+      { n: 4, f: 'Attribute vs method', b: 'An attribute (property) is a named item of data held by an object. A method is a subroutine in a class that works on the object\'s data.', src: 'oxfordaqa-a-level-computer-science-9645-classes-objects-instantiation-revision-notes' },
+      { n: 5, f: 'What does self refer to in a Python method?', b: 'self is the first parameter of a method and refers to the object being worked on, so self.colour means the colour attribute of this particular object.', src: 'oxfordaqa-a-level-computer-science-9645-classes-objects-instantiation-revision-notes' },
     ]),
     // 3.9.2 Encapsulation
     ...sub('object-oriented-and-additional-programming', 'encapsulation-oxfordaqa-alevel-cs', '3.9.2', [
       { n: 1, f: 'What is encapsulation?', b: 'Hiding how a class works and how it represents data from other classes, usually by making attributes private and accessing them through methods.' },
       { n: 2, f: 'Public, private and protected access modifiers', b: 'Public (+): accessible from anywhere. Private (−): the class only. Protected (#): the class and its subclasses.' },
       { n: 3, f: 'How are private and protected members written in Python?', b: 'Private: a double underscore prefix, which triggers name mangling. Protected: a single underscore prefix, which is a convention only.' },
+      { n: 4, f: 'Getter vs setter methods', b: 'A getter is a public method that returns the value of an attribute. A setter is a public method that sets an attribute, usually after validating the new value, so data cannot become invalid.', src: 'oxfordaqa-a-level-computer-science-9645-encapsulation-revision-notes' },
+      { n: 5, f: 'Give three benefits of encapsulation', b: 'It protects data, because a setter checks values; it hides detail, because other classes use only the public methods; and it allows change, because a class\'s inside can be rewritten without changing the code that uses it.', src: 'oxfordaqa-a-level-computer-science-9645-encapsulation-revision-notes' },
     ]),
     // 3.9.3 Relationships between classes
     ...sub('object-oriented-and-additional-programming', 'relationships-between-classes-oxfordaqa-alevel-cs', '3.9.3', [
@@ -412,6 +428,8 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What makes a good hash function?', b: 'It spreads records evenly across the table and is quick to compute. Using key MOD size keeps the result in the range 0 to size − 1.' },
       { n: 2, f: 'What is a collision, and how does rehashing deal with it?', b: 'A collision is when two keys produce the same hash. Rehashing (the specification\'s method) stores the second record in the next available position.' },
       { n: 3, f: 'Hash table vs array searched by key', b: 'A hash table calculates a record\'s position from its key, so no search is needed and inserting needs no shifting; but it needs spare space and records are not in key order. An array can be kept in order but must be searched.' },
+      { n: 4, f: 'Hash the key cat into a 7-slot table by summing character codes', b: '99 + 97 + 116 = 312, and 312 MOD 7 = 4, so cat goes in slot 4. A weakness of summing codes: anagrams such as tea, eat and ate share a total and collide.', src: 'oxfordaqa-a-level-computer-science-9645-hash-tables-revision-notes' },
+      { n: 5, f: 'Why must a hash function always give the same result for the same key?', b: 'So the record can be found again: a look-up recalculates the hash of the key and goes straight to that slot, checking the following slots if rehashing moved the record.', src: 'oxfordaqa-a-level-computer-science-9645-hash-tables-revision-notes' },
     ]),
     // 3.10.4 Priority Queues
     ...sub('advanced-data-structures', 'priority-queues-oxfordaqa-alevel-cs', '3.10.4', [
@@ -444,6 +462,8 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'Pre-order, in-order and post-order traversal', b: 'Pre-order: node, left, right. In-order: left, node, right. Post-order: left, right, node.' },
       { n: 2, f: 'What is each binary tree traversal used for?', b: 'Pre-order: copying a tree; prefix expressions. In-order: outputting a BST in ascending order. Post-order: postfix expressions; emptying a tree.' },
       { n: 3, f: 'What is an expression tree?', b: 'A binary tree with operators at the internal nodes and operands at the leaves. Pre-order gives prefix notation and post-order gives postfix; neither needs brackets.' },
+      { n: 4, f: 'What is the binary search tree property?', b: 'At every node, values in the left subtree are smaller than the node and values in the right subtree are larger. New values are inserted by following this rule down from the root.', src: 'oxfordaqa-a-level-computer-science-9645-tree-algorithms-revision-notes' },
+      { n: 5, f: 'Which item is output first and last in each traversal?', b: 'Pre-order: first the root, last the last leaf on the right. In-order: first the leftmost node, last the rightmost node. Post-order: first the leftmost leaf, last the root.', src: 'oxfordaqa-a-level-computer-science-9645-tree-algorithms-revision-notes' },
     ]),
 
     // 12 Functional programming
@@ -453,6 +473,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What is a first-class object?', b: 'A value that may appear in expressions, be assigned to a variable, be passed as an argument and be returned from a function call. In functional languages, functions are first-class objects.' },
       { n: 3, f: 'What is function composition g ∘ f?', b: 'It combines f: A → B and g: B → C into one function of type A → C, with f applied first. The co-domain of f must match the domain of g.' },
       { n: 4, f: 'Name the number sets ℕ, ℤ, ℚ and ℝ', b: 'ℕ: natural numbers 0, 1, 2, ... (zero included). ℤ: integers. ℚ: rational numbers p/q with integers p and q. ℝ: real numbers, including π and √2.' },
+      { n: 5, f: 'What is function application, and what is the type of a function with several arguments?', b: 'Function application is giving a function particular inputs, e.g. add 3 4. With several arguments the domain is a Cartesian product, so add has type ℤ × ℤ → ℤ.', src: 'oxfordaqa-a-level-computer-science-9645-functional-programming-paradigm-revision-notes' },
     ]),
     // 3.12.2 Writing functional programs
     ...sub('functional-programming', 'writing-functional-programs-oxfordaqa-alevel-cs', '3.12.2', [
@@ -460,6 +481,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What do map, filter and fold do?', b: 'map applies a function to every element of a list. filter keeps the elements for which a condition is true. fold (foldl or foldr) combines the elements into one value, starting from a given value.' },
       { n: 3, f: 'How does Haskell choose which equation of a function to use?', b: 'By pattern matching: it tries the equations from top to bottom and uses the first pattern that fits, such as 0, [], a name, (x:xs) for any non-empty list or [x] for a one-item list.' },
       { n: 4, f: 'How is a function applied in Haskell, and how is whole-number division written?', b: 'Arguments follow the name with spaces and no brackets or commas, e.g. name 7 2. div and mod are written between back-quotes: 17 div 5 = 3 and 17 mod 5 = 2.' },
+      { n: 5, f: 'What is a section in Haskell?', b: 'An operator with one argument supplied in brackets, such as (* 3), used as a function. For example, map (* 3) [1, 2, 3] gives [3, 6, 9].', src: 'oxfordaqa-a-level-computer-science-9645-writing-functional-programs-revision-notes' },
     ]),
     // 3.12.3 Lists in functional programming
     ...sub('functional-programming', 'lists-in-functional-programming-oxfordaqa-alevel-cs', '3.12.3', [
@@ -484,6 +506,8 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What do *, +, ? and | mean in a regular expression?', b: '* means 0 or more repetitions; + means 1 or more; ? means 0 or 1 (optional); | means alternation (or). Brackets group a regular expression.' },
       { n: 2, f: 'Does k(o|i)+t match kt, kot and koit?', b: 'It matches kot and koit, but not kt, because + needs at least one o or i.' },
       { n: 3, f: 'What is a regular language?', b: 'A language that can be represented by a regular expression (equivalently, accepted by an FSM).' },
+      { n: 4, f: 'What does a character class such as [CH] or [A-Z] match?', b: 'Exactly one character from the set or range in the square brackets. [CH]at matches Cat and Hat but not Bat or CHat; [A-Z] matches any single capital letter.', src: 'oxfordaqa-a-level-computer-science-9645-regular-expressions-regular-languages-revision-notes' },
+      { n: 5, f: 'How are regular expressions and FSMs related?', b: 'For every regular expression there is an FSM that accepts exactly the strings it matches, and the language of an FSM can be written as a regular expression. You may be asked to convert either way.', src: 'oxfordaqa-a-level-computer-science-9645-regular-expressions-regular-languages-revision-notes' },
     ]),
     // 3.13.3 Turing machines
     ...sub('theory-of-computation-9645', 'turing-machines-oxfordaqa-alevel-cs', '3.13.3', [
@@ -517,6 +541,8 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'Synchronous vs asynchronous transmission', b: 'Synchronous: a continuous data stream with sender and receiver clocks kept in step by a timing signal. Asynchronous: characters sent individually, framed by start and stop bits.' },
       { n: 2, f: 'Baud rate vs bit rate', b: 'Baud rate is the number of signal changes per second. Bit rate is the number of bits transmitted per second; it can be higher than the baud rate if each signal change carries more than one bit.' },
       { n: 3, f: 'Why is serial transmission better than parallel over long distances?', b: 'There is no skew between bits, no crosstalk between neighbouring wires, and the cable is cheaper with fewer conductors.' },
+      { n: 4, f: 'What do start and stop bits do in asynchronous transmission?', b: 'There is no shared clock, so each byte is framed: the start bit tells the receiver a byte is arriving and lets it synchronise its timing, and the stop bit marks the end of the byte.', src: 'oxfordaqa-a-level-computer-science-9645-communications-revision-notes' },
+      { n: 5, f: 'Bandwidth vs latency', b: 'Bandwidth is the range of frequencies a channel can carry; it sets the capacity, and bit rate is directly proportional to it. Latency is the delay between sending data and its arrival.', src: 'oxfordaqa-a-level-computer-science-9645-communications-revision-notes' },
     ]),
     // 3.14.2 Networking
     ...sub('networking-and-cyber-security', 'networking-oxfordaqa-alevel-cs', '3.14.2', [
@@ -524,6 +550,7 @@ export const DECK_OXFORDAQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'Thin client vs thick client', b: 'Thin client: processing and storage mostly on the server; cheap terminals, but a fast, reliable network is essential. Thick client: processing and storage on the local machine; lighter network load, but each machine is maintained separately.' },
       { n: 3, f: 'How does CSMA/CA with RTS/CTS work?', b: 'The sender transmits a Request to Send to the access point, which broadcasts Clear to Send; all other stations stay quiet while the data frame is sent and acknowledged. It solves the hidden-node problem.' },
       { n: 4, f: 'How can a wireless network be secured?', b: 'Use WPA2 encryption, disable SSID broadcast, and use a MAC address allow list.' },
+      { n: 5, f: 'How does CSMA/CD work on a wired network?', b: 'A host listens until the medium is idle, then transmits. If it detects a collision it stops, sends a jam signal, and each host waits a random time before trying again.', src: 'oxfordaqa-a-level-computer-science-9645-networking-revision-notes' },
     ]),
     // 3.14.3 The Internet
     ...sub('networking-and-cyber-security', 'the-internet-oxfordaqa-alevel-cs', '3.14.3', [

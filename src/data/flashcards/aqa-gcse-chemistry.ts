@@ -74,7 +74,7 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
   syllabusSeries: 'For teaching from September 2016',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   // Re-filed under the new subtopics on 2026-11-20: old id -> new id for every card, so progress
   // saved before then follows each card. Cards that were already on a subtopic keep their id.
@@ -315,6 +315,8 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Moles from mass, and the Avogadro constant', b: 'moles = mass (g) ÷ Mr. One mole of any substance contains 6.02 × 10²³ of the stated particles.', u: true },
       { n: 2, f: 'Limiting reactant', b: 'The reactant that is used up completely. It fixes the amount of product; the other reactant is in excess. Compare moles against the equation ratio, not masses.', u: true },
       { n: 3, f: '15 g of solute is dissolved to make 250 cm³ of solution. Concentration in g/dm³?', b: '15 ÷ 0.250 = 60 g/dm³ (divide cm³ by 1000 to get dm³).' },
+      { n: 4, f: 'What mass of solute is in 250 cm³ of a solution of concentration 40 g/dm³?', b: '250 cm³ ÷ 1000 = 0.25 dm³. Mass = concentration × volume = 40 × 0.25 = 10 g.', src: 'aqa-gcse-chemistry-8462-amount-of-substance-and-masses-revision-notes' },
+      { n: 5, f: 'What mass of MgCl₂ forms from 6.0 g of Mg? (Mg + 2HCl → MgCl₂ + H₂; Ar Mg = 24, Mr MgCl₂ = 95)', b: 'Moles of Mg = 6.0 ÷ 24 = 0.25 mol. The ratio Mg : MgCl₂ is 1 : 1, so 0.25 mol MgCl₂. Mass = 0.25 × 95 = 23.8 g.', u: true, src: 'aqa-gcse-chemistry-8462-amount-of-substance-and-masses-revision-notes' },
     ]),
     ...sub('quantitative-chemistry-8462', 'yield-and-atom-economy-of-chemical-reactions-8462', '4.3.3', [
       { n: 1, f: 'Percentage yield: formula, and why it is less than 100%', b: 'mass of product actually made ÷ maximum theoretical mass × 100.\nLess because the reaction may be reversible, some product is lost when it is separated, or reactants react in unexpected ways.' },
@@ -377,6 +379,7 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Battery; non-rechargeable vs rechargeable', b: 'A battery is two or more cells in series (voltages add).\nNon-rechargeable: reactions stop when a reactant is used up.\nRechargeable: reactions are reversed by an external electrical current.' },
       { n: 3, f: 'Hydrogen fuel cell: overall reaction, one advantage and one disadvantage', b: '2H₂ + O₂ → 2H₂O.\nFor: the only product is water; no recharging.\nAgainst: hydrogen is hard to store and flammable; making it often uses fossil fuels.' },
       { n: 4, f: 'Half equations in a hydrogen fuel cell (acidic electrolyte)', b: 'Negative electrode: 2H₂ → 4H⁺ + 4e⁻ (oxidation).\nPositive electrode: O₂ + 4H⁺ + 4e⁻ → 2H₂O (reduction).', u: true },
+      { n: 5, f: 'Why does a magnesium and copper cell give a bigger voltage than a zinc and copper cell?', b: 'Magnesium is more reactive than zinc, so the difference in reactivity between the two metals is greater. The bigger the difference, the bigger the voltage (about 2.7 V compared with 1.1 V).', src: 'aqa-gcse-chemistry-8462-chemical-cells-and-fuel-cells-revision-notes' },
     ]),
 
     // 6 The rate and extent of chemical change
@@ -419,6 +422,8 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Addition polymerisation', b: 'Many alkene monomers join as the C=C opens to C–C. Nothing else forms, so the repeating unit has the same atoms as the monomer. Example: ethene → poly(ethene).' },
       { n: 2, f: 'Condensation polymerisation', b: 'Monomers each with two functional groups join, losing a small molecule (usually water) at each link. Example: ethanediol + hexanedioic acid → a polyester + water.', u: true },
       { n: 3, f: 'Amino acids and proteins', b: 'An amino acid has two different functional groups (–NH₂ and –COOH), such as glycine, H₂NCH₂COOH. Amino acids join by condensation polymerisation to make polypeptides; different amino acids make proteins.', u: true },
+      { n: 4, f: 'Name four naturally occurring polymers and their monomers', b: 'DNA: four different nucleotides. Proteins: amino acids. Starch and cellulose: sugars (glucose).', src: 'aqa-gcse-chemistry-8462-synthetic-and-naturally-occurring-polymers-revision-notes' },
+      { n: 5, f: 'How do you find the monomer from an addition polymer\'s repeating unit?', b: 'Put the C=C double bond back between the two carbons in the repeating unit, remove the bonds extending out of the ends, then name the alkene, e.g. –CH₂–CH₂– comes from ethene.', src: 'aqa-gcse-chemistry-8462-synthetic-and-naturally-occurring-polymers-revision-notes' },
     ]),
 
     // 8 Chemical analysis
@@ -427,6 +432,7 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Formulation', b: 'A mixture designed as a useful product, with components in carefully measured quantities, each with a particular purpose.', src: ANAL },
       { n: 3, f: 'Rf value, and a worked example: solvent 6.0 cm, spot 4.2 cm', b: 'Rf = distance moved by substance ÷ distance moved by solvent, both from the origin line.\n4.2 ÷ 6.0 = 0.70. No units; always less than 1.' },
       { n: 4, f: 'Chromatography (RP 6): why a pencil origin line, and where the solvent level goes', b: 'Pencil does not dissolve and run (ink would). The solvent level is below the origin line, so the spots do not dissolve into the solvent.' },
+      { n: 5, f: 'Stationary phase vs mobile phase in paper chromatography', b: 'The stationary phase does not move (the paper). The mobile phase moves (the solvent). Substances separate because each is distributed differently between the two phases.', src: ANAL },
     ]),
     ...sub('chemical-analysis-8462', 'identification-of-common-gases-8462', '4.8.2', [
       { n: 1, f: 'Tests for hydrogen and oxygen', b: 'Hydrogen: burning splint at the mouth of the tube → squeaky pop.\nOxygen: glowing splint relights.' },
@@ -456,6 +462,8 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'The greenhouse effect: name three greenhouse gases and describe how they warm the atmosphere', b: 'Water vapour, carbon dioxide, methane. The surface absorbs short wavelength radiation from the Sun and emits long wavelength (infrared) radiation; greenhouse gases absorb it and re-emit some back, so less energy escapes.' },
       { n: 2, f: 'Two human activities that increase carbon dioxide, and two that increase methane', b: 'Carbon dioxide: burning fossil fuels, deforestation.\nMethane: cattle farming, rice paddy fields (also landfill waste decay).' },
       { n: 3, f: 'Carbon footprint', b: 'The total amount of carbon dioxide and other greenhouse gases emitted over the full life cycle of a product, service or event.' },
+      { n: 4, f: 'Describe four possible effects of global climate change', b: 'Any four of: sea level rise, causing coastal flooding; more frequent extreme weather; changes in rainfall, causing floods or water shortages; loss of habitats and species; changes in crop yields.', src: 'aqa-gcse-chemistry-8462-carbon-dioxide-and-methane-as-greenhouse-gases-revision-notes' },
+      { n: 5, f: 'Give four actions that reduce a carbon footprint', b: 'Any four of: renewable or nuclear energy instead of fossil fuels; better energy efficiency; public transport, walking or cycling; planting trees; carbon capture and storage; capturing methane from landfill.', src: 'aqa-gcse-chemistry-8462-carbon-dioxide-and-methane-as-greenhouse-gases-revision-notes' },
     ]),
     ...sub('chemistry-of-the-atmosphere-8462', 'common-atmospheric-pollutants-and-their-sources-8462', '4.9.3', [
       { n: 1, f: 'Effects of carbon monoxide, sulfur dioxide, oxides of nitrogen and particulates', b: 'CO: toxic; colourless and odourless, so hard to detect.\nSO₂ and oxides of nitrogen: respiratory problems and acid rain.\nParticulates: global dimming and health problems.' },
@@ -485,6 +493,8 @@ export const DECK_AQA_GCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'What does rusting need, and how does galvanising protect iron?', b: 'Both air (oxygen) and water. Galvanising coats iron with zinc: a barrier, plus sacrificial protection, because zinc is more reactive and corrodes instead of the iron, even when scratched.' },
       { n: 2, f: 'Percentage of gold in 18 carat gold', b: '% gold = carat ÷ 24 × 100 = 18 ÷ 24 × 100 = 75%. (24 carat is 100% gold.)' },
       { n: 3, f: 'Thermosoftening vs thermosetting polymers', b: 'Thermosoftening: no cross-links, weak forces between chains, so they melt on heating.\nThermosetting: cross-links between chains, so they do not melt.' },
+      { n: 4, f: 'What is a composite? Give two examples', b: 'A material in which fibres or fragments of one material (the reinforcement) are surrounded and bound by another (the matrix or binder). Examples: fibreglass, carbon fibre, concrete, plywood.', src: 'aqa-gcse-chemistry-8462-using-materials-revision-notes' },
+      { n: 5, f: 'Soda-lime glass vs borosilicate glass', b: 'Soda-lime glass is made by heating sand, sodium carbonate and limestone. Borosilicate glass is made from sand and boron trioxide, and melts at a higher temperature.', src: 'aqa-gcse-chemistry-8462-using-materials-revision-notes' },
     ]),
     ...sub('using-resources-8462', 'the-haber-process-and-the-use-of-npk-fertilisers-8462', '4.10.4', [
       { n: 1, f: 'Haber process: equation, raw materials and conditions', b: 'N₂ + 3H₂ ⇌ 2NH₃. Nitrogen from the air, hydrogen from natural gas. Iron catalyst, about 450 °C, about 200 atmospheres. Ammonia is removed by cooling (it liquefies); unreacted gases are recycled.' },

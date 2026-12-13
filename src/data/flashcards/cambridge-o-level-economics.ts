@@ -72,7 +72,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_ECONOMICS: FlashcardDeck = {
   syllabusCode: '2281',
   syllabusSeries: '2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 The basic economic problem
@@ -113,6 +113,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Macroeconomics', b: 'The study of the economy as a whole, including the choices of government that affect the whole economy.', src: MMD },
       { n: 3, f: 'Micro or macro?\n(a) a bakery sets its price\n(b) a country\'s unemployment rate\n(c) a farm chooses between two crops\n(d) the general price level', b: '(a) Micro. (b) Macro. (c) Micro. (d) Macro.' },
       { n: 4, f: 'Name the decision makers at the micro and macro levels', b: 'Micro: households (consumers), workers and firms.\nMacro: government and the central bank.\nGovernment acts at both levels: taxing one product is micro; changing taxes to influence national output is macro.' },
+      { n: 5, f: 'How do micro decisions and macro conditions affect each other? Give one link each way.', b: 'Micro to macro: totals are built from individual choices, so many households spending less makes total spending fall. Macro to micro: higher interest rates lead a household to delay borrowing for a car, or a firm to delay investment.', src: 'cambridge-o-level-economics-2281-microeconomics-and-macroeconomics-revision-notes' },
     ]),
     ...sub(T2, 'the-role-of-markets-in-allocating-resources', '2.2', [
       { n: 1, f: 'Market', b: 'Any arrangement that brings buyers and sellers together.', src: MMD },
@@ -174,6 +175,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Three advantages of a market economic system', b: 'Wide consumer choice; competition lowers costs and prices; prices signal what consumers want; profit rewards effort and risk; quick adjustment without a planner.' },
       { n: 3, f: 'Three disadvantages of a market economic system', b: 'Public goods not provided; external costs ignored; inequality in who can buy; monopoly power can develop; merit goods under-consumed and demerit goods over-consumed.' },
       { n: 4, f: 'Evaluation: when does a market system work well and when badly?', b: 'Well for goods people can be charged for and can judge for themselves, in competitive markets. Badly for goods with large external effects, public goods, and where incomes are very unequal. No real economy is purely market-based.' },
+      { n: 5, f: 'How does the price mechanism reallocate resources when demand for a product rises?', b: 'A shortage at the old price pushes the price up (signal). Higher profit attracts firms to expand and enter (incentive), so resources move in from products where demand has fallen. Until supply catches up, the higher price rations who buys.', src: 'cambridge-o-level-economics-2281-market-economic-system-revision-notes' },
     ]),
     ...sub(T2, 'market-failure', '2.10', [
       { n: 1, f: 'Market failure', b: 'The price mechanism allocates resources in a way that is not best for society.', src: MF },
@@ -263,6 +265,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 1, f: 'Local, national and international roles of government', b: 'Local: services near home, local planning (e.g. waste collection).\nNational: laws, defence, taxing and spending, education and health, regulating markets, macroeconomic aims.\nInternational: agreements, trade deals, cross-border problems, aid.' },
       { n: 2, f: 'Why is government needed in an economy?', b: 'Private firms under-provide public goods; the market ignores external costs such as pollution; markets alone leave some people in poverty; markets alone do not guarantee jobs or stable prices.' },
       { n: 3, f: 'How do you decide which level of government should deal with a problem?', b: 'Match the level to the scale: if one council can solve it, local; if it needs a national budget or law, national; if it crosses a border, international.' },
+      { n: 4, f: 'Name four roles a government plays in an economy', b: 'Any four of: provider of public and merit goods; producer through state-owned enterprises; employer; buyer from private firms; regulator; redistributor of income; manager of the economy.', src: 'cambridge-o-level-economics-2281-the-role-of-government-revision-notes' },
+      { n: 5, f: 'What do the World Trade Organization, the IMF and the World Bank do?', b: 'The World Trade Organization sets rules for international trade and settles trade disputes. The International Monetary Fund can lend to countries with balance of payments problems. The World Bank lends for development projects.', src: 'cambridge-o-level-economics-2281-the-role-of-government-revision-notes' },
     ]),
     ...sub(T4, 'the-macroeconomic-aims-of-government', '4.2', [
       { n: 1, f: 'The five macroeconomic aims of government', b: 'Economic growth; full employment (low unemployment); stable prices (low inflation); balance of payments stability; redistribution of income.' },

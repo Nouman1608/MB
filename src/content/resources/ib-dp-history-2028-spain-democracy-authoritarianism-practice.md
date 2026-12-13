@@ -55,6 +55,12 @@ featured: false
 
 **9.** Discuss how historians disagree about the causes of the Spanish Civil War. **[6]**
 
+**10.** In February 1936 the Popular Front won the general election.
+
+**(a)** State two parties that joined the Popular Front for the election. **[2]**
+
+**(b)** Explain two reasons why the Popular Front won the election. **[4]**
+
 ## Answers
 
 **1.** Any two: army reform that retired officers; church reforms such as ending state funding of the clergy, divorce and limits on religious schools; the Catalan Statute (1932); the Agrarian Reform Law (1932). One mark each. **[2]**
@@ -75,3 +81,6 @@ featured: false
 **8.** Up to 4. Before 1959 autarky, state control and regulation led to hunger and slow growth (1); after 1959 the Stabilization Plan opened the economy to foreign investment, tourism and trade (1); growth in the 1960s changed society, with urbanisation and emigration (1); a judgement that the regime changed its economics while keeping political control (1). **[4]**
 
 **9.** Up to 6: one view stresses class conflict between landowners and peasants, and workers and employers (2); another stresses the Church-state clash, military politics or the failure of democratic compromise (2); explains why they differ, for example by emphasis on long-term or short-term factors (1); a reasoned judgement (1). **[6]**
+
+**10. (a)** Any two: Azaña's Republican Left; Martínez Barrio's Republican Union; the Socialist Party (PSOE); the Communist Party (PCE); Esquerra, the Catalan left Republicans. One mark each. **[2]**
+**(b)** Up to 4, two reasons explained. The left had learned from its defeat in November 1933, when it stood divided against the right; in 1936 Republicans, Socialists and Communists stood on a joint list, and the electoral system gave many extra seats to the alliance that won most votes in each district (2). Anger at the harsh repression of the Asturias rising of October 1934, and the Popular Front's promise of an amnesty for the thousands of prisoners, brought out left-wing voters, including many anarchists who had followed the call to abstain in 1933 (2). Accept: the Radical Party, the main partner of the CEDA in government, was discredited by the Straperlo scandal of 1935. **[4]**
