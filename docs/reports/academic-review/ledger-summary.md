@@ -25,7 +25,7 @@ the human sign-off is outstanding for every review-pending resource.
 | --- | --- |
 | With a repository-side verification record | 784 |
 | Corrected in the 4 Oct 2026 programme | 48 |
-| Pending with no reviewer assigned | 68 |
+| Pending with no reviewer assigned | 33 |
 | Showing "Checked by Marlbridge Academic Team" (specCheck) | 0 |
 
 **Review status (frontmatter)**
@@ -34,8 +34,8 @@ the human sign-off is outstanding for every review-pending resource.
 | --- | --- |
 | archived | 27 |
 | draft | 9 |
-| review-pending | 68 |
-| reviewed | 18287 |
+| review-pending | 33 |
+| reviewed | 18322 |
 
 **Ledger outcome**
 
@@ -45,8 +45,8 @@ the human sign-off is outstanding for every review-pending resource.
 | REPO_PARTIAL_UNVERIFIABLE | 154 |
 | REPO_VERIFIED | 587 |
 | REPO_VERIFIED_AFTER_CORRECTION | 43 |
-| TEACHER_CREDITED | 17507 |
-| UNVERIFIED | 77 |
+| TEACHER_CREDITED | 17542 |
+| UNVERIFIED | 42 |
 
 - `TEACHER_CREDITED` — marked reviewed (accountable-teacher credit). Metadata
   validated here; content not re-checked in this programme.
@@ -78,7 +78,7 @@ other-scheme tier wording). See `structuralIssues` in the ledger for each row.
 
 ## Sign-off queue
 
-68 resources are review-pending and need a named, authorised Marlbridge
+33 resources are review-pending and need a named, authorised Marlbridge
 reviewer to accept them under the editorial policy. The queue, grouped by course, is
 in [`signoff-queue.md`](signoff-queue.md), and by eligible teacher in
 [`signoff-by-teacher.md`](signoff-by-teacher.md). No reviewer has been assigned or inferred.

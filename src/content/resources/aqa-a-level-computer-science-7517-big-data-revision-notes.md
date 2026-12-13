@@ -16,6 +16,10 @@ syllabusTopics:
     subtopic: "big-data-7517"
 description: "Condensed AQA 7517 section 4.11.1 recall: volume, velocity and variety, lack of structure, distributed processing, functional programming features, the fact-based model and graph schema."
 author: "marlbridge-academic-team"
+reviewer: "harris-khan"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to harris-khan (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

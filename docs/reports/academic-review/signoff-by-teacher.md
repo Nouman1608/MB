@@ -18,52 +18,12 @@ review.
 
 | Teacher | Profile slug | Pages eligible |
 | --- | --- | --- |
-| Salman Ahmad | `salman-ahmad` | 31 |
 | Ammar Bilal | `ammar-bilal` | 24 |
 | Azam Siddique | `azam-siddique` | 9 |
 | Lubna Waseem | `lubna-waseem` | 3 |
-| Farhat ul Ain Sehgal | `farhat-ul-ain-sehgal` | 2 |
-| Nouman Ahmed | `nouman-ahmed` | 2 |
-| Harris Khan | `harris-khan` | 1 |
-| *No eligible teacher* | — | 1 |
+| *No eligible teacher* | — | 0 |
 
-68 review-pending pages in total; a page can appear under more than one teacher.
-
-## Salman Ahmad (`salman-ahmad`) — 31
-
-| Resource | Course | Type | Verification | Also eligible |
-| --- | --- | --- | --- | --- |
-| `ocr-gcse-business-finance-break-even-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-finance-cash-flow-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-finance-revenue-costs-profit-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-finance-role-of-the-finance-function-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-finance-sources-of-finance-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-business-aims-and-objectives-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-business-growth-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-business-ownership-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-business-planning-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-enterprise-and-entrepreneurship-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-influences-economic-climate-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-influences-ethical-environmental-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-influences-globalisation-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-market-research-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-market-segmentation-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-stakeholders-in-business-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-the-marketing-mix-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-the-role-of-human-resources-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-j204-the-role-of-marketing-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-business-location-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-consumer-law-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-production-processes-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-quality-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-sales-and-customer-service-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-operations-working-with-suppliers-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-communication-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-employment-law-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-motivation-and-retention-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-organisational-structures-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-recruitment-and-selection-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
-| `ocr-gcse-business-people-training-and-development-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+33 review-pending pages in total; a page can appear under more than one teacher.
 
 ## Ammar Bilal (`ammar-bilal`) — 24
 
@@ -116,27 +76,7 @@ review.
 | `edexcel-igcse-english-language-spoken-language-endorsement-plan-and-respond-practice` | edexcel igcse english (4EA1) | practice-questions | UNVERIFIED | 1 |
 | `edexcel-igcse-english-language-spoken-language-endorsement-responding-and-moderation` | edexcel igcse english (4EA1) | revision-notes | UNVERIFIED | 1 |
 
-## Farhat ul Ain Sehgal (`farhat-ul-ain-sehgal`) — 2
-
-| Resource | Course | Type | Verification | Also eligible |
-| --- | --- | --- | --- | --- |
-| `aqa-a-level-chemistry-7405-rate-equations-practice` | aqa a-level chemistry (7405) | practice-questions | UNVERIFIED | 1 |
-| `aqa-a-level-chemistry-7405-rate-equations` | aqa a-level chemistry (7405) | study-guides | UNVERIFIED | 1 |
-
-## Nouman Ahmed (`nouman-ahmed`) — 2
-
-| Resource | Course | Type | Verification | Also eligible |
-| --- | --- | --- | --- | --- |
-| `aqa-a-level-chemistry-7405-rate-equations-practice` | aqa a-level chemistry (7405) | practice-questions | UNVERIFIED | 1 |
-| `aqa-a-level-chemistry-7405-rate-equations` | aqa a-level chemistry (7405) | study-guides | UNVERIFIED | 1 |
-
-## Harris Khan (`harris-khan`) — 1
-
-| Resource | Course | Type | Verification | Also eligible |
-| --- | --- | --- | --- | --- |
-| `aqa-a-level-computer-science-7517-big-data-revision-notes` | aqa a-level computer-science (7517) | revision-notes | UNVERIFIED | 0 |
-
-## No eligible teacher — 1
+## No eligible teacher — 0
 
 These pages have no designated reviewer whose profile covers their board(s) and subject.
 Signing them off needs a teacher profile to be updated (or a new reviewer designated)
@@ -146,4 +86,4 @@ is not a review and does not change their status.
 
 | Resource | Course | Type | Verification | Also eligible |
 | --- | --- | --- | --- | --- |
-| `aqa-gcse-psychology-8182-data-handling-practice` | aqa gcse psychology (8182) | practice-questions | UNVERIFIED | 0 |
+
