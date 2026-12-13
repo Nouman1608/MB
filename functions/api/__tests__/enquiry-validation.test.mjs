@@ -578,3 +578,47 @@ test('validateEnquiry: schools strips header-injection characters and drops unkn
 test('validateEnquiry: the older school kind still validates (translated pages, cached forms)', () => {
   assert.equal(validateEnquiry('school', { ...schoolsBase, role: 'Teacher', message: 'Hello' }).ok, true);
 });
+
+// ---- Checklist invitations (owner brief, 11 Dec 2026) ----
+const checklistTrial = (extra = {}) => ({
+  name: 'Sam Test', phone: '7700 900123', phoneCountry: 'GB', country: 'United Kingdom',
+  subject: 'A Level Chemistry (7405)', board: 'aqa', format: 'one-to-one', course: 'aqa/a-level/chemistry',
+  source: 'resource', resourceId: 'aqa-7405-checklist', placement: 'top', ...extra,
+});
+
+test('trial: an allow-listed checklist resource id and placement are kept', () => {
+  const r = validateEnquiry('trial', checklistTrial());
+  assert.equal(r.ok, true);
+  assert.equal(r.data.resourceId, 'aqa-7405-checklist');
+  assert.equal(r.data.placement, 'top');
+  assert.equal(r.data.source, 'resource');
+  assert.equal(r.data.country, 'United Kingdom');
+});
+
+test('trial: unknown resource ids and placements are dropped, never rejected; a placement needs a resource', () => {
+  const unknown = validateEnquiry('trial', checklistTrial({ resourceId: 'made-up', placement: 'middle' }));
+  assert.equal(unknown.ok, true);
+  assert.equal(unknown.data.resourceId, undefined);
+  assert.equal(unknown.data.placement, undefined);
+  const orphan = validateEnquiry('trial', checklistTrial({ resourceId: '', placement: 'bottom' }));
+  assert.equal(orphan.ok, true);
+  assert.equal(orphan.data.placement, undefined);
+});
+
+test('trial: a failed attempt keeps the attribution for the corrected resend', () => {
+  const bad = validateEnquiry('trial', checklistTrial({ phone: '12' }));
+  assert.equal(bad.ok, false);
+  assert.ok(bad.errors.phone);
+  const fixed = validateEnquiry('trial', checklistTrial({ placement: 'bottom' }));
+  assert.equal(fixed.ok, true);
+  assert.equal(fixed.data.placement, 'bottom');
+});
+
+test('renderEmailBody: enquiry ID and attribution lead the trial email; unknown when not established', () => {
+  const r = validateEnquiry('trial', checklistTrial({ placement: 'bottom' }));
+  const body = renderEmailBody('trial', r.data, { enquiryId: 'MB-261211-ABCDEF' });
+  assert.match(body, /^Free trial class request via marlbridge.com\n\nEnquiry ID: MB-261211-ABCDEF\nAttribution: AQA 7405 checklist \/ bottom\n/);
+  const plain = validateEnquiry('trial', checklistTrial({ resourceId: '', placement: '' }));
+  assert.match(renderEmailBody('trial', plain.data), /Attribution: unknown/);
+  assert.doesNotMatch(renderEmailBody('tutoring', { name: 'A', email: 'a@b.co', country: 'UK', message: 'hi' }), /Attribution/);
+});
