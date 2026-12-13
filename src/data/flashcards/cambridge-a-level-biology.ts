@@ -66,7 +66,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: '9700',
   syllabusSeries: 'For examination in 2025, 2026 and 2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Cell structure

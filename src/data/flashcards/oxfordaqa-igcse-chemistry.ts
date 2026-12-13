@@ -51,7 +51,7 @@ export const DECK_OXFORDAQA_IGCSE_CHEMISTRY: FlashcardDeck = {
   syllabusCode: '9202',
   syllabusSeries: 'Version 6.2, for exams May/June 2018 onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Atomic structure and the periodic table
@@ -226,6 +226,7 @@ export const DECK_OXFORDAQA_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Moles of HCl in 25.0 cm³ of 2.00 mol/dm³ hydrochloric acid', b: '2.00 × (25.0 ÷ 1000) = 0.0500 mol' },
       { n: 3, f: '25.0 cm³ of 0.0500 mol/dm³ H₂SO₄ neutralises 20.0 cm³ of NaOH (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O). Concentration of NaOH?', b: 'H₂SO₄: 1.25 × 10⁻³ mol → NaOH: 2.50 × 10⁻³ mol (1 : 2).\n2.50 × 10⁻³ ÷ 0.0200 = 0.125 mol/dm³' },
       { n: 4, f: 'Which titres are used to calculate the mean?', b: 'Only concordant titres (within 0.10 cm³ of each other). Leave out the rough titre.' },
+      { n: 5, f: 'Convert 0.125 mol/dm³ sodium hydroxide (Mr 40) into g/dm³', b: '0.125 × 40 = 5.00 g/dm³. To go from mol/dm³ to g/dm³ multiply by Mr; to go back, divide by Mr.', src: 'oxfordaqa-igcse-chemistry-9202-molar-concentrations-revision-notes' },
     ]),
 
     // 7 Trends within the periodic table
@@ -291,6 +292,7 @@ export const DECK_OXFORDAQA_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Three types of exothermic reaction, and two everyday uses', b: 'Combustion, many oxidation reactions (e.g. rusting) and neutralisation.\nUses: self-heating cans and hand warmers.' },
       { n: 3, f: 'A type of endothermic reaction, and an everyday use', b: 'Thermal decomposition (e.g. calcium carbonate → calcium oxide + carbon dioxide).\nUse: sports injury packs that go cold (e.g. ammonium nitrate dissolving in water).' },
       { n: 4, f: 'Hydrated copper sulfate ⇌ anhydrous copper sulfate + water: colours and energy changes', b: 'Heating: blue → white, endothermic.\nAdding water: white → blue and it gets hot, exothermic. The same amount of energy is transferred each way.' },
+      { n: 5, f: 'How can observations show whether a reaction is exothermic or endothermic?', b: 'Thermometer rises: exothermic, ΔH negative. Thermometer falls: endothermic, ΔH positive. A reaction that continues only while heated is endothermic; one that keeps going once started is exothermic, even if a flame was needed to start it.', src: 'oxfordaqa-igcse-chemistry-9202-exothermic-and-endothermic-reactions-revision-notes' },
     ]),
     ...sub(T9, 'calculating-and-explaining-energy-change-9202', '3.9.2', [
       { n: 1, f: 'Q = mcΔT: what each symbol means, with units', b: 'Q: energy transferred (J). m: mass of water or solution heated (g) — not the fuel. c: specific heat capacity (4.2 J/g °C for water). ΔT: temperature change (°C).' },

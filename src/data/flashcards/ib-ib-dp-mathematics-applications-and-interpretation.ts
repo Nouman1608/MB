@@ -65,7 +65,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Your GDC shows 6.1E−4. How do you write it in an answer?", b: "6.1 × 10⁻⁴. Never write calculator notation such as 6.1E−4 as a final answer." },
       { n: 3, f: "Calculate (6 × 10⁵) × (3 × 10⁻²) in standard form", b: "Multiply the numbers and add the powers: 18 × 10³ = 1.8 × 10⁴." },
       { n: 4, f: "Why estimate before accepting a GDC answer such as (4.8 × 10⁶) ÷ (1.6 × 10⁻³)?", b: "To catch keying errors. 4.8 ÷ 1.6 = 3 and 10⁶ ÷ 10⁻³ = 10⁹, so the answer should be about 3 × 10⁹, not 3 × 10³." },
-      { n: 5, f: 'Calculate (2.4 × 10³) ÷ (8 × 10⁻²) in standard form', b: 'Divide the numbers and subtract the powers: 0.3 × 10⁵. Then adjust so that 1 ≤ a < 10: 3 × 10⁴.' },
+      { n: 5, f: 'Calculate (2.4 × 10³) ÷ (8 × 10⁻²) in standard form', b: 'Divide the numbers and subtract the powers: 0.3 × 10⁵. Then adjust so that a is at least 1 and less than 10: 3 × 10⁴.' },
     ]),
     ...sub(NUM, `${P}1-2`, '1.2', [
       { n: 1, f: "Arithmetic sequence: nth term formula", b: "uₙ = u₁ + (n − 1)d\nu₁ is the first term, d the common difference, n the term number." },
@@ -80,7 +80,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Geometric series: sum of the first n terms", b: "Sₙ = u₁(rⁿ − 1)/(r − 1), for r ≠ 1." },
       { n: 3, f: "A salary starts at £30 000 and rises 4% a year. Which power of 1.04 gives the salary in year 10?", b: "1.04⁹: u₁₀ = 30 000 × 1.04⁹ = £42 699.35. Using 1.04¹⁰ puts the answer one year out." },
       { n: 4, f: "Find S₆ for the geometric sequence with u₁ = 3 and r = 2", b: "S₆ = 3(2⁶ − 1)/(2 − 1) = 3 × 63 = 189." },
-      { n: 5, f: 'A geometric sequence has u₁ = 2 and r = 3. Which term is the first to exceed 1000?', b: 'Solve 2 × 3ⁿ⁻¹ > 1000 with a GDC table or graph: u₆ = 486 and u₇ = 1458, so the 7th term is the first to exceed 1000.' },
+      { n: 5, f: 'A geometric sequence has u₁ = 2 and r = 3. Which term is the first to exceed 1000?', b: 'Find where 2 × 3ⁿ⁻¹ first exceeds 1000 with a GDC table or graph: u₆ = 486 and u₇ = 1458, so the 7th term is the first to exceed 1000.' },
     ]),
     ...sub(NUM, `${P}1-4`, '1.4', [
       { n: 1, f: "Compound interest formula, and what each letter means", b: "FV = PV × (1 + r/(100k))^(kn)\nPV present value, FV future value, r the annual rate (%), k compounding periods per year (1, 2, 4 or 12), n the number of years." },
@@ -528,7 +528,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "For f(x) = x² − 8x + 3, state where f is increasing", b: "f′(x) = 2x − 8 > 0, so x > 4." },
       { n: 3, f: "Reading the graph of y = f′(x): what does it tell you about f?", b: "Where f′ is above the x-axis, f is increasing; below, f is decreasing. Where f′ crosses zero, f has a stationary point." },
       { n: 4, f: "Common error when stating where a function is increasing", b: "Giving points instead of intervals, or the wrong inequality direction. Answer with an interval such as x > 4." },
-      { n: 5, f: 'f′(x) = 3x² − 12. On which interval is f decreasing?', b: 'f is decreasing where f′(x) < 0: 3x² < 12, so x² < 4, giving −2 < x < 2.' },
+      { n: 5, f: 'f′(x) = 3x² − 12. On which interval is f decreasing?', b: 'f is decreasing where f′(x) is negative: 3x² − 12 is below 0 when x² is below 4, so for x strictly between −2 and 2.' },
     ]),
     ...sub(CAL, `${P}5-3`, '5.3', [
       { n: 1, f: "Derivative of f(x) = axⁿ", b: "f′(x) = anxⁿ⁻¹, for integer n. The derivative of a constant is 0, and sums are differentiated term by term." },
@@ -564,7 +564,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "P(x) = −2x² + 120x − 1000. Find the maximum profit", b: "P′(x) = −4x + 120 = 0 gives x = 30. P′ changes from + to −, so it is a maximum: P(30) = 800." },
       { n: 3, f: "Optimisation: two checks before you give the answer", b: "Justify that the stationary point is a maximum or minimum (sign of the derivative or a graph), and compare with the end points of the domain if one is given." },
       { n: 4, f: "Optimisation: when should you round?", b: "Only at the end. Keep x unrounded (store it in the GDC) when substituting to find the optimal value." },
-      { n: 5, f: 'Open box: squares of side x cm are cut from the corners of a 20 cm square sheet. Find V(x), its domain and the best x', b: 'V = x(20 − 2x)² = 4x³ − 80x² + 400x, for 0 < x < 10. V′ = 12x² − 160x + 400 = 0 gives x = 10/3 (x = 10 is outside the domain), so the maximum volume is 592.6 cm³.' },
+      { n: 5, f: 'Open box: squares of side x cm are cut from the corners of a 20 cm square sheet. Find V(x), its domain and the best x', b: 'V = x(20 − 2x)² = 4x³ − 80x² + 400x, for x between 0 and 10. V′ = 12x² − 160x + 400 = 0 gives x = 10/3 (x = 10 is outside the domain), so the maximum volume is 592.6 cm³.' },
     ]),
     ...sub(CAL, `${P}5-8`, '5.8', [
       { n: 1, f: "Trapezoidal rule", b: "Area ≈ (h/2)[y₀ + yₙ + 2(y₁ + … + yₙ₋₁)], where h = (b − a)/n and n is the number of equal strips." },
