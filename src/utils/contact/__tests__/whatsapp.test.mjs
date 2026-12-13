@@ -27,6 +27,13 @@ test('URL-encodes the whole message and keeps the number', () => {
   assert.doesNotMatch(href.split('?text=')[1], /[ &?#%](?![0-9A-F]{2})/);
 });
 
+test('an authored full message is used as it is, blank still editable', () => {
+  const text = 'Hi Marlbridge, I found the AQA A Level Chemistry revision checklist (7405) and would like a free trial. The topic I’d like help with is ___.';
+  assert.equal(whatsappMessage({ text, interest: 'ignored' }), text);
+  assert.equal(new URL(whatsappHref('923239149918', { text })).searchParams.get('text'), text);
+  assert.equal(whatsappMessage({ text: '   ', about: 'about a free trial class' }), "Hi Marlbridge, I'd like to ask about a free trial class");
+});
+
 test('long titles are shortened on a word boundary', () => {
   const t = tidy('word '.repeat(40), 30);
   assert.ok(t.length <= 31 && t.endsWith('…'));

@@ -70,8 +70,25 @@ interface Props {
   whatsappInterest?: string;
   /** WhatsApp prefill: the page the visitor writes from. */
   pageTitle?: string;
+  /**
+   * Checklist invitations (owner brief, 11 Dec 2026) -- the end-of-checklist
+   * box for a checklist listed in src/data/checklist-invites.ts: its own
+   * heading and line, the trial button, a secondary WhatsApp link with an
+   * authored, editable message, and the regional fees and times links BELOW
+   * the actions. The visitor's time zone still picks the local line, but
+   * never reorders the two actions.
+   */
+  invite?: {
+    heading: string;
+    body: string;
+    button: string;
+    whatsappLabel: string;
+    whatsappText: string;
+    resourceId: string;
+    placement: 'bottom';
+  };
 }
-const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle } = Astro.props;
+const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle, invite } = Astro.props;
 
 // D-405 -- the UK line names GCSE/A Level, evening UK times and the set GBP group fee.
 const ukRow = REGION_PRICING.find((r) => r.region === 'United Kingdom');
@@ -108,6 +125,26 @@ const MARKET_LINKS = [
     <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-small text-ink-mute underline decoration-whatsapp underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
   </div>
   <slot />
+</aside>
+) : invite ? (
+<aside data-tutoring-prompt data-checklist-invite={invite.placement} aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>
+  <h2 id="tutoring-prompt-heading" class="m-0 text-title font-semibold leading-snug text-navy-800">{invite.heading}</h2>
+  <p class="m-0 mt-3 max-w-[60ch] text-body leading-[1.6] text-ink-mute">{invite.body}</p>
+  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+    <a href={trialHref} data-cta={`checklist-trial-${invite.placement}`} data-resource-id={invite.resourceId} data-placement={invite.placement} class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">{invite.button}</a>
+    <a href={waLink(site.whatsapp.number, { text: invite.whatsappText })} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location={`checklist_whatsapp_${invite.placement}`} data-page-context={invite.resourceId} class="inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-whatsapp underline-offset-4 hover:text-teal-700">{invite.whatsappLabel}</a>
+  </div>
+  {MARKET_LINKS.filter((m) => m.local).map((m) => (
+    <p data-market-local={m.slug} hidden class="m-0 mt-4 max-w-[60ch] text-small leading-[1.6] text-ink">
+      {m.local} <a href={m.href} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">See {m.name} fees and times</a>.
+    </p>
+  ))}
+  <p data-market-list class="m-0 mt-4 text-small leading-[1.6] text-ink-mute">
+    Local fees and class times:{' '}
+    {MARKET_LINKS.map((m, i) => (
+      <><a href={m.href} class="underline decoration-rule underline-offset-2 hover:text-teal-700">{m.name}</a>{i < MARKET_LINKS.length - 1 ? ' · ' : '.'}</>
+    ))}
+  </p>
 </aside>
 ) : (
 <aside data-tutoring-prompt aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>

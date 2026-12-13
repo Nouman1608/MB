@@ -58,6 +58,7 @@ import { TRIAL_SOURCES } from '../../../functions/_lib/enquiry-validation';
 import { DIAL_CODES, DIAL_OTHER } from '../../../functions/_lib/dial-codes';
 import LazyTurnstile from './LazyTurnstile.astro';
 import { whatsappHref } from '../../utils/contact/whatsapp';
+import { TRIAL_FORM_RESOURCES } from '../../data/checklist-invites';
 
 const BOARDS = [
   { value: 'not-sure', label: 'Not sure' },
@@ -102,7 +103,7 @@ const countryByDial = Object.fromEntries(DIAL_CODES
 // link matched the build-time allow-list, the script below also names that
 // course (authored data only, never what the visitor typed; D-149).
 const WA_FROM = 'Free trial class page';
-const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
+const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
 const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-small font-medium text-ink';
@@ -115,10 +116,13 @@ const labelCls = 'text-small font-medium text-ink';
   <input type="hidden" name="qualification" value="" data-trial-qualification />
   <input type="hidden" name="teacher" value="" data-trial-teacher />
   <input type="hidden" name="availability" value="" data-trial-availability />
+  <input type="hidden" name="resourceId" value="" data-trial-resource />
+  <input type="hidden" name="placement" value="" data-trial-placement />
   <div aria-hidden="true" class="pointer-events-none absolute start-0 top-0 h-px w-px overflow-hidden whitespace-nowrap opacity-0 [clip-path:inset(50%)]">
     <label for="trial-website">Website</label><input type="text" id="trial-website" name="website" tabindex={-1} autocomplete="off" />
   </div>
 
+  <h2 data-trial-resource-heading hidden class="m-0 -mb-4 text-title font-semibold leading-snug text-navy-800"></h2>
   <p data-trial-context hidden class="m-0 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-small text-navy-800"></p>
 
   {/* D-407 -- GA4: 3 of 15 visitors who left this form went to WhatsApp from
@@ -215,8 +219,8 @@ const labelCls = 'text-small font-medium text-ink';
       </div>
     </details>
     <details class="sm:col-span-2" data-message>
-      <summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
-      <label for="trial-message" class="sr-only">Message</label>
+      <summary data-trial-message-summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
+      <label for="trial-message" data-trial-message-label class="sr-only">Message</label>
       <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
     </details>
   </fieldset>
@@ -260,6 +264,7 @@ const labelCls = 'text-small font-medium text-ink';
     teachers: Record<string, string>;
     programToQual: Record<string, string>;
     sources: string[];
+    resources: Record<string, { course: string; heading: string; format: string; messageLabel: string; messagePlaceholder: string }>;
     dialByCountry: Record<string, string>;
     countryByDial: Record<string, string>;
     wa: { number: string; from: string };
@@ -388,6 +393,43 @@ const labelCls = 'text-small font-medium text-ink';
     const src = params.get('source') ?? '';
     if (data.sources.includes(src)) sourceIn.value = src;
     else if (teacherIn.value) sourceIn.value = 'teacher';
+
+    // ---- Checklist invitations (owner brief, 11 Dec 2026) ----
+    // Only a link with an allow-listed ?resource_id=, the resource's own
+    // ?course= and source=resource gets the checklist heading and defaults;
+    // every other link to this form behaves as before. The resource id and
+    // placement (top / bottom) are posted with the request and stay with it
+    // whatever the visitor changes below. ?format= still wins over the default.
+    const resourceId = params.get('resource_id') ?? '';
+    const resource = has(data.resources ?? {}, resourceId) ? data.resources[resourceId] : null;
+    const fromResource = Boolean(resource && resource.course === courseId && src === 'resource');
+    if (resource && fromResource) {
+      form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value = resourceId;
+      const placement = params.get('placement') ?? '';
+      if (placement === 'top' || placement === 'bottom') form.querySelector<HTMLInputElement>('[data-trial-placement]')!.value = placement;
+      const h = form.querySelector<HTMLElement>('[data-trial-resource-heading]')!;
+      h.textContent = resource.heading;
+      h.hidden = false;
+      if (fmt !== 'group' && fmt !== 'one-to-one') {
+        const r = form.querySelector<HTMLInputElement>(`input[name="format"][value="${resource.format}"]`);
+        if (r) r.checked = true;
+      }
+      // The existing optional message field, opened and asked as the topic question.
+      const det = form.querySelector<HTMLDetailsElement>('details[data-message]');
+      const msg = form.querySelector<HTMLTextAreaElement>('#trial-message');
+      if (det && msg) {
+        det.open = true;
+        form.querySelector<HTMLElement>('[data-trial-message-summary]')!.textContent = `${resource.messageLabel} (optional)`;
+        form.querySelector<HTMLElement>('[data-trial-message-label]')!.textContent = resource.messageLabel;
+        msg.placeholder = resource.messagePlaceholder;
+      }
+      notes.length = 0;
+      // (formatVal() is declared further down, so read the radio directly here.)
+      ctx.textContent = form.querySelector<HTMLInputElement>('input[name="format"]:checked')?.value === 'one-to-one'
+        ? 'We have filled in the course and one-to-one for you; you can change the format or anything else below. After you send this, we confirm the trial time with you.'
+        : 'We have filled in the course for you; you can change anything below. After you send this, we confirm the trial time with you.';
+      ctx.hidden = false;
+    }
     if (notes.length) {
       ctx.textContent = `You're asking about a free trial class for ${notes.join(' ')}. You can change anything below.`;
       ctx.hidden = false;
@@ -531,6 +573,11 @@ const labelCls = 'text-small font-medium text-ink';
           enquiry_kind: 'trial',
           trial_source: sourceIn.value || 'trial-page',
           format: formatVal() || 'help-me-decide',
+          // Checklist invitations: authored ids only (never the topic typed in the message).
+          ...(form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value ? {
+            resource_id: form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value,
+            placement: form.querySelector<HTMLInputElement>('[data-trial-placement]')!.value || 'unknown',
+          } : {}),
         });
         form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((i) => { i.disabled = true; });
         return;

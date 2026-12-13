@@ -31,7 +31,12 @@ import {
   onRequestGet as onSearchDemandGet,
   onRequestPost as onSearchDemandPost,
 } from '../../functions/api/admin/search-demand.ts';
+import {
+  onRequestGet as onAdmissionsGet,
+  onRequestPost as onAdmissionsPost,
+} from '../../functions/api/admin/admissions.ts';
 import { runGscRefresh, type D1Database } from '../../functions/_lib/gsc-refresh.ts';
+import type { AdmissionsDb } from '../../functions/_lib/admissions.ts';
 import { applyConsentRegion } from './consent-region.ts';
 import { onSubscribePost, onSubscribeConfirm, onUnsubscribe } from '../../functions/api/subscribe.ts';
 import { onWorkshopRegisterPost } from '../../functions/api/workshop-register.ts';
@@ -55,14 +60,18 @@ interface Env {
    * D-125 -- D1 binding for the live Search Console demand-engine
    * snapshot store (mb-search-demand). See wrangler.jsonc's
    * d1_databases entry and functions/_lib/gsc-refresh.ts.
+   * D-561 -- the same database also holds the admissions log, which uses the
+   * statement methods (run/first/all) declared in functions/_lib/admissions.ts.
    */
-  DB?: D1Database;
+  DB?: D1Database & AdmissionsDb;
   /** D-286 -- revision emails (newsletter). Not set yet: the endpoint fails closed (503). */
   RESEND_CONTACTS_API_KEY?: string;
   SUBSCRIBE_SIGNING_SECRET?: string;
   RESEND_NEWSLETTER_SEGMENT_ID?: string;
-  /** D-295 -- owner-set secret guarding /api/admin/search-demand. */
+  /** D-295 -- owner-set secret guarding /api/admin/search-demand (and, D-561, /api/admin/admissions). */
   ADMIN_API_KEY?: string;
+  /** D-561 -- GA4 Measurement Protocol secret for the one trial_booked event per confirmed booking. */
+  GA4_API_SECRET?: string;
 }
 
 /**
@@ -181,6 +190,12 @@ export default {
     }
 
     const route = stripSlash(pathname);
+    // D-561 -- the admissions log (admin key required; see the handler).
+    if (route === '/api/admin/admissions') {
+      if (request.method === 'GET') return onAdmissionsGet({ request, env });
+      if (request.method === 'POST') return onAdmissionsPost({ request, env });
+      return METHOD_NOT_ALLOWED();
+    }
     if (route === '/api/subscribe') {
       return request.method === 'POST' ? onSubscribePost({ request, env }) : METHOD_NOT_ALLOWED();
     }
