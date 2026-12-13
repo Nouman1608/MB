@@ -80,6 +80,9 @@ const subSec = (topic: string, specs: (Spec & { s: string })[]): Flashcard[] =>
 const BA = 'ocr-gcse-business-business-activity-revision-notes';
 const PEO = 'ocr-gcse-business-people-revision-notes';
 const INF = 'ocr-gcse-business-influences-on-business-and-the-interdependent-nature-of-business-revision-notes';
+const MKT = 'ocr-gcse-business-marketing-revision-notes';
+const OPS = 'ocr-gcse-business-operations-revision-notes';
+const FIN = 'ocr-gcse-business-finance-revision-notes';
 
 export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
   boardSlug: 'ocr',
@@ -88,7 +91,7 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
   syllabusCode: 'J204',
   syllabusSeries: 'Version 2.0 (January 2026), for first assessment in 2019',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // Business 1 (J204/01): business activity, marketing and people
@@ -109,6 +112,16 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
       { n: 14, s: '1.5', f: "How can stakeholders affect a business?", b: "Customers stop buying, employees leave, suppliers change terms. Interests often conflict, such as wages versus profit, or growth versus community peace.", src: BA },
       { n: 15, s: '1.6', f: "The four routes to organic growth, and how organic compares with external growth", b: "Increasing output, gaining new customers, new products, winning market share. Organic growth is slower, cheaper and easier to control; external growth is faster but costs more, and the businesses may not fit together." },
       { n: 16, s: '1.6', f: "Merger, takeover, and horizontal, vertical and diversification growth", b: "Merger: two firms agree to combine. Takeover: one firm buys another.\nHorizontal: same stage of production. Vertical backward: buy a supplier; forward: buy a customer or retailer. Diversification: a new market or product (a brewer buying a hotel)." },
+      { n: 17, s: '1.2', f: "Business plan", b: "A written document setting out the business idea, its market, the resources it needs and how it will be financed.", src: BA },
+      { n: 18, s: '1.2', f: "Why does a lender or investor want to see a business plan?", b: "It shows the owner has thought the idea through. Lenders and investors use it to judge whether the business is viable and how risky it is, which makes backing more likely.", src: BA },
+      { n: 19, s: '1.2', f: "How does writing a business plan reduce risk for the entrepreneur?", b: "Weak points and costly mistakes show up on paper, while they are still cheap to fix, before money has been spent on the business.", src: BA },
+      { n: 20, s: '1.2', f: "How do you answer 'How useful is a business plan?'", b: "Give a benefit (such as help in obtaining finance), a limit (forecasts may be wrong) and a judgement for this stage: most useful when starting up or seeking finance, less useful if it is never revisited." },
+      { n: 17, s: '1.5', f: "Stakeholder", b: "Someone, or a group, with a stake in a business, either because the business affects them or because they can influence it.", src: BA },
+      { n: 18, s: '1.5', f: "A food producer starts a night shift. How are different stakeholders affected?", b: "Owners gain more output, employees gain extra hours and suppliers gain bigger orders, but neighbours suffer lorry noise. One decision helps some stakeholders and harms others.", src: BA },
+      { n: 19, s: '1.5', f: "The four steps for answering a stakeholder question", b: "1. Choose the stakeholder named. 2. State its interest. 3. Show how the decision helps or harms it. 4. Say which stakeholder matters most in this case and why.", src: BA },
+      { n: 17, s: '1.6', f: "Organic growth and external growth: definitions", b: "Organic growth is growth from within, using the business's own resources. External growth is growth by joining with another business, through a merger or a takeover.", src: BA },
+      { n: 18, s: '1.6', f: "Output rises from 8,000 to 10,200 jars a month. Calculate the percentage growth.", b: "Percentage growth = (new − old) ÷ old × 100 = (10,200 − 8,000) ÷ 8,000 × 100 = 27.5%.", src: BA },
+      { n: 19, s: '1.6', f: "How do you evaluate a choice between organic and external growth?", b: "Compare speed, cost, risk and control, then link the choice to the business's objective, such as market share or survival. Note that staff may resist a merger, and a takeover may be unwelcome to the target." },
     ]),
     ...subSec('marketing-ocr-gcse-business', [
       { n: 1, s: '2.1', f: "The three purposes of marketing named in the J204 specification", b: "Identify and understand customers; inform customers; increase sales." },
@@ -127,6 +140,10 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
       { n: 14, s: '2.4', f: "Loss leader versus promotional price", b: "A loss leader is one item sold below cost to draw shoppers in. A promotional price is a temporary cut to an ordinary product." },
       { n: 15, s: '2.4', f: "Place: digital versus physical distribution channels", b: "Physical: shop, market stall; customers can see and touch the product. Digital: website, app, online marketplace; reaches further." },
       { n: 16, s: '2.4', f: "Why must the four Ps fit together? Give an example of a clash.", b: "All four should send one message to the chosen segment. Clash: a premium gym with a high fee that advertises large discounts and fills the building with cheap equipment; the price and product signals disagree." },
+      { n: 17, s: '2.3', f: "Market segmentation", b: "Splitting a market into groups of customers who share characteristics, so the business can target the groups it wants rather than everyone.", src: MKT },
+      { n: 18, s: '2.3', f: "Give an example of segmenting by age, gender, income and location", b: "Age: cheap phone plans for teenagers. Gender: a razor range designed for women. Income: a budget and a luxury range of the same item. Location: warm coats in northern towns, sun cream in coastal resorts." },
+      { n: 19, s: '2.3', f: "Explain how segmenting by lifestyle could help a gym", b: "Lifestyle groups, such as people who train daily, want different classes and opening hours. The gym can design and advertise its offer for the group it targets.", src: MKT },
+      { n: 20, s: '2.3', f: "A stall sells energy bars to marathon runners. How does the segment shape its marketing mix?", b: "The segment is chosen by lifestyle, so the stall can advertise in a running magazine (promotion) and sell at race events (place), with product and price suited to serious runners." },
     ]),
     ...subSec('people-ocr-gcse-business', [
       { n: 1, s: '3.1', f: "Purpose of the human resources function", b: "To identify and meet the human resource needs of a business: how many staff, which skills and when, then recruiting, selecting, motivating, training and keeping them." },
@@ -145,6 +162,21 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
       { n: 14, s: '3.5', f: "Why do motivation and staff retention matter?", b: "Motivation brings better performance and helps retention. Retained staff already know the business and its customers, and the business saves the time and expense of recruiting replacements." },
       { n: 15, s: '3.6', f: "Induction, on-the-job and off-the-job training", b: "Induction: an introduction to the business; quick settling in. On-the-job: learn while working; cheap and relevant, but slower output and bad habits can pass on. Off-the-job: learn away from work; specialist, but costly and time away." },
       { n: 16, s: '3.7', f: "The four areas of employment law named in the specification", b: "Discrimination, the right to a contract, holidays and hours of work. Describe the impact in general terms: higher admin and training costs, set against fairer treatment and a stronger reputation." },
+      { n: 17, s: '3.1', f: "A bike repair shop expects a busy summer. How does HR identify and meet the need?", b: "Identify: spot the need for a second mechanic in May, not in July. Meet: recruit, select and train that mechanic so they are ready before the rush.", src: PEO },
+      { n: 18, s: '3.1', f: "What goes wrong if HR gets the number or timing of staff wrong?", b: "Hiring too late delays jobs because there are not enough skilled people. Hiring too many raises wage costs. HR must get the number, the skills and the timing right." },
+      { n: 19, s: '3.1', f: "Why does HR need to know the business's forecast orders?", b: "Staff needs follow demand. If a kitchen maker expects orders to rise in spring, HR must plan for extra fitters by April so they can be advertised for, selected and trained in time." },
+      { n: 20, s: '3.1', f: "Answering a case-study question on the purpose of HR", b: "State the staffing need (how many, which skills, when), link it to the business in the stem, give the HR action that meets it, then explain the effect on output, service or costs." },
+      { n: 21, s: '3.3', f: "Why does good communication matter to a business?", b: "Staff know what to do, there are fewer errors, decisions are better and customers are served well. Poor communication causes delays, mistakes and lost sales.", src: PEO },
+      { n: 22, s: '3.3', f: "Weaknesses of letter, email and text as methods of communication", b: "Letter: slow and costly. Email: may be unread or ignored, and its tone is easily misjudged. Text: little room for detail and informal, so unsuited to formal matters." },
+      { n: 23, s: '3.3', f: "Weaknesses of phone, meetings, social media and websites", b: "Phone: no written record unless notes are taken. Meeting or presentation: takes time and costs working hours. Social media: public and must be monitored. Website: needs updating and is one-way without contact tools." },
+      { n: 24, s: '3.6', f: "Why do businesses train their staff? (five reasons)", b: "Development of the business, improved productivity, skill shortages, better customer service, and motivation and retention. Link the reason to the business in the case.", src: PEO },
+      { n: 25, s: '3.6', f: "Training versus staff development", b: "Training is for the current job. Development looks wider, building skills for the future through vocational and academic qualifications and apprenticeships.", src: PEO },
+      { n: 26, s: '3.6', f: "Benefits of staff development to employees and to the business", b: "Employees: new skills and qualifications, better promotion chances, more confidence. Business: a more skilled workforce, senior roles easier to fill from within, higher motivation and retention.", src: PEO },
+      { n: 27, s: '3.6', f: "Six staff attend a two-day course at £180 each. Lost output is £95 per person per day. What is the total cost?", b: "Fees: 6 × £180 = £1,080. Lost output: 6 × 2 × £95 = £1,140. Total cost = £2,220. Weigh it against the savings expected, and the risk that trained staff leave." },
+      { n: 28, s: '3.7', f: "How does anti-discrimination law affect recruitment?", b: "The business must advertise, shortlist, select and promote on ability to do the job, not on personal characteristics, so adverts and interview questions need care.", src: PEO },
+      { n: 29, s: '3.7', f: "The right to a contract and paid holidays: what each means for a business", b: "Contract: the terms of employment must be set out for each employee. Holidays: employees have paid holiday, which the business must plan for in its staffing.", src: PEO },
+      { n: 30, s: '3.7', f: "Rules on hours of work: the impact on a business", b: "Rules on working hours and rest limit what a business can ask of its staff, so it cannot simply demand any hours and must plan its rotas around them.", src: PEO },
+      { n: 31, s: '3.7', f: "Costs of complying with employment law, and the risk of breaking it", b: "Compliance means training managers, keeping records and adjusting rotas, which raises costs, but brings fairer treatment and a better reputation. Breaking the law risks penalties." },
     ]),
 
     // Business 2 (J204/02): operations, finance and influences on business
@@ -165,6 +197,14 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
       { n: 14, s: '4.6', f: "The four parts of procurement", b: "Identifying goods and services to buy; choosing suppliers; ordering goods and services; receiving deliveries from suppliers." },
       { n: 15, s: '4.6', f: "Impact of logistical and supply decisions on a business", b: "Time (delays hold up production or orders), length of supply chain (more links, more delay and risk), reliability of supply (stock-outs), costs (lower prices may bring risk) and customer service (late deliveries lose trust)." },
       { n: 16, s: '4.6', f: "Supplier P charges £5.10 a unit and supplier R £4.80. For 2,000 units, how do you choose?", b: "P: 2,000 × £5.10 = £10,200. R: 2,000 × £4.80 = £9,600, saving £600. But if R delivers late more often, a stoppage could cost more than £600, so weigh price against reliability and quality." },
+      { n: 17, s: '4.4', f: "Consumer law, and its focus in the J204 specification", b: "Rules that protect people who buy goods and services. The specification focuses on the safety and satisfactory quality of goods, and on the reputation of the business.", src: OPS },
+      { n: 18, s: '4.4', f: "How does consumer law link to quality and customer service?", b: "Testing and checking become a legal necessity, not just good practice. A quality fault found late can cause returns, poor online reviews and a safety concern under consumer law.", src: OPS },
+      { n: 19, s: '4.4', f: "Beyond refunds, what can happen to a business that sells unsafe goods?", b: "It may face penalties or have to recall the product. Customers lose trust and go elsewhere, so its reputation and future sales suffer." },
+      { n: 20, s: '4.4', f: "How should you write about consumer law in a J204 answer?", b: "Keep to general terms. Explain the effect on safety, quality and reputation for the business in the case, rather than listing the names of laws.", src: OPS },
+      { n: 21, s: '4.5', f: "Which location factor is likely to dominate for which kind of business?", b: "Costs: businesses with tight margins. Proximity to market: shops, cafes and fresh goods. Labour: skilled trades and labour-intensive firms. Materials: firms using heavy or bulky inputs.", src: OPS },
+      { n: 22, s: '4.5', f: "Site 1: rent £1,900, wages 6 × £1,700, transport £700. Site 2: rent £2,600, wages 6 × £1,500, transport £500. Which costs less a month?", b: "Site 1: £1,900 + £10,200 + £700 = £12,800. Site 2: £2,600 + £9,000 + £500 = £12,100. Site 2 is £700 cheaper, so cost favours Site 2.", src: OPS },
+      { n: 23, s: '4.5', f: "What do the cost totals for two sites leave out?", b: "Non-cost factors such as customer convenience, staff skills and room to grow. Ask whether the labour at the cheaper site is skilled enough and whether customers are easy to reach.", src: OPS },
+      { n: 24, s: '4.5', f: "A cabinet maker's site near its timber costs £5,500 a month less than a site near its customers. Is the cheaper site always right?", b: "Not always. Being near materials cuts inbound transport, but being near customers cuts delivery costs and time. The dearer site is worth it only if customers value speed enough to pay more." },
     ]),
     ...subSec('finance-ocr-gcse-business', [
       { n: 1, s: '5.1', f: "Purpose of the finance function", b: "To provide financial information and to support business planning and decision making. What finance reports affects the other functions: tight cash can limit marketing and recruitment; strong profit can allow expansion." },
@@ -183,6 +223,10 @@ export const DECK_OCR_GCSE_BUSINESS: FlashcardDeck = {
       { n: 14, s: '5.5', f: "Cash versus profit, and why cash matters", b: "Cash is money actually received and paid; profit is revenue minus costs for a period. Cash provides liquidity, so the business can meet short-term debts. A profitable business can run short of cash if customers pay later than bills are due." },
       { n: 15, s: '5.5', f: "Why a cash-flow forecast is useful, with an example", b: "It is a planning tool, anticipates periods of cash shortage, enables remedies to be put in place and provides targets.\nOpening £900, cash in £4,200, cash out £3,500: net cash flow £700, closing balance £1,600." },
       { n: 16, s: '5.5', f: "Remedies for a cash shortage", b: "An overdraft, longer trade credit from suppliers, chasing customers who owe money, delaying spending, or selling an asset. Choose the one that fits the size and length of the gap." },
+      { n: 17, s: '5.1', f: "What is the finance function?", b: "The part of a business that handles its money. It reports what the business earns, spends and owes, so that managers can plan and make decisions." },
+      { n: 18, s: '5.1', f: "Name three decisions managers cannot make sensibly without financial information", b: "Hiring staff, buying equipment and launching a product. Each depends on knowing what the business earns, spends and owes, and whether it can afford the change." },
+      { n: 19, s: '5.1', f: "Does the finance function work on its own?", b: "No. Its figures affect every other function, such as whether operations can buy new equipment, and the other functions' needs shape what finance has to report." },
+      { n: 20, s: '5.1', f: "How do you show why financial information is useful in an answer?", b: "Link it to a decision: financial information is useful because someone uses it to choose something, such as whether the business can afford a campaign or a new employee.", src: FIN },
     ]),
     ...subSec('influences-on-business-ocr-gcse-business', [
       { n: 1, s: '6.1', f: "Ethical consideration, and the ethical areas named in J204", b: "A question of right and wrong a business weighs in a decision. Areas: treatment of workers, suppliers and customers; sourcing of materials; marketing decisions.", src: INF },
