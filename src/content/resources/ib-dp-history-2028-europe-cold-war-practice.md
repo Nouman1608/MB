@@ -55,6 +55,12 @@ featured: false
 
 **9.** Discuss how historians disagree about responsibility for the origins of the Cold War in Europe. **[6]**
 
+**10.** Willy Brandt, West German chancellor from 1969 to 1974, followed a policy known as Ostpolitik.
+
+**(a)** State two agreements made as part of Ostpolitik. **[2]**
+
+**(b)** Explain two ways in which Ostpolitik contributed to détente in Europe. **[4]**
+
 ## Answers
 
 **1.** Any two: rebuild European economies; restore trade and stability; reduce the appeal of communism; create markets for American goods. One mark each. **[2]**
@@ -75,3 +81,6 @@ featured: false
 **8.** Up to 4. Both challenged Moscow's control (1); Tito, as a leader with his own partisan base, broke with Stalin in 1948 and kept power (1); Hungary's revolt in 1956 under Nagy tried to leave the Warsaw Pact and was crushed by Soviet troops (1); a judgement on why Yugoslavia succeeded, such as geography, lack of Soviet troops and Western support (1). **[4]**
 
 **9.** Up to 6: the traditional view blames Soviet expansion and Stalin's control of eastern Europe (2); the revisionist view stresses American economic aims and the Marshall Plan (2); post-revisionist views stress mutual misunderstanding and security fears (1); a reasoned judgement or explanation of why historians differ, for example access to Soviet archives (1). **[6]**
+
+**10. (a)** Any two: the Moscow Treaty with the USSR (1970); the Warsaw Treaty with Poland (1970), which accepted the Oder-Neisse line in practice; the Basic Treaty with East Germany (1972). Accept: the Four Power Agreement on Berlin (1971), which Ostpolitik encouraged. One mark each. **[2]**
+**(b)** Up to 4, two ways explained. By accepting the post-war borders, West Germany reduced Soviet and Polish fears of German revenge, which eased tension and helped prepare the way for the Helsinki Final Act of 1975 (2). Better relations with East Germany brought practical gains, such as easier transit to West Berlin and more family visits, and both German states joined the United Nations in 1973, so the German question became less of a flashpoint (2). Accept: Brandt's kneeling at the Warsaw Ghetto memorial in 1970 as a symbol of reconciliation, for which he gained wide respect and the Nobel Peace Prize in 1971. **[4]**
