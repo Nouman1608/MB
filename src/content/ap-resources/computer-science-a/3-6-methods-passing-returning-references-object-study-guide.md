@@ -253,6 +253,109 @@ public class Swapper
 - **"`==` compares the contents of two objects."** For objects, `==` compares references: whether they are the same object.
 - **"Private means no other object can read it."** Code inside the same class can read private members of another object of that class.
 
+## Worked example 3: two objects sharing a third, and a String parameter
+
+**Task.** An `Item` stores a reference to a `Tag`. Two items are built from the same tag. Predict the output.
+
+```java
+public class Tag
+{
+    private String label;
+
+    public Tag(String l)
+    {
+        label = l;
+    }
+
+    public void setLabel(String l)
+    {
+        label = l;
+    }
+
+    public String getLabel()
+    {
+        return label;
+    }
+}
+```
+
+```java
+public class Item
+{
+    private Tag tag;
+
+    public Item(Tag t)
+    {
+        tag = t;
+    }
+
+    public Tag getTag()
+    {
+        return tag;
+    }
+}
+```
+
+```java
+public static void shout(String s)
+{
+    s = s + "!";
+}
+```
+
+```java
+Tag g = new Tag("old");
+Item i1 = new Item(g);
+Item i2 = new Item(g);
+i1.getTag().setLabel("red");
+String w = "hi";
+shout(w);
+System.out.println(i2.getTag().getLabel() + " " + g.getLabel() + " " + w + " " + (i1.getTag() == i2.getTag()));
+```
+
+**Step 1.** `g` refers to one `Tag` object, T1, labelled `"old"`.
+
+**Step 2.** `new Item(g)` passes a copy of the reference in `g`. The constructor stores that copy in the instance variable `tag`. It does not copy the tag. So `i1.tag`, `i2.tag` and `g` all refer to T1. There are three references to one object.
+
+**Step 3.** `i1.getTag()` returns the reference stored in `i1`, which is a reference to T1. Calling `setLabel("red")` on it changes T1 itself. Every holder of a reference to T1 now sees `"red"`.
+
+**Step 4.** `shout(w)` gives the parameter `s` a copy of the reference to the `String` `"hi"`. The statement `s = s + "!"` builds a **new** `String` and points `s` at it. A `String` has no method that changes its own characters, and reassigning `s` does not touch `w`. So `w` is still `"hi"`.
+
+**Step 5.** The output is `red red hi true`. The first two values are `"red"` because the tag is shared, the third is unchanged, and the last comparison is `true` because both items hold the same reference.
+
+| Variable | Refers to | Label or value afterwards |
+|---|---|---|
+| `g` | T1 | `"red"` |
+| `i1.tag` | T1 | `"red"` |
+| `i2.tag` | T1 | `"red"` |
+| `w` | the String `"hi"` | `"hi"` |
+
+**Check.** The same rule operates in a constructor as in an ordinary method: an object reference that is passed in and stored is shared, not copied. If `Item` had been written to build `tag = new Tag(t.getLabel());`, each item would hold its own tag and `i2` would still show `"old"`. This is the reason a class that must protect its data builds a copy.
+
+## Reading the question
+
+Most questions on this topic show a method that takes an object, and ask what the caller sees after the call. Others show a method that returns an object, and ask whether a later change reaches the original. A few ask which statement compiles.
+
+Before you read the method body, write "reference copied" next to the call, and draw the caller's variable and the parameter pointing at one object. Then read each statement in the body and ask one question of it: does it use the parameter to **call a method on the object**, or does it **assign to the parameter**? The first changes the shared object, the second changes only the local variable.
+
+Typical traps:
+
+- Believing that `b = new Box(100);` inside a method replaces the caller's box.
+- Believing that an object passed to a method is safe from change because "Java passes copies". The copy is of the reference.
+- Forgetting that two instance variables in different objects can hold the same reference, as `i1` and `i2` did above.
+- Treating `String` like a mutable object. A `String` parameter can be reassigned but the caller's String is not altered.
+- Writing `other.items` from a different class and expecting it to compile.
+
+A strong written answer names the objects, for example "both variables refer to the same Tag", and says which statement did the changing. Saying "pass by reference" or "pass by value" alone does not earn credit unless you explain what the copied value is.
+
+## Check yourself
+
+1. A method receives a `Box b` and runs `b.addItem();`. Does the caller see a change? *Answer: yes, because the call acts on the shared object.*
+2. A method receives a `Box b` and runs `b = new Box(0);`. Does the caller's box change? *Answer: no, only the local parameter is redirected.*
+3. If a method returns its parameter `a`, how many objects exist after `Box r = m(a);`? *Answer: one; `r` and `a` are aliases.*
+4. How would you return an independent copy of a `Box`? *Answer: build a new one, such as `return new Box(a.getItems());`.*
+5. Why is `other.items` legal inside `Box` but not inside `Packer`? *Answer: private members are visible to code in the same class, and `other` is a `Box`.*
+
 ## Where this leads
 
 Reference behaviour returns in Unit 4: an array or an `ArrayList` of objects holds references, and an enhanced `for` loop variable is a copy of one. Next in Unit 3, [Class Variables and Methods](/advanced-course-resources/computer-science-a/3-7-class-variables-methods-study-guide/) adds `static`. Practise with the [practice questions](/advanced-course-resources/computer-science-a/3-6-methods-passing-returning-references-object-practice/), consult the [revision notes](/advanced-course-resources/computer-science-a/3-6-methods-passing-returning-references-object-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/3-6-methods-passing-returning-references-object-checklist/). To refresh primitives as parameters, see [Methods: How to Write Them](/advanced-course-resources/computer-science-a/3-5-methods-how-write-them-study-guide/).

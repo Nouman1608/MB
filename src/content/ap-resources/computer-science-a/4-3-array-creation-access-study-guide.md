@@ -230,6 +230,70 @@ System.out.println(words[0] + " " + words[1] + " " + words[2].length());
 - **"`int[] b = a;` copies the array."** It copies the reference. After `int[] a = {1, 2, 3}; int[] b = a; b[0] = 99;`, `a[0]` is also 99. The compiled program printed `99 3` for `a[0] + " " + b.length`, because both variables refer to one array.
 - **"The index must be a literal number."** Any `int` expression works, as long as the result is in range.
 
+## Worked example 3: passing an array to a method
+
+**Task.** Predict the output. The method changes an element of the array it receives and also changes its own copy of an `int` parameter.
+
+```java
+public static void bump(int[] a, int k)
+{
+    a[k] = a[k] + 10;
+    k = 0;
+}
+```
+
+```java
+int[] data = {5, 6, 7};
+int idx = 2;
+bump(data, idx);
+System.out.println(data[0] + " " + data[1] + " " + data[2] + " " + idx);
+
+int[] other = new int[data.length];
+other[0] = data[data.length - 1];
+other[data.length - 1] = data[0];
+System.out.println(other[0] + " " + other[1] + " " + other[2] + " " + data.length);
+```
+
+**Step 1.** `data` refers to an array holding `[5, 6, 7]`, and `idx` is 2.
+
+**Step 2.** In the call `bump(data, idx)`, the parameter `a` receives a copy of the **reference** in `data`, so `a` and `data` refer to the same array. The parameter `k` receives a copy of the **value** 2.
+
+**Step 3.** `a[k] = a[k] + 10;` works on index 2 of the shared array: 7 plus 10 is 17. The array is now `[5, 6, 17]`, and `data` sees that change because it is the same array.
+
+**Step 4.** `k = 0;` changes only the parameter. The variable `idx` in the calling code is still 2.
+
+**Step 5.** The first print is `5 6 17 2`.
+
+**Step 6.** `new int[data.length]` makes a fresh array of length 3, filled with zeros. `other[0] = data[data.length - 1];` stores `data[2]`, which is 17, so `other` becomes `[17, 0, 0]`. Then `other[data.length - 1] = data[0];` is `other[2] = 5;`, giving `[17, 0, 5]`. The second print is `17 0 5 3`.
+
+The compiled program printed both lines as stated.
+
+**Check.** A method can change the **contents** of an array it is given, because it holds a reference to the same array. It cannot change the caller's `int` variable, because it holds only a copy of the value.
+
+## Reading the question
+
+Array-access questions are usually trace questions. You get a few lines that create an array, assign to some elements (sometimes with an index that is itself an expression), and print some others. The command words are "what is printed", "what are the contents of the array after the code executes", and "which line causes a run-time error".
+
+Work in a row of boxes, as in Figure 1, and redraw the whole row after every assignment. Do not keep the array in your head. Evaluate the right-hand side first, then the index on the left, then store.
+
+Typical traps:
+
+- Off-by-one reasoning. In an array of length 6 the last index is 5, so `values[6]` is a run-time error even though the code compiles.
+- Treating a `new` array of `String` as holding empty strings. It holds `null`, and calling a method on it throws an exception.
+- Missing an alias. After `int[] b = a;` a change through `b` is visible through `a`.
+- Writing `length()` for an array, or `length` for a `String`. They are not interchangeable.
+- Confusing the index with the value stored there when an expression such as `w[w[0]]` appears.
+
+Separate **compile-time** from **run-time** failures in your answer. A misspelled name or a wrong type is a compile-time error. An index outside the valid range is only found when that line runs, so the lines before it still execute and may print.
+
+## Check yourself
+
+1. What does `new double[4]` hold? *Answer: four elements, each `0.0`.*
+2. For `int[] t = {8, 3, 5, 1};`, what are `t.length` and `t[t.length - 2]`? *Answer: 4 and 5.*
+3. Which line fails at run time: `t[4] = 2;` or `t[3] = 2;`? *Answer: the first, since the valid indices are 0 to 3.*
+4. After `int[] a = {1, 2}; int[] b = a; b[1] = 9;`, what is `a[1]`? *Answer: 9, because both names refer to the same array.*
+5. Why does `String[] s = new String[2]; System.out.println(s[0].length());` stop the program? *Answer: `s[0]` is `null`, so there is no object to call `length()` on, which gives a `NullPointerException`.*
+
 ## Where this leads
 
 With arrays you can hold the data sets of Topic 4.2. [Array Traversals](/advanced-course-resources/computer-science-a/4-4-array-traversals-study-guide/) visits every element with loops, and [Implementing Array Algorithms](/advanced-course-resources/computer-science-a/4-5-implementing-array-algorithms-study-guide/) writes the standard count, total and maximum plans. Practise with the [practice questions](/advanced-course-resources/computer-science-a/4-3-array-creation-access-practice/), read the [revision notes](/advanced-course-resources/computer-science-a/4-3-array-creation-access-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/4-3-array-creation-access-checklist/). To remind yourself what the plans look like, see [Introduction to Using Data Sets](/advanced-course-resources/computer-science-a/4-2-introduction-using-data-sets-study-guide/).

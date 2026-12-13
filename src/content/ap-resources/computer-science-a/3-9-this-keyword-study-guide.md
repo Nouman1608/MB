@@ -279,6 +279,94 @@ System.out.println(c.getTotal() + " " + d.getTotal() + " " + (c == d));
 - **"`this == other` compares contents."** It compares references, so it is `true` only when both refer to the same object.
 - **"`this` is a variable I declare."** It is provided automatically in instance methods and constructors.
 
+## Worked example 3: returning this and the aliasing it creates
+
+**Task.** A `Rect` class stores a width and a height. Its method `larger` returns whichever of two rectangles has the greater area. Predict the output.
+
+```java
+public class Rect
+{
+    private int w;
+    private int h;
+
+    public Rect(int w, int h)
+    {
+        this.w = w;
+        this.h = h;
+    }
+
+    public int area()
+    {
+        return w * h;
+    }
+
+    public Rect larger(Rect other)
+    {
+        if (this.area() >= other.area())
+        {
+            return this;
+        }
+        else
+        {
+            return other;
+        }
+    }
+
+    public void setWidth(int w)
+    {
+        this.w = w;
+    }
+
+    public int getWidth()
+    {
+        return w;
+    }
+}
+```
+
+```java
+Rect a = new Rect(3, 4);
+Rect b = new Rect(2, 5);
+Rect big = a.larger(b);
+System.out.println(big == a);
+big.setWidth(10);
+System.out.println(a.getWidth() + " " + b.getWidth() + " " + a.area());
+System.out.println(b.larger(a) == a);
+```
+
+**Step 1.** `a` has area 12 and `b` has area 10. In `a.larger(b)`, `this` is `a`'s object and `other` is `b`'s object. The test `12 >= 10` is true, so the method returns `this`, a reference to `a`'s object.
+
+**Step 2.** `big` now holds that same reference, so `big == a` is `true`. No new object was made, and `big` is an alias for `a`.
+
+**Step 3.** `big.setWidth(10)` changes the width of the one shared object. Inside `setWidth`, the parameter `w` hides the instance variable, so `this.w = w;` is needed to store the new value. Now `a.getWidth()` is 10, `b.getWidth()` is still 2, and `a.area()` is `10 * 4`, which is 40.
+
+**Step 4.** In `b.larger(a)`, `this` is `b`'s object (area 10) and `other` is `a`'s object (area 40). The test `10 >= 40` is false, so the method returns `other`, which is `a`'s object. The comparison with `a` is `true`.
+
+The compiled program printed `true`, then `10 2 40`, then `true`.
+
+**Check.** Returning `this` or returning a parameter never copies an object. Both hand back a reference, so a later change through `big` is visible through `a`.
+
+## Reading the question
+
+Questions on `this` usually come in three shapes. In a **trace**, a method uses `this.x` or `other.x` and you must say which object each one belongs to. Label the objects P1 and P2, write down what `this` is for each call, and then evaluate. In a **fix-the-bug** question, a constructor reads `name = name;` or a setter assigns a parameter to itself, and you are asked what is wrong or what the printed value will be. In a **write-the-code** question, you complete a constructor or a method that compares or passes the current object.
+
+Common traps and what they cost:
+
+- Reading `this` as a fixed object instead of the object before the dot in each call. Writing out "this is P1" next to every call prevents this.
+- Forgetting that `==` compares references. If two different objects hold the same data, `this == other` is still `false`.
+- Using `this` in a `static` method. This is always a compile-time error, so any answer that says the program prints something is wrong.
+- Assuming the assignment direction is reversed. In `this.age = age;` the value moves from the parameter into the instance variable.
+
+Marks in a free-response answer go to correct use of the hidden variable (`this.name = name;`), correct access to the other object's variable, and not inventing extra variables. A short, correct constructor beats a long one.
+
+## Check yourself
+
+1. A constructor is `public Cup(int size) { size = size; }` and `size` is an instance variable. After `Cup c = new Cup(8);`, what does `c` hold for `size`? *Answer: 0, the default for `int`, because the assignment only copies the parameter onto itself. Writing `this.size = size;` fixes it.*
+2. If `x` and `y` refer to different `Pet` objects with the same name and age, what does `x.sameObjectAs(y)` return? *Answer: `false`, since the two references are different.*
+3. In `t.setCaptain(this)`, whose reference is passed? *Answer: the object on which the enclosing method was called.*
+4. Why does `public static int f() { return this.value; }` not compile? *Answer: a class method runs with no current object, so `this` does not exist there.*
+5. After `Chain c = new Chain(); c.add(1).add(2);`, what is `c.getTotal()`? *Answer: 3, because `add` returns `this` and both calls act on the same object.*
+
 ## Where this leads
 
 That completes Unit 3. You can now design a class, write its constructors, methods, class variables and use `this`. For a mixed check, use the [Unit 3 diagnostic](/advanced-course-resources/computer-science-a/unit-3-diagnostic/) and the [Unit 3 review](/advanced-course-resources/computer-science-a/unit-3-review/). Before moving on, work through the [practice questions](/advanced-course-resources/computer-science-a/3-9-this-keyword-practice/), the [revision notes](/advanced-course-resources/computer-science-a/3-9-this-keyword-revision-notes/) and the [topic checklist](/advanced-course-resources/computer-science-a/3-9-this-keyword-checklist/). To revise the hiding problem that `this` solves, see [Scope and Access](/advanced-course-resources/computer-science-a/3-8-scope-access-study-guide/). Unit 4 starts with [Ethical and Social Issues Around Data Collection](/advanced-course-resources/computer-science-a/4-1-ethical-social-issues-data-collection-study-guide/).

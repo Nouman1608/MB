@@ -246,6 +246,84 @@ For `a` and target 3 this gives 2. The structure is a count, not a search; the l
 - **"The index of the match is the number of comparisons."** The comparisons are index + 1 for a successful search starting at the front.
 - **"Search from the end finds the same element."** With duplicates it finds the last match, not the first.
 
+## Worked example 3: searching for a property, from either end
+
+**Task.** The array `a = {12, 48, 51, 90, 7}` holds quiz marks. Two methods search for a mark above a limit, one from the front and one from the back, and a third answers a yes-or-no question about an `ArrayList`.
+
+```java
+public static int firstAbove(int[] a, int limit)
+{
+    for (int i = 0; i < a.length; i++)
+    {
+        if (a[i] > limit)
+        {
+            return i;
+        }
+    }
+    return -1;
+}
+
+public static int lastAbove(int[] a, int limit)
+{
+    for (int i = a.length - 1; i >= 0; i--)
+    {
+        if (a[i] > limit)
+        {
+            return i;
+        }
+    }
+    return -1;
+}
+
+public static boolean has(ArrayList<String> list, String target)
+{
+    for (int i = 0; i < list.size(); i++)
+    {
+        if (list.get(i).equals(target))
+        {
+            return true;
+        }
+    }
+    return false;
+}
+```
+
+**Step 1: `firstAbove(a, 50)`.** The tests are `12 > 50` (false), `48 > 50` (false) and `51 > 50` (true). The method returns 2 after three comparisons.
+
+**Step 2: `lastAbove(a, 50)`.** Starting at index 4, the tests are `7 > 50` (false) and `90 > 50` (true). The method returns 3 after only two comparisons, because the search began near the match.
+
+**Step 3: no mark qualifies.** `firstAbove(a, 90)` checks all five elements. None is greater than 90, because 90 is not greater than itself, so the loop ends and the method returns -1 after five comparisons.
+
+**Step 4: the list question.** With the list `[fig, kiwi, lime, plum]`, `has(list, "lime")` makes three `equals` comparisons and returns `true`. `has(list, "pear")` makes four, finds nothing, and the statement after the loop returns `false`.
+
+The compiled program printed `2 3 -1` for the three array searches, and `true false` for the two list searches.
+
+**Check.** The word "first" or "last" in a question tells you which end to start from, and the strict or non-strict comparison (`>` or `>=`) decides whether a value equal to the limit counts. Both choices change the answer even on the same data. In the boolean version the two returns are `true` inside the loop and `false` after it, exactly mirroring the index version.
+
+## Reading the question
+
+A question on searching either asks you to **trace** a given method on given data or to **write** a method. For a trace, the command words are "what is returned", "how many times is the comparison made", and "for which target is the number of comparisons greatest". For writing, the usual brief is: return the index of the first element that meets some condition, or -1.
+
+When you trace, write one row per pass, as in the tables above, and stop at the pass where a `return` fires. Counting comparisons means counting passes that actually evaluated the test, including the one that matched.
+
+Typical traps:
+
+- Putting `return -1;` inside the loop, which decides too early.
+- Using `==` to compare `String` elements. The loop then looks as if it works with literals and fails with objects built another way.
+- Getting the loop bounds wrong: `i <= a.length` reads one past the end and throws an `ArrayIndexOutOfBoundsException`, and `i < a.length - 1` skips the last element.
+- Returning the element when the question asks for its position.
+- Assuming a sorted array. Linear search never needs one, so an answer that sorts first has added work for nothing.
+
+A well-marked answer names the loop, the test, the early return and the final return after the loop. If you are asked to compare efficiency, say that the number of comparisons can be as small as one and as large as the length of the collection, depending on where the target sits.
+
+## Check yourself
+
+1. For `{2, 4, 6, 8}` and target 6, how many comparisons does a forward linear search make? *Answer: 3.*
+2. For the same array and target 5, what is returned and how many comparisons were made? *Answer: -1 after 4 comparisons.*
+3. A collection holds the target twice. Which copy does a backward search return? *Answer: the one with the greater index.*
+4. Why is `return -1;` placed after the loop and not inside an `else`? *Answer: only after the whole loop do you know that no element matched.*
+5. Does a linear search need the data to be in order? *Answer: no; it works on any array or `ArrayList`.*
+
 ## Where this leads
 
 Topic 4.15 sorts a collection so that Topic 4.17 can use binary search, which examines far fewer elements. Linear search on a 2D array reappears in free-response problems that ask you to find an item in a grid. Practise with the [Topic 4.14 practice questions](/advanced-course-resources/computer-science-a/4-14-searching-algorithms-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-14-searching-algorithms-revision-notes/) and tick off the [checklist](/advanced-course-resources/computer-science-a/4-14-searching-algorithms-checklist/). Next: the [Topic 4.15 study guide on sorting algorithms](/advanced-course-resources/computer-science-a/4-15-sorting-algorithms-study-guide/).
