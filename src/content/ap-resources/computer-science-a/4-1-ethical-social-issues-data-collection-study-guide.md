@@ -206,6 +206,38 @@ public class CleanSensor
 
 **Check.** On the readings 10.0, 12.0, −999.0, 14.0 the naive average is −240.75 but the clean average is 12.0, with one skipped, both confirmed by running the code.
 
+## Worked example 3: a survey that sounds fair and is not
+
+**Task.** A fictional school of 600 students, 200 in each of Years 9, 10 and 11, wants a program to recommend how much homework to set. It collects hours of homework per week with an online form sent to students who volunteer. The form receives 120 responses: 20 from Year 9, 30 from Year 10 and 70 from Year 11. Evaluate the data before the program uses it.
+
+**Step 1: compare the sample with the population.** Each year group is one third of the school, about 33.3%. In the responses, Year 9 is 20 of 120, which is 16.7%, Year 10 is 30 of 120, which is 25%, and Year 11 is 70 of 120, which is 58.3%. As a multiple of its true share, Year 9 is represented 0.5 times, Year 10 0.75 times and Year 11 1.75 times.
+
+**Step 2: ask why.** Volunteers are not a random group. Older students may have more at stake in the outcome, or may be more used to forms and reminders. Younger students may have been less likely to see the message. The collection method, not any rule in the program, produced the gap.
+
+**Step 3: say what the program could get wrong.** If homework hours rise with age, an average over these responses is pulled toward the Year 11 figure. A recommendation based on it would overstate what is typical for Year 9, and the same error would repeat every term the survey is run in the same way. That repeated, unequal effect on one group is the pattern the definition of algorithmic bias describes.
+
+**Step 4: state a limit and a remedy.** A cautious conclusion says that the results describe the volunteers, not the whole school. Remedies are to follow up with the under-represented years, to analyse each year group separately, or to weight the answers so each year counts equally.
+
+**Step 5: do not forget privacy.** The form records a student's year and homework habits. The school should ask only for what the program needs, so a year group is enough and a name is not, and it should store the answers securely and delete them when the decision is made. (The figures are invented for practice.)
+
+**Check.** The three response counts add to 120 and the shares add to 100%, so the comparison is consistent.
+
+## Reading the question
+
+Questions in this topic ask you to apply the ideas to a short scenario, so the marks are for being specific. A general sentence such as "the data might be biased" earns little. Name the group, say how the collection method left it out, and describe the effect on a result. The same holds for privacy: name the information at risk and one safeguard that fits it.
+
+Command words matter. "Identify" wants a short, precise statement. "Explain" wants a cause and an effect joined by a reason, such as "because only app users appear in the data, the program favours their routes". "Evaluate" or "judge" wants both a strength and a limit of the data, then a conclusion.
+
+Three traps recur. Do not call every error bias: a single mistaken result is not systemic and repeated. Do not assume large means representative: ten thousand responses from one group still describe that group. And do not suggest a remedy that repeats the problem, such as collecting more data in the same way. Finally, when a question mixes a code fragment with a data issue, as the sensor classes do, say what the program does with the bad value and what that does to the result.
+
+## Check yourself
+
+1. What three features must an error have to count as algorithmic bias? *Answer: it is systemic and repeated, it produces unfair outcomes, and it affects a specific group of users.*
+2. Why can a very large data set still be misleading? *Answer: if the collection method leaves the same people out, size does not make the data representative.*
+3. In Worked example 3, why is Year 11 represented 1.75 times? *Answer: its share of responses, 58.3%, divided by its true share of the school, 33.3%, is 1.75.*
+4. Name one safeguard for a stored location history. *Answer: collect only what is needed, store it securely, and delete it when it is no longer required.*
+5. A sensor's "no reading" code is averaged with real readings. Is that a privacy issue or a data quality issue? *Answer: data quality, because the incorrect value makes the program work incorrectly.*
+
 ## Common misconceptions
 
 - **"Algorithmic bias means a programmer wrote an unfair rule on purpose."** It is defined by the unfair, repeated outcomes for a group, whatever the intent. Often the cause is data.

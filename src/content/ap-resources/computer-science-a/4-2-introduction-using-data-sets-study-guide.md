@@ -236,6 +236,53 @@ printed `1`. The set-up step belongs **before** the repetition; only the update 
 - **"Start the maximum at 0."** That is wrong for data that can be below 0; start from the first value.
 - **"Flowcharts and written steps are interchangeable with no loss."** Either is fine, but whichever you choose must show the loop, the choice and the final report.
 
+## Worked example 3: planning an average
+
+**Task.** Plan "the mean daily rainfall" for the same week (0, 12, 5, 20, 0, 8, 15), then say what goes wrong if the plan is carried out with whole numbers only.
+
+**Step 1: what to remember.** Two things this time: a running **total** and how many values have been seen. Because the week has seven readings, the count can also be taken from the size of the data set, but a plan that counts as it goes works even when the number of values is not known in advance.
+
+**Step 2: the plan.**
+
+1. Set `total` to 0 and `seen` to 0.
+2. For each reading: add it to `total`, and add 1 to `seen`.
+3. After the last reading, report `total` divided by `seen`.
+
+**Step 3: trace.**
+
+| Day | Reading | `total` after | `seen` after |
+|---|---|---|---|
+| (start) | | 0 | 0 |
+| Mon | 0 | 0 | 1 |
+| Tue | 12 | 12 | 2 |
+| Wed | 5 | 17 | 3 |
+| Thu | 20 | 37 | 4 |
+| Fri | 0 | 37 | 5 |
+| Sat | 8 | 45 | 6 |
+| Sun | 15 | 60 | 7 |
+
+**Step 4: report.** 60 divided by 7 is 8.571428571428571 (the program printed exactly this when the total was converted to a `double` first). If both numbers are `int`s, Java divides as whole numbers and gives `8`, dropping the fraction. So the plan should say what kind of answer is wanted: a mean of about 8.57 mm, not 8. The report step is part of the algorithm, and it is where this plan quietly loses accuracy.
+
+**Step 5: check.** The mean must lie between the smallest and largest readings (0 and 20), and 8.57 does. A mean outside that range always means an error in the total or the count.
+
+**A variation: the smallest value.** For temperatures `-3, 4, -8, 0, 2`, start `lowest` at the first reading, not at 0. Starting at 0 would never record a value above 0 as lowest, which is correct here only by luck, and for readings that are all negative it would report 0, a value that is not in the data. Starting from the first reading gives -8, as expected.
+
+## Reading the question
+
+Questions on this topic ask you to do one of four things with a data set: **describe** a plan in words or a flowchart, **trace** a plan on given values, **spot the flaw** in a plan, or **choose** the plan that answers a stated question. The command word tells you how much to write. "Trace" wants a table with one row per value. "Identify the error" wants the exact step that is wrong and the effect it has, not a general comment that the plan "does not work".
+
+Three checks catch most mistakes. First, are the set-up steps outside the repetition? Second, does the plan examine **every** value, including the first and the last? Third, does the final report match what the question asked for: a count, a total, a position or a value? A plan that finds the largest reading when the question asked for the day it happened is answering a different question.
+
+When you invent your own test data, include a case that could break the plan: an empty list of values, every value equal, or values that are all negative. Marlbridge's flawed counter in Worked example 2 passes any test whose last value is a match, so a good tester makes sure the last value is not.
+
+## Check yourself
+
+1. What are the three parts of a typical plan for a data set? *Answer: set up what you must remember, repeat for each value, then report.*
+2. For readings 4, 9, 2, 9, what does the "count the readings of at least 9" plan report? *Answer: 2.*
+3. Why should a maximum plan start from the first value rather than from 0? *Answer: if every value is negative, 0 would be reported although it is not in the data.*
+4. A plan resets `total` to 0 at the start of every pass. What does it report for 5, 6, 7? *Answer: 7, the last value, because the earlier totals are thrown away.*
+5. Why can a mean of 60 over 7 values appear as 8 in a program? *Answer: dividing two `int`s drops the fraction; one operand must be a `double` to keep it.*
+
 ## Where this leads
 
 Next, [Array Creation and Access](/advanced-course-resources/computer-science-a/4-3-array-creation-access-study-guide/) gives you the Java structure for holding a data set, and [Array Traversals](/advanced-course-resources/computer-science-a/4-4-array-traversals-study-guide/) and [Implementing Array Algorithms](/advanced-course-resources/computer-science-a/4-5-implementing-array-algorithms-study-guide/) turn plans like these into code. First practise with the [practice questions](/advanced-course-resources/computer-science-a/4-2-introduction-using-data-sets-practice/), read the [revision notes](/advanced-course-resources/computer-science-a/4-2-introduction-using-data-sets-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/4-2-introduction-using-data-sets-checklist/). The ethical questions that precede any data work are in [Ethical and Social Issues Around Data Collection](/advanced-course-resources/computer-science-a/4-1-ethical-social-issues-data-collection-study-guide/).

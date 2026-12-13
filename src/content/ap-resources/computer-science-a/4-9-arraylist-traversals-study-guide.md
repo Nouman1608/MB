@@ -263,6 +263,62 @@ Result `[tree, sun, planet]` (run and confirmed). The indices stayed valid on ev
 - **"`while` loops cannot be used for lists."** They are the cleanest way to hold the index still after a removal.
 - **"`get(i)` is as safe as the loop variable."** Inside the loop body `get(i)` is only safe while `i` is a valid index; check this after any removal.
 
+## Worked example 3: removing neighbouring repeats, and inserting during a traversal
+
+**Task A.** `nums` holds `[4, 4, 4, 7, 7, 2]`. Remove every element that equals the one just before it, so that each run of repeats shrinks to one value.
+
+```java
+for (int i = nums.size() - 1; i >= 1; i--)
+{
+    if (nums.get(i).equals(nums.get(i - 1)))
+    {
+        nums.remove(i);
+    }
+}
+```
+
+**Why this form?** The test looks back to index `i - 1`, so the loop stops at `i >= 1` rather than 0. Going backwards means a removal at `i` only shifts elements at higher indices, which have already been visited. Comparing two `Integer` elements uses `equals`, because `==` would compare references.
+
+| `i` | `nums.get(i)` | `nums.get(i - 1)` | Action | list afterwards |
+|---|---|---|---|---|
+| 5 | 2 | 7 | keep | `[4, 4, 4, 7, 7, 2]` |
+| 4 | 7 | 7 | remove | `[4, 4, 4, 7, 2]` |
+| 3 | 7 | 4 | keep | same |
+| 2 | 4 | 4 | remove | `[4, 4, 7, 2]` |
+| 1 | 4 | 4 | remove | `[4, 7, 2]` |
+
+The result is `[4, 7, 2]`. Written as a forward loop with `i++` and no correction, the same logic leaves `[4, 4, 7, 2]`, because each removal makes the next element slide into the gap untested. Both versions were run.
+
+**Task B.** Insert a copy of every even number directly after itself in `[1, 2, 3, 4]`. A forward loop is a trap here: `add(i, value)` puts the copy at index `i` and pushes the original to `i + 1`, so after `i++` the loop meets the same even original again and adds another copy, and so on without end. Going backwards avoids this, because the insertion only moves elements the loop has already passed.
+
+```java
+for (int i = list.size() - 1; i >= 0; i--)
+{
+    if (list.get(i) % 2 == 0)
+    {
+        list.add(i, list.get(i));
+    }
+}
+```
+
+This gives `[1, 2, 2, 3, 4, 4]`, which was confirmed by running it. The lesson is the same as for removal: whenever the body changes the size, ask which elements move and whether the loop has already passed them.
+
+## Reading the question
+
+A traversal question rarely says "find the bug". It gives code and asks what the list contains afterwards, how many times the body runs, or which statement throws. Because the size can change, never compute the number of iterations from the starting size alone. Write the list again after every `remove` or `add`, as the tables in this guide do, and re-evaluate `size()` each time the condition is tested.
+
+Watch for these patterns. A forward `for` loop with `remove(i)` and no `i--` skips an element, but only if the removable elements sit side by side. A `remove` inside an enhanced `for` loop is a run-time error, not a wrong answer. And `set(i, ...)` inside an indexed loop is always safe, which is why questions about doubling or replacing values rarely have a trap beyond the `i < list.size()` bound.
+
+When you must write a method, choose the pattern deliberately: backwards for removal by value, a `while` loop with a conditional `i++` when you prefer to read left to right, or a new list when the original must not change. Marks reward a loop that is correct for adjacent matches, for an empty list and for a list whose last element is removed.
+
+## Check yourself
+
+1. For `[3, 3, 5]`, a forward indexed loop removes `get(i)` when it is 3. What remains? *Answer: `[3, 5]`. The first 3 is removed at i = 0, the second 3 slides into index 0 and is skipped when i becomes 1.*
+2. Why does an indexed loop with `set` never skip elements? *Answer: `set` replaces in place and does not change the size or move anything.*
+3. In the backward loop `for (int i = list.size() - 1; i >= 0; i--)`, why is it safe that `size()` is read only once? *Answer: it is read in the initialiser, and the stopping test uses 0, so removals cannot disturb the bound.*
+4. Which loop forms may call `remove` on the list being traversed? *Answer: indexed `for` and `while` loops, with care for the index; not the enhanced `for` loop.*
+5. For `[5, 8, 2]`, what does adding `get(i) * i` for each index give? *Answer: 5 * 0 + 8 * 1 + 2 * 2 = 12.*
+
 ## Where this leads
 
 Traversals are the engine of the algorithms in Topic 4.10: sum, average, minimum, maximum, counting, duplicates, shifting and reversing. The skipped-element bug returns there in the insert and delete algorithms, and the same care with indices is needed again in 2D arrays (Topic 4.12). Practise with the [Topic 4.9 practice questions](/advanced-course-resources/computer-science-a/4-9-arraylist-traversals-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-9-arraylist-traversals-revision-notes/) and use the [checklist](/advanced-course-resources/computer-science-a/4-9-arraylist-traversals-checklist/). Next: the [Topic 4.10 study guide on ArrayList algorithms](/advanced-course-resources/computer-science-a/4-10-implementing-arraylist-algorithms-study-guide/).

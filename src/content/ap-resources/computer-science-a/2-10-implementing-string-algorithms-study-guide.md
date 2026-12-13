@@ -352,6 +352,58 @@ public class CountSub {
 
 String algorithms in an exam use only the methods in the Java Quick Reference: `length`, `substring` (both forms), `indexOf`, `equals`, `compareTo` and `split`. To look at one character you write `substring(i, i + 1)`, and to compare it you use `equals`. Two habits protect you from the most common lost marks. First, check the **last** index you use: for single characters the loop stops at `length() - 1`, and for a window of `k` characters it stops at `length() - k`. An index outside the String throws a `StringIndexOutOfBoundsException`, which an examiner will treat as a bug. Second, remember that a String cannot be changed: if the task says to produce a modified String, build a new one in a variable and return that variable. When a question gives you a precondition about the input, such as words separated by single spaces, you can rely on it.
 
+## Worked example 3: splitting off the first word
+
+**Question.** Write `firstWord(String s)` that returns the text before the first space, or the whole String if it has no space. Then write `countWords(String s)` for a String of words separated by single spaces. Apply them to "good morning team".
+
+```java
+public class Words {
+    public static String firstWord(String s) {
+        int space = s.indexOf(" ");
+        if (space < 0) {
+            return s;
+        }
+        return s.substring(0, space);
+    }
+
+    public static int countWords(String s) {
+        int count = 1;
+        for (int i = 0; i < s.length(); i++) {
+            if (s.substring(i, i + 1).equals(" ")) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(firstWord("good morning team"));
+        System.out.println(firstWord("hello"));
+        System.out.println(countWords("good morning team"));
+    }
+}
+```
+
+**Output:**
+
+```text
+good
+hello
+3
+```
+
+**Reasoning for `firstWord`.** In "good morning team" the first space is at index 4, since g, o, o, d occupy indexes 0 to 3. So `substring(0, 4)` takes indexes 0 to 3 and gives "good", because the end index is not included. The index of the space is the length of the word, a useful fact whenever a delimiter follows the text you want. The check `space < 0` handles "hello": `indexOf` returns -1, and calling `substring(0, -1)` would throw an exception, so that case must be dealt with first. To get everything after the first word, use `s.substring(space + 1)`, which starts one past the space and gives "morning team".
+
+**Reasoning for `countWords`.** With single spaces between words, the number of words is the number of spaces plus one, so `count` starts at 1 and each space adds 1. The method relies on the precondition stated in the question. It would give a wrong answer for an empty String, which the precondition rules out, and for double spaces, which it also excludes. Stating which assumptions your code makes is good practice, and a question that gives a precondition is inviting you to use it.
+
+## Check yourself
+
+1. What does `"level".substring(1, 1)` return? *Answer: the empty String, because the start and end are equal and no characters are taken.*
+2. A loop uses `s.substring(i, i + 1)` and runs `i <= s.length()`. What happens at the last pass? *Answer: `i` equals the length, so the call is out of range and throws `StringIndexOutOfBoundsException`.*
+3. In `"banana"`, how many overlapping windows of length 2 does the loop `i <= s.length() - 2` examine? *Answer: 5, for i from 0 to 4.*
+4. Why is `isPalindrome` written with `equals` rather than `==`? *Answer: the reversed String is a new object, so `==` compares references and would be false even for "kayak".*
+5. What does `"abcd".compareTo("abce") < 0` give? *Answer: true, because "abcd" comes before "abce" alphabetically.*
+
 ## Common misconceptions
 
 - **"substring(a, b) includes the character at index b."** It stops before `b`, so the length of the result is `b - a`.
