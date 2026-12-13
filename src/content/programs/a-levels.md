@@ -19,7 +19,7 @@ economics, business, law and the humanities.
 
 ## How lessons run
 
-Group classes run **45 to 50 minutes, three times a week, per subject**, with a maximum of
+Group classes run **50 minutes, three times a week, per subject**, with a maximum of
 15 students. One-to-one classes run for **an hour**, as often as you want them. Teaching is
 in person at the academy in Pakistan and live online everywhere else, with lesson times
 agreed in your own time zone.

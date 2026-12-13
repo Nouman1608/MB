@@ -1,11 +1,11 @@
 ---
 title: "SAT"
-heading: "Digital SAT Preparation — Register Your Interest"
-seoTitle: "Digital SAT Prep — Register Your Interest"
-seoDescription: "Marlbridge does not yet teach the digital SAT. Register your interest in reading, writing and maths preparation and we will tell you when teaching begins."
+heading: "Digital SAT Preparation — Book a Free Trial"
+seoTitle: "Digital SAT Prep — Book a Free Trial"
+seoDescription: "Prepare for the digital SAT with live online Reading and Writing and Math lessons. Request a free trial and tell us your test date."
 order: 6
 level: "sat"
-marlbridgeTeaches: "not-teaching"
+marlbridgeTeaches: "teaching"
 shortDescription: "Reading, writing and mathematics preparation for the digital SAT."
 description: "Reading, writing and mathematics preparation for the digital SAT."
 curriculum: "College Board"
@@ -14,4 +14,12 @@ countryAvailability: ["PK", "WW"]
 featured: false
 ---
 
-This program is not yet offered by Marlbridge. Register your interest and we will tell you when teaching begins.
+Bring a practice question or a recent score report to your free trial. Tell your teacher which section takes you the most time and when you plan to sit the SAT.
+
+## Reading and Writing
+
+Practise finding evidence in short passages, choosing words in context and editing sentences for clarity and grammar.
+
+## Math
+
+Work through algebra, functions, data analysis and geometry. Use your practice results to choose the topics for your next lesson.
