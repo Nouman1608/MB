@@ -192,7 +192,7 @@ With a negative scale factor, the image appears across the centre from the origi
 
 <!-- marlbridge-diagram:math-b76-ocr-negative-enlargement -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b76-ocr-negative-enlargement.svg" aria-label="Open full-size diagram: math-b76-ocr-negative-enlargement"><img src="/public/images/learning/mathematics/math-b76-ocr-negative-enlargement.svg" width="1528" height="940" alt="Coordinate plane showing the original triangle, the centre (2,1), and its image across the centre at twice the distance under scale factor −2." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b76-ocr-negative-enlargement.svg" aria-label="Open full-size diagram: math-b76-ocr-negative-enlargement"><img src="/images/learning/mathematics/math-b76-ocr-negative-enlargement.svg" width="1528" height="940" alt="Coordinate plane showing the original triangle, the centre (2,1), and its image across the centre at twice the distance under scale factor −2." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Coordinate plane showing the original triangle, the centre (2,1), and its image across the centre at twice the distance under scale factor −2.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b76-ocr-negative-enlargement -->

@@ -111,7 +111,7 @@ When a question says "describe fully the single transformation", you need **both
 
 <!-- marlbridge-diagram:math-b53-vector-add-subtract-entrywise -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b53-vector-add-subtract-entrywise.svg" aria-label="Open full-size diagram: math-b53-vector-add-subtract-entrywise"><img src="/public/images/learning/mathematics/math-b53-vector-add-subtract-entrywise.svg" width="1528" height="940" alt="For source vectors p=(5,−2) and q=(−1,7), p+q=(4,5), p−q=(6,−9), and q−p=(−6,9)=−(p−q). The visual pairs component arithmetic with the order/direction check." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b53-vector-add-subtract-entrywise.svg" aria-label="Open full-size diagram: math-b53-vector-add-subtract-entrywise"><img src="/images/learning/mathematics/math-b53-vector-add-subtract-entrywise.svg" width="1528" height="940" alt="For source vectors p=(5,−2) and q=(−1,7), p+q=(4,5), p−q=(6,−9), and q−p=(−6,9)=−(p−q). The visual pairs component arithmetic with the order/direction check." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>For source vectors p=(5,−2) and q=(−1,7), p+q=(4,5), p−q=(6,−9), and q−p=(−6,9)=−(p−q). The visual pairs component arithmetic with the order/direction check. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b53-vector-add-subtract-entrywise -->

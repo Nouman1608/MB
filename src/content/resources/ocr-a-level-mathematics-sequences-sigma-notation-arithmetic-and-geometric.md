@@ -105,7 +105,7 @@ Compare xₙ₊₁ = 2xₙ − 3, x₁ = 5: 5, 7, 11, 19, 35, ... The terms incr
 
 <!-- marlbridge-diagram:math-b71-sigma-notation-bounds-and-sum -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b71-sigma-notation-bounds-and-sum.svg" aria-label="Open full-size diagram: math-b71-sigma-notation-bounds-and-sum"><img src="/public/images/learning/mathematics/math-b71-sigma-notation-bounds-and-sum.svg" width="1528" height="940" alt="For Σ(5r−3), r=4,…,12, there are 9 terms from 17 to 57, so the arithmetic sum is 9/2(17+57)=333. The source also matches 3+7+…+27 to Σ(4r−1), r=1,…,7." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b71-sigma-notation-bounds-and-sum.svg" aria-label="Open full-size diagram: math-b71-sigma-notation-bounds-and-sum"><img src="/images/learning/mathematics/math-b71-sigma-notation-bounds-and-sum.svg" width="1528" height="940" alt="For Σ(5r−3), r=4,…,12, there are 9 terms from 17 to 57, so the arithmetic sum is 9/2(17+57)=333. The source also matches 3+7+…+27 to Σ(4r−1), r=1,…,7." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>For Σ(5r−3), r=4,…,12, there are 9 terms from 17 to 57, so the arithmetic sum is 9/2(17+57)=333. The source also matches 3+7+…+27 to Σ(4r−1), r=1,…,7. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b71-sigma-notation-bounds-and-sum -->

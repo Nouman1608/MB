@@ -118,7 +118,7 @@ For x = 3 sin θ and y = 1 − cos 2θ, use cos 2θ ≡ 1 − 2sin²θ to get y 
 
 <!-- marlbridge-diagram:math-b67-parametric-sec-tan-upper-branch -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b67-parametric-sec-tan-upper-branch.svg" aria-label="Open full-size diagram: math-b67-parametric-sec-tan-upper-branch"><img src="/public/images/learning/mathematics/math-b67-parametric-sec-tan-upper-branch.svg" width="1528" height="940" alt="From x=tanθ and y=3secθ, sec²θ=1+tan²θ gives y²=9(1+x²). Since secθ&gt;0 for −π/2&lt;θ&lt;π/2, only the upper branch y=3√(1+x²) is traced." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b67-parametric-sec-tan-upper-branch.svg" aria-label="Open full-size diagram: math-b67-parametric-sec-tan-upper-branch"><img src="/images/learning/mathematics/math-b67-parametric-sec-tan-upper-branch.svg" width="1528" height="940" alt="From x=tanθ and y=3secθ, sec²θ=1+tan²θ gives y²=9(1+x²). Since secθ&gt;0 for −π/2&lt;θ&lt;π/2, only the upper branch y=3√(1+x²) is traced." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>From x=tanθ and y=3secθ, sec²θ=1+tan²θ gives y²=9(1+x²). Since secθ&gt;0 for −π/2&lt;θ&lt;π/2, only the upper branch y=3√(1+x²) is traced. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b67-parametric-sec-tan-upper-branch -->

@@ -17223,3 +17223,9 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **One fee failed the drift check.** UK one-to-one IGCSE: published £9, implied £10 (10.0%, over the 8% limit; unrounded £9.77).
 - **Owner decision (14 Dec 2026).** Raise it to £10 per class. A Level stays £11 (implied £11.17). The UK one-to-one row is now dated 13 Dec 2026 (`ONE_TO_ONE_TERMS.ukConversionRateDate`); it stays `indicative`.
 - **Not changed.** PKR base rates, all other fees, and the UK IB and one-to-one-only fees (£16, 5.9% below the implied £17, within tolerance).
+
+## D-566 - 138 broken maths diagrams: `/public/` removed from image paths, and a build check added (14 Dec 2026)
+
+- **Fault.** 119 maths pages (Cambridge 0580, OCR GCSE and A Level, OxfordAQA) pointed at `/public/images/...`, which is a 404 on the live site. All 138 files exist under `public/images/`.
+- **Fix.** The image and full-size-link paths are now `/images/...`. No page text changed.
+- **Check.** `validate-markdown-rendering.mjs` now fails the build when a local `<img src>` in content has no file under `public/`.

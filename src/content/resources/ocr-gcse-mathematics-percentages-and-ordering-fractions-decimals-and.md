@@ -183,7 +183,7 @@ State the direction: a **15% decrease**.
 
 <!-- marlbridge-diagram:math-b78-ocr-reverse-percentage-gym-fee -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b78-ocr-reverse-percentage-gym-fee.svg" aria-label="Open full-size diagram: math-b78-ocr-reverse-percentage-gym-fee"><img src="/public/images/learning/mathematics/math-b78-ocr-reverse-percentage-gym-fee.svg" width="1528" height="940" alt="The £75 original gym fee rises by multiplier 1.2 to £90; divide the final fee by 1.2 to recover the original." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b78-ocr-reverse-percentage-gym-fee.svg" aria-label="Open full-size diagram: math-b78-ocr-reverse-percentage-gym-fee"><img src="/images/learning/mathematics/math-b78-ocr-reverse-percentage-gym-fee.svg" width="1528" height="940" alt="The £75 original gym fee rises by multiplier 1.2 to £90; divide the final fee by 1.2 to recover the original." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>The £75 original gym fee rises by multiplier 1.2 to £90; divide the final fee by 1.2 to recover the original.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b78-ocr-reverse-percentage-gym-fee -->
