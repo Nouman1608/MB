@@ -211,6 +211,60 @@ If the robot starts in the leftmost square of a corridor six squares long, facin
 - **"Placing the update inside an IF is the same as placing it outside."** Inside, it happens only when the condition is true, so the loop may never advance.
 
 
+## Worked example 3: finding when something first happens
+
+A loop is the natural tool for the question "how many steps until this first happens?". Suppose a pile of bacteria doubles every hour, starting from 1. When does it first pass 100?
+
+```text
+size ← 1
+steps ← 0
+REPEAT UNTIL(size > 100)
+{
+  size ← size * 2
+  steps ← steps + 1
+}
+DISPLAY(steps)
+DISPLAY(size)
+```
+
+Output: `7 128`
+
+| Check before pass | `size` | `size > 100` | Action |
+|---|---|---|---|
+| 1 | 1 | false | size 2, steps 1 |
+| 2 | 2 | false | size 4, steps 2 |
+| 3 | 4 | false | size 8, steps 3 |
+| 4 | 8 | false | size 16, steps 4 |
+| 5 | 16 | false | size 32, steps 5 |
+| 6 | 32 | false | size 64, steps 6 |
+| 7 | 64 | false | size 128, steps 7 |
+| 8 | 128 | true | leave the loop |
+
+**Step 1.** Choose the condition from the wording. The question asks when the pile *passes* 100, so the loop must stop as soon as `size > 100` is true.
+
+**Step 2.** Notice that the answer for `size` is 128, not 100. The loop does not stop *at* 100; it stops at the first value that makes the condition true. Doubling jumps from 64 to 128 and never lands on 100 exactly, which is why a test such as `size = 100` would have produced an infinite loop.
+
+**Check.** 2 to the power 7 is 128 and 2 to the power 6 is 64, so seven doublings is right. The number of checks (eight) is always one more than the number of passes (seven) when the loop runs to completion.
+
+## How this is examined
+
+Iteration questions usually give a short segment and ask for the value displayed, the number of times a block runs, or what change would stop a loop from running forever. Command words matter. "Determine the value displayed" wants a final value, "state how many times" wants a count of passes, and "explain why the program never finishes" wants a reason that refers to the condition and the variable it depends on.
+
+Three traps appear again and again.
+
+- **Passes versus checks.** A REPEAT UNTIL loop checks its condition once more than it runs its block. Read the question carefully to see which count it wants.
+- **Off-by-one starting values.** A counter that starts at 0 and one that starts at 1 give different totals after the same number of passes. Copy the starting values into the first row of your table before you trace anything.
+- **Updates in the wrong place.** If the line that moves the counter sits inside an IF, it runs only on some passes. Ask whether the condition can then ever be reached.
+
+Try this original segment. Start with `n` equal to 5 and repeat until `n < 2`, subtracting 2 each time. The checks see 5, 3 and 1. The first two are not less than 2, so the block runs twice; the third is, so the loop ends with `n` equal to 1. Writing the three checks in a column takes ten seconds and removes the guesswork.
+
+## Check yourself
+
+1. How many times does a REPEAT 0 TIMES block run? *Answer: never. Zero repetitions is allowed.*
+2. With `x` starting at 20, a loop repeats until `x ≤ 5` and subtracts 6 each pass. How many passes, and what is `x` at the end? *Answer: 20, 14, 8, 2. The block runs three times and `x` ends at 2.*
+3. A loop repeats until `n = 0` and subtracts 3 each pass. Does it stop when `n` starts at 12? *Answer: yes. It visits 12, 9, 6, 3, 0 and stops after four passes. Starting at 10 it would never stop.*
+4. Which loop form suits "keep asking until the password is correct", and why? *Answer: REPEAT UNTIL, because the number of attempts is not known in advance.*
+
 ## Where this leads
 
 Iteration is combined with selection and lists in Topic 3.10, where FOR EACH and loops visit every element of a list, and it returns in Topic 3.17 when we compare how many steps different algorithms take.

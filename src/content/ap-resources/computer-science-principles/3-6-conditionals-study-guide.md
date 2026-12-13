@@ -234,6 +234,59 @@ This way of thinking is also what the Create performance task expects: your prog
 - **"IF changes the order of the lines in the file."** The lines stay where they are; the *flow of control* skips some of them.
 
 
+## Worked example 3: IF statements that depend on each other
+
+When two IF statements follow each other, the second sees the values changed by the first. Here is a car park that charges 2 for each hour, gives 3 off for stays longer than 4 hours, and never charges more than 6.
+
+```text
+fee ← 2 * hours
+IF(hours > 4)
+{
+  fee ← fee - 3
+}
+IF(fee > 6)
+{
+  fee ← 6
+}
+DISPLAY(fee)
+```
+
+Test it for three stays.
+
+| hours | `fee` after line 1 | `hours > 4` | `fee` after first IF | `fee > 6` | Displayed |
+|---|---|---|---|---|---|
+| 3 | 6 | false | 6 | false | 6 |
+| 4 | 8 | false | 8 | true | 6 |
+| 5 | 10 | true | 7 | true | 6 |
+
+**Step 1.** Work out `fee` from the first line for each stay: 6, 8 and 10.
+
+**Step 2.** Apply the first IF. Only the 5-hour stay is longer than 4 hours, so only that fee is reduced, from 10 to 7.
+
+**Step 3.** Apply the second IF to the *current* value of `fee`. For 4 hours it sees 8, which is over 6, so it is capped. For 5 hours it sees 7, which is also capped. For 3 hours the fee is exactly 6, so it is not changed; `fee > 6` is false at the boundary.
+
+**Check.** All three stays end at 6. That suggests the discount line rarely matters, which may be a design flaw worth noticing: for hours of 4 and above, the cap always wins. A good tester asks not only "does it run?" but "does each line change anything?".
+
+## How this is examined
+
+Conditional questions ask you to trace a segment and state what is displayed, to say which of several segments gives the same result as a given one, or to complete a condition so that a program behaves as described. The command words are "determine", "state" and "which of the following". Written responses may ask you to explain what a selection in your own program does when its condition is true and when it is false.
+
+A dependable routine is to evaluate the condition with the actual values, write `true` or `false` beside it, and cross out the block that does not run. Do this for every IF, in order, updating the variables as you go.
+
+Common traps:
+
+- **Reading the layout, not the braces.** Indentation can mislead. The braces decide what belongs to the IF.
+- **An independent second IF.** After a first IF finishes, the next IF is still tested, even if the first one was true.
+- **Boundary values.** Use at least one test value exactly on each boundary.
+- **Missing default.** If a variable is only set inside an IF without ELSE, what is its value when the condition is false?
+
+## Check yourself
+
+1. How many blocks of an IF ... ELSE run in one pass? *Answer: exactly one.*
+2. With `x` equal to 7, what does `IF(x > 7) { DISPLAY("big") }` display? *Answer: nothing, because 7 > 7 is false.*
+3. Write a condition that is true when `score` is at least 40 and `attempts` is less than 3. *Answer: `score ≥ 40 AND attempts < 3`.*
+4. Why test a score of exactly 500 when the rule says "at least 500"? *Answer: boundaries are where `>` and `≥` mistakes show up.*
+
 ## Where this leads
 
 Next, Topic 3.7 puts conditionals inside conditionals so a program can ask a second question after the first. Conditions also drive loops in Topic 3.8, and equivalent conditionals and Boolean expressions return in Topic 3.9.

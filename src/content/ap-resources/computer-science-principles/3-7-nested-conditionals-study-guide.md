@@ -214,6 +214,64 @@ This method also helps when you *design* nested code: list the outcomes you need
 - **"The inner ELSE runs when the outer condition is false."** The inner ELSE runs only when the outer condition is true and the inner condition is false.
 
 
+## Worked example 3: a delivery price with an inner choice
+
+A courier charges by weight. A parcel up to 5 kg costs 6, or 12 if express delivery is chosen. A heavier parcel costs a flat 20 and has no express option.
+
+```text
+IF(weight ≤ 5)
+{
+  IF(express = true)
+  {
+    cost ← 12
+  }
+  ELSE
+  {
+    cost ← 6
+  }
+}
+ELSE
+{
+  cost ← 20
+}
+DISPLAY(cost)
+```
+
+| weight | express | `weight ≤ 5` | `express = true` | cost |
+|---|---|---|---|---|
+| 3 | true | true | true | 12 |
+| 3 | false | true | false | 6 |
+| 5 | false | true (boundary) | false | 6 |
+| 8 | true | false | not asked | 20 |
+
+**Step 1.** Decide which question separates the outcomes first. Weight is the first question because it decides whether the express question exists at all.
+
+**Step 2.** For 3 kg with express, the outer condition is true, so control enters the first block and the inner condition decides: 12.
+
+**Step 3.** For 8 kg, the outer condition is false, so the outer ELSE runs. The inner condition is never evaluated, which means the express choice is ignored. That is correct for the rule, but a customer who expected a faster parcel would be surprised, so a real program would tell them.
+
+**Check.** There are three outcomes (12, 6 and 20) and the table has a row for each. The extra row at exactly 5 kg tests the boundary.
+
+## How this is examined
+
+Questions on nesting give you a segment with two or three conditions and ask what is displayed for particular inputs, which inputs lead to a particular outcome, or whether two segments behave in the same way. Command words are "determine", "state" and "identify the input that". Sometimes you must complete a missing condition so the program matches a description in words.
+
+Your main tool is the crossing-out routine in this guide. For "which input" questions, work backwards: start at the output you want and ask which condition values lead there. For "same behaviour" questions, try one value on each path of both segments, and look for a value where they differ.
+
+Typical traps:
+
+- **ELSE pairing.** Read the braces, not the indentation.
+- **Overlapping tests.** In a chain of ranges, the first true test wins, so the order matters.
+- **Counting paths.** Two nested conditions give up to three outcomes, not four.
+- **Flattening too early.** An inner ELSE means the nest cannot be replaced by a single AND.
+
+## Check yourself
+
+1. In `IF(a > 0) { IF(a > 10) { DISPLAY("big") } } ELSE { DISPLAY("neg") }`, what is displayed when `a` is 5? *Answer: nothing. The outer test is true and the inner test is false, and the inner conditional has no ELSE.*
+2. What is displayed when `a` is −2 in the same segment? *Answer: `neg`.*
+3. Is `IF(a) { IF(b) { X } }` the same as `IF(a AND b) { X }`? *Answer: yes, when there are no ELSE blocks.*
+4. A chain tests `score ≥ 60` before `score ≥ 80`. What goes wrong? *Answer: scores of 80 and above are caught by the first test and get the lower grade.*
+
 ## Where this leads
 
 Next comes iteration (Topic 3.8), where a condition decides whether to repeat a block. Equivalent conditionals and Boolean expressions are the main subject of Topic 3.9, where you will compare algorithms that look different but behave the same.

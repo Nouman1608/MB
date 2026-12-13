@@ -187,6 +187,57 @@ Using libraries also changes how you test: you must still test **your use** of t
 - **"Libraries make programs faster by definition."** They make development faster and often more reliable; speed of running depends on the code.
 
 
+## Worked example 3: combining several library calls
+
+Real programs chain library calls together, so you must be able to evaluate a line that uses two or three of them. Using only the NumberKit table above, find what this segment displays.
+
+```text
+scores ← [12, 5, 9, 20]
+top ← largest(scores)
+mean ← average(scores)
+limit ← clamp(top, 0, 15)
+DISPLAY(top)
+DISPLAY(mean)
+DISPLAY(limit)
+DISPLAY(repeatText("*", limit / 5))
+```
+
+Output: `20 11.5 15 ***`
+
+| Line | Working from the documentation | Value |
+|---|---|---|
+| `top` | `largest` returns the biggest value in the list | 20 |
+| `mean` | (12 + 5 + 9 + 20) / 4 = 46 / 4 | 11.5 |
+| `limit` | 20 > high (15), so `clamp` returns `high` | 15 |
+| last call | `limit / 5` is 3; `repeatText` joins `"*"` to itself 3 times | `"***"` |
+
+**Step 1.** Check each condition in the table. Both `largest` and `average` need a non-empty list, and `scores` has four values, so those calls are allowed. `repeatText` needs `times ≥ 1`, and 3 qualifies.
+
+**Step 2.** Notice what the program never does: it never needs to know how `largest` searches the list. The result depends only on the documented promise.
+
+**Step 3.** Note that `scores` is unchanged afterwards. None of the documented procedures says it modifies its argument, so you should assume each one only returns a value.
+
+**Check.** If `scores` held only the value 2 and `limit` were 2, then `limit / 5` would be 0.4, which breaks the whole-number rule for `repeatText`. Boundary cases like this are where the documented conditions earn their keep.
+
+## How this is examined
+
+On the exam a library or API is never assumed knowledge. The question describes the procedures it wants you to use, in a table or a few sentences, and then asks you to use them. Expect two kinds of task. In the first you work out what a segment returns, as in the worked examples. In the second you judge a statement about libraries in general: which is a benefit of using one, which describes an API, or why documentation is needed. The first kind rewards careful reading, and the second rewards precise vocabulary.
+
+When a question asks you to explain a benefit, name something specific. "Saves time because the procedure is already written and tested" earns credit, while "makes it easier" is too vague. When it asks what an API is, say that it is a specification of how the procedures behave and how to call them, not the code itself.
+
+Typical traps:
+
+- **Assuming extra behaviour.** If the table does not say a procedure changes your list, it does not. Use only what is written.
+- **Ignoring the conditions column.** A question may call a procedure with an input that breaks a condition and ask what the programmer should have done.
+- **Mixing up parameters and arguments.** Parameters are the names in the documentation. Arguments are the values you supply in a call.
+
+## Check yourself
+
+1. What does `clamp(4, 5, 9)` return, using the NumberKit table? *Answer: 5, because 4 is below `low`.*
+2. Why can a programmer use `average` without seeing its code? *Answer: the API documents its behaviour, so the programmer relies on the specification.*
+3. Name one condition from the table that a program must check before a call. *Answer: for example that the list is not empty before calling `largest` or `average`.*
+4. Give one reason a team might prefer a library to writing its own code. *Answer: it saves development time and has usually been tested already.*
+
 ## Where this leads
 
 Libraries are what make random numbers possible in Topic 3.15, where `RANDOM(a, b)` is a ready-made procedure you call without knowing how it generates values, and simulations in Topic 3.16 depend on such libraries.

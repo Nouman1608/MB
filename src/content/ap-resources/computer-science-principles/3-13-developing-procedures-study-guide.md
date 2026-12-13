@@ -240,6 +240,61 @@ Output: `35 10 7`
 - **"A procedure remembers values between calls."** Its parameters and local variables are set up anew each time it is called.
 
 
+## Worked example 3: a procedure with a loop and a condition
+
+A procedure often combines the tools from earlier topics. Here a procedure counts how many values in a list are above a limit that the caller chooses.
+
+```text
+PROCEDURE countAbove(aList, limit)
+{
+  count ← 0
+  FOR EACH item IN aList
+  {
+    IF(item > limit)
+    {
+      count ← count + 1
+    }
+  }
+  RETURN(count)
+}
+readings ← [4, 9, 2, 12, 9]
+DISPLAY(countAbove(readings, 5))
+DISPLAY(countAbove(readings, 20))
+DISPLAY(countAbove(readings, 9))
+```
+
+Output: `3 0 1`
+
+**Step 1. Trace the first call.** With `limit` equal to 5, the items 4, 9, 2, 12, 9 are compared in turn. 4 is not above 5, 9 is, 2 is not, 12 is, and the second 9 is. Three items pass, so `count` ends at 3.
+
+**Step 2. Trace the second call.** No item is above 20, so the IF never runs and the procedure returns the starting value 0. A procedure must behave sensibly when nothing matches, and here it does because `count` was set to 0 before the loop.
+
+**Step 3. Trace the third call.** With `limit` equal to 9, the 9s are *not* above 9, because the test is `>` and not `≥`. Only 12 qualifies, so `count` ends at 1.
+
+**Check.** Count the passing items one at a time rather than from memory. For limit 5 the passing items are 9, 12 and 9; for limit 9 only 12 passes. The boundary call is the one most likely to go wrong, so always include one.
+
+**Why this shows abstraction.** The caller needs to know only that `countAbove(aList, limit)` returns how many values exceed the limit. Two parameters make one procedure serve every list and every limit.
+
+## How this is examined
+
+Procedure questions come in three flavours. Some ask you to trace a call and give the returned value. Some ask you to describe, in words, why a procedure helps manage complexity. In the Create task you write about your own procedure in the same terms. The command words are "determine" for traces, "explain" or "describe" for the written parts.
+
+To earn marks in written answers, make the explanation specific to a procedure. Name it, say what it does, say what its parameter or parameters allow, and say what would be worse without it, such as copied code that must be edited in several places.
+
+Typical traps:
+
+- **Parameter versus argument.** The parameter is the name in the definition. The argument is the value in the call.
+- **Code after RETURN.** A RETURN leaves the procedure at once, so any lines after it on that path never run.
+- **A procedure that only displays.** If it has no RETURN, a call cannot be used inside an expression such as `grade(70) = "A"`.
+- **Variables inside versus outside.** Treat a procedure's own variables as separate from the caller's. Track them on their own row of the table.
+
+## Check yourself
+
+1. What is a parameter used for? *Answer: it receives a value from the call, so one procedure can work for many different inputs.*
+2. A procedure `double(n)` returns `n * 2`. What is `double(double(3))`? *Answer: the inner call gives 6 and the outer gives 12.*
+3. A procedure has `RETURN(1)` as its first line and more lines after it. Do they run? *Answer: no, RETURN ends the procedure immediately.*
+4. Why can a programmer speed up a procedure without telling its users? *Answer: users depend only on what it does, which is preserved.*
+
 ## Where this leads
 
 Topic 3.14 adds libraries: collections of procedures other programmers have already written and tested. You will use their documented behaviour exactly as you now use your own procedures.

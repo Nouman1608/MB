@@ -260,6 +260,63 @@ Two marks, 8 and 10, are above average, so `2` is displayed along with the avera
 - **"`LENGTH(aList)` is a fixed value."** It is the number of elements *now*, so it changes after INSERT, APPEND and REMOVE.
 
 
+## Worked example 3: building a new list from an old one
+
+Many list tasks need a *new* list containing only the items that pass a test. The original list stays as it was. This segment keeps the scores above 12.
+
+```text
+scores ← [14, 9, 21, 17, 9]
+high ← []
+FOR EACH score IN scores
+{
+  IF(score > 12)
+  {
+    APPEND(high, score)
+  }
+}
+DISPLAY(LENGTH(high))
+DISPLAY(high[2])
+DISPLAY(LENGTH(scores))
+```
+
+Output: `3 21 5`
+
+| `score` | `score > 12` | `high` afterwards |
+|---|---|---|
+| 14 | true | [14] |
+| 9 | false | [14] |
+| 21 | true | [14, 21] |
+| 17 | true | [14, 21, 17] |
+| 9 | false | [14, 21, 17] |
+
+**Step 1.** Start from an empty list, `[]`, which has length 0. Without that line `APPEND` would have nothing to add to.
+
+**Step 2.** Traverse `scores` with FOR EACH and append only the values that pass the test. Three do: 14, 21 and 17.
+
+**Step 3.** Read the results. `LENGTH(high)` is 3. The element at index 2 is 21. `scores` still has length 5, because FOR EACH only reads from it.
+
+**Check.** Asking for `high[4]` would be an error, because the list has only three elements and the program would terminate. Always make sure an index is between 1 and `LENGTH` before using it.
+
+## How this is examined
+
+List questions fall into three groups. The first asks you to trace a sequence of list operations and give the final list or a particular element. The second shows an algorithm, such as a maximum or a search, and asks what it displays for given data, or which line must change to make it do something else. The third asks you to complete a missing line. Command words are "determine", "state" and "complete".
+
+The strongest habit is to redraw the list after every operation, with its indices written underneath. INSERT and REMOVE move later elements, so counting from the original list gives wrong answers. For an algorithm question, make a table with one row per element and one column for each variable that changes.
+
+Typical traps:
+
+- **Index zero or past the end.** Indices run from 1 to `LENGTH`. Anything else is an error.
+- **`>` versus `≥`.** In maximum, counting and "above average" tasks the boundary decides the answer.
+- **Starting the best value wrongly.** A maximum should start from the first element, not from 0, because every element might be negative.
+- **Treating `item` as the list.** Assigning to `item` does not change the list.
+
+## Check yourself
+
+1. After `aList ← [5, 6, 7]` and `REMOVE(aList, 1)`, what is `aList[1]`? *Answer: 6.*
+2. What does `LENGTH(aList)` give after `INSERT(aList, 1, 4)` on `[5, 6, 7]`? *Answer: 4.*
+3. Why does a maximum algorithm start with `best ← scores[1]` rather than 0? *Answer: it works even when all values are negative.*
+4. Does linear search need a sorted list? *Answer: no, it works on any list.*
+
 ## Where this leads
 
 Lists feed straight into the next topic, binary search, which finds a value in a *sorted* list much faster than linear search, and into procedures (Topics 3.12 and 3.13), where a list is often passed to a procedure as a parameter.

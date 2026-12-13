@@ -190,6 +190,49 @@ Strings appear in real programs wherever text is processed: building a greeting,
 - **"Strings start at position 0."** Not in this course's notation. Use the starting position each question states.
 
 
+## Worked example 3: a loop that builds a string
+
+Strings are often built piece by piece, with each pass reading a different part of the input. This segment takes a word and builds its first-letters code by looking at fixed positions.
+
+```text
+phrase ← "red blue green"
+code ← ""
+code ← concat(code, substring(phrase, 1, 1))
+code ← concat(code, substring(phrase, 5, 1))
+code ← concat(code, substring(phrase, 10, 1))
+DISPLAY(code)
+```
+
+Output: `rbg`
+
+**Step 1. Number the characters.** Write `"red blue green"` with positions: r1 e2 d3 (space)4 b5 l6 u7 e8 (space)9 g10 r11 e12 e13 n14. The string has 14 characters, because the two spaces count.
+
+**Step 2. Take the three pieces.** `substring(phrase, 1, 1)` is `"r"`, `substring(phrase, 5, 1)` is `"b"` and `substring(phrase, 10, 1)` is `"g"`.
+
+**Step 3. Join in order.** `code` grows from `""` to `"r"`, then `"rb"`, then `"rbg"`.
+
+**Check.** The start positions 1, 5 and 10 are exactly the places where a new word begins, one position after each space. If you had counted from 0 you would have picked the wrong characters, so use the numbering the question gives you.
+
+## How this is examined
+
+String questions are almost always "what is displayed?" questions. The question defines any string procedure it uses, usually in a short table, and then gives a segment of three to six lines. Your job is to apply the definition literally. The command word is nearly always "determine" or "state", and there is little to explain, so marks come from exact answers: the right characters, in the right order, with the right spaces.
+
+The typical traps are:
+
+- **A different definition of the last argument.** One question may say the third value is a length and another may say it is an end position. Underline the definition before you start.
+- **Hidden spaces.** `"Hi "` has three characters. A displayed answer that looks like `Hi Sam` may come from a string that ends in a space, joined to `"Sam"`.
+- **Number or text.** A value in quotes is text. If a question joins `"3"` and `"4"`, the result is `"34"`, not 7.
+- **Substring of a substring.** Work the inner call first and write down its result, then count positions again inside it. Do not count positions in the original string a second time.
+
+A two-mark question might ask for the value of `concat(substring("bookshelf", 5, 5), substring("bookshelf", 1, 4))`. The first piece is `"shelf"` (positions 5 to 9) and the second is `"book"`, so the answer is `"shelfbook"`. Both marks come from the two pieces, and the lengths 5 + 4 = 9 confirm that nothing was lost.
+
+## Check yourself
+
+1. What is the length of `"Room 12"`? *Answer: 7, because the space is a character.*
+2. What does `substring("notebook", 5, 4)` return? *Answer: `"book"`, the four characters from position 5.*
+3. What does `concat("2", "5")` return, and is it the number 7? *Answer: the string `"25"`. It is text, not the number 7.*
+4. A program stores a postcode as a number and the leading zero disappears. Why is a string a better choice? *Answer: a postcode is a code, not a quantity. Its characters matter individually and no arithmetic is done on it.*
+
 ## Where this leads
 
 String skills are used in the Create task whenever a program builds messages or reads text, and in Topic 3.13 when a procedure returns a string. The next topic, Boolean expressions, gives you the true/false comparisons that conditionals use to make decisions, including comparing strings.

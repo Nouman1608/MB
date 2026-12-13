@@ -224,6 +224,61 @@ Here the argument `x + 1` is evaluated first (7), the call returns `false`, and 
 - **"Variables in a procedure's body are the same as the caller's variables."** Parameters are new variables that receive the argument values when the call is made.
 
 
+## Worked example 3: calls inside calls
+
+Procedures can use other procedures, and a call can be an argument to another call. This is where careful tracing pays off.
+
+```text
+PROCEDURE square(n)
+{
+  RETURN(n * n)
+}
+PROCEDURE sumSquares(a, b)
+{
+  RETURN(square(a) + square(b))
+}
+DISPLAY(sumSquares(3, 4))
+DISPLAY(square(sumSquares(1, 2)))
+```
+
+Output: `25 25`
+
+**Step 1. The first display.** To evaluate `sumSquares(3, 4)` the program enters `sumSquares` with `a` equal to 3 and `b` equal to 4. The expression `square(a) + square(b)` needs two calls. `square(3)` returns 9, then `square(4)` returns 16, and 9 + 16 = 25 is returned to the `DISPLAY`.
+
+**Step 2. The second display.** The innermost call is `sumSquares(1, 2)`: `square(1)` is 1, `square(2)` is 4, so it returns 5. That 5 becomes the argument of the outer call, so `square(5)` returns 25.
+
+| Call | Arguments | Returned |
+|---|---|---|
+| `square(3)` | n = 3 | 9 |
+| `square(4)` | n = 4 | 16 |
+| `sumSquares(3, 4)` | a = 3, b = 4 | 25 |
+| `sumSquares(1, 2)` | a = 1, b = 2 | 5 |
+| `square(5)` | n = 5 | 25 |
+
+**Step 3. Note the scope.** The parameter `n` of `square` and the parameters `a` and `b` of `sumSquares` exist only while their own procedure runs. Both calls to `square` start with a fresh `n`.
+
+**Check.** The two outputs happen to match, which is a coincidence worth noticing: 3 squared plus 4 squared is the famous 5 squared. A coincidence like this makes a good check, but never rely on one without tracing.
+
+## How this is examined
+
+A typical question defines one or two procedures, gives three or four lines of main code that call them, and asks what is displayed or what value a variable holds at the end. Sometimes you are asked which call produces a stated result, or why a change to the order of arguments changes the output. Some questions ask you to describe the effect of a procedure from its code: "what does this procedure return when its argument is an even number?"
+
+A good method is to rewrite each call, innermost first, as the value it returns. That mirrors the way the program works, because a call is replaced by its returned value before the rest of the line is evaluated. Keep a separate small table for the parameters of each call, so that the same name used in two procedures does not blur together.
+
+Typical traps:
+
+- **Swapped arguments.** Match arguments to parameters by position, and write the pairings down.
+- **DISPLAY inside a procedure.** Output appears at the moment the call runs, which may be before an earlier-written line of the main program finishes.
+- **A call with no RETURN used as a value.** If a procedure returns nothing, there is no value to store.
+- **Early RETURN.** Lines after the executed RETURN are skipped.
+
+## Check yourself
+
+1. In `PROCEDURE area(w, h)`, which are the parameters? *Answer: `w` and `h`.*
+2. With `PROCEDURE diff(first, second) { RETURN(first - second) }`, what is `diff(3, 8)`? *Answer: −5.*
+3. What is the difference between `DISPLAY(x)` and `RETURN(x)`? *Answer: `DISPLAY` shows the value to the user. `RETURN` gives it back to the caller and ends the procedure.*
+4. If `double(n)` returns `n * 2`, what is `double(double(5))`? *Answer: the inner call gives 10 and the outer gives 20.*
+
 ## Where this leads
 
 Next, Topic 3.13 shows how to develop your own procedures with parameters, why procedural abstraction manages complexity, and how to explain it for the Create performance task.
