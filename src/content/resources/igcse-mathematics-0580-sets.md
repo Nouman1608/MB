@@ -253,7 +253,7 @@ A ∩ B is a **set containing one point**, so keep the curly brackets.
 
 <!-- marlbridge-diagram:math-b51-three-set-venn-centre-out -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b51-three-set-venn-centre-out.svg" aria-label="Open full-size diagram: math-b51-three-set-venn-centre-out"><img src="/public/images/learning/mathematics/math-b51-three-set-venn-centre-out.svg" width="1528" height="940" alt="The Venn diagram applies the source’s 60-student worked example: centre x=2; pair-only counts 10, 8 and 7; B-only 9, C-only 10, P-only 9; none 5. All eight disjoint regions total 60, and exactly-one count is 28." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b51-three-set-venn-centre-out.svg" aria-label="Open full-size diagram: math-b51-three-set-venn-centre-out"><img src="/images/learning/mathematics/math-b51-three-set-venn-centre-out.svg" width="1528" height="940" alt="The Venn diagram applies the source’s 60-student worked example: centre x=2; pair-only counts 10, 8 and 7; B-only 9, C-only 10, P-only 9; none 5. All eight disjoint regions total 60, and exactly-one count is 28." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>The Venn diagram applies the source’s 60-student worked example: centre x=2; pair-only counts 10, 8 and 7; B-only 9, C-only 10, P-only 9; none 5. All eight disjoint regions total 60, and exactly-one count is 28. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b51-three-set-venn-centre-out -->

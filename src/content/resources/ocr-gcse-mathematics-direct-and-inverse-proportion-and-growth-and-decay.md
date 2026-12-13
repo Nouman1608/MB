@@ -160,7 +160,7 @@ Faster speed, shorter time. If an inverse answer moves the wrong way, you have p
 
 <!-- marlbridge-diagram:math-b77-ocr-inverse-proportion -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b77-ocr-inverse-proportion.svg" aria-label="Open full-size diagram: math-b77-ocr-inverse-proportion"><img src="/public/images/learning/mathematics/math-b77-ocr-inverse-proportion.svg" width="1528" height="940" alt="Decreasing curve y=40/x with source points (8,5), (10,4) and (25,1.6), with xy=40 shown as the constant." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b77-ocr-inverse-proportion.svg" aria-label="Open full-size diagram: math-b77-ocr-inverse-proportion"><img src="/images/learning/mathematics/math-b77-ocr-inverse-proportion.svg" width="1528" height="940" alt="Decreasing curve y=40/x with source points (8,5), (10,4) and (25,1.6), with xy=40 shown as the constant." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Decreasing curve y=40/x with source points (8,5), (10,4) and (25,1.6), with xy=40 shown as the constant.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b77-ocr-inverse-proportion -->

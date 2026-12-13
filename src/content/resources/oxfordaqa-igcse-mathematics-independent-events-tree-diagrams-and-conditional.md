@@ -309,7 +309,7 @@ On a tree for dependent stages, the second-stage branches already show condition
 
 <!-- marlbridge-diagram:math-b60-oxfordaqa-weather-late-conditional-tree -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b60-oxfordaqa-weather-late-conditional-tree.svg" aria-label="Open full-size diagram: math-b60-oxfordaqa-weather-late-conditional-tree"><img src="/public/images/learning/mathematics/math-b60-oxfordaqa-weather-late-conditional-tree.svg" width="1528" height="940" alt="A two-stage probability tree shows rain/no rain then late/on-time outcomes; the two late paths total 0.22, so the conditional probability of rain given a late train is 15/22." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b60-oxfordaqa-weather-late-conditional-tree.svg" aria-label="Open full-size diagram: math-b60-oxfordaqa-weather-late-conditional-tree"><img src="/images/learning/mathematics/math-b60-oxfordaqa-weather-late-conditional-tree.svg" width="1528" height="940" alt="A two-stage probability tree shows rain/no rain then late/on-time outcomes; the two late paths total 0.22, so the conditional probability of rain given a late train is 15/22." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A two-stage probability tree shows rain/no rain then late/on-time outcomes; the two late paths total 0.22, so the conditional probability of rain given a late train is 15/22.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b60-oxfordaqa-weather-late-conditional-tree -->

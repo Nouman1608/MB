@@ -249,7 +249,7 @@ Test a point to be sure. A point 2 m across and 3 m up from P is above the 45° 
 
 <!-- marlbridge-diagram:math-b54-oxfordaqa-shortest-route-to-coast-perpendicular -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b54-oxfordaqa-shortest-route-to-coast-perpendicular.svg" aria-label="Open full-size diagram: math-b54-oxfordaqa-shortest-route-to-coast-perpendicular"><img src="/public/images/learning/mathematics/math-b54-oxfordaqa-shortest-route-to-coast-perpendicular.svg" width="1528" height="940" alt="A ship S is 8 km from port H on a west–east coastline at bearing 040° from H. A perpendicular from S meets the coast at F; SF is about 6.1 km and is shorter than the slanted HS route." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b54-oxfordaqa-shortest-route-to-coast-perpendicular.svg" aria-label="Open full-size diagram: math-b54-oxfordaqa-shortest-route-to-coast-perpendicular"><img src="/images/learning/mathematics/math-b54-oxfordaqa-shortest-route-to-coast-perpendicular.svg" width="1528" height="940" alt="A ship S is 8 km from port H on a west–east coastline at bearing 040° from H. A perpendicular from S meets the coast at F; SF is about 6.1 km and is shorter than the slanted HS route." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A ship S is 8 km from port H on a west–east coastline at bearing 040° from H. A perpendicular from S meets the coast at F; SF is about 6.1 km and is shorter than the slanted HS route.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b54-oxfordaqa-shortest-route-to-coast-perpendicular -->

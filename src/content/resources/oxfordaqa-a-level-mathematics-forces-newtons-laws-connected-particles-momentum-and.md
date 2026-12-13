@@ -164,7 +164,7 @@ Check with the 7 kg: 7 × (9.8 − 3.92) = 41.16 ✓
 
 <!-- marlbridge-diagram:math-b72-oxfordaqa-connected-particles-table-pulley-friction -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b72-oxfordaqa-connected-particles-table-pulley-friction.svg" aria-label="Open full-size diagram: math-b72-oxfordaqa-connected-particles-table-pulley-friction"><img src="/public/images/learning/mathematics/math-b72-oxfordaqa-connected-particles-table-pulley-friction.svg" width="1528" height="940" alt="A 10 kg block on a rough table connects over a pulley to a hanging 4 kg block; force arrows, shared acceleration, tension and the later slack-string slide are shown." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b72-oxfordaqa-connected-particles-table-pulley-friction.svg" aria-label="Open full-size diagram: math-b72-oxfordaqa-connected-particles-table-pulley-friction"><img src="/images/learning/mathematics/math-b72-oxfordaqa-connected-particles-table-pulley-friction.svg" width="1528" height="940" alt="A 10 kg block on a rough table connects over a pulley to a hanging 4 kg block; force arrows, shared acceleration, tension and the later slack-string slide are shown." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A 10 kg block on a rough table connects over a pulley to a hanging 4 kg block; force arrows, shared acceleration, tension and the later slack-string slide are shown.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b72-oxfordaqa-connected-particles-table-pulley-friction -->

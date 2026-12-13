@@ -46,7 +46,7 @@ Finding probabilities from a pdf or cdf is taught separately in [Probability den
 
 ## 1. Mean and variance from a pdf
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-416-pdf-mean-variance.svg" aria-label="Open full-size diagram: math-sub-416-pdf-mean-variance"><img src="/public/images/learning/mathematics/math-sub-416-pdf-mean-variance.svg" width="1528" height="940" alt="Integrate over support; variance is second moment minus squared mean E(X) = ∫x f(x) dx; E(X²) = ∫x² f(x) dx; Var(X) = E(X²) − [E(X)]²; For f=4x³/15 on [1,2]: E(X)=124/75" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Calculate moments from a probability density — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-416-pdf-mean-variance.svg" aria-label="Open full-size diagram: math-sub-416-pdf-mean-variance"><img src="/images/learning/mathematics/math-sub-416-pdf-mean-variance.svg" width="1528" height="940" alt="Integrate over support; variance is second moment minus squared mean E(X) = ∫x f(x) dx; E(X²) = ∫x² f(x) dx; Var(X) = E(X²) − [E(X)]²; For f=4x³/15 on [1,2]: E(X)=124/75" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Calculate moments from a probability density — Marlbridge Mathematics</figcaption></figure>
 
 For a continuous random variable X with pdf f(x), the integrals run over the range where f is non-zero.
 
@@ -93,7 +93,7 @@ Check the pdf first if you are unsure: ∫ 4x³/15 dx from 1 to 2 is (16 − 1)/
 
 ## 2. Functions of X
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-416-functions-of-random-variable.svg" aria-label="Open full-size diagram: math-sub-416-functions-of-random-variable"><img src="/public/images/learning/mathematics/math-sub-416-functions-of-random-variable.svg" width="1528" height="940" alt="Linear transforms are simple; nonlinear expectations need their own integral E(aX+b)=aE(X)+b; Var(aX+b)=a²Var(X); E(g(X))=∫g(x)f(x)dx; Generally E(X²) ≠ [E(X)]²" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Transform means and variances correctly — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-416-functions-of-random-variable.svg" aria-label="Open full-size diagram: math-sub-416-functions-of-random-variable"><img src="/images/learning/mathematics/math-sub-416-functions-of-random-variable.svg" width="1528" height="940" alt="Linear transforms are simple; nonlinear expectations need their own integral E(aX+b)=aE(X)+b; Var(aX+b)=a²Var(X); E(g(X))=∫g(x)f(x)dx; Generally E(X²) ≠ [E(X)]²" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Transform means and variances correctly — Marlbridge Mathematics</figcaption></figure>
 
 **Linear functions.** For constants a and b:
 
@@ -134,7 +134,7 @@ Notice in (e) that the variance of a function needs E of the squared function. F
 
 ## 3. Sums and differences of independent variables
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-416-independent-random-sums.svg" aria-label="Open full-size diagram: math-sub-416-independent-random-sums"><img src="/public/images/learning/mathematics/math-sub-416-independent-random-sums.svg" width="1528" height="940" alt="Means use signs; independent variances always add E(2X−3Y)=2E(X)−3E(Y); Var(2X−3Y)=4Var(X)+9Var(Y); For independent Xᵢ: E(sum)=sum E; Var(sum)=sum Var" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Combine independent random variables — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-416-independent-random-sums.svg" aria-label="Open full-size diagram: math-sub-416-independent-random-sums"><img src="/images/learning/mathematics/math-sub-416-independent-random-sums.svg" width="1528" height="940" alt="Means use signs; independent variances always add E(2X−3Y)=2E(X)−3E(Y); Var(2X−3Y)=4Var(X)+9Var(Y); For independent Xᵢ: E(sum)=sum E; Var(sum)=sum Var" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Combine independent random variables — Marlbridge Mathematics</figcaption></figure>
 
 If X and Y are independent continuous random variables:
 
