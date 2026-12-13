@@ -3,7 +3,7 @@
   "totals": {
     "rubricVersion": "1.0.0",
     "scope": "src/content/resources (articles and the AP library are not in scope for v1)",
-    "resources": 18390,
+    "resources": 18391,
     "qaState": {
       "BLOCKED": 2,
       "REVERIFICATION_REQUIRED": 2,
@@ -11,11 +11,11 @@
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 2,
       "AUTOMATED_CHECK_COMPLETE": 18384,
-      "NOT_ASSESSED": 0
+      "NOT_ASSESSED": 1
     },
     "scoreStatus": {
       "COMPLETE": 2,
-      "NOT_SCORED": 18386,
+      "NOT_SCORED": 18387,
       "STALE": 2
     },
     "withCompleteCurrentScore": 2,
@@ -42,6 +42,7 @@
       "finalApproval": 2
     },
     "ledgerOutcome": {
+      "": 1,
       "ARCHIVED": 23,
       "REPO_PARTIAL_UNVERIFIABLE": 154,
       "REPO_VERIFIED": 587,
@@ -62,7 +63,7 @@
       "3": 74,
       "4": 154,
       "5": 218,
-      "6": 5973,
+      "6": 5974,
       "7": 5531,
       "8": 6436
     },
@@ -81,14 +82,14 @@
   },
   "byBoard": {
     "aqa": {
-      "resources": 2733,
+      "resources": 2734,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
       "AUTOMATED_CHECK_COMPLETE": 2732,
-      "NOT_ASSESSED": 0,
+      "NOT_ASSESSED": 1,
       "scored": 0
     },
     "cambridge": {
@@ -171,14 +172,14 @@
       "scored": 0
     },
     "gcse": {
-      "resources": 1753,
+      "resources": 1754,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
       "AUTOMATED_CHECK_COMPLETE": 1753,
-      "NOT_ASSESSED": 0,
+      "NOT_ASSESSED": 1,
       "scored": 0
     },
     "ib-dp": {
@@ -250,14 +251,14 @@
       "scored": 0
     },
     "practice-questions": {
-      "resources": 6069,
+      "resources": 6070,
       "BLOCKED": 2,
       "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 1,
       "AUTOMATED_CHECK_COMPLETE": 6065,
-      "NOT_ASSESSED": 0,
+      "NOT_ASSESSED": 1,
       "scored": 1
     },
     "revision-notes": {
@@ -615,14 +616,14 @@
       "scored": 0
     },
     "psychology": {
-      "resources": 386,
+      "resources": 387,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
       "AUTOMATED_CHECK_COMPLETE": 385,
-      "NOT_ASSESSED": 0,
+      "NOT_ASSESSED": 1,
       "scored": 0
     },
     "sociology": {
