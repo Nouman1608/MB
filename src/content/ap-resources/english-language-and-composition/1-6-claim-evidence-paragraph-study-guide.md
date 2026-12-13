@@ -1,13 +1,13 @@
 ---
 resourceId: "mb-ap-englang-1.6-study-guide"
 title: "Writing a Paragraph with a Claim and Evidence: Study Guide (English Language 1.6)"
-seoTitle: "English Language 1.6 Claim and Evidence Paragraph Guide"
+seoTitle: "1.6 Claim and Evidence Paragraph: AP English Language"
 course: "english-language-and-composition"
 unit: 1
 topics: ["1.6"]
 resourceType: "study-guide"
 description: "Learn to build a body paragraph that states a claim, embeds quoted, paraphrased or summarised evidence in your own sentences, and explains how the evidence supports the claim. Two worked examples."
-seoDescription: "English Language study guide to the claim-evidence paragraph: stating a claim, embedding quoted or paraphrased evidence and explaining how it supports it."
+seoDescription: "1.6 Writing a Paragraph with a Claim and Evidence, AP English Language: state a claim, embed evidence and explain it, with two worked examples."
 prerequisites:
   - "Claims (Topic 1.4)"
   - "Types of evidence (Topic 1.5)"

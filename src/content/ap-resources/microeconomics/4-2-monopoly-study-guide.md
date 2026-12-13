@@ -2,6 +2,8 @@
 resourceId: "mb-ap-micro-4.2-study-guide"
 title: "Monopoly: Study Guide (Microeconomics 4.2)"
 description: "Learn how a monopoly chooses output where MR = MC, reads its price from demand, and how to calculate its profit, consumer surplus, producer surplus and deadweight loss, including natural monopoly."
+seoDescription: "4.2 Monopoly, AP Microeconomics: output where MR = MC, price from demand, profit, consumer and producer surplus, deadweight loss and natural monopoly."
+seoTitle: "4.2 Monopoly: AP Microeconomics Study Guide"
 course: "microeconomics"
 unit: 4
 topics: ["4.2"]

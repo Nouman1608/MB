@@ -17229,3 +17229,10 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Fault.** 119 maths pages (Cambridge 0580, OCR GCSE and A Level, OxfordAQA) pointed at `/public/images/...`, which is a 404 on the live site. All 138 files exist under `public/images/`.
 - **Fix.** The image and full-size-link paths are now `/images/...`. No page text changed.
 - **Check.** `validate-markdown-rendering.mjs` now fails the build when a local `<img src>` in content has no file under `public/`.
+
+## D-568 - Titles and descriptions of the 20 most-shown AP pages lead with topic number, name and course (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.1): the AP library was shown about as often as all other notes and clicked 14 times less. AP students search by topic number and name.
+- **Pages.** The 20 AP resource pages with the most impressions from 14 Nov 2026 to the latest day in the Search Console store (all study guides). Each has a hand-written `seoTitle` ("4.4 Introduction to Related Rates: AP Calculus AB Guide") and `seoDescription` starting the same way. Long topic names are shortened. Headings, body text, review records and `updatedDate` are unchanged.
+- **Rule change.** `apSearchTitle()` keeps a `seoTitle` that starts with a topic number and names the AP course as written, an exception to "every AP title starts with AP" (audit 3, item 28). The AP `seoTitle` limit is 70 characters (was 60); over 60 is accepted since D-529.
+- **To check.** Baseline for these 20 pages, 14 Nov to 11 Dec 2026: 37 clicks on 10,627 impressions (0.35%). Compare four weeks after release. If it rises, apply the form to more pages.
