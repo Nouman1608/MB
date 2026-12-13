@@ -142,7 +142,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Trends in electronegativity across a period and down a group', b: 'Increases across a period (greater nuclear charge, same shielding, smaller radius). Decreases down a group (more shells, more shielding, greater distance). Fluorine is the most electronegative element.' },
       { n: 3, f: 'How does electronegativity difference relate to bond type?', b: 'Difference about 0: pure covalent. Small difference: polar covalent. Large difference: ionic. It is a continuum, not a switch.' },
       { n: 4, f: 'Pauling values H 2.2, Cl 3.2, Na 0.9. Predict the bonding in HCl and in NaCl.', b: 'HCl: difference 1.0, polar covalent.\nNaCl: difference 2.3, ionic.' },
-      { n: 5, f: 'Rank C–F, C–Cl, C–Br and C–I by bond polarity (Pauling: C 2.6)', b: 'C–F (difference 1.4) > C–Cl (0.6) > C–Br (0.4) > C–I (0.1). Polarity falls as the halogen\'s electronegativity falls; the halogen is the δ− atom in each bond.', src: N9701('as-electronegativity-and-bonding') },
+      { n: 5, f: 'Rank C–F, C–Cl, C–Br and C–I by bond polarity (Pauling: C 2.6)', b: 'Most to least polar: C–F (difference 1.4), C–Cl (0.6), C–Br (0.4), C–I (0.1). Polarity falls as the halogen\'s electronegativity falls; the halogen is the δ− atom in each bond.', src: N9701('as-electronegativity-and-bonding') },
     ]),
     ...sub('as-chemical-bonding', 'as-ionic-bonding', '3.2', [
       { n: 1, f: 'Ionic bonding', b: 'Electrostatic attraction between oppositely charged ions (formed when electrons transfer from a metal to a non-metal).', src: BOND },
@@ -337,7 +337,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Silver nitrate test for halide ions, with the ammonia follow-up', b: 'Acidify with dilute nitric acid, add AgNO₃(aq).\nCl⁻: white, dissolves in dilute NH₃.\nBr⁻: cream, dissolves only in concentrated NH₃.\nI⁻: yellow, insoluble in both.' },
       { n: 3, f: 'Products when concentrated H₂SO₄ is added to solid NaCl, NaBr and NaI', b: 'NaCl: HCl only (no redox).\nNaBr: HBr, then SO₂ and Br₂ (red-brown fumes).\nNaI: HI, then SO₂, S and H₂S (rotten-egg smell) and I₂.' },
       { n: 4, f: 'Why do NaCl, NaBr and NaI give different products with concentrated sulfuric acid?', b: 'Increasing reducing power: Cl⁻ cannot reduce H₂SO₄; Br⁻ reduces it to SO₂; I⁻ reduces it further, to S and H₂S.' },
-      { n: 5, f: 'Why does AgCl dissolve in dilute ammonia while AgI does not dissolve even in concentrated ammonia?', b: 'Solubility falls AgCl > AgBr > AgI. Ammonia forms a complex with Ag⁺, removing it from AgX(s) ⇌ Ag⁺ + X⁻. The less soluble the solid, the more ammonia is needed; AgI is too insoluble to dissolve.', src: N9701('as-some-reactions-of-the-halide-ions') },
+      { n: 5, f: 'Why does AgCl dissolve in dilute ammonia while AgI does not dissolve even in concentrated ammonia?', b: 'Solubility falls from AgCl to AgBr to AgI. Ammonia forms a complex with Ag⁺, removing it from AgX(s) ⇌ Ag⁺ + X⁻. The less soluble the solid, the more ammonia is needed; AgI is too insoluble to dissolve.', src: N9701('as-some-reactions-of-the-halide-ions') },
     ]),
     ...sub('as-group-17', 'as-the-reactions-of-chlorine', '11.4', [
       { n: 1, f: 'Chlorine with cold dilute NaOH', b: 'Cl₂ + 2NaOH → NaCl + NaClO + H₂O\nDisproportionation: Cl goes from 0 to −1 and to +1.' },
@@ -738,7 +738,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Why are acyl chlorides much more reactive than carboxylic acids?', b: 'The carbonyl carbon is bonded to two electronegative atoms (O and Cl) and Cl donates little lone-pair density into C=O, so the carbon is strongly δ+; Cl⁻ is also a good leaving group.' },
       { n: 3, f: 'Outline the addition–elimination mechanism of an acyl chloride with a nucleophile', b: 'Addition: the nucleophile lone pair attacks the δ+ carbonyl carbon; π electrons move to O, giving a tetrahedral intermediate.\nElimination: C=O re-forms, Cl⁻ leaves, and loss of H⁺ gives the product + HCl.' },
       { n: 4, f: 'Ethanoyl chloride with excess ammonia', b: 'CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl' },
-      { n: 5, f: 'Order the ease of hydrolysis of CH₃COCl, CH₃CH₂Cl and C₆H₅Cl', b: 'Acyl chloride > alkyl chloride > aryl chloride. CH₃COCl reacts with cold water at once; CH₃CH₂Cl hydrolyses slowly on warming with water or alkali; C₆H₅Cl does not hydrolyse under these conditions.', src: N9701('a-acyl-chlorides') },
+      { n: 5, f: 'Order the ease of hydrolysis of CH₃COCl, CH₃CH₂Cl and C₆H₅Cl', b: 'Easiest first: acyl chloride, then alkyl chloride, then aryl chloride. CH₃COCl reacts with cold water at once; CH₃CH₂Cl hydrolyses slowly on warming with water or alkali; C₆H₅Cl does not hydrolyse under these conditions.', src: N9701('a-acyl-chlorides') },
     ]),
 
     // 34 Nitrogen compounds
