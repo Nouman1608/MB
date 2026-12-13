@@ -104,9 +104,7 @@ Combine the partial results: 2 + 1 = **3**. Addition gives the same total whiche
 | Student 208 withdrew from Physics | 2026-11-20 |
 | Student 208 enrolled on Chemistry | 2026-11-21 |
 
-To find the current course, read the facts in time order: the latest relevant fact wins (Chemistry). Nothing was overwritten, so "Was the student on Physics in October?" can still be answered (yes).
-
-**Why it suits Big Data:** facts are small and independent, so they can be spread across machines, and their immutability matches functional programming.
+The latest relevant fact gives the current course (Chemistry). Nothing was overwritten, so "Was the student on Physics in October?" can still be answered (yes). Facts are small, independent and immutable, so they spread easily across machines.
 
 ## Graph schema
 
@@ -118,7 +116,7 @@ A **graph schema** captures the **structure of the dataset**.
 | **Edge** | A relationship between two nodes | User follows User; User streamed Song; Song performed by Artist |
 | **Property** | A piece of information about a node (and, in many designs, an edge) | User: name; Song: title, length; streamed: date and time |
 
-Draw nodes as circles or boxes, edges as labelled arrows, and list the properties beside each node. A graph schema is suited to questions that follow chains of relationships, such as "which artists are streamed by the people this user follows?".
+Draw nodes as boxes, edges as labelled arrows, and list properties beside each node.
 
 ## Key terms
 
