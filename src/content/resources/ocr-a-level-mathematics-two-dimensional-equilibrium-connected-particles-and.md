@@ -192,7 +192,7 @@ A moves up only because 4g is larger than 6g sin 30°. If it were smaller, A wou
 
 <!-- marlbridge-diagram:math-b73-time-dependent-force-planar-motion -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b73-time-dependent-force-planar-motion.svg" aria-label="Open full-size diagram: math-b73-time-dependent-force-planar-motion"><img src="/public/images/learning/mathematics/math-b73-time-dependent-force-planar-motion.svg" width="1528" height="940" alt="For m=2.5 kg and F=(4t i+15j) N, a=(1.6t,6), v=(0.8t²+1,6t−2), r=(0.2667t³+t,3t²−2t). At t=3, r=(10.2,21) m and speed is 18.0 m s⁻¹." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b73-time-dependent-force-planar-motion.svg" aria-label="Open full-size diagram: math-b73-time-dependent-force-planar-motion"><img src="/images/learning/mathematics/math-b73-time-dependent-force-planar-motion.svg" width="1528" height="940" alt="For m=2.5 kg and F=(4t i+15j) N, a=(1.6t,6), v=(0.8t²+1,6t−2), r=(0.2667t³+t,3t²−2t). At t=3, r=(10.2,21) m and speed is 18.0 m s⁻¹." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>For m=2.5 kg and F=(4t i+15j) N, a=(1.6t,6), v=(0.8t²+1,6t−2), r=(0.2667t³+t,3t²−2t). At t=3, r=(10.2,21) m and speed is 18.0 m s⁻¹. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b73-time-dependent-force-planar-motion -->
