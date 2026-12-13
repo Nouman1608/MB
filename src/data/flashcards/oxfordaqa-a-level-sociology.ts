@@ -17,9 +17,10 @@
  *
  * Units 3-5 are written from Marlbridge's own 9690 revision notes and study
  * guides, with researcher names and dates as those pages give them. Units 1
- * and 2 have Marlbridge pages at unit level only, written in outline; their
- * cards follow section 3.1 of the Version 1.1 specification and the
- * sociologists it recommends, without dates, since neither source gives them.
+ * and 2 cards were first written when those units had pages in outline only;
+ * they follow section 3.1 of the Version 1.1 specification and the
+ * sociologists it recommends, without dates. Some Unit 1 and 2 subtopics now
+ * have their own revision notes; the cards there stay authored and undated.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
