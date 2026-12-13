@@ -9,7 +9,8 @@
  *               on Marlbridge's own 0610 revision notes. Core candidates can
  *               hide these cards. Never set on a subtopic whose tier is 'core'.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 0610); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 0610, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for formulae.
  */

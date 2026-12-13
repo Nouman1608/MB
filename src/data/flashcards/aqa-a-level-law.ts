@@ -12,7 +12,8 @@
  * unused number in its block, never renumber.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 7162); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 7162, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Written from Marlbridge's own 7162 study guides and revision notes. Statutes
  * and cases are real; years are those used on those pages, or otherwise the

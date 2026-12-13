@@ -8,7 +8,7 @@
  *   The syllabus is not tiered, so no card is marked upper tier.
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs 0455, or from the page's own
- *               definitions table); origin 'revision-notes'.
+ *               definitions table or worked figures); origin 'revision-notes'.
  *
  * All figures in worked examples are invented and were checked by hand.
  * Plain text only (see types.ts). Unicode for symbols.

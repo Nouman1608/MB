@@ -11,7 +11,8 @@
  *               syllabus tier is 'supplement' (Core column: "Extended content
  *               only") carries it. Core candidates can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 0580); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 0580, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths. Column vectors are
  * written (x, y) on the cards: x is the top entry, y the bottom entry.

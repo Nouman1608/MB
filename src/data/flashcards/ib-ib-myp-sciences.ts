@@ -20,7 +20,8 @@
  *
  *   The syllabus record is not tiered, so no card carries a tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 'MYP Sciences'); origin
+ *               scripts/flashcard-candidates.mjs 'MYP Sciences', or read
+ *               from the criterion's own revision notes); origin
  *               'revision-notes'.
  *
  * Plain text only (see types.ts).

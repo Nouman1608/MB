@@ -10,8 +10,8 @@
  *               only" marks on Marlbridge's own 4MA1 revision notes. Foundation
  *               candidates can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 4MA1, or a term in the page's
- *               key-words table); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 4MA1, or a term, fact or
+ *               worked example on the page); origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths. Column vectors are written
  * (x, y), as on the 4MA1 vectors notes.

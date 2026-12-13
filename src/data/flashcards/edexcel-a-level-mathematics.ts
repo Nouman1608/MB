@@ -9,7 +9,8 @@
  *
  *   No tierScheme: the syllabus record is not tiered, so no card is marked u.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs YMA01); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs YMA01, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Written from Marlbridge's own YMA01 revision notes and study guides. Plain
  * text only (see types.ts). Unicode for maths symbols.
