@@ -156,6 +156,36 @@ Mill names the opposing claim, labels it as a commonplace repeated without exami
 - **"Strawman arguments are shrewd."** They are easy to spot and weaken credibility.
 - **"If I cannot refute a claim, I have lost."** You can concede, rebut or qualify instead.
 
+## Worked example 3: a rebuttal that fails, and how to fix it
+
+**Task.** The opposing claim (written by Marlbridge) is: **"Pupils should not have homework, because it causes stress."** A student answers: "Homework is good, and people who say otherwise just want to be lazy." Evaluate and improve.
+
+**Step 1: diagnose.** The answer does not state the opposing claim accurately; it turns the claim into laziness. That is a strawman and an attack on motive. It offers no contrasting perspective and no evidence, so it is neither a rebuttal nor a refutation.
+
+**Step 2: state the claim fairly.** Opponents say homework causes stress that harms pupils, so it should end.
+
+**Step 3: decide what to challenge.** Stress is real for some pupils, so part of the claim can be conceded. The weak step is the move from "causes stress" to "should be abolished". That inference assumes stress is always harmful and that no other cause is involved.
+
+**Step 4: rewrite as a rebuttal.** "Stress is a serious concern, but the argument treats all homework as the same. Short, well-set tasks that revisit the lesson build confidence, while long, unclear ones build anxiety. The remedy is better homework, not none."
+
+**Step 5: strengthen to a refutation if evidence exists.** A writer with a source could add: "In a survey of 600 pupils at the same school, those who set aside twenty minutes in the evening reported lower stress than those who left tasks until night." (Invented for practice.) That evidence challenges the claim itself.
+
+## How this is examined
+
+Rebutting and refuting appear in reading questions about how a writer answers an opposing view, and in the synthesis and argument essays where you must respond to a position other than your own.
+
+- **Command words.** *Identify* means point to the rebuttal or refutation. *Distinguish* means say which it is and why, by pointing to whether evidence demonstrates or perspective proposes. *Evaluate* means judge how fair and how strong the response is.
+- **Typical trap.** Calling every disagreement a refutation. If the writer offers a view but no demonstrating evidence, it is a rebuttal.
+- **Another trap.** Missing that the writer refutes only a portion of the claim.
+- **What earns credit.** Stating the opposing claim, quoting the response, naming the method (counterexample, challenge to evidence, alternative explanation) and explaining what follows for the thesis.
+
+## Check yourself
+
+1. What separates a refutation from a rebuttal? *Answer: a refutation demonstrates invalidity with evidence; a rebuttal offers a contrasting perspective or alternative evidence to propose it.*
+2. Why is a strawman a weak response? *Answer: it answers a distorted claim, so it proves nothing about the real one and costs credibility.*
+3. A writer says a survey is flawed because it sampled only one class. Which tool is this? *Answer: challenging the evidence.*
+4. Can a writer both concede and refute in one paragraph? *Answer: yes, by accepting a true part and refuting the rest.*
+
 ## Where this leads
 
 Topic 9.5 is the last in the course: when to introduce counterarguments and where to put them. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/9-4-rebutting-and-refuting-practice/), use the [revision notes](/advanced-course-resources/english-language-and-composition/9-4-rebutting-and-refuting-revision-notes/) and [checklist](/advanced-course-resources/english-language-and-composition/9-4-rebutting-and-refuting-checklist/), and then read the [Topic 9.5 study guide](/advanced-course-resources/english-language-and-composition/9-5-introducing-counterarguments-study-guide/). To recall conceding, revisit the [Topic 9.3 study guide](/advanced-course-resources/english-language-and-composition/9-3-conceding-study-guide/).

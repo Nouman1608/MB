@@ -159,6 +159,36 @@ Before you claim a value or mood, check:
 - **"The setting is just scenery."** A strong reading asks what the setting makes possible, difficult or meaningful for the characters.
 - **"The narrator's description of the place is neutral."** The narrator's word choice (for example "dreary", "withheld") may carry a judgement. Note whose view the setting reflects.
 
+## Worked example 3: setting that contrasts with mood (written by Marlbridge)
+
+> The morning of the wedding was the finest the valley had seen all year. Every window on Lower Street stood open, and somebody's radio was playing through a screen door. Yet the church bell, which should have rung at eleven, did not ring, and the people who passed the locked doors looked at their shoes. Beside the gate a hired car idled with its ribbons slowly wilting in the sun.
+
+**Step 1: collect the details.** Time: a fine morning, eleven o'clock. Place: Lower Street, a church, a gate. Sensory details: open windows, a radio, sun, wilting ribbons.
+
+**Step 2: sort them by job.** The open windows and radio situate the reader in an ordinary, friendly community. The fine weather sets a bright mood. The silent bell, the locked doors and the idling car supply a second mood that cuts against the first.
+
+**Step 3: name the relationship.** The weather does not mirror the situation; it **contrasts** with it. The brightness makes the missing ceremony more disturbing, because the reader expects celebration.
+
+**Step 4: look for values.** People "looked at their shoes" suggests a community that knows something and will not speak of it. The ribbons "slowly wilting" turn a symbol of celebration into one of decay.
+
+**Step 5: write the claim.** "By setting a silent, locked church against a bright morning and open windows, the narrator creates unease, and the wilting ribbons show a celebration failing in public view."
+
+## How this is examined
+
+Setting questions in the poetry and prose papers usually give a passage and ask what the setting conveys or how it relates to character, mood or values. You then support a claim with textual evidence.
+
+- **Command words.** *Identify* means name the details of time or place. *Explain* means say what they convey. *Analyse* means show how details work together or against one another.
+- **Typical trap.** Writing about setting in general terms ("it is a dark and scary place") without quoting the details that make it so.
+- **Another trap.** Assuming the setting matches the mood. Check whether it contrasts.
+- **What earns credit.** Short, accurate quotations, a clear statement of what each conveys and a connection to character or meaning.
+
+## Check yourself
+
+1. What three jobs does setting do? *Answer: it situates the reader, creates mood and conveys values.*
+2. Why should you avoid naming a decade from a lamp or a carriage? *Answer: the detail supports only an earlier period in general, and you should claim only what the text allows.*
+3. In a passage, a character stands at the edge of a crowded room. What might position convey? *Answer: exclusion or a low social place.*
+4. How might a bright morning in a sad scene work? *Answer: as a contrast that makes the sadness sharper.*
+
 ## Where this leads
 
 Try the [practice questions](/advanced-course-resources/english-literature-and-composition/1-2-setting-time-and-place-practice/), then use the [checklist](/advanced-course-resources/english-literature-and-composition/1-2-setting-time-and-place-checklist/) or the [revision notes](/advanced-course-resources/english-literature-and-composition/1-2-setting-time-and-place-revision-notes/). The next topic, [Plot: how events are ordered and why](/advanced-course-resources/english-literature-and-composition/1-3-plot-order-of-events-study-guide/), considers how a writer arranges events in a setting. Setting also returns in Unit 3, where longer works add social, cultural and historical settings. To revisit the method of moving from detail to inference, see [Topic 1.1](/advanced-course-resources/english-literature-and-composition/1-1-character-perspective-motive-study-guide/).

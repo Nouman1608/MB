@@ -169,6 +169,34 @@ The words are a **concession** that accepts a portion of the audience's view as 
 - **"Conceding is the same as refuting."** Refuting demonstrates that an opposing claim is invalid; conceding accepts something of it.
 - **"Any 'although' is a concession."** It is a concession only if it accepts something of the opposing view.
 
+## Worked example 3: repairing a concession that gives too much
+
+**Task.** A student (writing as a draft, by Marlbridge) argues that a town should keep its public library open on Sundays. The draft reads: "The library is rarely busy on Sundays, and the opening hours cost a lot of money, so perhaps it really is not worth it. Some people do enjoy it, though."
+
+**Step 1: diagnose.** The first sentence concedes two points, low use and high cost. The thesis has quietly disappeared, and the closing sentence is too weak to bring the reader back. This is the error of conceding the heart of the argument with no pivot.
+
+**Step 2: decide what is true.** Sunday use really is lower than weekday use, so that is worth accepting. The cost claim is true but incomplete, because it ignores who the Sunday visitors are.
+
+**Step 3: rewrite.** "It is true that the library is quieter on Sundays than on weekdays, and the extra hours carry a real cost. Even so, the people who come on Sundays are largely those who cannot visit during the week: shift workers, carers and families with young children. For them a Sunday opening is the only access they have, so the library should stay open while the council reviews attendance every year."
+
+**Step 4: check the three parts.** The concession is accurate, the pivot (*even so*) is visible, and the reassertion is a narrower claim with a safeguard. The writer now controls the objection instead of being controlled by it.
+
+## How this is examined
+
+Questions on concession appear in two directions. In reading, you may be asked how a writer responds to an opposing view, or what a particular sentence contributes to the argument. In writing, concession is rewarded when it is built into a defensible position, for example in the sophistication point, where a writer acknowledges tensions or limits.
+
+- **Command words.** *Identify* asks you to point to the concession. *Explain* asks what it accepts and why that matters. *Evaluate* asks whether the concession helps or harms the case as a whole.
+- **Typical trap.** Calling any sentence that begins with *although* a concession. Ask whether the writer genuinely accepts something of the other side.
+- **What earns credit.** Naming the form (portion accepted, other circumstances or own limits), quoting the signalling phrase, and tracing the pivot back to the thesis.
+- **What loses credit.** Describing the concession only as "showing both sides" without saying what it does for the argument.
+
+## Check yourself
+
+1. In "Granted, the sample is small, but every group in it showed the same trend", which of the three forms is used? *Answer: acknowledging the limits of one's own argument.*
+2. Why might a writer concede the strongest opposing point first? *Answer: it controls the objection and builds credibility before the claim.*
+3. Rewrite "Cars are bad" so that it concedes a fair point. *Answer: for example, "Cars are valuable in rural areas, but in dense cities they cause more problems than they solve."*
+4. What goes wrong if a paragraph ends on the concession? *Answer: the reader is left with the opposing view and no return to the thesis.*
+
 ## Where this leads
 
 Topic 9.4 takes up the other two moves: rebutting and refuting. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/9-3-conceding-practice/), use the [revision notes](/advanced-course-resources/english-language-and-composition/9-3-conceding-revision-notes/) and [checklist](/advanced-course-resources/english-language-and-composition/9-3-conceding-checklist/), and then read the [Topic 9.4 study guide](/advanced-course-resources/english-language-and-composition/9-4-rebutting-and-refuting-study-guide/). To recall the sentence structures that carry concessions, revisit the [Topic 7.5 study guide](/advanced-course-resources/english-language-and-composition/7-5-coordination-and-subordination-study-guide/).

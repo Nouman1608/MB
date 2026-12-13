@@ -160,6 +160,36 @@ That sentence contains a method.
 - **"Naming the technique is enough."** Say what is revealed or withheld, when, and what the reader feels.
 - **"A twist makes the earlier part irrelevant."** A good reveal makes the earlier part more meaningful, because it sends the reader back to reread.
 
+## Worked example 3: compression and the leap forward (written by Marlbridge)
+
+> For the first week Marit wrote to her brother every night. By March she wrote on Sundays. By the summer the letters had become postcards, and the postcards had become a habit she kept up, like a bad tooth, with no pleasure in it. In October, at the corner of the station, she met a man carrying a suitcase she knew.
+
+**Step 1: measure story time against text.** The first four sentences cover about eight months. The last sentence covers a few seconds. Four sentences carry months; one sentence carries a moment.
+
+**Step 2: name the technique.** The opening is **compression**: summary and a shortening pattern ("every night", "on Sundays", "postcards") that shows time passing without scenes. The final sentence slows to a single image and a precise place, so it begins an expanded moment.
+
+**Step 3: study the syntax.** The first sentences are short and regular, which makes the months pass quickly and shows a routine thinning. The last sentence is longer, holding place ("at the corner of the station") and recognition ("a suitcase she knew") until the end.
+
+**Step 4: work out what the compression implies.** The declining frequency of the letters is a quiet measure of distance growing between brother and sister. The writer does not say so; the pace does.
+
+**Step 5: link to the reader's response.** Because the reader has been hurried through months of fading contact, the sudden slowing at the station feels significant. The delayed word "knew" turns a stranger into a reunion, and the order of information produces surprise followed by curiosity.
+
+## How this is examined
+
+Questions on pacing ask you to show how a writer manipulates time and what that does to the reader. The strongest answers connect pace to meaning rather than only describing it.
+
+- **Command words.** *Identify* means point to a place where the pace changes. *Explain* means say how the writer does it (details, syntax, structure) and what is felt. *Evaluate* means judge the contribution of the pacing to the whole story.
+- **Typical trap.** Saying "the pace is fast" or "slow" with no features to prove it.
+- **Another trap.** Confusing pace with plot. Pace is how the story is told; plot is what happens.
+- **What earns credit.** Naming the technique, quoting the passage, saying what the reader feels at that point and linking it to a theme or character.
+
+## Check yourself
+
+1. What is the difference between expansion and compression? *Answer: expansion gives a short story time a long text; compression gives a long story time a short text.*
+2. How can syntax speed or slow a passage? *Answer: short plain sentences hurry the reader; long accumulating sentences linger.*
+3. Why does holding back a key fact change the earlier details? *Answer: the reader reinterprets them once the fact is revealed.*
+4. Give one reason a writer might summarise a year in one sentence. *Answer: to pass quickly over a period in which little changes and reach the important moment.*
+
 ## Where this leads
 
 How information is revealed depends on who is telling, so [Topic 7.4](/advanced-course-resources/english-literature-and-composition/7-4-narrator-reliability-study-guide/) examines narrator reliability in short fiction. Test yourself with the [Topic 7.3 practice questions](/advanced-course-resources/english-literature-and-composition/7-3-plot-order-sequence-practice/), review with the [revision notes](/advanced-course-resources/english-literature-and-composition/7-3-plot-order-sequence-revision-notes/) and track your progress with the [checklist](/advanced-course-resources/english-literature-and-composition/7-3-plot-order-sequence-checklist/).

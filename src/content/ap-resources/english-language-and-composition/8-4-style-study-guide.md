@@ -167,6 +167,40 @@ The exercise teaches two things. It shows that a style is made of **choices you 
 - **"Contractions and short sentences are always informal."** They can also be forceful in a formal speech; check the whole mix.
 - **"The content of a text and its style are separate."** The style carries and shapes the meaning, as the two versions of the flood sentence show.
 
+## Worked example 3: comparing two styles on one subject
+
+**Task.** Compare the styles of the two openings below, both written by Marlbridge, and say which suits an appeal to local residents.
+
+> (A) "It is widely acknowledged that the maintenance of public green space contributes materially to the wellbeing of the community, and it is therefore regrettable that the council has seen fit to curtail it."
+>
+> (B) "Our park is going to seed. The grass is knee-high, the benches are broken and the swings have been tied up. We are not asking for much. We are asking for a mower."
+
+**Step 1: word choice.** (A) is abstract and Latinate: "acknowledged", "maintenance", "materially", "curtail". (B) is concrete and short: "grass", "benches", "swings", "mower".
+
+**Step 2: syntax.** (A) is one long sentence with the main claim held back behind a formal opening. (B) is made of short sentences with a building list of three, then a turn: "We are not asking for much. We are asking for a mower."
+
+**Step 3: conventions.** (A) uses the impersonal third person and no direct address. (B) uses "our" and "we", which includes the reader.
+
+**Step 4: tone.** (A) is formal, distant and mildly disapproving. (B) is plain, wry and gently indignant.
+
+**Step 5: judge for the audience.** Residents are not expert planners. They respond to concrete detail and to a voice that sounds like their own, so (B) is the stronger fit. (A) would suit a letter to the council's committee, where formality signals seriousness. The same content can be styled either way, and the choice depends on the reader.
+
+## How this is examined
+
+Style questions ask you to describe how a writer's choices create an effect for an audience. They rarely ask for a single label; they ask what the choices do.
+
+- **Command words.** *Describe* means give a precise label and evidence. *Explain* means add the effect on the reader. *Compare* means set two styles side by side on the same features. *Evaluate* means judge fit with purpose and audience.
+- **Typical trap.** Using a vague word such as "powerful" or "effective" with no feature to support it.
+- **Another trap.** Naming word choice only. A full answer covers diction, syntax and conventions, even if briefly.
+- **What earns credit.** A precise label, quoted evidence from at least two of the three areas, and a sentence connecting the manner of writing to the purpose.
+
+## Check yourself
+
+1. What three elements make up style, according to the course? *Answer: word choice, syntax and conventions.*
+2. How does style differ from tone? *Answer: style is the mix of choices; tone is the attitude those choices convey.*
+3. What would make a passage conversational? *Answer: contractions, direct address, questions and informal words.*
+4. Why imitate a model sentence? *Answer: it shows that effects come from structure you can learn and reuse with new content.*
+
 ## Where this leads
 
 Topic 8.5 looks at a particular stylistic effect: irony and other complex perspectives. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/8-4-style-practice/), use the [revision notes](/advanced-course-resources/english-language-and-composition/8-4-style-revision-notes/) and [checklist](/advanced-course-resources/english-language-and-composition/8-4-style-checklist/), and then read the [Topic 8.5 study guide](/advanced-course-resources/english-language-and-composition/8-5-irony-and-complex-perspectives-study-guide/). For a reminder of how diction and syntax affect trust, see the [Topic 8.2 study guide](/advanced-course-resources/english-language-and-composition/8-2-diction-syntax-and-credibility-study-guide/).

@@ -171,6 +171,36 @@ Later she says that, instead, she "slipped" into the breakfast-room and sat in a
 - **"A play has no setting because there is no narrator."** Stage directions, props and space provide it.
 - **"The setting is the author's opinion of the age."** Say what the setting shows within the work.
 
+## Worked example 3: setting in a scene of drama (written by Marlbridge)
+
+> *The kitchen of the Voss house, a winter evening. A long table is laid for six. At the head, a high-backed chair; at the foot, a stool. The stove is lit, but the room is cold at the window end. A clock on the wall has stopped at ten past four. HANNA enters with a tray and sets down five cups, then, after a pause, a sixth beside the stool.*
+
+**Step 1: read the stage directions as evidence.** The directions give time (winter evening), place (a kitchen), objects (table, chair, stool, stove, clock) and an action (the sixth cup, after a pause).
+
+**Step 2: find the arrangement.** The "high-backed chair" at the head and the "stool" at the foot set out a ranking by furniture, and the table has a top and a bottom. The sixth cup is placed "beside the stool" and only after a pause, so whoever sits there is added late and held lower.
+
+**Step 3: find the contrasts.** The stove is lit, but the room is "cold at the window end", so warmth is concentrated near the centre of the household and comfort falls away toward the edge. The stopped clock suggests a family that has stayed fixed at a past moment.
+
+**Step 4: state the values.** The household values rank, routine and the past. Seats are assigned, and an extra person is received with hesitation.
+
+**Step 5: link to conflict.** Because the setting limits who may sit where, any character who takes the wrong seat will be in conflict with the household's rules. The setting prepares the conflict before anyone speaks.
+
+## How this is examined
+
+In the longer-work questions, a passage usually comes from the middle or the opening of a text, and you are asked how setting develops character, conflict or meaning. You are rewarded for specific evidence and for saying what the details convey.
+
+- **Command words.** *Identify* means point to the details of time, place or social situation. *Explain* means say what they convey about values. *Analyse* means trace how setting shapes what characters can do.
+- **Typical trap.** Treating setting as scenery and retelling the description.
+- **Another trap.** Importing historical facts the passage does not give. Argue from the text.
+- **What earns credit.** Quotation, a statement of the value conveyed, and a clear line from the setting to a character's options or a conflict.
+
+## Check yourself
+
+1. Besides time and place, what does setting include in a longer work? *Answer: the social, cultural and historical situation.*
+2. How can a play convey setting without a narrator? *Answer: through stage directions, scenery, props, costume, use of space and what characters say.*
+3. Why does arrangement matter? *Answer: position within a space often signals rank or inclusion.*
+4. How can a change of setting across a novel matter? *Answer: it can mark a change in a character's situation or in the values they meet.*
+
 ## Where this leads
 
 Try the [practice questions](/advanced-course-resources/english-literature-and-composition/3-3-setting-in-longer-works-practice/), then use the [checklist](/advanced-course-resources/english-literature-and-composition/3-3-setting-in-longer-works-checklist/) and [revision notes](/advanced-course-resources/english-literature-and-composition/3-3-setting-in-longer-works-revision-notes/). The next topic, [Significant events in a plot](/advanced-course-resources/english-literature-and-composition/3-4-significant-events-in-plot-study-guide/), considers the events that happen in these settings. For setting in short fiction, see [Setting: details that convey a time and place](/advanced-course-resources/english-literature-and-composition/1-2-setting-time-and-place-study-guide/).

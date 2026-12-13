@@ -162,6 +162,34 @@ Often the **gap between what is prominent and what is hidden** is the most revea
 - **"Every text has design features I can analyse."** In a plain page of prose, there may be little; do not invent features that are not there.
 - **"Italics always mean emphasis."** They also mark titles, foreign words and terms being mentioned, so check the context.
 
+## Worked example 3: design in a longer text
+
+**Task.** A student (Marlbridge example) is writing a one-page information sheet for new pupils. The draft has a title, six paragraphs of plain text and one important line about handing in a medical form by a deadline, buried in the fourth paragraph. Decide which design features to use.
+
+**Step 1: rank the content.** The reader's first questions are what the sheet is for, what must be done and by when. The deadline for the medical form is the single action with a consequence if it is missed. Everything else is useful but not urgent.
+
+**Step 2: choose features by function.** A clear title says what the sheet is. Short subheadings (for example "Your first week", "Forms to return", "Who to ask") let a nervous reader jump to the part they need. The deadline gets one bold line placed under "Forms to return", with the date at the start of the sentence. Nothing else on the page is bold, so that line is the strongest point on the page.
+
+**Step 3: resist extras.** The student wanted to use colour for each heading and capitals for the welcome message. Colour that carries no meaning adds noise, and capitals for a friendly message would sound like shouting. Plain headings and white space are enough.
+
+**Step 4: check the result.** A reader skimming for five seconds sees the title, the headings and one bold deadline. The design now serves the purpose: it makes the one action unmissable.
+
+## How this is examined
+
+On the reading side, a source may include a headline, a bold figure, a list or a caption, and you may be asked how these choices help the writer achieve a purpose. On the writing side, design is rarely required, but you should know what a feature does before you decide to rely on it.
+
+- **Command words.** *Identify* means name the feature and where it appears. *Explain* means say what it makes prominent and why. *Evaluate* means judge whether the emphasis helps or harms the message.
+- **Typical trap.** Describing the look ("the text is large and red") without any effect on the reader or link to purpose.
+- **Another trap.** Treating emphasis as automatically helpful. A text with too many bold phrases or too many exclamation marks may lose credibility.
+- **What earns credit.** Naming the feature, saying what it makes stand out, noting what it pushes down, and tying that hierarchy to the audience and purpose.
+
+## Check yourself
+
+1. Why does bold lose its power when it is used on most of a paragraph? *Answer: emphasis works by contrast, so with no plain text around it there is no hierarchy.*
+2. Name one reason a formal essay uses little design. *Answer: readers follow the argument in sequence, so emphasis comes from sentence construction rather than typography.*
+3. A leaflet shows "FREE" in huge type and a condition in tiny type. What does the gap suggest? *Answer: the writer wants the benefit noticed and the restriction overlooked.*
+4. Why might colour alone be a weak way to emphasise a deadline? *Answer: some readers cannot distinguish colours, so it should be backed by another feature such as bold or position.*
+
 ## Where this leads
 
 This is the last topic in Unit 7. Unit 8 shifts attention to the audience and to style, beginning with comparisons that relate to an audience in Topic 8.1. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/7-7-design-features-for-emphasis-practice/), use the [revision notes](/advanced-course-resources/english-language-and-composition/7-7-design-features-for-emphasis-revision-notes/) and [checklist](/advanced-course-resources/english-language-and-composition/7-7-design-features-for-emphasis-checklist/), then take the [Unit 7 diagnostic](/advanced-course-resources/english-language-and-composition/unit-7-diagnostic/) and the [Unit 7 review](/advanced-course-resources/english-language-and-composition/unit-7-review/). For the other ways emphasis is built, revisit the [Topic 7.6 study guide](/advanced-course-resources/english-language-and-composition/7-6-grammar-mechanics-and-punctuation-study-guide/).

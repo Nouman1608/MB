@@ -168,6 +168,36 @@ Remember that reliability is **a matter of degree**. A narrator may be right abo
 - **"If I find bias, I should ignore the narrator."** The narrator's bias is itself evidence. Use it to understand the narrator and to read around the account.
 - **"Tone is the same as feeling."** Tone is the attitude conveyed by choices of words and sentences. Name the evidence for it.
 
+## Worked example 3: a narrator with limited knowledge (written by Marlbridge)
+
+> I was nine the summer the Okafors moved next door, and I can report that they were a strange family. They kept the curtains closed. Mr Okafor left each morning in a suit and returned each night in the dark. Once I saw Mrs Okafor in the garden, burying something small in a tin. I told my mother, who said it was none of our business, which was the clearest proof I had that it was somebody's.
+
+**Step 1: identify the narrator and the stake.** A first-person narrator recalling a childhood summer, who was nine at the time. The voice appears to be the adult looking back, but the judgements are those of a child ("a strange family").
+
+**Step 2: list what the narrator can know.** The narrator reports what a child could see from a distance: closed curtains, a suit, the dark, a tin in a garden. Nothing is reported from inside the house.
+
+**Step 3: look at the interpretation.** "Strange", "burying something small" and "clearest proof" are the narrator's leaps. The mother's remark that it is "none of our business" is read as a sign of guilt, not courtesy.
+
+**Step 4: judge reliability.** The narrator is not lying, and the observations may be accurate. The reasoning is unreliable because it comes from limited access and a child's suspicion. The adult voice ("I can report") adds a gently amused distance, which tells the reader that the older narrator also doubts the child's conclusions.
+
+**Step 5: link to motive.** The Okafors' behaviour may have innocent causes, such as a night job, privacy or grief for a pet, and the reader is invited to supply them. Distrusting the narrator changes how we read the family: they become people with reasons the narrator never learned.
+
+## How this is examined
+
+Narration questions ask how a narrator's choices shape the reader's understanding and whether the account can be trusted.
+
+- **Command words.** *Identify* means name the narrator and the evidence of perspective. *Explain* means show how diction, syntax, tone or omission reveal attitude. *Evaluate* means judge the narrator's reliability and its effect on the reading of characters.
+- **Typical trap.** Declaring a narrator "unreliable" as a label with no textual evidence.
+- **Another trap.** Treating the narrator's judgement of a character as fact. Separate what is reported from what is concluded.
+- **What earns credit.** Quoted words, a distinction between observation and interpretation, and an account of what the reader learns by reading around the narrator.
+
+## Check yourself
+
+1. What four kinds of evidence reveal a narrator's perspective? *Answer: diction, syntax, tone, and inclusion and omission.*
+2. Why is reliability a matter of degree? *Answer: a narrator may be accurate about events but biased about motives.*
+3. How does a limited viewpoint affect reliability? *Answer: the narrator can report only what they can see or understand, so conclusions may be wrong even if observations are right.*
+4. What can contradiction by another character show? *Answer: a gap or bias in the narrator's account.*
+
 ## Where this leads
 
 Narrators and characters often rely on objects and images to carry meaning, so [Topic 6.5](/advanced-course-resources/english-literature-and-composition/6-5-symbol-study-guide/) turns to symbol. Test yourself with the [Topic 6.4 practice questions](/advanced-course-resources/english-literature-and-composition/6-4-narrator-perspective-reliability-practice/), review with the [revision notes](/advanced-course-resources/english-literature-and-composition/6-4-narrator-perspective-reliability-revision-notes/) and track your progress with the [checklist](/advanced-course-resources/english-literature-and-composition/6-4-narrator-perspective-reliability-checklist/).
