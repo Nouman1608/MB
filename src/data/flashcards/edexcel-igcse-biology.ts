@@ -61,7 +61,7 @@ export const DECK_EDEXCEL_IGCSE_BIOLOGY: FlashcardDeck = {
   syllabusCode: '4BI1',
   syllabusSeries: 'Issue 3',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '4bi1-subtopics-2026-11-20',
@@ -111,6 +111,8 @@ export const DECK_EDEXCEL_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 201, f: 'The eight characteristics of living organisms', b: 'Nutrition, respiration, excretion, growth, movement, sensitivity, reproduction, and control of internal conditions (homeostasis).' },
       { n: 202, f: 'Excretion (and how it differs from egestion)', b: 'Excretion is the removal of the waste products of metabolism, substances the body itself produced. Egestion is undigested food leaving the gut; it was never absorbed, so it is not excretion.', src: NV },
       { n: 203, f: 'Growth', b: 'A permanent increase in size and dry mass. Taking up water increases mass without being growth.', src: NV },
+      { n: 204, f: 'Breathing vs respiration', b: 'Breathing is the physical movement of air into and out of the lungs. Respiration is the chemical process in cells that releases energy from food; every living organism respires.', src: NV },
+      { n: 205, f: 'Sensitivity vs control of internal conditions', b: 'Sensitivity: detecting and responding to changes (stimuli) in the surroundings. Control of internal conditions (homeostasis): keeping conditions inside the body, such as temperature and water content, within set limits.' },
     ]),
     ...sub(T1, 'variety-of-living-organisms-4bi1', 'b', [
       { n: 201, f: 'Plant kingdom: key features and examples', b: 'Multicellular, with chloroplasts and a cellulose cell wall; store starch and sucrose.\nExamples: flowering plants, ferns.', src: NV },
@@ -298,6 +300,7 @@ export const DECK_EDEXCEL_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 302, f: 'Estimating a population with quadrats: a mean of 2.5 plants per 1 m² quadrat in a 400 m² field', b: 'Place quadrats at random (coordinates from random numbers), at least ten; find the mean per m². Population = 2.5 × 400 = 1000 plants.' },
       { n: 303, f: 'Distribution vs biodiversity: how to sample each', b: 'Distribution: quadrats at regular intervals along a tape running across a change in conditions.\nBiodiversity: quadrats at random in each area, recording every species and how many of each. (Paper 2 only)', src: ECO },
       { n: 304, f: 'Abiotic vs biotic factors: examples', b: 'Abiotic (non-living): temperature, light intensity, water, pH, soil minerals, oxygen in water, wind.\nBiotic (living): food supply, predation, competition, disease, parasites.' },
+      { n: 305, f: 'Why must quadrats be placed at random when estimating a population?', b: 'To avoid bias in choosing where to sample, so the quadrats are representative and the mean per quadrat can be scaled up to give a valid estimate for the whole area.' },
     ]),
     ...sub(T4, 'feeding-relationships-4bi1', 'b', [
       { n: 301, f: 'Pyramids of numbers, biomass and energy: which is always a true pyramid?', b: 'The pyramid of energy is always a pyramid. Biomass almost always is. Numbers can be any shape (one tree, many insects).' },
@@ -318,6 +321,7 @@ export const DECK_EDEXCEL_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 302, f: 'The five greenhouse gases in the specification, and the enhanced greenhouse effect', b: 'Water vapour, carbon dioxide, nitrous oxide, methane, CFCs. Extra gases from human activity absorb and re-radiate more infrared back towards the Earth, which may lead to global warming.' },
       { n: 303, f: 'Eutrophication: the sequence', b: 'Nitrates and phosphates from fertiliser leach into water → algal bloom → plants below die (no light) → decomposing bacteria multiply and respire aerobically → oxygen falls → fish and aerobic invertebrates die.' },
       { n: 304, f: 'Effects of deforestation on soil and the atmosphere', b: 'Leaching of mineral ions; soil erosion (no roots to hold soil); less evapotranspiration, so less rain; less CO₂ absorbed and more released by burning or decay; less oxygen released. (Paper 2 only)', src: ECO },
+      { n: 305, f: 'How does untreated sewage kill fish in a river?', b: 'Bacteria feed on the organic waste and multiply. Their aerobic respiration uses up the dissolved oxygen, so fish and aerobic invertebrates die. The bacteria, not algae, cause the oxygen to fall.', src: ECO },
     ]),
 
     // 5 Use of biological resources (numbered from 401: see the note at the top)
@@ -341,6 +345,8 @@ export const DECK_EDEXCEL_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 401, f: 'Transgenic', b: 'Genetic material has been transferred from one species to a different species.', src: USE },
       { n: 402, f: 'Restriction enzyme, ligase and vector', b: 'Restriction enzyme: cuts DNA at a specific base sequence, leaving sticky ends.\nLigase: joins pieces of DNA.\nVector: a plasmid or virus that carries DNA into a cell.', src: USE },
       { n: 403, f: 'Producing human insulin with bacteria', b: 'Cut the insulin gene out with a restriction enzyme; cut a plasmid with the same enzyme (matching sticky ends); join with ligase to make recombinant DNA; insert into bacteria; grow them in a fermenter; extract and purify the insulin.' },
+      { n: 404, f: 'How can genetically modified plants improve food production?', b: 'Genes can give crops pest resistance, herbicide resistance, drought tolerance or improved nutritional value, so more food, or better food, is produced from the same land.', src: USE },
+      { n: 405, f: 'Plasmid and recombinant DNA', b: 'Plasmid: a small circle of DNA found in bacteria, often used as a vector.\nRecombinant DNA: DNA combined from two sources, such as a human gene joined into a bacterial plasmid.', src: USE },
     ]),
     ...sub(T5, 'cloning-4bi1', 'd', [
       { n: 401, f: 'Cloning Dolly the sheep: which sheep is the clone identical to?', b: 'A diploid body-cell nucleus from sheep A goes into an egg from sheep B whose nucleus was removed; an electric shock makes it divide; the embryo is implanted in surrogate C. The lamb is a clone of sheep A, the nucleus donor. (Paper 2 only)' },

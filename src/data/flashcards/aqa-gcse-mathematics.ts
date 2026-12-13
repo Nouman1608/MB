@@ -57,7 +57,7 @@ export const DECK_AQA_GCSE_MATHEMATICS: FlashcardDeck = {
   syllabusSeries: 'For first teaching 2015',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   // Re-filed under the new subtopics on 2026-11-20: old id -> new id for every card, so progress
   // saved before then follows each card. Cards that were already on a subtopic keep their id.
@@ -207,6 +207,7 @@ export const DECK_AQA_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Pythagoras and the right-angled trig ratios', b: 'a² + b² = c², where c is the hypotenuse.\nsin x = opp/hyp, cos x = adj/hyp, tan x = opp/adj. Use sin⁻¹, cos⁻¹ or tan⁻¹ to find an angle.' },
       { n: 3, f: 'Exact trig values for 30°, 45° and 60°', b: 'sin 30° = cos 60° = 1/2\nsin 60° = cos 30° = √3/2\nsin 45° = cos 45° = √2/2\ntan 30° = √3/3, tan 45° = 1, tan 60° = √3' },
       { n: 4, f: 'Sine rule, cosine rule and area: which to use?', b: 'Side and opposite angle known: sine rule, a/sin A = b/sin B.\nTwo sides and the included angle, or three sides: cosine rule, a² = b² + c² − 2bc cos A.\nArea = ½ab sin C.', u: true },
+      { n: 5, f: 'How are bearings written, and how do you find a back bearing?', b: 'As three figures, measured clockwise from north, e.g. 060°. The back bearing is the bearing ± 180°: if B is on a bearing of 060° from A, then A is on 240° from B.', src: 'aqa-gcse-maths-8300-mensuration-and-calculation-revision-notes' },
     ]),
     ...sub('geometry-and-measures-aqa-gcse-maths', 'vectors-aqa-gcse-maths', '3.4.3', [
       { n: 1, f: 'How do you prove three points are collinear with vectors?', b: 'Show two of the vectors are parallel (one is a multiple of the other) and that they share a point. Parallel alone is not enough.', u: true },

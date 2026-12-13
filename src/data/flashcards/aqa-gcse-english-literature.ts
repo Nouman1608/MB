@@ -13,8 +13,9 @@
  * the form `-<n>`: reading takes the block 101+ and writing 201+. Ids are
  * permanent: add a card with the next unused n, never renumber.
  *
- * Written from Marlbridge's 8702 study guides and revision notes; no
- * revision-notes page maps to a single section, so every card is authored.
+ * Written from Marlbridge's 8702 study guides and revision notes. Every card
+ * is authored (the deck's helper takes no `src`), including those added on
+ * 13 Dec 2026 from the section revision notes published since.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
@@ -44,7 +45,7 @@ export const DECK_AQA_GCSE_ENGLISH_LITERATURE: FlashcardDeck = {
   syllabusCode: '8702',
   syllabusSeries: 'For first teaching 2015',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Shakespeare and the 19th-century novel (Paper 1)
     ...sub(P1, 'section-a-shakespeare-8702', '3.1.1', [
@@ -69,18 +70,21 @@ export const DECK_AQA_GCSE_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 2, f: 'What does Paper 2 Section A require?', b: 'One essay from a choice of two on the studied modern prose or drama text (post-1914), 30 marks plus 4 for AO4 accuracy. There is no printed extract.' },
       { n: 3, f: 'Name some modern texts on the AQA 8702 list.', b: 'There are twelve, centre-chosen, including An Inspector Calls, Lord of the Flies and Animal Farm.' },
       { n: 4, f: 'What should a strong modern-text paragraph combine?', b: 'What a character does or says, the theme it connects to, the context that shapes why it matters, and the writer\'s method, moving between them fluidly.' },
+      { n: 5, f: 'Why do the “two contexts” of a modern text matter?', b: 'A text has the context of when it is set and of when it was written. The gap often creates dramatic irony: An Inspector Calls is set in 1912 but was first performed in 1945, so the audience knows what lies ahead.' },
     ]),
     ...sub(P2, 'section-b-poetry-8702', '3.2.2', [
       { n: 1, f: 'What does Paper 2 Section B require?', b: 'A 30-mark comparison of a named poem from your anthology cluster with a second poem of your own choice from the same cluster. The named poem is printed.' },
       { n: 2, f: 'What are the clusters in the AQA poetry anthology?', b: 'Poems Past and Present has three clusters of 15 poems: Love and Relationships, Power and Conflict, and Worlds and Lives. You study one.' },
       { n: 3, f: 'Why does comparing poems by theme alone cap the mark?', b: 'AO2\'s higher bands need comparison of form and structure as well as language and theme, for example a rhyme scheme that breaks down against restless enjambment.' },
       { n: 4, f: 'What is a pairing plan for the anthology question?', b: 'Two or three poems you could confidently compare with any other poem in the cluster on shared themes such as loss, power or identity, prepared in advance.' },
+      { n: 5, f: 'What is a dramatic monologue, and what is its typical effect?', b: 'A poem in which one character speaks to a silent listener. The speaker often reveals more than they intend, which creates irony, as in Browning’s My Last Duchess.' },
     ]),
     ...sub(P2, 'section-c-unseen-poetry-8702', '3.2.3', [
       { n: 1, f: 'What does Paper 2 Section C require?', b: 'Two compulsory questions: analyse one unseen poem (24 marks), then compare it with a second unseen poem (8 marks).' },
       { n: 2, f: 'What is a repeatable first-read routine for an unseen poem?', b: 'First read: subject and tone. Second: structural shape (stanzas, rhyme, line length). Then find two or three language choices that support or complicate the first impression.' },
       { n: 3, f: 'What should the 8-mark unseen comparison focus on?', b: 'How the two poets\' methods (language, structure, form) compare in presenting a shared subject, not just what each poem is about.' },
       { n: 4, f: 'What is the effect of a regular rhyme scheme breaking down?', b: 'The form can enact a loss of order or control that the speaker feels, so the structure itself carries the meaning.' },
+      { n: 5, f: 'Which tone words are more precise than “happy” or “sad” for an unseen poem?', b: 'For example tender, celebratory or reverent; bitter, despairing or menacing; and for mixed feelings wistful, bittersweet, ambivalent or nostalgic. Precise tone words sharpen an AO1 response.' },
     ]),
 
     // 3 Skills
@@ -96,6 +100,7 @@ export const DECK_AQA_GCSE_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 202, f: 'How should quotations be used in a literature essay?', b: 'Short, precise and embedded in your own sentence, then explained: point, evidence, explanation. A quotation is not an explanation.' },
       { n: 203, f: 'Which comparative words help a poetry comparison?', b: '"Whereas", "in contrast", "similarly" and "both poets", used to compare ideas and methods throughout, not only subject matter.' },
       { n: 204, f: 'Why must a closed-book quotation be recalled exactly?', b: 'There is no text to check against in the exam, and analysis of a specific word choice falls apart if the words are wrong. Learn a focused bank precisely.' },
+      { n: 205, f: 'What makes a strong thesis for a literature essay?', b: 'It is arguable, specific and covers the whole text, rather than naming a topic. For example: the writer presents loyalty as fragile because it depends on self-interest, so each betrayal grows from a character protecting themselves.' },
     ]),
   ],
 };

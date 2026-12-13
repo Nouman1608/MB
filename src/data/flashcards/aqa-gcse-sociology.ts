@@ -68,7 +68,7 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
   syllabusCode: '8192',
   syllabusSeries: 'first teaching 2017',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 3.1 The sociological approach
     ...topicOnly(T1, '1', [
@@ -99,36 +99,42 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What two basic functions did Parsons (1959) say every family keeps?', b: 'The primary socialisation of children and the stabilisation of adult personalities (giving and receiving emotional support). Critics say he idealised middle-class family life.' },
       { n: 3, f: 'How do Marxists see the functions of the family?', b: 'The family serves capitalism: it reproduces the next generation of workers, passes on private property through inheritance, and acts as a unit of consumption.' },
       { n: 4, f: 'How do feminists see the functions of the family?', b: 'The family reproduces patriarchy: women\'s unpaid domestic labour and emotional work benefit men.' },
+      { n: 5, f: 'Instrumental vs expressive role (Parsons)', b: 'Instrumental: the providing, breadwinning role Parsons linked to husbands. Expressive: the caring, emotional role he linked to wives. Feminists argue this division justifies gender inequality.', src: 'aqa-gcse-sociology-8192-functions-of-families-revision-notes' },
     ]),
     ...sub(FAM, 'family-forms-8192', '3.3.2', [
       { n: 1, f: 'Nuclear vs extended vs reconstituted family', b: 'Nuclear: parents and dependent children. Extended: nuclear family plus other relatives. Reconstituted (step): at least one partner has children from a previous relationship.' },
       { n: 2, f: 'What is a beanpole family?', b: 'A long, thin family with several living generations but few members in each, caused by longer life expectancy and fewer children.' },
       { n: 3, f: 'Name the Rapoports\' (1982) five aspects of family diversity', b: 'Organisational (e.g. division of domestic labour), cultural (beliefs and values), class (resources), life course (stage in the family life cycle) and cohort (historical period).' },
       { n: 4, f: 'Give three reasons for growing family diversity', b: 'Rising divorce rates, secularisation and changing attitudes, as well as women\'s employment, cohabitation and later marriage.' },
+      { n: 5, f: 'Vertically vs horizontally vs modified extended family', b: 'Vertically extended: three or more generations living together. Horizontally extended: kin of the same generation, such as siblings and their partners, living together. Modified extended: kin living apart but keeping close contact and support.', src: 'aqa-gcse-sociology-8192-family-forms-revision-notes' },
     ]),
     ...sub(FAM, 'conjugal-role-relationships-8192', '3.3.3', [
       { n: 1, f: 'Joint vs segregated conjugal roles', b: 'Joint: partners share housework, childcare, decisions and leisure. Segregated: separate, traditional roles, e.g. male breadwinner and female homemaker.' },
       { n: 2, f: 'How did Oakley (1982) define the conventional family?', b: 'Nuclear families composed of legally married couples, voluntarily choosing the parenthood of one or more children. She examined the power of this idea and the strains of being conventional.' },
       { n: 3, f: 'Dual burden vs triple shift', b: 'Dual burden: women doing paid work plus most of the housework. Triple shift: paid work, housework and emotion work.' },
       { n: 4, f: 'Which issues affect conjugal role relationships today?', b: 'Decision making, money management, dual career families, child rearing and leisure activities.' },
+      { n: 5, f: 'What is a dual career family?', b: 'A family in which both partners pursue careers, a term introduced by the Rapoports. It raises the question of who does the housework and childcare, and can bring role conflict between work and family.', src: 'aqa-gcse-sociology-8192-conjugal-role-relationships-revision-notes' },
     ]),
     ...sub(FAM, 'changing-relationships-within-families-8192', '3.3.4', [
       { n: 1, f: 'What is the symmetrical family (Willmott and Young, 1973)?', b: 'A home-centred nuclear family in which spouses make similar contributions to running the household, e.g. shared chores and decisions. Based on a survey of nearly 2,000 people in and around London.' },
       { n: 2, f: 'What is the principle of stratified diffusion?', b: 'Willmott and Young\'s theory that what happens at the top of the stratification system today will diffuse downwards tomorrow.' },
       { n: 3, f: 'How have family relationships changed from pre-industrial to modern times?', b: 'From families as units of production with extended kin, to industrial nuclear families with segregated roles, to more child-centred families with more joint roles today.' },
       { n: 4, f: 'Give one feminist criticism of the symmetrical family', b: 'Feminists found little evidence of real symmetry: women still did most of the housework and childcare.' },
+      { n: 5, f: 'Privatised nuclear family', b: 'A home-centred family with weaker ties to wider kin and neighbours. It is linked to privatised instrumentalism: social life centres on the home, and work is valued mainly for the money it brings.', src: 'aqa-gcse-sociology-8192-changing-relationships-within-families-revision-notes' },
     ]),
     ...sub(FAM, 'criticisms-of-families-8192', '3.3.5', [
       { n: 1, f: 'What did Zaretsky (1976) argue about the family?', b: 'A Marxist view: capitalism creates an illusion that the private life of the family is separate from the economy. The family cushions but props up capitalism, and cannot meet people\'s needs.' },
       { n: 2, f: 'What did Delphy and Leonard (1992) argue about the family?', b: 'A feminist view: the family is an economic system in which men, rather than capitalists as such, benefit from and exploit women\'s labour.' },
       { n: 3, f: 'Name four criticisms of families in the specification', b: 'Isolation and unrealistic idealisation, loss of traditional functions, lack of contact with wider kin, the status and role of women, marital breakdown and dysfunctional families.' },
       { n: 4, f: 'What is a dysfunctional family?', b: 'A family that fails to perform its functions properly, e.g. through abuse, neglect or conflict, which harms its members.' },
+      { n: 5, f: 'What is an empty shell marriage?', b: 'A marriage in which the couple stay married but no longer share a loving relationship. It is a form of marital breakdown that does not show up in divorce statistics.', src: 'aqa-gcse-sociology-8192-criticisms-of-families-revision-notes' },
     ]),
     ...sub(FAM, 'divorce-8192', '3.3.6', [
       { n: 1, f: 'How did the Divorce Reform Act 1969 change divorce?', b: 'It allowed divorce on the ground of "irretrievable breakdown"; later reforms made divorce cheaper and simpler.' },
       { n: 2, f: 'Give four reasons for the rise in divorce since 1945', b: 'Changes in the law, changes in social attitudes and values (less stigma), secularisation, and changes in the status of women in society.' },
       { n: 3, f: 'What are the consequences of divorce for family structure?', b: 'More lone-parent families, mostly headed by women and linked to a higher risk of poverty, and more reconstituted families with step-relationships.' },
       { n: 4, f: 'How might feminists and functionalists view rising divorce differently?', b: 'Feminists may see it as women escaping unequal or abusive marriages. Functionalists may see it as reflecting higher expectations of marriage, with remarriage showing marriage is still valued.' },
+      { n: 5, f: 'What is no-fault divorce?', b: 'Divorce without either partner having to blame the other, in force in England and Wales from 2022. It continued the trend of legal changes that have made divorce simpler and less hostile.', src: 'aqa-gcse-sociology-8192-divorce-revision-notes' },
     ]),
 
     // 3.4 Education
@@ -144,6 +150,7 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What did Bowles and Gintis (1976) argue education does in capitalism?', b: 'It reproduces labour power, creating a hardworking, docile, obedient and motivated workforce too divided to challenge management. They rejected the idea that capitalist societies are meritocratic.' },
       { n: 3, f: 'How does Willis (1977) differ from Bowles and Gintis?', b: 'Both are Marxist, but Willis argues education is not a very successful agency of socialisation: pupils can resist, and schooling can have unintended consequences.' },
       { n: 4, f: 'Hidden curriculum', b: 'What pupils learn from how school is organised, not from lessons, e.g. obedience and punctuality.', src: EDU },
+      { n: 5, f: 'Myth of meritocracy', b: 'The Marxist claim that schools only appear to reward ability and effort. Pupils who fail blame themselves rather than the system, which makes inequality seem fair (legitimation).', src: 'aqa-gcse-sociology-8192-the-relationship-between-education-and-capitalism-revision-notes' },
     ]),
     ...sub(ED, 'educational-achievement-8192', '3.4.3', [
       { n: 1, f: 'What did Halsey, Heath and Ridge (1980) find?', b: 'In over 8,000 males born 1913–1952, service-class boys were 4 times as likely as working-class boys to be at school at 16, 8 times at 17, 10 times at 18 and 11 times as likely to attend university. Females were excluded.' },
@@ -158,6 +165,7 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Labelling vs self-fulfilling prophecy', b: 'Labelling is the act of defining a pupil, e.g. as "bright" or "lazy". The self-fulfilling prophecy is the result when treatment and self-image change until the pupil matches the label.' },
       { n: 3, f: 'What did Ball (1981) find at Beachside Comprehensive?', b: 'In three years of participant observation, middle-class pupils were more likely to be placed in band 1 and faced higher teacher expectations; he compared a banded cohort with a mixed ability cohort.' },
       { n: 4, f: 'What did Willis (1977) find about counter school culture?', b: 'Working-class "lads" in a Midlands school rejected school values, felt superior to teachers and conformist pupils, and their rejection prepared them for manual work.' },
+      { n: 5, f: 'Ideal pupil (Becker)', b: 'Becker’s term for the teacher’s image of the perfect pupil, which was closest to middle-class pupils. Pupils who fit the image tend to be labelled favourably, which can start a self-fulfilling prophecy.', src: 'aqa-gcse-sociology-8192-processes-within-schools-revision-notes' },
     ]),
 
     // 3.5 Crime and deviance
@@ -173,18 +181,21 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What did Heidensohn (1985) argue about female conformity?', b: 'Patriarchal societies control women more effectively than men: at home (housework, childcare), in public (threat of male violence, reputation) and at work (male hierarchies, harassment).' },
       { n: 3, f: 'What is control theory?', b: 'People are neither naturally good nor bad but make a rational choice to turn to crime when the advantages outweigh the disadvantages; strong social controls make crime less likely.' },
       { n: 4, f: 'Positive vs negative sanctions', b: 'Positive sanctions reward conformity (praise, promotion). Negative sanctions punish deviance (fines, exclusion, disapproval).' },
+      { n: 5, f: 'Agent of social control', b: 'A person or institution that enforces rules and encourages conformity. Formal agents include the police, courts and prisons; informal agents include the family, peers, religion and the media.', src: 'aqa-gcse-sociology-8192-social-control-revision-notes' },
     ]),
     ...sub(CRIME, 'criminal-and-deviant-behaviour-8192', '3.5.3', [
       { n: 1, f: 'What did Albert Cohen (1955) argue about delinquent subcultures?', b: 'Working-class boys share mainstream success goals but, after educational failure, suffer status frustration and form subcultures that give status for stealing, vandalism and truancy.' },
       { n: 2, f: 'What did Carlen (1988) find about women, crime and poverty?', b: 'From interviews with 39 mostly working-class women, crime becomes more likely when the "class deal" (consumer goods for wages) and "gender deal" (rewards from a male breadwinner) fail.' },
       { n: 3, f: 'Which factors affect criminal and deviant behaviour in the specification?', b: 'Social class, gender, ethnicity and age.' },
       { n: 4, f: 'Name some public debates about crime', b: 'Concerns over violent crime, sentencing, the treatment of young offenders, the prison system and media coverage of crime.' },
+      { n: 5, f: 'Chivalry thesis', b: 'The claim that women are treated more leniently by a male-dominated criminal justice system, which may partly explain why official statistics show women committing less crime than men.', src: 'aqa-gcse-sociology-8192-criminal-and-deviant-behaviour-revision-notes' },
     ]),
     ...sub(CRIME, 'data-on-crime-8192', '3.5.4', [
       { n: 1, f: 'What is the dark figure of crime?', b: 'Crime that is unreported or unrecorded, so it does not appear in official statistics.' },
       { n: 2, f: 'Official statistics vs victim surveys vs self-report studies', b: 'Official statistics: crimes recorded by the police. Victim surveys: ask people about crimes against them, revealing unreported crime. Self-report studies: ask people about crimes they have committed.' },
       { n: 3, f: 'Why might people not report a crime?', b: 'They may think it too trivial, fear reprisals, distrust the police, feel embarrassed, or not realise a crime has taken place.' },
       { n: 4, f: 'How do interactionists view crime statistics?', b: 'As socially constructed: they reflect decisions by victims to report and by police to record, and policing that targets some groups, rather than the true amount of crime.' },
+      { n: 5, f: 'Reported crime vs recorded crime', b: 'Reported crime is crime the public tells the police about. Recorded crime is crime the police officially count. Police discretion means not all reported crime is recorded, which adds to the dark figure.', src: 'aqa-gcse-sociology-8192-data-on-crime-revision-notes' },
     ]),
 
     // 3.6 Social stratification
@@ -193,6 +204,7 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Functionally important roles', b: 'Positions that need rare skills or carry high responsibility (Davis and Moore).', src: STRAT },
       { n: 3, f: 'Give two criticisms of Davis and Moore', b: 'Lower-paid jobs such as nursing are also vital, and pay differences may reflect power rather than importance. There is no agreed way to measure talent.' },
       { n: 4, f: 'Meritocracy', b: 'A system where rewards depend on ability and effort, not background.', src: STRAT },
+      { n: 5, f: 'Effective role allocation', b: 'In functionalist theory, matching the most able people to the most important roles. Unequal rewards attract talented people to compete for these roles and keep them performing well once there.', src: 'aqa-gcse-sociology-8192-functionalist-theory-of-stratification-revision-notes' },
     ]),
     ...sub(ST, 'socio-economic-class-8192', '3.6.2', [
       { n: 1, f: 'Means of production', b: 'Land, capital, labour power, buildings and machinery (Marx).', src: STRAT },
@@ -220,6 +232,7 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Formal vs informal sources of power', b: 'Formal: official position or law, e.g. a judge. Informal: personal influence, peer pressure or money.' },
       { n: 3, f: 'Pluralism', b: 'The view that power is spread among competing groups.', src: STRAT },
       { n: 4, f: 'What is a party in Weber\'s sense?', b: 'A group concerned with gaining political or social power, including pressure and interest groups as well as political parties.' },
+      { n: 5, f: 'Power vs authority vs coercion', b: 'Power: the chance of getting your own way, even against resistance (Weber). Authority: power accepted as legitimate. Coercion: power based on force or the threat of force.', src: 'aqa-gcse-sociology-8192-power-and-authority-revision-notes' },
     ]),
     ...sub(ST, 'power-relationships-8192', '3.6.6', [
       { n: 1, f: 'What are Walby\'s (1990) six structures of patriarchy?', b: 'Paid work, patriarchal relations of production (in the home), patriarchal culture, sexuality, male violence towards women, and the state.' },
@@ -250,30 +263,35 @@ export const DECK_AQA_GCSE_SOCIOLOGY: FlashcardDeck = {
       { n: 22, f: 'Reliability vs validity', b: 'Reliable = repeatable. Valid = true to life. Questionnaires lean reliable; unstructured interviews and participant observation lean valid.' },
       { n: 23, f: 'Official vs non-official statistics', b: 'The difference is who produced the figures (government and its agencies vs others such as charities or researchers), not whether they are accurate.' },
       { n: 24, f: 'Official statistics: strength and weakness', b: 'Strength: national, regular and free. Weakness: definitions are set by government, and unrecorded events are missed.' },
+      { n: 25, f: 'What is a census?', b: 'A survey of the whole population rather than a sample, carried out every ten years in the UK. It is a major source of official statistics.', src: 'aqa-gcse-sociology-8192-different-types-of-data-revision-notes' },
     ]),
     ...sub(RMT, 'primary-and-secondary-sources-8192', '', [
       { n: 31, f: 'Primary vs secondary data', b: 'Primary data are collected first-hand by the researcher. Secondary data already exist, produced by others for another purpose.' },
       { n: 32, f: 'Give three examples of secondary sources', b: 'Official statistics, documents such as diaries, letters and reports, and media content such as newspapers and websites.' },
       { n: 33, f: 'Give one strength and one weakness of secondary sources', b: 'Strength: cheap, quick and may cover large populations or the past. Weakness: produced for another purpose, so may be biased or not measure what the researcher needs.' },
       { n: 34, f: 'Content analysis', b: 'Systematic study of documents or media content.', src: RM },
+      { n: 35, f: 'Public vs personal vs historical documents', b: 'Public: produced by organisations, such as government reports or school policies. Personal: diaries, letters, autobiographies and personal posts. Historical: records from the past, such as old registers.', src: 'aqa-gcse-sociology-8192-primary-and-secondary-sources-revision-notes' },
     ]),
     ...sub(RMT, 'interpretation-of-data-8192', '', [
       { n: 41, f: 'Trend', b: 'General direction of data over time.', src: RM },
       { n: 42, f: 'Percentage vs percentage points', b: 'A rise from 20% to 30% is a 10 percentage point rise, which is a 50% increase.' },
       { n: 43, f: 'What should you check when interpreting a graph or table?', b: 'The title, axes or headings, units and dates, the source, the overall pattern or trend, and any exceptions or changes in direction.' },
       { n: 44, f: 'Why should you be careful about cause when reading statistics?', b: 'Two trends moving together (a correlation) do not prove that one causes the other; other factors may explain both.' },
+      { n: 45, f: 'Mean vs median vs mode', b: 'Mean: the total divided by the number of values. Median: the middle value when the values are in order. Mode: the most common value. Each is a different way of describing a typical value.', src: 'aqa-gcse-sociology-8192-interpretation-of-data-revision-notes' },
     ]),
     ...sub(RMT, 'practical-issues-8192', '', [
       { n: 51, f: 'Name the practical issues in research in the specification', b: 'Time, cost and access.' },
       { n: 52, f: 'Why is access a practical issue in researching schools?', b: 'Gatekeepers such as head teachers control entry, pupils are minors so parental consent is needed, and timetables limit when research can happen.' },
       { n: 53, f: 'Why might a researcher choose a questionnaire for practical reasons?', b: 'It is cheap and quick to give to a large, spread-out sample, and the results are easy to analyse.' },
       { n: 54, f: 'Why is participant observation practically difficult?', b: 'It is time-consuming, needs the researcher to gain acceptance into the group, and can only study a small group.' },
+      { n: 55, f: 'What is a response rate, and why does it matter?', b: 'The percentage of people asked who take part. Postal and online questionnaires are cheap and quick but often have low response rates, which can leave the sample unrepresentative.', src: 'aqa-gcse-sociology-8192-practical-issues-revision-notes' },
     ]),
     ...sub(RMT, 'ethical-issues-8192', '', [
       { n: 61, f: 'Name the ethical issues in the specification', b: 'Consent, confidentiality and harm to participants, and how each can be addressed.' },
       { n: 62, f: 'Informed consent', b: 'Agreeing to take part with full knowledge of what the research involves.', src: RM },
       { n: 63, f: 'Confidentiality', b: 'Keeping participants\' identities and information private.', src: RM },
       { n: 64, f: 'How can harm to participants be avoided?', b: 'By not asking distressing questions without support, letting participants withdraw, protecting their identity, and debriefing them afterwards.' },
+      { n: 65, f: 'Anonymity, and how researchers achieve it', b: 'Participants’ identities are not recorded or are hidden. Researchers use pseudonyms (false names), change identifying details and use anonymous questionnaires so that no one can be identified.', src: 'aqa-gcse-sociology-8192-ethical-issues-revision-notes' },
     ]),
   ],
 };

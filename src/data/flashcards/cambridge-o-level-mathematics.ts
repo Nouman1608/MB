@@ -60,7 +60,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
   syllabusCode: '4024',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '4024-subtopics-2026-11-20',
@@ -105,6 +105,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'Prime number', b: 'A number with exactly two factors: 1 and itself. 1 is not prime (it has only one factor).', src: NUM },
       { n: 2, f: 'Rational and irrational numbers', b: 'Rational: can be written as a/b, where a and b are integers (b ≠ 0).\nIrrational: cannot be written as a fraction, for example π and √2.', src: NUM },
       { n: 3, f: 'How do you find the HCF and LCM of two numbers?', b: '1. Write each number as a product of prime factors.\n2. HCF: multiply the shared primes, each to its lowest power.\n3. LCM: multiply every prime, each to its highest power.\nExample: 56 = 2³ × 7, 210 = 2 × 3 × 5 × 7, so HCF = 14 and LCM = 840.' },
+      { n: 4, f: 'Reciprocal', b: 'The reciprocal of n is 1/n. The reciprocal of a fraction is the fraction turned upside down, so the reciprocal of 3/4 is 4/3.', src: 'o-level-mathematics-number-revision-notes' },
+      { n: 5, f: 'Natural numbers and integers', b: 'Natural numbers: 1, 2, 3, ...\nIntegers: whole numbers including 0 and the negative whole numbers, such as −3, 0 and 5.', src: 'o-level-mathematics-number-revision-notes' },
     ]),
     ...sub('number', 'sets-4024', '1.2', [
       { n: 1, f: 'Sets: formula for n(A ∪ B)', b: 'n(A ∪ B) = n(A) + n(B) − n(A ∩ B)\nn means "number of elements in". Subtract the overlap because it was counted twice.' },
@@ -240,6 +242,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Find the value of 3x² − 2x when x = −2', b: '3 × (−2)² − 2 × (−2) = 3 × 4 + 4 = 16.\nSquare the negative number: (−2)² = 4.' },
       { n: 3, f: 'Simplify 2a² + 3ab − 1 + 5a² − 9ab + 4', b: 'a² terms: 7a². ab terms: −6ab. Numbers: 3.\nAnswer: 7a² − 6ab + 3' },
       { n: 4, f: 'Write an expression for the product of two consecutive even numbers', b: 'n(n + 2), where n is an even number. Letters stand for general numbers, so the expression works for any case.' },
+      { n: 5, f: 'Expression, equation and formula', b: 'Expression: terms joined by + and −, with no equals sign (4p − q).\nEquation: two expressions equal for certain values (2x + 1 = 9).\nFormula: a rule linking quantities (v = u + at).', src: 'cambridge-o-level-mathematics-4024-introduction-to-algebra-revision-notes' },
     ]),
     ...sub('algebra-and-graphs', 'algebraic-manipulation', '2.2', [
       { n: 1, f: 'Expand (x + a)²', b: 'x² + 2ax + a²\nTrap: (x + a)² is not x² + a². The middle term 2ax is compulsory.' },
@@ -254,6 +257,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Simplify (x² − 9)/(x² + 4x + 3)', b: '(x + 3)(x − 3) / ((x + 3)(x + 1)) = (x − 3)/(x + 1)' },
       { n: 3, f: 'Simplify x/3 + (x − 4)/2', b: 'Common denominator 6: 2x/6 + 3(x − 4)/6 = (2x + 3x − 12)/6 = (5x − 12)/6' },
       { n: 4, f: 'How do you divide algebraic fractions? (3a/4 ÷ 9a/10)', b: 'Multiply by the reciprocal of the second fraction:\n3a/4 × 10/(9a) = 30a/(36a) = 5/6' },
+      { n: 5, f: 'Write 4/(x − 3) + 1/(x + 2) as a single fraction', b: 'Common denominator (x − 3)(x + 2):\n[4(x + 2) + (x − 3)] / [(x − 3)(x + 2)]\n= (5x + 5)/[(x − 3)(x + 2)] = 5(x + 1)/[(x − 3)(x + 2)]', src: 'cambridge-o-level-mathematics-4024-algebraic-fractions-revision-notes' },
     ]),
     ...sub('algebra-and-graphs', 'indices-ii', '2.4', [
       { n: 1, f: 'Index laws for multiplying, dividing and raising a power', b: 'aᵐ × aⁿ = aᵐ⁺ⁿ\naᵐ ÷ aⁿ = aᵐ⁻ⁿ\n(aᵐ)ⁿ = aᵐⁿ\nThe base must be the same.' },
@@ -289,6 +293,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'y is inversely proportional to x: equation and effect', b: 'y = k/x. If x doubles, y halves. The product xy stays constant.' },
       { n: 3, f: 'Method for a proportion question', b: '1. Write the equation with k (for example y = kx²).\n2. Substitute the given pair to find k.\n3. Rewrite the equation with that k.\n4. Use it to answer the question.' },
       { n: 4, f: 'y is directly proportional to x². When x = 3, y = 45. Find y when x = 5.', b: '45 = k × 9, so k = 5 and y = 5x².\nWhen x = 5: y = 5 × 25 = 125.' },
+      { n: 5, f: 'F is inversely proportional to d². F = 20 when d = 3. Find F when d = 6.', b: 'F = k/d², so 20 = k/9 and k = 180.\nWhen d = 6: F = 180/36 = 5.\nDoubling d divides F by 2² = 4.', src: 'cambridge-o-level-mathematics-4024-proportion-revision-notes' },
     ]),
     ...sub('algebra-and-graphs', 'graphs-in-practical-situations', '2.9', [
       { n: 1, f: 'What does the gradient of a distance–time graph show?', b: 'The speed. A horizontal line means the object is stationary.' },
@@ -348,6 +353,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'Length of the line segment from (x₁, y₁) to (x₂, y₂)', b: '√((x₂ − x₁)² + (y₂ − y₁)²)' },
       { n: 2, f: 'Midpoint of (x₁, y₁) and (x₂, y₂)', b: '((x₁ + x₂)/2, (y₁ + y₂)/2): add the coordinates and halve each.' },
       { n: 3, f: 'Find the midpoint and length of the segment from (−1, −2) to (5, 6)', b: 'Midpoint: (4/2, 4/2) = (2, 2).\nLength: √(6² + 8²) = √100 = 10.' },
+      { n: 4, f: 'M is the midpoint of AB. How do you find B from A and M?', b: 'B = 2M − A, coordinate by coordinate.\nExample: M(3, 1) and A(−1, 4) give B = (6 − (−1), 2 − 4) = (7, −2).', src: 'cambridge-o-level-mathematics-4024-length-and-midpoint-revision-notes' },
+      { n: 5, f: 'Find the exact length of the segment from (−2, −1) to (4, 5)', b: 'Differences: 6 and 6.\nLength = √(36 + 36) = √72 = 6√2 ≈ 8.49 units.\nRemember to take the square root at the end.', src: 'cambridge-o-level-mathematics-4024-length-and-midpoint-revision-notes' },
     ]),
     ...sub('coordinate-geometry', 'equations-of-linear-graphs-4024', '3.5', [
       { n: 1, f: 'In y = mx + c, what do m and c stand for?', b: 'm is the gradient (the number multiplying x); c is the y-intercept, where the line crosses the y-axis (x = 0).' },
@@ -398,6 +405,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'Similar and congruent shapes', b: 'Similar: same shape, with lengths in a constant ratio.\nCongruent: same shape and same size.', src: GEOM },
       { n: 2, f: 'Similar shapes: length scale factor k. What are the area and volume scale factors?', b: 'Area scale factor k². Volume scale factor k³.\nGiven areas or volumes, take the square root or cube root first to get k.' },
       { n: 3, f: 'Two similar cylinders have heights in the ratio 2 : 3. The smaller holds 40 cm³. Find the volume of the larger.', b: 'Volume factor (3/2)³ = 27/8.\n40 × 27/8 = 135 cm³.' },
+      { n: 4, f: 'How do you show that two triangles are similar?', b: 'List two pairs of equal angles, each with a reason (common angle, corresponding, alternate or vertically opposite angles). Then write the matching sides as equal ratios.', src: 'o-level-mathematics-geometry-revision-notes' },
+      { n: 5, f: 'Triangles PQR and PST are similar, with ST parallel to QR. PS = 3 cm, PQ = 7.5 cm and ST = 4 cm. Find QR.', b: 'Scale factor = 7.5 ÷ 3 = 2.5, so QR = 4 × 2.5 = 10 cm.\nThe areas are in the ratio 1 : 2.5² = 1 : 6.25.', src: 'o-level-mathematics-geometry-revision-notes' },
     ]),
     ...sub('geometry', 'symmetry-4024', '4.5', [
       { n: 1, f: 'How do you find the order of rotational symmetry from the smallest turn?', b: 'Order = 360° ÷ smallest turn. A smallest turn of 36° gives order 10, so a regular polygon with 10 sides. Order 1 means no rotational symmetry; order 0 does not exist.', src: SYM },
@@ -411,11 +420,15 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'Sum of the interior angles of a polygon with n sides', b: '(n − 2) × 180°. The exterior angles of any polygon add up to 360°.' },
       { n: 2, f: 'Each interior angle of a regular polygon is 140°. How many sides?', b: 'Exterior angle = 180° − 140° = 40°.\nn = 360° ÷ 40° = 9 sides.' },
       { n: 3, f: 'Angles with parallel lines: corresponding, alternate, co-interior', b: 'Corresponding angles (F shape) are equal.\nAlternate angles (Z shape) are equal.\nCo-interior angles (C shape) add up to 180°.' },
+      { n: 4, f: 'Exterior angle of a triangle', b: 'An exterior angle of a triangle equals the sum of the two opposite interior angles.\nReason to write: exterior angle of a triangle.', src: 'cambridge-o-level-mathematics-4024-angles-revision-notes' },
+      { n: 5, f: 'Angles at a point, on a straight line, and vertically opposite', b: 'Angles at a point sum to 360°.\nAngles on a straight line sum to 180°.\nVertically opposite angles are equal.\nQuote these names as reasons.', src: 'cambridge-o-level-mathematics-4024-angles-revision-notes' },
     ]),
     ...sub('geometry', 'circle-theorems-i-4024', '4.7', [
       { n: 1, f: 'Circle theorems: angle at the centre, and angle in a semicircle', b: 'The angle at the centre is twice the angle at the circumference standing on the same arc.\nThe angle in a semicircle is 90°.' },
       { n: 2, f: 'Circle theorems: cyclic quadrilateral, and angles in the same segment', b: 'Opposite angles of a cyclic quadrilateral add up to 180°.\nAngles in the same segment are equal.' },
       { n: 3, f: 'Circle theorems about tangents', b: 'A tangent is perpendicular to the radius at the point of contact.\nTangents from an external point are equal in length.\nAlternate segment theorem: the angle between a tangent and a chord equals the angle in the alternate segment.' },
+      { n: 4, f: 'Why draw in radii when a circle diagram shows the centre?', b: 'Radii of a circle are equal, so a triangle with two radii as sides is isosceles and its base angles are equal. This often unlocks the angle chase.', src: 'cambridge-o-level-mathematics-4024-circle-theorems-i-revision-notes' },
+      { n: 5, f: 'Exterior angle of a cyclic quadrilateral', b: 'It equals the interior opposite angle. This follows because opposite angles of a cyclic quadrilateral sum to 180° and angles on a straight line sum to 180°.', src: 'cambridge-o-level-mathematics-4024-circle-theorems-i-revision-notes' },
     ]),
     ...sub('geometry', 'circle-theorems-ii-4024', '4.8', [
       { n: 1, f: 'A circle has diameter 26 cm. A chord is 10 cm long. How far is the chord from the centre?', b: 'The perpendicular from the centre bisects the chord. Radius 13, half-chord 5.\nDistance = √(13² − 5²) = √144 = 12 cm.' },
@@ -515,6 +528,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Find |(8, 15)|', b: '√(64 + 225) = √289 = 17' },
       { n: 3, f: 'The vector (k, 4) has magnitude 5 and k is positive. Find k.', b: 'k² + 16 = 25, so k² = 9 and k = 3.' },
       { n: 4, f: 'a = (3, 4) and b = (5, 12). Is |a + b| equal to |a| + |b|?', b: 'No. |a| = 5 and |b| = 13, but a + b = (8, 16), so |a + b| = √320 = 8√5 ≈ 17.9, not 18.' },
+      { n: 5, f: 'Find |AB| for A(2, −3) and B(−4, 5)', b: 'AB = B − A = (−6, 8), component by component.\n|AB| = √(36 + 64) = √100 = 10.', src: 'cambridge-o-level-mathematics-4024-magnitude-of-a-vector-revision-notes' },
     ]),
     ...sub('transformations-and-vectors', 'vector-geometry-4024', '7.4', [
       { n: 1, f: 'Parallel vectors', b: 'One is a scalar multiple of the other. Example: 9a − 6b = 1.5(6a − 4b), so they are parallel.', src: VEC },
@@ -529,11 +543,15 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'The probability scale', b: '0 means impossible and 1 means certain. Every probability lies from 0 to 1. Give it as a fraction, decimal or percentage, never as a ratio like 5:2.' },
       { n: 2, f: 'Probability that A does not happen', b: "P(A′) = 1 − P(A)" },
       { n: 3, f: 'How do you find P(at least one)?', b: '1. Write the opposite event, "none".\n2. Find P(none).\n3. P(at least one) = 1 − P(none).' },
+      { n: 4, f: 'Probability of a single event with equally likely outcomes', b: 'P(event) = number of favourable outcomes ÷ total number of equally likely outcomes.\nExample: fair dice, P(prime) = 3/6 = 1/2, as the primes are 2, 3 and 5.', src: 'cambridge-o-level-mathematics-4024-introduction-to-probability-revision-notes' },
+      { n: 5, f: 'Probability from a Venn diagram or table: what is the denominator?', b: 'The total of the whole diagram or table. On a Venn diagram this includes the region outside the circles. Write the denominator first, then count the favourable outcomes.' },
     ]),
     ...sub('probability', 'relative-and-expected-frequencies-4024', '8.2', [
       { n: 1, f: 'Relative frequency', b: 'Times the event happened ÷ number of trials. It is an estimate of the probability and improves as the number of trials grows.', src: PROB },
       { n: 2, f: 'Expected frequency: a pin lands point up with relative frequency 0.3. How many times in 1500 trials?', b: 'Expected frequency = probability × number of trials = 0.3 × 1500 = 450.' },
       { n: 3, f: 'Fair and biased', b: 'Fair: all outcomes are equally likely.\nBiased: outcomes are not equally likely; some are favoured.', src: PROB },
+      { n: 4, f: 'What do the relative frequencies of all the outcomes add up to?', b: '1. Use this to find a missing one: if three outcomes have relative frequencies 0.2, 0.35 and 0.15, the fourth is 1 − 0.7 = 0.3.', src: 'o-level-mathematics-probability-revision-notes' },
+      { n: 5, f: 'Expected frequency: how do you give the answer for a count of people?', b: 'Find the probability, multiply by the number of trials or the population, and say the answer is an expectation. Round sensibly, since a count of people must be a whole number.', src: 'o-level-mathematics-probability-revision-notes' },
     ]),
     ...sub('probability', 'probability-of-combined-events-4024', '8.3', [
       { n: 1, f: 'Tree diagrams: when do you multiply and when do you add?', b: 'Multiply along the branches of one path. Add the probabilities of different paths that give the event. Branches from one point add up to 1.' },
@@ -550,11 +568,14 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Discrete data', b: 'Numerical data that can take only separate values, for example number of goals or shoe size.', src: STAT },
       { n: 3, f: 'Continuous data', b: 'Numerical data that can take any value in a range, for example time, mass or length.', src: STAT },
       { n: 4, f: 'How do you fill in a missing entry in a two-way table?', b: '1. Find a row or column with only one blank.\n2. Subtract the known entries from its total.\n3. Repeat until the table is full.\n4. Check the grand total both across and down.' },
+      { n: 5, f: 'Classify shoe size, money and shirt numbers', b: 'Shoe size: discrete (nothing lies between the half sizes).\nMoney: usually treated as discrete, in steps of one cent.\nShirt numbers: categorical, because the numbers are only labels.', src: 'cambridge-o-level-mathematics-4024-classifying-statistical-data-revision-notes' },
     ]),
     ...sub('statistics', 'interpreting-statistical-data-4024', '9.2', [
       { n: 1, f: 'How do you compare two sets of data?', b: 'Make one comparison of an average and one of the spread, each in context and quoting figures from the data.' },
       { n: 2, f: 'Two classes have the same mean mark. Class A has range 8 and Class B range 35. What does this tell you?', b: 'The typical marks are the same, but Class A is more consistent; the marks in Class B are more spread out.' },
       { n: 3, f: 'Give reasons a conclusion from data may not be reliable', b: 'The sample is small or biased; grouping hides detail; averages hide spread; a chart does not prove cause; scales can mislead; predictions beyond the data are unreliable.' },
+      { n: 4, f: 'Groups of different sizes: compare counts or proportions?', b: 'Proportions. Town X: 120 yes out of 400 = 30%. Town Y: 90 yes out of 200 = 45%.\nX has more yes answers, but Y has the greater proportion.', src: 'cambridge-o-level-mathematics-4024-interpreting-statistical-data-revision-notes' },
+      { n: 5, f: 'Truncated axis', b: 'An axis that does not start at zero. It exaggerates the differences between bars, so check where the vertical axis starts before drawing a conclusion.', src: 'cambridge-o-level-mathematics-4024-interpreting-statistical-data-revision-notes' },
     ]),
     ...sub('statistics', 'averages-and-measures-of-spread-4024', '9.3', [
       { n: 1, f: 'Mean, median, mode and range', b: 'Mean: sum of values ÷ number of values.\nMedian: middle value of the ordered data.\nMode: most common value.\nRange: largest − smallest.', src: STAT },
@@ -568,6 +589,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'A pie chart shows 117 people. How many does an 80° sector represent?', b: 'Frequency = (angle ÷ 360°) × total = 80/360 × 117 = 26 people.' },
       { n: 3, f: 'Composite bar chart and dual bar chart', b: 'Composite: parts stacked on one bar; the bar height is the total. Read a section as its top minus its bottom.\nDual: two bars side by side for each category, to compare the groups.' },
       { n: 4, f: 'Bar chart: what should it show?', b: 'Bars of equal width with gaps between them, a scale starting from zero, and labelled axes.' },
+      { n: 5, f: 'Pictogram with key 8: what are 3¾ symbols worth?', b: 'Value = number of symbols × key = 3¾ × 8 = 30.\nPart symbols are fractions of the key, so a value of 20 is 2½ symbols.', src: 'cambridge-o-level-mathematics-4024-statistical-charts-and-diagrams-revision-notes' },
     ]),
     ...sub('statistics', 'scatter-diagrams-4024', '9.5', [
       { n: 1, f: 'Positive, negative and zero correlation', b: 'Positive: as x increases, y tends to increase.\nNegative: as x increases, y tends to decrease.\nZero: no link. Strong means the points lie close to a line.' },

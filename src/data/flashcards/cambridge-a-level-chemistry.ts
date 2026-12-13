@@ -51,6 +51,8 @@ const AORG = 'a-chemistry-organic-mechanisms-revision-notes';
 const AHAL = 'a-chemistry-halogen-compounds-revision-notes';
 const AMIDE = 'a-chemistry-amides-amino-acids-revision-notes';
 const CHROM = 'a-chemistry-chromatography-revision-notes';
+/** The single-subtopic 9701 revision-notes pages, e.g. N9701('as-ionic-bonding'). */
+const N9701 = (slug: string) => `cambridge-a-level-chemistry-9701-${slug}-revision-notes`;
 
 export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
   boardSlug: 'cambridge',
@@ -59,7 +61,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
   syllabusCode: '9701',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'farhat-ul-ain-sehgal', reviewedOn: '2026-11-05' },
   cards: [
     // ===== AS LEVEL =====
@@ -140,18 +142,21 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Trends in electronegativity across a period and down a group', b: 'Increases across a period (greater nuclear charge, same shielding, smaller radius). Decreases down a group (more shells, more shielding, greater distance). Fluorine is the most electronegative element.' },
       { n: 3, f: 'How does electronegativity difference relate to bond type?', b: 'Difference about 0: pure covalent. Small difference: polar covalent. Large difference: ionic. It is a continuum, not a switch.' },
       { n: 4, f: 'Pauling values H 2.2, Cl 3.2, Na 0.9. Predict the bonding in HCl and in NaCl.', b: 'HCl: difference 1.0, polar covalent.\nNaCl: difference 2.3, ionic.' },
+      { n: 5, f: 'Rank C–F, C–Cl, C–Br and C–I by bond polarity (Pauling: C 2.6)', b: 'C–F (difference 1.4) > C–Cl (0.6) > C–Br (0.4) > C–I (0.1). Polarity falls as the halogen\'s electronegativity falls; the halogen is the δ− atom in each bond.', src: N9701('as-electronegativity-and-bonding') },
     ]),
     ...sub('as-chemical-bonding', 'as-ionic-bonding', '3.2', [
       { n: 1, f: 'Ionic bonding', b: 'Electrostatic attraction between oppositely charged ions (formed when electrons transfer from a metal to a non-metal).', src: BOND },
       { n: 2, f: 'Electron transfer in forming MgO', b: 'Mg (2,8,2) transfers two electrons to O (2,6), giving Mg²⁺ (2,8) and O²⁻ (2,8).' },
       { n: 3, f: 'Electron transfer in forming CaF₂', b: 'Ca (2,8,8,2) transfers one electron to each of two F atoms (2,7), giving Ca²⁺ (2,8,8) and two F⁻ (2,8).' },
       { n: 4, f: 'Giant ionic lattice', b: 'A regular arrangement of oppositely charged ions held by electrostatic attraction acting in all directions, not confined to one ion pair. In NaCl each Na⁺ is surrounded by six Cl⁻.' },
+      { n: 5, f: 'Why does MgO melt at a far higher temperature than NaCl?', b: 'Mg²⁺ and O²⁻ carry double charges and are smaller than Na⁺ and Cl⁻, so the electrostatic attraction between the ions is much stronger. MgO melts at about 2850 °C, NaCl at 801 °C.', src: N9701('as-ionic-bonding') },
     ]),
     ...sub('as-chemical-bonding', 'as-metallic-bonding', '3.3', [
       { n: 1, f: 'Metallic bonding', b: 'Electrostatic attraction between a lattice of positive metal ions and a sea of delocalised electrons.', src: BOND },
       { n: 2, f: 'Three factors that increase the strength of metallic bonding', b: 'More delocalised electrons per atom, smaller ionic radius, and higher ionic charge.' },
       { n: 3, f: 'Why does magnesium have a much higher melting point than sodium?', b: 'Mg contributes 2 delocalised electrons per atom (Na only 1) and Mg²⁺ is smaller and more highly charged, so the attraction between the ions and the electron sea is stronger.', src: BOND },
       { n: 4, f: 'Why do metals conduct and why are they malleable?', b: 'Conduct (solid and molten): the delocalised electrons are free to move and carry charge.\nMalleable: layers of ions slide past each other while the electron sea redistributes, so no specific bond has to break.' },
+      { n: 5, f: 'Explain the trend in melting point from lithium to sodium to potassium', b: 'It falls (181, 98, 63 °C). Each forms a 1+ ion with one delocalised electron per atom, but the ions get larger, so the attraction between the ions and the delocalised electrons weakens.', src: N9701('as-metallic-bonding') },
     ]),
     ...sub('as-chemical-bonding', 'as-covalent-bonding-and-coordinate-dative-covalent-bonding', '3.4', [
       { n: 1, f: 'Covalent bond', b: 'The electrostatic attraction between two nuclei and a shared pair of electrons.' },
@@ -181,6 +186,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'How is a coordinate bond shown in a dot-and-cross diagram?', b: 'As two symbols of the same kind (e.g. two dots from N in the fourth N–H bond of NH₄⁺), because both electrons come from the donor atom.' },
       { n: 3, f: 'Dot-and-cross diagram for NO: what is special?', b: 'NO has 5 + 6 = 11 outer electrons. N=O is two shared pairs, O has two lone pairs, N has one lone pair plus one unpaired electron (only seven around N).' },
       { n: 4, f: 'Dot-and-cross diagram for MgCl₂', b: '[Mg]²⁺ and two separate [Cl]⁻ ions, each chloride with a full octet (seven crosses plus one dot), each in square brackets with its charge.' },
+      { n: 5, f: 'How many outer electrons surround the central atom in BF₃, PCl₅ and SF₆?', b: 'BF₃: boron has only 6. PCl₅: phosphorus has 10. SF₆: sulfur has 12. Period 3 central atoms can expand the octet; Period 2 atoms cannot exceed 8.', src: N9701('as-dot-and-cross-diagrams') },
     ]),
 
     // 4 States of matter
@@ -265,12 +271,14 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'How does the Boltzmann distribution change at a higher temperature?', b: 'The peak moves right and becomes lower and broader; the total area is unchanged; the area beyond Eₐ increases significantly.' },
       { n: 3, f: 'Why does a small temperature rise cause a large increase in rate?', b: 'A much greater proportion of particles have energy ≥ Eₐ. This matters far more than the modest increase in collision frequency.', src: KIN },
       { n: 4, f: 'Which factor increases the energy of collisions?', b: 'Only temperature. Concentration, pressure and surface area change the collision frequency only.' },
+      { n: 5, f: 'Define activation energy. Where is it on a reaction pathway diagram?', b: 'The minimum energy required for a collision to be effective. On a pathway diagram it is the vertical gap from the reactants up to the peak. Changing the temperature does not change it.', src: N9701('as-effect-of-temperature-on-reaction-rates') },
     ]),
     ...sub('as-reaction-kinetics', 'as-homogeneous-and-heterogeneous-catalysts', '8.3', [
       { n: 1, f: 'How does a catalyst increase the rate?', b: 'It provides an alternative reaction pathway with a lower activation energy. It is chemically unchanged at the end and does not change ΔH, the yield or the position of equilibrium.', src: KIN },
       { n: 2, f: 'Homogeneous catalyst, with an example', b: 'A catalyst in the same phase as the reactants, e.g. aqueous iodide ions catalysing the decomposition of aqueous hydrogen peroxide.' },
       { n: 3, f: 'Heterogeneous catalyst, with an example', b: 'A catalyst in a different phase from the reactants; it works by adsorption onto its surface, reaction, then desorption. e.g. solid iron in the gas-phase Haber process.' },
       { n: 4, f: 'How does a catalyst show on a Boltzmann distribution and on a reaction-pathway diagram?', b: 'Boltzmann: the curve is unchanged, the Eₐ line moves left, so more particles lie beyond it.\nPathway diagram: same start and end enthalpy levels (ΔH unchanged), lower peak.' },
+      { n: 5, f: 'NO₂ in the oxidation of SO₂: homogeneous or heterogeneous? Show it is regenerated.', b: 'Homogeneous: all are gases. SO₂ + NO₂ → SO₃ + NO, then NO + ½O₂ → NO₂. NO₂ is used and then regenerated, so it is absent from the overall equation SO₂ + ½O₂ → SO₃.', src: N9701('as-homogeneous-and-heterogeneous-catalysts') },
     ]),
 
     // 9 The Periodic Table: chemical periodicity
@@ -294,6 +302,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Element X forms an oxide giving a strongly acidic solution and a chloride that fumes in moist air. Deduce X.', b: 'A violently hydrolysing chloride is covalent (like SiCl₄ or PCl₅). SiO₂ does not react with water, so a strongly acidic oxide points to P₄O₁₀: X is phosphorus.' },
       { n: 2, f: 'How can you use periodic patterns to predict an unfamiliar element?', b: 'Use its position: metals on the left give ionic, basic oxides and chlorides that dissolve; non-metals on the right give covalent, acidic oxides and chlorides that hydrolyse. Trends in radius, IE and electronegativity follow from nuclear charge, shells and shielding.' },
       { n: 3, f: 'An unknown element has a high-melting oxide that is basic and a chloride that dissolves to give pH 7. Where is it in the period?', b: 'On the left (Group 1 type): an ionic, basic oxide and an ionic chloride that dissolves without hydrolysis, like Na₂O and NaCl.' },
+      { n: 4, f: 'An element forms MCl₂ and MO, and its ionisation energies jump after the second. Deduce its nature.', b: 'Two outer electrons, so it is in Group 2: a metal with a basic oxide MO and an ionic chloride MCl₂, like magnesium or calcium.', src: N9701('as-chemical-periodicity-of-other-elements') },
+      { n: 5, f: 'Predict how germanium(IV) chloride reacts with water, and the nature of GeO₂', b: 'GeCl₄ is a covalent liquid hydrolysed like SiCl₄: GeCl₄ + 2H₂O → GeO₂ + 4HCl. GeO₂ is a high-melting solid, less acidic than SiO₂ because germanium is lower in Group 14.', src: N9701('as-chemical-periodicity-of-other-elements') },
     ]),
 
     // 10 Group 2
@@ -312,23 +322,29 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Colours and states of chlorine, bromine and iodine at room temperature', b: 'Chlorine: pale yellow-green gas.\nBromine: red-brown liquid.\nIodine: grey-black solid.\nColour darkens down the group.' },
       { n: 2, f: 'Why does volatility decrease (boiling point increase) down Group 17?', b: 'The molecules have more electrons, so the instantaneous dipole–induced dipole forces between them are stronger.' },
       { n: 3, f: 'Trend in X–X bond strength down Group 17, and why', b: 'Decreases (Cl–Cl 242, Br–Br 193, I–I 151 kJ mol⁻¹): the atoms are larger, so the shared pair is further from both nuclei. This is about the bond within the molecule, not the forces between molecules.' },
+      { n: 4, f: 'Colours of chlorine, bromine and iodine dissolved in cyclohexane', b: 'Chlorine: very pale green. Bromine: orange to red-brown. Iodine: purple. In water iodine is only yellow-brown to brown, so the organic layer makes bromine and iodine easy to tell apart.', src: N9701('as-physical-properties-of-the-group-17-elements') },
+      { n: 5, f: 'Why is the F–F bond weaker than the trend down Group 17 predicts?', b: 'Fluorine atoms are very small, so the lone pairs on the two bonded atoms are close together and repel, weakening the bond. F–F is 158 kJ mol⁻¹, below Cl–Cl at 242.', src: N9701('as-physical-properties-of-the-group-17-elements') },
     ]),
     ...sub('as-group-17', 'as-the-chemical-properties-of-the-halogen-elements-and-the-hydrogen-halides', '11.2', [
       { n: 1, f: 'Trend in oxidising power of the halogens down the group, and why', b: 'Decreases: larger radius and more shielding, so an incoming electron is attracted less strongly.', src: G17 },
       { n: 2, f: 'Displacement: chlorine water added to KBr(aq) and to KI(aq)', b: 'Cl₂ + 2KBr → 2KCl + Br₂: solution turns orange.\nCl₂ + 2KI → 2KCl + I₂: solution turns brown.\nIodine does not displace bromide.' },
       { n: 3, f: 'Reactions of hydrogen with Cl₂, Br₂ and I₂', b: 'Cl₂: explosive in sunlight.\nBr₂: needs heat and a catalyst, less vigorous.\nI₂: slow, needs heat and a catalyst, and forms an equilibrium (does not go to completion).' },
       { n: 4, f: 'Thermal stability of the hydrogen halides HCl, HBr and HI', b: 'Decreases down the group: HCl is stable to heat, HI decomposes significantly on strong heating, because the H–X bond gets weaker.' },
+      { n: 5, f: 'Use bond energies to explain why hydrogen reacts less vigorously from Cl₂ to I₂', b: 'Oxidising power falls and the H–X bond formed gets weaker, so much less energy is released: ΔH is about −184 kJ mol⁻¹ for HCl, −103 for HBr and only −11 for HI.', src: N9701('as-the-chemical-properties-of-the-halogen-elements') },
     ]),
     ...sub('as-group-17', 'as-some-reactions-of-the-halide-ions', '11.3', [
       { n: 1, f: 'Trend in reducing power of the halide ions', b: 'Increases down the group: a larger ion loses an electron more easily.', src: G17 },
       { n: 2, f: 'Silver nitrate test for halide ions, with the ammonia follow-up', b: 'Acidify with dilute nitric acid, add AgNO₃(aq).\nCl⁻: white, dissolves in dilute NH₃.\nBr⁻: cream, dissolves only in concentrated NH₃.\nI⁻: yellow, insoluble in both.' },
       { n: 3, f: 'Products when concentrated H₂SO₄ is added to solid NaCl, NaBr and NaI', b: 'NaCl: HCl only (no redox).\nNaBr: HBr, then SO₂ and Br₂ (red-brown fumes).\nNaI: HI, then SO₂, S and H₂S (rotten-egg smell) and I₂.' },
       { n: 4, f: 'Why do NaCl, NaBr and NaI give different products with concentrated sulfuric acid?', b: 'Increasing reducing power: Cl⁻ cannot reduce H₂SO₄; Br⁻ reduces it to SO₂; I⁻ reduces it further, to S and H₂S.' },
+      { n: 5, f: 'Why does AgCl dissolve in dilute ammonia while AgI does not dissolve even in concentrated ammonia?', b: 'Solubility falls AgCl > AgBr > AgI. Ammonia forms a complex with Ag⁺, removing it from AgX(s) ⇌ Ag⁺ + X⁻. The less soluble the solid, the more ammonia is needed; AgI is too insoluble to dissolve.', src: N9701('as-some-reactions-of-the-halide-ions') },
     ]),
     ...sub('as-group-17', 'as-the-reactions-of-chlorine', '11.4', [
       { n: 1, f: 'Chlorine with cold dilute NaOH', b: 'Cl₂ + 2NaOH → NaCl + NaClO + H₂O\nDisproportionation: Cl goes from 0 to −1 and to +1.' },
       { n: 2, f: 'Chlorine with hot concentrated NaOH', b: '3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O\nDisproportionation: Cl goes from 0 to −1 and to +5.' },
       { n: 3, f: 'Chlorine in water treatment', b: 'Cl₂ + H₂O ⇌ HCl + HClO. The chloric(I) acid (HClO) kills bacteria, which is why chlorine is used to treat water.' },
+      { n: 4, f: 'Disproportionation: define it and show it in Cl₂ + H₂O ⇌ HCl + HOCl', b: 'The same element is both oxidised and reduced in one reaction. Chlorine goes from 0 in Cl₂ to −1 in HCl (reduced) and to +1 in HOCl (oxidised).', src: N9701('as-the-reactions-of-chlorine') },
+      { n: 5, f: 'Why does chlorine with hot NaOH give chlorate(V) instead of chlorate(I)?', b: 'Chlorate(I) disproportionates on heating: 3ClO⁻ → 2Cl⁻ + ClO₃⁻ (+1 to −1 and to +5). So hot alkali gives NaCl and NaClO₃ in a 5 : 1 ratio.', src: N9701('as-the-reactions-of-chlorine') },
     ]),
 
     // 12 Nitrogen and sulfur
@@ -363,6 +379,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Why is ethene planar?', b: 'Both carbons are sp² hybridised, so all six atoms lie in one plane. The unhybridised p orbitals overlap sideways above and below this plane to form the π bond.' },
       { n: 3, f: 'Why is the π bond in C=C weaker and more reactive than the σ bond?', b: 'Sideways overlap of p orbitals is less effective than head-on overlap, and the π electron density lies above and below the plane, exposed to electrophiles.' },
       { n: 4, f: 'Number of σ and π bonds in a C=C double bond and in a C≡C triple bond', b: 'C=C: one σ + one π.\nC≡C: one σ + two π.' },
+      { n: 5, f: 'What does planar mean? Is propene planar?', b: 'Planar: all the atoms lie in one plane. Propene is not planar: the C=C carbons and the atoms on them are coplanar, but the sp³ CH₃ carbon holds its hydrogens tetrahedrally, out of that plane.', src: N9701('as-shapes-of-organic-molecules') },
     ]),
     ...sub('as-an-introduction-to-as-level-organic-chemistry', 'as-isomerism', '13.4', [
       { n: 1, f: 'Structural isomers', b: 'Compounds with the same molecular formula but a different structural formula (different connectivity).' },
@@ -442,6 +459,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'How is a primary amine made from a halogenoalkane?', b: 'Heat with excess ammonia in ethanol under pressure (sealed tube). e.g. CH₃CH₂Br + 2NH₃ → CH₃CH₂NH₂ + NH₄Br' },
       { n: 2, f: 'Why must ammonia be in excess when making a primary amine?', b: 'The primary amine is itself a nucleophile and would react further with the halogenoalkane, giving secondary and tertiary amines and quaternary salts.' },
       { n: 3, f: 'What type of reaction forms an amine from a halogenoalkane?', b: 'Nucleophilic substitution: the lone pair on NH₃ attacks the δ+ carbon and the halide ion leaves.' },
+      { n: 4, f: 'Why is a halogenoalkane heated with ammonia in ethanol in a sealed vessel?', b: 'Sealed vessel under pressure: ammonia is a gas and would escape on heating. Ethanol dissolves both reactants, and with no water present the halogenoalkane is not hydrolysed to an alcohol.', src: N9701('as-primary-amines') },
+      { n: 5, f: 'Order of rate for chloro-, bromo- and iodoalkanes reacting with ammonia, and why', b: 'Iodoalkane fastest, then bromo-, chloroalkane slowest. The C–X bond gets weaker from C–Cl (340 kJ mol⁻¹) to C–I (240 kJ mol⁻¹), so it breaks more easily.', src: N9701('as-primary-amines') },
     ]),
     ...sub('as-nitrogen-compounds', 'as-nitriles-and-hydroxynitriles', '19.2', [
       { n: 1, f: 'Two ways to make nitriles (AS)', b: 'Halogenoalkane + KCN in ethanol, heat under reflux → nitrile.\nAldehyde or ketone + HCN with KCN → hydroxynitrile.\nBoth add one carbon.' },
@@ -476,6 +495,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'IR: alcohol vs carboxylic acid vs aldehyde/ketone', b: 'Alcohol: broad O–H at 3200–3600 cm⁻¹, no C=O.\nCarboxylic acid: very broad O–H at 2500–3000 plus C=O.\nAldehyde, ketone or ester: strong C=O (about 1670–1750), no O–H.' },
       { n: 3, f: 'IR absorptions for C=O and C≡N', b: 'C=O: strong, sharp, about 1670–1740 cm⁻¹ (esters 1710–1750, amides 1640–1690).\nC≡N: sharp, 2200–2250 cm⁻¹.' },
       { n: 4, f: 'A use of infrared spectroscopy outside the lab', b: 'Breathalysers (ethanol) and monitoring of exhaust gases, since CO and CO₂ absorb characteristically.' },
+      { n: 5, f: 'Why is the O–H absorption of an alcohol broad rather than sharp?', b: 'Hydrogen bonding between molecules gives the O–H bonds a range of slightly different strengths, so together they absorb across a wide band (3200–3600 cm⁻¹) instead of at one wavenumber.', src: N9701('as-infrared-spectroscopy') },
     ]),
     ...sub('as-analytical-techniques', 'as-mass-spectrometry', '22.2', [
       { n: 1, f: 'Molecular ion peak (M⁺)', b: 'The peak at the highest m/e (ignoring isotope peaks); it gives the relative molecular mass.' },
@@ -554,6 +574,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Effect of polarity on Kpc(organic/water)', b: 'A non-polar solute (e.g. I₂) dissolves better in the non-polar solvent: large Kpc. A polar or hydrogen-bonding solute (e.g. NH₃) dissolves better in water: small Kpc.' },
       { n: 3, f: '1.00 g X in 100 cm³ water is shaken with 50 cm³ organic solvent; Kpc(organic/water) = 4.0. Mass extracted?', b: '(x ÷ 50) ÷ ((1.00 − x) ÷ 100) = 4.0 → 2x ÷ (1.00 − x) = 4.0 → 6x = 4.00 → x = 0.67 g.' },
       { n: 4, f: 'Is one large extraction or several smaller ones more effective?', b: 'Several smaller ones. In the example above, two 25 cm³ portions extract 0.50 g + 0.25 g = 0.75 g, compared with 0.67 g from one 50 cm³ portion.' },
+      { n: 5, f: 'At equilibrium, 0.84 g of solute is in 20 cm³ of organic layer and 0.12 g in 80 cm³ of water. Find Kpc(org/water).', b: '[org] = 0.84 ÷ 20 = 0.042 g cm⁻³.\n[aq] = 0.12 ÷ 80 = 0.0015 g cm⁻³.\nKpc = 0.042 ÷ 0.0015 = 28, with no units.', src: N9701('a-partition-coefficients') },
     ]),
 
     // 26 Reaction kinetics
@@ -624,6 +645,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Write Kstab for [Cu(H₂O)₆]²⁺ + 4NH₃ ⇌ [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O', b: 'Kstab = [Cu(NH₃)₄(H₂O)₂²⁺] ÷ ([Cu(H₂O)₆²⁺][NH₃]⁴), units mol⁻⁴ dm¹². [H₂O] is left out.' },
       { n: 3, f: 'What does the size of Kstab tell you about ligand exchange?', b: 'A large Kstab means a stable complex. When ligands compete, exchange favours the complex with the larger Kstab, though a large excess of a ligand can still shift the equilibrium.' },
       { n: 4, f: 'Kstab = 1.0 × 10¹³ mol⁻⁴ dm¹² (illustrative) and [NH₃] = 0.20 mol dm⁻³. Ratio of ammine to aqua complex?', b: 'Ratio = Kstab × [NH₃]⁴ = 1.0 × 10¹³ × 1.6 × 10⁻³ = 1.6 × 10¹⁰, so almost all the copper is in the ammine complex.' },
+      { n: 5, f: 'Units of Kstab for Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺, and the shortcut for units', b: 'mol⁻² dm⁶. Shortcut: with n ligand particles in the formation equation, the units are mol⁻ⁿ dm³ⁿ. Count ligand particles, not donor atoms, so one EDTA⁴⁻ gives mol⁻¹ dm³.', src: N9701('a-stability-constants-kstab') },
     ]),
     // 29 An introduction to A Level organic chemistry
     ...sub('a-an-introduction-to-a-level-organic-chemistry', 'a-formulas-functional-groups-and-the-naming-of-organic-compounds', '29.1', [
@@ -631,18 +653,21 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'How are substituents on a benzene ring named?', b: 'Number round the ring to locate them, e.g. 3-nitrobenzoic acid (nitro group at position 3) or 2,4,6-tribromophenol (Br at 2, 4 and 6).' },
       { n: 3, f: 'Draw/describe the functional groups of an acyl chloride and an amide', b: 'Acyl chloride: –COCl (C=O with Cl on the same carbon).\nAmide: –CONH₂ (or –CONHR for an N-substituted amide).' },
       { n: 4, f: 'Secondary and tertiary amines', b: 'Secondary: two alkyl or aryl groups on the nitrogen (R₂NH, e.g. (CH₃)₂NH).\nTertiary: three (R₃N). 9701 asks you to recognise and draw them, not name them systematically.' },
+      { n: 5, f: 'General formulas of the acyl chlorides and of the primary amides', b: 'Acyl chlorides: CₙH₂ₙ₋₁OCl (n = 2 gives C₂H₃OCl, ethanoyl chloride).\nPrimary amides: CₙH₂ₙ₊₁NO (n = 3 gives C₃H₇NO, propanamide).', src: N9701('a-formulas-functional-groups-and-the-naming-of-organic') },
     ]),
     ...sub('a-an-introduction-to-a-level-organic-chemistry', 'a-characteristic-organic-reactions', '29.2', [
       { n: 1, f: 'Electrophilic substitution (arenes)', b: 'The reaction of arenes: an electrophile replaces an H atom on the ring, and the delocalised ring is restored.', src: AORG },
       { n: 2, f: 'Addition–elimination', b: 'A nucleophile adds to a carbonyl carbon, forming a tetrahedral intermediate, which then eliminates a leaving group (e.g. Cl⁻) to restore C=O. Overall it looks like substitution. Typical of acyl chlorides.' },
       { n: 3, f: 'Why do alkenes undergo addition but arenes undergo substitution?', b: "An alkene's localised π bond is used up in addition, gaining two σ bonds. Benzene's delocalised ring is especially stable; addition would destroy it, while substitution keeps it." },
       { n: 4, f: 'Three stages common to electrophilic substitution of benzene', b: 'Generate the electrophile; the delocalised ring attacks it, forming an unstable positive intermediate; the intermediate loses H⁺ to restore the delocalised ring.' },
+      { n: 5, f: 'Name the electrophile in the nitration, bromination and Friedel–Crafts acylation of benzene', b: 'Nitration: NO₂⁺, from concentrated HNO₃ and H₂SO₄.\nBromination: Br⁺, from Br₂ polarised by AlBr₃.\nAcylation: CH₃CO⁺, from CH₃COCl with AlCl₃.', src: N9701('a-characteristic-organic-reactions') },
     ]),
     ...sub('a-an-introduction-to-a-level-organic-chemistry', 'a-shapes-of-aromatic-organic-molecules', '29.3', [
       { n: 1, f: 'Shape and bonding in benzene', b: 'Planar regular hexagon, bond angles 120°. Each carbon is sp² hybridised with one electron in a p orbital; the p orbitals overlap sideways to form a delocalised π system above and below the ring.' },
       { n: 2, f: 'C–C bond length in benzene compared with single and double bonds', b: 'All six are 139 pm, between C–C (154 pm) and C=C (134 pm).' },
       { n: 3, f: 'Three pieces of evidence for delocalisation in benzene', b: '1 All C–C bond lengths are equal.\n2 Its enthalpy of hydrogenation is about 152 kJ mol⁻¹ less exothermic than 3 × cyclohexene predicts.\n3 It resists addition and does not decolourise bromine water.' },
       { n: 4, f: 'σ and π bonding in benzene', b: 'Each carbon forms three σ bonds (two C–C, one C–H) in the plane; the six p electrons form one delocalised π system rather than three separate π bonds.' },
+      { n: 5, f: 'Hybridisation and bond angles at the ring carbons and at the CH₃ carbon of methylbenzene', b: 'Ring carbons: sp², three σ bonds at 120° in the plane of the ring.\nCH₃ carbon: sp³, four σ bonds at 109.5°, so the methyl hydrogens lie out of the ring plane.', src: N9701('a-shapes-of-aromatic-organic-molecules') },
     ]),
     ...sub('a-an-introduction-to-a-level-organic-chemistry', 'a-isomerism', '29.4', [
       { n: 1, f: 'Which of butan-2-ol, propan-2-ol, lactic acid and glycine have a chiral centre?', b: 'Butan-2-ol: yes (C2: H, OH, CH₃, C₂H₅).\nPropan-2-ol: no (two CH₃).\nLactic acid, CH₃CH(OH)COOH: yes.\nGlycine: no (two H on the CH₂).' },
@@ -679,6 +704,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Alcohol + acyl chloride: conditions and products', b: 'Room temperature, no catalyst: ester + HCl.\nCH₃COCl + CH₃CH₂OH → CH₃COOCH₂CH₃ + HCl' },
       { n: 2, f: 'Compare making an ester from an acyl chloride with using a carboxylic acid', b: 'Acyl chloride: room temperature, vigorous, not reversible, high yield, HCl by-product.\nCarboxylic acid: heat with conc. H₂SO₄, slow, reversible, yield limited by equilibrium, H₂O by-product.' },
       { n: 3, f: 'Mechanism type for alcohol + acyl chloride', b: 'Nucleophilic addition–elimination: the O lone pair of the alcohol attacks the δ+ carbonyl carbon, then Cl⁻ is lost (as HCl).' },
+      { n: 4, f: 'Why must ethanoyl chloride and ethanol react in dry conditions in a fume cupboard?', b: 'Water hydrolyses the acyl chloride to ethanoic acid and HCl, wasting it. The reaction releases HCl, seen as steamy fumes in moist air, which is corrosive.', src: N9701('a-alcohols') },
+      { n: 5, f: 'In an ester R′COOR made from an acyl chloride and an alcohol, which part comes from each?', b: 'R′ with the C=O comes from the acyl chloride, R′COCl. R, on the single-bonded oxygen, comes from the alcohol, ROH. e.g. CH₃COCl + CH₃CH₂OH → CH₃COOCH₂CH₃ + HCl.', src: N9701('a-alcohols') },
     ]),
     ...sub('a-hydroxy-compounds', 'a-phenol', '32.2', [
       { n: 1, f: 'How is phenol made from phenylamine?', b: '1 NaNO₂ + dilute HCl (giving HNO₂), below 10 °C → benzenediazonium chloride.\n2 Warm the solution with water: C₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl.' },
@@ -703,12 +730,15 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'How are esters of phenol made, and why not from the carboxylic acid?', b: 'React phenol with an acyl chloride: C₆H₅COCl + C₆H₅OH → C₆H₅COOC₆H₅ (phenyl benzoate) + HCl. Phenol reacts only slowly and reversibly with carboxylic acids.' },
       { n: 2, f: 'Phenyl benzoate', b: 'The aryl ester C₆H₅COOC₆H₅, made from benzoyl chloride and phenol.' },
       { n: 3, f: 'General reaction: acyl chloride + alcohol or phenol', b: 'Acyl chloride + alcohol → ester + HCl.\nAcyl chloride + phenol → aryl ester + HCl.\nFast and irreversible at room temperature.' },
+      { n: 4, f: 'Why is phenol a poor nucleophile towards carboxylic acids but reacts readily with acyl chlorides?', b: 'A lone pair on phenol\'s oxygen is partly delocalised into the ring, so it is a weaker nucleophile than the oxygen in ethanol. Only the strongly δ+ carbonyl carbon of an acyl chloride reacts readily with it.', src: N9701('a-esters') },
+      { n: 5, f: 'Name CH₃CH₂COOCH₃ and give the acyl chloride and alcohol that make it', b: 'Methyl propanoate. Break the C(=O)–O bond: propanoyl chloride, CH₃CH₂COCl, and methanol, CH₃OH. Ester names give the alcohol part first, then the acid part ending in -oate.', src: N9701('a-esters') },
     ]),
     ...sub('a-carboxylic-acids-and-derivatives', 'a-acyl-chlorides', '33.3', [
       { n: 1, f: 'Acyl chlorides with water, alcohols, ammonia and primary amines', b: 'Water → carboxylic acid.\nAlcohol → ester.\nAmmonia → primary amide.\nPrimary amine → N-substituted amide.\nAll release HCl (steamy fumes).' },
       { n: 2, f: 'Why are acyl chlorides much more reactive than carboxylic acids?', b: 'The carbonyl carbon is bonded to two electronegative atoms (O and Cl) and Cl donates little lone-pair density into C=O, so the carbon is strongly δ+; Cl⁻ is also a good leaving group.' },
       { n: 3, f: 'Outline the addition–elimination mechanism of an acyl chloride with a nucleophile', b: 'Addition: the nucleophile lone pair attacks the δ+ carbonyl carbon; π electrons move to O, giving a tetrahedral intermediate.\nElimination: C=O re-forms, Cl⁻ leaves, and loss of H⁺ gives the product + HCl.' },
       { n: 4, f: 'Ethanoyl chloride with excess ammonia', b: 'CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl' },
+      { n: 5, f: 'Order the ease of hydrolysis of CH₃COCl, CH₃CH₂Cl and C₆H₅Cl', b: 'Acyl chloride > alkyl chloride > aryl chloride. CH₃COCl reacts with cold water at once; CH₃CH₂Cl hydrolyses slowly on warming with water or alkali; C₆H₅Cl does not hydrolyse under these conditions.', src: N9701('a-acyl-chlorides') },
     ]),
 
     // 34 Nitrogen compounds
@@ -731,6 +761,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Why are amides not basic, unlike amines?', b: 'The nitrogen lone pair is delocalised into the adjacent C=O group, so it is not available to accept a proton.' },
       { n: 3, f: 'Hydrolysis of an amide with acid and with alkali', b: 'Acid: carboxylic acid + ammonium salt, e.g. CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl.\nAlkali: carboxylate salt + ammonia, e.g. CH₃CONH₂ + NaOH → CH₃COONa + NH₃.' },
       { n: 4, f: 'Product of reducing an amide with LiAlH₄', b: 'An amine: the C=O becomes CH₂, e.g. ethanamide → ethylamine.' },
+      { n: 5, f: 'Products of heating N-methylethanamide with HCl(aq) and with NaOH(aq)', b: 'Acid: CH₃COOH + CH₃NH₃⁺Cl⁻.\nAlkali: CH₃COONa + CH₃NH₂.\nAcid protonates the nitrogen product; alkali deprotonates the acid product.', src: N9701('a-amides') },
     ]),
     ...sub('a-nitrogen-compounds', 'a-amino-acids', '34.4', [
       { n: 1, f: 'Zwitterion', b: 'An ion with both a positive and a negative charge but no overall charge: H₃N⁺CHRCOO⁻, formed when the –COOH group donates H⁺ to the –NH₂ group of the same molecule.' },
@@ -752,12 +783,15 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Which monomers give addition and which give condensation polymers?', b: 'A C=C double bond: addition, no small molecule lost.\nTwo reactive groups per monomer (–OH, –NH₂ with –COOH or –COCl): condensation, losing H₂O or HCl.' },
       { n: 2, f: 'How can you tell from a polymer section how it was made?', b: 'A continuous saturated carbon backbone: addition polymer. Repeating ester or amide links in the chain: condensation polymer.' },
       { n: 3, f: 'Addition vs condensation polymerisation: by-product and atom economy', b: 'Addition: nothing eliminated, 100% atom economy.\nCondensation: H₂O or HCl eliminated, atom economy below 100%.' },
+      { n: 4, f: 'HOCH₂CH₂OH with HOOCC₆H₄COOH: which type of polymerisation, and what is made?', b: 'Condensation: there is no C=C outside a ring, but each monomer has two linkable groups. –OH and –COOH form ester links, losing H₂O each time, giving a polyester (PET).', src: N9701('a-predicting-the-type-of-polymerisation') },
+      { n: 5, f: 'Does a –COOCH₃ side group on a polymer chain make it a condensation polymer?', b: 'No. Read the backbone: only carbon atoms in the chain means addition. Side groups such as –COOCH₃, –CONH₂, –OH or –Cl do not change the type; only ester or amide links in the chain mean condensation.', src: N9701('a-predicting-the-type-of-polymerisation') },
     ]),
     ...sub('a-polymerisation', 'a-degradable-polymers', '35.3', [
       { n: 1, f: 'Why are poly(alkenes) difficult to biodegrade?', b: 'They are chemically inert: the non-polar C–C backbone has no bonds that water or enzymes can attack.' },
       { n: 2, f: 'Why are polyesters and polyamides biodegradable?', b: 'Their polar ester or amide links can be hydrolysed by acid or alkali (and by enzymes), breaking the chain into monomers.' },
       { n: 3, f: 'Products of acid and alkaline hydrolysis of polyesters and polyamides', b: 'Polyester: acid → carboxylic acid + alcohol; alkali → carboxylate salt + alcohol.\nPolyamide: acid → carboxylic acid + ammonium salt; alkali → carboxylate salt + amine.' },
       { n: 4, f: 'Photodegradable polymer', b: 'A polymer with bonds or additives that absorb UV light and break, fragmenting the material. This is a different process from biodegradation by hydrolysis.' },
+      { n: 5, f: 'Why do photodegradable polymers barely break down when buried in landfill?', b: 'They need light, mainly UV, absorbed by groups such as C=O in the chain, to break bonds. Buried waste gets no light, and even in light the chains only fragment into smaller pieces.', src: N9701('a-degradable-polymers') },
     ]),
 
     // 36 Organic synthesis
@@ -775,18 +809,21 @@ export const DECK_CAMBRIDGE_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Rf value', b: 'Rf = distance moved by the spot ÷ distance moved by the solvent front. Between 0 and 1; constant for a substance only under identical conditions.' },
       { n: 3, f: 'TLC phases, and which components have low Rf', b: 'Stationary: silica or alumina on a plate (polar). Mobile: a solvent rising by capillary action. More polar components are held more strongly by the polar stationary phase, so have lower Rf.' },
       { n: 4, f: 'Practical points in TLC', b: 'Draw the baseline in pencil (ink would run); keep the spot above the solvent level; locate colourless spots with UV light or a locating agent (e.g. ninhydrin for amino acids); run a known reference alongside.' },
+      { n: 5, f: 'TLC: what does a spot left on the baseline show, and a spot at the solvent front?', b: 'Baseline (Rf about 0): held very strongly by the stationary phase, or insoluble in the solvent.\nSolvent front (Rf about 1): hardly adsorbed and very soluble in the mobile phase.', src: N9701('a-thin-layer-chromatography') },
     ]),
     ...sub('a-analytical-techniques', 'a-gas-liquid-chromatography', '37.2', [
       { n: 1, f: 'GLC: stationary and mobile phases', b: 'Stationary: a high-boiling liquid on an inert solid support in a heated column.\nMobile: an inert carrier gas, such as nitrogen or helium.' },
       { n: 2, f: 'Retention time, and what affects it', b: 'The time from injection to detection. Components with lower boiling points and lower solubility in the stationary phase have shorter retention times.' },
       { n: 3, f: 'Peak areas 15.0, 25.0 and 20.0 for A, B and C. Percentage of A?', b: 'Total area = 60.0, so A = (15.0 ÷ 60.0) × 100 = 25.0%. Use peak area, not height.' },
       { n: 4, f: 'Limitations of GLC', b: 'The sample must be volatile and thermally stable; two compounds can share a retention time, so a known reference is needed for identification.' },
+      { n: 5, f: 'How do a hotter column and a faster carrier gas flow affect GLC retention times?', b: 'Both shorten retention times; a longer column lengthens them, and a different stationary phase can change the order. So compare with a known sample on the same instrument under the same conditions.', src: N9701('a-gas-liquid-chromatography') },
     ]),
     ...sub('a-analytical-techniques', 'a-carbon-13-nmr-spectroscopy', '37.3', [
       { n: 1, f: 'What does the number of peaks in a ¹³C NMR spectrum show?', b: 'The number of chemically different carbon environments (allowing for symmetry). There is no splitting in ¹³C NMR at this level.' },
       { n: 2, f: 'Number of ¹³C NMR peaks: propan-1-ol vs propan-2-ol', b: 'Propan-1-ol: 3 (all carbons different).\nPropan-2-ol: 2 (the two CH₃ groups are equivalent).' },
       { n: 3, f: 'Why is TMS used as the reference in NMR?', b: 'It is defined as δ = 0; it is inert, volatile and non-toxic, and gives a single sharp peak (all its H and C environments are equivalent) away from most others.' },
       { n: 4, f: 'Number of ¹³C environments in benzene and in ethanol', b: 'Benzene: 1 (all six carbons equivalent).\nEthanol: 2.' },
+      { n: 5, f: '¹³C NMR: what does a peak at δ 205 suggest, and one at δ 175?', b: 'δ 190–220 is an aldehyde or ketone C=O, so 205 suggests an aldehyde or ketone. δ 160–185 is a carboxylic acid or ester carbon, so 175 suggests an acid or ester.', src: N9701('a-carbon-13-nmr-spectroscopy') },
     ]),
     ...sub('a-analytical-techniques', 'a-proton-1h-nmr-spectroscopy', '37.4', [
       { n: 1, f: 'Three pieces of information from a ¹H NMR spectrum', b: 'Chemical shift (δ): the type of proton environment.\nRelative peak area (integration): the ratio of H atoms in each environment.\nSplitting: the number of H on adjacent carbons.' },
