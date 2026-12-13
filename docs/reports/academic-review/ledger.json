@@ -9,11 +9,11 @@
     "repositoryVerification": "A check of the page against its official specification recorded in docs/reports/academic-review/pending-review-*.json. Not a teacher review and not a sign-off."
   },
   "totals": {
-    "resources": 18390,
+    "resources": 18391,
     "reviewStatus": {
       "archived": 27,
       "draft": 9,
-      "review-pending": 67,
+      "review-pending": 68,
       "reviewed": 18287
     },
     "outcome": {
@@ -22,23 +22,23 @@
       "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
       "TEACHER_CREDITED": 17507,
-      "UNVERIFIED": 76
+      "UNVERIFIED": 77
     },
     "structuralValidation": {
       "FAIL": 2,
-      "PASS": 17768,
+      "PASS": 17769,
       "WARN": 620
     },
     "withVerificationRecord": 784,
     "withSpecCheck": 0,
     "correctedInThisProgramme": 48,
-    "pendingWithoutReviewer": 67
+    "pendingWithoutReviewer": 68
   },
   "integrity": [
     "verification record for a resource that no longer exists: aqa-gcse-sociology-research-methods"
   ],
   "rowsFile": "docs/reports/academic-review/ledger.csv",
-  "rowCount": 18390,
+  "rowCount": 18391,
   "columns": [
     "filename",
     "slug",

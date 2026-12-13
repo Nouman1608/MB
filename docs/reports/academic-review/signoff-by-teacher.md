@@ -25,9 +25,9 @@ review.
 | Farhat ul Ain Sehgal | `farhat-ul-ain-sehgal` | 2 |
 | Nouman Ahmed | `nouman-ahmed` | 2 |
 | Harris Khan | `harris-khan` | 1 |
-| *No eligible teacher* | — | 0 |
+| *No eligible teacher* | — | 1 |
 
-67 review-pending pages in total; a page can appear under more than one teacher.
+68 review-pending pages in total; a page can appear under more than one teacher.
 
 ## Salman Ahmad (`salman-ahmad`) — 31
 
@@ -136,7 +136,7 @@ review.
 | --- | --- | --- | --- | --- |
 | `aqa-a-level-computer-science-7517-big-data-revision-notes` | aqa a-level computer-science (7517) | revision-notes | UNVERIFIED | 0 |
 
-## No eligible teacher — 0
+## No eligible teacher — 1
 
 These pages have no designated reviewer whose profile covers their board(s) and subject.
 Signing them off needs a teacher profile to be updated (or a new reviewer designated)
@@ -146,4 +146,4 @@ is not a review and does not change their status.
 
 | Resource | Course | Type | Verification | Also eligible |
 | --- | --- | --- | --- | --- |
-
+| `aqa-gcse-psychology-8182-data-handling-practice` | aqa gcse psychology (8182) | practice-questions | UNVERIFIED | 0 |

@@ -12,7 +12,7 @@ written, so an unchanged repository regenerates identical files).
 
 | Measure | Value |
 | --- | --- |
-| Source resources | 18390 |
+| Source resources | 18391 |
 | Active board × qualification × subject combinations | 166 |
 | Combinations with an official-source record | 166/166 |
 | Combinations with a topic map | 166/166 |
@@ -21,7 +21,7 @@ written, so an unchanged repository regenerates identical files).
 | Combinations with topics that have no resource | 0 |
 | Median resources per combination | 102 |
 | Median words per resource | 1611 |
-| Resources under 900 words | 40 |
+| Resources under 900 words | 36 |
 | Resources under 400 words | 5 |
 | Demand | NO_DATA (no analytics, Search Console, CRM or enrolment source is read) |
 
@@ -42,7 +42,7 @@ source, a verification date, components with marks and durations, and an assessm
 | --- | --- |
 | archived | 27 |
 | draft | 9 |
-| review-pending | 67 |
+| review-pending | 68 |
 | reviewed | 18287 |
 
 `reviewed` means a named Marlbridge subject teacher is credited as accountable for the page
@@ -57,7 +57,7 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 | study-guides | 6046 |
 | revision-notes | 5887 |
 | past-papers | 59 |
-| practice-questions | 6069 |
+| practice-questions | 6070 |
 | exam-preparation | 164 |
 | subject-guides | 165 |
 | learning-articles | 0 |
@@ -66,7 +66,7 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 | boards | Resources |
 | --- | --- |
-| aqa | 2733 |
+| aqa | 2734 |
 | cambridge | 6750 |
 | edexcel | 1975 |
 | ib | 2054 |
@@ -77,7 +77,7 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 | Board | Combinations | Official source record | Topic map | Resources | Under 8 resources | Assessment complete | Reviewed | Review-pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AQA | 26 | 26 | 26 | 3101 | 0 | 26 | 3098 | 3 |
+| AQA | 26 | 26 | 26 | 3102 | 0 | 26 | 3098 | 4 |
 | Cambridge | 55 | 55 | 55 | 6902 | 0 | 55 | 6878 | 24 |
 | Pearson Edexcel | 21 | 21 | 21 | 1975 | 0 | 21 | 1972 | 3 |
 | International Baccalaureate | 21 | 21 | 21 | 2036 | 0 | 20 | 2021 | 15 |
@@ -88,7 +88,7 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 | Qualification | Combinations | Resources (per-combination count, a resource can count for more than one) |
 | --- | --- | --- |
-| GCSE | 18 | 1753 |
+| GCSE | 18 | 1754 |
 | A Level | 59 | 8110 |
 | AS Level | 3 | 619 |
 | IGCSE | 47 | 4623 |
@@ -121,6 +121,7 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 ## Missing reviewer
 
+- AQA GCSE Psychology (8182): 1 review-pending resource(s) with no reviewer
 - AQA A Level Chemistry (7405): 2 review-pending resource(s) with no reviewer
 - AQA A Level Computer Science (7517): 1 review-pending resource(s) with no reviewer
 - Cambridge A Level Mathematics (9709): 3 review-pending resource(s) with no reviewer
@@ -138,11 +139,11 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 | Next action | Combinations |
 | --- | --- |
-| None. | 153 |
-| Named-reviewer sign-off of review-pending resources. | 12 |
+| None. | 152 |
+| Named-reviewer sign-off of review-pending resources. | 13 |
 | Complete the assessment record from the official specification. | 1 |
 
-Overall: the largest outstanding item is human sign-off: 67 review-pending resources need a named, authorised reviewer (queue: [academic-review/signoff-queue.md](academic-review/signoff-queue.md)).
+Overall: the largest outstanding item is human sign-off: 68 review-pending resources need a named, authorised reviewer (queue: [academic-review/signoff-queue.md](academic-review/signoff-queue.md)).
 
 ## Every combination
 
@@ -156,7 +157,7 @@ Overall: the largest outstanding item is human sign-off: 67 review-pending resou
 | AQA | GCSE | World History | 8145 | 42 | 42 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | GCSE | Mathematics | 8300 | 51 | 51 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | GCSE | Physics | 8463 | 114 | 114 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
-| AQA | GCSE | Psychology | 8182 | 33 | 33 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
+| AQA | GCSE | Psychology | 8182 | 34 | 33 / 1 | VERIFIED_COMPLETE (linear) | 0 | Named-reviewer sign-off of review-pending resources. |
 | AQA | GCSE | Sociology | 8192 | 107 | 107 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Accounting | 7127 | 57 | 57 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Biology | 7402 | 164 | 164 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
