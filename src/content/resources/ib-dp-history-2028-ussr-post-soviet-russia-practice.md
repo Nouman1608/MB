@@ -55,6 +55,12 @@ featured: false
 
 **9.** Discuss how historians disagree about why the USSR collapsed. **[6]**
 
+**10.** Glasnost was one of the main policies of Gorbachev's leadership.
+
+**(a)** State two features of glasnost in the late 1980s. **[2]**
+
+**(b)** Explain why the Chernobyl disaster of April 1986 was significant for glasnost. **[4]**
+
 ## Answers
 
 **1.** Any two: the Virgin Lands campaign in Kazakhstan and Siberia; the corn campaign; reliance on state and collective farms; grain imports in 1963; early good harvests followed by poor results. One mark each. **[2]**
@@ -75,3 +81,6 @@ featured: false
 **8.** Up to 4. Both have a strong presidency under the 1993 constitution (1); under Yeltsin the political system was more chaotic, with open conflict between president and parliament, a free but oligarch-dominated press and a strong Communist Party (1); under Putin control was more centralised, with the vertical of power and a dominant party (1); a judgement on difference, such as stability against pluralism (1). **[4]**
 
 **9.** Up to 6: one view stresses Gorbachev's decisions (2); another stresses long-term economic failure and the burden of empire (2); explains why they differ, for example the use of insider accounts or archives (1); a reasoned judgement (1). **[6]**
+
+**10. (a)** Any two: censorship was relaxed and the press and television reported problems more openly; banned works, such as Pasternak's *Doctor Zhivago*, were published in the USSR; Stalin's crimes and other gaps in Soviet history were openly discussed; Sakharov was allowed to return to Moscow from internal exile in Gorky in December 1986. One mark each. **[2]**
+**(b)** Up to 4. The authorities at first kept silent, and the scale of the accident became known abroad when raised radiation levels were detected in Sweden, which exposed the habit of official secrecy (1); the damage to the regime's credibility helped convince Gorbachev that more openness was needed, and glasnost was pushed further afterwards (1); the cost of the clean-up and the resettlement of people from the zone around the plant added to economic strain (1); anger over the disaster fed environmental and national movements, especially in Ukraine and Belarus, which later challenged Moscow (1). **[4]**
