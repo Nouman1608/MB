@@ -10,14 +10,13 @@ qualifications: ["a-level"]
 syllabusCodes: ["7702"]
 syllabusSeries: "For first teaching 2015"
 order: 3
-description: "Exam preparation for AQA A-Level English Language 7702: how Papers 1 and 2 divide their marks, the 3,500-word NEA, and a worked routine for directed writing."
+description: "Exam preparation for AQA A-Level English Language 7702: how Papers 1 and 2 divide their marks, the 3,500-word NEA, and a worked example for directed writing."
 author: "marlbridge-academic-team"
 reviewer: "ammar-bilal"
-reviewStatus: "reviewed"
-reviewedDate: 2026-11-08
+reviewStatus: "review-pending"
 publishedDate: 2026-09-07
 featured: false
-reviewNote: "2026-11-08 recheck: description rewritten to 140-160 characters naming board and code; please re-review. 2026-11-08 recheck: FAQ added; previously reviewed by ammar-bilal on 2026-09-29; 2026-11-08: credited to ammar-bilal (accountable teacher, D-379)."
+reviewNote: "2026-11-08 recheck: description rewritten to 140-160 characters naming board and code; please re-review. 2026-11-08 recheck: FAQ added; previously reviewed by ammar-bilal on 2026-09-29; 2026-11-08: credited to ammar-bilal (accountable teacher, D-379). 2026-12-13: original directed-writing example added for teacher review."
 ---
 
 AQA A-Level English Language 7702 is a linear, untiered qualification with three components. Paper 1
@@ -102,6 +101,18 @@ into an essay loses marks that proofreading will not recover.
 
 Step 5 catches the most common failure in this task: candidates who are strong analytical writers tend
 to drift back into analytical register under time pressure.
+
+## Worked example: opening an article for Paper 2 directed writing
+
+**Practice task.** Write the opening of an article for a sixth-form magazine in response to this question: should students avoid regional accents in interviews? Imagine two source texts. One claims that a standard accent signals professionalism. The other argues that employers mistake familiarity for competence.
+
+**Model opening.** You’ve rehearsed your answers, checked the train times and ironed your shirt. Should you rehearse a different accent, too? One interview adviser says a familiar accent puts employers at ease. That tells us something about the listener’s expectations. It tells us very little about the person doing the talking.
+
+**Why it works.** The opening addresses students directly and builds a recognisable scene before introducing the debate. The rhetorical question moves from interview preparation to pressure to change how you speak. The final two sentences pick up the adviser’s argument and challenge its assumption about competence. In the next paragraph, bring in the second source and explain how an applicant could communicate clearly while keeping their usual accent.
+
+**Try it.** Write your own opening for the same magazine, then underline the phrase that establishes your stance and the sentence that uses an idea from a source text. This is an original practice example.
+
+[Request a free AQA English Language trial](/trial/?course=aqa%2Fa-level%2Fenglish-language&source=resource) and bring your draft for feedback on how well it fits the audience, purpose and form.
 
 ## Before/during exam checklist
 
