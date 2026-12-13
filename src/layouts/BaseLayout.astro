@@ -13,6 +13,8 @@ type Props = SeoProps & {
   isHome?: boolean;
   /** What the page teaches, for the WhatsApp prefill, e.g. "Cambridge O Level Chemistry". */
   whatsappInterest?: string;
+  /** D-567 -- the header trial button's link, where the page knows its course. */
+  headerTrialHref?: string;
 };
 const props = Astro.props;
 ---
@@ -39,7 +41,7 @@ const props = Astro.props;
       href="#main"
       class="absolute left-4 top-[-60px] z-[100] rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory focus:top-4 leading-[1.43]"
     >Skip to content</a>
-    <Header />
+    <Header trialHref={props.headerTrialHref} />
     {/* data-pagefind-body scopes Pagefind's index to real page content only --
         QIGT search workstream (Aug 2026). Without it, Pagefind indexes the
         whole <body>, so every result on the site carries duplicate header
