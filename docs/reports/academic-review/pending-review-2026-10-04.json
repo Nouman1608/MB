@@ -15,6 +15,9 @@
     "correctiveCommits": {
       "c507e12": "content(review): correct errors found in repository-side review of pending resources",
       "a78afe6": "fix(practice): validate and parse higher-tier question labels"
+    },
+    "removedResults": {
+      "aqa-gcse-sociology-research-methods": "Removed 13 Dec 2026: the page was retired on 23 Nov 2026 (Nov 2026 SEO audit B1 twins, scripts/retire-twin-resources.mjs) and 301s to aqa-gcse-sociology-8192-research-methods, which is a different, longer page with its own teacher review. The record was VERIFIED with one minor open issue (stratified sampling not among the 8192 key terms)."
     }
   },
   "results": [
@@ -5689,31 +5692,6 @@
       "correctiveCommits": [
         "c507e12"
       ]
-    },
-    {
-      "slug": "aqa-gcse-sociology-research-methods",
-      "specSourceUsed": "https://cdn.sanity.io/files/p28bar15/green/9ef1423db0e395700171653eb0f0a38b1ca7ab22.pdf (AQA 8192 spec v1.2 June 2026, linked from https://www.aqa.org.uk/subjects/sociology/gcse/sociology-8192/specification/subject-content); specimen https://filestore.aqa.org.uk/resources/sociology/AQA-81921-SQP.PDF",
-      "specIdentity": "PASS",
-      "academicContent": "PASS",
-      "questionsAnswers": "NA",
-      "calculations": "NA",
-      "calculationsRecomputed": "none present",
-      "terminology": "PASS",
-      "crossBoardIsolation": "PASS",
-      "tierStage": "NA",
-      "originality": "PASS",
-      "placeholder": "PASS",
-      "outcome": "VERIFIED",
-      "corrections": [],
-      "openIssues": [
-        {
-          "severity": "minor",
-          "location": "Sampling and pilot studies",
-          "description": "Uses stratified sampling, which is not in Appendix A key terms (random, quota, snowball, systematic are); acceptable under 'selection of appropriate sampling methods'."
-        }
-      ],
-      "unverifiable": [],
-      "correctiveCommits": []
     },
     {
       "slug": "cambridge-a-level-geography-coastal-environments",

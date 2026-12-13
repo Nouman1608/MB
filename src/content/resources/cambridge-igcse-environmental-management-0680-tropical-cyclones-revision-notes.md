@@ -18,8 +18,9 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-13: 26.5 °C no longer listed as an exam trap; 27 °C kept as the syllabus value (D-564)."
 publishedDate: 2026-11-17
+updatedDate: 2026-12-13
 featured: false
 ---
 
@@ -139,7 +140,7 @@ When a question gives a table of ocean locations, check each against all three c
 
 ## Exam traps
 
-- Writing "26.5 °C" or "warm water": the syllabus value is at least 27 °C.
+- Writing "warm water" with no number: give the syllabus value, at least 27 °C. Textbooks often quote about 26.5 °C; that is not wrong science, but use the syllabus's 27 °C in 0680 answers.
 - Forgetting the depth condition of 60 m.
 - Saying cyclones form at the Equator; they need at least 5° of latitude.
 - Treating storms, hurricanes and typhoons as different hazards.
