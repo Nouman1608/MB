@@ -17229,3 +17229,11 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Fault.** 119 maths pages (Cambridge 0580, OCR GCSE and A Level, OxfordAQA) pointed at `/public/images/...`, which is a 404 on the live site. All 138 files exist under `public/images/`.
 - **Fix.** The image and full-size-link paths are now `/images/...`. No page text changed.
 - **Check.** `validate-markdown-rendering.mjs` now fails the build when a local `<img src>` in content has no file under `public/`.
+
+## D-567 - The tutoring box follows the lesson again, and the header trial button carries the course (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.2): on a notes page the first tutoring prompt sat 81% of the way down, where about one reader in eight looks (D-326). Two earlier changes had each assumed another prompt remained.
+- **Change.** On resource pages with classes, the one compact "Stuck on <topic>?" box (with the course's teachers) now sits straight after the lesson and any video, before the topic-sequence links. The end-of-page band is kept only for resources-only subjects (the "not offering classes" note). The header's "Free trial class" button on resource, checklist and course pages now links `/trial/?course=...&source=header` (with `format=one-to-one` where the course is one-to-one only; `?program=` where a taught resource page maps to a programme but not one course). Other pages keep `/trial/?source=header`.
+- **Measurement.** The box keeps `data-cta="resource-trial-mid"`, which describes its position again; compare GA4 before and after the release date, against the D-326 baseline, after 30 days.
+- **Not changed.** The other items of audit 4.2 (subject-page button, a box on study-skills articles and flashcard decks, translations, a softer step for readers not ready to enquire).
+- **Checked.** `astro check` 0 errors; a targeted build (8 resource pages and 1 AP page in place of the full library, which runs out of memory on the owner's PC) viewed at 375 px and 1280 px: one box, no sideways scroll. The full build is Cloudflare's.
