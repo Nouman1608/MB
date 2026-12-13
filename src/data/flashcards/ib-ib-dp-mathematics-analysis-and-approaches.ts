@@ -11,7 +11,8 @@
  *               following the syllabus record and Marlbridge's own AA revision
  *               notes. SL students can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths.
  */

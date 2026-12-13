@@ -14,7 +14,8 @@
  *
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs YAC11, or a definition table,
- *               formula table or worked reminder on the page); origin 'revision-notes'.
+ *               formula table, worked reminder or other point on the page);
+ *               origin 'revision-notes'.
  *
  * The course is not tiered (Unit 1 is the International AS unit), so no card is
  * marked upper tier. Amounts are plain figures, as on most of the course's notes.

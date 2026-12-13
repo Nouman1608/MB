@@ -21,7 +21,8 @@
  * the H460 deck where the content matches, but filed under H060's own slugs.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs H060); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs H060, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * No tierScheme: the syllabus record is not tiered. Every number in a worked
  * example is invented and has been checked. Plain text only (see types.ts).

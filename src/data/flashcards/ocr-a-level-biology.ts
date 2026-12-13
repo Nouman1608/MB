@@ -10,7 +10,8 @@
  *
  *   H420 is not tiered, so no card is upper tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs H420); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs H420, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for formulae.
  */

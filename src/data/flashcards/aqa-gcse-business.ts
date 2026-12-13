@@ -8,8 +8,8 @@
  * the matching subtopic and took new ids there.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 8132, or a definition from the
- *               page's key-terms table); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 8132, or a definition or
+ *               other point read from the page); origin 'revision-notes'.
  *
  * Not tiered. Plain text only (see types.ts).
  */
