@@ -10,7 +10,8 @@
  * the next unused n, never renumber.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 7517); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 7517, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * AQA sets no pseudocode convention of its own, so code-shaped cards describe
  * the method rather than a syntax. Written from Marlbridge's own 7517 study
@@ -48,7 +49,7 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
   syllabusCode: '7517',
   syllabusSeries: '2015-onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '7517-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -106,62 +107,78 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is a data structure?', b: 'A way of organising, storing and accessing data so that it can be used efficiently for a given task.', src: DS },
       { n: 2, f: 'What is the difference between a static and a dynamic data structure?', b: 'Static: fixed size, set when it is created (e.g. an array).\nDynamic: grows and shrinks as the program runs, using memory from the heap (e.g. a linked list).' },
       { n: 3, f: 'What are the advantages and drawbacks of static and dynamic structures?', b: 'Static: no pointers needed and memory is known in advance, but space may be wasted or run out.\nDynamic: uses only the memory needed, but pointers take space and memory can run out at run time.' },
+      { n: 4, f: 'What is the difference between a data type and a data structure?', b: 'A data type is the kind of a single value and the operations allowed on it, such as integer or Boolean. A data structure is a concrete organisation of many values in memory, such as an array of 50 integers.' },
+      { n: 5, f: 'What is the difference between a homogeneous and a heterogeneous data structure?', b: 'Homogeneous: every element has the same type, as in an array.\nHeterogeneous: elements of mixed types, as in a record, so one structure can hold all the fields describing one entity.' },
     ]),
     ...sub(T2, 'single-and-multi-dimensional-arrays-7517', '4.2.1.2', [
       { n: 1, f: 'What does a 1-D array represent, and what does a 2-D array represent?', b: 'A 1-D array is useful for a vector (a single ordered list, one index). A 2-D array is useful for a matrix (rows and columns, two indices).' },
       { n: 2, f: 'What is an n-dimensional array?', b: 'A set of elements of the same data type, indexed by a tuple of n integers (one index per dimension).' },
       { n: 3, f: 'What is the difference between an array’s dimensionality and its size?', b: 'Dimensionality: how many indices locate one element. Size: how many elements it holds in total. A 7 × 3 array is 2-D and holds 21 elements.' },
+      { n: 4, f: 'How many dimensions and elements does the array seats[3][10][12] have?', b: 'Three dimensions, the length of the index tuple, and 3 × 10 × 12 = 360 elements, the product of the lengths.', src: 'aqa-a-level-computer-science-7517-single-and-multi-dimensional-arrays-revision-notes' },
+      { n: 5, f: 'When totalling each row of a 2-D array, where must the total be reset to 0?', b: 'Inside the outer loop that visits the rows, just before the inner loop over the columns, so each row\'s total starts from 0.', src: 'aqa-a-level-computer-science-7517-single-and-multi-dimensional-arrays-revision-notes' },
     ]),
     ...sub(T2, 'fields-records-and-files-7517', '4.2.1.3', [
       { n: 1, f: 'What are a field, a record and a file?', b: 'Field: one item of data about something (e.g. Surname).\nRecord: a set of related fields about one item.\nFile: a collection of records stored in secondary storage.' },
       { n: 2, f: 'What is the difference between a text file and a binary file?', b: 'A text file stores data as characters and can be read in a text editor. A binary file stores data in the same binary form as in memory (e.g. records of integers and reals) and is not human-readable.' },
       { n: 3, f: 'What are the steps to read data from a file in a program?', b: 'Open the file for reading, read records in a loop until the end of file is reached, then close the file.' },
+      { n: 4, f: 'Why must numeric fields read from a text file be converted?', b: 'A text file stores data as characters, so every field is read as a string. A number must be converted before arithmetic, and converted back to a string before it is written.', src: 'aqa-a-level-computer-science-7517-fields-records-and-files-revision-notes' },
+      { n: 5, f: 'Why do fixed-length records in a binary file allow direct access?', b: 'Every record occupies the same number of bytes, so the position of any record can be calculated from its record number and the record size, and the program can go straight to it.', src: 'aqa-a-level-computer-science-7517-fields-records-and-files-revision-notes' },
     ]),
     ...sub(T2, 'abstract-data-types-data-structures-7517', '4.2.1.4', [
       { n: 1, f: 'What is an abstract data type?', b: 'A data type defined by the values it holds and the operations on it, without saying how it is implemented.' },
       { n: 2, f: 'Name the abstract data types in the AQA A-level specification.', b: 'Queue, stack, graph, tree, hash table, dictionary and vector.' },
       { n: 3, f: 'Why is the idea of an abstract data type useful?', b: 'Programs can use the operations (e.g. push and pop) without depending on the implementation, so the implementation can change without changing the code that uses it.' },
+      { n: 4, f: 'How do push and pop work on a stack built from linked nodes?', b: 'Push: create a node, set its next to top, then set top to the node.\nPop: if top is null the stack is empty; otherwise take top.data and set top to top.next. It is full only when the heap cannot supply a node.', src: 'aqa-a-level-computer-science-7517-abstract-data-types-data-structures-revision-notes' },
+      { n: 5, f: 'How can a tree and a hash table be represented without built-in types?', b: 'Tree: arrays of data, left and right pointers (static), or node records with child references (dynamic).\nHash table: an array of slots marked empty (static), or an array of linked lists (dynamic).', src: 'aqa-a-level-computer-science-7517-abstract-data-types-data-structures-revision-notes' },
     ]),
     ...sub(T2, 'queues-7517', '4.2.2', [
       { n: 1, f: 'How does a queue work?', b: 'First in, first out (FIFO): items are added at the rear (enqueue) and removed from the front (dequeue).' },
       { n: 2, f: 'What is the difference between a linear and a circular queue?', b: 'Linear: front and rear pointers only move forward, so freed space at the start of the array is not reused.\nCircular: the rear wraps round to the start of the array when it reaches the end, reusing space.' },
       { n: 3, f: 'What is a priority queue?', b: 'A queue in which each item has a priority; items with higher priority are removed first, and items of equal priority leave in FIFO order.' },
       { n: 4, f: 'What should enqueue and dequeue check first?', b: 'Enqueue: test whether the queue is full.\nDequeue: test whether the queue is empty.' },
+      { n: 5, f: 'Circular queue with maxSize 5 and rear = 4: where does the next item go, and how is full told from empty?', b: 'rear ← (4 + 1) MOD 5 = 0, so it wraps round to slot 0. The pointers alone cannot tell full from empty, so keep a size counter or leave one slot unused.', src: 'aqa-a-level-computer-science-7517-queues-revision-notes' },
     ]),
     ...sub(T2, 'stacks-7517', '4.2.3', [
       { n: 1, f: 'How does a stack work?', b: 'Last in, first out (LIFO): items are pushed onto and popped off the top, tracked by a top-of-stack pointer.' },
       { n: 2, f: 'What do the push, pop and peek operations do?', b: 'Push adds an item to the top. Pop removes and returns the top item. Peek returns the top item without removing it.' },
       { n: 3, f: 'What are stack overflow and stack underflow?', b: 'Overflow: pushing onto a stack that is already full.\nUnderflow: popping from an empty stack.' },
       { n: 4, f: 'Give three uses of a stack.', b: 'Storing return addresses and local variables for subroutine calls, evaluating Reverse Polish expressions, and undo operations.' },
+      { n: 5, f: 'With top starting at −1, what are the steps of push and pop on an array stack?', b: 'Push: test for full (top = maxSize − 1), add 1 to top, then store the item in s[top].\nPop: test for empty (top = −1), read s[top], then subtract 1 from top and return the item.', src: 'aqa-a-level-computer-science-7517-stacks-revision-notes' },
     ]),
     ...sub(T2, 'graphs-7517', '4.2.4', [
       { n: 1, f: 'What are a graph, a weighted graph and a directed graph?', b: 'Graph: vertices (nodes) joined by edges (arcs).\nWeighted: each edge has a value such as distance.\nDirected: edges go one way only.' },
       { n: 2, f: 'What is an adjacency matrix?', b: 'A 2-D array where the entry in row i, column j shows whether there is an edge from vertex i to vertex j (or its weight).' },
       { n: 3, f: 'What is an adjacency list?', b: 'For each vertex, a list of the vertices it is joined to (with weights if weighted).' },
       { n: 4, f: 'When is an adjacency matrix better than an adjacency list?', b: 'A matrix suits a dense graph with many edges and gives quick edge look-up. A list suits a sparse graph, as it stores only the edges that exist and uses less memory.' },
+      { n: 5, f: 'How does the adjacency matrix of an undirected graph differ from a directed one?', b: 'Undirected: symmetric about the leading diagonal.\nDirected: row = from and column = to, so usually not symmetric; read row X for edges out of X and column X for edges into X.', src: 'aqa-a-level-computer-science-7517-graphs-revision-notes' },
     ]),
     ...sub(T2, 'trees-7517', '4.2.5', [
       { n: 1, f: 'What is a tree?', b: 'A connected, undirected graph with no cycles.' },
       { n: 2, f: 'What is a rooted tree?', b: 'A tree with one vertex chosen as the root; every edge leads away from the root, giving parent–child relationships.' },
       { n: 3, f: 'What is a binary tree?', b: 'A rooted tree in which each node has at most two children.' },
       { n: 4, f: 'What is a binary search tree used for?', b: 'Storing items in order so they can be searched quickly: every left descendant is smaller than a node and every right descendant larger.' },
+      { n: 5, f: 'How many edges does a tree with n nodes have?', b: 'Exactly n − 1, with exactly one path between any two nodes. So 7 nodes joined by 7 edges must contain a cycle and cannot be a tree.', src: 'aqa-a-level-computer-science-7517-trees-revision-notes' },
     ]),
     ...sub(T2, 'hash-tables-7517', '4.2.6', [
       { n: 1, f: 'What is a hash table?', b: 'A data structure in which a hashing algorithm calculates the storage position of each item from its key, so items can be found almost immediately.' },
       { n: 2, f: 'What is a collision in a hash table?', b: 'When two different keys hash to the same position.' },
       { n: 3, f: 'How can collisions be handled?', b: 'Rehashing (e.g. store the item in the next free position, open addressing) or chaining (each position holds a list of the items that hash to it).' },
       { n: 4, f: 'What makes a good hashing algorithm?', b: 'It is quick to calculate, spreads keys evenly over the table, and produces few collisions.' },
+      { n: 5, f: 'Why is a deleted marker left in a slot when an item is removed from a hash table?', b: 'A search stops when it reaches an empty slot. Marking the slot as deleted, rather than empty, lets searches keep probing, so keys stored further along after a collision are still found.', src: 'aqa-a-level-computer-science-7517-hash-tables-revision-notes' },
     ]),
     ...sub(T2, 'dictionaries-7517', '4.2.7', [
       { n: 1, f: 'What is a dictionary data structure?', b: 'A collection of key–value pairs in which each value is looked up by its unique key.' },
       { n: 2, f: 'Give a use of a dictionary.', b: 'Dictionary-based compression, such as counting or storing words and their codes; or storing settings by name.' },
       { n: 3, f: 'What are the main operations on a dictionary?', b: 'Add a key–value pair, retrieve the value for a key, and delete a pair.' },
+      { n: 4, f: 'What dictionary represents "The green, green grass grows", ignoring case?', b: "{'grass': 1, 'green': 2, 'grows': 1, 'the': 1}: each distinct word is a key and its count the value. This word count is used in information retrieval.", src: 'aqa-a-level-computer-science-7517-dictionaries-revision-notes' },
+      { n: 5, f: 'What happens if a value is stored under a key already in a dictionary?', b: 'It overwrites the old value, because keys are unique. Values may repeat across keys, lookup is by key rather than position, and the abstract type has no order.', src: 'aqa-a-level-computer-science-7517-dictionaries-revision-notes' },
     ]),
     ...sub(T2, 'vectors-7517', '4.2.8', [
       { n: 1, f: 'How can a vector be represented?', b: 'As a list of numbers, as a function, or as a geometric point (arrow) in space. A vector over ℝ with n components is written as ℝⁿ.' },
       { n: 2, f: 'What is the result of adding two vectors and scaling a vector?', b: 'Addition gives a translation: add the components, e.g. [1, 2] + [3, 4] = [4, 6].\nScalar multiplication gives a scaling: 2 × [1, 2] = [2, 4].' },
       { n: 3, f: 'How is the dot product of two vectors calculated?', b: 'Multiply matching components and add: [1, 2] · [3, 4] = 1 × 3 + 2 × 4 = 11.' },
       { n: 4, f: 'What can the dot product be used for?', b: 'Finding the angle between two vectors, and calculating a parity bit (the dot product of the bits with a vector of 1s, over modulo 2).' },
+      { n: 5, f: 'What is a convex combination of two vectors?', b: 'αu + βv with α, β ≥ 0 and α + β = 1. It gives a point on the line segment from u to v, e.g. 0.5[0, 0] + 0.5[6, 4] = [3, 2].', src: 'aqa-a-level-computer-science-7517-vectors-revision-notes' },
     ]),
 
     // 4.3 Fundamentals of algorithms
@@ -230,6 +247,8 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is a finite state machine (FSM)?', b: 'A model of computation with a finite set of states, a start state, inputs and transitions between states. An FSM with no output can accept or reject input strings.' },
       { n: 2, f: 'What is a Mealy machine?', b: 'A finite state machine with outputs, where each output is determined by the current state and the input (shown on the transitions).' },
       { n: 3, f: 'What is a regular expression? What do *, + and ? mean?', b: 'A way of describing a set of strings (a regular language).\n* : zero or more of the previous item.\n+ : one or more.\n? : zero or one.\n| separates alternatives.' },
+      { n: 4, f: 'When does a finite state machine accept a string?', b: 'When it is in an accepting state (a double circle) after all the input has been read; otherwise the string is rejected. An FSM has no memory except its current state, so it cannot count without limit.', src: 'aqa-a-level-computer-science-7517-regular-languages-revision-notes' },
+      { n: 5, f: 'What do A ∪ B, A ∩ B, A \\ B and X × Y mean?', b: 'Union: elements in either set. Intersection: elements in both. Difference: in A and not in B. Cartesian product: all ordered pairs (a, b) with a ∈ X and b ∈ Y.', src: 'aqa-a-level-computer-science-7517-regular-languages-revision-notes' },
     ]),
     // 4.4.3 Context-free languages
     ...sub('theory-of-computation-7517', 'context-free-languages-7517', '4.4.3', [
@@ -244,6 +263,8 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is the Halting problem?', b: 'The problem of deciding, for any program and input, whether the program will eventually stop. It has been proved that no algorithm can solve it: some problems are not computable.' },
       { n: 2, f: 'What is the difference between tractable and intractable problems?', b: 'Tractable: can be solved in polynomial time or better.\nIntractable: solvable in theory, but no polynomial-time algorithm is known, so heuristic methods are used for large inputs.' },
       { n: 3, f: 'What is the order of complexity of an algorithm that halves the problem each step?', b: 'Logarithmic, O(log n), as in binary search. Constant O(1) < logarithmic < linear O(n) < polynomial O(n²) < exponential O(2ⁿ).' },
+      { n: 4, f: 'What is the Big-O of 3n² + 5n + 20, and which two rules give it?', b: 'O(n²). Keep the fastest-growing term and drop constant multipliers. Doubling n then roughly quadruples the work, while an O(n) algorithm would only double it.', src: 'aqa-a-level-computer-science-7517-classification-of-algorithms-revision-notes' },
+      { n: 5, f: 'Why does faster hardware barely help an O(2ⁿ) algorithm?', b: 'Each extra item doubles the work, so a machine 1,000 times faster handles only about 10 more items. At a billion steps a second, n = 50 takes about 13 days and n = 60 about 36 years.', src: 'aqa-a-level-computer-science-7517-classification-of-algorithms-revision-notes' },
     ]),
     // 4.4.5 A model of computation
     ...sub('theory-of-computation-7517', 'a-model-of-computation-7517', '4.4.5', [
@@ -289,6 +310,7 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What is the difference between fixed point and floating point binary?', b: 'Fixed point: the binary point is in a set position, giving fixed precision and a limited range.\nFloating point: a mantissa and an exponent, giving a much greater range for the same bits.' },
       { n: 3, f: 'Why is a floating-point number normalised?', b: 'To give the maximum precision for the number of bits: the mantissa starts 01 for a positive number or 10 for a negative one.' },
       { n: 4, f: 'What is the difference between absolute and relative error?', b: 'Absolute error: the difference between the true value and the stored value.\nRelative error: the absolute error divided by the true value.' },
+      { n: 5, f: 'Work out 52 − 19 in 8-bit two\'s complement', b: 'Add the two\'s complement of 19: 00110100 + 11101101 = (1) 00100001. Ignore the carry out: the result is 33.', src: 'aqa-a-level-computer-science-7517-binary-number-system-revision-notes' },
     ]),
     // 4.5.5 Information coding systems
     ...sub('fundamentals-of-data-representation', 'information-coding-systems-7517', '4.5.5', [
@@ -304,6 +326,7 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What is MIDI and what are its advantages?', b: 'Musical Instrument Digital Interface: music stored as event messages (note on/off, pitch, duration, instrument), not samples. Files are much smaller and easy to edit, but cannot store vocals.' },
       { n: 3, f: 'What is the Vernam cipher, and why is it called perfectly secure?', b: 'Each character is XORed with a character of a random key (one-time pad) at least as long as the message, used only once. The ciphertext gives no information about the plaintext.' },
       { n: 4, f: 'How do run-length encoding and dictionary-based compression work?', b: 'RLE: a run of repeated values is stored as one value and a count.\nDictionary-based: repeated patterns are stored once in a dictionary and replaced in the data by their codes. Both are lossless.' },
+      { n: 5, f: 'Storage for an 800 × 600 bitmap with 24-bit colour depth, ignoring metadata?', b: 'Width × height × colour depth = 800 × 600 × 24 = 11,520,000 bits. ÷ 8 = 1,440,000 bytes, about 1.37 MiB.', src: 'aqa-a-level-computer-science-7517-representing-images-sound-and-other-data-revision-notes' },
     ]),
 
     // 4.6 Fundamentals of computer systems
@@ -336,6 +359,8 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What are the truth conditions for NAND, NOR and XOR?', b: 'NAND: 1 unless both inputs are 1.\nNOR: 1 only if both inputs are 0.\nXOR: 1 if the inputs differ.' },
       { n: 2, f: 'What are the outputs of a half adder?', b: 'Sum = A XOR B; Carry = A AND B.' },
       { n: 3, f: 'What does an edge-triggered D-type flip-flop do?', b: 'It stores one bit: on the rising edge of the clock the output takes the value of the D input and holds it until the next clock edge. Used to build registers and memory.' },
+      { n: 4, f: 'How is a full adder built from half adders?', b: 'Two half adders and an OR gate. The first adds A and B; the second adds A ⊕ B and the carry in, giving S = A ⊕ B ⊕ carry in. Carry out = (A · B) + ((A ⊕ B) · carry in).', src: 'aqa-a-level-computer-science-7517-logic-gates-revision-notes' },
+      { n: 5, f: 'How many rows does a truth table for a 3-input circuit need, and how is it built?', b: '2ⁿ rows, so 8, listed in order 000, 001, 010 and so on. Add a column for each intermediate gate output, working from the inputs to the final output.', src: 'aqa-a-level-computer-science-7517-logic-gates-revision-notes' },
     ]),
     // 4.6.5 Boolean algebra
     ...sub('fundamentals-of-computer-systems', 'boolean-algebra-7517', '4.6.5', [
@@ -396,6 +421,8 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is the difference between serial and parallel transmission?', b: 'Serial: bits sent one after another along a single wire.\nParallel: several bits sent at once on separate wires. Serial is used over longer distances because parallel suffers from skew and crosstalk.' },
       { n: 2, f: 'What is the difference between baud rate and bit rate?', b: 'Baud rate: the number of signal changes per second.\nBit rate: the number of bits sent per second. Bit rate can exceed baud rate when each signal change encodes more than one bit.' },
       { n: 3, f: 'What are start and stop bits used for?', b: 'In asynchronous serial transmission, a start bit tells the receiver a byte is coming and a stop bit marks its end, so sender and receiver keep in step.' },
+      { n: 4, f: 'What is the difference between synchronous and asynchronous transmission?', b: 'Synchronous: a shared clock keeps sender and receiver in step; data goes in large blocks with a header; low overhead, fast.\nAsynchronous: no shared clock; each character is framed by start and stop bits; simple but higher overhead, suiting keystrokes.', src: 'aqa-a-level-computer-science-7517-communication-revision-notes' },
+      { n: 5, f: 'A link runs at 2,400 baud with 4 signal levels. What is the bit rate?', b: 'Bits per signal change = log₂ 4 = 2. Bit rate = baud rate × bits per change = 2,400 × 2 = 4,800 bit/s.', src: 'aqa-a-level-computer-science-7517-communication-revision-notes' },
     ]),
     // 4.9.2 Networking
     ...sub('fundamentals-of-communication-and-networking', 'networking-7517', '4.9.2', [
@@ -483,6 +510,7 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What does it mean that functions are first-class objects?', b: 'They can be assigned to variables, passed as arguments, and returned as the results of other functions.' },
       { n: 3, f: 'What is partial function application?', b: 'Fixing some of a function’s arguments to produce a new function of the remaining arguments, e.g. add 3 gives a function that adds 3 to its argument.' },
       { n: 4, f: 'What is function composition?', b: 'Combining two functions so that the output of one becomes the input of the other: g ∘ f means apply f, then g.' },
+      { n: 5, f: 'volume takes l, w and h. What are the types of volume 2 and volume 2 3?', b: 'volume: integer → integer → integer → integer.\nvolume 2: integer → integer → integer (needs w and h).\nvolume 2 3: integer → integer (needs h).\nEach argument supplied removes one type from the front.', src: 'aqa-a-level-computer-science-7517-functional-programming-paradigm-revision-notes' },
     ]),
     // 4.12.2 Writing functional programs
     ...sub('fundamentals-of-functional-programming', 'writing-functional-programs-7517', '4.12.2', [

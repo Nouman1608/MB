@@ -1,6 +1,6 @@
 # Marlbridge
 
-> Marlbridge is an online tutoring service for IGCSE, O Level, GCSE, AS & A Level and IB students, operated by Learners Academy in Lahore, Pakistan. Subject teachers teach live classes one-to-one or in small groups of up to 15, online for students anywhere and in person in Lahore; the first trial class is free. Classes are offered in 142 board, qualification and subject combinations (Cambridge, Pearson Edexcel, AQA, OxfordAQA, OCR and IB), and the site publishes 18,342 free study resources for these boards, 3,270 advanced-course (US curriculum) study pages, printable syllabus checklists and exam tools. Marlbridge has no office outside Pakistan.
+> Marlbridge is an online tutoring service for IGCSE, O Level, GCSE, AS & A Level and IB students, operated by Learners Academy in Lahore, Pakistan. Subject teachers teach live classes one-to-one or in small groups of up to 15, online worldwide, with in-person classes in Lahore for IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English; the first trial class is free. Classes are offered in 143 board, qualification and subject combinations (Cambridge, Pearson Edexcel, AQA, OxfordAQA, OCR and IB), and the site publishes 18,382 free study resources for these boards, 3,270 advanced-course (US curriculum) study pages, printable syllabus checklists and exam tools. Marlbridge has no office outside Pakistan.
 
 ## Boards
 
@@ -23,41 +23,41 @@
 
 ## Subjects
 
-- [Accounting](https://marlbridge.com/subjects/accounting/): Levels: IGCSE · A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Biology](https://marlbridge.com/subjects/biology/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Business](https://marlbridge.com/subjects/business/): Levels: IGCSE · O · GCSE · AS · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Chemistry](https://marlbridge.com/subjects/chemistry/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Commerce](https://marlbridge.com/subjects/commerce/): Levels: IGCSE · O Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Computer Science](https://marlbridge.com/subjects/computer-science/): Levels: IGCSE · O · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Economics](https://marlbridge.com/subjects/economics/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [English Literature](https://marlbridge.com/subjects/english-literature/): Levels: IGCSE · GCSE · A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [English](https://marlbridge.com/subjects/english/): Levels: IGCSE · O · GCSE · A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Environmental Management](https://marlbridge.com/subjects/environmental-management/): Levels: IGCSE · O Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
+- [Accounting](https://marlbridge.com/subjects/accounting/): Levels: IGCSE · A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Biology](https://marlbridge.com/subjects/biology/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Business](https://marlbridge.com/subjects/business/): Levels: IGCSE · O · GCSE · AS · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Chemistry](https://marlbridge.com/subjects/chemistry/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Commerce](https://marlbridge.com/subjects/commerce/): Levels: IGCSE · O Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Computer Science](https://marlbridge.com/subjects/computer-science/): Levels: IGCSE · O · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Economics](https://marlbridge.com/subjects/economics/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [English Literature](https://marlbridge.com/subjects/english-literature/): Levels: IGCSE · GCSE · A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [English](https://marlbridge.com/subjects/english/): Levels: IGCSE · O · GCSE · A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Environmental Management](https://marlbridge.com/subjects/environmental-management/): Levels: IGCSE · O Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
 - [Environmental Systems and Societies](https://marlbridge.com/subjects/environmental-systems-and-societies/): Levels: IB Diploma Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
 - [Geography](https://marlbridge.com/subjects/geography/): Levels: IGCSE · O · A Level · IB Diploma Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
 - [Global Perspectives](https://marlbridge.com/subjects/global-perspectives/): Levels: IGCSE · A Level. Free study resources only; Marlbridge does not currently offer classes in this subject.
 - [Global Politics](https://marlbridge.com/subjects/global-politics/): Levels: IB Diploma Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
-- [ICT](https://marlbridge.com/subjects/ict/): Levels: IGCSE · A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Islamiyat](https://marlbridge.com/subjects/islamiyat/): Levels: IGCSE · O Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Language A: Language and Literature](https://marlbridge.com/subjects/language-a-language-and-literature/): Levels: IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Language A: Literature](https://marlbridge.com/subjects/language-a-literature/): Levels: IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Language B](https://marlbridge.com/subjects/language-b/): Levels: IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
+- [ICT](https://marlbridge.com/subjects/ict/): Levels: IGCSE · A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Islamiyat](https://marlbridge.com/subjects/islamiyat/): Levels: IGCSE · O Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Language A: Language and Literature](https://marlbridge.com/subjects/language-a-language-and-literature/): Levels: IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Language A: Literature](https://marlbridge.com/subjects/language-a-literature/): Levels: IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Language B](https://marlbridge.com/subjects/language-b/): Levels: IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
 - [Languages](https://marlbridge.com/subjects/languages/): an index of language subjects; each language page states its own levels and whether it is taught.
-- [Law](https://marlbridge.com/subjects/law/): Levels: A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Mathematics: Analysis and Approaches](https://marlbridge.com/subjects/mathematics-analysis-and-approaches/): Levels: IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Mathematics: Applications and Interpretation](https://marlbridge.com/subjects/mathematics-applications-and-interpretation/): Levels: IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Mathematics](https://marlbridge.com/subjects/mathematics/): Levels: IGCSE · O · GCSE · A Level · IB Middle Years Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
+- [Law](https://marlbridge.com/subjects/law/): Levels: A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Mathematics: Analysis and Approaches](https://marlbridge.com/subjects/mathematics-analysis-and-approaches/): Levels: IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Mathematics: Applications and Interpretation](https://marlbridge.com/subjects/mathematics-applications-and-interpretation/): Levels: IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Mathematics](https://marlbridge.com/subjects/mathematics/): Levels: IGCSE · O · GCSE · A Level · IB Middle Years Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
 - [Design (MYP)](https://marlbridge.com/subjects/myp-design/): Levels: IB Middle Years Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
 - [Individuals and Societies (MYP)](https://marlbridge.com/subjects/myp-individuals-and-societies/): Levels: IB Middle Years Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
-- [Language Acquisition (MYP)](https://marlbridge.com/subjects/myp-language-acquisition/): Levels: IB Middle Years Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Sciences (MYP)](https://marlbridge.com/subjects/myp-sciences/): Levels: IB Middle Years Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Pakistan Studies](https://marlbridge.com/subjects/pakistan-studies/): Levels: IGCSE · O Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Physics](https://marlbridge.com/subjects/physics/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
+- [Language Acquisition (MYP)](https://marlbridge.com/subjects/myp-language-acquisition/): Levels: IB Middle Years Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Sciences (MYP)](https://marlbridge.com/subjects/myp-sciences/): Levels: IB Middle Years Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Pakistan Studies](https://marlbridge.com/subjects/pakistan-studies/): Levels: IGCSE · O Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Physics](https://marlbridge.com/subjects/physics/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
 - [Psychology](https://marlbridge.com/subjects/psychology/): Levels: IGCSE · GCSE · A Level · IB Diploma Programme. Free study resources only; Marlbridge does not currently offer classes in this subject.
 - [Sociology](https://marlbridge.com/subjects/sociology/): Levels: GCSE · IGCSE · O · A Level. Taught by Marlbridge (live online only); free study resources.
-- [Statistics](https://marlbridge.com/subjects/statistics/): Levels: IGCSE · O Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [Urdu Language](https://marlbridge.com/subjects/urdu-language/): Levels: IGCSE · O · A Level. Taught by Marlbridge (online, and in person in Lahore); free study resources.
-- [World History](https://marlbridge.com/subjects/world-history/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught by Marlbridge (online, and in person in Lahore); free study resources.
+- [Statistics](https://marlbridge.com/subjects/statistics/): Levels: IGCSE · O Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [Urdu Language](https://marlbridge.com/subjects/urdu-language/): Levels: IGCSE · O · A Level. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
+- [World History](https://marlbridge.com/subjects/world-history/): Levels: IGCSE · O · GCSE · A Level · IB Diploma Programme. Taught live online by Marlbridge. See /pakistan/ for campus availability. Free study resources.
 
 ## Courses by syllabus code
 
@@ -124,7 +124,7 @@
 - [Cambridge IGCSE Statistics (0479)](https://marlbridge.com/boards/cambridge/igcse/statistics/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/igcse/statistics/).
 - [Cambridge IGCSE Urdu Language (0539)](https://marlbridge.com/boards/cambridge/igcse/urdu-language/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/igcse/urdu-language/).
 - [Cambridge IGCSE World History (0470)](https://marlbridge.com/boards/cambridge/igcse/world-history/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/igcse/world-history/).
-- [Cambridge O Level Accounting (7707)](https://marlbridge.com/boards/cambridge/o-level/accounting/): syllabus, topics, assessment and free resources; free resources only, no classes at the moment; [printable checklist](https://marlbridge.com/checklists/cambridge/o-level/accounting/).
+- [Cambridge O Level Accounting (7707)](https://marlbridge.com/boards/cambridge/o-level/accounting/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/o-level/accounting/).
 - [Cambridge O Level Biology (5090)](https://marlbridge.com/boards/cambridge/o-level/biology/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/o-level/biology/).
 - [Cambridge O Level Business (7115)](https://marlbridge.com/boards/cambridge/o-level/business/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/o-level/business/).
 - [Cambridge O Level Chemistry (5070)](https://marlbridge.com/boards/cambridge/o-level/chemistry/): syllabus, topics, assessment and free resources; classes offered (free trial); [printable checklist](https://marlbridge.com/checklists/cambridge/o-level/chemistry/).
@@ -264,7 +264,7 @@ Monthly group fees per subject by region; fees set by Marlbridge last confirmed 
 - [Programs](https://marlbridge.com/programs/): Marlbridge's programs by qualification; each program page says whether it is taught now.
 - [Tutoring](https://marlbridge.com/tutoring/): the teachers and how classes work; each teacher's profile is listed under "Teachers" below.
 - [Pricing](https://marlbridge.com/pricing/): group fees per subject per month by region, one-to-one and IB fees per class, discounts and the free trial class.
-- [International online tutoring](https://marlbridge.com/international-tutoring/): all classes are taught live online from Lahore, Pakistan (in person in Lahore too); class times by time zone and fees by country. Marlbridge has no office outside Pakistan.
+- [International online tutoring](https://marlbridge.com/international-tutoring/): all classes are taught live online from Lahore, Pakistan (selected subjects also available on campus); class times by time zone and fees by country. Marlbridge has no office outside Pakistan.
 - Country pages: [Pakistan](https://marlbridge.com/pakistan/), [United Kingdom](https://marlbridge.com/uk/), [United Arab Emirates](https://marlbridge.com/uae/), [Qatar](https://marlbridge.com/qatar/), [Malaysia](https://marlbridge.com/malaysia/), [Singapore](https://marlbridge.com/singapore/), [Oman](https://marlbridge.com/oman/), [Gulf: Saudi Arabia, Kuwait, Bahrain and overview](https://marlbridge.com/gulf/), [Europe](https://marlbridge.com/europe/).
 - [For Schools](https://marlbridge.com/schools/)
 - [About Marlbridge](https://marlbridge.com/about/): Marlbridge is the international branch of Learners Academy (https://learnersacademy.com.pk), which operates it; its teachers teach under the Marlbridge name.

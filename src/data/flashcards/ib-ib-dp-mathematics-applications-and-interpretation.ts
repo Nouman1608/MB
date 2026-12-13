@@ -56,7 +56,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
   syllabusSeries: 'First assessments for SL and HL—2021',
   tierScheme: 'sl-hl',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'muhammad-ghazali-siddiqui', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Number and algebra
@@ -65,6 +65,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Your GDC shows 6.1E−4. How do you write it in an answer?", b: "6.1 × 10⁻⁴. Never write calculator notation such as 6.1E−4 as a final answer." },
       { n: 3, f: "Calculate (6 × 10⁵) × (3 × 10⁻²) in standard form", b: "Multiply the numbers and add the powers: 18 × 10³ = 1.8 × 10⁴." },
       { n: 4, f: "Why estimate before accepting a GDC answer such as (4.8 × 10⁶) ÷ (1.6 × 10⁻³)?", b: "To catch keying errors. 4.8 ÷ 1.6 = 3 and 10⁶ ÷ 10⁻³ = 10⁹, so the answer should be about 3 × 10⁹, not 3 × 10³." },
+      { n: 5, f: 'Calculate (2.4 × 10³) ÷ (8 × 10⁻²) in standard form', b: 'Divide the numbers and subtract the powers: 0.3 × 10⁵. Then adjust so that a is at least 1 and less than 10: 3 × 10⁴.' },
     ]),
     ...sub(NUM, `${P}1-2`, '1.2', [
       { n: 1, f: "Arithmetic sequence: nth term formula", b: "uₙ = u₁ + (n − 1)d\nu₁ is the first term, d the common difference, n the term number." },
@@ -79,6 +80,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Geometric series: sum of the first n terms", b: "Sₙ = u₁(rⁿ − 1)/(r − 1), for r ≠ 1." },
       { n: 3, f: "A salary starts at £30 000 and rises 4% a year. Which power of 1.04 gives the salary in year 10?", b: "1.04⁹: u₁₀ = 30 000 × 1.04⁹ = £42 699.35. Using 1.04¹⁰ puts the answer one year out." },
       { n: 4, f: "Find S₆ for the geometric sequence with u₁ = 3 and r = 2", b: "S₆ = 3(2⁶ − 1)/(2 − 1) = 3 × 63 = 189." },
+      { n: 5, f: 'A geometric sequence has u₁ = 2 and r = 3. Which term is the first to exceed 1000?', b: 'Find where 2 × 3ⁿ⁻¹ first exceeds 1000 with a GDC table or graph: u₆ = 486 and u₇ = 1458, so the 7th term is the first to exceed 1000.' },
     ]),
     ...sub(NUM, `${P}1-4`, '1.4', [
       { n: 1, f: "Compound interest formula, and what each letter means", b: "FV = PV × (1 + r/(100k))^(kn)\nPV present value, FV future value, r the annual rate (%), k compounding periods per year (1, 2, 4 or 12), n the number of years." },
@@ -92,6 +94,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "What is a logarithm? State the link with exponents", b: "aˣ = b is equivalent to x = log_a b (for b > 0). A logarithm answers ‘what power?’. At SL the base is 10 (log) or e (ln), evaluated with technology." },
       { n: 3, f: "Solve 10ˣ = 350", b: "x = log 350 = 2.54 (3 s.f.)." },
       { n: 4, f: "Simplify (2x⁻²)³", b: "2³x⁻⁶ = 8x⁻⁶ = 8/x⁶." },
+      { n: 5, f: 'Solve eˣ = 20', b: 'x = ln 20 = 3.00 (3 s.f.). ln is the logarithm to base e, so eˣ = b is equivalent to x = ln b, evaluated with technology.' },
     ]),
     ...sub(NUM, `${P}1-6`, '1.6', [
       { n: 1, f: "A mass is 8.6 kg to 1 d.p. State its bounds", b: "8.55 ≤ m < 8.65. The upper bound uses <, not ≤ and not 8.649…" },
@@ -112,6 +115,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "How do you solve a system of linear equations or a polynomial equation in AI?", b: "1. Write the equations in full (method mark).\n2. Use the GDC simultaneous-equation or polynomial solver.\n3. Reject roots outside the context's domain (for example a negative length)." },
       { n: 3, f: "Solve 2x³ − 5x² − 4x + 3 = 0, where x is a length", b: "GDC polynomial solver: x = −1, 0.5 or 3. As a length cannot be negative, reject x = −1, leaving x = 0.5 or x = 3." },
       { n: 4, f: "What do exam systems of linear equations look like at SL?", b: "Up to 3 equations in 3 unknowns, always with a unique solution, solved with technology. Write the system down before quoting the answer." },
+      { n: 5, f: 'Solve 2x + y = 7 and x − y = 2. What does the solution show graphically?', b: 'x = 3, y = 1 (GDC solver, or add the equations: 3x = 9). Graphically, (3, 1) is the point where the two straight lines intersect.' },
     ]),
     ...sub(NUM, `${P}1-9`, '1.9', [
       { n: 1, f: "The three laws of logarithms", b: "Product: log_a xy = log_a x + log_a y\nQuotient: log_a (x/y) = log_a x − log_a y\nPower: log_a xᵐ = m log_a x\n(a, x, y > 0)", u: true },
@@ -125,6 +129,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Evaluate 243^(2/5) and 64^(−2/3)", b: "243^(2/5): the fifth root of 243 is 3, then 3² = 9.\n64^(−2/3) = 1/(cube root of 64)² = 1/4² = 1/16.", u: true },
       { n: 3, f: "Simplify (4x^(1/2))³ ÷ 2x", b: "64x^(3/2) ÷ 2x = 32x^(1/2).", u: true },
       { n: 4, f: "Why take the root first when evaluating 81^(3/4) by hand?", b: "The numbers stay small: the fourth root of 81 is 3, then 3³ = 27. Cubing 81 first gives a large number and invites slips.", u: true },
+      { n: 5, f: 'Write √x ÷ x³ as a single power of x', b: 'x^(1/2) ÷ x³ = x^(1/2 − 3) = x^(−5/2). Change roots into fractional powers first, then apply the laws of exponents.', u: true },
     ]),
     ...sub(NUM, `${P}1-11`, '1.11', [
       { n: 1, f: "Sum to infinity of a geometric series, and when it exists", b: "S∞ = u₁/(1 − r). It exists only when |r| < 1. State this condition when asked to justify that the sum exists.", u: true },
@@ -184,6 +189,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Copying a graph from your GDC to paper: what must you include?", b: "Labelled axes, the viewing window you used marked on the axes, and every key feature labelled with its coordinates or equation." },
       { n: 3, f: "How do you graph a profit function from revenue R(x) and cost C(x)?", b: "Profit P(x) = R(x) − C(x). Graph y = R(x) − C(x) directly on the GDC. Example: R = 30x − 0.1x², C = 200 + 4x gives P = −0.1x² + 26x − 200." },
       { n: 4, f: "You are asked to sketch a function not named in the syllabus. What do you do?", b: "The same as for any function: graph it on the GDC over a suitable window, then sketch the shape and label its key features." },
+      { n: 5, f: 'A function models the height of a thrown ball against time. Where should the sketch stop, and why?', b: 'At the point where the height returns to 0 (the ball lands). The context restricts the domain: negative times or heights have no meaning, so sketch only the part that fits the situation.' },
     ]),
     ...sub(FUN, `${P}2-4`, '2.4', [
       { n: 1, f: "How do you find the key features of a graph on a GDC?", b: "1. Choose a window that shows every feature.\n2. Zero/root for x-intercepts; evaluate at x = 0 for the y-intercept.\n3. Max/min for turning points (and the vertex).\n4. Trace to large |x| and near excluded values for asymptotes." },
@@ -264,6 +270,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Perimeter of a sector", b: "Arc length + 2r. Do not forget the two radii." },
       { n: 3, f: "Area of a segment", b: "Sector area − triangle area, where the triangle area is (1/2)r² sin θ." },
       { n: 4, f: "A sector has radius 6 cm and angle 120°. Find its arc length and area", b: "Arc = (120/360) × 12π = 4π = 12.6 cm.\nArea = (120/360) × 36π = 12π = 37.7 cm²." },
+      { n: 5, f: 'A sector of radius 10 cm has arc length 15 cm. Find its angle in degrees', b: '15 = (θ/360) × 2π × 10, so θ = (15 × 360) ÷ (20π) = 85.9° (3 s.f.).' },
     ]),
     ...sub(GEO, `${P}3-5`, '3.5', [
       { n: 1, f: "Perpendicular bisector of AB", b: "The line through the midpoint of AB at right angles to AB. Every point on it is equidistant from A and B." },
@@ -285,6 +292,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Converting between degrees and radians", b: "Degrees to radians: × π/180 (150° = 5π/6).\nRadians to degrees: × 180/π (2.4 rad = 137.5°).", u: true },
       { n: 3, f: "Arc length and sector area with θ in radians", b: "l = rθ and A = ½r²θ. Example: r = 8, θ = 1.2 gives l = 9.6, A = 38.4, perimeter 9.6 + 16 = 25.6.", u: true },
       { n: 4, f: "Which angle unit do HL papers assume?", b: "Radians, unless the question says otherwise. Check the GDC mode before every HL question with angles.", u: true },
+      { n: 5, f: 'Find the area of the segment cut off by a chord in a circle of radius 5 when the angle at the centre is 1 rad', b: 'Sector − triangle = ½r²θ − ½r² sin θ = ½ × 25 × (1 − sin 1) = 12.5 × 0.1585 = 1.98 (3 s.f.). The GDC must be in radian mode.', u: true },
     ]),
     ...sub(GEO, `${P}3-8`, '3.8', [
       { n: 1, f: "Definition of cos θ, sin θ and tan θ using the unit circle", b: "The point at angle θ, measured anticlockwise from the positive x-axis, is (cos θ, sin θ). tan θ = sin θ/cos θ.", u: true },
@@ -306,18 +314,21 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Magnitude of a vector; vector from A to B", b: "|v| = √(v₁² + v₂² + v₃²).\nAB = b − a, where a and b are the position vectors of A and B.", u: true },
       { n: 3, f: "Normalising a vector", b: "Dividing by its magnitude: v/|v| is the unit vector in the direction of v.\nExample: (6, −2, 3) has magnitude 7, so the unit vector is (6/7, −2/7, 3/7).", u: true },
       { n: 4, f: "A drone moves at 15 m s⁻¹ in the direction 2i − 2j + k. Find its velocity vector", b: "|2i − 2j + k| = 3, so v = 15 × (2i − 2j + k)/3 = 10i − 10j + 5k m s⁻¹. A vector of length L along v is L × v/|v|.", u: true },
+      { n: 5, f: 'Find the distance between A(1, 2, −1) and B(4, 6, 11) using vectors', b: 'AB = b − a = (3, 4, 12).\n|AB| = √(9 + 16 + 144) = √169 = 13.', u: true },
     ]),
     ...sub(GEO, `${P}3-11`, '3.11', [
       { n: 1, f: "Vector equation of a line", b: "r = a + λb, where a is the position vector of a point on the line, b is a direction vector and λ is a parameter.", u: true },
       { n: 2, f: "Parametric form of the line through (x₀, y₀, z₀) with direction (l, m, n)", b: "x = x₀ + λl, y = y₀ + λm, z = z₀ + λn.", u: true },
       { n: 3, f: "Does (7, −1, 4) lie on r = (1, 2, −2) + λ(2, −1, 2)?", b: "x: 1 + 2λ = 7 gives λ = 3. y: 2 − 3 = −1 ✓. z: −2 + 6 = 4 ✓. The same λ fits all three, so yes.", u: true },
       { n: 4, f: "How do you test whether two lines intersect?", b: "1. Write both in parametric form (λ for one, μ for the other).\n2. Solve two of the equations for λ and μ.\n3. Check the third. If it holds, substitute to find the point; if not, they do not meet.", u: true },
+      { n: 5, f: 'Find a vector equation of the line through A(2, 0, 1) and B(5, 4, −1)', b: 'Direction AB = b − a = (3, 4, −2), so r = (2, 0, 1) + λ(3, 4, −2). Any point on the line with any multiple of the direction gives an equally correct equation.', u: true },
     ]),
     ...sub(GEO, `${P}3-12`, '3.12', [
       { n: 1, f: "Motion with constant velocity: vector equation", b: "r = r₀ + vt, where r₀ is the position at t = 0 and v is the velocity (the change in position per unit time).", u: true },
       { n: 2, f: "Speed vs velocity in vector kinematics", b: "Velocity is the vector v; speed is its magnitude |v|, a scalar. Example: speed 10 m s⁻¹ in direction 3i − 4j (length 5) gives v = 6i − 8j m s⁻¹.", u: true },
       { n: 3, f: "How do you find the closest approach of two objects?", b: "1. Write r_A and r_B in terms of t.\n2. Form AB = r_B − r_A.\n3. Find |AB|² as a quadratic in t.\n4. Minimise it (differentiate or graph |AB|).\n5. State the time and the distance, with units.", u: true },
       { n: 4, f: "How do you find position from a variable velocity vector?", b: "Integrate each component of v with respect to t, and use the position at t = 0 to find the constants.", u: true },
+      { n: 5, f: 'A ship moves with r = (2, 1) + t(3, −4) km, t in hours. Find its speed and its position at t = 2', b: 'Velocity (3, −4) km h⁻¹, so speed = √(9 + 16) = 5 km h⁻¹.\nAt t = 2: r = (2 + 6, 1 − 8) = (8, −7) km.', u: true },
     ]),
     ...sub(GEO, `${P}3-13`, '3.13', [
       { n: 1, f: "Scalar product: two forms", b: "v · w = v₁w₁ + v₂w₂ + v₃w₃ = |v||w| cos θ. The answer is a number.", u: true },
@@ -412,6 +423,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Mean and variance of X ~ B(n, p)", b: "E(X) = np, Var(X) = np(1 − p).\nExample: B(12, 0.4) has E(X) = 4.8 and Var(X) = 2.88." },
       { n: 3, f: "Binomial on the GDC: pdf or cdf?", b: "P(X = r): binomial pdf. P(X ≤ r): binomial cdf. Rewrite others first, for example P(X ≥ 3) = 1 − P(X ≤ 2) and P(X < 5) = P(X ≤ 4)." },
       { n: 4, f: "Is the number of successes when drawing without replacement from a small group binomial?", b: "No: p changes after each draw, so the trials are not independent. Use a tree diagram." },
+      { n: 5, f: 'X ~ B(10, 0.3). Find P(X = 2)', b: 'Binomial pdf on the GDC with n = 10, p = 0.3 and r = 2 gives 0.233 (3 s.f.). By formula: ¹⁰C₂ × 0.3² × 0.7⁸.' },
     ]),
     ...sub(STA, `${P}4-9`, '4.9', [
       { n: 1, f: "Normal distribution: the 68–95–99.7 facts", b: "For X ~ N(μ, σ²): about 68% of values lie in μ ± σ, 95% in μ ± 2σ and 99.7% in μ ± 3σ." },
@@ -467,6 +479,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "Central limit theorem (CLT)", b: "For large n, X̄ is approximately normal whatever the distribution of X. In examinations, n > 30 counts as large.", u: true, src: RV },
       { n: 3, f: "How do you find a probability for a combination of normal variables, such as P(A₁ + A₂ > B)?", b: "1. Define T = A₁ + A₂ − B.\n2. Find E(T).\n3. Find Var(T): square each coefficient and add every term.\n4. T is normal, so find P(T > 0) on the GDC with SD √Var(T).", u: true },
       { n: 4, f: "Saying why X̄ is normal: the two reasons", b: "‘The population is normal’ (exact, any n), or ‘n > 30, so by the central limit theorem’ (approximate). State which one applies.", u: true },
+      { n: 5, f: 'Expectation and variance of aX + bY for independent random variables X and Y', b: 'E(aX + bY) = aE(X) + bE(Y).\nVar(aX + bY) = a²Var(X) + b²Var(Y), so Var(X − Y) = Var(X) + Var(Y): variances add. If X and Y are normal, aX + bY is normal too.', u: true },
     ]),
     ...sub(STA, `${P}4-16`, '4.16', [
       { n: 1, f: "Confidence interval", b: "A range, built from one sample, that would contain μ in the stated percentage of repeated samples.", u: true, src: RV },
@@ -515,18 +528,21 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "For f(x) = x² − 8x + 3, state where f is increasing", b: "f′(x) = 2x − 8 > 0, so x > 4." },
       { n: 3, f: "Reading the graph of y = f′(x): what does it tell you about f?", b: "Where f′ is above the x-axis, f is increasing; below, f is decreasing. Where f′ crosses zero, f has a stationary point." },
       { n: 4, f: "Common error when stating where a function is increasing", b: "Giving points instead of intervals, or the wrong inequality direction. Answer with an interval such as x > 4." },
+      { n: 5, f: 'f′(x) = 3x² − 12. On which interval is f decreasing?', b: 'f is decreasing where f′(x) is negative: 3x² − 12 is below 0 when x² is below 4, so for x strictly between −2 and 2.' },
     ]),
     ...sub(CAL, `${P}5-3`, '5.3', [
       { n: 1, f: "Derivative of f(x) = axⁿ", b: "f′(x) = anxⁿ⁻¹, for integer n. The derivative of a constant is 0, and sums are differentiated term by term." },
       { n: 2, f: "Differentiate y = 3x² + 6/x", b: "Rewrite as 3x² + 6x⁻¹, then dy/dx = 6x − 6x⁻² = 6x − 6/x²." },
       { n: 3, f: "Find f′(x) when f(x) = 3/x", b: "f(x) = 3x⁻¹, so f′(x) = −3x⁻² = −3/x². The power drops from −1 to −2." },
       { n: 4, f: "Differentiate y = 5x⁴ − 3x + 2", b: "dy/dx = 20x³ − 3." },
+      { n: 5, f: 'Find the gradient of the curve y = 2x³ − 5x at x = −1', b: 'dy/dx = 6x² − 5. At x = −1: 6(1) − 5 = 1, so the gradient of the curve at that point is 1.' },
     ]),
     ...sub(CAL, `${P}5-4`, '5.4', [
       { n: 1, f: "Tangent and normal to a curve", b: "Tangent: line touching the curve with the same gradient as the curve at that point.\nNormal: line through the same point, perpendicular to the tangent.", src: CALC },
       { n: 2, f: "How do you find the tangent and normal at x = a?", b: "1. Find y = f(a).\n2. Find m = f′(a).\n3. Tangent: y − y₁ = m(x − x₁).\n4. Normal: gradient −1/m through the same point." },
       { n: 3, f: "f(a) vs f′(a)", b: "f(a) is a y-coordinate; f′(a) is a gradient.", src: CALC },
       { n: 4, f: "Find the tangent and normal to y = x² − 3x + 2/x at x = 2", b: "y = 4 − 6 + 1 = −1. dy/dx = 2x − 3 − 2x⁻² = 0.5.\nTangent: y = 0.5x − 2.\nNormal: gradient −2, so y = −2x + 3." },
+      { n: 5, f: 'The tangent at P has gradient 0.25. What is the gradient of the normal at P?', b: '−4. The normal is perpendicular to the tangent, so its gradient is −1/m = −1 ÷ 0.25 = −4. The product of the two gradients is −1.' },
     ]),
     ...sub(CAL, `${P}5-5`, '5.5', [
       { n: 1, f: "Anti-derivative", b: "A function whose derivative is the given function. Always includes + C.", src: CALC },
@@ -548,12 +564,14 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "P(x) = −2x² + 120x − 1000. Find the maximum profit", b: "P′(x) = −4x + 120 = 0 gives x = 30. P′ changes from + to −, so it is a maximum: P(30) = 800." },
       { n: 3, f: "Optimisation: two checks before you give the answer", b: "Justify that the stationary point is a maximum or minimum (sign of the derivative or a graph), and compare with the end points of the domain if one is given." },
       { n: 4, f: "Optimisation: when should you round?", b: "Only at the end. Keep x unrounded (store it in the GDC) when substituting to find the optimal value." },
+      { n: 5, f: 'Open box: squares of side x cm are cut from the corners of a 20 cm square sheet. Find V(x), its domain and the best x', b: 'V = x(20 − 2x)² = 4x³ − 80x² + 400x, for x between 0 and 10. V′ = 12x² − 160x + 400 = 0 gives x = 10/3 (x = 10 is outside the domain), so the maximum volume is 592.6 cm³.' },
     ]),
     ...sub(CAL, `${P}5-8`, '5.8', [
       { n: 1, f: "Trapezoidal rule", b: "Area ≈ (h/2)[y₀ + yₙ + 2(y₁ + … + yₙ₋₁)], where h = (b − a)/n and n is the number of equal strips." },
       { n: 2, f: "Strips vs points", b: "6 x-values means 5 strips in the trapezoidal rule.", src: CALC },
       { n: 3, f: "Use the trapezoidal rule with h = 1 and y-values 2, 3, 5, 6", b: "(1/2)[2 + 6 + 2(3 + 5)] = (1/2)(24) = 12." },
       { n: 4, f: "Widths of a pond are 0, 6.2, 8.4, 9.0, 7.1, 0 m at 5 m spacing. Estimate its area", b: "6 values, so 5 strips and h = 5. Area ≈ 2.5[0 + 0 + 2(30.7)] = 153.5 m²." },
+      { n: 5, f: 'Does the trapezoidal rule overestimate or underestimate the area under a curve?', b: 'If the curve bends upwards (concave up), the straight tops of the trapezia lie above it, so the rule overestimates; if it bends downwards, it underestimates. More strips give a closer estimate.' },
     ]),
     ...sub(CAL, `${P}5-9`, '5.9', [
       { n: 1, f: "Derivatives of sin x, cos x, tan x, eˣ and ln x", b: "sin x → cos x\ncos x → −sin x\ntan x → 1/cos²x\neˣ → eˣ\nln x → 1/x\n(x in radians)", u: true },
@@ -603,6 +621,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_APPLICATIONS_AND_INTERPRETATION: Flashcar
       { n: 2, f: "How does a solution curve relate to a slope field?", b: "It follows the segments and never crosses them at an angle. Different starting points give different curves; to sketch one, start at the given point and follow the segments both ways.", u: true },
       { n: 3, f: "Find the gradient of the slope field of dy/dx = xy − 1 at (2, 1)", b: "(2)(1) − 1 = 1.", u: true },
       { n: 4, f: "Slope field of dy/dx = x − y: where are segments horizontal, and which line is a solution?", b: "Horizontal on y = x (where x − y = 0). On y = x − 1 every segment has gradient 1, the line's own gradient, so y = x − 1 is itself a solution curve.", u: true },
+      { n: 5, f: 'Describe the slope field of dy/dx = y', b: 'The gradient depends only on y: segments are horizontal along y = 0, parallel to each other along any horizontal line, and steeper further from the x-axis, positive above it and negative below.', u: true },
     ]),
     ...sub(CAL, `${P}5-16`, '5.16', [
       { n: 1, f: "Euler's method for dy/dx = f(x, y)", b: "A step-by-step numerical approximation using the gradient at the start of each step:\nxₙ₊₁ = xₙ + h, yₙ₊₁ = yₙ + h f(xₙ, yₙ).", u: true, src: DE },

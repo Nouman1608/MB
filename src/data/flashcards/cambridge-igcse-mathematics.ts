@@ -11,7 +11,8 @@
  *               syllabus tier is 'supplement' (Core column: "Extended content
  *               only") carries it. Core candidates can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 0580); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 0580, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths. Column vectors are
  * written (x, y) on the cards: x is the top entry, y the bottom entry.
@@ -55,7 +56,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
   syllabusSeries: '2025-2027',
   tierScheme: 'core-extended',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Number
@@ -98,6 +99,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How do you order numbers given as fractions, decimals and percentages?', b: 'Convert them all to decimals, then compare place value by place value (tenths first, then hundredths, …).' },
       { n: 3, f: 'Order smallest first: 5/8, 0.6, 62%, 0.59, 2/3', b: 'As decimals: 0.625, 0.6, 0.62, 0.59, 0.666…\nOrder: 0.59, 0.6, 62%, 5/8, 2/3' },
       { n: 4, f: 'Which is larger: 0.3 or 0.25? And −7 or −4?', b: '0.3 is larger (3 tenths beats 2 tenths).\n−4 is larger: the negative number further from zero is smaller, so −7 < −4.' },
+      { n: 5, f: 'Write 3/8, 0.37 and 38% in descending order', b: 'Descending means largest first. As decimals: 0.375, 0.37, 0.38. Order: 38%, 3/8, 0.37. Give the answer using the original values.', src: 'cambridge-igcse-mathematics-0580-ordering-revision-notes' },
     ]),
     ...sub(NUMBER, m('the-four-operations'), '1.6', [
       { n: 1, f: 'Order of operations (BIDMAS)', b: 'Brackets, Indices, then Division and Multiplication (left to right), then Addition and Subtraction (left to right).\n28 − 8 ÷ 2 = 28 − 4 = 24, not 10.' },
@@ -118,6 +120,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Write 4 560 000 and 0.00032 in standard form', b: '4 560 000 = 4.56 × 10⁶\n0.00032 = 3.2 × 10⁻⁴' },
       { n: 3, f: 'Work out (6 × 10⁴) × (4 × 10³), giving the answer in standard form', b: '6 × 4 = 24 and 10⁴ × 10³ = 10⁷, giving 24 × 10⁷.\nRe-normalise: 2.4 × 10⁸' },
       { n: 4, f: 'Exam trap: an answer of 42 × 10⁵', b: 'Not standard form, because 42 is not between 1 and 10. It is 4.2 × 10⁶. Always re-check A after multiplying or dividing.' },
+      { n: 5, f: 'Work out (3 × 10²) ÷ (6 × 10⁻⁴), giving the answer in standard form', b: 'Divide the numbers: 3 ÷ 6 = 0.5. Subtract the powers: 10² ÷ 10⁻⁴ = 10⁶. 0.5 × 10⁶ has A too small, so multiply A by 10 and lower n by 1: 5 × 10⁵.', src: 'cambridge-igcse-mathematics-0580-standard-form-revision-notes' },
     ]),
     ...sub(NUMBER, m('estimation'), '1.9', [
       { n: 1, f: 'Decimal places or significant figures: where do you start counting?', b: 'Decimal places: from the decimal point.\nSignificant figures: from the first non-zero digit.\n0.006382 is 0.01 to 2 d.p. but 0.0064 to 2 s.f.' },
@@ -172,12 +175,14 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How long is it from 09 47 to 13 22?', b: 'Count on: 09 47 → 10 00 is 13 min; 10 00 → 13 00 is 3 h; 13 00 → 13 22 is 22 min.\nTotal 3 h 35 min.' },
       { n: 3, f: 'Exam trap: finding a time interval by working out 13.22 − 9.47', b: 'Times are not decimals: there are 60 minutes in an hour, not 100. Count on to the next hour instead.' },
       { n: 4, f: 'City Q is 5 hours ahead of City P. A flight leaves P at 21 40 (P time) and takes 8 h 45 min. What is the local time in Q when it lands?', b: '21 40 + 8 h 45 min = 06 25 the next day, P time.\nAdd 5 hours: 11 25 the next day, Q time.' },
+      { n: 5, f: 'Write 3.75 hours and 0.3 days in hours and minutes', b: 'Multiply the decimal part by the next conversion factor. 0.75 × 60 = 45, so 3.75 h = 3 h 45 min. 0.3 × 24 = 7.2 h and 0.2 × 60 = 12, so 0.3 days = 7 h 12 min.', src: 'cambridge-igcse-mathematics-0580-time-revision-notes' },
     ]),
     ...sub(NUMBER, m('money'), '1.16', [
       { n: 1, f: 'A calculator shows 4.8 for an amount in dollars. How do you write it?', b: '$4.80. Money is given to the nearest cent (2 decimal places).' },
       { n: 2, f: 'Exchange rate 1 unit of A = r units of B. How do you convert?', b: 'A to B: multiply by r.\nB to A: divide by r.' },
       { n: 3, f: '£1 = $1.28. Convert £250 to dollars and $500 to pounds.', b: '£250 × 1.28 = $320\n$500 ÷ 1.28 = 390.625 = £390.63' },
       { n: 4, f: 'How can you check a currency conversion?', b: 'Sense check which amount should be larger. If £1 buys more than $1, the dollar amount must be the larger number.' },
+      { n: 5, f: 'An electricity bill has a fixed charge of $12.50 and 340 units at $0.18 per unit. Find the bill.', b: 'Bill = fixed charge + units used × unit charge = 12.50 + 340 × 0.18 = 12.50 + 61.20 = $73.70. Units used = later meter reading − earlier reading.', src: 'cambridge-igcse-mathematics-0580-money-revision-notes' },
     ]),
     ...sub(NUMBER, m('exponential-growth-and-decay'), '1.17', [
       { n: 1, f: 'Exponential growth and decay formula', b: 'value after n periods = starting value × (multiplier)ⁿ\nGrowth by r%: multiplier = 1 + r/100\nDecay by r%: multiplier = 1 − r/100', u: true },
@@ -200,6 +205,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'A pen costs p cents and a ruler costs r cents. Write an expression for the cost of 3 pens and 2 rulers.', b: '3p + 2r cents' },
       { n: 3, f: 'How do you substitute a negative number into a formula?', b: 'Put the negative number in brackets, then follow the order of operations.\nv = u + at with u = 12, a = −3, t = 5: v = 12 + (−3)(5) = −3.' },
       { n: 4, f: 'Work out 2x² when x = −3', b: '2 × (−3)² = 2 × 9 = 18. Square first, then multiply (not (2 × −3)² = 36).' },
+      { n: 5, f: 'Write as expressions: y less than 7; the square of the sum of p and q; the sum of the squares of p and q', b: '7 − y (not y − 7).\n(p + q)²\np² + q²', src: 'cambridge-igcse-mathematics-0580-introduction-to-algebra-revision-notes' },
     ]),
     ...sub(ALGEBRA, m('algebraic-manipulation'), '2.2', [
       { n: 1, f: 'Simplify 5x + 3y − 2x + y', b: 'Collect like terms: 3x + 4y' },
@@ -309,6 +315,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Signs of x and y in each region of the grid', b: 'Top right (+, +); top left (−, +); bottom left (−, −); bottom right (+, −).' },
       { n: 3, f: 'Points with the same x-coordinate, and points with the same y-coordinate, lie on what kind of line?', b: 'Same x-coordinate: a vertical line.\nSame y-coordinate: a horizontal line.' },
       { n: 4, f: 'Does the point (2, 3) lie on the line y = 2x − 1?', b: 'Yes: 2(2) − 1 = 3. A point lies on a line if its coordinates make the equation true.' },
+      { n: 5, f: 'Find the length from (−7, 2) to (3, 2), and the distance of (5, −3) from the x-axis', b: 'Same y-coordinate, so the length is the difference of the x-coordinates: 3 − (−7) = 10 units. The distance of (5, −3) from the x-axis is 3 (and from the y-axis 5). A length is never negative.', src: 'cambridge-igcse-mathematics-0580-coordinates-revision-notes' },
     ]),
     ...sub(COORD, m('drawing-linear-graphs'), '3.2', [
       { n: 1, f: 'How do you draw a straight-line graph from its equation?', b: 'Make a table of values with at least three x-values, plot the points, and rule one straight line across the whole range asked for.' },
@@ -329,6 +336,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Midpoint of the line segment from (x₁, y₁) to (x₂, y₂)', b: '((x₁ + x₂)/2, (y₁ + y₂)/2): the mean of the x-coordinates and the mean of the y-coordinates.', u: true },
       { n: 3, f: 'A is (1, 2) and B is (7, 10). Find the length of AB and its midpoint.', b: 'Length = √(6² + 8²) = √100 = 10\nMidpoint = (4, 6)', u: true },
       { n: 4, f: 'Two exam traps with length and midpoint', b: 'Leaving the length as the sum of the squares (forgetting the square root).\nAdding the coordinates for a midpoint but not dividing by 2.', u: true },
+      { n: 5, f: 'A is (1, 3) and M(4, 7) is the midpoint of AB. Find B.', b: 'The step from A to M is (4 − 1, 7 − 3) = (3, 4). B is one more step on from M: (4 + 3, 7 + 4) = (7, 11).', src: 'cambridge-igcse-mathematics-0580-length-and-midpoint-revision-notes', u: true },
     ]),
     ...sub(COORD, m('equations-of-linear-graphs'), '3.5', [
       { n: 1, f: 'In y = mx + c, what do m and c tell you?', b: 'm is the gradient. c is the y-intercept: the line crosses the y-axis at (0, c).' },
@@ -349,6 +357,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Gradient perpendicular to a line of gradient 2, and to a line of gradient −2/3', b: 'Gradient 2: perpendicular gradient −½.\nGradient −2/3: perpendicular gradient 3/2.', u: true },
       { n: 3, f: 'Find the equation of the line perpendicular to y = 4x − 1 through (2, 5)', b: 'Perpendicular gradient −¼: 5 = −¼(2) + c, so c = 5.5.\ny = −¼x + 5.5', u: true },
       { n: 4, f: 'Find the perpendicular bisector of A(0, 0) and B(4, 2)', b: 'Midpoint (2, 1). Gradient of AB = 2/4 = ½, so the perpendicular gradient is −2.\n1 = −2(2) + c, c = 5: y = −2x + 5', u: true },
+      { n: 5, f: 'Find the gradient of a line perpendicular to 2y = 3x + 1', b: 'Make y the subject: y = 1.5x + 0.5, so m = 3/2 (write the decimal as a fraction first). Flip and change the sign: the perpendicular gradient is −2/3.', src: 'cambridge-igcse-mathematics-0580-perpendicular-lines-revision-notes', u: true },
     ]),
 
     // 4 Geometry
@@ -613,6 +622,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How do you draw a line of best fit?', b: 'One ruled straight line, drawn by eye, following the trend across the data, with the points roughly evenly spread either side. It need not pass through any data point or the origin.' },
       { n: 3, f: 'When should you NOT draw a line of best fit?', b: 'When the scatter diagram shows zero correlation.' },
       { n: 4, f: 'Using a line of best fit to estimate a value', b: 'Read across to the line and then down (or up and across). Estimates inside the range of the data are more reliable than those beyond it.' },
+      { n: 5, f: 'Strong or weak correlation, and how to describe correlation in context', b: 'Points close to a line show strong correlation; points widely spread about a line show weak correlation. Describe it in context with tends to, e.g. taller people tend to have longer arm spans.', src: 'cambridge-igcse-mathematics-0580-scatter-diagrams-revision-notes' },
     ]),
     ...sub(STATS, m('cumulative-frequency-diagrams'), '9.6', [
       { n: 1, f: 'How do you draw a cumulative frequency diagram?', b: 'Find the running totals. Plot each one at the UPPER class boundary (not the midpoint), start at cumulative frequency 0, and join the points with a smooth curve.', u: true },
@@ -626,6 +636,7 @@ export const DECK_CAMBRIDGE_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Why use frequency density on a histogram?', b: 'For classes of unequal width. Plotting raw frequency would make the wider classes look too big; with frequency density, the area of each bar shows its frequency.', u: true },
       { n: 3, f: 'Class 10 ≤ x < 15 has frequency 20; class 15 ≤ x < 25 has frequency 30. Find each frequency density.', b: '20 ÷ 5 = 4\n30 ÷ 10 = 3\nThe second class has more items but a lower bar, because it is wider.', u: true },
       { n: 4, f: 'A histogram bar has frequency density 2.4 and class width 5. Find the frequency.', b: 'frequency = frequency density × class width = 2.4 × 5 = 12', u: true },
+      { n: 5, f: 'Which is the modal class on a histogram with unequal class widths?', b: 'The class with the highest frequency density (the tallest bar), not the highest frequency. E.g. the class 15 to 30 with frequency 21 has density 1.4, but the class 10 to 15 with frequency 9 has density 1.8, so it is modal.', src: 'cambridge-igcse-mathematics-0580-histograms-revision-notes', u: true },
     ]),
   ],
 };

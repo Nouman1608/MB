@@ -16,8 +16,9 @@
  * B 501+; Component 3 Assignment A 601+, B 701+. Ids are permanent: add a
  * card with the next unused n in its block, never renumber.
  *
- * Written from Marlbridge's 4ET1 study guides and revision notes; no
- * revision-notes page maps to a single section, so every card is authored.
+ * Written from Marlbridge's 4ET1 study guides and revision notes; every card
+ * is authored (origin 'authored', no source), including the Component 3
+ * cards added on 2026-12-13 from the assignment revision notes.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
@@ -47,7 +48,7 @@ export const DECK_EDEXCEL_IGCSE_ENGLISH_LITERATURE: FlashcardDeck = {
   syllabusCode: '4ET1',
   syllabusSeries: 'For first teaching 2016',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Component 1 -- Section A Unseen Poetry
     ...sub(C1, 'section-a-unseen-poetry-4et1', '', [
@@ -97,12 +98,16 @@ export const DECK_EDEXCEL_IGCSE_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 601, f: 'What is 4ET1 Component 3?', b: 'The coursework alternative to Component 2: 40% of the qualification, 60 marks, one essay on a modern drama text (Assignment A, 30) and one on a literary heritage text (Assignment B, 30), centre-assessed and moderated by Pearson.' },
       { n: 602, f: 'Which assessment objectives does Assignment A (Modern Drama) test?', b: 'AO1 (15 marks: reading, understanding and interpreting) and AO2 (15 marks: analysing language, form and structure and their effects).' },
       { n: 603, f: 'What makes a good coursework essay task?', b: 'A question that invites an argument about the writer\'s methods and is narrow enough to explore in depth, rather than a broad topic.' },
+      { n: 604, f: 'How long is a Component 3 coursework essay, and who sets the task?', b: 'About 650 to 800 words, which is advisory, with no penalty for going over. The task is set by the teacher, and learners may help choose it.' },
+      { n: 605, f: 'How can three moments give a modern drama coursework essay its spine?', b: 'Choose a beginning, a turning point and an ending, each with a method to analyse. In An Inspector Calls: his arrival interrupting Birling\'s speech, the questioning of Mrs Birling, and his final speech and exit.' },
     ]),
     // 3 Component 3 (non-examined) -- Assignment B
     ...sub(C3, 'assignment-b-literary-heritage-texts-4et1', '', [
       { n: 701, f: 'Which assessment objectives does Assignment B (Literary Heritage) test?', b: 'AO1 (10 marks), AO2 (10 marks) and AO4 context (10 marks). Unlike Assignment A, context is assessed.' },
       { n: 702, f: 'How should a literary heritage essay handle context?', b: 'Treat the text as a product of, and response to, its era: link a theme or choice to a real social or historical condition of the time, within the analysis.' },
       { n: 703, f: 'Why must coursework be your own work?', b: 'It is internally assessed and moderated, so plagiarism or uncredited help can lead to serious penalties. Acknowledge any critic\'s idea and keep your drafts.' },
+      { n: 704, f: 'What five kinds of context can earn AO4 in Assignment B?', b: 'The writer\'s situation, the historical setting, social and cultural attitudes, literary context (genre or tradition) and reception (how readers at different times respond). Aim to use at least two kinds in one essay.' },
+      { n: 705, f: 'How does the scaffold in The Scarlet Letter show the novel\'s structure?', b: 'It returns at the beginning (Hester on the scaffold), the middle (Dimmesdale\'s midnight vigil) and the end (Dimmesdale\'s public confession), and each return changes who stands on it and who is watching.' },
     ]),
   ],
 };

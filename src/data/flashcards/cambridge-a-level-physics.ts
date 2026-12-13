@@ -50,7 +50,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
   syllabusCode: '9702',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hassan', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Physical quantities and units
@@ -203,6 +203,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Explain why an approaching siren sounds higher pitched', b: 'The wavefronts ahead of the moving source are bunched together, so the observed wavelength is shorter and the observed frequency higher. The source frequency itself is unchanged.' },
       { n: 3, f: 'A 500 Hz horn approaches at 20 m s⁻¹ (sound speed 340 m s⁻¹). Find the observed frequency.', b: 'f₀ = 500 × 340 ÷ (340 − 20) = 500 × 340 ÷ 320 = 531 Hz.' },
       { n: 4, f: 'The same 500 Hz horn moves away at 20 m s⁻¹ (sound speed 340 m s⁻¹). Find the observed frequency.', b: 'f₀ = 500 × 340 ÷ (340 + 20) = 500 × 340 ÷ 360 = 472 Hz.' },
+      { n: 5, f: 'What does a stationary listener hear as a siren passes at constant speed?', b: 'A constant frequency higher than fₛ while it approaches, a fall in frequency as it passes, then a constant frequency lower than fₛ while it recedes.', src: 'cambridge-a-level-physics-9702-as-doppler-effect-for-sound-waves-revision-notes' },
     ]),
     ...sub('as-waves', 'as-electromagnetic-spectrum', '7.4', [
       { n: 1, f: 'The electromagnetic spectrum in order of decreasing wavelength', b: 'Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Frequency increases in the same order.' },
@@ -233,6 +234,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'When is diffraction most noticeable?', b: 'When the gap width is comparable to the wavelength. A gap much wider than the wavelength gives little spreading.' },
       { n: 3, f: 'Why does sound diffract around a doorway but light does not noticeably?', b: 'Sound wavelengths (around a metre) are comparable to the doorway width; light wavelengths (400–700 nm) are far smaller.' },
       { n: 4, f: 'How is diffraction shown in a ripple tank?', b: 'Straight wavefronts pass through a gap in a barrier. With a narrow gap (comparable to λ) they spread out into circular wavefronts; with a wide gap they barely spread. The wavelength is unchanged.' },
+      { n: 5, f: 'What happens to wavelength, frequency, speed and amplitude when a wave diffracts?', b: 'Wavelength, frequency and speed are unchanged (same medium). The wave spreads into a wider range of directions, so its amplitude falls as the energy spreads over a wider region.', src: 'cambridge-a-level-physics-9702-as-diffraction-revision-notes' },
     ]),
     ...sub('as-superposition', 'as-interference', '8.3', [
       { n: 1, f: 'Principle of superposition', b: 'When two or more waves meet at a point, the resultant displacement is the vector sum of the individual displacements.' },
@@ -340,6 +342,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'What do gravitational field lines show?', b: 'The direction of the force on a small test mass. They are drawn closer together where the field is stronger.' },
       { n: 3, f: 'Field-line pattern around an isolated spherical mass', b: 'Radial lines pointing in towards the centre of the mass, getting further apart with distance (the field weakens).' },
       { n: 4, f: 'Field-line pattern close to the Earth’s surface', b: 'Parallel, equally spaced lines pointing vertically down: the field is approximately uniform over small height changes.' },
+      { n: 5, f: 'Why must the test mass used to probe a gravitational field be small?', b: 'So that it does not disturb the field it is measuring. The field exists whether or not a test mass is present: it is a property of the source mass.', src: 'cambridge-a-level-physics-9702-a-gravitational-field-revision-notes' },
     ]),
     ...sub('a-gravitational-fields', 'a-gravitational-force-between-point-masses', '13.2', [
       { n: 1, f: 'Newton’s law of gravitation', b: 'F = Gm₁m₂ ÷ r², an attractive force between two point masses, where r is the distance between their centres. G = 6.67 × 10⁻¹¹ N m² kg⁻².' },
@@ -369,6 +372,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Thermal equilibrium', b: 'Two bodies are in thermal equilibrium when there is no net transfer of thermal energy between them. This happens when they are at the same temperature.' },
       { n: 3, f: 'Why does a thermometer read the temperature of the body it touches?', b: 'Once thermal equilibrium is reached there is no net energy flow, so the thermometer is at the same temperature as the body.' },
       { n: 4, f: 'Are temperature and thermal energy the same thing?', b: 'No. A large bath of warm water can hold far more thermal energy than a cup of boiling water, yet energy flows from the cup to the bath if they are in contact.' },
+      { n: 5, f: 'In thermal equilibrium, does energy stop crossing the boundary?', b: 'No. The equilibrium is dynamic: energy still crosses the boundary in both directions, but at equal rates, so there is no net transfer of thermal energy.', src: 'cambridge-a-level-physics-9702-a-thermal-equilibrium-revision-notes' },
     ]),
     ...sub('a-temperature', 'a-temperature-scales', '14.2', [
       { n: 1, f: 'Physical properties that vary with temperature and can be used to measure it', b: 'For example: the density of a liquid, the volume of a gas at constant pressure, the resistance of a metal, the e.m.f. of a thermocouple.' },
@@ -393,6 +397,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Avogadro constant', b: 'Nₐ = 6.02 × 10²³ mol⁻¹: the number of particles in one mole of any substance.' },
       { n: 3, f: 'How many molecules are in 0.50 mol of gas?', b: 'N = nNₐ = 0.50 × 6.02 × 10²³ = 3.01 × 10²³.' },
       { n: 4, f: 'How is the Boltzmann constant related to the molar gas constant?', b: 'k = R ÷ Nₐ = 8.31 ÷ 6.02 × 10²³ = 1.38 × 10⁻²³ J K⁻¹.' },
+      { n: 5, f: 'Find the mass of one water molecule (molar mass 0.018 kg mol⁻¹)', b: 'm₀ = M ÷ Nₐ = 0.018 ÷ 6.02 × 10²³ = 2.99 × 10⁻²⁶ kg. Use M in kg mol⁻¹, converting from g mol⁻¹ if needed.', src: 'cambridge-a-level-physics-9702-a-the-mole-revision-notes' },
     ]),
     ...sub('a-ideal-gases', 'a-equation-of-state', '15.2', [
       { n: 1, f: 'Ideal gas', b: 'A gas that obeys pV = nRT at all pressures, volumes and temperatures.' },
@@ -458,6 +463,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Which way do electric field lines point?', b: 'In the direction of the force on a small positive test charge: away from positive charges, towards negative charges. Closer lines mean a stronger field.' },
       { n: 3, f: 'Field-line pattern around an isolated point charge', b: 'Radial lines: outward from a positive charge, inward to a negative charge, spreading apart with distance.' },
       { n: 4, f: 'Field-line pattern between two charged parallel plates', b: 'Parallel, equally spaced lines from the positive to the negative plate: a uniform field (with some curving at the edges).' },
+      { n: 5, f: 'Field-line pattern for two equal positive point charges', b: 'The lines bend away from each other. There is a neutral point midway between the charges, where the resultant field is zero and no field line passes through.', src: 'cambridge-a-level-physics-9702-a-electric-fields-and-field-lines-revision-notes' },
     ]),
     ...sub('a-electric-fields', 'a-uniform-electric-fields', '18.2', [
       { n: 1, f: 'Field strength between charged parallel plates', b: 'E = V ÷ d, where V is the p.d. between the plates and d their separation. Unit V m⁻¹ (= N C⁻¹). It holds only for a uniform field.' },
@@ -471,6 +477,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Value of 1/(4πε₀), and the unit of ε₀', b: '1/(4πε₀) ≈ 8.99 × 10⁹ N m² C⁻². ε₀ = 8.85 × 10⁻¹² F m⁻¹.' },
       { n: 3, f: 'Two +2.0 μC point charges are 0.10 m apart. Find the force between them.', b: 'F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)² ÷ 0.10² = 3.6 N, repulsive.' },
       { n: 4, f: 'Electric vs gravitational force between point objects', b: 'Both are inverse square laws. Gravity is always attractive; the electric force is attractive or repulsive, depending on the signs of the charges.' },
+      { n: 5, f: 'Why can a charged conducting sphere be treated as a point charge?', b: 'Charge spreads uniformly over the surface of an isolated sphere, so by symmetry the field outside is radial, as from a point charge at its centre. Use the centre-to-centre distance.', src: 'cambridge-a-level-physics-9702-a-electric-force-between-point-charges-revision-notes' },
     ]),
     ...sub('a-electric-fields', 'a-electric-field-of-a-point-charge', '18.4', [
       { n: 1, f: 'Electric field strength', b: 'The force per unit positive charge on a small test charge at that point: E = F ÷ q. Unit N C⁻¹. A vector.' },
@@ -501,6 +508,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Why is the energy stored ½QV and not QV?', b: 'The p.d. rises from zero as charge is added, so the energy is the area under the potential–charge graph: a triangle, ½QV.' },
       { n: 3, f: 'A 100 μF capacitor is charged to 20 V. Find the energy stored.', b: 'W = ½CV² = 0.5 × 100 × 10⁻⁶ × 20² = 0.020 J.' },
       { n: 4, f: 'The p.d. across a capacitor doubles. What happens to the energy stored?', b: 'It quadruples, because W = ½CV² ∝ V².' },
+      { n: 5, f: 'When a supply charges a capacitor to p.d. V, how much work does it do?', b: 'QV. Only half of it, ½QV, is stored in the capacitor; the other half is dissipated as thermal energy in the resistance of the circuit.', src: 'cambridge-a-level-physics-9702-a-energy-stored-in-a-capacitor-revision-notes' },
     ]),
     ...sub('a-capacitance', 'a-discharging-a-capacitor', '19.3', [
       { n: 1, f: 'Equations for a capacitor discharging through a resistor', b: 'x = x₀e^(−t/RC), where x is the charge Q, the p.d. V or the current I. All three decay with the same time constant.' },
@@ -515,6 +523,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Magnetic field', b: 'A region of space in which a magnet, a current-carrying conductor or a moving charge experiences a force. It is produced by moving charges (currents) or permanent magnets.' },
       { n: 2, f: 'Magnetic field lines outside a bar magnet', b: 'They run from the north pole to the south pole, form closed loops, and are closer together where the field is stronger.' },
       { n: 3, f: 'Magnetic flux density B: unit', b: 'The tesla (T). B is a measure of the strength of the magnetic field.' },
+      { n: 4, f: 'Does a stationary charge produce or feel a magnetic field?', b: 'Neither. Magnetic fields are produced by moving charges or permanent magnets, and only moving charges, currents and magnetic materials experience a magnetic force.', src: 'cambridge-a-level-physics-9702-a-concept-of-a-magnetic-field-revision-notes' },
+      { n: 5, f: 'How are fields and currents into and out of the page drawn?', b: 'A cross (×) means into the page and a dot (•) means out of the page. The same convention is used for magnetic field lines and for currents in wires.', src: 'cambridge-a-level-physics-9702-a-concept-of-a-magnetic-field-revision-notes' },
     ]),
     ...sub('a-magnetic-fields', 'a-force-on-a-current-carrying-conductor', '20.2', [
       { n: 1, f: 'Force on a current-carrying wire in a magnetic field', b: 'F = BIL sin θ, where θ is the angle between the wire (current) and the field. Maximum at 90°, zero when the wire is parallel to the field.' },
@@ -536,6 +546,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Magnetic field of a flat circular coil', b: 'Similar to that of a short bar magnet, with the field lines passing through the centre of the coil.' },
       { n: 3, f: 'Magnetic field of a long solenoid', b: 'Strong and uniform inside (parallel, equally spaced lines); outside it is like the field of a bar magnet.' },
       { n: 4, f: 'Effect of a ferrous (iron) core in a solenoid', b: 'The core becomes magnetised and greatly increases the flux density for the same current: the basis of an electromagnet.' },
+      { n: 5, f: 'Two parallel wires carry currents in the same direction. Do they attract or repel, and why?', b: 'They attract. Each wire lies in the magnetic field of the other, and a current in a magnetic field feels a force (F = BIL). Opposite currents repel. The forces are equal and opposite.', src: 'cambridge-a-level-physics-9702-a-magnetic-fields-due-to-currents-revision-notes' },
     ]),
     ...sub('a-magnetic-fields', 'a-electromagnetic-induction', '20.5', [
       { n: 1, f: 'Magnetic flux and flux linkage', b: 'Flux Φ = BA cos θ, θ measured from the normal to the area (Wb).\nFlux linkage = NΦ for a coil of N turns.' },
@@ -560,6 +571,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Full-wave rectification', b: 'Four diodes in a bridge. Both half-cycles give a positive hump (the negative half is inverted), so there are twice as many pulses and no gaps.' },
       { n: 3, f: 'How is a rectified output smoothed?', b: 'A capacitor in parallel with the load. It charges at each peak and discharges through the load between peaks, so the output falls only slightly before the next peak (ripple).' },
       { n: 4, f: 'How do capacitance and load resistance affect the ripple?', b: 'A larger capacitance or a larger load resistance gives a longer time constant RC, so the capacitor discharges more slowly and the ripple is smaller. The ripple is never zero.' },
+      { n: 5, f: 'Half-wave vs full-wave output: pulses per cycle and time between peaks', b: 'Half-wave: one pulse per cycle, with zero sections, peaks one period T apart. Full-wave: two pulses per cycle, no zero sections, peaks T/2 apart. The ideal peak is V₀ in both.', src: 'cambridge-a-level-physics-9702-a-rectification-and-smoothing-revision-notes' },
     ]),
 
     // 22 Quantum physics
@@ -643,6 +655,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Radiant flux intensity, and the inverse square law', b: 'The power received per unit area at the observer: F = L ÷ (4πd²). Unit W m⁻².' },
       { n: 3, f: 'Standard candle', b: 'An astronomical object of known luminosity. Measuring its radiant flux intensity on Earth gives its distance from F = L ÷ (4πd²).' },
       { n: 4, f: 'Why are Type Ia supernovae used as standard candles?', b: 'They all explode at the same critical mass, so they reach the same peak luminosity and can be seen across very large distances, giving distances to galaxies.' },
+      { n: 5, f: 'How does dust between a standard candle and Earth affect the calculated distance?', b: 'Dust absorbs radiation, so the measured radiant flux intensity F is too small and the distance calculated from F = L ÷ (4πd²) comes out too large.', src: 'cambridge-a-level-physics-9702-a-standard-candles-revision-notes' },
     ]),
     ...sub('a-astronomy-and-cosmology', 'a-stellar-radii', '25.2', [
       { n: 1, f: 'Wien’s displacement law', b: 'λ_max ∝ 1/T: the peak wavelength is inversely proportional to the surface temperature. λ_max T = 2.9 × 10⁻³ m K.' },

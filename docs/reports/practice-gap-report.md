@@ -1,6 +1,6 @@
 # Practice-question gap report
 
-Generated 2026-11-23T00:03:53.057Z. Section 13 scope: practice-question coverage gaps for the
+Generated 2026-12-13T13:53:56.336Z. Section 13 scope: practice-question coverage gaps for the
 five flagship specifications only -- see src/utils/practice/gap-report.ts for the full
 rationale and docs/decision-log.md D-108 for what this deliberately does not attempt.
 
@@ -8,7 +8,7 @@ rationale and docs/decision-log.md D-108 for what this deliberately does not att
 
 ## Cambridge IGCSE Chemistry (0620, 2026-2028)
 
-854 questions · 49/49 subtopics covered (100%)
+866 questions · 49/49 subtopics covered (100%)
 
 No zero-question subtopics.
 
@@ -244,9 +244,9 @@ No zero-question subtopics.
 Real questions exist for these topics, but the source frontmatter doesn't say which
 subtopic -- excluded from both the gap list and the coverage count above.
 
-- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-3d-shapes-and-volume-edexcel-igcse-maths-practice (13 questions)
-- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-mensuration-of-2d-shapes-edexcel-igcse-maths-practice (13 questions)
-- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-similarity-edexcel-igcse-maths-practice (13 questions)
+- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-3d-shapes-and-volume-practice (13 questions)
+- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-mensuration-of-2d-shapes-practice (13 questions)
+- 4. Geometry and trigonometry — edexcel-igcse-mathematics-4ma1-similarity-practice (13 questions)
 
 ## AQA GCSE Biology (8461, For first teaching 2016)
 
@@ -270,7 +270,7 @@ measure a subtopic-level gap against yet.
 
 ## AQA GCSE Chemistry (8462, For teaching from September 2016)
 
-618 questions · 46/46 subtopics covered (100%)
+608 questions · 46/46 subtopics covered (100%)
 
 No zero-question subtopics.
 

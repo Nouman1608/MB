@@ -62,7 +62,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
   syllabusCode: '9620',
   syllabusSeries: 'For teaching from September 2019 (exams from May/June 2020) onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Atomic structure (3.1.1)
@@ -71,6 +71,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Where are protons, neutrons and electrons found in an atom?', b: 'Protons and neutrons are in the nucleus. Electrons are in shells around the nucleus.' },
       { n: 3, f: 'What did the gold foil (alpha particle scattering) experiment show?', b: 'Nearly all alpha particles passed straight through, but a few bounced back at large angles. So an atom has a tiny, dense, positive nucleus with mostly empty space around it, replacing the plum pudding model.' },
       { n: 4, f: 'Why do models of atomic structure change over time?', b: 'A model is kept until new evidence appears that it cannot explain; then it is revised (for example, solid spheres → plum pudding → nuclear atom → shells, sub-shells and orbitals).' },
+      { n: 5, f: 'Electrons and protons pass between charged plates at the same speed. Which beam is deflected more, and why?', b: 'Electrons, and in the opposite direction to protons. The charges are equal in size, but an electron has only about 1/1840 of the mass, so it is deflected far more. Neutrons are not deflected.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-1-1-revision-notes' },
     ]),
     ...sub(`${P}atomic-structure`, `${P}3-1-1-2`, '3.1.1.2', [
       { n: 1, f: 'Mass number (A) and atomic (proton) number (Z)', b: 'A: the number of protons + neutrons.\nZ: the number of protons.' },
@@ -98,24 +99,28 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Relative molecular mass, Mr', b: 'The mean mass of a molecule divided by one twelfth of the mass of an atom of carbon-12.' },
       { n: 3, f: 'Why is “relative formula mass” used for ionic compounds?', b: 'Ionic compounds exist as lattices, not as separate molecules.' },
       { n: 4, f: 'Why do Ar and Mr have no units?', b: 'Each is a ratio of masses (compared with one twelfth of the mass of a carbon-12 atom).' },
+      { n: 5, f: 'Relative isotopic mass', b: 'The mass of an atom of a particular isotope relative to one twelfth of the mass of an atom of carbon-12. Unlike Ar, it is not averaged over the isotopes of the element.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-1-revision-notes' },
     ]),
     ...sub(`${P}amount-of-substance`, `${P}3-1-2-2`, '3.1.2.2', [
       { n: 1, f: 'The Avogadro constant, L', b: 'The number of entities (atoms, molecules, ions, electrons…) in one mole of a substance: 6.02 × 10²³ mol⁻¹.' },
       { n: 2, f: 'Equations linking amount (n) with mass, number of particles and concentration', b: 'n = m ÷ Mr\nN = n × L\nc = n ÷ V (c in mol dm⁻³, V in dm³)' },
       { n: 3, f: '0.0500 mol of Na₂CO₃ is dissolved to make 250 cm³ of solution. Concentration?', b: 'c = 0.0500 ÷ 0.250 = 0.200 mol dm⁻³' },
       { n: 4, f: 'How many moles of ions are in 0.0200 mol of Al₂(SO₄)₃?', b: '0.0400 mol Al³⁺ + 0.0600 mol SO₄²⁻ = 0.100 mol of ions.' },
+      { n: 5, f: 'Molar mass, and how it relates to Mr', b: 'The mass of one mole of a substance, in g mol⁻¹. It is numerically equal to Mr: CO₂ (Mr 44.0) has a molar mass of 44.0 g mol⁻¹.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-2-2-revision-notes' },
     ]),
     ...sub(`${P}amount-of-substance`, `${P}3-1-2-3`, '3.1.2.3', [
       { n: 1, f: 'The ideal gas equation, with SI units', b: 'pV = nRT\np in Pa, V in m³, n in mol, R = 8.31 J K⁻¹ mol⁻¹, T in K.' },
       { n: 2, f: 'Unit conversions for pV = nRT', b: 'kPa × 1000 = Pa\ncm³ × 10⁻⁶ = m³\ndm³ × 10⁻³ = m³\nK = °C + 273' },
       { n: 3, f: 'Find p for 0.0500 mol of gas at 400 K in a 2.00 dm³ vessel (R = 8.31 J K⁻¹ mol⁻¹)', b: 'p = nRT ÷ V = (0.0500 × 8.31 × 400) ÷ (2.00 × 10⁻³) = 83 100 Pa = 83.1 kPa' },
       { n: 4, f: 'How do you find Mr of a gas from pV = nRT?', b: 'Find n = pV ÷ RT (all in SI units), then Mr = mass ÷ n.' },
+      { n: 5, f: 'What volume, in dm³, does 0.0200 mol of gas occupy at 100 kPa and 300 K? (R = 8.31 J K⁻¹ mol⁻¹)', b: 'V = nRT ÷ p = (0.0200 × 8.31 × 300) ÷ (100 × 10³) = 4.99 × 10⁻⁴ m³. Multiply by 10³ to convert: 0.499 dm³.' },
     ]),
     ...sub(`${P}amount-of-substance`, `${P}3-1-2-4`, '3.1.2.4', [
       { n: 1, f: 'Empirical formula and molecular formula', b: 'Empirical: the smallest whole-number ratio of atoms of each element in a compound.\nMolecular: the actual number of atoms of each element in one molecule (a whole-number multiple of the empirical formula).' },
       { n: 2, f: 'Method for an empirical formula from masses or percentages', b: 'Divide each mass (or % as grams in 100 g) by Ar to get moles, divide all by the smallest, then multiply to whole numbers if needed (×2 for .5, ×3 for .33 or .67).' },
       { n: 3, f: 'An oxide is 69.9% Fe and 30.1% O. Empirical formula?', b: 'Fe: 69.9 ÷ 55.8 = 1.25; O: 30.1 ÷ 16.0 = 1.88. Ratio 1 : 1.50, multiply by 2 → Fe₂O₃. Do not round 1.50 down.' },
       { n: 4, f: 'Empirical formula CH₂O, Mr = 60.0. Molecular formula?', b: 'CH₂O has mass 30.0. 60.0 ÷ 30.0 = 2, so C₂H₄O₂.' },
+      { n: 5, f: 'Complete combustion of a hydrocarbon gives 0.880 g of CO₂ and 0.450 g of H₂O. Empirical formula?', b: 'n(C) = n(CO₂) = 0.880 ÷ 44.0 = 0.0200 mol.\nn(H) = 2 × (0.450 ÷ 18.0) = 0.0500 mol.\nC : H = 1 : 2.5 = 2 : 5, so C₂H₅.' },
     ]),
     ...sub(`${P}amount-of-substance`, `${P}3-1-2-5`, '3.1.2.5', [
       { n: 1, f: 'Percentage yield', b: '(actual mass of product ÷ theoretical mass) × 100' },
@@ -132,17 +137,21 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Formulae and charges of the five compound ions to learn', b: 'Sulfate SO₄²⁻, carbonate CO₃²⁻, nitrate NO₃⁻, hydroxide OH⁻, ammonium NH₄⁺.' },
       { n: 3, f: 'Charges on simple ions of Groups 1, 2, 3, 5, 6 and 7', b: 'Group 1: 1+. Group 2: 2+. Group 3: 3+.\nGroup 5: 3−. Group 6: 2−. Group 7: 1−.' },
       { n: 4, f: 'Formulae of aluminium sulfate and magnesium nitride', b: 'Al₂(SO₄)₃ and Mg₃N₂.' },
+      { n: 5, f: 'Cation, anion and compound ion', b: 'Cation: a positive ion, formed by losing electrons.\nAnion: a negative ion, formed by gaining electrons.\nCompound ion: a group of covalently bonded atoms with an overall charge, such as SO₄²⁻.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-1-revision-notes' },
     ]),
     ...sub(`${P}bonding`, `${P}3-1-3-2`, '3.1.3.2', [
       { n: 1, f: 'Single covalent bond', b: 'One shared pair of electrons. A double bond has two shared pairs; a triple bond has three.' },
       { n: 2, f: 'Co-ordinate (dative covalent) bond', b: 'A shared pair of electrons where both electrons come from one atom. Drawn as an arrow from the donor atom to the acceptor.' },
       { n: 3, f: 'What does an atom need to donate, and to accept, a co-ordinate bond?', b: 'Donor: a lone pair of electrons.\nAcceptor: an empty orbital (a gap in its outer shell).' },
       { n: 4, f: 'Name the donor and acceptor in NH₄⁺ and in H₃N→BF₃', b: 'NH₄⁺: N of NH₃ donates to H⁺.\nH₃N→BF₃: N of NH₃ donates to B of BF₃.' },
+      { n: 5, f: 'Lone pair vs bonding pair', b: 'Bonding pair: a pair of electrons shared between two atoms.\nLone pair: a pair of outer electrons on one atom that is not used in bonding. A donor atom uses a lone pair to form a co-ordinate bond.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-2-revision-notes' },
     ]),
     ...sub(`${P}bonding`, `${P}3-1-3-3`, '3.1.3.3', [
       { n: 1, f: 'Metallic bonding', b: 'The attraction between a lattice of positive ions and delocalised electrons.' },
       { n: 2, f: 'What makes metallic bonding stronger?', b: 'A larger charge on the ions, more delocalised electrons per atom and smaller ions.' },
       { n: 3, f: 'Why does magnesium have a higher melting point than sodium?', b: 'Mg forms 2+ ions and releases two delocalised electrons per atom (Na: 1+, one electron), so the attraction between ions and delocalised electrons is stronger.' },
+      { n: 4, f: 'Delocalised electrons (in a metal)', b: 'The outer-shell electrons released by the metal atoms. They are not associated with any single atom and are free to move throughout the whole structure.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-3-revision-notes' },
+      { n: 5, f: 'Why is the metallic bonding in aluminium stronger than in magnesium?', b: 'Aluminium forms 3+ ions (Mg: 2+), releases three delocalised electrons per atom (Mg: two) and its ions are smaller, so the attraction between the ions and the delocalised electrons is stronger.' },
     ]),
     ...sub(`${P}bonding`, `${P}3-1-3-4`, '3.1.3.4', [
       { n: 1, f: 'The four types of crystal structure, with the six named examples', b: 'Ionic: sodium chloride.\nMetallic: magnesium.\nMacromolecular (giant covalent): diamond, graphite.\nMolecular: iodine, ice.' },
@@ -164,6 +173,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'When is a covalent bond polar?', b: 'When the two atoms have different electronegativities, so the electron density is unsymmetrical. The more electronegative atom is δ−.' },
       { n: 3, f: 'Why does CCl₄ have no permanent dipole although its bonds are polar?', b: 'Four identical polar bonds are arranged symmetrically (tetrahedral), so the bond dipoles cancel.' },
       { n: 4, f: 'Which of SO₃, SF₆, PCl₃ and CH₂Cl₂ have a permanent dipole?', b: 'PCl₃ (pyramidal) and CH₂Cl₂ (unlike atoms round C). In SO₃ and SF₆ the dipoles cancel.' },
+      { n: 5, f: 'Bond dipole vs permanent dipole', b: 'Bond dipole: the separation of charge along one polar bond; it has a direction.\nPermanent dipole: an overall, lasting separation of charge across a whole molecule, present only if the bond dipoles do not cancel.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-3-6-revision-notes' },
     ]),
     ...sub(`${P}bonding`, `${P}3-1-3-7`, '3.1.3.7', [
       { n: 1, f: 'Induced dipole–dipole forces (van der Waals, London, dispersion)', b: 'Act between all molecules. Electron movement creates a temporary dipole that induces a dipole in a neighbouring molecule. Stronger with more electrons and a larger surface area of contact.' },
@@ -202,6 +212,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'ΔH from bond enthalpies', b: 'ΔH = Σ(bonds broken) − Σ(bonds formed). Breaking bonds is endothermic; making bonds is exothermic.' },
       { n: 3, f: 'ΔH for N₂ + 3H₂ → 2NH₃ given N≡N 945, H–H 436, N–H 391 kJ mol⁻¹', b: 'Broken: 945 + 3 × 436 = 2253. Formed: 6 × 391 = 2346.\nΔH = 2253 − 2346 = −93 kJ mol⁻¹' },
       { n: 4, f: 'Why does a ΔH from mean bond enthalpies differ from a Hess’s law value?', b: 'Mean bond enthalpies are averages over many molecules, not the actual values in these compounds. The method also assumes all species are gases.' },
+      { n: 5, f: 'Why are bond enthalpies always positive values?', b: 'Breaking a bond always takes in energy, to overcome the attraction between the shared pair of electrons and the two nuclei. Bond breaking is endothermic, so ΔH for it is positive.' },
     ]),
 
     // 5 Oxidation, reduction and redox equations (3.1.5)
@@ -221,29 +232,36 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Activation energy, Ea', b: 'The minimum energy that particles must have when they collide for a reaction to occur.' },
       { n: 2, f: 'Why do most collisions not lead to a reaction?', b: 'Most particles have less energy than the activation energy, so the collision cannot break the necessary bonds and the particles rebound unchanged.' },
       { n: 3, f: 'The three links to use in any rate-of-reaction explanation', b: 'Do particles collide more or less often? Does a bigger or smaller fraction of collisions have energy ≥ Ea? So what happens to the number of successful collisions per second, and the rate?' },
+      { n: 4, f: 'Successful collision', b: 'A collision in which the particles have energy at least equal to the activation energy, so that bonds break and a reaction occurs.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-1-revision-notes' },
+      { n: 5, f: 'What does an enthalpy profile show, and where are Ea and ΔH on it?', b: 'Enthalpy against progress of reaction. Ea is the height of the hump above the reactants’ level; ΔH is the difference in height between the reactant and product levels.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-1-revision-notes' },
     ]),
     ...sub(`${P}kinetics`, `${P}3-1-6-2`, '3.1.6.2', [
       { n: 1, f: 'Maxwell–Boltzmann distribution: drawing rules', b: 'Starts at the origin, one peak (most probable energy), lopsided with a long tail that approaches but never touches the energy axis. Area under the curve = total number of molecules.' },
       { n: 2, f: 'What does the area under a Maxwell–Boltzmann curve beyond Ea represent?', b: 'The molecules that have enough energy to react if they collide.' },
       { n: 3, f: 'Why is the mean energy greater than the most probable energy?', b: 'The curve is not symmetrical: the long high-energy tail pulls the mean to the right of the peak.' },
       { n: 4, f: 'Maxwell–Boltzmann: how does a higher-temperature curve differ from a lower one?', b: 'Lower and broader, with the peak at higher energy. Same area under the curve. The two curves cross once; beyond the crossing the hotter curve is higher.' },
+      { n: 5, f: 'Why does a Maxwell–Boltzmann curve start at the origin?', b: 'No molecules have zero energy, so the number of molecules at zero energy is zero and the curve begins at (0, 0). Very few molecules have very low energies.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-2-revision-notes' },
     ]),
     ...sub(`${P}kinetics`, `${P}3-1-6-3`, '3.1.6.3', [
       { n: 1, f: 'Rate of reaction', b: 'The change in concentration (or amount) of a reactant or product per unit time. Unit for concentration: mol dm⁻³ s⁻¹.' },
       { n: 2, f: 'Why does a small temperature rise greatly increase the rate?', b: 'Ea lies in the thin tail of the distribution, so a small shift of the curve to higher energy multiplies the fraction of molecules with energy ≥ Ea. Collision frequency rises only slightly.' },
       { n: 3, f: 'A product concentration rises from 0 to 0.036 mol dm⁻³ in 120 s. Mean rate?', b: '0.036 ÷ 120 = 3.0 × 10⁻⁴ mol dm⁻³ s⁻¹' },
       { n: 4, f: 'When temperature rises, which effect contributes most to the higher rate?', b: 'The larger proportion of molecules with energy at or above Ea, not the slight increase in collision frequency.' },
+      { n: 5, f: 'Relative rate, and when it is used', b: 'Relative rate = 1 ÷ time taken for a fixed amount of reaction (for example, for a cross to disappear). It is used to compare rates between experiments when the actual rate is not measured.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-3-revision-notes' },
     ]),
     ...sub(`${P}kinetics`, `${P}3-1-6-4`, '3.1.6.4', [
       { n: 1, f: 'Why does increasing concentration increase the rate?', b: 'There are more reactant particles per unit volume, so they collide more often, giving more successful collisions per second.' },
       { n: 2, f: 'Why does increasing the pressure of a gas increase the rate?', b: 'The same molecules are packed into a smaller volume, so they collide more often.' },
       { n: 3, f: 'Does increasing concentration or pressure change the Maxwell–Boltzmann curve?', b: 'No. The proportion of collisions with energy ≥ Ea is unchanged; only the collision frequency increases.' },
+      { n: 4, f: 'Does doubling a reactant’s concentration always double the rate?', b: 'No. Higher concentration always means more collisions per second and a faster rate, but how much the rate rises depends on the order of reaction for that reactant, met later in rate equations.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-4-revision-notes' },
+      { n: 5, f: 'Why does a reaction slow down as it proceeds?', b: 'Reactants are used up, so their concentration falls. Particles collide less often, so there are fewer successful collisions per second and the rate decreases: the gradient of a concentration–time graph falls.' },
     ]),
     ...sub(`${P}kinetics`, `${P}3-1-6-5`, '3.1.6.5', [
       { n: 1, f: 'Catalyst', b: 'A substance that increases the rate of a chemical reaction without being changed in chemical composition or amount.' },
       { n: 2, f: 'How does a catalyst work?', b: 'It provides an alternative reaction route (pathway) with a lower activation energy.' },
       { n: 3, f: 'Showing a catalyst on a Maxwell–Boltzmann distribution', b: 'Same single curve (temperature unchanged). Mark Ea(cat) at a lower energy than Ea: a larger area lies beyond it, so a larger fraction of molecules can react.' },
       { n: 4, f: 'Effect of a catalyst on ΔH and on the enthalpy profile', b: 'The hump (activation energy) is lower. Reactant and product levels, and so ΔH, are unchanged.' },
+      { n: 5, f: 'Does a catalyst change the position of an equilibrium?', b: 'No. It lowers the activation energy of the forward and reverse reactions by the same amount, so both speed up: equilibrium is reached sooner, but its position and Kc are unchanged.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-6-5-revision-notes' },
     ]),
 
     // 7 Chemical equilibria, Le Chatelier's principle and Kc (3.1.7)
@@ -308,24 +326,28 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Acid–base equilibrium', b: 'One in which protons (H⁺) are transferred. Check both directions: the species that loses H⁺ in the reverse reaction is also an acid.', src: AB },
       { n: 3, f: 'In HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O, which species is the Brønsted–Lowry acid?', b: 'HCO₃⁻: it donates a proton to OH⁻.' },
       { n: 4, f: 'Strong vs concentrated (acid)', b: '“Strong” describes the extent of dissociation (complete); “concentrated” describes how many moles are in each dm³.', src: AB },
+      { n: 5, f: 'Amphiprotic, with examples', b: 'Able to act as either an acid (proton donor) or a base (proton acceptor), depending on the reaction. Examples: H₂O, HCO₃⁻, HSO₄⁻ and H₂PO₄⁻.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-1-revision-notes' },
     ]),
     ...sub(`${P}acids-and-bases`, `${P}3-1-10-2`, '3.1.10.2', [
       { n: 1, f: 'Definition of pH', b: 'pH = −log₁₀[H⁺], so [H⁺] = 10^(−pH).' },
       { n: 2, f: 'pH of a strong monoprotic acid', b: '[H⁺] = concentration of the acid; pH = −log₁₀[H⁺].\nExample: 0.0072 mol dm⁻³ HI has pH = −log₁₀(0.0072) = 2.14.' },
       { n: 3, f: 'Calculate [H⁺] in a solution of pH 10.46', b: '[H⁺] = 10^(−10.46) = 3.47 × 10⁻¹¹ mol dm⁻³' },
       { n: 4, f: 'Method: pH after mixing a strong acid with a strong base', b: 'Find n(H⁺) and n(OH⁻), subtract the smaller from the larger, divide the excess by the combined volume. Excess H⁺ gives pH directly; excess OH⁻ needs Kw.' },
+      { n: 5, f: 'The pH of a solution falls by 2 units. How has [H⁺] changed?', b: 'pH is a logarithmic scale, so each unit is a factor of 10. A fall of 2 units means [H⁺] has increased 100 times.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-1-10-2-revision-notes' },
     ]),
     ...sub(`${P}acids-and-bases`, `${P}3-1-10-3`, '3.1.10.3', [
       { n: 1, f: 'Ionic product of water, Kw', b: 'Kw = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at 25 °C. It comes from Kc for H₂O ⇌ H⁺ + OH⁻, with [H₂O] effectively constant.' },
       { n: 2, f: 'pH of a strong base', b: '[OH⁻] = concentration × OH⁻ per formula unit; [H⁺] = Kw ÷ [OH⁻]; pH = −log₁₀[H⁺].\nExample: 0.0028 mol dm⁻³ NaOH → [H⁺] = 3.57 × 10⁻¹² → pH 11.45.' },
       { n: 3, f: 'Neutral solution', b: '[H⁺] = [OH⁻]. This is pH 7 only at 25 °C.', src: AB },
       { n: 4, f: 'What happens to Kw and the pH of pure water as temperature rises?', b: 'Water’s dissociation is endothermic, so Kw increases and the pH falls below 7. The water is still neutral because [H⁺] = [OH⁻].' },
+      { n: 5, f: 'At 50 °C, Kw = 5.48 × 10⁻¹⁴ mol² dm⁻⁶. What is the pH of pure water at this temperature?', b: 'In pure water [H⁺] = [OH⁻], so [H⁺] = √Kw = √(5.48 × 10⁻¹⁴) = 2.34 × 10⁻⁷ mol dm⁻³ and pH = 6.63. The water is still neutral.' },
     ]),
     ...sub(`${P}acids-and-bases`, `${P}3-1-10-4`, '3.1.10.4', [
       { n: 1, f: 'Weak acid or base', b: 'Dissociates only slightly in water.', src: AB },
       { n: 2, f: 'Ka expression and pKa', b: 'Ka = [H⁺][A⁻] ÷ [HA] (mol dm⁻³).\npKa = −log₁₀ Ka. Larger Ka = stronger acid; larger pKa = weaker acid.' },
       { n: 3, f: 'pH of a weak acid from Ka', b: 'Assume [H⁺] = [A⁻] and [HA] ≈ starting concentration, so [H⁺] = √(Ka × [HA]).\nExample: Ka = 2.0 × 10⁻⁶, [HA] = 0.500 → [H⁺] = 1.0 × 10⁻³, pH 3.00.' },
       { n: 4, f: 'Ka from the pH of a weak acid solution', b: '[H⁺] = 10^(−pH), then Ka = [H⁺]² ÷ [HA].' },
+      { n: 5, f: 'Why can the pH of a weak acid not be found directly from its concentration?', b: 'A weak acid is only slightly dissociated, so [H⁺] is much smaller than the concentration of the acid. Ka is needed to work out how much of the acid has dissociated.' },
     ]),
     ...sub(`${P}acids-and-bases`, `${P}3-1-10-5`, '3.1.10.5', [
       { n: 1, f: 'Indicator colour-change ranges: methyl orange and phenolphthalein', b: 'Methyl orange: 3.1–4.4 (red to yellow).\nPhenolphthalein: 8.3–10.0 (colourless to pink).' },
@@ -379,6 +401,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Which blocks do the Period 3 elements belong to?', b: 's block: Na, Mg.\np block: Al, Si, P, S, Cl, Ar.' },
       { n: 3, f: 'Which block is copper (Z = 29, [Ar] 3d¹⁰ 4s¹) in? Which block is helium in?', b: 'Copper: d block (the 4s¹ ending does not change that).\nHelium: s block, although it sits in Group 0.' },
       { n: 4, f: 'Block vs group', b: 'Block is a sub-shell type (s, p, d, f); a group is a column. For the s and p blocks the group gives the number of outer electrons.' },
+      { n: 5, f: 'Bromine (Z = 35) has ten 3d electrons. Which block is it in?', b: 'p block. Its configuration is [Ar] 3d¹⁰ 4s² 4p⁵: the sub-shell being filled at its position in the table is 4p, so the full 3d sub-shell does not make it d block.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-1-1-revision-notes' },
     ]),
     ...sub(`${P}periodicity`, `${P}3-2-1-2`, '3.2.1.2', [
       { n: 1, f: 'Why does atomic radius decrease from Na to Cl?', b: 'Nuclear charge increases across the period, while the outer electrons stay in the third shell with similar shielding, so they are pulled closer to the nucleus.' },
@@ -416,6 +439,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Reaction of chlorine water in sunlight', b: '2Cl₂ + 2H₂O → 4H⁺ + 4Cl⁻ + O₂\nChlorine is reduced and oxygen is oxidised. This is not disproportionation.' },
       { n: 3, f: 'Reaction of chlorine with cold, dilute sodium hydroxide, and a use of the product', b: 'Cl₂ + 2NaOH → NaClO + NaCl + H₂O (disproportionation). The solution of sodium chlorate(I) is bleach (also a disinfectant).' },
       { n: 4, f: 'Why is chlorine added to drinking water, despite its risks?', b: 'It kills bacteria and so prevents water-borne disease. Chlorine is toxic and can form chlorinated organic compounds, but on balance the health benefits outweigh the toxic effects.' },
+      { n: 5, f: 'What do you see when universal indicator is added to chlorine water, and why?', b: 'It turns red, because the HCl and HClO formed are acids, and then colourless, because chloric(I) acid bleaches it.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-3-2-revision-notes' },
     ]),
 
     // 16 Properties of Period 3 elements and their oxides and chlorides (3.2.4)
@@ -437,6 +461,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Ligand', b: 'A molecule or ion that donates an electron pair to a transition metal ion to form a co-ordinate bond.' },
       { n: 3, f: 'Complex, and co-ordination number', b: 'Complex: a central metal atom or ion surrounded by ligands.\nCo-ordination number: the number of co-ordinate bonds formed by the central metal atom or ion.' },
       { n: 4, f: 'Electron configurations of Cu²⁺ and V³⁺', b: 'Cu²⁺: [Ar] 3d⁹\nV³⁺: [Ar] 3d²\n(4s electrons are lost before 3d.)' },
+      { n: 5, f: 'Why is zinc not classed as a transition metal?', b: 'Its only ion, Zn²⁺, is [Ar] 3d¹⁰. Neither the atom nor the ion has an incomplete d sub-level, so zinc lacks the characteristic properties: for example, its compounds are white.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-2-5-1-revision-notes' },
     ]),
     ...sub(`${P}transition-metals`, `${P}3-2-5-2`, '3.2.5.2', [
       { n: 1, f: 'Why does the co-ordination number stay 6 when NH₃ replaces H₂O, but fall to 4 with Cl⁻?', b: 'NH₃ and H₂O are similar in size and both uncharged. Cl⁻ is larger, so only four fit round the metal ion.' },
@@ -499,6 +524,8 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Radical', b: 'A species with an unpaired electron, shown by a dot (e.g. Cl•, CH₃•).' },
       { n: 2, f: 'How are free-radical mechanisms written?', b: 'With no curly arrows: a balanced equation for each step, showing the radicals with dots.' },
       { n: 3, f: 'Curly arrow: what does it show, and where does it start?', b: 'The movement of a pair of electrons. It starts from a lone pair or a covalent bond (the middle of the bond if the bond breaks) and points to where the pair goes.' },
+      { n: 4, f: 'Homolytic vs heterolytic fission', b: 'Homolytic: the bond breaks with one electron going to each atom, giving two radicals.\nHeterolytic: both electrons go to one atom, giving a positive ion and a negative ion.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-2-revision-notes' },
+      { n: 5, f: 'Nucleophile, with examples', b: 'An electron pair donor. It uses a lone pair to attack an electron-deficient (δ+) atom, such as the carbon of a C–X bond. Examples: OH⁻, CN⁻ and NH₃.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-1-2-revision-notes' },
     ]),
     ...sub(`${P}introduction-to-organic-chemistry`, `${P}3-3-1-3`, '3.3.1.3', [
       { n: 1, f: 'Structural isomers', b: 'Compounds with the same molecular formula but a different structural formula.' },
@@ -515,12 +542,14 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Petroleum (crude oil) and a fraction', b: 'Petroleum: a mixture consisting mainly of alkane hydrocarbons.\nFraction: part of the distillate with boiling points in a narrow range.' },
       { n: 3, f: 'How does fractional distillation of crude oil work?', b: 'Heated crude oil vapour enters a column that is hot at the bottom and cool at the top. Each compound condenses where the temperature falls below its boiling point: short chains high up, long chains low down.' },
       { n: 4, f: 'Why do longer-chain alkanes have higher boiling points?', b: 'More electrons and a bigger contact area, so stronger van der Waals forces between molecules, needing more energy to separate them.' },
+      { n: 5, f: 'Is fractional distillation of crude oil a physical or a chemical process?', b: 'Physical. No bonds within the molecules are broken: the alkanes are separated only by their boiling points. Cracking, by contrast, is chemical because it breaks C–C bonds.' },
     ]),
     ...sub(`${P}alkanes`, `${P}3-3-2-2`, '3.3.2.2', [
       { n: 1, f: 'Cracking', b: 'Breaking C–C bonds in alkanes to give smaller molecules.' },
       { n: 2, f: 'Thermal vs catalytic cracking: conditions and main products', b: 'Thermal: high pressure, high temperature; gives a high percentage of alkenes.\nCatalytic: slight pressure, high temperature, zeolite catalyst; gives motor fuels and aromatic hydrocarbons.' },
       { n: 3, f: 'Economic reasons for cracking', b: 'Distillation gives more of the heavy fractions than are needed and too little of lighter ones such as motor fuels. Cracking turns low-value surplus into higher-value products, including alkenes for polymers.' },
       { n: 4, f: 'Octadecane, C₁₈H₃₈, cracks into hexadecane and one other molecule. Name it.', b: 'C₁₈H₃₈ − C₁₆H₃₄ = C₂H₄: ethene.' },
+      { n: 5, f: 'Why does cracking an alkane always give at least one alkene?', b: 'An alkane already holds the most hydrogen possible for its carbon chain. Splitting it into two smaller molecules leaves too few H atoms for both to be saturated, so at least one product has a C=C bond.' },
     ]),
     ...sub(`${P}alkanes`, `${P}3-3-2-3`, '3.3.2.3', [
       { n: 1, f: 'Products of complete and incomplete combustion of alkanes', b: 'Complete (plenty of oxygen): CO₂ and H₂O.\nIncomplete (limited oxygen): CO and/or C (soot), and H₂O.' },
@@ -551,6 +580,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'OH⁻ as a nucleophile vs OH⁻ as a base', b: 'Nucleophile: bonds to carbon (substitution, gives an alcohol; favoured by warm aqueous conditions).\nBase: accepts H⁺ from a carbon next to the C–X carbon (elimination, gives an alkene; favoured by hot ethanolic conditions).' },
       { n: 3, f: 'Elimination mechanism: the three curly arrows', b: 'Lone pair on the O of OH⁻ to an H on the carbon next to C–X; C–H bond to between the two carbons (forming C=C); C–X bond to X.' },
       { n: 4, f: 'Products of 2-bromopropane with KOH', b: 'Substitution: propan-2-ol. Elimination: propene. Both reactions happen at the same time (concurrently).' },
+      { n: 5, f: 'Elimination of HBr from 2-bromobutane gives which alkenes?', b: 'But-1-ene and but-2-ene (structural isomers), because the base can remove an H from either carbon next to the C–Br carbon. But-2-ene also exists as E and Z stereoisomers.' },
     ]),
 
     // 22 Alkenes (3.3.4)
@@ -558,6 +588,8 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Why are alkenes attacked by electrophiles?', b: 'The C=C double bond (four shared electrons) is a centre of high electron density, which attracts electrophiles.' },
       { n: 2, f: 'Electrophile', b: 'An electron pair acceptor: a positive ion or a species with a δ+ atom.' },
       { n: 3, f: 'Unsaturated', b: 'Contains a C=C double bond, so more atoms can add on.' },
+      { n: 4, f: 'General formula of a chain alkene with one C=C, and the effect of each extra C=C or ring', b: 'CₙH₂ₙ. Starting from the alkane CₙH₂ₙ₊₂, each C=C bond or each ring removes 2 H atoms, so C₃H₆ could be propene or cyclopropane.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-1-revision-notes' },
+      { n: 5, f: 'Why can some alkenes form E/Z isomers?', b: 'Rotation about a C=C double bond is restricted. If each carbon of the C=C carries two different groups, those groups are fixed either on the same side (Z) or on opposite sides (E).', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-4-1-revision-notes' },
     ]),
     ...sub(`${P}alkenes`, `${P}3-3-4-2`, '3.3.4.2', [
       { n: 1, f: 'Electrophilic addition of HBr to an alkene: the three curly arrows', b: 'From the middle of the C=C to the Hδ+ of HBr; from the H–Br bond to Br; then from a lone pair on Br⁻ to the carbocation C⁺.' },
@@ -611,6 +643,8 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'How does high-resolution mass spectrometry identify a molecular formula?', b: 'Formulae with the same integer Mr have different precise masses. The m/z of the molecular ion to 4 decimal places is matched against the precise mass of each candidate formula.' },
       { n: 2, f: 'Molecular ion at m/z 90.0678: C₄H₁₀O₂ or C₃H₆O₃? (C 12.0000, H 1.0078, O 15.9949)', b: 'C₄H₁₀O₂: 48.0000 + 10.0780 + 31.9898 = 90.0678 (match).\nC₃H₆O₃: 36.0000 + 6.0468 + 47.9847 = 90.0315.' },
       { n: 3, f: 'What can mass spectrometry of the molecular ion not tell you?', b: 'The structure: many isomers share a molecular formula. IR, test-tube reactions or fingerprint comparison are needed to go further.' },
+      { n: 4, f: 'Molecular ion, M⁺', b: 'The ion formed when a molecule loses one electron. Its m/z equals the molecular mass, so a high-resolution mass spectrometer gives the precise molecular mass from it.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-2-revision-notes' },
+      { n: 5, f: 'For formulae with the same whole-number Mr, how do H, N and O atoms affect the precise mass?', b: 'Taking ¹²C as exactly 12.0000, more H and N push the precise mass up (¹H 1.0078, ¹⁴N 14.0031) and more O pulls it down (¹⁶O 15.9949).', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-6-2-revision-notes' },
     ]),
     ...sub(`${P}organic-analysis`, `${P}3-3-6-3`, '3.3.6.3', [
       { n: 1, f: 'IR absorptions: O–H in alcohols vs O–H in carboxylic acids', b: 'Alcohol O–H: broad, 3230–3550 cm⁻¹.\nAcid O–H: very broad, 2500–3000 cm⁻¹ (merges with C–H).' },
@@ -667,6 +701,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Carbon–carbon bond length in benzene', b: 'All six bonds are equal, with a length between a C–C single bond and a C=C double bond.' },
       { n: 3, f: 'How do enthalpies of hydrogenation show benzene is more stable than cyclohexa-1,3,5-triene?', b: 'Predicted ΔH for the triene = 3 × ΔH(cyclohexene). Benzene’s measured value is less exothermic. Both give cyclohexane, so benzene starts lower in energy: the difference is the delocalisation stabilisation.' },
       { n: 4, f: 'Why does benzene undergo substitution rather than addition?', b: 'Addition would destroy the delocalised ring and lose its extra stability. Substitution keeps the ring intact.' },
+      { n: 5, f: 'How is benzene represented, and why is the Kekulé structure rejected?', b: 'A hexagon with a circle inside, showing the delocalised ring. The Kekulé structure of alternating single and double bonds predicts unequal bond lengths and alkene-like addition reactions, neither of which is observed.' },
     ]),
     ...sub(`${P}aromatic-chemistry`, `${P}3-3-10-2`, '3.3.10.2', [
       { n: 1, f: 'Nitration of benzene: reagents, electrophile and its formation', b: 'Concentrated HNO₃ and concentrated H₂SO₄. Electrophile: NO₂⁺.\nHNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻\nProduct: nitrobenzene.' },
@@ -684,18 +719,21 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Two ways to make a primary aliphatic amine', b: 'Halogenoalkane + excess NH₃ in ethanol, heated in a sealed vessel (gives a mixture).\nReduce a nitrile, e.g. with H₂ and a nickel catalyst: RCN + 4[H] → RCH₂NH₂ (only the primary amine).' },
       { n: 3, f: 'Making an aromatic amine from a nitro compound', b: 'Reduce with tin and concentrated HCl, heat under reflux, then add NaOH to free the amine.\nC₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O' },
       { n: 4, f: 'Use of aromatic amines made by reducing nitro compounds', b: 'Manufacture of dyes.' },
+      { n: 5, f: 'Equation for making ethylamine from bromoethane and ammonia', b: 'CH₃CH₂Br + 2NH₃ → CH₃CH₂NH₂ + NH₄Br. The second ammonia molecule removes HBr as ammonium bromide; a large excess of NH₃ reduces further substitution.' },
     ]),
     ...sub(`${P}amines`, `${P}3-3-11-2`, '3.3.11.2', [
       { n: 1, f: 'Why are amines bases?', b: 'The lone pair on the nitrogen accepts a proton (H⁺).\nRNH₂ + H₂O ⇌ RNH₃⁺ + OH⁻' },
       { n: 2, f: 'Order of base strength: ammonia, primary aliphatic amines, primary aromatic amines', b: 'Primary aromatic amine < ammonia < primary aliphatic amine.' },
       { n: 3, f: 'Why is a primary aliphatic amine a stronger base than ammonia?', b: 'The alkyl group is electron-releasing, increasing the electron density on N, so the lone pair is more available to accept H⁺.' },
       { n: 4, f: 'Why is phenylamine a weaker base than ammonia?', b: 'The nitrogen lone pair is delocalised into the benzene ring, lowering the electron density on N, so it is less available to accept H⁺.' },
+      { n: 5, f: 'Product of ethylamine with hydrochloric acid', b: 'The salt ethylammonium chloride: CH₃CH₂NH₂ + HCl → CH₃CH₂NH₃⁺Cl⁻. The lone pair on the nitrogen accepts the proton.' },
     ]),
     ...sub(`${P}amines`, `${P}3-3-11-3`, '3.3.11.3', [
       { n: 1, f: 'Successive substitution of ammonia by halogenoalkanes', b: 'NH₃ → RNH₂ (primary) → R₂NH (secondary) → R₃N (tertiary) → R₄N⁺X⁻ (quaternary ammonium salt). Excess NH₃ favours the primary amine; excess halogenoalkane favours the quaternary salt.' },
       { n: 2, f: 'Why can a quaternary ammonium ion not act as a nucleophile or a base?', b: 'Its nitrogen has used its lone pair in four bonds, so it has no lone pair to donate.' },
       { n: 3, f: 'Cationic surfactants', b: 'Quaternary ammonium salts with a long hydrocarbon chain: a positive N⁺ head that interacts with water and a non-polar tail. Used in fabric softeners and hair conditioners.' },
       { n: 4, f: 'Product of an acyl chloride with a primary amine', b: 'An N-substituted amide, by nucleophilic addition–elimination. E.g. heptanoyl chloride + excess methylamine → N-methylheptanamide + methylammonium chloride.' },
+      { n: 5, f: 'Why can amines act as nucleophiles?', b: 'The nitrogen has a lone pair of electrons that it can donate to an electron-deficient (δ+) carbon, such as the carbon of a C–X bond in a halogenoalkane or the C=O carbon of an acyl chloride.' },
     ]),
 
     // 30 Polymers (3.3.12)
@@ -712,6 +750,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Products of hydrolysing a polyamide with acid and with alkali', b: 'Dilute acid, heat: dicarboxylic acid + diammonium salt.\nAqueous alkali, heat: dicarboxylate salt + diamine.' },
       { n: 3, f: 'Landfill vs incineration of waste polymers', b: 'Landfill: cheap, no sorting; but uses land, and polyalkenes last a very long time.\nIncineration: reduces volume, heat can generate electricity; but releases CO₂, and toxic gases such as HCl from chlorinated polymers must be removed.' },
       { n: 4, f: 'Advantages and disadvantages of recycling polymers', b: 'Conserves crude oil and energy, and reduces landfill. But collection, sorting by polymer type and cleaning cost money and energy, and mechanically recycled material is lower quality.' },
+      { n: 5, f: 'Biodegradable', b: 'Able to be broken down by natural processes, such as the action of micro-organisms, over time. Polyesters and polyamides are biodegradable; polyalkenes are not.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-12-2-revision-notes' },
     ]),
 
     // 31 Amino acids and proteins (3.3.13)
@@ -720,6 +759,7 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Zwitterion', b: 'A species with both a positive and a negative charge in the same molecule, neutral overall: ⁺H₃N–CH(R)–COO⁻.' },
       { n: 3, f: 'Form of an amino acid (simple R) in excess acid and in excess alkali', b: 'Excess acid: ⁺H₃N–CH(R)–COOH (charge +1).\nExcess alkali: H₂N–CH(R)–COO⁻ (charge −1).' },
       { n: 4, f: 'Formula and charge of glutamic acid, HOOC–CH₂CH₂–CH(NH₂)–COOH, in excess NaOH', b: '⁻OOC–CH₂CH₂–CH(NH₂)–COO⁻, charge −2 (the side-chain –COOH also reacts).' },
+      { n: 5, f: 'Why do amino acids have high melting points?', b: 'In the solid they exist as zwitterions, held together by strong ionic attractions between the ⁺NH₃ and COO⁻ groups of neighbouring molecules. Much energy is needed to separate them, and they often decompose.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-1-revision-notes' },
     ]),
     ...sub(`${P}amino-acids-and-proteins`, `${P}3-3-13-2`, '3.3.13.2', [
       { n: 1, f: 'Peptide link and how it forms', b: '–CO–NH–, formed by condensation of –COOH with –NH₂, eliminating water. n amino acids give (n − 1) links and lose (n − 1) H₂O.' },
@@ -732,6 +772,8 @@ export const DECK_OXFORDAQA_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Structure of cisplatin', b: 'cis-[Pt(NH₃)₂Cl₂]: square planar, platinum(II), with the two Cl⁻ ligands next to each other (at 90°).' },
       { n: 2, f: 'How does cisplatin act as an anticancer drug?', b: 'By ligand replacement: Cl⁻ ligands are replaced by nitrogen atoms in DNA, forming co-ordinate bonds to Pt. The distorted DNA cannot be copied, so the cell cannot divide.' },
       { n: 3, f: 'Adverse effects of cisplatin, and why they happen', b: 'It is not selective: it also binds to DNA in healthy cells. Side effects include kidney damage and hearing loss. Society weighs the benefits of a drug against its harm.' },
+      { n: 4, f: 'Why does it matter that the two chloride ligands in cisplatin are cis?', b: 'Both Cl⁻ ligands are replaced by nitrogen atoms on DNA, usually on guanine bases. Because they are adjacent, platinum binds to two nearby nitrogen atoms, which distorts the DNA so it cannot be copied.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-3-revision-notes' },
+      { n: 5, f: 'How is the harm from cisplatin reduced during treatment?', b: 'By using the lowest effective dose, giving it in cycles so healthy tissue can recover, combining it with other treatments and monitoring the patient.', src: 'oxfordaqa-a-level-chemistry-9620-oxfordaqa-a-level-chemistry-3-3-13-3-revision-notes' },
     ]),
 
     // 32 Organic synthesis (3.3.14; no subtopics)

@@ -40,7 +40,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
   syllabusCode: '3247 / 3248',
   syllabusSeries: '3247: 2027; 3248: 2027-2029',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'farheen-zehra', reviewedOn: '2026-11-15' },
   idMigration: {
     id: '3247-3248-subtopics-2026-11-20',
@@ -65,6 +65,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 2, f: '3247 Paper 1 Part 1 Reading: text and marks?', b: '25 marks. A non-literary text of roughly 400 words followed by comprehension questions of differing lengths.' },
       { n: 3, f: 'The four reading objectives R1 to R4 (3247)', b: 'R1 understand and convey information; R2 understand, order and present facts, ideas and opinions; R3 evaluate information and select what is relevant; R4 recognise implicit meanings and attitudes.' },
       { n: 4, f: 'Which objective tests inference and the writer\'s attitude?', b: 'R4: recognising implicit meanings and attitudes. "Why" questions need inference, so copying the text gives no credit; look at word choice for tone.' },
+      { n: 5, f: 'How should you answer a کیوں (why) question in 3247 Part 1 Reading?', b: 'Give the reason, not what happened, starting with کیونکہ or اس لیے کہ. A two-mark question often wants both a cause and its result.', src: 'cambridge-o-level-urdu-language-3247-paper-1-reading-comprehension-revision-notes' },
     ]),
     ...sub('fl-paper-1-reading-writing-3247', 'part-2-writing-3247', '2', [
       { n: 1, f: '3247 Paper 1 Part 2 Writing: what must you write?', b: 'One composition of 300-400 words, 25 marks, chosen from argumentative, discursive, descriptive and narrative titles.' },
@@ -83,6 +84,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 102, f: 'What does AO3 reward in 3247 Paper 2?', b: 'First-hand textual knowledge, literal and deeper meaning, how writers create effect through language, and an informed personal response.' },
       { n: 103, f: 'Part 1 Unseen Passage: can you learn it?', b: 'No. The extract (poetry or prose) is unseen, so you practise a skill: read unfamiliar extracts and say how the writer creates effect through word choice, imagery and structure, not only what it says.' },
       { n: 104, f: 'The four qualities the Paper 2 mark schemes reward', b: 'A personal, informed response; understanding beyond the literal meaning; explicit engagement with how effects are achieved; close, well-chosen textual reference rather than paraphrase. The top levels need sustained engagement with the writer\'s craft.' },
+      { n: 105, f: 'The analytical sentence for the 3247 Unseen Passage', b: 'Point, short quotation, technique, effect on the reader, then a link to the question or a deeper implication. Naming a device with no effect earns little.', src: 'cambridge-o-level-urdu-language-3247-paper-2-unseen-passage-revision-notes' },
     ]),
     ...sub('fl-paper-2-texts-3247', 'part-2-poetry-3247', '2', [
       { n: 101, f: 'Part 2 Poetry: what is prescribed and how many questions?', b: '10 ghazals and 3 nazms. You answer 1 of 2 essay questions.' },
@@ -106,6 +108,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 202, f: 'The five exercises of 3248 Paper 1 and their marks', b: '1 short-answer questions 8; 2 multiple matching 9; 3 note-making 9; 4 summary 10; 5 writing exercise 14. Total 50.' },
       { n: 203, f: '3248 Exercise 1 (8 marks): task?', b: 'Skim or gist-read a short functional text and answer short-answer questions with words or short phrases.' },
       { n: 204, f: 'Reading and Writing balance on 3248 Paper 1?', b: 'Reading carries roughly 60% of the marks and Writing roughly 40%. Paper 2 is almost entirely Writing, so the emphasis is reversed.' },
+      { n: 205, f: 'How long should a 3248 Exercise 1 answer be?', b: 'A single word or short phrase, never a whole copied sentence. Keep any condition (وردی میں طلبہ, not just طلبہ) and give the unit with a number (تین دن).', src: 'cambridge-o-level-urdu-language-3248-exercise-1-short-answer-questions-revision-notes' },
     ]),
     ...sub('sl-paper-1-reading-writing-3248', 'exercise-2-multiple-matching-3248', '2', [
       { n: 201, f: '3248 Exercise 2 (9 marks): task?', b: 'Multiple matching: match sentences to paragraphs. Match on meaning, since a shared word can appear in two paragraphs with different ideas.' },
@@ -142,11 +145,14 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 302, f: 'The four exercises of 3248 Paper 2 and their marks', b: '1 sentence transformation 5; 2 multiple-choice cloze 10; 3 extended writing 20; 4 translation 15. Exercises 3 and 4 carry 35 of the 50 marks.' },
       { n: 303, f: 'Exercise 1 (5 marks): what must a transformation preserve?', b: 'The original meaning exactly, while you change the required structure such as tense, voice or sentence type. Each sentence is worth a mark, with no partial credit cushion.' },
       { n: 304, f: 'Transform the tense: وہ کھانا کھاتا ہے', b: 'Simple past: اس نے کھانا کھایا (note نے and the verb agreeing with the object). Future: وہ کھانا کھائے گا. Question: کیا وہ کھانا کھاتا ہے؟ Negative: وہ کھانا نہیں کھاتا.' },
+      { n: 305, f: 'Change to the passive: استاد نے سبق پڑھایا', b: 'سبق پڑھایا گیا۔ The object becomes the subject, the participle takes گیا agreeing with it (masculine singular), and the doer استاد نے can be dropped.', src: 'cambridge-o-level-urdu-language-3248-exercise-1-sentence-transformation-revision-notes' },
     ]),
     ...sub('sl-paper-2-grammar-writing-translation-3248', 'exercise-2-multiple-choice-cloze-passage-3248', '2', [
       { n: 301, f: 'Exercise 2 (10 marks): which grammar points does the cloze test?', b: 'Verb conjugation, subject-verb agreement, comparatives, superlatives, parts of speech, nouns, prepositions, postpositions, articles and context-appropriate vocabulary.' },
       { n: 302, f: 'Why can a grammatically possible cloze option still be wrong?', b: 'It may fit the gap in isolation but not the passage. Always read the whole sentence around the gap before you choose.' },
       { n: 303, f: 'Comparative and superlative: علی احمد سے لمبا ہے', b: 'سے means than: Ali is taller than Ahmad. Superlative uses سب سے: سب سے لمبا لڑکا (the tallest boy), سب سے بڑا شہر (the biggest city).' },
+      { n: 304, f: 'Why لڑکی نے خط لکھا but لڑکے نے چائے پی?', b: 'With نے and an object without کو, the verb agrees with the object: خط is masculine, so لکھا; چائے is feminine, so پی. If the object takes کو, the verb is masculine singular.', src: 'cambridge-o-level-urdu-language-3248-exercise-2-multiple-choice-cloze-revision-notes' },
+      { n: 305, f: 'ایک، کوئی and کچھ in place of English articles', b: 'Urdu has no word for the. ایک is one particular, unnamed thing: ایک آدمی آیا. کوئی is any or some, often in questions and negatives: کوئی نہیں آیا. کچھ is some, with quantities and plurals: کچھ پانی.', src: 'cambridge-o-level-urdu-language-3248-exercise-2-multiple-choice-cloze-revision-notes' },
     ]),
     ...sub('sl-paper-2-grammar-writing-translation-3248', 'exercise-3-extended-writing-exercise-3248', '3', [
       { n: 301, f: 'Exercise 3 (20 marks): task and length?', b: 'Extended writing of about 200 words in continuous prose, for a purpose, format and audience set on the paper. Ignoring them caps marks whatever the accuracy.' },
@@ -159,6 +165,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_URDU_LANGUAGE: FlashcardDeck = {
       { n: 301, f: 'Exercise 4 (15 marks): task and the main trap?', b: 'Translate an English passage of about 150 words into natural Urdu. Word-for-word translation that sounds unnatural is marked below an accurate version that reads well.' },
       { n: 302, f: 'Translate: The book is on the table. / She wrote a letter to her brother.', b: 'کتاب میز پر ہے۔ / اس نے اپنے بھائی کو خط لکھا۔\nThe verb goes last, English prepositions become postpositions, and نے is needed with the transitive past.' },
       { n: 303, f: 'Where do candidates lose most translation marks?', b: 'On structure more than vocabulary: keeping English word order, missing gender and number agreement, and translating idioms word for word. Reread your Urdu as a standalone sentence.' },
+      { n: 304, f: 'Translate naturally: I am feeling cold. / I have a headache.', b: 'مجھے سردی لگ رہی ہے۔ / میرے سر میں درد ہے۔\nNatural Urdu often uses مجھے ... لگ رہی ہے where English says I feel or I have; a literal version loses marks.', src: 'cambridge-o-level-urdu-language-3248-exercise-4-translation-revision-notes' },
+      { n: 305, f: 'How do you translate an English idiom such as over the moon?', b: 'Translate the meaning, not the words: over the moon becomes بے حد خوش, and a piece of cake becomes بہت آسان کام.', src: 'cambridge-o-level-urdu-language-3248-exercise-4-translation-revision-notes' },
     ]),
   ],
 };

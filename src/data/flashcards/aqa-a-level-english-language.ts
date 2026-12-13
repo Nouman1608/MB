@@ -46,7 +46,7 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
   syllabusCode: '7702',
   syllabusSeries: 'For first teaching 2015',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Language, the individual and society (Paper 1)
     ...sub(P1, 'section-a-textual-variations-and-representations-7702', '3.1.1', [
@@ -92,17 +92,21 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'Name common word-formation processes in language change.', b: 'Borrowing, compounding, blending, affixation, conversion (a new word class), clipping, and acronyms or initialisms.' },
       { n: 3, f: 'What is standardisation in the history of English?', b: 'The process by which one variety became the accepted norm in spelling, grammar and vocabulary, helped by printing, dictionaries and grammars.' },
       { n: 4, f: 'How can language data such as corpora or frequency tables be used?', b: 'As evidence: describe the trend in usage over time or across groups, then link it to a plausible social or functional explanation.' },
+      { n: 5, f: 'Name three non-standard grammatical features used to describe dialect diversity.', b: 'Multiple negation (didn\'t do nothing), levelled BE (we was, it weren\'t) and non-standard past forms (I seen it). Another is the zero plural after numerals (five mile).', src: 'aqa-a-level-english-language-7702-methods-of-language-analysis-3-2-2-revision-notes' },
     ]),
     ...sub(P2, 'section-b-language-discourses-7702', '3.2.3', [
       { n: 1, f: 'What does Paper 2 Section B Question 3 require?', b: 'Analysis of two texts about a language issue (40 marks): how each writer uses language to present ideas, attitudes and opinions about language.' },
       { n: 2, f: 'What is a language discourse?', b: 'A way of talking and writing about language that carries attitudes and values, for example presenting change as decline or a dialect as inferior.' },
       { n: 3, f: 'Prescriptivism or descriptivism: what is the difference?', b: 'Prescriptivism sets rules for correct usage and treats deviation as error. Descriptivism records how language is actually used and treats variation and change as natural.' },
       { n: 4, f: 'What is a named debate worth having ready for Paper 2?', b: 'Two or three, such as prescriptivist against descriptivist attitudes to change, or whether a dialect or sociolect is unfairly stigmatised, to bring into any essay.' },
+      { n: 5, f: 'What is verbal hygiene?', b: 'Cameron\'s term for the urge to regulate and improve language. Texts about language often show it, for example in complaints about grammar or campaigns against particular words.', src: 'aqa-a-level-english-language-7702-section-b-language-discourses-revision-notes' },
     ]),
     ...sub(P2, 'writing-skills-7702', '3.2.4', [
       { n: 1, f: 'What does Paper 2 Question 4 (directed writing) require?', b: 'An opinion piece on a language issue for a specified audience, purpose and form (30 marks), assessed as writing as well as for its ideas about language.' },
       { n: 2, f: 'How should the directed writing differ from an essay?', b: 'It must follow the conventions of its form (such as an article) and engage a non-specialist reader, while conveying linguistic ideas accurately.' },
       { n: 3, f: 'What is the commonest timing error in Paper 2 Section B?', b: 'Spending too long on the 40-mark analysis and rushing the 30-mark directed writing.' },
+      { n: 4, f: 'What are hedging and attribution in the Paper 2 academic essay?', b: 'Hedging qualifies claims with words such as suggests, may or often. Attribution credits a named source, such as Trudgill found. Both mark writing as evidence-led and appropriately qualified.', src: 'aqa-a-level-english-language-7702-writing-skills-revision-notes' },
+      { n: 5, f: 'What is a standfirst, and why might the directed writing use one?', b: 'A short summary line under an article headline. Using form conventions such as a headline and standfirst shows control of the article form for a non-specialist audience.', src: 'aqa-a-level-english-language-7702-writing-skills-revision-notes' },
     ]),
 
     // 3 Language in action (NEA)
@@ -111,17 +115,21 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'What sections must a language investigation contain?', b: 'Introduction (reasons and aims), methodology (an evaluative account of data collection and approach), analysis, conclusion linked to the aim, references, and appendices with clean data.' },
       { n: 3, f: 'What makes a good investigation focus?', b: 'A narrow, specific question, such as the language of three adverts for one product rather than "advertising language", so every later stage has a clear boundary.' },
       { n: 4, f: 'What is the observer\'s paradox?', b: 'Observing or recording people changes how they speak, so natural data is hard to collect. Methodology should say how the investigation tried to reduce this.' },
+      { n: 5, f: 'Reliability or validity: what is the difference in a language investigation?', b: 'Reliability is how consistently the method would produce similar results. Validity is whether the method actually measures what the research question asks. A methodology should evaluate both.', src: 'aqa-a-level-english-language-7702-language-investigation-revision-notes' },
     ]),
     ...sub(NEA, 'original-writing-7702', '3.3.2', [
       { n: 1, f: 'What does the 7702 original writing task require?', b: 'One piece of 750 words in The Power of Persuasion, The Power of Storytelling or The Power of Information, plus a 750-word commentary.' },
       { n: 2, f: 'What is a style model, and how is it used?', b: 'A published text of the same type that you study and analyse in detail. The submission includes an annotated style model, and its analysis feeds the commentary.' },
       { n: 3, f: 'What should the original-writing commentary evaluate?', b: 'The style model, the writing process, and how effectively the final piece\'s language choices meet its audience and purpose.' },
+      { n: 4, f: 'What must the original writing folder contain?', b: 'A piece of original writing, an annotated style model, a reflective commentary, and references to paper and web-based sources. The piece and the commentary are worth 25 marks each.', src: 'aqa-a-level-english-language-7702-original-writing-revision-notes' },
+      { n: 5, f: 'What are redrafting and adaptation in original writing?', b: 'Redrafting is revising a draft for specific, explainable reasons. Adaptation is changing a technique borrowed from the style model to suit your own audience. Both give the commentary concrete choices to evaluate.', src: 'aqa-a-level-english-language-7702-original-writing-revision-notes' },
     ]),
     ...sub(NEA, 'methods-of-language-analysis-3-3-3-7702', '3.3.3', [
       { n: 1, f: 'What is prosody?', b: 'The features of speech beyond individual sounds: intonation, stress, pitch, pace, volume and pause. They signal emphasis, attitude and turn-taking.' },
       { n: 2, f: 'What is morphology?', b: 'The study of word structure: how morphemes (roots, prefixes, suffixes) combine, for example un-friend-ly. It explains both word formation and inflections such as -ed.' },
       { n: 3, f: 'What is cohesion in discourse?', b: 'The links that hold a text together, such as pronoun reference, repetition, connectives and lexical chains, so it reads as one connected whole.' },
       { n: 4, f: 'What is an adjacency pair?', b: 'Two linked turns in conversation where the first expects the second, such as question and answer or greeting and greeting.' },
+      { n: 5, f: 'Why normalise counts when coding language data?', b: 'Where data sets differ in size, raw counts mislead, so convert each count to a rate, such as per 100 turns or per 1,000 words, before comparing the sets.', src: 'aqa-a-level-english-language-7702-methods-of-language-analysis-3-3-3-revision-notes' },
     ]),
   ],
 };

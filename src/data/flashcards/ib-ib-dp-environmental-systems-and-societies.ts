@@ -73,7 +73,7 @@ export const DECK_IB_IB_DP_ENVIRONMENTAL_SYSTEMS_AND_SOCIETIES: FlashcardDeck = 
   syllabusCode: 'DP Environmental Systems and Societies',
   syllabusSeries: 'First assessment 2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Foundation
     ...sub(T1, `${P}-1-1`, '1.1', [
@@ -189,6 +189,7 @@ export const DECK_IB_IB_DP_ENVIRONMENTAL_SYSTEMS_AND_SOCIETIES: FlashcardDeck = 
       { n: 2, f: 'Why can a steady catch hide a collapsing fish stock?', b: 'If effort rises, the total catch can hold steady while CPUE falls. Falling CPUE with rising effort means a shrinking stock.' },
       { n: 3, f: 'Name four fishery controls and one limit of each', b: 'Quota: needs honest reporting; discards may rise.\nMesh size: does not cut overall effort.\nClosed season: effort may shift to other months.\nNo-take marine protected area: needs patrols; fishers lose grounds.' },
       { n: 4, f: 'What is the feed conversion ratio in aquaculture?', b: 'Feed mass ÷ increase in body mass (no units). A lower value means the farmed organism turns feed into body mass more efficiently. Aquaculture is not automatically sustainable: name its impacts.' },
+      { n: 5, f: 'A fish stock has K = 60 000 t and r = 0.5. What is its MSY, and at what stock size?', b: 'MSY = r × K ÷ 4 = 0.5 × 60 000 ÷ 4 = 7 500 t per year, taken when the stock is at K ÷ 2 = 30 000 t. Uncertain K and r are a reason to set catches below MSY.', src: 'ib-dp-environmental-systems-and-societies-4-3-revision-notes' },
     ]),
     ...sub(T4, `${P}-4-4`, '4.4', [
       { n: 1, f: 'Point versus non-point source pollution', b: 'Point: from one identifiable outlet, such as a pipe, which can be licensed and monitored.\nNon-point: from many diffuse sources, such as farm runoff, which is much harder to control.' },

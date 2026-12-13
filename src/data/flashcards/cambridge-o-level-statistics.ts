@@ -43,6 +43,11 @@ const DATA = 'o-level-statistics-data-collection-revision-notes';
 const SURV = 'cambridge-o-level-statistics-surveys-and-questionnaire-design-open-and-closed-revision-notes';
 const IX = 'o-level-statistics-4040-index-numbers-revision-notes';
 const TS = 'o-level-statistics-4040-time-series-moving-averages-revision-notes';
+const GIS = 'cambridge-o-level-statistics-4040-general-ideas-of-sampling-revision-notes';
+const CTF = 'cambridge-o-level-statistics-4040-classification-tabular-form-revision-notes';
+const IDT = 'cambridge-o-level-statistics-4040-interpretation-data-tabular-pictorial-diagrammatic-revision-notes';
+const CFT = 'cambridge-o-level-statistics-4040-cumulative-frequency-tabular-form-revision-notes';
+const LTR = 'cambridge-o-level-statistics-4040-linear-transformation-to-given-mean-and-sd-revision-notes';
 
 const T1 = 'data-and-its-collection-4040';
 const T2 = 'summary-representation-of-data-4040';
@@ -63,7 +68,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
   syllabusCode: '4040',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Data and its collection
     ...sub(T1, 'general-ideas-of-sampling-4040', '1.1', [
@@ -71,6 +76,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
       { n: 2, f: 'What are the advantages and disadvantages of a census compared with a sample?', b: 'A census covers every member, so it has no sampling error. It costs much more time and money and is often impractical for a large population. A sample is cheaper and quicker but has sampling error.' },
       { n: 3, f: 'Is a sample automatically inaccurate?', b: 'No. A sample has sampling error (chance differences from the population), which is different from bias (a systematic error in the method).' },
       { n: 4, f: 'Does a larger sample remove bias?', b: 'No. It reduces sampling error only. A biased method stays biased however large the sample is.' },
+      { n: 5, f: 'What is a representative sample, and how do you check one?', b: 'A sample with the same characteristics as the population in roughly the same proportions. Check by comparing the percentages in each group (age, gender, area) in the sample with those in the population.', src: GIS },
     ]),
     ...sub(T1, 'types-of-sampling-4040', '1.2', [
       { n: 1, f: 'What is simple random sampling?', b: 'Every member of the population has an equal chance of being chosen, for example by lottery or random numbers. It can still be unrepresentative by chance.' },
@@ -109,6 +115,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
       { n: 2, f: 'How do you find a missing entry in a two-way table?', b: 'Subtract from a row or column total, then check it the other way using the other direction. Row totals, column totals and the grand total must all agree.' },
       { n: 3, f: 'In a two-way table, 25 of the 36 Year 11 pupils walk. What percentage of Year 11 walk?', b: '25 ÷ 36 × 100 = 69.4% (1 d.p.). The base is the Year 11 row total, not the grand total.' },
       { n: 4, f: 'What is the difference between a frequency table and a two-way table?', b: 'A frequency table classifies data by one variable. A two-way table cross-classifies by two variables at once.' },
+      { n: 5, f: 'What should a well-designed statistical table include?', b: 'A title stating what, where and when; clear row and column headings; units in the headings; totals that agree; categories in a sensible order; and the source for secondary data.', src: CTF },
     ]),
     ...sub(T2, 'representation-pictorial-diagrammatic-4040', '2.2', [
       { n: 1, f: 'How do you read a frequency from a pie chart?', b: 'Frequency = (angle ÷ 360) × total.\nExample: a 135° sector in a pie chart of 80 people → 135 ÷ 360 × 80 = 30 people.' },
@@ -130,6 +137,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
       { n: 2, f: 'Two classes both have median 64. Class 1 has IQR 14 and Class 2 has IQR 24. Compare them', b: 'The typical pupil did equally well in both classes (same median). Class 1 is more consistent, because its IQR is smaller.' },
       { n: 3, f: 'Club X has 60 of 240 members in a quiz; Club Y has 24 of 80. Which has the higher participation?', b: 'X: 60 ÷ 240 = 25%. Y: 24 ÷ 80 = 30%. Club Y has the higher rate, though Club X has the larger number. With groups of different sizes, compare percentages.' },
       { n: 4, f: 'In a sectional bar chart (1 cm = 10 units), parts end at 4 cm and 6.5 cm. What is the second part?', b: '(6.5 − 4) × 10 = 25 units. Subtract the lower boundary from the upper one; do not read 6.5 cm as the part on its own.' },
+      { n: 5, f: 'A 75° sector of a pie chart represents 30 people. Find the total', b: '1° represents 30 ÷ 75 = 0.4 people, so the total is 360 × 0.4 = 144 people.', src: IDT },
     ]),
 
     // 3 Frequency distributions
@@ -156,6 +164,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
       { n: 2, f: 'How do you build a cumulative frequency table for grouped data?', b: 'Add each frequency to the running total and label each total with the upper class boundary. The last total must equal the total frequency.' },
       { n: 3, f: 'Cumulative frequencies at the ends of four classes are 3, 10, 24 and 30. Find the class frequencies', b: 'Subtract each cumulative frequency from the next: 3, 7, 14, 6. The first class keeps its value.' },
       { n: 4, f: 'What can you read from a cumulative frequency table without drawing a graph?', b: 'At a class boundary only: items up to it (read directly), between two boundaries (subtract), above it (total − cumulative frequency). Values between boundaries must be estimated.' },
+      { n: 5, f: 'Using a cumulative frequency table of whole-number data, how many values are at least k, and how many are more than k?', b: 'At least k: n − (cumulative frequency at k − 1).\nMore than k: n − (cumulative frequency at k).', src: CFT },
     ]),
     ...sub(T4, 'cumulative-frequency-graphical-form-4040', '4.2', [
       { n: 1, f: 'Where do you plot the points of a cumulative frequency graph?', b: 'At the upper class boundaries, starting with cumulative frequency 0 at the lower boundary of the first class.' },
@@ -210,6 +219,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_STATISTICS: FlashcardDeck = {
       { n: 2, f: 'Data with mean 55 and SD 8 are to have mean 100 and SD 20. Find the transformation', b: 'b = 20 ÷ 8 = 2.5. a = 100 − 2.5 × 55 = −37.5. So y = −37.5 + 2.5x.\nCheck: −37.5 + 137.5 = 100.' },
       { n: 3, f: 'Data with mean 20 and SD 5 are to have mean 50 and SD 10. Find y = a + bx', b: 'b = 10 ÷ 5 = 2. a = 50 − 2 × 20 = 10. So y = 10 + 2x.' },
       { n: 4, f: 'Data with mean 12 and SD 3 are to have mean 0 and SD 1. Find a and b', b: 'b = 1/3 and a = 0 − (1/3) × 12 = −4, so y = −4 + x/3. This is standardising the data.' },
+      { n: 5, f: 'Data with SD 4 are to have a variance of 36. What is b in y = a + bx?', b: 'Take the square root first: the target SD is √36 = 6. Then b = 6 ÷ 4 = 1.5. Using 36 as if it were the SD is a common error.', src: LTR },
     ]),
 
     // 7 Crude and standardised rates
