@@ -18,8 +18,9 @@
  * saved progress onto the new ids. Ids are permanent: add a card with the next
  * unused n in its block, never renumber.
  *
- * Written from Marlbridge's 9675 study guides and revision notes; no
- * revision-notes page maps to a single section, so every card is authored.
+ * Written from Marlbridge's 9675 study guides and revision notes. Every card
+ * is authored (no source), including those for sections that now have their
+ * own revision-notes pages.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
