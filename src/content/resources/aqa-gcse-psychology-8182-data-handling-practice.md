@@ -12,8 +12,6 @@ syllabusSeries: "first teaching 2017"
 order: 1.4
 syllabusTopics:
   - qualification: "gcse"
-    topic: "research-methods-8182"
-  - qualification: "gcse"
     topic: "data-handling-8182"
 description: "Original practice questions on 3.1.4.1 Data handling for AQA GCSE Psychology 8182: types of data, standard form, percentages, averages, frequency tables, graphs and normal distributions."
 author: "marlbridge-academic-team"
