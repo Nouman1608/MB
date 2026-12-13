@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-stats-3.2-study-guide"
 title: "Sampling Distributions for Sample Proportions: Study Guide (Statistics 3.2)"
-seoTitle: "Statistics 3.2 Sample Proportion Distributions Study Guide"
+seoTitle: "3.2 Sampling Distributions for Proportions: AP Statistics"
 description: "Find the mean and standard deviation of the sampling distribution of a sample proportion, check the random, 10% and large-counts conditions, and calculate and interpret normal probabilities."
+seoDescription: "3.2 Sampling Distributions for Sample Proportions, AP Statistics: mean, standard deviation, conditions and normal probabilities."
 course: "statistics"
 unit: 3
 topics: ["3.2"]

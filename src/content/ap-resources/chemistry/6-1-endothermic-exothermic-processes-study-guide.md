@@ -2,6 +2,8 @@
 resourceId: "mb-ap-chem-6.1-study-guide"
 title: "Endothermic and Exothermic Processes: Study Guide (Chemistry 6.1)"
 description: "Decide whether a heating, phase change, reaction or dissolving process is endothermic or exothermic, and justify the claim from temperature data and particle interactions."
+seoDescription: "6.1 Endothermic and Exothermic Processes, AP Chemistry: classify heating, phase changes, reactions and dissolving, and justify it from data."
+seoTitle: "6.1 Endothermic and Exothermic Processes: AP Chemistry Guide"
 course: "chemistry"
 unit: 6
 topics: ["6.1"]

@@ -2,6 +2,8 @@
 resourceId: "mb-ap-englit-4.1-study-guide"
 title: "Contrasting Characters: Study Guide (English Literature 4.1)"
 description: "A first-principles guide to how contrasting characters work in short fiction: what each stands for and what the contrast shows the reader, with two worked examples, common misconceptions and links to practice."
+seoDescription: "4.1 Contrasting Characters, AP English Literature: what each character stands for and what the contrast shows, with two worked examples."
+seoTitle: "4.1 Contrasting Characters: AP English Literature Guide"
 course: "english-literature-and-composition"
 unit: 4
 topics: ["4.1"]
