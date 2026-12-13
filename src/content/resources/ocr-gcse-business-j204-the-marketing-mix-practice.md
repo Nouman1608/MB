@@ -69,7 +69,7 @@ The bracketed marks in the answers show where creditworthy points sit. On the lo
 **1. (a)** **Price skimming** [1]. **[1]**
 **(b)** **Penetration pricing** [1]. **[1]**
 **(c)** **Competitor pricing** [1]. **[1]**
-*Examiner insight:* Skimming starts high and falls; penetration starts low to build market share. Learn all five methods in the specification: skimming, cost-plus, penetration, competitor and promotional.
+*Examiner insight:* Skimming starts high and falls; penetration starts low to build market share.
 
 **2.** **Invention** is creating a completely new product or idea that did not exist before [1]. **Innovation** is improving or changing an existing product or process, such as adding a feature [1]. **[2]**
 *Examiner insight:* Both terms need defining for a difference question. Innovation is far more common than invention.
@@ -79,18 +79,18 @@ The bracketed marks in the answers show where creditworthy points sit. On the lo
 *Examiner insight:* The promotional price is still above the £6.40 cost, so each bottle still covers its cost, by only 8p. Work out the reduction from the selling price, not the cost.
 
 **4.** (26 - 33) ÷ 33 × 100 [1] = **-21.2%** [1]. Sales are falling after levelling off, so the bottle is in **decline** [1]. **[3]**
-*Examiner insight:* A small rise from year 3 to year 4 suggests maturity. The fall that follows signals decline. Keep the minus sign for a fall.
+*Examiner insight:* The small rise from year 3 to year 4 suggests maturity; the fall that follows signals decline.
 
 **5. (a)** Any two from **price reductions**, **competitions**, **free samples** [1] [1]. **[2]**
 **(b)** The shop sells one product **at or below cost** to attract shoppers [1]. Once in the shop, they buy other full-price items, so total sales and profit rise [1]. **[2]**
-*Examiner insight:* The loss on one item is planned. The point is the extra spending it brings in.
+*Examiner insight:* The loss on one item is planned to bring in extra spending.
 
 **6. (a)** Year 1: 30 000 ÷ 250 000 × 100 = **12%** [1]. Year 2: 35 750 ÷ 275 000 × 100 = **13%** [1]. **[2]**
 **(b)** The market grew by 10%, but Brindle's sales grew by about 19.2% [1], so Brindle grew **faster than the market** and won customers from rivals, raising its share by one percentage point [1]. **[2]**
-*Examiner insight:* Rising sales alone do not prove a business is doing well. Compare its growth with the market's to see whether its share is rising or falling.
+*Examiner insight:* Compare the business's growth with the market's to see whether its share is rising or falling.
 
 **7.** A website can reach **customers anywhere in the country**, not just near the garden centre [1], so Brindle can sell to more people and keep the share of the price a shop would otherwise take [1]. **[2]**
-*Examiner insight:* Other valid points include selling at any hour and collecting customer data. Develop one advantage fully.
+*Examiner insight:* Selling at any hour is another valid point. Develop one advantage fully.
 
 **8.** A budget range needs a **low price** to suit price-conscious buyers [1]. That price only works if the product is simple and cheap to make and it is sold through **discount stores** where those buyers shop [1]. If Brindle promoted it with costly television adverts, costs would rise and the low price would no longer cover them, so the mix would not fit together [1]. **[3]**
 *Examiner insight:* Show how one P depends on another. A list of four Ps with no links is description, not analysis.
@@ -99,28 +99,24 @@ The bracketed marks in the answers show where creditworthy points sit. On the lo
 Penetration: rivals are expected **within a year**, so a low price could win customers before they arrive [1]. Young adults may be price-conscious, so a low price could build a large customer base [1]. Low profit per unit, though, means costs take longer to recover [1].
 Analysis: skimming profits may last only a year before rivals force the price down, while customers won through penetration may stay with the app [1].
 Judgement: Brindle should use **price skimming** at first, because no rival exists for now [1], but it should plan to lower the price before the rivals launch so that it keeps its customers [1]. **[9]**
-*Examiner insight:* Strong answers use the case details, such as the time before rivals copy and the target market, and reach a judgement that may combine both methods in sequence.
+*Examiner insight:* Use the case details, such as the time before rivals copy, and reach a judgement. It may combine both methods in sequence.
 
 ## Where marks are usually lost
 
 - Confusing price skimming with penetration pricing.
 - Calculating a promotional discount from the cost instead of the selling price.
 - Dropping the minus sign when sales fall.
-- Naming a product life cycle stage without using the data.
 - Treating rising sales as rising market share without checking the market.
 - Listing the four Ps without showing how they link.
 - Evaluating pricing methods with no final choice.
 
 ## Frequently asked questions
 
-**What pricing methods are in OCR GCSE Business?**
-Skimming, cost-plus, penetration, competitor and promotional pricing. You should know when each one suits a business and be able to calculate cost-plus and promotional prices.
-
 **How do you identify the stage of the product life cycle from data?**
 Calculate the change in sales between years. Fast rises suggest growth, small changes near the peak suggest maturity, and falling sales suggest decline.
 
 **What does "the four Ps work together" mean?**
-The product, price, promotion and place must send one consistent message to the target market. A luxury price with cheap packaging or a budget product with costly advertising would not fit.
+The product, price, promotion and place must send one consistent message to the target market. A luxury price with cheap packaging would not fit.
 
 ## More on this topic
 
