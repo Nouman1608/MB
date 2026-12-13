@@ -10,8 +10,8 @@
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 18384,
-      "NOT_ASSESSED": 1
+      "AUTOMATED_CHECK_COMPLETE": 18385,
+      "NOT_ASSESSED": 0
     },
     "scoreStatus": {
       "COMPLETE": 2,
@@ -31,24 +31,23 @@
     "needingRevision": 0,
     "withOpenHardStop": 0,
     "verificationKinds": {
-      "automatedStructuralPass": 17768,
+      "automatedStructuralPass": 17769,
       "automatedStructuralWarn": 620,
       "automatedStructuralFail": 2,
       "repositorySpecificationCheck": 784,
-      "accountableTeacherCredited": 18287,
+      "accountableTeacherCredited": 18322,
       "aiAssistedAssessmentCurrent": 2,
       "humanAssessmentCurrent": 0,
       "documentedTeacherVerification": 4,
       "finalApproval": 2
     },
     "ledgerOutcome": {
-      "": 1,
       "ARCHIVED": 23,
       "REPO_PARTIAL_UNVERIFIABLE": 154,
       "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17507,
-      "UNVERIFIED": 76
+      "TEACHER_CREDITED": 17542,
+      "UNVERIFIED": 42
     },
     "findingsOpenBySeverity": {
       "advisory": 2
@@ -60,12 +59,12 @@
     "riskTier": {
       "1": 2,
       "2": 2,
-      "3": 74,
+      "3": 40,
       "4": 154,
       "5": 218,
-      "6": 5974,
-      "7": 5531,
-      "8": 6436
+      "6": 6006,
+      "7": 5532,
+      "8": 6437
     },
     "searchMetadataCoverageClaims": {
       "NEEDS_REVIEW": 7,
@@ -88,8 +87,8 @@
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 2732,
-      "NOT_ASSESSED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 2733,
+      "NOT_ASSESSED": 0,
       "scored": 0
     },
     "cambridge": {
@@ -178,8 +177,8 @@
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1753,
-      "NOT_ASSESSED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 1754,
+      "NOT_ASSESSED": 0,
       "scored": 0
     },
     "ib-dp": {
@@ -257,8 +256,8 @@
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 1,
-      "AUTOMATED_CHECK_COMPLETE": 6065,
-      "NOT_ASSESSED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 6066,
+      "NOT_ASSESSED": 0,
       "scored": 1
     },
     "revision-notes": {
@@ -622,8 +621,8 @@
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 385,
-      "NOT_ASSESSED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 386,
+      "NOT_ASSESSED": 0,
       "scored": 0
     },
     "sociology": {

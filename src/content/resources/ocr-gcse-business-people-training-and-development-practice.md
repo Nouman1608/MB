@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "training-and-development-ocr-gcse-business"
 description: "Original practice questions with full answers on topic 3.6 of OCR GCSE Business J204: training methods, why businesses train and the benefits of staff development."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

@@ -17,6 +17,10 @@ syllabusTopics:
     subtopic: "rate-equations-subtopic-7405"
 description: "A study guide to AQA 7405 section 3.1.9.1: the rate equation, orders and the rate constant, calculations with units, the effect of temperature on k and the Arrhenius equation."
 author: "marlbridge-academic-team"
+reviewer: "nouman-ahmed"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to nouman-ahmed (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---
