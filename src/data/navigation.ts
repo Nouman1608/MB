@@ -15,6 +15,8 @@ export interface NavItem {
 export const primaryNav: readonly NavItem[] = [
   { label: 'Study resources', href: '/resources/' },
   { label: 'Tuition', href: '/tutoring/' },
+  { label: 'OxfordAQA', href: '/boards/oxfordaqa/' },
+  { label: 'SAT', href: '/programs/sat/' },
   { label: 'Pricing', href: '/pricing/' },
   { label: 'For Schools', href: '/schools/' },
   { label: 'About', href: '/about/' },
@@ -27,7 +29,8 @@ const SECTION_PREFIXES: Record<string, readonly string[]> = {
   '/tutoring/': ['/tutoring/', '/programs/', '/trial/'],
 };
 export const isCurrentSection = (href: string, pathname: string): boolean =>
-  (SECTION_PREFIXES[href] ?? [href]).some((p) => pathname.startsWith(p));
+  (SECTION_PREFIXES[href] ?? [href]).some((p) => pathname.startsWith(p)) &&
+  !primaryNav.some((item) => item.href !== href && pathname.startsWith(item.href));
 
 export const footerNav = {
   explore: [

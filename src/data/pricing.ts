@@ -413,7 +413,7 @@ export const PRICING_TERMS = {
    * is a fixed format; one-to-one length is fixed but the number of classes taken is
    * left to the student/family, so no fixed frequency is stated for it. */
   classFormat: {
-    group: '45 to 50 minutes per class, 3 classes a week, per subject.',
+    group: '50 minutes per class, 3 classes a week, per subject.',
     oneToOne: '1 hour per class. How many classes you take is up to you.',
   },
   /** Owner confirmed directly in chat, 2026-08-26 (D-043).
