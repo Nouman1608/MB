@@ -229,7 +229,7 @@ export const DECK_CAMBRIDGE_IGCSE_ENVIRONMENTAL_MANAGEMENT: FlashcardDeck = {
       { n: 5, f: 'Why do people live near volcanoes?', b: 'Fertile volcanic soils, geothermal energy, minerals and tourism.' },
     ]),
     ...sub(HAZ, 'tropical-cyclones-0680', '6.2', [
-      { n: 1, f: 'What conditions are needed for a tropical cyclone to form?', b: 'Warm ocean water of at least about 26.5 °C, and a position away from the equator so that the Earth’s rotation makes the system spin.' },
+      { n: 1, f: 'What conditions are needed for a tropical cyclone to form?', b: 'Ocean temperature of at least 27 °C (the 0680 syllabus figure; many textbooks quote about 26.5 °C), ocean depth of at least 60 m, and a position between 5° and 30° north or south of the Equator, so that the Earth’s rotation makes the system spin.' },
       { n: 2, f: 'Why do tropical cyclones weaken over land?', b: 'They lose their energy supply of warm, moist air from the ocean, which releases heat as it condenses.' },
       { n: 3, f: 'What is a storm surge, and why is it so dangerous?', b: 'A rise in sea level driven by strong winds and low pressure. It floods low-lying coasts rapidly and often causes the greatest loss of life.' },
       { n: 4, f: 'How can the impact of tropical cyclones be reduced?', b: 'Tracking by satellite and radar for warnings, evacuation plans, cyclone shelters, strengthened buildings, coastal defences, mangrove protection and education.' },
