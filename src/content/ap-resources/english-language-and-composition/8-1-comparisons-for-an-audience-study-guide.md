@@ -156,6 +156,36 @@ Another famous Washington image from the same speech, "Cast down your bucket whe
 - **"A comparison proves the point."** It persuades by resemblance; the resemblance can be challenged. A careful reader may point out what it hides.
 - **"An anecdote is evidence."** It illustrates or compares; it is not the same as representative data.
 
+## Worked example 3: when a comparison backfires
+
+**Task.** A writer (Marlbridge example) wants to persuade a parents' meeting that a school should add a ten-minute break to its long morning. The draft reads: "A school morning without a break is like a prison sentence with no exercise yard." Evaluate the comparison.
+
+**Step 1: name the two sides.** Subject: a long morning without a break. Familiar side: a prison sentence.
+
+**Step 2: ask whether the audience shares it.** Parents all understand the word prison, so the comparison is understood. But "shared" also means the audience accepts the framing.
+
+**Step 3: list what is transferred.** Confinement, lack of choice, a need for release. These support the argument for a break.
+
+**Step 4: list the risks.** Parents may feel the comparison insults teachers or the school, and it implies that pupils are punished. A hostile or neutral audience may stop listening, so the persuasion fails even though the idea is vivid.
+
+**Step 5: repair.** "A morning without a break is like a long meeting with no pause: after the first hour, people stop taking things in." This keeps the transfer (attention fades without rest) and avoids the offence. Most adults have sat through such a meeting, so it is shared and understood.
+
+## How this is examined
+
+Comparison appears in reading questions that ask how a writer relates an argument to an audience, and in writing tasks where you can use an analogy or anecdote of your own to strengthen a claim.
+
+- **Command words.** *Identify* means name the comparison and its form. *Explain* means say what is transferred to the subject and why the audience understands it. *Evaluate* means judge how well the comparison fits the audience and purpose, including what it hides.
+- **Typical trap.** Labelling the device ("this is a metaphor") and treating that as the answer. The mark is for the effect.
+- **Another trap.** Ignoring the audience. A comparison is good or poor only for a particular audience.
+- **What earns credit.** Naming both sides, stating what meaning moves across, and linking that to the writer's purpose.
+
+## Check yourself
+
+1. What are the two conditions for an effective comparison in an argument? *Answer: it relates the argument to the audience and it must be shared and understood by that audience.*
+2. Why is an analogy often the most argumentative form? *Answer: it matches two things point by point, so accepting the match commits the reader to the conclusion.*
+3. What can a comparison hide? *Answer: differences between the two sides that would weaken the resemblance.*
+4. Suggest a familiar side for explaining "a small delay spreads through a whole system" to commuters. *Answer: a single late train delaying every later connection.*
+
 ## Where this leads
 
 Topic 8.2 turns from images to individual words and sentence patterns: how diction and syntax shape the audience's view of the writer. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/8-1-comparisons-for-an-audience-practice/), revise with the [revision notes](/advanced-course-resources/english-language-and-composition/8-1-comparisons-for-an-audience-revision-notes/), check the [checklist](/advanced-course-resources/english-language-and-composition/8-1-comparisons-for-an-audience-checklist/), then read the [Topic 8.2 study guide](/advanced-course-resources/english-language-and-composition/8-2-diction-syntax-and-credibility-study-guide/). For emphasis and other style tools from Unit 7, revisit the [Topic 7.7 study guide](/advanced-course-resources/english-language-and-composition/7-7-design-features-for-emphasis-study-guide/).

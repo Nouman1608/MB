@@ -160,6 +160,36 @@ The two dashes set apart two parallel clauses ("fondly do we hope", "fervently d
 - **"Exclamation marks show enthusiasm, so more is better."** Overuse makes writing sound breathless; one in an essay is usually enough.
 - **"On the exam I must correct every error in a source."** The tasks ask you to explain what punctuation does, not to proofread.
 
+## Worked example 3: punctuation changes meaning
+
+**Task.** Show how punctuation alters the meaning and emphasis of the same words (examples written by Marlbridge).
+
+**Step 1: commas around a modifier.** Compare "The students who studied passed." with "The students, who studied, passed." In the first, "who studied" is essential: only the students who studied passed, so some others may not have. In the second, the commas make it extra information: all the students passed, and incidentally they studied.
+
+**Step 2: a hyphen.** "The committee reviewed twenty odd proposals" is unclear. With a hyphen, "twenty-odd proposals" means about twenty. A hyphen can decide whether a number or an adjective is meant.
+
+**Step 3: a colon against a dash.** "The result was clear: the bridge would close." The colon introduces an explanation calmly. "The result was clear—the bridge would close." The dash makes the announcement abrupt and dramatic. Both are correct; they create different tones.
+
+**Step 4: a semicolon.** "The bridge closed; the town waited." Joining the two clauses with a semicolon suggests a link, perhaps cause and effect, between them. Separating them with a full stop would present them as two independent events.
+
+**Step 5: conclude.** Each choice is legitimate, and each changes what the reader understands or feels. This is why the course asks you to explain a writer's punctuation as a purposeful choice and not merely as a rule.
+
+## How this is examined
+
+Reading questions may ask how a writer's punctuation or sentence conventions create emphasis, clarify an idea or shape tone. In writing, conventions are assessed only as part of the overall clarity of your prose.
+
+- **Command words.** *Identify* means name the mark and quote the sentence. *Explain* means say what the mark does to the reader's understanding or pace. *Evaluate* means judge whether the choice serves the purpose.
+- **Typical trap.** Defining the mark ("a dash is used for a break") rather than saying what it does in this sentence.
+- **Another trap.** Treating an error as a stylistic choice, or a deliberate choice as an error. Look for pattern and effect.
+- **What earns credit.** Quoting the exact punctuation in context, naming the function (clarify, organise, emphasise, supplement, tone) and tying it to the purpose.
+
+## Check yourself
+
+1. Why is "The vote was close, the council delayed" a problem? *Answer: it is a comma splice; a comma alone cannot join two independent clauses.*
+2. What does a dash usually do that parentheses do not? *Answer: it raises the volume of the added material, while parentheses lower it.*
+3. When does a colon follow a complete clause? *Answer: when it introduces a list, explanation or example, as in "Three groups were affected: ..."*
+4. Fix "The librarys books are old." *Answer: "The library's books are old."*
+
 ## Where this leads
 
 Topic 7.7 completes the unit with design features such as italics and boldface, which, like punctuation, shape emphasis. Practise with the [practice questions](/advanced-course-resources/english-language-and-composition/7-6-grammar-mechanics-and-punctuation-practice/), use the [revision notes](/advanced-course-resources/english-language-and-composition/7-6-grammar-mechanics-and-punctuation-revision-notes/) and the [checklist](/advanced-course-resources/english-language-and-composition/7-6-grammar-mechanics-and-punctuation-checklist/), and then read the [Topic 7.7 study guide](/advanced-course-resources/english-language-and-composition/7-7-design-features-for-emphasis-study-guide/). If joining clauses is still uncertain, revisit the [Topic 7.5 study guide](/advanced-course-resources/english-language-and-composition/7-5-coordination-and-subordination-study-guide/).

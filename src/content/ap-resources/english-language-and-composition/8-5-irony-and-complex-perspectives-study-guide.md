@@ -146,6 +146,38 @@ Look for the following. One signal alone may mislead; several together are stron
 - **"Irony is always funny."** It can be bitter, sad or angry; Swift's is not comic in effect.
 - **"One signal is enough."** A calm voice alone does not prove irony; several signals together do.
 
+## Worked example 3: telling irony from sincerity
+
+**Task.** Decide whether the passage below (written by Marlbridge) is ironic, and justify your answer.
+
+> "Our town has finally found a way to end litter: it has removed every bin. Residents are delighted. Nothing is left to overflow, and no one now has to look at a bin, only at the things that used to go in it. Commendably, the council describes the policy as a bold step towards a cleaner future."
+
+**Step 1: read for the surface claim.** The writer appears to praise a policy of removing bins.
+
+**Step 2: test the claim against common sense.** Removing bins does not end litter; it removes the place where litter goes. A reader who values clean streets cannot sincerely hold the surface view.
+
+**Step 3: gather the signals.** The sentence "no one now has to look at a bin, only at the things that used to go in it" is deadpan and exposes the flaw. "Residents are delighted" is an unsupported claim of the kind an official report makes. "Commendably" and "a bold step" use praise language for a failing policy.
+
+**Step 4: state the meaning.** The writer is criticising the council for solving a problem by hiding the means of dealing with it. The tone is mock-approving.
+
+**Step 5: consider the counter-reading.** Could the writer be sincere? Only if the town had a different reason for removing the bins, and the text offers none. Irony is the stronger reading because several signals agree.
+
+## How this is examined
+
+Questions about irony test whether you can read beyond the literal. You may be asked what attitude a writer holds, how a particular phrase creates tone, or how a perspective is complex rather than simple.
+
+- **Command words.** *Explain* means give the intended meaning and the signal that shows it. *Analyse* means show how several choices work together. *Evaluate* means judge how well irony serves the purpose for that audience.
+- **Typical trap.** Saying "the writer is being ironic" and stopping. You must name the signals and the intended meaning.
+- **Another trap.** Reading sincere praise as irony because the passage is cheerful. Look for a clash with values or with logic, not just a pleasant tone.
+- **What earns credit.** Quoting the specific words, separating the surface meaning from the intended meaning, and saying why the writer chose indirection for this audience.
+
+## Check yourself
+
+1. What is the difference between verbal irony and understatement? *Answer: verbal irony says the opposite of what is meant; understatement says less than the truth warrants.*
+2. Why is a calm voice describing something shocking a signal of irony? *Answer: the incongruity between tone and content invites the reader to look for another meaning.*
+3. Why does irony need an audience that shares the writer's values? *Answer: the effect depends on the reader noticing the clash, which requires the same expectations.*
+4. Write one sentence of understatement about a heavy storm. *Answer: for example, "It was a slightly damp afternoon" said during a flood.*
+
 ## Where this leads
 
 Topic 8.6 returns to the sentence, looking at modifiers and parenthetical elements, which writers use to qualify, clarify and interrupt. Practise now with the [practice questions](/advanced-course-resources/english-language-and-composition/8-5-irony-and-complex-perspectives-practice/), consult the [revision notes](/advanced-course-resources/english-language-and-composition/8-5-irony-and-complex-perspectives-revision-notes/) and [checklist](/advanced-course-resources/english-language-and-composition/8-5-irony-and-complex-perspectives-checklist/), then read the [Topic 8.6 study guide](/advanced-course-resources/english-language-and-composition/8-6-modifiers-and-parenthetical-elements-study-guide/). For a reminder of how tone arises from style, see the [Topic 8.4 study guide](/advanced-course-resources/english-language-and-composition/8-4-style-study-guide/).

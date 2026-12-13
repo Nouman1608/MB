@@ -149,6 +149,36 @@ The ending of *Frankenstein* leaves part of the conflict open. After Victor's de
 - **"Catharsis means a happy ending."** It is an emotional release, which may follow a tragic ending.
 - **"Describing the conflict is analysis."** Explain what it develops, what is at stake, and what its ending means.
 
+## Worked example 3: an internal conflict (written by Marlbridge)
+
+> Odile had the letter folded small in her coat pocket. If she posted it, the committee would learn that her brother had signed the false account, and the school he had worked for would lose its grant. If she kept it, Ravi would sit on the committee again in spring and no one would ever ask who had paid for his silence. She walked to the postbox, put her hand on the slot, and stood there until the lamp came on. Then she walked home the long way, past the school, and the letter went with her.
+
+**Step 1: identify the opposing forces.** Odile's loyalty to her brother (and the school that employs him) is set against her sense of fairness and the need for truth. Neither is a villain; both are values.
+
+**Step 2: say what is at stake.** If she posts the letter, she risks her brother's career and the school's funding. If she keeps it, she accepts a continued injustice and the reward for dishonesty.
+
+**Step 3: trace development.** The passage shows the conflict at its height: she goes to the postbox, then delays "until the lamp came on". The time that passes shows how evenly balanced the pull is. The letter "went with her", so the decision is deferred rather than made.
+
+**Step 4: check for unseen causes.** The false account, the paid silence and Ravi's earlier seat on the committee all happened before the passage. They are never dramatised, yet they create the pressure on Odile.
+
+**Step 5: explain the ending.** The conflict is not resolved. The writer leaves the letter in her pocket, and the reader is left holding the question of what Odile owes to her family against what she owes to the truth. A deferral can be more telling than a decision.
+
+## How this is examined
+
+Conflict questions ask what a conflict is, how it develops and what it contributes to the work's meaning. The strongest responses tie the conflict to values and to the ending.
+
+- **Command words.** *Identify* means name the opposing forces. *Explain* means say what each represents and what is at stake. *Analyse* means trace how events escalate or complicate the struggle and what the outcome suggests.
+- **Typical trap.** Summarising the plot as a series of arguments without naming what each side stands for.
+- **Another trap.** Saying "the conflict is resolved" without testing whether the central question is answered. Look for what is left open.
+- **What earns credit.** Naming the forces and what they represent, quoting a turning point and explaining what the ending, resolved or open, suggests.
+
+## Check yourself
+
+1. What are the four kinds of conflict in the table? *Answer: internal, interpersonal, social and circumstantial.*
+2. How can an unseen character cause conflict? *Answer: through earlier actions or influence that create pressure on characters who are present.*
+3. What is catharsis? *Answer: an emotional release after built-up tension, often at a resolution.*
+4. Why might a writer leave a conflict unresolved? *Answer: to leave the reader with the question the work has raised.*
+
 ## Where this leads
 
 Try the [practice questions](/advanced-course-resources/english-literature-and-composition/9-4-conflict-and-its-function-practice/), the [revision notes](/advanced-course-resources/english-literature-and-composition/9-4-conflict-and-its-function-revision-notes/) and the [checklist](/advanced-course-resources/english-literature-and-composition/9-4-conflict-and-its-function-checklist/). Next, [Topic 9.5](/advanced-course-resources/english-literature-and-composition/9-5-details-diction-and-syntax-that-reveal-perspective-study-guide/) turns to the narrator or character through whom a conflict is seen.
