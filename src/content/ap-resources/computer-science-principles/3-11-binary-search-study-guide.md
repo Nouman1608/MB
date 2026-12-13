@@ -164,6 +164,48 @@ Binary search therefore gives wrong answers on unsorted data. If the data is uns
 - **"Doubling the list size doubles the checks."** For binary search it adds only one check.
 
 
+## Worked example 3: a search that fails
+
+Binary search must also be able to report that a value is **not** in the list. Search the sorted list `[2, 5, 9, 14, 20, 27, 33]` (seven values at positions 1 to 7) for the target **6**.
+
+| Check | Live positions | Middle position | Value there | Compare with 6 | Action |
+|---|---|---|---|---|---|
+| 1 | 1–7 | 4 | 14 | 6 < 14 | Keep the lower part (1–3) |
+| 2 | 1–3 | 2 | 5 | 5 < 6 | Keep the upper part (3) |
+| 3 | 3–3 | 3 | 9 | 6 < 9 | Keep the lower part: nothing remains |
+
+**Step 1.** Write the live positions before every check. The first check looks at position 4, because 4 is the middle of 1 to 7.
+
+**Step 2.** After seeing 14, discard position 4 and everything above it. Only positions 1 to 3 remain, and the middle of those is position 2.
+
+**Step 3.** The value 5 is too small, so discard positions 1 and 2. Only position 3 remains, holding 9. Since 6 is below 9 there is nothing left to search.
+
+**Step 4. Conclude.** When no positions remain, the search ends with "not found". It took three checks, which equals the greatest possible number for seven values (2 × 2 × 2 − 1 = 7, so three checks are enough). Running the earlier code on this list returns position 0 after 3 checks, which matches.
+
+**Check.** Linear search for the missing value 6 would examine values until it passed 5, or all seven if it did not use the sorted order. A failed binary search costs no more than a successful one in the worst case.
+
+**Even numbers of live items.** When the live part has an even number of values, there are two middle values. The code above takes the lower of the two. Always follow whatever convention the question gives you.
+
+## How this is examined
+
+Binary search questions are usually short. You might be asked which of two lists a binary search could be used on, how many checks are needed at most for a list of a stated size, or which values are examined for a given target in a small sorted list. Command words are "determine", "state" and "identify". Some questions compare binary search with linear search and ask you to justify a choice.
+
+For list-size questions, double 1, 2, 4, 8 and so on until you pass the size, counting the doublings. For example, 100 items give 7, because 2 to the power 7 is 128, which is the first power above 100. For trace questions, write the live positions, the middle position and the value found, one row per check, exactly as in the tables above.
+
+Typical traps:
+
+- **Forgetting the sorted condition.** Before anything else, check that the list is in order. If it is not, binary search cannot be used.
+- **Counting halvings instead of checks.** The final check on the last remaining value also counts.
+- **Keeping the middle value.** After a check the middle element is eliminated along with the wrong half.
+- **Claiming it is always faster.** It is faster in the worst case on large sorted data, not for every target.
+
+## Check yourself
+
+1. What is the greatest number of checks binary search needs for 31 sorted items? *Answer: 5, because 2 to the power 5 minus 1 is 31.*
+2. A sorted list doubles from 1,000 to 2,000 items. How many more checks might binary search need? *Answer: one more, 11 instead of 10.*
+3. Can binary search be used on `[4, 8, 8, 9]`? *Answer: yes, the list is in order.*
+4. Can it be used on `[4, 9, 8, 12]`? *Answer: no, the list is not in order.*
+
 ## Where this leads
 
 Binary search is your first example of an algorithm whose cost grows slowly as the data grows. Topic 3.17 builds on this idea by comparing algorithms by how many steps they take as the input gets bigger.

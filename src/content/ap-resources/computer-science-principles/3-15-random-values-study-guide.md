@@ -155,6 +155,42 @@ The conversion is where thinking happens. For a yes/no event, choose a range who
 - **"One run that works shows the code is correct."** Random code must be tested repeatedly and for every possible value.
 
 
+## Worked example 3: writing expressions for a stated set of values
+
+Some questions give you a set of results and ask for an expression that produces exactly those results, each equally likely. The method is to start with a call that makes the counting numbers, then use arithmetic to reshape them.
+
+**Task A. One of 5, 10, 15, 20 or 25.** There are five results, so start with `RANDOM(1, 5)`, which gives 1 to 5. Multiplying by 5 gives `5 * RANDOM(1, 5)`, whose possible results are 5, 10, 15, 20 and 25. Each is equally likely, with probability 1/5.
+
+**Task B. An even number from 2 to 20.** There are ten results, so use `RANDOM(1, 10)` and double it: `2 * RANDOM(1, 10)` gives 2, 4, 6, up to 20.
+
+**Task C. A number from 10 to 19.** Either `RANDOM(10, 19)` or `RANDOM(0, 9) + 10` works. Both give the ten integers 10 to 19, each with probability 1/10.
+
+**Task D. A trap.** Would `RANDOM(5, 25)` produce the answer to Task A? No. It can return every integer from 5 to 25, including 6, 7 and 8. Matching the first and last values is not enough; the *gaps* between values must match as well, and only a multiplier produces a gap.
+
+**Check.** For each expression, list every value `RANDOM` can return, apply the arithmetic to each one, and compare the final list with the target set. In Task A the list is 1, 2, 3, 4, 5, which becomes 5, 10, 15, 20, 25 ✓.
+
+**A fair spinner.** A spinner has eight equal sectors numbered 1 to 8, and a program picks a sector with `RANDOM(1, 8)`. The chance of landing on 1 or 2 is two out of eight, or 25%. To make an event with probability 3/8 you would test `RANDOM(1, 8) ≤ 3`.
+
+## How this is examined
+
+Random-value questions ask you to list or count the possible results of an expression, to choose an expression that produces a given set of values, or to work out the chance of an event from a condition on `RANDOM`. The command words are "determine", "state" and "which of the following". A written question may ask why running a program once does not show that it works.
+
+Method: list what a single call can return, apply the arithmetic one value at a time, and then judge likelihood. A single call gives equally likely values, but a sum of two calls, or a MOD that groups values unevenly, may not. Check the end values, since both are included.
+
+Typical traps:
+
+- **Counting `b - a`.** The count is `b - a + 1`.
+- **Multiplier versus range.** `5 * RANDOM(1, 5)` and `RANDOM(5, 25)` are different.
+- **Index out of range.** When choosing from a list, the upper limit must be `LENGTH` of the list.
+- **Treating one run as proof.** Random code is tested many times, and every possible value is handled.
+
+## Check yourself
+
+1. How many values can `RANDOM(4, 9)` return? *Answer: 6, because 9 − 4 + 1 = 6.*
+2. What are the possible results of `RANDOM(1, 3) * 2 + 1`? *Answer: 3, 5 and 7.*
+3. Write a test that is true with probability one in five. *Answer: `RANDOM(1, 5) = 1`.*
+4. Why test a random program many times? *Answer: one run shows only one of the possible outcomes, so errors on other values could remain hidden.*
+
 ## Where this leads
 
 Next, Topic 3.16 uses random values to build simulations: abstract models of real situations whose results vary from run to run, so you can learn from them without the real world.

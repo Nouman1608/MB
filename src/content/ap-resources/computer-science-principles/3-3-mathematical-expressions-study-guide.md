@@ -195,6 +195,57 @@ Anywhere a value can appear, a variable or procedure call can appear instead. If
 - **"`n MOD 2 = 1` is true for negative odd numbers too."** The course only defines MOD for `a ≥ 0` and `b > 0`; do not use it outside that range.
 
 
+## Worked example 3: adding the digits of a number
+
+A common task is to split a number into its digits using only MOD and the arithmetic operators. Find the sum of the digits of 275.
+
+```text
+n ← 275
+ones ← n MOD 10
+rest ← (n - ones) / 10
+tens ← rest MOD 10
+hundreds ← (rest - tens) / 10
+DISPLAY(ones + tens + hundreds)
+```
+
+Output: `14`
+
+| Line | Variable | Calculation | Value |
+|---|---|---|---|
+| 2 | `ones` | 275 MOD 10: ten fits 27 times (270), remainder 5 | 5 |
+| 3 | `rest` | (275 − 5) / 10 = 270 / 10 | 27 |
+| 4 | `tens` | 27 MOD 10: remainder 7 | 7 |
+| 5 | `hundreds` | (27 − 7) / 10 = 20 / 10 | 2 |
+| 6 | displayed | 5 + 7 + 2 | 14 |
+
+**Step 1.** `MOD 10` always picks out the last digit, as the table earlier showed.
+
+**Step 2.** Subtracting that digit and dividing by 10 removes it, leaving 27. Subtracting first guarantees an exact division, so there is no decimal part.
+
+**Step 3.** Repeat on the shorter number. Applying the same two steps again gives the tens digit 7 and leaves 2, which is already the hundreds digit.
+
+**Check.** Rebuild the number from its digits: 2 × 100 + 7 × 10 + 5 = 275 ✓.
+
+## How this is examined
+
+Expression questions ask for the value of an expression or of a variable after a few assignments. Many involve MOD, so expect to apply it to a small number, to decide whether a condition such as `n MOD 3 = 0` is true, or to explain what a short segment does in general, for example "it tells you whether a number is even". Command words are "determine" and "state", with an occasional "describe the purpose".
+
+Write each step of the evaluation on its own line, replacing the part you have done with its value. That is the quickest way to avoid precedence mistakes, and it shows working if the question asks for it. For MOD, state how many whole copies fit and what is left over.
+
+Typical traps:
+
+- **MOD treated as division.** The result is the remainder only.
+- **Left to right.** `12 / 4 * 3` is 9. Same-precedence operators are never reordered.
+- **Decimals from `/`.** `7 / 2` is 3.5, so plan for it if you need a whole number.
+- **Reusing one variable.** In `x ← x MOD 10`, the old value of `x` is used and then replaced.
+
+## Check yourself
+
+1. What is `29 MOD 7`? *Answer: 1, because seven fits four times (28) with 1 left over.*
+2. What is `8 + 6 / 3 * 2 MOD 3`? *Answer: 6 / 3 is 2, then 2 * 2 is 4, then 4 MOD 3 is 1, so the result is 9.*
+3. Write a test for "`n` is a multiple of 6". *Answer: `n MOD 6 = 0`.*
+4. A shift starts at 22 on a 24-hour clock and lasts 5 hours. What hour does it end? *Answer: (22 + 5) MOD 24 = 3.*
+
 ## Where this leads
 
 MOD patterns appear again in conditionals (Topic 3.6, even or odd branches), in the "divisible by" algorithms of Topic 3.9 and in loops that process every digit or every n-th item (Topic 3.8).

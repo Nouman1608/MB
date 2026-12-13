@@ -186,6 +186,49 @@ Think of problems in three groups. **Solvable in reasonable time**: an algorithm
 - **"Testing a program on many inputs proves that it halts."** It shows only that those runs stopped.
 
 
+## Worked example 3: can we tell whether a particular program stops?
+
+Because the halting problem is undecidable in general, you might think that nothing can ever be said about whether a program stops. That is not the claim. Individual programs often can be analysed, and doing so shows exactly what the theorem leaves open. Consider this loop, in which `n` is a whole number given at the start.
+
+```text
+REPEAT UNTIL(n = 0)
+{
+  n ← n - 3
+}
+```
+
+**Case 1: `n` is 9.** The values are 9, 6, 3, 0. The condition becomes true after three passes, so the program stops.
+
+**Case 2: `n` is 10.** The values are 10, 7, 4, 1, −2, −5, and so on. Each pass lowers `n` by 3, and 10 is not a multiple of 3, so the values step over 0 without ever equalling it. The condition is never true and the program never stops.
+
+**Case 3: the pattern.** The loop stops exactly when `n` is a non-negative multiple of 3. We have just given a short argument that settles every starting value for this one program.
+
+Compare this with a different program: `isSorted` from earlier. It counts `i` upward by 1 on every pass and stops when `i` reaches `LENGTH(aList)`, so it halts for every list. A short argument covers every input.
+
+**What this shows.** For these particular programs we can decide halting by reasoning. The theorem says something about the *general* problem: no single algorithm can do this correctly for **every** program and **every** input. Programs like the 3n + 1 loop, whose behaviour is not settled by any known argument, show why a general method cannot simply look for a pattern.
+
+**Check.** Do not mix up "this program's halting is hard to decide" with "the halting problem is undecidable". The first is about one program; the second is about the existence of a universal checker.
+
+## How this is examined
+
+Questions on this topic are mostly conceptual. You may be asked to classify a problem as decidable, undecidable or decidable but slow, to define "undecidable problem" in a sentence, or to judge a statement such as "a faster computer could solve the halting problem". Command words are "state", "explain" and "which of the following". Questions rarely ask for code.
+
+For a definition, use the key idea: **no algorithm can be constructed that is always capable of providing a correct yes-or-no answer**. For a classification, ask two questions in order. First, does an algorithm exist that is correct for every input? If not, the problem is undecidable. If so, does it finish in a reasonable time? If not, it is decidable but impractical.
+
+Typical traps:
+
+- **Speed versus existence.** "Takes billions of years" is about time. "No algorithm exists" is about undecidability.
+- **Instances versus the whole problem.** Saying some programs can be shown to halt does not make the halting problem decidable.
+- **Testing as proof.** Running a program and seeing it stop proves only that this run stopped.
+- **Overclaiming.** Undecidable does not mean useless tools cannot exist; it means no tool is correct for every case.
+
+## Check yourself
+
+1. Is "Is `n` greater than 100?" decidable? *Answer: yes, a single comparison answers it for every number.*
+2. Give a one-sentence definition of an undecidable problem. *Answer: a decision problem for which no algorithm can be constructed that always gives the correct yes-or-no answer.*
+3. A route-planning problem takes far too long for 60 towns, but an algorithm exists. Is it undecidable? *Answer: no, it is decidable but impractical.*
+4. Why can a faster computer not decide the halting problem? *Answer: the obstacle is that no algorithm exists, not how quickly one would run.*
+
 ## Where this leads
 
 That completes Unit 3. Next, take the Unit 3 diagnostic to see which topics to revisit, then work through the Unit 3 review, which mixes ideas from every topic in the unit.

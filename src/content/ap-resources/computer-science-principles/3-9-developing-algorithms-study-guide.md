@@ -225,6 +225,62 @@ Different algorithms can be developed to solve the same problem. When you compar
 - **"A conditional and a Boolean expression are unrelated."** Some conditionals can be written as an equivalent Boolean expression and vice versa.
 
 
+## Worked example 3: modifying a standard algorithm
+
+Suppose a teacher wants the total of only those quiz marks that are multiples of 3, perhaps because they are being used as bonus tokens. There is no need to invent anything new. Start from the standard sum algorithm and add a selection.
+
+```text
+nums ← [4, 9, 12, 7, 15, 3]
+total ← 0
+FOR EACH n IN nums
+{
+  IF(n MOD 3 = 0)
+  {
+    total ← total + n
+  }
+}
+DISPLAY(total)
+```
+
+Output: `39`
+
+| `n` | `n MOD 3` | Added? | `total` afterwards |
+|---|---|---|---|
+| 4 | 1 | no | 0 |
+| 9 | 0 | yes | 9 |
+| 12 | 0 | yes | 21 |
+| 7 | 1 | no | 21 |
+| 15 | 0 | yes | 36 |
+| 3 | 0 | yes | 39 |
+
+**Step 1. Identify the parts.** The plain sum algorithm is a traversal that adds every item to a running total. The divisibility test `n MOD 3 = 0` is another standard algorithm from this unit.
+
+**Step 2. Combine them.** Put the test inside the loop so that the addition happens only for items that pass. Nothing else in the sum algorithm needs to change.
+
+**Step 3. Test special cases.** If no item is a multiple of 3, the IF never runs and the display is 0, which is the correct total of nothing. If every item is a multiple of 3, the code behaves exactly like the plain sum.
+
+**Check.** 9 + 12 + 15 + 3 = 39 ✓. The values 4 and 7 were correctly skipped. Because both parts were already trusted, a wrong answer would point at the way they were joined, which is the benefit of reusing known algorithms.
+
+## How this is examined
+
+Algorithm questions often show two or three short segments and ask which of them produce the same result, which one correctly completes a task, or how a segment could be changed to do something slightly different. Command words are "determine", "which of the following" and "explain why". You may also be asked to describe in words what an algorithm does, without using any code terms.
+
+To compare algorithms, do not trust appearance. Choose inputs that test each path, with particular attention to ties, boundaries and the case where nothing satisfies a condition. If you find one input on which two algorithms differ, they are not equivalent, and that one example is a complete answer. To claim that they *are* equivalent, you need an argument that covers all inputs, such as "both copy the value of the condition into the variable".
+
+Typical traps:
+
+- **Two IFs versus IF with ELSE.** The second IF is still tested after the first one has run.
+- **Strict versus inclusive comparison.** `>` and `≥` differ only on equal values, so test those.
+- **Unchanged starting value.** If neither branch assigns, the variable keeps whatever it held before.
+- **Calling it "faster" without evidence.** Equivalent algorithms can still differ in clarity and speed.
+
+## Check yourself
+
+1. Name the three ways the course says an algorithm can be created. *Answer: from an idea, by combining existing algorithms, and by modifying an existing algorithm.*
+2. One algorithm uses `IF(x ≥ y) { big ← x } ELSE { big ← y }`, another uses `>` in place of `≥`. Do they give the same value for `big`? *Answer: yes. When x equals y both store the same number.*
+3. Write the expression equivalent to `IF(a < b) { r ← true } ELSE { r ← false }`. *Answer: `r ← (a < b)`.*
+4. Why is a single passing test not enough to show two algorithms are equivalent? *Answer: they might differ on another input, so the cases must be reasoned through.*
+
 ## Where this leads
 
 Algorithms are the cargo that procedures carry: in Topics 3.12 and 3.13 you will wrap algorithms such as "largest of three" in procedures with parameters, and in Topic 3.17 you will ask not just whether an algorithm is correct but how long it takes.

@@ -183,6 +183,52 @@ The two right-hand columns match in all four rows, so the expressions are equiva
 - **"`=` assigns."** In a Boolean expression `=` compares. Assignment is `←`.
 
 
+## Worked example 3: reading a Boolean condition from a table
+
+Boolean questions often hide the evaluation inside a small data table. A school library lets a member borrow a book if the member has no fines and either holds a staff card or is under 16 with a parent's permission. Written in the course notation:
+
+`fines = 0 AND (staff = true OR (age < 16 AND permission = true))`
+
+Evaluate it for each member.
+
+| Member | `fines` | `staff` | `age` | `permission` | Result |
+|---|---|---|---|---|---|
+| Ana | 0 | false | 14 | true | true |
+| Ben | 0 | false | 14 | false | false |
+| Cara | 3 | true | 40 | false | false |
+| Dev | 0 | true | 40 | false | true |
+
+**Step 1. Evaluate the inner bracket first.** For Ana, `age < 16` is true and `permission = true` is true, so the inner AND is true.
+
+**Step 2. Evaluate the OR.** Ana is not staff, but the inner bracket is true, so `staff = true OR (...)` is true.
+
+**Step 3. Apply the outer AND.** `fines = 0` is true for Ana, so the whole expression is true.
+
+**Step 4. Repeat for the others.** Ben's inner bracket is false because he has no permission, and he is not staff, so the OR is false and the whole expression is false. Cara has fines, so `fines = 0` is false and the whole AND is false, even though she is staff. Dev has no fines and is staff, so the OR is true without needing the age test.
+
+**Check.** The only way to borrow is to pass the fines test *and* one of the two routes. Cara shows why: a failed AND part defeats everything else.
+
+## How this is examined
+
+Boolean questions are short but unforgiving. Typical forms are: evaluate an expression for given values; choose the expression that matches a description in words; decide whether two expressions are equivalent; or find the input values that make a condition true. The command words are "determine" and "state" for evaluation, and "explain" when you must say why two expressions differ.
+
+A reliable approach is to write the value of every small comparison before combining anything. For description-to-expression questions, check your choice by testing a value at each boundary. For a range, test the two ends and one value just outside each end. For "at least one" and "both" wording, ask whether the sentence means OR or AND, then try a case where only one part is true.
+
+Traps worth practising:
+
+- **Boundary values.** "At least 18" is `≥ 18`, while "more than 18" is `> 18`.
+- **Negating a compound.** "Not (cold and wet)" means "not cold or not wet". A student who writes "not cold and not wet" has changed the meaning.
+- **A shared variable.** In `x > 2 AND x < 6`, both comparisons refer to the same `x`. Evaluate with one value of `x` at a time.
+
+Original example: `NOT(score ≥ 50 OR bonus = true)` is true only when `score < 50` and `bonus` is not true, because De Morgan's law turns the negated OR into an AND of two negations.
+
+## Check yourself
+
+1. What is the value of `NOT(true AND false)`? *Answer: true.*
+2. Is `6 ≤ 6 AND 6 ≠ 7` true or false? *Answer: true, because both parts are true.*
+3. Write "`n` is outside the range 10 to 20 inclusive". *Answer: `n < 10 OR n > 20`.*
+4. For which values of `p` and `q` is `p OR q` false? *Answer: only when both are false.*
+
 ## Where this leads
 
 Boolean expressions are the conditions inside IF statements (Topic 3.6, then nested in Topic 3.7), the stopping tests of REPEAT UNTIL loops (Topic 3.8), and the building blocks of equivalent algorithms in Topic 3.9.
