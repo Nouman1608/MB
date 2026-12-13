@@ -9,6 +9,9 @@
  * 3. otherwise the course-first form with the short type, over 60 characters (owner, 29 Nov 2026);
  *    titles that do not follow the pattern keep the full title with "AP " in front.
  * Every result starts with "AP" (audit 3, item 28): titles over 60 characters are accepted (D-529).
+ * D-568 (14 Dec 2026): the one exception is a hand-written seoTitle that leads with the topic
+ * number and still names the AP course ("4.4 Introduction to Related Rates: AP Calculus AB
+ * Guide"), which is how AP students search. It is used exactly as written.
  * The on-page heading always stays the full title.
  */
 const SHORT_TYPE: Record<string, string> = {
@@ -25,11 +28,14 @@ const PATTERN = /^(.*): ([A-Z][\w ]+?) \((.+?) ((?:Unit )?\d+(?:\.\d+)?)\)$/;
 
 export const SEARCH_TITLE_MAX = 60;
 
+/** D-568: "<n.n> <Topic>: AP <Course> ..." is already a complete title. */
+const TOPIC_FIRST = /^\d+\.\d+ .+\bAP\b/;
+
 /** Audit 3 item 28: every AP search title starts with "AP" (hand-written seoTitles and fallbacks included). */
 const withAp = (t: string): string => (/^AP\b/.test(t) ? t : `AP ${t}`);
 
 export function apSearchTitle(title: string, seoTitle?: string): string {
-  if (seoTitle) return withAp(seoTitle);
+  if (seoTitle) return TOPIC_FIRST.test(seoTitle) ? seoTitle : withAp(seoTitle);
   const m = PATTERN.exec(title);
   if (m) {
     const [, topic, type, course, num] = m;
