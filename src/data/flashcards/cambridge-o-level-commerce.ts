@@ -45,7 +45,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
   syllabusCode: '7100',
   syllabusSeries: '2026-2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
   idMigration: {
@@ -105,6 +105,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Which two areas have driven the growth of outsourcing?', b: 'Contract manufacturing (another firm produces the goods) and contract logistics (another firm stores and distributes them).' },
       { n: 3, f: 'Give two benefits of outsourcing for a business', b: 'Lower costs and access to specialist skills, which free money and managers’ time for the core business.' },
       { n: 4, f: 'Give two drawbacks of outsourcing for a business', b: 'Less control over quality and delivery times, and the risk that a supplier’s poor practice damages the business’s reputation.' },
+      { n: 5, f: 'Why has contract logistics grown?', b: 'The rise of e-commerce and parcel deliveries, customer expectations of fast delivery and tracking, more complex cross-border trade, and the appeal of costs that rise and fall with sales.', src: 'cambridge-o-level-commerce-7100-outsourcing-revision-notes' },
     ]),
     ...sub(CO, 'retailing-7100', '2.3', [
       { n: 1, f: 'Name types of retailer', b: 'Itinerant retailers, vending machines, independent retailers, street markets, speciality shops, online retailers, multiple chain stores, supermarkets, hypermarkets and department stores.' },
@@ -134,6 +135,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Which factors should guide the choice of communication method?', b: 'Urgency, cost, security, distance, availability of networks and the importance of the message.' },
       { n: 3, f: 'Why might a business use a chatbot on its website?', b: 'It answers common customer questions instantly at any time, at low cost, though it may not handle complex or unusual queries.' },
       { n: 4, f: 'Which communication method suits a confidential contract that must arrive tomorrow?', b: 'A secure method that gives proof of delivery, such as an encrypted email with an electronic signature or a courier, because security and urgency both matter.' },
+      { n: 5, f: 'The four types of communication, with an example of each', b: 'Written (a letter), oral (a telephone call), electronic (an email) and visual (a poster or chart). Some methods combine types: videoconferencing is oral, visual and electronic.', src: 'cambridge-o-level-commerce-7100-communication-7100-commerce-revision-notes' },
     ]),
 
     // 3 Globalisation of trade
@@ -170,6 +172,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Bonded vs cold storage warehouse', b: 'Bonded: holds imported goods until customs duty is paid.\nCold storage: refrigerated or frozen storage for perishable goods such as food and medicines.' },
       { n: 3, f: 'What is a regional distribution centre (RDC)?', b: 'A large warehouse owned by a retail chain; suppliers deliver full loads to it and it sends mixed loads to the chain’s shops in that region.' },
       { n: 4, f: 'Name three uses of automation in warehousing and two benefits', b: 'Uses: robotics, automated sorting and voice picking.\nBenefits: any two of lower labour costs, less human error, improved picking accuracy, improved inventory control and improved customer service.' },
+      { n: 5, f: 'What is a cash and carry warehouse?', b: 'A warehouse where trade customers, such as small shops and caterers, pay for goods and take them away themselves, so the wholesaler saves on delivery.', src: 'cambridge-o-level-commerce-7100-warehousing-revision-notes' },
     ]),
 
     // 5 Aids to trade that support commerce
@@ -177,6 +180,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 1, f: 'What are the purposes of advertising?', b: 'To inform customers about products and prices, persuade them to choose a brand, remind them of existing products, and build a brand image.' },
       { n: 2, f: 'Informative vs persuasive vs collective vs competitive advertising', b: 'Informative: gives facts.\nPersuasive: creates a desire to buy.\nCollective (generic): promotes a whole product type for an industry.\nCompetitive: compares a brand with its rivals.' },
       { n: 3, f: 'What is sales promotion? Give three methods', b: 'Short-term incentives to raise sales, such as free samples, coupons, special offers, competitions, loss leaders and free gifts.' },
+      { n: 4, f: 'Traditional vs digital advertising media, with examples', b: 'Traditional: television, radio, newspapers, magazines, posters, leaflets, direct mail and point of sale displays.\nDigital: social media and search engine adverts, video adverts, email marketing, digital billboards and influencers.', src: 'cambridge-o-level-commerce-7100-advertising-revision-notes' },
+      { n: 5, f: 'Which products suit a fear, rational, humour or endorsement appeal?', b: 'Fear: insurance and security. Rational: computers and savings. Humour: snacks and drinks. Endorsement by celebrities or influencers: sports shoes and make-up.', src: 'cambridge-o-level-commerce-7100-advertising-revision-notes' },
     ]),
     ...sub('aids-to-trade-that-support-commerce-7100', 'banking-7100', '5.2', [
       { n: 1, f: 'Standing order vs direct debit', b: 'Standing order: a fixed amount paid on set dates, set up and changed by the payer.\nDirect debit: the receiver collects an amount that can vary, such as a utility bill.' },
@@ -198,6 +203,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Mark-up % vs gross profit margin %', b: 'Mark-up = (average selling price − unit cost) ÷ unit cost × 100.\nGross profit margin = gross profit ÷ revenue × 100.' },
       { n: 3, f: 'Unit cost $40, selling price $50: what is the mark-up?', b: '(50 − 40) ÷ 40 × 100 = 25%.' },
       { n: 4, f: 'How do you calculate working capital and net profit?', b: 'Working capital = current assets − current liabilities.\nNet profit (profit for the year) = gross profit − expenses.' },
+      { n: 5, f: 'Cash discount vs trade discount', b: 'Cash discount: a reduction for prompt payment ($800 with 2.5% off: pay $780).\nTrade discount: a reduction given to another business, such as a retailer ($400 less 25%: pay $300).', src: 'cambridge-o-level-commerce-7100-finance-and-commercial-performance-revision-notes' },
     ]),
 
     // 6 Sustainability and ethics
@@ -212,11 +218,15 @@ export const DECK_CAMBRIDGE_O_LEVEL_COMMERCE: FlashcardDeck = {
       { n: 1, f: 'What does ethics mean in commerce?', b: 'Moral principles about what is right and wrong, guiding how a business behaves, often beyond what the law requires.' },
       { n: 2, f: 'What is the role of fair trade in commerce?', b: 'Producers in lower-income countries receive a fair, stable price and decent conditions; consumers get an ethical choice and retailers gain reputation.' },
       { n: 3, f: 'Which two ethical issues does the syllabus name?', b: 'Misleading advertising and harmful disposal of products.' },
+      { n: 4, f: 'What is greenwashing?', b: 'Falsely claiming that a product or business is environmentally friendly. It is a form of misleading advertising and can bring fines, refunds and a loss of customer trust.', src: 'cambridge-o-level-commerce-7100-ethics-revision-notes' },
+      { n: 5, f: 'Give examples of harmful disposal, with an ethical alternative to each', b: 'Dumping chemicals in rivers: treat hazardous waste safely. Throwing away electronics: recycling and take-back schemes. Burning plastic: design recyclable packaging. Landfilling unsold goods: donate or resell them.', src: 'cambridge-o-level-commerce-7100-ethics-revision-notes' },
     ]),
     ...sub('sustainability-and-ethics-7100', 'consumer-protection-7100', '6.3', [
       { n: 1, f: 'Why do consumers need protection?', b: 'Sellers know more than buyers, goods may be unsafe, faulty or not as described, advertising can mislead, and individuals have less power than large businesses.' },
       { n: 2, f: 'What should a buyer do to resolve a complaint?', b: 'Keep the receipt and evidence, complain to the seller first, escalate to the manager or head office, contact a consumer protection organisation, and take legal action as a last resort.' },
       { n: 3, f: 'How should a seller respond to a complaint?', b: 'Listen and record it, offer a repair, replacement or refund, apologise or offer goodwill, investigate the cause and train staff.' },
+      { n: 4, f: 'Refund vs replacement vs credit note', b: 'Refund: money returned to the buyer. Replacement: a new item instead of the faulty one. Credit note: a document the buyer can use to buy other goods, useful when the item is out of stock.', src: 'cambridge-o-level-commerce-7100-consumer-protection-revision-notes' },
+      { n: 5, f: 'What is a product recall, and when is it used?', b: 'Removing an unsafe product from sale and asking buyers to return it, usually for a full refund. It is used when a product is dangerous, to protect consumers and the business’s reputation.', src: 'cambridge-o-level-commerce-7100-consumer-protection-revision-notes' },
     ]),
   ],
 };

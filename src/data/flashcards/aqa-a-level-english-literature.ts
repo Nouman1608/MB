@@ -10,8 +10,9 @@
  * Card ids are `<subtopic number>-<n>` and are permanent: add a new card with
  * the next unused n, never renumber.
  *
- * Written from Marlbridge's 7717 study guides and revision notes; no
- * revision-notes page maps to a single option, so every card is authored.
+ * Written from Marlbridge's 7717 study guides and revision notes. Every card
+ * is authored (no source), including those for options that now have their
+ * own revision-notes pages.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
@@ -41,7 +42,7 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
   syllabusCode: '7712 / 7717',
   syllabusSeries: 'English Literature B, for first teaching 2025 (AS 7716; code matches this site\'s overview record)',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Literary genres (Paper 1)
     ...sub(P1, 'option-1a-aspects-of-tragedy-7717', '3.1.1', [
@@ -57,6 +58,7 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 2, f: 'What is the comic resolution, and why question it?', b: 'The ending that restores order, often through marriage. Strong answers ask whether it is fully satisfying or leaves some characters excluded or uneasy.' },
       { n: 3, f: 'What is the role of disguise and mistaken identity in comedy?', b: 'They create misunderstanding and confusion that drive the plot and allow the text to play with identity, gender and status before order is restored.' },
       { n: 4, f: 'Why does Paper 1 need a memorised quotation bank?', b: 'It is closed book, unlike Paper 2, so quotations for the Shakespeare play and the further texts must be learned in advance.' },
+      { n: 5, f: 'How does AQA define the comedy genre for this option?', b: 'The texts primarily amuse: characters\' discomfort excites laughter rather than concern and no great disaster occurs. Every text has a love interest, marriage is a focal point, and society and the behaviour of men and women in it are ridiculed.' },
     ]),
 
     // 2 Texts and genres (Paper 2)

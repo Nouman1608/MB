@@ -6,7 +6,8 @@
  * the next unused n, never renumber.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 9709); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 9709, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * 9709 is not tiered, so no card is marked upper tier. Mechanics uses g = 10 m s⁻²,
  * as the syllabus and Marlbridge's 9709 notes do.
@@ -46,7 +47,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_MATHEMATICS: FlashcardDeck = {
   syllabusCode: '9709',
   syllabusSeries: '2026-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Pure Mathematics 1
@@ -212,6 +213,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Iterating to a given accuracy: three rules for the working', b: 'Use the full stored value (Ans) each time, not a rounded one.\nWrite each iterate to at least one more decimal place than the answer needs.\nStop when two successive iterates round to the same value.' },
       { n: 3, f: 'How do you show the limit α of xₙ₊₁ = F(xₙ) is a root of a given equation?', b: 'Put xₙ₊₁ = xₙ = α, so α = F(α), then rearrange this to the given equation, showing every step.' },
       { n: 4, f: 'How can you tell from the numbers that an iteration is failing?', b: 'The iterates move away from the root, or oscillate with growing size, instead of settling down. A different rearrangement of the same equation may converge.' },
+      { n: 5, f: 'How do you justify that a root α = 2.21 is correct to 2 decimal places?', b: 'Evaluate f(2.205) and f(2.215). If they have opposite signs and f is continuous, the root lies between 2.205 and 2.215, so it rounds to 2.21.', src: 'cambridge-a-level-mathematics-9709-numerical-solution-of-equations-cambridge-3-revision-notes' },
     ]),
     ...sub(P3, 'vectors-cambridge-alevel-maths', '3.7', [
       { n: 1, f: 'Parallel vs skew', b: 'Parallel lines have direction vectors that are multiples of each other; skew lines are not parallel and do not meet.', src: P3N },

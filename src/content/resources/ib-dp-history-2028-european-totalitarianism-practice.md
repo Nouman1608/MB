@@ -55,6 +55,12 @@ featured: false
 
 **9.** Discuss how historians disagree about whether the Great Terror was planned by Stalin. **[6]**
 
+**10.** In June 1934 Hitler ordered the killing of leaders of the SA and other opponents in the Night of the Long Knives.
+
+**(a)** State two people who were killed in the Night of the Long Knives. **[2]**
+
+**(b)** Explain why the Night of the Long Knives strengthened Hitler's position. **[4]**
+
 ## Answers
 
 **1.** Any two: proportional representation led to many small parties and weak coalitions; Article 48 let the president rule by decree, which could be misused; the republic was linked to defeat and the Versailles Treaty; the system left old elites in the army, courts and civil service. One mark each. **[2]**
@@ -75,3 +81,6 @@ featured: false
 **8.** Up to 4. Both used state direction of the economy for national goals, Stalin through Five-Year Plans and Hitler through the New Plan and Four-Year Plan (1); both gave priority to heavy industry and military needs (1); Stalin abolished private ownership of land and industry, whereas Hitler worked with existing firms and private owners (1); a judgement on difference, for example the degree of state ownership (1). **[4]**
 
 **9.** Up to 6: one view sees a planned terror to remove all possible opposition (2); another stresses that local officials and quotas drove numbers, and that Stalin reacted to events (2); explains why they differ, for example the effect of archive evidence opened after 1991 (1); a reasoned judgement (1). **[6]**
+
+**10. (a)** Any two: Ernst Röhm, the leader of the SA; Kurt von Schleicher, the former chancellor; Gregor Strasser, a former leading Nazi; Gustav von Kahr, who had helped to put down the Munich Putsch in 1923. One mark each. **[2]**
+**(b)** Up to 4. It removed Röhm, whose call for a "second revolution" and wish to merge the army into the SA alarmed the generals and business leaders (1); the army welcomed the action, and after Hindenburg died in August 1934 Hitler combined the posts of chancellor and president as Führer, with soldiers swearing an oath of personal loyalty to him (1); the SS, under Himmler, gained independence from the SA and became the main instrument of terror (1); the killings, approved afterwards by law as an act of state self-defence, showed that Hitler could act outside the law without challenge, which frightened other opponents (1). **[4]**
