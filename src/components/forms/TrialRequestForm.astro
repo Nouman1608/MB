@@ -71,7 +71,7 @@ const BOARDS = [
   { value: 'college-board', label: 'College Board (AP)' },
 ];
 const PROGRAM_TO_QUAL: Record<string, string> = {
-  igcse: 'igcse', 'o-levels': 'o-level', 'a-levels': 'a-level', gcse: 'gcse', ib: 'ib-dp', ap: 'ap', ielts: 'ielts',
+  igcse: 'igcse', 'o-levels': 'o-level', 'a-levels': 'a-level', gcse: 'gcse', ib: 'ib-dp', ap: 'ap', ielts: 'ielts', sat: 'sat',
 };
 
 // Taught courses only, used to pre-fill the typed subject from a link.
@@ -145,13 +145,13 @@ const labelCls = 'text-small font-medium text-ink';
     <fieldset id="trial-programme" class="m-0 border-0 p-0 sm:col-span-2">
       <legend class={`mb-2 p-0 ${labelCls}`}>What is the trial class for?</legend>
       <div class="flex flex-wrap gap-2">
-        {[['subjects', 'School subjects'], ['ielts', 'IELTS']].map(([v, l]) => (
+        {[['subjects', 'School subjects'], ['ielts', 'IELTS'], ['sat', 'SAT']].map(([v, l]) => (
           <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
             <input type="radio" name="programme" value={v} checked={v === 'subjects'} data-trial-programme class="h-4 w-4" />{l}
           </label>
         ))}
       </div>
-      <p data-trial-ielts-note hidden class="m-0 mt-1.5 text-label text-ink-mute">IELTS has no exam board or subject to choose, so those questions are skipped.</p>
+      <p data-trial-exam-note hidden class="m-0 mt-1.5 text-label text-ink-mute">You can add your target score or test date in the message below.</p>
     </fieldset>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-subject" class={labelCls}>Subjects<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
@@ -286,25 +286,23 @@ const labelCls = 'text-small font-medium text-ink';
     const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
     const phoneCountry = form.querySelector<HTMLSelectElement>('[data-trial-phone-country]')!;
 
-    // ---- D2 (audit round 3): "IELTS" skips the subjects and exam board ----
-    // The two questions are hidden and disabled (so they are not sent), and
-    // the hidden qualification says ielts. "School subjects" brings them back.
+    // SAT and IELTS requests skip the school subject and board fields.
     const programmeRadios = [...form.querySelectorAll<HTMLInputElement>('[data-trial-programme]')];
-    const ieltsNote = form.querySelector<HTMLElement>('[data-trial-ielts-note]')!;
-    const isIelts = () => programmeRadios.some((r) => r.checked && r.value === 'ielts');
-    let qualBeforeIelts = '';
+    const examNote = form.querySelector<HTMLElement>('[data-trial-exam-note]')!;
+    const selectedExam = () => programmeRadios.find((r) => r.checked && r.value !== 'subjects')?.value;
+    let schoolQualification = '';
     const applyProgramme = () => {
-      const ielts = isIelts();
+      const exam = selectedExam();
       form.querySelectorAll<HTMLElement>('[data-trial-school-only]').forEach((el) => {
-        el.hidden = ielts;
-        el.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((c) => { c.disabled = ielts; });
+        el.hidden = !!exam;
+        el.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((c) => { c.disabled = !!exam; });
       });
-      ieltsNote.hidden = !ielts;
-      if (ielts) {
-        if (qualIn.value !== 'ielts') qualBeforeIelts = qualIn.value;
-        qualIn.value = 'ielts';
-      } else if (qualIn.value === 'ielts') {
-        qualIn.value = qualBeforeIelts;
+      examNote.hidden = !exam;
+      if (exam) {
+        if (!['sat', 'ielts'].includes(qualIn.value)) schoolQualification = qualIn.value;
+        qualIn.value = exam;
+      } else if (['sat', 'ielts'].includes(qualIn.value)) {
+        qualIn.value = schoolQualification;
       }
     };
     programmeRadios.forEach((r) => r.addEventListener('change', applyProgramme));
@@ -352,8 +350,8 @@ const labelCls = 'text-small font-medium text-ink';
       const program = params.get('program') ?? '';
       if (has(data.programToQual, program)) qualIn.value = data.programToQual[program];
       // D2: a link for IELTS opens the form on "IELTS".
-      if (qualIn.value === 'ielts') {
-        const r = programmeRadios.find((x) => x.value === 'ielts');
+      if (['sat', 'ielts'].includes(qualIn.value)) {
+        const r = programmeRadios.find((x) => x.value === qualIn.value);
         if (r) r.checked = true;
       }
     }
@@ -485,7 +483,7 @@ const labelCls = 'text-small font-medium text-ink';
     // compulsory. An empty one gets a red * on its label plus a message. Board
     // and format start on "Not sure" / "Help me decide"; email is checked only if given.
     const rules: [string, () => string, () => string | null][] = [
-      ['subject', () => (isIelts() ? 'ielts' : val('subject')), () => (isIelts() || val('subject') ? null : 'Please type your subjects, for example "A Level Maths, IGCSE Chemistry".')],
+      ['subject', () => (selectedExam() ?? val('subject')), () => (selectedExam() || val('subject') ? null : 'Please type your subjects, for example "A Level Maths, IGCSE Chemistry".')],
       ['name', () => val('name'), () => (val('name') ? null : 'Please enter your name.')],
       ['email', () => val('email'), () => (!val('email') || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email')) ? null : 'Please enter a valid email address.')],
       ['phone', () => val('phone'), () => (!phoneOk(val('phone')) ? 'Please enter your phone or WhatsApp number.'
@@ -539,11 +537,11 @@ const labelCls = 'text-small font-medium text-ink';
         const dl = panel.querySelector<HTMLElement>('[data-trial-summary]')!;
         const boardLabel = board.selectedOptions[0]?.textContent ?? '';
         const fmtLabel = form.querySelector<HTMLInputElement>('input[name="format"]:checked')?.closest('label')?.textContent?.trim() ?? '';
-        const ielts = isIelts();
+        const exam = selectedExam();
         const rows: [string, string][] = [
-          ['Programme', ielts ? 'IELTS' : ''],
-          ['Subjects', ielts ? '' : subject.value.trim()],
-          ['Exam board', ielts ? '' : boardLabel],
+          ['Programme', exam?.toUpperCase() ?? ''],
+          ['Subjects', exam ? '' : subject.value.trim()],
+          ['Exam board', exam ? '' : boardLabel],
           ['Group or one-to-one', fmtLabel],
           ['Teacher preference', teacherIn.value ? `${data.teachers[teacherIn.value]} (a preference, not yet confirmed)` : ''],
         ];
@@ -561,10 +559,10 @@ const labelCls = 'text-small font-medium text-ink';
         const course = courseIn.value && has(data.courses, courseIn.value) ? data.courses[courseIn.value] : null;
         const a = document.createElement('a');
         a.className = 'underline decoration-teal-500 underline-offset-2';
-        if (course && !ielts) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
+        if (course && !exam) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
         else { a.href = '/diagnostics/'; a.textContent = '10-minute diagnostics'; }
         // The diagnostics are for school subjects, so an IELTS request gets no "while you wait" link.
-        if (ielts) next.replaceChildren();
+        if (exam) next.replaceChildren();
         else next.replaceChildren('While you wait, you can use our ', a, '. They are free, with no sign-up.');
         panel.hidden = false;
         panel.focus();
