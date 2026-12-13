@@ -18,8 +18,9 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17). 2026-12-13: 26.5 °C no longer listed as a mistake; 27 °C kept as the syllabus value (D-562)."
 publishedDate: 2026-11-17
+updatedDate: 2026-12-13
 featured: false
 ---
 
@@ -152,7 +153,7 @@ Only location B meets all three conditions. In the exam, state the condition eac
 
 ## Common mistakes
 
-- Giving 26.5 °C or "warm water" instead of the syllabus value, at least 27 °C.
+- Writing "warm water" with no number. Give the syllabus value, at least 27 °C. Many textbooks quote about 26.5 °C, and that is not wrong science, but the 0680 syllabus gives 27 °C, so use 27 °C in your answers.
 - Forgetting the 60 m depth condition.
 - Saying cyclones form on the Equator.
 - Learning the cyclone strategies as a copy of the earthquake list; land use zoning is named for earthquakes and floods but not for cyclones, so spend your revision time on the seven cyclone strategies.
