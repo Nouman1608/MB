@@ -35,7 +35,7 @@
       "automatedStructuralWarn": 620,
       "automatedStructuralFail": 0,
       "repositorySpecificationCheck": 784,
-      "accountableTeacherCredited": 18287,
+      "accountableTeacherCredited": 18322,
       "aiAssistedAssessmentCurrent": 2,
       "humanAssessmentCurrent": 0,
       "documentedTeacherVerification": 4,
@@ -46,8 +46,8 @@
       "REPO_PARTIAL_UNVERIFIABLE": 154,
       "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17507,
-      "UNVERIFIED": 77
+      "TEACHER_CREDITED": 17542,
+      "UNVERIFIED": 42
     },
     "findingsOpenBySeverity": {
       "advisory": 2
@@ -58,12 +58,12 @@
     },
     "riskTier": {
       "2": 2,
-      "3": 77,
+      "3": 42,
       "4": 154,
       "5": 218,
-      "6": 5973,
-      "7": 5531,
-      "8": 6436
+      "6": 6006,
+      "7": 5532,
+      "8": 6437
     },
     "searchMetadataCoverageClaims": {
       "NEEDS_REVIEW": 7,

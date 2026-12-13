@@ -15,6 +15,10 @@ syllabusTopics:
     topic: "data-handling-8182"
 description: "Original practice questions on 3.1.4.1 Data handling for AQA GCSE Psychology 8182: types of data, standard form, percentages, averages, frequency tables, graphs and normal distributions."
 author: "marlbridge-academic-team"
+reviewer: "kanwal-aslam"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to kanwal-aslam (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

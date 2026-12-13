@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "revenue-costs-profit-and-loss-ocr-gcse-business"
 description: "Original practice questions with full answers on 5.3 Revenue, costs, profit and loss in OCR GCSE (9-1) Business J204: costs, margins and ARR."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

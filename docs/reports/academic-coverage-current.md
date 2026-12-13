@@ -42,8 +42,8 @@ source, a verification date, components with marks and durations, and an assessm
 | --- | --- |
 | archived | 27 |
 | draft | 9 |
-| review-pending | 68 |
-| reviewed | 18287 |
+| review-pending | 33 |
+| reviewed | 18322 |
 
 `reviewed` means a named Marlbridge subject teacher is credited as accountable for the page
 (owner decision D-379); it is not a record of a dated, line-by-line check. `review-pending`
@@ -77,11 +77,11 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 | Board | Combinations | Official source record | Topic map | Resources | Under 8 resources | Assessment complete | Reviewed | Review-pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AQA | 26 | 26 | 26 | 3102 | 0 | 26 | 3098 | 4 |
+| AQA | 26 | 26 | 26 | 3102 | 0 | 26 | 3102 | 0 |
 | Cambridge | 55 | 55 | 55 | 6902 | 0 | 55 | 6878 | 24 |
 | Pearson Edexcel | 21 | 21 | 21 | 1975 | 0 | 21 | 1972 | 3 |
 | International Baccalaureate | 21 | 21 | 21 | 2036 | 0 | 20 | 2021 | 15 |
-| OCR | 13 | 13 | 13 | 1965 | 0 | 13 | 1934 | 31 |
+| OCR | 13 | 13 | 13 | 1965 | 0 | 13 | 1965 | 0 |
 | OxfordAQA | 30 | 30 | 30 | 3155 | 0 | 30 | 3155 | 0 |
 
 ## By qualification
@@ -121,9 +121,6 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 
 ## Missing reviewer
 
-- AQA GCSE Psychology (8182): 1 review-pending resource(s) with no reviewer
-- AQA A Level Chemistry (7405): 2 review-pending resource(s) with no reviewer
-- AQA A Level Computer Science (7517): 1 review-pending resource(s) with no reviewer
 - Cambridge A Level Mathematics (9709): 3 review-pending resource(s) with no reviewer
 - Cambridge IGCSE Physics (0625): 1 review-pending resource(s) with no reviewer
 - Cambridge A Level English Literature (9695): 6 review-pending resource(s) with no reviewer
@@ -133,17 +130,16 @@ verification of every pending page, is in [academic-review/ledger-summary.md](ac
 - Pearson Edexcel IGCSE English Language (4EA1): 3 review-pending resource(s) with no reviewer
 - International Baccalaureate IB Diploma Programme Language B (DP Language B): 6 review-pending resource(s) with no reviewer
 - International Baccalaureate IB Middle Years Programme Language Acquisition (MYP) (MYP Language Acquisition): 9 review-pending resource(s) with no reviewer
-- OCR GCSE Business (J204): 31 review-pending resource(s) with no reviewer
 
 ## Recommended next action
 
 | Next action | Combinations |
 | --- | --- |
-| None. | 152 |
-| Named-reviewer sign-off of review-pending resources. | 13 |
+| None. | 156 |
+| Named-reviewer sign-off of review-pending resources. | 9 |
 | Complete the assessment record from the official specification. | 1 |
 
-Overall: the largest outstanding item is human sign-off: 68 review-pending resources need a named, authorised reviewer (queue: [academic-review/signoff-queue.md](academic-review/signoff-queue.md)).
+Overall: the largest outstanding item is human sign-off: 33 review-pending resources need a named, authorised reviewer (queue: [academic-review/signoff-queue.md](academic-review/signoff-queue.md)).
 
 ## Every combination
 
@@ -157,13 +153,13 @@ Overall: the largest outstanding item is human sign-off: 68 review-pending resou
 | AQA | GCSE | World History | 8145 | 42 | 42 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | GCSE | Mathematics | 8300 | 51 | 51 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | GCSE | Physics | 8463 | 114 | 114 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
-| AQA | GCSE | Psychology | 8182 | 34 | 33 / 1 | VERIFIED_COMPLETE (linear) | 0 | Named-reviewer sign-off of review-pending resources. |
+| AQA | GCSE | Psychology | 8182 | 34 | 34 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | GCSE | Sociology | 8192 | 107 | 107 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Accounting | 7127 | 57 | 57 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Biology | 7402 | 164 | 164 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Business | 7132 | 184 | 184 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
-| AQA | A Level | Chemistry | 7405 | 339 | 337 / 2 | VERIFIED_COMPLETE (linear) | 0 | Named-reviewer sign-off of review-pending resources. |
-| AQA | A Level | Computer Science | 7517 | 203 | 202 / 1 | VERIFIED_COMPLETE (linear) | 0 | Named-reviewer sign-off of review-pending resources. |
+| AQA | A Level | Chemistry | 7405 | 339 | 339 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
+| AQA | A Level | Computer Science | 7517 | 203 | 203 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Economics | 7136 | 184 | 184 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | English Language | 7702 | 42 | 42 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | AQA | A Level | Law | 7162 | 193 | 193 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
@@ -277,7 +273,7 @@ Overall: the largest outstanding item is human sign-off: 68 review-pending resou
 | OCR | GCSE | Physics | J249 | 114 | 114 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | OCR | GCSE | Biology | J247 | 102 | 102 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | OCR | GCSE | Mathematics | J560 | 195 | 195 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
-| OCR | GCSE | Business | J204 | 64 | 33 / 31 | VERIFIED_COMPLETE (linear) | 0 | Named-reviewer sign-off of review-pending resources. |
+| OCR | GCSE | Business | J204 | 64 | 64 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | OCR | GCSE | Economics | J205 | 108 | 108 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | OCR | A Level | Chemistry | H432 | 146 | 146 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
 | OCR | A Level | Physics | H556 | 126 | 126 / 0 | VERIFIED_COMPLETE (linear) | 0 | None. |
