@@ -66,7 +66,7 @@ export const DECK_CAMBRIDGE_IGCSE_ECONOMICS: FlashcardDeck = {
   syllabusCode: '0455',
   syllabusSeries: 'For examination in 2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 The basic economic problem
@@ -107,6 +107,7 @@ export const DECK_CAMBRIDGE_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Macroeconomics', b: 'The study of the whole economy: output, employment, the general price level and trade.', src: MKT },
       { n: 3, f: 'Micro or macro?\n(a) a bakery sets its price\n(b) a country\'s unemployment rate\n(c) a farm chooses between two crops\n(d) the general price level', b: '(a) Micro. (b) Macro. (c) Micro. (d) Macro.' },
       { n: 4, f: 'Name the decision makers at the micro and macro levels', b: 'Micro: households (consumers), workers and firms.\nMacro: government and the central bank.\nGovernment acts at both levels: taxing one product is micro; changing taxes to influence national output is macro.' },
+      { n: 5, f: 'Manufacturing output of 600 million falls by 15%; total output is 2,000 million. Effect on total output, and which part is micro or macro?', b: 'Loss = 600 × 0.15 = 90 million. 90 ÷ 2,000 × 100 = a 4.5% fall in total output. The 15% fall in one industry is micro; the 4.5% fall in total output is macro.', src: 'cambridge-igcse-economics-0455-microeconomics-and-macroeconomics-revision-notes' },
     ]),
     ...sub(T2, 'the-role-of-markets-in-allocating-resources-cambridge-igcse-economics', '2.2', [
       { n: 1, f: 'Market', b: 'Any set-up in which buyers and sellers meet to trade.', src: MKT },
@@ -168,6 +169,7 @@ export const DECK_CAMBRIDGE_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Three advantages of a market economic system', b: 'Wide consumer choice; competition lowers costs and prices; prices signal what consumers want; profit rewards effort and risk; quick adjustment without a planner.' },
       { n: 3, f: 'Three disadvantages of a market economic system', b: 'Public goods not provided; external costs ignored; inequality in who can buy; monopoly power can develop; merit goods under-consumed and demerit goods over-consumed.' },
       { n: 4, f: 'Evaluation: when does a market system work well and when badly?', b: 'Well for goods people can be charged for and can judge for themselves, in competitive markets. Badly for goods with large external effects, public goods, and where incomes are very unequal. No real economy is purely market-based.' },
+      { n: 5, f: 'How does a market economic system answer the three economic questions?', b: 'What to produce: whatever earns a profit because buyers will pay for it. How: by the lowest-cost method at current factor prices. For whom: for those with the income to pay.', src: 'cambridge-igcse-economics-0455-market-economic-system-revision-notes' },
     ]),
     ...sub(T2, 'market-failure-cambridge-igcse-economics', '2.10', [
       { n: 1, f: 'Market failure', b: 'The free market allocates resources inefficiently, so the amount produced and consumed is not the amount society would want.', src: MF },
@@ -257,6 +259,8 @@ export const DECK_CAMBRIDGE_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 1, f: 'Local, national and international roles of government', b: 'Local: services near home, local planning (e.g. waste collection).\nNational: laws, defence, taxing and spending, education and health, regulating markets, macroeconomic aims.\nInternational: agreements, trade deals, cross-border problems, aid.' },
       { n: 2, f: 'Why is government needed in an economy?', b: 'Private firms under-provide public goods; the market ignores external costs such as pollution; markets alone leave some people in poverty; markets alone do not guarantee jobs or stable prices.' },
       { n: 3, f: 'How do you decide which level of government should deal with a problem?', b: 'Match the level to the scale: if one council can solve it, local; if it needs a national budget or law, national; if it crosses a border, international.' },
+      { n: 4, f: 'Name the six roles of government in an economy', b: 'Provider (defence, schools, roads); regulator (safety laws, pollution limits); redistributor (progressive taxes, benefits); manager of the economy (fiscal, monetary and supply-side policy); employer and producer; international partner (trade deals, aid).', src: 'cambridge-igcse-economics-0455-the-role-of-government-revision-notes' },
+      { n: 5, f: 'A firm in Country A pollutes a river shared with Countries B and C. Why is international action needed?', b: 'The costs fall on B and C, but they cannot tax or regulate a firm in A, so action by B and C alone does not stop the pollution. An international agreement with shared limits is needed.', src: 'cambridge-igcse-economics-0455-the-role-of-government-revision-notes' },
     ]),
     ...sub(T4, 'the-macroeconomic-aims-of-government-cambridge-igcse-economics', '4.2', [
       { n: 1, f: 'The five macroeconomic aims of government', b: 'Economic growth; full employment (low unemployment); stable prices (low inflation); balance of payments stability; redistribution of income.' },
@@ -341,6 +345,7 @@ export const DECK_CAMBRIDGE_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'The low-income cycle', b: 'Low income → low saving → low investment → low productivity → low income. Education, healthcare, investment and lower population growth can each help break it.' },
       { n: 3, f: 'Why does a large primary sector tend to keep incomes low?', b: 'Most workers are in low-value primary production with low productivity, and raw-material prices are volatile, so incomes are low and unstable.' },
       { n: 4, f: 'GDP grows 4% and population grows 3%. What happens to output per head?', b: '1.04 ÷ 1.03 − 1 ≈ 0.97% a year. Fast population growth means output per head grows slowly, even when GDP grows quickly.' },
+      { n: 5, f: 'Workers split 70/10/20% across primary, secondary and tertiary, with output per worker 1,500, 7,000 and 5,000. Average output per worker?', b: '0.7 × 1,500 + 0.1 × 7,000 + 0.2 × 5,000 = 1,050 + 700 + 1,000 = 2,750. Moving workers out of the low-productivity primary sector raises the average even if no one’s productivity changes.', src: 'cambridge-igcse-economics-0455-differences-in-economic-development-between-countries-revision-notes' },
     ]),
 
     // 6 International trade and globalisation

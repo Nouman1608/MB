@@ -41,7 +41,7 @@ export const DECK_EDEXCEL_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
   syllabusCode: 'YET01',
   syllabusSeries: 'For first teaching 2015 (units WET01–WET04)',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Unit 1 Post-2000 Poetry and Prose
     ...sub(U1, 'unit-1-poetry-yet01', '1.3', [
@@ -56,6 +56,7 @@ export const DECK_EDEXCEL_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 2, f: 'What does Unit 1 Section B require?', b: 'One essay from a choice of two on your post-2000 prose text, marked on AO1, AO2 and AO3 (context).' },
       { n: 3, f: 'What kind of context matters for a post-2000 novel?', b: 'Contemporary social and cultural concerns the writer engages with, not period history.' },
       { n: 4, f: 'Where do weaker Unit 1 prose answers lose marks?', b: 'They describe what the novel is "about" instead of analysing the techniques (structure, narrative voice, form) through which the writer explores it, which is what AO2 rewards.' },
+      { n: 5, f: 'What is epistolary form, and which Unit 1 set novel uses it?', b: 'A narrative told through letters. The White Tiger uses it: Balram narrates in the first person through letters to the Chinese Premier over several nights, telling his story from its end.' },
     ]),
 
     // 2 Unit 2 Drama
@@ -75,12 +76,14 @@ export const DECK_EDEXCEL_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 2, f: 'What is a five-step method for reading any poem?', b: 'Establish the situation (who speaks, to whom); note the form; look at language (imagery, diction, sound, tone); find the turn; explain the effect of each choice.' },
       { n: 3, f: 'Why write about "the speaker" rather than "the poet"?', b: 'The voice of a poem is often a persona, not the poet, so treating them as identical can mislead the reading unless there is a reason to connect them.' },
       { n: 4, f: 'Why should Unit 3 not be paced like the other units?', b: 'Its sections are unequal (20 and 30 marks). Splitting the time evenly gives the poetry section time it does not need and takes it from the prose section.' },
+      { n: 5, f: 'What is a villanelle, and what effect does its form often create?', b: 'A poem of nineteen lines built on two refrains and two rhymes. Its returning lines often create a sense of obsession, return or inescapability.' },
     ]),
     ...sub(U3, 'unit-3-prose-yet01', '3.4', [
       { n: 1, f: 'What does YET01 Unit 3\'s prose section require?', b: 'An essay on two prose texts studied from a chosen theme, so the comparison of the two texts is central. The theme lists include pre-1900 as well as later novels.' },
       { n: 2, f: 'What should you analyse in a novel\'s narrative viewpoint?', b: 'Whether it is first or third person, omniscient or limited, and how trustworthy the narrator is, since this controls what the reader knows and how they judge.' },
       { n: 3, f: 'How should a whole-novel essay select evidence?', b: 'Choose moments from the beginning, middle and end, so the answer shows how an idea develops rather than treating the text as a single block.' },
       { n: 4, f: 'How should two prose texts be compared?', b: 'Build paragraphs around an idea (such as how each writer presents loss) and move between the texts within each paragraph, rather than writing about one then the other.' },
+      { n: 5, f: 'Which assessment objectives does the Unit 3 prose section assess?', b: 'AO1, AO2, AO3 and AO4, for 30 of the paper\'s 50 marks. Because AO4 rewards comparison, both novels belong in every paragraph, with context used to explain a difference or similarity.' },
     ]),
 
     // 4 Unit 4 Shakespeare and Pre-1900 Poetry
@@ -96,6 +99,7 @@ export const DECK_EDEXCEL_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
       { n: 2, f: 'How do you approach the language of a pre-1900 poem?', b: 'Read slowly, aloud if possible, and paraphrase difficult lines (unfamiliar diction, inverted word order, classical references) before analysing them.' },
       { n: 3, f: 'What does "charter\'d" suggest in Blake\'s "I wander thro\' each charter\'d street"?', b: 'Ownership and control: with the heavy, repeated rhythm, it presents the city as restricted and oppressive.' },
       { n: 4, f: 'What concerns are often linked with Romantic and Victorian poetry?', b: 'Romantic poets often respond to nature, imagination and social change; Victorian poets to doubt, industry and morality. Show how a specific feature reflects such a concern rather than forcing a label.' },
+      { n: 5, f: 'Which movements and assessment objectives does the Unit 4 poetry section cover?', b: 'Prescribed poems from one movement: the Metaphysical Poets, the Victorians or the Romantics. One essay from a choice of two, worth 25 marks, assessed on AO1, AO2, AO3 and AO5, not AO4.' },
     ]),
   ],
 };

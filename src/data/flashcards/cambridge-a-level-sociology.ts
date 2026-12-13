@@ -6,15 +6,19 @@
  * and are permanent (browser progress is keyed by them): add a new card with
  * the next unused n, never renumber.
  *
- *   src: '...'  The card restates that revision-notes page (Paper 3 pages, which
- *               map to their subtopics); origin 'revision-notes'.
+ *   src: '...'  The card restates that revision-notes page (Paper 3 pages, and the
+ *               subtopic pages for Papers 2 and 4, which map to their
+ *               subtopics); origin 'revision-notes'.
  *
  * Paper 3 (Education) is written from Marlbridge's own 9699 revision notes and
  * study guides, with researcher names and dates as those pages give them.
- * Papers 1, 2 and 4 have Marlbridge pages only at paper level, written in
- * outline; their cards follow section 3 of the 2024-2026 syllabus, which names
- * no sociologists, so those cards keep to the syllabus concepts and to widely
- * taught theorists, without dates. Not tiered. Plain text only (see types.ts).
+ * Papers 1, 2 and 4 had Marlbridge pages only at paper level, written in
+ * outline, when their cards were first written; those cards follow section 3
+ * of the 2024-2026 syllabus, which names no sociologists, so they keep to the
+ * syllabus concepts and to widely taught theorists, without dates. The cards
+ * added on 13 Dec 2026 to Paper 2 and Paper 4 subtopics restate the subtopic
+ * revision notes published since (src), naming theorists as those pages do.
+ * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
 
@@ -49,7 +53,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
   syllabusCode: '9699',
   syllabusSeries: '2024-2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // Paper 1 – Socialisation, identity and methods of research
     ...sub(P1, 'process-of-learning-and-socialisation-9699', '1.1', [
@@ -104,6 +108,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What is the "loss of functions" debate?', b: 'The claim that the family has lost functions (education, welfare, health care) to specialist institutions such as schools and the welfare state. Others argue it has kept or gained functions, e.g. emotional support.' },
       { n: 3, f: 'How do Marxists see the family?', b: 'The family benefits capitalism: it passes on ruling-class ideology (ideological control), reproduces labour power by raising the next generation of workers, and acts as a unit of consumption.' },
       { n: 4, f: 'How do feminists respond to functionalist and Marxist views of the family?', b: 'They argue both overlook inequality within the family: the family is patriarchal, with women doing unpaid domestic labour and emotional work that benefits men (and, for Marxist feminists, capitalism).' },
+      { n: 5, f: 'What are Parsons’ two “basic and irreducible” functions of the family?', b: 'Primary socialisation of children and the stabilisation of adult personalities. Parsons also argued that the isolated nuclear family fits industrial society’s need for geographical and social mobility (functional fit).', src: 'cambridge-a-level-sociology-9699-perspectives-role-of-family-revision-notes' },
     ]),
     ...sub(P2, 'diversity-and-social-change-9699', '3.2', [
       { n: 1, f: 'Nuclear vs extended vs reconstituted family', b: 'Nuclear: parents and their dependent children. Extended: the nuclear family plus other relatives, such as grandparents. Reconstituted: a family in which at least one partner has children from a previous relationship.' },
@@ -190,42 +195,49 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Name the three dimensions of globalisation in the syllabus', b: 'Cultural (spread of media, brands and ideas), political (international organisations and agreements) and economic (global trade, finance and transnational corporations).' },
       { n: 3, f: 'Globalist vs sceptic vs transformationalist perspectives', b: 'Globalists (hyperglobalists): globalisation is real and transforming the world. Sceptics: its extent is exaggerated, and nation states still dominate. Transformationalists: it is real but uneven, with local and global interacting.' },
       { n: 4, f: 'How do Marxists see who benefits from globalisation?', b: 'Mainly global capitalists and transnational corporations, which exploit cheap labour and markets in poorer countries, widening inequality.' },
+      { n: 5, f: 'What are Appadurai’s five scapes?', b: 'Ethnoscapes (people), mediascapes (media images), technoscapes (technology), financescapes (capital) and ideoscapes (political ideas). The flows are disjunctive, moving at different speeds, so global culture is not uniform.', src: 'cambridge-a-level-sociology-9699-perspectives-on-globalisation-revision-notes' },
     ]),
     ...sub(P4, 'globalisation-and-identity-9699', '7.2', [
       { n: 1, f: 'Cultural convergence vs cultural divergence', b: 'Convergence (homogenisation): cultures become more alike under global, often Western, influence. Divergence: cultures stay distinct or become more different as people defend local identities.' },
       { n: 2, f: 'What are ethnic revitalisation and cultural defence?', b: 'Responses to globalisation in which groups revive and assert their ethnic, national or religious identity to protect it against outside influence.' },
       { n: 3, f: 'What is Westernisation?', b: 'The spread of Western, especially American, ideology, values, consumer goods and lifestyles to other societies, shaping identities there.' },
       { n: 4, f: 'How can globalisation create hybrid identities?', b: 'Exposure to several cultures through migration and media lets people combine elements of global and local cultures into new identities.' },
+      { n: 5, f: 'What are Castells’ legitimising, resistance and project identities?', b: 'Legitimising identity is promoted by dominant institutions. Resistance identity is built by devalued groups, as in fundamentalism or ethnic nationalism. Project identity aims to transform society, as in feminism or environmentalism.', src: 'cambridge-a-level-sociology-9699-globalisation-and-identity-revision-notes' },
     ]),
     ...sub(P4, 'globalisation-power-and-politics-9699', '7.3', [
       { n: 1, f: 'How has globalisation been linked to the spread of liberal democracy and human rights?', b: 'International organisations, trade and media spread ideas of elections, rights and the rule of law, though critics see this as Western values imposed on others.' },
       { n: 2, f: 'What are global social movements?', b: 'Movements organised across national borders, often using the internet, on issues such as the environment, global justice and opposition to corporate globalisation.' },
       { n: 3, f: 'Why might the nation state struggle to tackle global problems?', b: 'Problems such as climate change, pandemics and financial crises cross borders, and transnational corporations can move capital, so single states have limited control.' },
       { n: 4, f: 'Give one argument that nation states remain powerful', b: 'States still control borders, laws, armed forces and taxation, and they make the international agreements that regulate globalisation (the sceptic view).' },
+      { n: 5, f: 'What is global civil society, and how successful are global social movements?', b: 'Kaldor’s term for movements, NGOs and networks that operate beyond the state. They are strong at publicity and coordination, as in the Seattle protests of 1999, but weak at achieving lasting policy change.', src: 'cambridge-a-level-sociology-9699-globalisation-power-and-politics-revision-notes' },
     ]),
     ...sub(P4, 'globalisation-poverty-inequalities-9699', '8.1', [
       { n: 1, f: 'How might globalisation affect life chances in developing countries?', b: 'It can bring jobs, investment and access to education and health care, but also low wages, exploitation and widening inequality within and between countries.' },
       { n: 2, f: 'What are transnational organisations, and what do they try to do about inequality?', b: 'Organisations working across borders, such as the UN, World Bank and IMF, and NGOs. They give aid, loans and programmes to reduce poverty; critics question their success and the conditions they attach.' },
       { n: 3, f: 'How do colonialism and post-colonialism explain global inequality?', b: 'Colonialism took resources and labour from colonies and shaped their economies around the colonisers\' needs. Post-colonial theories argue these patterns of dependence and inequality continue after independence.' },
       { n: 4, f: 'How does patriarchy explain global inequality?', b: 'Feminists argue women are disadvantaged worldwide in pay, education, land ownership and power, and globalisation can exploit women\'s cheap labour.' },
+      { n: 5, f: 'How do modernisation and dependency theories differ in explaining global inequality?', b: 'Modernisation (and neo-liberal) theory blames internal barriers within poor countries and recommends integration and investment. Dependency and world-systems theory blame an unequal global capitalist system, implying it must change or be delinked from.', src: 'cambridge-a-level-sociology-9699-globalisation-poverty-inequalities-revision-notes' },
     ]),
     ...sub(P4, 'globalisation-and-migration-9699', '8.2', [
       { n: 1, f: 'Immigration vs emigration vs net migration', b: 'Immigration: people moving into a country. Emigration: people leaving a country. Net migration: immigration minus emigration.' },
       { n: 2, f: 'Push factors vs pull factors', b: 'Push factors drive people out of a place, e.g. poverty, conflict or persecution. Pull factors attract them to another, e.g. jobs, higher wages, safety or family.' },
       { n: 3, f: 'Give positive and negative consequences of global migration', b: 'Positive: cultural diversity, economic benefits such as filling labour shortages and remittances. Negative: concerns over scarce resources and negative perceptions of migrants.' },
       { n: 4, f: 'Who benefits from migration?', b: 'It is debated: receiving economies gain workers, sending countries gain remittances and migrants may gain income, but migrants may face exploitation and sending countries may lose skilled workers.' },
+      { n: 5, f: 'What is a global care chain?', b: 'Hochschild’s term for a series of links in which care work passes across borders from richer to poorer women, for example a migrant nanny caring for another family’s children while relatives care for her own.', src: 'cambridge-a-level-sociology-9699-globalisation-and-migration-revision-notes' },
     ]),
     ...sub(P4, 'globalisation-and-crime-9699', '8.3', [
       { n: 1, f: 'Why have global crimes emerged?', b: 'Easier movement of people, money and goods, digital technology and weak international regulation create opportunities for crimes such as human trafficking, corporate crime and environmental crime.' },
       { n: 2, f: 'How do Marxists explain who benefits from global crime?', b: 'Powerful corporations and elites benefit from crimes such as environmental damage and exploitation of labour, which are often under-policed and lightly punished compared with crimes of the poor.' },
       { n: 3, f: 'How do feminists view global crime?', b: 'They highlight crimes in which women and girls are the main victims, such as trafficking for sexual exploitation, linking them to global patriarchy and inequality.' },
       { n: 4, f: 'Why is global crime hard to police and prosecute?', b: 'Crimes cross borders with different laws, offenders use new technology to hide, and cooperation between states is slow; but technology and international cooperation also help detection.' },
+      { n: 5, f: 'What is green crime, and how does primary green crime differ from secondary green crime?', b: 'Green criminology studies harms to the environment, whether legal or illegal. Primary green crime is direct destruction of the environment; secondary green crime is flouting the rules meant to prevent such harm.', src: 'cambridge-a-level-sociology-9699-globalisation-and-crime-revision-notes' },
     ]),
     ...sub(P4, 'traditional-media-and-new-media-9699', '9.1', [
       { n: 1, f: 'Cross-media ownership vs media conglomerates', b: 'Cross-media ownership: one company owning different kinds of media (e.g. newspapers and TV). Media conglomerates: large corporations owning many media and other businesses.' },
       { n: 2, f: 'What is digitalisation?', b: 'Converting media content into digital form, so text, images and sound can be stored, combined and shared through the internet. It underpins media convergence.' },
       { n: 3, f: 'How does new media differ from traditional media?', b: 'New media are digital, interactive and allow users to create and share content (many-to-many). Traditional media (press, TV, radio) are one-to-many, with professional producers and passive audiences.' },
       { n: 4, f: 'Has new media undermined traditional media?', b: 'Audiences and advertising have moved online, weakening print and broadcast. But traditional media companies also dominate online, and remain trusted sources for many.' },
+      { n: 5, f: 'Horizontal vs vertical integration in media ownership', b: 'Horizontal integration: buying firms at the same stage of the same industry. Vertical integration: owning several stages, from production to distribution, so one company can make, distribute and show its own content.', src: 'cambridge-a-level-sociology-9699-traditional-media-and-new-media-revision-notes' },
     ]),
     ...sub(P4, 'theories-of-media-influences-content-9699', '9.2', [
       { n: 1, f: 'Pluralist vs Marxist theories of the media', b: 'Pluralist: many competing media reflect audience demand, so no single group controls content. Marxist: owners, part of the ruling class, use the media to spread ideology that supports capitalism.' },
@@ -239,12 +251,14 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How can new media challenge existing power structures?', b: 'Citizen journalism and social media let ordinary people share information and organise protests, bypassing traditional gatekeepers and governments.' },
       { n: 3, f: 'How does new media contribute to globalisation?', b: 'It allows instant communication and sharing of culture across the world, connecting people, markets and movements globally.' },
       { n: 4, f: 'How might new media affect identities and relationships?', b: 'People can present and experiment with identities online and keep in touch across distance, but critics point to shallow relationships, online harassment and pressure to present an ideal self.' },
+      { n: 5, f: 'What is the digital divide, and what are Norris’s three forms of it?', b: 'Unequal access to and use of digital technology. Norris identifies a global divide (between countries), a social divide (within countries) and a democratic divide (between those who do and do not use it to take part in public life).', src: 'cambridge-a-level-sociology-9699-impact-of-the-new-media-revision-notes' },
     ]),
     ...sub(P4, 'media-representations-9699', '10.1', [
       { n: 1, f: 'What is a moral panic?', b: 'An exaggerated public reaction to a group seen as a threat to society\'s values, often driven by media coverage that labels the group as "folk devils".' },
       { n: 2, f: 'How can the media contribute to gender socialisation?', b: 'Through repeated stereotyped representations of men and women in roles, appearance and behaviour, which provide role models and norms.' },
       { n: 3, f: 'How are some groups stereotyped in the media?', b: 'E.g. young people as troublemakers, older people as frail or invisible, working-class people as feckless, minority ethnic groups as threats or problems.' },
       { n: 4, f: 'What is the relationship between the media and popular culture?', b: 'The media spread and shape popular culture (mass-produced culture enjoyed by many). Critics see it as commercial and low quality; others see it as diverse and creative.' },
+      { n: 5, f: 'What is hegemonic masculinity, and how does it appear in media representations?', b: 'Connell’s term for the dominant, idealised form of masculinity. The media often present it as the norm, while women are sexualised and judged on appearance and older women are largely invisible.', src: 'cambridge-a-level-sociology-9699-media-representations-revision-notes' },
     ]),
     ...sub(P4, 'models-of-media-effects-9699', '10.2', [
       { n: 1, f: 'What is the hypodermic syringe model?', b: 'A direct effects model: the media "inject" messages into a passive audience, who are directly influenced by them.' },
@@ -258,24 +272,28 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What is deviance amplification?', b: 'Media coverage of deviance exaggerates it, leading to more public concern and policing, which can increase the deviance it reports.' },
       { n: 3, f: 'How might the media have a positive impact on behaviour?', b: 'Through health and safety campaigns, positive role models, promoting tolerance, and raising awareness of social issues.' },
       { n: 4, f: 'What is media sensationalism?', b: 'Presenting stories in an exaggerated, emotional way to attract audiences, which can distort public perceptions of risk and of particular groups.' },
+      { n: 5, f: 'Imitation, desensitisation and catharsis: what does each predict about violent media?', b: 'Imitation: viewers copy the violence they see. Desensitisation: repeated exposure reduces emotional response to violence. Catharsis: viewing releases aggression and so reduces violence, as Feshbach and Singer’s field study suggested.', src: 'cambridge-a-level-sociology-9699-impact-of-media-on-behaviour-revision-notes' },
     ]),
     ...sub(P4, 'religion-and-society-9699', '11.1', [
       { n: 1, f: 'Substantive vs functional vs social constructionist definitions of religion', b: 'Substantive: defined by its content, such as belief in God or the supernatural. Functional: defined by what it does for society or individuals. Social constructionist: defined by what people themselves count as religion.' },
       { n: 2, f: 'Why is religious belief hard to measure?', b: 'Attendance or membership may not reflect belief, people may exaggerate or hide their belief, and religions count members differently.' },
       { n: 3, f: 'How does religiosity vary by gender and age?', b: 'In many societies women show higher levels of religious participation than men, and older people more than younger people.' },
       { n: 4, f: 'What are other belief systems?', b: 'Systems of ideas that give meaning without being religions in the traditional sense, e.g. science, political ideologies such as Marxism, or nationalism.' },
+      { n: 5, f: 'What is “believing without belonging”?', b: 'Davie’s term for holding religious beliefs without membership of a religious organisation or regular attendance. It shows that belief, belonging and practice can separate, so a single measure of religiosity can mislead.', src: 'cambridge-a-level-sociology-9699-religion-and-society-revision-notes' },
     ]),
     ...sub(P4, 'religion-and-social-order-9699', '11.2', [
       { n: 1, f: 'What is Durkheim\'s functionalist view of religion?', b: 'Religion distinguishes the sacred from the profane, and through shared worship strengthens the collective conscience, creating social solidarity and order.' },
       { n: 2, f: 'What is the Marxist view of religion?', b: 'Religion is the "opium of the people": it eases the pain of exploitation with promises of a better afterlife, legitimates inequality and creates false consciousness.' },
       { n: 3, f: 'Give one limitation of the functionalist view of religion', b: 'It ignores religion\'s role in conflict and division, e.g. religious violence and tensions between faiths in diverse societies.' },
       { n: 4, f: 'Give one limitation of the Marxist view of religion', b: 'It ignores religion\'s positive functions and its role in social change, e.g. liberation theology.' },
+      { n: 5, f: 'What is civil religion?', b: 'Bellah’s term for sacred reverence for the nation itself, shown in flags, anthems and national ceremonies. Functionalists argue it can unite diverse societies, such as the USA, where no single faith could.', src: 'cambridge-a-level-sociology-9699-religion-and-social-order-revision-notes' },
     ]),
     ...sub(P4, 'religion-source-of-social-change-9699', '11.3', [
       { n: 1, f: 'What is Weber\'s theory of religion and capitalism?', b: 'In The Protestant Ethic and the Spirit of Capitalism, Weber argued Calvinist beliefs (predestination, hard work, thrift) encouraged the rational, disciplined attitudes that helped capitalism develop.' },
       { n: 2, f: 'Give one alternative view of the origins of capitalism', b: 'Marxists argue economic changes caused capitalism, and religious ideas followed; others point out that capitalism also developed in places without Calvinism.' },
       { n: 3, f: 'What is liberation theology?', b: 'A movement in the Roman Catholic Church, mainly in Latin America, that used religion to support the poor and oppose oppressive regimes: an example of religion driving social change.' },
       { n: 4, f: 'Give an example of a religious movement influencing politics', b: 'The Evangelical movement in US politics, or the influence of the Ayatollahs in the Iranian revolution (the syllabus\'s examples).' },
+      { n: 5, f: 'What did Weber mean by an “elective affinity” between Calvinism and capitalism?', b: 'A fit between religious ideas and economic interests that reinforce each other. Weber did not see Calvinism as the sole cause: China and India had the resources but lacked an ethic of rational worldly activity.', src: 'cambridge-a-level-sociology-9699-religion-source-of-social-change-revision-notes' },
     ]),
     ...sub(P4, 'secularisation-debate-9699', '12.1', [
       { n: 1, f: 'What is the secularisation thesis?', b: 'The claim that religion loses its influence over individuals, institutions and society as societies modernise.' },
@@ -289,6 +307,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Give an example of moves towards gender equality in religion', b: 'Some religious organisations now ordain women as priests or ministers.' },
       { n: 3, f: 'How might religion benefit women?', b: 'It can give women community, status, support and a sense of meaning, and some women use religious practice, such as wearing the veil, to express identity and agency.' },
       { n: 4, f: 'Give one explanation for patriarchy in religion', b: 'Religious organisations developed in patriarchal societies, so their structures and interpretations of texts reflect men\'s interests; feminists argue the original teachings were sometimes more egalitarian.' },
+      { n: 5, f: 'What is De Beauvoir’s idea of “false compensation”?', b: 'Religion consoles women for their subordination by promising rewards, such as equality in the afterlife, for accepting suffering now. This encourages women to accept their lower status rather than challenge it.', src: 'cambridge-a-level-sociology-9699-gender-feminism-and-religion-revision-notes' },
     ]),
     ...sub(P4, 'religion-and-post-modernity-9699', '12.3', [
       { n: 1, f: 'What is privatised religion?', b: 'Religion practised as a personal, private choice rather than through public institutions, with individuals deciding what to believe.' },

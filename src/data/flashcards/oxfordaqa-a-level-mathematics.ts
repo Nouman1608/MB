@@ -47,7 +47,7 @@ export const DECK_OXFORDAQA_A_LEVEL_MATHEMATICS: FlashcardDeck = {
   syllabusCode: '9660',
   syllabusSeries: 'International AS exams from May/June 2018, International A-level exams from May/June 2019, Version 5.2',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // Unit P1: Pure Maths (International AS)
@@ -308,6 +308,7 @@ export const DECK_OXFORDAQA_A_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Modelling a body as a particle', b: 'Its size and rotation are ignored and all forces act at one point. A large body can be a point mass when its size is small compared with the distances involved.' },
       { n: 3, f: 'Modelling words: light, inextensible, smooth, and motion under gravity', b: 'Light: negligible mass, same tension all along a string.\nInextensible: fixed length, so connected objects share speed and acceleration.\nSmooth: no friction.\nMotion under gravity: only gravity acts, g constant, no air resistance.' },
       { n: 4, f: 'How do you comment on the validity of a model?', b: 'Name the assumption, say which way the prediction shifts, and suggest an improvement. Example: ignoring air resistance makes a predicted fall time too short and the impact speed too large.' },
+      { n: 5, f: 'Modelling words: uniform, rigid, rough and lamina', b: 'Uniform: mass spread evenly, so the centre of mass is at the centre.\nRigid: the shape does not change, so moments can be taken.\nRough: friction acts, up to µR.\nLamina: a flat body of negligible thickness.', src: 'oxfordaqa-a-level-mathematics-9660-m2-mathematical-modelling-revision-notes' },
     ]),
     ...sub(M2, 'm2-kinematics-oxfordaqa-alevel-maths', 'M2.2', [
       { n: 1, f: 'Vector kinematics: links between r, v and a', b: 'v = dr/dt and a = dv/dt, component by component.\nr = ∫ v dt and v = ∫ a dt, each with a constant vector.\nSpeed = |v|.' },

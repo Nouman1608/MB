@@ -69,6 +69,8 @@ const CHD = 'aqa-gcse-biology-8461-coronary-heart-disease-revision-notes';
 const HL = 'aqa-gcse-biology-8461-health-issues-and-lifestyle-revision-notes';
 const CAN = 'aqa-gcse-biology-8461-cancer-revision-notes';
 const PLT = 'aqa-gcse-biology-8461-plant-tissues-and-organ-system-revision-notes';
+/** The single-section 8461 revision-notes pages, e.g. N8461('homeostasis'). */
+const N8461 = (slug: string) => `aqa-gcse-biology-8461-${slug}-revision-notes`;
 
 export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
   boardSlug: 'aqa',
@@ -78,7 +80,7 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
   syllabusSeries: 'For first teaching 2016',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Cell biology
@@ -239,12 +241,14 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Monoclonal antibodies: what are they?', b: 'Antibodies produced from a single clone of cells. They are specific to one binding site on one protein antigen, so they can target a specific chemical or specific cells in the body.', u: true },
       { n: 3, f: 'Four uses of monoclonal antibodies', b: 'Pregnancy tests; measuring levels of hormones and other chemicals in blood, or detecting pathogens; locating or identifying specific molecules in a cell or tissue with a fluorescent dye; treating some diseases, such as delivering a drug or radioactive substance to cancer cells.', u: true },
       { n: 4, f: 'Why are monoclonal antibodies not as widely used as was first hoped?', b: 'They create more side effects than expected.', u: true },
+      { n: 5, f: 'Pregnancy test strip: what do the test line and the control line show?', b: 'Test line: fixed antibodies hold the pregnancy hormone with the mobile, bead-carrying antibodies attached, so a coloured line means the hormone is present. Control line: binds mobile antibodies, showing the test works. Two lines means pregnant.', u: true, src: N8461('monoclonal-antibodies') },
     ]),
     ...sub(IR, 'plant-disease-aqa-gcse-biology', '4.3.3', [
       { n: 1, f: 'Plant deficiency signs: nitrate and magnesium ions', b: 'Nitrate (for protein synthesis): stunted growth.\nMagnesium (for chlorophyll): chlorosis, yellow leaves.', src: INF },
       { n: 2, f: 'Signs of plant disease, and ways to identify the cause', b: 'Signs: stunted growth, spots on leaves, areas of decay, growths, malformed stems or leaves, discolouration, pests.\nIdentify by a gardening manual or website, a laboratory test of the infected plant, or testing kits containing monoclonal antibodies.', u: true },
       { n: 3, f: 'Physical, chemical and mechanical plant defences', b: 'Physical: cellulose cell walls, a tough waxy cuticle, layers of dead cells such as bark.\nChemical: antibacterial chemicals, poisons that deter herbivores.\nMechanical: thorns and hairs, leaves that droop or curl when touched, mimicry.' },
       { n: 4, f: 'Aphids as plant pests', b: 'Aphids are insects that feed on phloem sap, taking sugars from the plant and weakening it.' },
+      { n: 5, f: 'Why does a lack of nitrate ions cause stunted growth in plants?', b: 'Nitrate is needed to make amino acids for protein synthesis. Without it there are no amino acids, so no proteins and no new cells, and growth is stunted.', src: N8461('plant-disease') },
     ]),
 
     // 4 Bioenergetics
@@ -263,6 +267,7 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How does the body respond to exercise, and why do muscles fatigue?', b: 'Heart rate, breathing rate and breath volume rise, so more oxygenated blood reaches the muscles. If oxygen is still too low, muscles respire anaerobically; lactic acid builds up (an oxygen debt) and long activity fatigues the muscles.' },
       { n: 3, f: 'Oxygen debt, and what happens to lactic acid after exercise', b: 'Oxygen debt: the extra oxygen the body needs after exercise to react with the accumulated lactic acid and remove it from cells. Blood carries lactic acid to the liver, where it is converted back into glucose.', u: true },
       { n: 4, f: 'Metabolism, with examples', b: 'The sum of all the reactions in a cell or the body. Examples: glucose → starch, glycogen and cellulose; glycerol + 3 fatty acids → lipid; glucose + nitrate → amino acids → proteins; respiration; excess protein → urea.', src: BIO },
+      { n: 5, f: 'How is fermentation by yeast used in making bread and alcoholic drinks?', b: 'Yeast respires anaerobically, producing ethanol and carbon dioxide. In bread-making the carbon dioxide makes the dough rise; in making alcoholic drinks the ethanol is the useful product.', src: N8461('respiration') },
     ]),
 
     // 5 Homeostasis and response
@@ -270,6 +275,8 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Homeostasis', b: 'The regulation of the internal conditions of a cell or organism to maintain optimum conditions for function, in response to internal and external changes. In humans: blood glucose, body temperature and water levels.', src: HOM },
       { n: 2, f: 'The three parts of an automatic control system', b: 'Receptors detect stimuli; coordination centres (such as the brain, spinal cord and pancreas) receive and process the information; effectors (muscles or glands) bring about responses that restore optimum levels.' },
       { n: 3, f: 'Why is homeostasis important, and what does it control in humans?', b: 'It maintains optimal conditions for enzyme action and all cell functions. In the human body it includes control of blood glucose concentration, body temperature and water levels.' },
+      { n: 4, f: 'Nervous and chemical responses in automatic control systems', b: 'Control systems can use nervous responses, electrical impulses carried along neurones, or chemical responses, hormones carried in the blood. Either kind brings about a response that restores optimum conditions.', src: N8461('homeostasis') },
+      { n: 5, f: 'Why must the water level of the body be controlled, and which organ controls it?', b: 'Water moves into and out of cells by osmosis, and cells must not gain or lose too much water or they cannot function. The kidneys control water levels.', src: N8461('homeostasis') },
     ]),
     ...sub(HR, 'the-human-nervous-system-aqa-gcse-biology', '4.5.2', [
       { n: 1, f: 'The reflex arc, in order', b: 'Stimulus → receptor → sensory neurone → synapse → relay neurone (CNS) → synapse → motor neurone → effector (muscle contracts or gland secretes). Reflexes are automatic and rapid.' },
@@ -289,6 +296,8 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Auxin and tropisms', b: 'Unequal distribution of auxin causes unequal growth. Shoots bend towards light (phototropism); roots grow down (gravitropism). Auxin collects on the shaded side of a shoot.' },
       { n: 2, f: 'Uses of auxin, ethene and gibberellins', b: 'Auxin: weed killers, rooting powder, tissue culture.\nEthene: control ripening of fruit in storage and transport.\nGibberellins: end seed dormancy, promote flowering, increase fruit size.', u: true },
       { n: 3, f: 'Required practical 8: effect of light or gravity on seedlings', b: 'Grow seedlings from cress or mung beans in dishes, with light from one side or the dish turned on its side, and a control. After a few days measure and record the direction and length of shoot and root growth.' },
+      { n: 4, f: 'Effect of auxin in shoots and in roots, and why a root on its side bends down', b: 'Auxin stimulates growth (cell elongation) in shoots but inhibits growth in roots. In a root on its side, auxin collects on the lower side, which grows more slowly, so the root bends downwards.', src: N8461('plant-hormones') },
+      { n: 5, f: 'Gibberellins and ethene: their natural roles in plants', b: 'Gibberellins are important in initiating seed germination, ending seed dormancy. Ethene controls cell division and the ripening of fruit.', u: true, src: N8461('plant-hormones') },
     ]),
 
     // 6 Inheritance, variation and evolution
@@ -319,6 +328,8 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Linnaean classification: the ranks, largest first', b: 'Kingdom, phylum, class, order, family, genus, species. Organisms are named by the binomial system of genus and species, for example Homo sapiens.' },
       { n: 2, f: 'The three-domain system', b: 'Proposed by Carl Woese, using evidence from chemical analysis. Archaea: primitive bacteria, often in extreme environments. Bacteria: true bacteria. Eukaryota: protists, fungi, plants and animals.' },
       { n: 3, f: 'Evolutionary trees', b: 'Diagrams showing how closely related organisms are thought to be. They use current classification data for living organisms and fossil data for extinct organisms.' },
+      { n: 4, f: 'What do the binomial names Panthera leo and Panthera pardus show about these two cats?', b: 'They share the genus name Panthera, so they are closely related. Organisms that share a lower level of classification, such as genus, share more features than those that only share a higher level.', src: N8461('classification-of-living-organisms') },
+      { n: 5, f: 'What was Linnaeus\'s classification based on, and why have new models been proposed?', b: 'On structure and characteristics that could be seen. As microscopes improved and biochemical processes became better understood, new models were proposed, such as Woese\'s three-domain system, based on chemical analysis.' },
     ]),
 
     // 7 Ecology
@@ -342,18 +353,21 @@ export const DECK_AQA_GCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Biodiversity, and why it matters', b: 'The variety of all the different species of organisms on Earth, or within an ecosystem. High biodiversity makes ecosystems more stable, because species depend less on a single other species for food, shelter and a stable environment.' },
       { n: 3, f: 'Effects of global warming on living things', b: 'Loss of habitat as sea levels rise, changes in the distribution of species as temperature and rainfall change, and changes to migration patterns, all of which may reduce biodiversity.' },
       { n: 4, f: 'Ways to maintain biodiversity', b: 'Breeding programmes for endangered species; protecting and regenerating rare habitats; reintroducing field margins and hedgerows; reducing deforestation and carbon dioxide emissions; recycling instead of dumping waste in landfill.' },
+      { n: 5, f: 'How do a growing human population and rising living standards affect ecosystems?', b: 'More resources are used and more waste is produced. Unless waste is handled properly, pollution of water, air and land increases, killing plants and animals and reducing biodiversity.', src: N8461('biodiversity-and-the-effect-of-human-interaction-on-ecosystems') },
     ]),
     ...sub(EC, 'trophic-levels-in-an-ecosystem-aqa-gcse-biology', '4.7.4', [
       { n: 1, f: 'A trophic level holds 2400 g of biomass; the next holds 180 g. Efficiency of transfer?', b: '180 ÷ 2400 × 100 = 7.5%. Biomass is lost as faeces (egestion), as waste such as urea and CO₂, and as glucose used in respiration.' },
       { n: 2, f: 'Trophic levels, from the bottom', b: 'Level 1: producers (plants and algae). Level 2: primary consumers (herbivores). Level 3: secondary consumers (carnivores eating herbivores). Level 4: tertiary consumers. Apex predators have no predators. Decomposers break down dead plant and animal matter.' },
       { n: 3, f: 'Why is only about 10% of biomass passed to the next trophic level?', b: 'Not all the biomass is eaten (such as bones and roots); some eaten material is egested as faeces; much glucose is used in respiration, releasing carbon dioxide and water; and some is lost in waste such as urea in urine.' },
       { n: 4, f: 'Pyramid of biomass', b: 'A diagram with a bar for each trophic level, drawn to scale to show the mass of living material at that level. Producers are at the bottom.' },
+      { n: 5, f: 'How do decomposers feed on dead material?', b: 'They secrete enzymes into the environment, which digest the dead material outside their cells. The small soluble food molecules produced then diffuse into the microorganism.', src: N8461('trophic-levels-in-an-ecosystem') },
     ]),
     ...sub(EC, 'food-production-aqa-gcse-biology', '4.7.5', [
       { n: 1, f: 'Food security, and biological factors threatening it', b: 'Food security: having enough food to feed a population. Threats: increasing birth rate, changing diets in developed countries, new pests and pathogens, environmental change such as failed rains, the cost of agricultural inputs, and conflicts affecting water or food.' },
       { n: 2, f: 'How can farming make food production more efficient?', b: 'Restrict energy transfer from food animals to the environment by limiting their movement and controlling the temperature of their surroundings. Some animals are fed high-protein foods to increase growth.' },
       { n: 3, f: 'How are fish stocks kept sustainable?', b: 'Control of net size (so young fish escape and breed) and fishing quotas, keeping stocks at a level where breeding continues.' },
       { n: 4, f: 'Mycoprotein: what it is and how it is made', b: 'A protein-rich food suitable for vegetarians, made from the fungus Fusarium grown on glucose syrup in aerobic conditions; the biomass is harvested and purified.' },
+      { n: 5, f: 'Arguments for and against intensive farming of animals', b: 'For: more efficient conversion of feed into meat, cheaper food, less land per animal.\nAgainst: animals cannot move freely or behave naturally, disease spreads easily in crowded conditions, and heating buildings costs money and energy.', src: N8461('food-production') },
     ]),
 
     // 8 Key ideas

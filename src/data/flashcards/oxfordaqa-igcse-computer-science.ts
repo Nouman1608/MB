@@ -57,7 +57,7 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
   syllabusCode: '9210',
   syllabusSeries: 'For teaching from September 2017, exams from May/June 2019',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '9210-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -127,6 +127,8 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What are the integer and real data types?', b: 'Integer: whole numbers.\nReal: numbers with a fractional part (some languages call this float).' },
       { n: 2, f: 'What are the Boolean, character and string data types?', b: 'Boolean: True or False.\nCharacter: a single character.\nString: a sequence of characters.' },
       { n: 3, f: 'Which data type would you use for a phone number, and why?', b: 'String: it may start with 0 or contain + or spaces, and no arithmetic is done on it.' },
+      { n: 4, f: 'Which data type for: the average mark of a class, whether a book is on loan, a multiple-choice answer such as C?', b: 'Average mark: real, because division usually gives a fractional part.\nOn loan: Boolean, because there are only two states.\nMultiple-choice answer: character, because it is one symbol.', src: 'oxfordaqa-igcse-computer-science-9210-data-types-revision-notes' },
+      { n: 5, f: 'What does a data type define?', b: 'What kind of value is held, which operations can be done on it, and how it is stored in binary. Exams use the general names, so real rather than float.', src: 'oxfordaqa-igcse-computer-science-9210-data-types-revision-notes' },
     ]),
     ...sub(T2, 'programming-concepts-9210', '3.2.2', [
       { n: 1, f: 'What is the difference between a variable and a constant?', b: 'A variable’s value can change while the program runs. A constant’s value is set once and cannot change.' },
@@ -139,38 +141,50 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is the difference between real division and integer division?', b: 'Real division gives the exact result: 11 ÷ 2 = 5.5.\nInteger division gives only the whole-number part: 11 DIV 2 = 5.' },
       { n: 2, f: 'What does the modulus (MOD) operation give?', b: 'The remainder after integer division: 11 MOD 2 = 1. Useful for testing whether a number is even (n MOD 2 = 0).' },
       { n: 3, f: 'Name the basic arithmetic operations used in programs.', b: 'Addition, subtraction, multiplication, real division, integer division, modulus, and rounding or truncation.' },
+      { n: 4, f: 'Evaluate 135 DIV 60 and 135 MOD 60. What is this pattern used for?', b: '135 DIV 60 = 2 and 135 MOD 60 = 15, which turns 135 minutes into 2 hours 15 minutes. Check: (a DIV b) × b + (a MOD b) = a, and 2 × 60 + 15 = 135.', src: 'oxfordaqa-igcse-computer-science-9210-arithmetic-operations-revision-notes' },
+      { n: 5, f: 'Evaluate 10 − 6 / 2 and (10 − 6) / 2', b: '10 − 6 / 2 = 7, because division is done before subtraction. (10 − 6) / 2 = 2, because brackets come first. This is why an average needs brackets: (a + b + c) / 3.', src: 'oxfordaqa-igcse-computer-science-9210-arithmetic-operations-revision-notes' },
     ]),
     ...sub(T2, 'relational-operations-9210', '3.2.4', [
       { n: 1, f: 'What are the relational operators?', b: 'Equal to, not equal to, less than, greater than, less than or equal to, greater than or equal to (=, ≠, <, >, ≤, ≥).' },
       { n: 2, f: 'What type of value does a relational operation produce?', b: 'A Boolean: True or False. For example, 7 > 3 is True.' },
       { n: 3, f: 'What is the difference between < 50 and ≤ 50 in a condition?', b: '< 50 is False when the value is exactly 50; ≤ 50 is True for 50. Getting this wrong causes off-by-one errors at boundaries.' },
+      { n: 4, f: 'Which relational operator matches “at least”, “at most” and “exceeds”?', b: 'At least (minimum of, no less than): ≥.\nAt most (maximum of, no more than, up to): ≤.\nExceeds (more than, over): >.', src: 'oxfordaqa-igcse-computer-science-9210-relational-operations-revision-notes' },
+      { n: 5, f: 'What is the opposite of a < b, and why does it matter for loops?', b: 'The opposite of a < b is a ≥ b. So WHILE x < 10 stops at the same point as REPEAT … UNTIL x ≥ 10, which is how one loop type is converted into the other.', src: 'oxfordaqa-igcse-computer-science-9210-relational-operations-revision-notes' },
     ]),
     ...sub(T2, 'boolean-operations-9210', '3.2.5', [
       { n: 1, f: 'When is A AND B true, and when is A OR B true?', b: 'A AND B: only when both are true.\nA OR B: when at least one is true.' },
       { n: 2, f: 'What does NOT do?', b: 'It reverses a Boolean value: NOT True is False.' },
       { n: 3, f: 'Write a condition that is true when Score is at least 50 and Lives is more than 0.', b: 'Score ≥ 50 AND Lives > 0' },
+      { n: 4, f: 'In what order are NOT, AND and OR evaluated? Evaluate a OR b AND c when a is True and b and c are False.', b: 'NOT first, then AND, then OR. So a OR b AND c means a OR (b AND c) = True OR False = True. Use brackets whenever AND and OR are mixed.', src: 'oxfordaqa-igcse-computer-science-9210-boolean-operations-revision-notes' },
+      { n: 5, f: 'Write a condition that is true when x is outside the range low to high', b: 'x < low OR x > high. The inclusive inside-range test is the opposite: x ≥ low AND x ≤ high.', src: 'oxfordaqa-igcse-computer-science-9210-boolean-operations-revision-notes' },
     ]),
     ...sub(T2, 'data-structures-9210', '3.2.6', [
       { n: 1, f: 'What is an array?', b: 'A data structure that holds a fixed number of items of the same data type under one name, each reached by its index.' },
       { n: 2, f: 'What is a two-dimensional array?', b: 'An array arranged as a table of rows and columns; each item is reached with two indices, such as scores[2][3].' },
       { n: 3, f: 'What is a record?', b: 'A data structure that groups related fields, which can be of different data types, about one item, such as a student’s name, age and form.' },
       { n: 4, f: 'Why use an array instead of many separate variables?', b: 'One name holds all the values, so a loop can process every item, and the code is shorter and easier to change.' },
+      { n: 5, f: 'An array has length n. What are its first and last indexes in the specification’s pseudocode?', b: 'Indexes start at 0, so they run from 0 to n − 1. LEN(a) gives n, so a loop over every element is FOR i ← 0 TO LEN(a) − 1.', src: 'oxfordaqa-igcse-computer-science-9210-data-structures-revision-notes' },
     ]),
     ...sub(T2, 'input-output-and-file-handling-9210', '3.2.7', [
       { n: 1, f: 'Why do programs read from and write to files?', b: 'Data in variables is lost when the program ends. A file stores data permanently so it can be used next time the program runs.' },
       { n: 2, f: 'What are the steps to read data from a text file?', b: 'Open the file for reading, read the data (often line by line in a loop until the end of the file), then close the file.' },
       { n: 3, f: 'What is the difference between writing and appending to a file?', b: 'Writing replaces any existing contents of the file. Appending adds the new data to the end, keeping what is already there.' },
+      { n: 4, f: 'Why should a program close a file when it has finished with it?', b: 'Closing makes sure all the data is saved to storage, and it releases the file so other programs, or later parts of the same program, can open it.', src: 'oxfordaqa-igcse-computer-science-9210-input-output-and-file-handling-revision-notes' },
+      { n: 5, f: 'Why does a file-reading loop test for the end of the file before each read?', b: 'WHILE NOT END_OF_FILE(file) checks before reading, so an empty file gives zero reads and the program never tries to read past the last line.', src: 'oxfordaqa-igcse-computer-science-9210-input-output-and-file-handling-revision-notes' },
     ]),
     ...sub(T2, 'string-handling-operations-9210', '3.2.8', [
       { n: 1, f: 'What is concatenation?', b: 'Joining two or more strings together end to end, e.g. "Pass" and "word" give "Password".' },
       { n: 2, f: 'What is a substring?', b: 'Part of a string taken from a start position for a given length, e.g. the first three characters of "London" are "Lon".' },
       { n: 3, f: 'Name common string handling operations.', b: 'Finding the length, finding the position of a character, extracting a substring, concatenation, and converting between characters and their character codes or between strings and numbers.' },
       { n: 4, f: 'Why might you convert a string to an integer?', b: 'Input is often read as a string; it must be converted to a number before arithmetic can be done on it.' },
+      { n: 5, f: 'What is CHAR_TO_CODE("C") − CHAR_TO_CODE("A"), and how do lower-case codes relate to upper case?', b: 'The answer is 2, because character codes run in sequence (A = 65, C = 67). A lower-case letter’s code is 32 more than its upper-case letter’s, e.g. a = 97.', src: 'oxfordaqa-igcse-computer-science-9210-string-handling-operations-revision-notes' },
     ]),
     ...sub(T2, 'random-number-generation-9210', '3.2.9', [
       { n: 1, f: 'What is random number generation used for in programs?', b: 'Games (dice rolls, shuffling), simulations, and picking test data or quiz questions at random.' },
       { n: 2, f: 'How would you simulate rolling a six-sided die?', b: 'Generate a random integer between 1 and 6 inclusive, using the language’s random number function.' },
       { n: 3, f: 'Why are computer-generated random numbers called pseudo-random?', b: 'They are produced by an algorithm from a starting value (seed), so they only appear random; the same seed gives the same sequence.' },
+      { n: 4, f: 'Which call picks a random element from an array called items?', b: 'items[RANDOM_INT(0, LEN(items) − 1)]. RANDOM_INT includes both limits, and the indexes run from 0 to LEN(items) − 1.', src: 'oxfordaqa-igcse-computer-science-9210-random-number-generation-revision-notes' },
+      { n: 5, f: 'In a guessing game, where is the target number generated, and where is a new dice roll each turn generated?', b: 'The target, which must stay the same during the game, is generated once before the loop. A dice roll that changes every turn is generated inside the loop.', src: 'oxfordaqa-igcse-computer-science-9210-random-number-generation-revision-notes' },
     ]),
     ...sub(T2, 'subroutines-procedures-and-functions-9210', '3.2.10', [
       { n: 1, f: 'What is a subroutine?', b: 'A named block of code that performs a specific task and can be called from elsewhere in the program.' },
@@ -183,18 +197,22 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is structured programming?', b: 'Designing a program as a set of modules (subroutines) using only sequence, selection and iteration, with clear interfaces (parameters and return values).' },
       { n: 2, f: 'What are the advantages of the structured approach?', b: 'Modules are easier to understand, test and debug on their own, can be reused, and make the program easier to maintain.' },
       { n: 3, f: 'Why does good code use meaningful identifiers, indentation and comments?', b: 'They make the code easier for other people (and the author later) to read, understand and maintain.' },
+      { n: 4, f: 'What does a subroutine’s interface document?', b: 'Its name, purpose, parameters (order, type and meaning) and return value (type and meaning). A programmer should be able to use the module from its interface alone, without reading its code.', src: 'oxfordaqa-igcse-computer-science-9210-structured-programming-revision-notes' },
+      { n: 5, f: 'Why use local variables rather than global variables inside subroutines?', b: 'A local variable exists only while its subroutine runs, and only that subroutine can change it. Other modules cannot cause unintended effects, and the same name can be reused safely elsewhere.', src: 'oxfordaqa-igcse-computer-science-9210-structured-programming-revision-notes' },
     ]),
     ...sub(T2, 'robust-and-secure-programming-9210', '3.2.12', [
       { n: 1, f: 'What is data validation? Give three checks.', b: 'Checking that input is sensible and allowed before it is used. Examples: range check, length check, presence check, type check, format check.' },
       { n: 2, f: 'What is authentication in a program?', b: 'Checking that a user is who they claim to be, for example by asking for a username and password.' },
       { n: 3, f: 'What are normal, boundary and erroneous test data?', b: 'Normal: typical valid data, should be accepted.\nBoundary: on and just either side of the limits.\nErroneous: invalid data, should be rejected.' },
       { n: 4, f: 'What is the difference between a syntax error and a logic error?', b: 'Syntax error: breaks the rules of the language, so the program will not run.\nLogic error: the program runs but produces the wrong output.' },
+      { n: 5, f: 'Good practice in a simple username-and-password authentication routine', b: 'Compare both the username and the password, allow retries but limit the number of attempts, end the loop on success or when the attempts run out, and give a general error message such as “username or password incorrect”.', src: 'oxfordaqa-igcse-computer-science-9210-robust-and-secure-programming-revision-notes' },
     ]),
     ...sub(T2, 'classification-of-programming-languages-and-translators-9210', '3.2.13', [
       { n: 1, f: 'What is the difference between high-level and low-level languages?', b: 'High-level: English-like, easier to write and debug, portable between processors.\nLow-level (machine code and assembly): close to the hardware, processor-specific, give direct control and can be very efficient.' },
       { n: 2, f: 'What is machine code?', b: 'Instructions in binary that the processor can execute directly.' },
       { n: 3, f: 'What is the difference between a compiler and an interpreter?', b: 'A compiler translates the whole program into machine code before it runs, producing an executable file. An interpreter translates and runs the program one line at a time, each time it runs.' },
       { n: 4, f: 'What does an assembler do?', b: 'Translates assembly language (mnemonics such as ADD and LDA) into machine code.' },
+      { n: 5, f: 'How does assembly language differ from machine code?', b: 'Machine code is binary and is executed directly by the processor. Assembly language uses mnemonics such as ADD and STORE and must be translated by an assembler, one instruction to one machine code instruction. Both are low-level and processor-specific.', src: 'oxfordaqa-igcse-computer-science-9210-classification-of-programming-languages-revision-notes' },
     ]),
 
     // 3 Data representation
@@ -252,6 +270,7 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'How do you calculate the bits needed for Huffman-compressed data?', b: 'Add up frequency × code length for every character. Compare with uncompressed 7-bit ASCII: number of characters × 7.' },
       { n: 3, f: 'Why do frequent characters get short Huffman codes?', b: 'They are joined last, so they sit near the root and need fewer branches (bits), which minimises the total size.' },
       { n: 4, f: 'Write 0000011100000011 in run length encoding', b: '5 0 3 1 6 0 2 1. Each pair is a frequency then the data value (the specification\'s own example).' },
+      { n: 5, f: 'Why may data compression be necessary or desirable?', b: 'Compressed files need less storage, are faster to send and use less bandwidth, and cost less to store and transmit. Some data, such as video, would be too large to store or stream without it.', src: 'oxfordaqa-igcse-computer-science-9210-data-compression-revision-notes' },
     ]),
 
     // 4 Computer systems
@@ -314,6 +333,8 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'How does a firewall protect a network?', b: 'It checks incoming and outgoing traffic against a set of rules and blocks traffic that is not allowed.' },
       { n: 2, f: 'What is encryption?', b: 'Scrambling data using a key so that it cannot be understood if it is intercepted; only someone with the right key can decrypt it.' },
       { n: 3, f: 'Why is two-factor authentication more secure than a password alone?', b: 'The user needs two different kinds of evidence, such as a password and a code sent to their phone, so a stolen password alone is not enough.' },
+      { n: 4, f: 'What is a CAPTCHA, and which threats does it stop?', b: 'A test that is easy for a person but hard for a program (bot), such as distorted text or picking images. It stops automated account creation, spam, brute-force login attempts and bulk buying by bots.', src: 'oxfordaqa-igcse-computer-science-9210-methods-to-detect-and-prevent-cyber-security-threats-revision-notes' },
+      { n: 5, f: 'Biometric security on a mobile device: one advantage and one disadvantage', b: 'Advantage: there is nothing to remember, and a fingerprint or face is quick to use and hard to share or copy. Disadvantage: false rejections happen (wet fingers, poor light), and a biometric cannot be changed if it is stolen.', src: 'oxfordaqa-igcse-computer-science-9210-methods-to-detect-and-prevent-cyber-security-threats-revision-notes' },
     ]),
 
     // 7 Relational databases and SQL
@@ -322,6 +343,7 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'What is a primary key?', b: 'A field that uniquely identifies each record in a table, such as StudentID.' },
       { n: 3, f: 'What is a foreign key?', b: 'A field in one table that is the primary key in another table, used to link the two tables.' },
       { n: 4, f: 'Why is a relational database better than one flat file?', b: 'Data is stored once in linked tables, so there is less data redundancy, fewer inconsistencies, and less storage is needed.' },
+      { n: 5, f: 'Tables Author(AuthorID, AuthorName) and Book(BookID, Title, AuthorID): identify the primary and foreign keys.', b: 'AuthorID is the primary key of Author, and BookID is the primary key of Book. AuthorID in Book is a foreign key: it links each book to its author.', src: 'oxfordaqa-igcse-computer-science-9210-relational-databases-revision-notes' },
     ]),
     ...sub('relational-databases-and-sql', 'database-design-9210', '3.7.2', [
       { n: 1, f: 'Notation for writing a database table design', b: 'TableName (Field1, Field2, Field3, ...) with the primary key underlined. A foreign key is an ordinary field with the same name as the key it links to. Designs use no more than three tables.', src: 'oxfordaqa-igcse-computer-science-9210-database-design-revision-notes' },
@@ -338,6 +360,7 @@ export const DECK_OXFORDAQA_IGCSE_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 2, f: 'How do you add a new record in SQL?', b: 'INSERT INTO Pupil VALUES (25, \'Ali\', 15)\nThe 9210 specification requires only the form that gives a value for every field, in field order.' },
       { n: 3, f: 'How do you change and remove records in SQL?', b: 'UPDATE Pupil SET Age = 16 WHERE PupilID = 25\nDELETE FROM Pupil WHERE PupilID = 25\nWithout WHERE, every record would be changed or deleted.' },
       { n: 4, f: 'How do you get data from two linked tables in SQL?', b: 'List both tables and match the foreign key to the primary key, e.g.\nSELECT Pupil.Name, Form.Tutor FROM Pupil, Form WHERE Pupil.FormID = Form.FormID' },
+      { n: 5, f: 'Write SQL to list the names of products from supplier 1 with more than 100 in stock', b: 'SELECT ProductName FROM Product WHERE SupplierID = 1 AND Stock > 100;\nAND needs both conditions to be true. Text values go in quotation marks; numbers do not.', src: 'oxfordaqa-igcse-computer-science-9210-structured-query-language-sql-revision-notes' },
     ]),
 
     // 8 Web page design

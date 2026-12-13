@@ -71,7 +71,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
   syllabusSeries: 'For examination in 2026, 2027 and 2028',
   tierScheme: 'core-extended',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Characteristics and classification of living organisms
@@ -129,6 +129,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Four factors that affect the rate of diffusion', b: 'Surface area, temperature, concentration gradient, distance.' },
       { n: 3, f: 'Does diffusion need energy from respiration?', b: 'No. The energy comes from the kinetic energy of the particles\' random movement.' },
       { n: 4, f: 'How could you investigate the effect of surface area on diffusion?', b: 'Cut agar blocks of different sizes containing an indicator, place them in a solution that changes the indicator colour, and time how long the colour change takes to reach the centre of each block.' },
+      { n: 5, f: 'Where is diffusion important in living organisms? Give the direction each time.', b: 'Alveoli: oxygen from air to blood, carbon dioxide from blood to air. Leaf: carbon dioxide from air spaces into photosynthesising cells; oxygen and water vapour out through stomata. Small intestine: glucose from gut to blood.', src: 'cambridge-igcse-biology-0610-diffusion-revision-notes' },
     ]),
     ...sub(T3, t('osmosis'), '3.2', [
       { n: 1, f: 'Osmosis (Core statement)', b: 'Water diffuses through partially permeable membranes by osmosis. Water moves into and out of cells by osmosis through the cell membrane.' },
@@ -143,6 +144,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Which of diffusion, osmosis and active transport needs energy?', b: 'Only active transport. It is also the only one that moves substances against a concentration gradient.' },
       { n: 3, f: 'Why do root hair cells need active transport?', b: 'To take up mineral ions from the soil when the ion concentration in the soil is lower than inside the root hair cell.', u: true },
       { n: 4, f: 'What moves molecules or ions across the membrane in active transport?', b: 'Protein carriers in the cell membrane, using energy from respiration.', u: true },
+      { n: 5, f: 'What evidence shows that a cell takes up an ion by active transport?', b: 'The ion builds up to a higher concentration inside the cell than outside. Uptake is much slower without oxygen, almost stops with a respiratory poison such as cyanide, and stops when the cells die. Diffusion would not be slowed by a lack of oxygen.', src: 'cambridge-igcse-biology-0610-active-transport-revision-notes' },
     ]),
 
     // 4 Biological molecules
@@ -229,6 +231,8 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Where are most nutrients and most water absorbed?', b: 'The small intestine absorbs nutrients and most of the water. Some water is also absorbed in the colon.' },
       { n: 2, f: 'How is the absorbing surface of the small intestine increased?', b: 'By villi and microvilli.', u: true },
       { n: 3, f: 'In a villus, what do the capillaries and the lacteal absorb?', b: 'Capillaries: sugars and amino acids.\nLacteal (part of the lymphatic system): fatty acids and glycerol.', u: true },
+      { n: 4, f: 'What is absorption in the digestive system?', b: 'The movement of nutrients from the intestines into the blood. Nutrients are absorbed in the small intestine.', src: 'cambridge-igcse-biology-0610-absorption-revision-notes' },
+      { n: 5, f: 'Which features of a villus speed up absorption?', b: 'A finger-like shape and microvilli give a large surface area; the epithelium is one cell thick, so the distance to the blood is short; a capillary network carries blood away, keeping a concentration gradient; a central lacteal takes up fatty acids and glycerol.', src: 'cambridge-igcse-biology-0610-absorption-revision-notes', u: true },
     ]),
 
     // 8 Transport in plants
@@ -237,12 +241,14 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Position of xylem and phloem in a root', b: 'Xylem in the centre in a star or cross shape, with phloem between its arms.' },
       { n: 3, f: 'Position of xylem and phloem in a stem', b: 'Vascular bundles in a ring near the edge: xylem on the inner side of each bundle, phloem on the outer side.' },
       { n: 4, f: 'Structure of xylem vessels linked to function', b: 'Thick walls with lignin: strength and support. No cell contents: unobstructed water flow. Cells joined end to end with no cross walls: a long continuous tube.', u: true },
+      { n: 5, f: 'Position of xylem and phloem in a leaf vein or midrib', b: 'Xylem is on the upper side and phloem on the lower side. Memory hook: xylem on top, phloem below.', src: 'cambridge-igcse-biology-0610-xylem-and-phloem-revision-notes' },
     ]),
     ...sub(T8, t('water-uptake'), '8.2', [
       { n: 1, f: 'Function of root hair cells, and how their shape helps', b: 'They take up water and mineral ions. The long extension gives a large surface area, increasing uptake.' },
       { n: 2, f: 'Pathway of water from the soil to the leaf', b: 'Soil → root hair cells → root cortex cells → xylem → mesophyll cells.' },
       { n: 3, f: 'How does water enter a root hair cell?', b: 'By osmosis.' },
       { n: 4, f: 'Investigating the pathway of water with a stain', b: 'Stand a cut celery stalk in water with a dye such as methylene blue for a few hours, then cut a thin transverse section: the dye appears in a ring of spots, showing the xylem.' },
+      { n: 5, f: 'Why may a seedling wilt after it is pulled up and replanted?', b: 'Root hairs are damaged, so the surface area in contact with soil water is smaller. Less water and fewer mineral ions are taken up, so the plant may wilt.', src: 'cambridge-igcse-biology-0610-water-uptake-revision-notes' },
     ]),
     ...sub(T8, t('transpiration'), '8.3', [
       { n: 1, f: 'Transpiration', b: 'The loss of water vapour from leaves.' },
@@ -258,6 +264,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Source and sink', b: 'Source: a part of a plant that releases sucrose or amino acids.\nSink: a part of a plant that uses or stores sucrose or amino acids.', u: true },
       { n: 3, f: 'Examples of sources and sinks', b: 'Source: a mature photosynthesising leaf.\nSinks: growing root and shoot tips, developing fruits and seeds, a storage organ being filled.', u: true },
       { n: 4, f: 'How can one part of a plant be both a source and a sink?', b: 'At different times. A storage organ is a sink while it fills with starch, and a source at the start of new growth, when starch is broken down and sucrose released.', u: true },
+      { n: 5, f: 'What do sinks do with the sucrose and amino acids they receive?', b: 'Sucrose is used in respiration for energy (growing tips, roots), made into cellulose for new cell walls, stored as starch (tubers, seeds) or used for nectar in flowers. Amino acids are built into proteins in new cells.', src: 'cambridge-igcse-biology-0610-translocation-revision-notes', u: true },
     ]),
 
     // 9 Transport in animals
@@ -265,6 +272,8 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Circulatory system', b: 'A system of blood vessels with a pump and valves to ensure one-way flow of blood.' },
       { n: 2, f: 'Single vs double circulation', b: 'Single (fish): blood passes through the heart once per circuit: heart → gills → body → heart.\nDouble (mammal): twice per circuit: heart → lungs → heart → body → heart.', u: true },
       { n: 3, f: 'Advantages of a double circulation', b: 'Blood is pumped again after the lungs, so it reaches the body at high pressure and flows faster. Blood goes to the lungs at lower pressure. Oxygenated and deoxygenated blood are kept separate.', u: true },
+      { n: 4, f: 'What does each part of a circulatory system do?', b: 'Blood vessels (arteries, capillaries, veins) carry the blood. The pump, the heart, creates the pressure that moves it. Valves, in the heart and in veins, stop backflow, so the flow is one-way.', src: 'cambridge-igcse-biology-0610-circulatory-systems-revision-notes' },
+      { n: 5, f: 'Trace blood from the body through a mammal’s heart and lungs and back to the body', b: 'Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta → body.', src: 'cambridge-igcse-biology-0610-circulatory-systems-revision-notes', u: true },
     ]),
     ...sub(T9, t('heart'), '9.2', [
       { n: 1, f: 'Route of blood through the heart', b: 'Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta → body.' },
@@ -332,6 +341,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Word equation for aerobic respiration', b: 'glucose + oxygen → carbon dioxide + water' },
       { n: 3, f: 'Balanced equation for aerobic respiration', b: 'C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O', u: true },
       { n: 4, f: 'How many oxygen molecules are needed to respire 2 glucose molecules aerobically?', b: '2 × 6 = 12.', u: true },
+      { n: 5, f: 'Breathing vs gas exchange vs aerobic respiration', b: 'Breathing: air is moved into and out of the lungs.\nGas exchange: oxygen diffuses into the blood and carbon dioxide out, in the alveoli.\nAerobic respiration: glucose is broken down using oxygen to release energy, in every living cell.', src: 'cambridge-igcse-biology-0610-aerobic-respiration-revision-notes' },
     ]),
     ...sub(T12, t('anaerobic-respiration'), '12.3', [
       { n: 1, f: 'Anaerobic respiration', b: 'The chemical reactions in cells that break down nutrient molecules to release energy without using oxygen.' },
@@ -393,6 +403,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Responses of shoots and roots to light and gravity', b: 'Shoots grow towards light and away from gravity.\nRoots grow towards gravity and away from light.' },
       { n: 3, f: 'Four facts about auxin', b: 'Made in the shoot tip; diffuses through the plant from the tip; unequally distributed in response to light and gravity; stimulates cell elongation.', u: true },
       { n: 4, f: 'Explain why a shoot lit from one side bends towards the light', b: 'Auxin collects on the shaded side, so cells there elongate more, and the shoot bends towards the light.', u: true },
+      { n: 5, f: 'How do you investigate phototropism in shoots, and what is the control?', b: 'Put seedlings of the same species and age in a box lit through one slit, keeping temperature and water the same; measure the angle of bending. Control: seedlings lit from all sides, or on a slowly rotating clinostat, which grow straight up.', src: 'cambridge-igcse-biology-0610-tropic-responses-revision-notes' },
     ]),
 
     // 15 Drugs
@@ -410,12 +421,15 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Asexual reproduction', b: 'A process resulting in the production of genetically identical offspring from one parent.' },
       { n: 2, f: 'Asexual reproduction: gametes, speed and variation', b: 'No gametes or fertilisation; fast; offspring are genetically identical, so there is no variation.' },
       { n: 3, f: 'Advantages and disadvantages of asexual reproduction in a crop', b: 'For: uniform, predictable plants with the grower\'s chosen features, produced quickly. Against: genetically identical plants can all be destroyed by one disease, and no new varieties arise.', u: true },
+      { n: 4, f: 'Give examples of asexual reproduction, and two things that are not asexual', b: 'Asexual: binary fission in bacteria, budding in yeast, potato tubers, strawberry runners, bulbs, cuttings. Not asexual: seeds from self-pollination and identical twins, because both come from fertilisation.', src: 'cambridge-igcse-biology-0610-asexual-reproduction-revision-notes' },
+      { n: 5, f: 'A bacterium divides every 20 minutes. How many cells does one cell give after 2 hours?', b: '120 ÷ 20 = 6 divisions, so one cell becomes 2⁶ = 64 genetically identical cells.', src: 'cambridge-igcse-biology-0610-asexual-reproduction-revision-notes', u: true },
     ]),
     ...sub(T16, t('sexual-reproduction'), '16.2', [
       { n: 1, f: 'Sexual reproduction', b: 'A process involving the fusion of the nuclei of two gametes to form a zygote, and the production of offspring that are genetically different from each other.' },
       { n: 2, f: 'Fertilisation', b: 'The fusion of the nuclei of gametes.' },
       { n: 3, f: 'Gamete and zygote nuclei: haploid or diploid?', b: 'Gamete nuclei are haploid; the zygote nucleus is diploid.', u: true },
       { n: 4, f: 'Advantage of sexual reproduction for a wild population', b: 'Offspring vary, so the population can adapt when the environment changes. (Asexual reproduction is faster and needs no mate.)', u: true },
+      { n: 5, f: 'Name the male and female gametes, and where fertilisation happens, in humans and in flowering plants', b: 'Humans: sperm and egg cell; fertilisation in the oviduct.\nFlowering plants: the nucleus in the pollen grain and the nucleus in the ovule; fertilisation in the ovule.', src: 'cambridge-igcse-biology-0610-sexual-reproduction-revision-notes' },
     ]),
     ...sub(T16, t('sexual-reproduction-in-plants'), '16.3', [
       { n: 1, f: 'Functions of the anther, stigma and ovary', b: 'Anther: makes pollen.\nStigma: receives pollen.\nOvary: contains the ovules, which contain the female gametes.' },
@@ -444,6 +458,7 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'HIV and AIDS', b: 'HIV is a pathogen that causes an STI. HIV infection may lead to AIDS.' },
       { n: 3, f: 'Ways HIV is transmitted', b: 'Unprotected sex; sharing needles; transfusion of infected blood; from mother to baby across the placenta, at birth or in breast milk.' },
       { n: 4, f: 'Ways to control the spread of STIs', b: 'Condoms; fewer sexual partners; testing, treating and informing partners; screening donated blood; not sharing needles; education.' },
+      { n: 5, f: 'Can HIV be passed on by hugging, sharing cups or insect bites? How do you decide?', b: 'No. HIV is passed on only when blood, semen, vaginal fluid or breast milk from an infected person enters another person’s body. HIV is a virus, so antibiotics do not affect it.', src: 'cambridge-igcse-biology-0610-sexually-transmitted-infections-revision-notes' },
     ]),
 
     // 17 Inheritance
@@ -461,12 +476,14 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Roles of mitosis', b: 'Growth, repair of damaged tissues, replacement of cells, and asexual reproduction.', u: true },
       { n: 3, f: 'What happens to chromosomes before and during mitosis?', b: 'Before: exact replication of the chromosomes. During: the copies of the chromosomes separate, so the chromosome number is maintained.', u: true },
       { n: 4, f: 'Stem cell', b: 'An unspecialised cell that divides by mitosis to produce daughter cells that can become specialised.', u: true },
+      { n: 5, f: 'What happens to the DNA quantity and the chromosome number in mitosis?', b: 'The DNA doubles before mitosis, when the chromosomes replicate, and halves again when the cell divides. The chromosome number never changes, so each daughter cell has the same number as the parent.', src: 'cambridge-igcse-biology-0610-mitosis-revision-notes', u: true },
     ]),
     ...sub(T17, t('meiosis'), '17.3', [
       { n: 1, f: 'Meiosis', b: 'A reduction division in which the chromosome number is halved from diploid to haploid, giving genetically different cells.', u: true },
       { n: 2, f: 'Role of meiosis', b: 'Production of gametes.', u: true },
       { n: 3, f: 'Mitosis vs meiosis', b: 'Identical and same number vs different and halved.', u: true, src: INH },
       { n: 4, f: 'A dog body cell has 78 chromosomes. How many in a dog sperm and a dog zygote?', b: 'Sperm (made by meiosis, haploid): 39.\nZygote (diploid): 78.', u: true },
+      { n: 5, f: 'Where does meiosis happen in humans and in flowering plants?', b: 'Humans: testes (sperm) and ovaries (egg cells). Flowering plants: anthers (male nuclei in pollen grains) and ovules (female nucleus). Body cells divide by mitosis, never by meiosis.', src: 'cambridge-igcse-biology-0610-meiosis-revision-notes', u: true },
     ]),
     ...sub(T17, t('monohybrid-inheritance'), '17.4', [
       { n: 1, f: 'Genotype vs phenotype', b: 'Genotype: the genetic make-up of an organism in terms of the alleles present.\nPhenotype: the observable features of an organism.' },
@@ -511,6 +528,8 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Principal source of energy input to biological systems', b: 'The Sun.' },
       { n: 2, f: 'Describe the flow of energy through living organisms', b: 'Light energy → chemical energy in organic compounds (by photosynthesis in producers) → passed along by feeding → eventually transferred to the environment as heat.' },
       { n: 3, f: 'Energy vs nutrients in an ecosystem', b: 'Energy flows in one direction and is not recycled; it is eventually transferred to the environment as heat. Nutrients such as carbon are recycled.' },
+      { n: 4, f: 'Why does not all the energy in an organism pass to the next one in a food chain?', b: 'Some parts are not eaten; faeces and urine go to decomposers; energy released in respiration, movement and keeping warm is transferred to the surroundings as heat. Only the energy stored in body tissue passes on.', src: 'cambridge-igcse-biology-0610-energy-flow-revision-notes' },
+      { n: 5, f: 'An animal eats food containing 2,000 kJ and loses 800 kJ in faeces, 100 kJ in urine and 900 kJ as heat. What percentage is stored?', b: 'Energy stored = 2,000 − (800 + 100 + 900) = 200 kJ. Percentage stored = 200 ÷ 2,000 × 100 = 10%. Only this stored energy can pass to the next consumer.', src: 'cambridge-igcse-biology-0610-energy-flow-revision-notes' },
     ]),
     ...sub(T19, t('food-chains-and-food-webs'), '19.2', [
       { n: 1, f: 'Food chain and food web', b: 'Food chain: shows the transfer of energy from one organism to the next, beginning with a producer.\nFood web: a network of interconnected food chains.' },
@@ -543,12 +562,14 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How insecticides and herbicides increase food production', b: 'Insecticides kill insect pests, improving quality and yield.\nHerbicides kill weeds, reducing competition with the crop.' },
       { n: 3, f: 'Advantages and disadvantages of large-scale monocultures', b: 'For: efficient use of machinery, high yield, lower cost per unit.\nAgainst: low biodiversity, pests and diseases spread easily, heavy use of pesticides and fertiliser, habitats such as hedgerows removed.' },
       { n: 4, f: 'Advantages and disadvantages of intensive livestock production', b: 'For: animals move less and are kept warm, so less energy is lost and they grow faster; high output at lower cost.\nAgainst: disease spreads quickly, waste can pollute water, welfare concerns, large amounts of crop feed needed.' },
+      { n: 5, f: 'How does selective breeding increase food production?', b: 'Humans choose individuals with desirable features, such as high yield or disease resistance, and breed from them over many generations. This improves production by crop plants and livestock.', src: 'cambridge-igcse-biology-0610-food-supply-revision-notes' },
     ]),
     ...sub(T20, t('habitat-destruction'), '20.2', [
       { n: 1, f: 'Biodiversity', b: 'The number of different species that live in an area.' },
       { n: 2, f: 'Reasons for habitat destruction', b: 'More land for housing, crop plants and livestock; extraction of natural resources; freshwater and marine pollution.' },
       { n: 3, f: 'Undesirable effects of deforestation', b: 'Reduced biodiversity, extinction, loss of soil, flooding, and an increase in carbon dioxide in the atmosphere.' },
       { n: 4, f: 'Why can deforestation cause flooding and loss of soil?', b: 'Fewer trees take up and transpire water, so more rain runs off; with no roots holding it, soil is washed away.' },
+      { n: 5, f: 'Give two reasons why deforestation increases carbon dioxide in the atmosphere', b: 'Fewer trees means less photosynthesis removing carbon dioxide. Burning the felled trees and the decomposition of wood also release carbon dioxide.', src: 'cambridge-igcse-biology-0610-habitat-destruction-revision-notes' },
     ]),
     ...sub(T20, t('pollution'), '20.3', [
       { n: 1, f: 'Effect of untreated sewage or excess fertiliser in a river', b: 'Sewage: bacteria decompose it, using up dissolved oxygen, so aquatic animals die.\nFertiliser run-off: producers grow rapidly; when they die, decomposition lowers oxygen and animals die.' },
@@ -571,6 +592,8 @@ export const DECK_CAMBRIDGE_IGCSE_BIOLOGY: FlashcardDeck = {
       { n: 1, f: 'Why are bacteria useful in biotechnology? (Core)', b: 'Their rapid reproduction rate and their ability to make complex molecules.' },
       { n: 2, f: 'Biotechnology', b: 'Using living organisms, usually microorganisms, to make useful products.' },
       { n: 3, f: 'Two further reasons bacteria are useful in biotechnology and GM (Extended)', b: 'There are few ethical concerns over their manipulation and growth, and they have plasmids, which can carry an inserted gene into bacteria.', u: true },
+      { n: 4, f: 'How does their rapid reproduction rate make bacteria useful in biotechnology?', b: 'Each cell divides into two and numbers double at regular intervals, so a large amount of product is made quickly and cheaply. The offspring are genetically identical, so every descendant of a modified cell carries the useful gene.', src: 'cambridge-igcse-biology-0610-biotechnology-and-genetic-modification-revision-notes' },
+      { n: 5, f: 'How does a plasmid carry a new gene into a bacterium?', b: 'The plasmid is cut open with restriction enzymes, the gene is inserted and DNA ligase rejoins the DNA. The recombinant plasmid is put into a bacterium and copied each time it divides, so every new cell has the gene and makes the protein.', src: 'cambridge-igcse-biology-0610-biotechnology-and-genetic-modification-revision-notes', u: true },
     ]),
     ...sub(T21, t('biotechnology'), '21.2', [
       { n: 1, f: 'Yeast in bread-making vs biofuel production', b: 'Both use anaerobic respiration: glucose → alcohol + carbon dioxide. Bread needs the carbon dioxide (bubbles make dough rise). Biofuel needs the ethanol.' },

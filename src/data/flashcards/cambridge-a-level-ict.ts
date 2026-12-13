@@ -16,8 +16,9 @@
  *
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs 9626); origin 'revision-notes'.
- *               The topic 2 and 3 notes map to their topic only, so cards on
- *               those subtopics carry no src.
+ *               The topic 2 and 3 overview notes map to their topic only, so
+ *               the first cards on those subtopics carry no src; later cards
+ *               cite the per-subtopic 9626 notes (P9626), which do map there.
  *
  * Plain text only (see types.ts).
  */
@@ -77,7 +78,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
   syllabusCode: '9626',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   idMigration: {
     id: '9626-subtopics-2026-11-20',
     before: '2026-11-20',
@@ -117,6 +118,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 1, f: 'Data vs information', b: 'Data: raw facts and figures with no context, e.g. 37, Smith, 2410. Information: data given context and meaning, e.g. "Patient Smith\'s temperature is 37 °C".', src: DP },
       { n: 2, f: 'Direct vs indirect data sources', b: 'Direct data is collected for the purpose at hand (questionnaires, interviews, data logging, observation). Indirect data was collected for another purpose and reused (census data, the electoral register, weather data).', src: DP },
       { n: 3, f: 'Direct data: advantages and disadvantages', b: 'Relevant, current, of known accuracy and in the required format. But costly and slow to gather, and may need a large sample.', src: DP },
+      { n: 4, f: 'Indirect data: advantages and disadvantages', b: 'Cheap, immediately available and often very large. But it may be out of date, in the wrong format, of unknown bias, or include irrelevant data.', src: DP },
+      { n: 5, f: 'When does indirect data suit a task better than direct data?', b: 'When an existing source already answers the question, time and money are short, general data is acceptable, freshness matters less and the source is trusted. Example: census data to size the population near a proposed shop.' },
     ]),
     // 1.2 Quality of information
     ...sub('data-processing-and-information', 'quality-of-information', '1.2', [
@@ -139,6 +142,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 1, f: 'Validation vs verification', b: 'Validation: an automatic check that data is reasonable and of the correct type; it cannot show data is correct. Verification: a check that data has been accurately entered, transferred or copied.', src: DP },
       { n: 2, f: 'Consistency check vs limit check', b: 'Consistency: one field is checked against another for a logical match, e.g. a start date before an end date. Limit: a value is checked against one boundary only, e.g. no more than 60 hours.', src: DP },
       { n: 3, f: 'Hash total vs control total', b: 'Both are totals compared before and after data entry or transfer. A hash total has no meaning (e.g. a sum of employee numbers); a control total is meaningful (e.g. total hours worked in a batch).', src: DP },
+      { n: 4, f: 'Parity check: how it works and its limitations', b: 'A parity bit makes the number of 1s in each byte even (even parity) or odd (odd parity), and the receiver counts them. A wrong count shows an error, but if two bits change it is missed, and it cannot show which bit is wrong.' },
+      { n: 5, f: 'Make a modulus 11 check digit for 4172 using weights 5, 4, 3 and 2', b: '4 × 5 + 1 × 4 + 7 × 3 + 2 × 2 = 49. 49 ÷ 11 leaves remainder 5, so the check digit is 11 − 5 = 6 and the code is 41726. If the result is 11, the check digit is 0.' },
     ]),
     // 1.5 Data processing
     ...sub('data-processing-and-information', 'data-processing', '1.5', [
@@ -155,27 +160,35 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 2, f: 'What does RAS stand for?', b: 'Reliability (how rarely it fails), availability (how much of the time it can be used) and serviceability (how quickly and easily it is repaired). It applies to both mainframes and supercomputers.' },
       { n: 3, f: 'What is fault tolerance?', b: 'The ability of a system to keep running, often in a reduced state, when a component fails.' },
       { n: 4, f: 'MIPS vs FLOPS', b: 'MIPS (millions of instructions per second) is usually quoted for a mainframe\'s transaction workload. FLOPS (floating-point operations per second) is usually quoted for a supercomputer\'s calculation-heavy workload.' },
+      { n: 5, f: 'A mainframe is available 99.95% of the time. How much downtime is that a year?', b: 'Downtime = (1 − availability) × 525,600 minutes = 0.0005 × 525,600 = 262.8 minutes, about 4.4 hours a year.', src: P9626('mainframe-computers-and-supercomputers') },
     ]),
     ...sub('hardware-and-software', 'system-software', '2.2', [
       { n: 1, f: 'Name the types of system software on the 9626 syllabus', b: 'Compilers, interpreters, linkers, device drivers, operating systems and utilities.' },
       { n: 2, f: 'Compiler vs interpreter', b: 'A compiler translates and stores the whole program before it is executed. An interpreter translates and executes it line by line, which is why code under development is often run through an interpreter.' },
       { n: 3, f: 'What is a cross compiler?', b: 'A compiler that runs on one type of computer but produces machine code for a different type of computer.' },
       { n: 4, f: 'How can one high-level program run on different computer systems?', b: 'Through interpreters (the same source code runs anywhere a suitable interpreter exists) or cross compilers (machine code is produced for each target system).' },
+      { n: 5, f: 'What does a linker do, and how do static and dynamic linking differ?', b: 'It combines separately compiled object code modules and library routines into one executable. Static linking copies library code in (bigger, self-contained file); dynamic linking loads shared libraries at run time (smaller, but fails if the library is missing).', src: P9626('system-software') },
     ]),
     ...sub('hardware-and-software', 'utility-software', '2.3', [
       { n: 1, f: 'Name six types of utility software on the 9626 syllabus', b: 'Any six of: anti-virus, back-up, data compression, disk defragmentation, formatting, file copying and deleting, file management systems, disk management systems.' },
       { n: 2, f: 'Name the three levels of disk formatting', b: 'Low-level formatting, partitioning and high-level formatting.' },
       { n: 3, f: 'System software vs utility software', b: 'System software manages or translates for the computer itself. Utility software performs a specific maintenance task, such as defragmenting a disk or making a back-up.' },
+      { n: 4, f: 'Full vs incremental vs differential back-up', b: 'Full: all selected data; slowest, most storage, fastest restore.\nIncremental: data changed since the last back-up of any kind; fastest, least storage, slowest restore.\nDifferential: data changed since the last full back-up; restore needs the full plus the latest differential.', src: P9626('utility-software') },
+      { n: 5, f: 'Why should a solid state drive not be defragmented?', b: 'Defragmentation moves each file\'s clusters together so a hard disk\'s head moves less. An SSD has no moving head, so there is no speed gain, and the extra writes shorten its life.', src: P9626('utility-software') },
     ]),
     ...sub('hardware-and-software', 'custom-written-and-off-the-shelf-software', '2.4', [
       { n: 1, f: 'Off-the-shelf software: advantages and disadvantages', b: 'Lower cost, available immediately and well tested by many users. But it may include features that are not needed and cannot be tailored exactly to the organisation.' },
       { n: 2, f: 'Custom-written software: advantages and disadvantages', b: 'It matches the exact requirements and can be adapted as needs change. But it costs more, takes time to develop and depends on ongoing support from the developer.' },
       { n: 3, f: 'Proprietary vs open-source software', b: 'Proprietary software is owned by a company; its source code is kept private and use is licensed. Open-source software has publicly available source code that users can study, change and share.' },
+      { n: 4, f: '30 users at £150 a licence a year, or custom software at £12,000 plus £1,500 a year maintenance. Cost over 4 years?', b: 'Off-the-shelf: 30 × £150 × 4 = £18,000. Custom: £12,000 + £1,500 × 4 = £18,000. Equal, so non-cost criteria decide; each extra user adds £600 over four years to the off-the-shelf cost only.', src: P9626('custom-written-and-off-the-shelf-software') },
+      { n: 5, f: 'Off-the-shelf vs custom-written: degree of testing and level of support', b: 'Off-the-shelf is tested by a huge user base and has forums, tutorials and courses. Custom-written is tested only by developer and client, so errors may appear after going live; its tailored support ends if the developer stops trading.', src: P9626('custom-written-and-off-the-shelf-software') },
     ]),
     ...sub('hardware-and-software', 'user-interfaces', '2.5', [
       { n: 1, f: 'Name the four types of user interface on the 9626 syllabus', b: 'Command line, graphical, dialogue and gesture-based.' },
       { n: 2, f: 'Who would a command line interface suit, and why?', b: 'A systems administrator managing many servers: it is fast, precise and scriptable. It would not suit untrained users, who cannot be expected to know the commands.' },
       { n: 3, f: 'Why does a graphical interface suit a public museum kiosk?', b: 'It needs no knowledge of commands and gives immediate visual feedback, so visitors of all ages can use it without training.' },
+      { n: 4, f: 'Dialogue interface: uses, advantages and disadvantages', b: 'Spoken or typed conversation, used in cars, voice assistants, smart homes and phone services. Natural and hands-free, helping users with limited sight or movement; but accents and background noise cause errors and commands are limited.', src: P9626('user-interfaces') },
+      { n: 5, f: 'Why might a sterile operating theatre use a touch-free gesture interface, and what are the drawbacks?', b: 'No surface is touched, so hygiene is kept. Drawbacks: gestures can be misread or made by accident, they are tiring, and the system needs sensors, cameras and good lighting.', src: P9626('user-interfaces') },
     ]),
 
     // 3 Monitoring and control
@@ -184,12 +197,14 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 2, f: 'Name eight sensors on the 9626 syllabus', b: 'Any eight of: light/UV, temperature, pressure, humidity, pH, gas (oxygen, CO₂, CO, nitrogen oxides), sound, infrared, touch, (electro)magnetic field, proximity.' },
       { n: 3, f: 'One-point vs two-point vs multipoint calibration', b: 'One-point: checks against one known reference value. Two-point: checks at a low and a high point, correcting offset and scale error. Multipoint: checks several points, for the highest accuracy when the response is not linear.' },
       { n: 4, f: 'Why must a working sensor still be calibrated?', b: 'It may respond to changes but give every reading shifted by a consistent offset. Only comparing it with a known reference corrects this systematic error; repeated readings do not.' },
+      { n: 5, f: 'Why does the same absolute humidity give a lower relative humidity on a warmer day?', b: 'Relative humidity is water vapour as a percentage of the maximum the air could hold at that temperature. Warmer air can hold more water, so the same mass of vapour is a smaller percentage.', src: P9626('monitoring-and-measurement-technologies') },
     ]),
     ...sub('monitoring-and-control', 'control-technologies', '3.2', [
       { n: 1, f: 'Describe the sensor-microprocessor-actuator loop in a greenhouse vent system', b: 'A temperature sensor takes a reading; the microprocessor compares it with a stored threshold; if it is higher, an actuator opens the vent; the sensor is checked continuously and the vent closes when the temperature falls.' },
       { n: 2, f: 'Name six types of actuator on the 9626 syllabus', b: 'Any six of: linear, rotary, soft, hydraulic, pneumatic, electric, thermal, magnetic, mechanical.' },
       { n: 3, f: 'Which sensor would detect an intruder\'s body heat in a burglar alarm, and which a phone held to the ear?', b: 'Body heat: an infrared sensor (no contact needed). Phone near the ear: a proximity sensor.' },
       { n: 4, f: 'Why is a control system called a closed loop?', b: 'After acting, it keeps re-checking the sensor, so the output affects the next input. It does not act once and stop.' },
+      { n: 5, f: 'What do an induction loop and an ultrasonic sensor detect in control systems?', b: 'Induction loop: a wire loop in a road surface that detects a large metal object above it, used for car parks, barriers and traffic lights.\nUltrasonic sensor: measures distance from the echo time of a sound pulse, as in parking sensors.', src: P9626('control-technologies') },
     ]),
 
     // 4 Algorithms and flowcharts
@@ -228,6 +243,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 2, f: 'What are a rootkit and a malicious bot?', b: 'A rootkit gains administrator-level access and hides itself and other malware. A malicious bot lets an infected computer be controlled remotely as part of a botnet.' },
       { n: 3, f: 'Name four uses of malware', b: 'Fraud, theft (of money, data, identities or intellectual property), industrial espionage and sabotage.', src: SEC },
       { n: 4, f: 'Signature-based vs heuristic malware detection', b: 'Signature-based matches known malware, so it needs updates and misses new malware. Heuristic spots suspicious behaviour, so it can catch new malware but gives more false positives.' },
+      { n: 5, f: 'Spyware vs adware vs ransomware', b: 'Spyware secretly records activity, such as keystrokes, and sends it to a third party. Adware shows unwanted adverts and pop-ups, often bundled with free software. Ransomware encrypts files or locks the system and demands payment.', src: SEC },
     ]),
 
     // 6 The digital divide
@@ -349,6 +365,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 2, f: 'Subtitle vs caption', b: 'Subtitles show the spoken words. Captions show speech and other sounds, e.g. [phone rings], for deaf and hard-of-hearing viewers.', src: VA },
       { n: 3, f: 'Interframe vs intraframe video compression', b: 'Interframe stores only the changes between key frames, giving much smaller files, but suffers when the whole picture changes. Intraframe compresses each frame on its own, so files are larger but quality does not depend on other frames.' },
       { n: 4, f: 'Compare MP4, AVI, MOV and WMV', b: 'MP4: small for its quality and plays almost everywhere, but usually lossy. AVI: widely played on Windows but often large. MOV: Apple, high quality, suits editing, but large. WMV: Microsoft, small, weaker support elsewhere.' },
+      { n: 5, f: 'Why are credits added to an edited video, and how should scrolling credits be laid out?', b: 'To acknowledge the people involved and the sources of music, footage and images, respecting copyright and licences. Leave blank lines between groups and before and after the list, so each group reads clearly.', src: VA },
     ]),
     // 11.2 Audio editing
     ...sub('video-and-audio-editing', 'audio-editing', '11.2', [
@@ -366,6 +383,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 1, f: 'Virtual currency vs cryptocurrency', b: 'A virtual currency is issued and controlled by its developers and used in one online community. A cryptocurrency is a virtual currency secured by cryptography and recorded on a decentralised ledger.' },
       { n: 2, f: 'Centralised vs decentralised digital currencies', b: 'Centralised: one authority, such as a bank, checks transactions and keeps the record (debit and credit cards, EPOS). Decentralised: a network of peers checks them and every node holds a copy of the ledger (Bitcoin, Litecoin).' },
       { n: 3, f: 'Describe how a blockchain works', b: 'Transactions are grouped into a block; the block stores the hash of the previous block; nodes agree the block is valid; it is added to every copy of the ledger. Editing an old block changes its hash and breaks the link.' },
+      { n: 4, f: 'Central bank digital base money vs a stored value card', b: 'Central bank digital money: a digital form of legal tender issued by the central bank; stable and government backed, but raises privacy concerns.\nStored value card: a prepaid card with a fixed value; no bank account needed, but a lost card means lost value.', src: P9626('digital-currencies') },
+      { n: 5, f: '0.1 of a coin is bought at £30,000 and the price falls 40%. What is the loss?', b: 'Cost 0.1 × £30,000 = £3,000. The new price is £18,000, so it is worth 0.1 × £18,000 = £1,800: a loss of £1,200. Volatility like this is a key risk of cryptocurrency.', src: P9626('digital-currencies') },
     ]),
     // 12.2 Data mining
     ...sub('it-in-society', 'data-mining', '12.2', [
@@ -428,6 +447,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 1, f: 'Hub vs switch', b: 'A hub broadcasts to all ports. A switch sends a frame only to the port of the destination MAC address.', src: COM },
       { n: 2, f: 'Bridge vs router vs gateway', b: 'A bridge joins two segments using the same protocol. A router forwards packets between networks by IP address. A gateway joins networks that use different protocols.', src: COM },
       { n: 3, f: 'What does a repeater do, and what does a WAP do?', b: 'A repeater regenerates a weak signal. A wireless access point joins wireless devices to a cabled LAN.', src: COM },
+      { n: 4, f: 'NIC vs wireless NIC', b: 'A network interface card connects a device to a network by cable; a wireless NIC connects it by radio. Each holds the device\'s MAC address.', src: COM },
+      { n: 5, f: 'The whole building\'s network works but nothing can reach the internet. Which component is likely at fault?', b: 'The router, or the link beyond it: it forwards packets between the local network and other networks by IP address. Traffic inside the building passes through switches, so it is unaffected.' },
     ]),
     // 14.3 Network servers
     ...sub('communications-technology', 'network-servers', '14.3', [
@@ -451,6 +472,8 @@ export const DECK_CAMBRIDGE_A_LEVEL_ICT: FlashcardDeck = {
       { n: 1, f: 'Packet vs circuit vs message switching', b: 'Packet: data split into packets that take separate routes and are reassembled. Circuit: a dedicated channel for the whole session. Message: the whole message is stored and forwarded node by node.', src: COM },
       { n: 2, f: 'Static vs dynamic routing', b: 'Static routing uses manually set tables: secure, but cannot adapt. Dynamic routing updates automatically: it adapts to changes but uses bandwidth.', src: COM },
       { n: 3, f: 'How does BitTorrent transfer a file?', b: 'The file is split into pieces downloaded from many peers at once, and each peer also uploads pieces to others.', src: COM },
+      { n: 4, f: 'A 400 MB video is sent at 80 Mbit/s. How long does the transfer take?', b: 'Convert to bits: 400 × 8 = 3,200 Mbit. Time = 3,200 ÷ 80 = 40 s. Match the prefixes (Mbit with Mbit/s) before dividing.', src: COM },
+      { n: 5, f: 'Real-time vs on-demand streaming, and the effect of too little bandwidth', b: 'Real-time streaming is live, as it happens; on-demand streaming is stored and played when the viewer chooses. If the bandwidth is below the stream\'s bit rate, the viewer gets buffering or lower quality.', src: COM },
     ]),
     // 14.6 Network protocols
     ...sub('communications-technology', 'network-protocols', '14.6', [

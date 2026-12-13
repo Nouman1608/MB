@@ -57,7 +57,7 @@ export const DECK_OCR_AS_LEVEL_ECONOMICS: FlashcardDeck = {
   syllabusCode: 'H060',
   syllabusSeries: 'Version 3.0 (June 2026), for first assessment in 2020',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   // D-505: old id -> new id, so progress saved before the re-filing follows each card.
   // Old ids not listed were removed cards. Several old ids now name a different card,
@@ -134,6 +134,7 @@ export const DECK_OCR_AS_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Advantages and disadvantages of the division of labour', b: 'Advantages: workers become skilled and quick, less time switching tasks, use of specialist machinery, higher output per worker.\nDisadvantages: boredom, lower motivation, and dependence on every stage working.' },
       { n: 3, f: 'Barter vs money', b: 'Barter: direct exchange of goods for goods; it needs a double coincidence of wants.\nMoney: anything generally accepted as payment (a medium of exchange), which makes specialisation and trade easier.' },
       { n: 4, f: 'Functions of money', b: 'Medium of exchange, measure of value (unit of account), store of value, and method of deferred payment.' },
+      { n: 5, f: 'Barter: how many exchange rates are needed for 10 goods?', b: 'With n goods, barter needs n(n − 1)/2 exchange rates, while money needs only n prices. Ten goods need 10 × 9 / 2 = 45 exchange rates under barter.', src: 'ocr-as-level-economics-h060-specialisation-and-trade-revision-notes' },
     ]),
     ...sub(T2, 'demand-ocr-aslevel-economics', '2.2', [
       { n: 1, f: 'Contraction of demand vs decrease in demand', b: 'Contraction: a movement along the demand curve after a rise in the good\'s own price.\nDecrease: a leftward shift caused by anything else.' },
@@ -176,6 +177,7 @@ export const DECK_OCR_AS_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Externality, and the social cost and benefit identities', b: 'A cost or benefit that lands on someone outside the transaction and is left out of the price.\nMSC = MPC + MEC. MSB = MPB + MEB.' },
       { n: 3, f: 'Diagram: negative production externality', b: 'MSC lies above MPC (supply). The market produces where MPC = MPB; the social optimum, where MSC = MSB, is lower. The welfare loss is the triangle between MSC and MSB over the extra output.' },
       { n: 4, f: 'Diagram: positive consumption externality', b: 'MSB lies above MPB (demand). The market consumes less than the social optimum where MSB = MSC. The welfare loss is the triangle between MSB and MSC over the missing output.' },
+      { n: 5, f: 'Partial vs complete market failure', b: 'Partial: the market exists but gives the wrong quantity or price.\nComplete: no market exists at all (a missing market), usually because property rights cannot be assigned, as with clean air.', src: 'ocr-as-level-economics-h060-market-failure-revision-notes' },
     ]),
     ...sub(T2, 'government-intervention-ocr-aslevel-economics', '2.8', [
       { n: 1, f: 'Indirect tax on a demerit good: effect', b: 'Supply shifts left by the tax; price rises and quantity falls towards the social optimum. Tax revenue is a transfer; the deadweight-loss triangle is the welfare cost. It works less when demand is inelastic.' },
@@ -293,6 +295,7 @@ export const DECK_OCR_AS_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Market-based vs interventionist supply-side policies', b: 'Market-based: deregulation, tax cuts, privatisation, labour market flexibility.\nInterventionist: state-funded education and training, infrastructure, subsidies for R&D.' },
       { n: 3, f: 'Tax 30% and benefits lost at 45% of net pay. Effective marginal rate on an extra 100?', b: 'Net after tax = 70. Benefit lost = 0.45 × 70 = 31.5. Kept = 38.5, so the effective marginal rate is 61.5%.' },
       { n: 4, f: 'Strengths and limits of supply-side policies', b: 'Strengths: can raise growth while lowering inflation and unemployment.\nLimits: long time lags, uncertain effects, cost to the budget, and some (such as benefit cuts) can widen inequality.' },
+      { n: 5, f: 'Why does infrastructure spending shift both AD and LRAS?', b: 'The spending is part of government expenditure (G), so AD rises now. The finished transport, energy or digital networks raise productive capacity later, so LRAS shifts right after a long lag.', src: 'ocr-as-level-economics-h060-supply-side-policy-revision-notes' },
     ]),
     ...sub(T5, 'policy-conflicts-ocr-aslevel-economics', '5.4', [
       { n: 1, f: 'Policy conflict (trade-off)', b: 'Pursuing one objective moves another away from its target. Conflicts are weaker when the economy has spare capacity.' },
