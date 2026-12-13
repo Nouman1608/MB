@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "sources-of-finance-ocr-gcse-business"
 description: "Original practice questions with full answers on 5.2 Sources of finance in OCR GCSE (9-1) Business J204: reasons, methods and suitability."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

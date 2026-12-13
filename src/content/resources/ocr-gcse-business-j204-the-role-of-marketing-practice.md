@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "the-role-of-marketing-ocr-gcse-business"
 description: "Original practice questions with worked answers on OCR GCSE Business topic 2.1: understanding customers, informing them and increasing sales."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "consumer-law-ocr-gcse-business"
 description: "Original practice questions with full answers on topic 4.4 of OCR GCSE Business J204: the impact of consumer law on reputation, safety and the satisfactory quality of goods."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---
