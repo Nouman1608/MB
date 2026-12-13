@@ -317,7 +317,7 @@ export const ONE_TO_ONE_PRICING: readonly RegionPricing[] = [
   { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', igcse: 3.773, aLevel: 4.312, status: 'indicative' },
   { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', igcse: 4.872, aLevel: 5.568, status: 'indicative' },
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 4.984, aLevel: 5.696, status: 'indicative' },
-  { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 9, aLevel: 11, status: 'indicative' },
+  { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 10, aLevel: 11, status: 'indicative' },
   // Owner-set D-550a (29 Nov 2026).
   { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 11, aLevel: 12, status: 'confirmed' },
   { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 50, aLevel: 60, status: 'confirmed' },
@@ -338,6 +338,9 @@ export const ONE_TO_ONE_TERMS = {
    * Europe rows, D-012). Those rates were not recorded; FX_RATES holds the
    * 2026-08-26 snapshot the rows are checked against. */
   firstConversionRateDate: '2026-08-22',
+  /** D-565 -- date of the rate the UK row was recalculated at (IGCSE £9 to
+   * £10; A Level £11 gives the same figure at this rate). */
+  ukConversionRateDate: '2026-12-13',
   // D-517: the rate sources and dates are no longer written into this
   // sentence; ONE_TO_ONE_RATE_NOTE below builds them from the data.
   // D-550a: Europe, Malaysia and Singapore are set by Marlbridge too.
@@ -558,11 +561,15 @@ const indicativeCurrencies = (rows: readonly { readonly currency: string; readon
   rows.filter((r) => r.status === 'indicative').map((r) => r.currency);
 /** Group table: the US dollar row (Malaysia and Singapore are set, D-550a). */
 export const GROUP_RATE_NOTE = fxRateNote(indicativeCurrencies(REGION_PRICING));
-/** One-to-one table. The Gulf, UK and Europe rows were converted at the
- * 2026-08-22 rates (ONE_TO_ONE_TERMS.firstConversionRateDate). */
+/** One-to-one table. The Gulf rows were converted at the 2026-08-22 rates
+ * (ONE_TO_ONE_TERMS.firstConversionRateDate); the UK row was recalculated
+ * later (ukConversionRateDate, D-565). */
 export const ONE_TO_ONE_RATE_NOTE = fxRateNote(
   indicativeCurrencies(ONE_TO_ONE_PRICING),
-  Object.fromEntries(FX_RATES.filter((r) => !r.asOf).map((r) => [r.currency, ONE_TO_ONE_TERMS.firstConversionRateDate])),
+  {
+    ...Object.fromEntries(FX_RATES.filter((r) => !r.asOf).map((r) => [r.currency, ONE_TO_ONE_TERMS.firstConversionRateDate])),
+    GBP: ONE_TO_ONE_TERMS.ukConversionRateDate,
+  },
 );
 /** IB table, and the AP / OCR / OxfordAQA one-to-one-only table. */
 export const IB_RATE_NOTE = fxRateNote(indicativeCurrencies(IB_CONVERSIONS));
@@ -582,6 +589,7 @@ export const PRICING_DATES: Readonly<Record<string, string>> = {
   'US dollar IB fee': IB_USD_PRICING.verifiedDate,
   'AP, OCR and OxfordAQA one-to-one fee': ONE_TO_ONE_ONLY_PRICING.verifiedDate,
   'first one-to-one conversion rates': ONE_TO_ONE_TERMS.firstConversionRateDate,
+  'UK one-to-one conversion rate': ONE_TO_ONE_TERMS.ukConversionRateDate,
   'Malaysia, Singapore and Europe fees set by Marlbridge': D550_SET_DATE,
   ...Object.fromEntries(FX_RATES.map((r) => [`${r.currency} exchange rate`, fxRateDate(r.currency)])),
 };
