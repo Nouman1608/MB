@@ -122,7 +122,7 @@ D. A tally of playground behaviours recorded by a researcher
 **(b)** 27 ÷ 45 × 100 = **60%** [1].
 **(c)** 27 conformed and 18 did not: 27:18 = **3:2** [1].
 
-**5.** Round 49 to **50** and 6.1 to **6** [1]. 50 × 6 = about **300 minutes** [1]. (The exact value is 298.9 minutes, so the estimate is sensible.)
+**5.** Round 49 to **50** and 6.1 to **6** [1]. 50 × 6 = about **300 minutes** [1]. (The exact value is 298.9 minutes.)
 
 **6. (a)** Total = 110 and 110 ÷ 9 = 12.222... [1] = **12.2** to three significant figures [1].
 **(b)** In order: 3, 11, 12, 12, 13, 14, 15, 15, 15. Median = the 5th value = **13** [1]. Mode = **15** [1]. Range = 15 - 3 = **12** [1].
@@ -156,7 +156,6 @@ D. A tally of playground behaviours recorded by a researcher
 - Mixing up qualitative and quantitative data. If it is a number, it is quantitative.
 - Moving the decimal point the wrong way in standard form. Small numbers have a negative power of 10.
 - Finding the median without putting the scores in order first.
-- Giving the mode as the frequency (7) instead of the value. In Question 7 the two happen to match, so always check.
 - Drawing gaps between the bars of a histogram, or no gaps in a bar chart.
 - Giving a percentage change in percentage points rather than as a percentage of the starting value.
 
