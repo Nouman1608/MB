@@ -49,7 +49,10 @@ const KNOWN_SECRETS = new Set([
 const PENDING_SECRETS = new Set([
   'RESEND_NEWSLETTER_SEGMENT_ID',
   // D-295 -- guards /api/admin/search-demand; fails closed (503) until set.
+  // D-561 -- also guards /api/admin/admissions.
   'ADMIN_API_KEY',
+  // D-561 -- GA4 trial_booked on a confirmed booking; without it nothing is sent.
+  'GA4_API_SECRET',
 ]);
 
 const stripJsonc = (s) =>
