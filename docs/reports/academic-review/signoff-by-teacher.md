@@ -18,11 +18,123 @@ review.
 
 | Teacher | Profile slug | Pages eligible |
 | --- | --- | --- |
-
+| Salman Ahmad | `salman-ahmad` | 31 |
+| Ammar Bilal | `ammar-bilal` | 24 |
+| Azam Siddique | `azam-siddique` | 9 |
+| Lubna Waseem | `lubna-waseem` | 3 |
+| Farhat ul Ain Sehgal | `farhat-ul-ain-sehgal` | 2 |
+| Nouman Ahmed | `nouman-ahmed` | 2 |
+| Harris Khan | `harris-khan` | 1 |
 | *No eligible teacher* | — | 0 |
 
-0 review-pending pages in total; a page can appear under more than one teacher.
+67 review-pending pages in total; a page can appear under more than one teacher.
 
+## Salman Ahmad (`salman-ahmad`) — 31
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `ocr-gcse-business-finance-break-even-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-finance-cash-flow-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-finance-revenue-costs-profit-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-finance-role-of-the-finance-function-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-finance-sources-of-finance-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-business-aims-and-objectives-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-business-growth-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-business-ownership-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-business-planning-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-enterprise-and-entrepreneurship-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-influences-economic-climate-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-influences-ethical-environmental-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-influences-globalisation-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-market-research-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-market-segmentation-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-stakeholders-in-business-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-the-marketing-mix-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-the-role-of-human-resources-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-j204-the-role-of-marketing-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-business-location-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-consumer-law-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-production-processes-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-quality-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-sales-and-customer-service-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-operations-working-with-suppliers-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-communication-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-employment-law-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-motivation-and-retention-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-organisational-structures-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-recruitment-and-selection-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+| `ocr-gcse-business-people-training-and-development-practice` | ocr gcse business (J204) | practice-questions | UNVERIFIED | 0 |
+
+## Ammar Bilal (`ammar-bilal`) — 24
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `cambridge-a-level-english-literature-9695-paper-1-exam-card-revision-notes` | cambridge a-level english-literature (9695) | revision-notes | UNVERIFIED | 0 |
+| `cambridge-a-level-english-literature-9695-paper-1-planning-practice` | cambridge a-level english-literature (9695) | practice-questions | UNVERIFIED | 0 |
+| `cambridge-a-level-english-literature-9695-paper-1-planning-the-paper-study-guide` | cambridge a-level english-literature (9695) | study-guides | UNVERIFIED | 0 |
+| `cambridge-a-level-english-literature-9695-paper-2-exam-card-revision-notes` | cambridge a-level english-literature (9695) | revision-notes | UNVERIFIED | 0 |
+| `cambridge-a-level-english-literature-9695-paper-2-planning-the-paper-study-guide` | cambridge a-level english-literature (9695) | study-guides | UNVERIFIED | 0 |
+| `cambridge-a-level-english-literature-9695-paper-2-unseen-planning-practice` | cambridge a-level english-literature (9695) | practice-questions | UNVERIFIED | 0 |
+| `edexcel-igcse-english-language-spoken-language-endorsement-choosing-your-form` | edexcel igcse english (4EA1) | study-guides | UNVERIFIED | 1 |
+| `edexcel-igcse-english-language-spoken-language-endorsement-plan-and-respond-practice` | edexcel igcse english (4EA1) | practice-questions | UNVERIFIED | 1 |
+| `edexcel-igcse-english-language-spoken-language-endorsement-responding-and-moderation` | edexcel igcse english (4EA1) | revision-notes | UNVERIFIED | 1 |
+| `ib-dp-language-b-experiences-fast-facts-and-phrases` | ib ib-dp language-b (DP Language B) | revision-notes | UNVERIFIED | 0 |
+| `ib-dp-language-b-experiences-from-theme-to-task` | ib ib-dp language-b (DP Language B) | study-guides | UNVERIFIED | 0 |
+| `ib-dp-language-b-experiences-plan-and-reflect-practice` | ib ib-dp language-b (DP Language B) | practice-questions | UNVERIFIED | 0 |
+| `ib-dp-language-b-human-ingenuity-argue-and-evaluate` | ib ib-dp language-b (DP Language B) | study-guides | UNVERIFIED | 0 |
+| `ib-dp-language-b-human-ingenuity-evaluate-practice` | ib ib-dp language-b (DP Language B) | practice-questions | UNVERIFIED | 0 |
+| `ib-dp-language-b-human-ingenuity-fast-facts` | ib ib-dp language-b (DP Language B) | revision-notes | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-global-contexts-lenses-practice` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | practice-questions | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-global-contexts-one-page-recall` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | revision-notes | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-global-contexts-reading-a-task` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | study-guides | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-key-concepts-applying-practice` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | practice-questions | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-key-concepts-in-unit-tasks` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | study-guides | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-key-concepts-quick-recall` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | revision-notes | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-related-concepts-checklist-notes` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | revision-notes | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-related-concepts-edit-and-explain-practice` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | practice-questions | UNVERIFIED | 0 |
+| `ib-myp-language-acquisition-related-concepts-improve-your-task` | ib ib-myp myp-language-acquisition (MYP Language Acquisition) | study-guides | UNVERIFIED | 0 |
+
+## Azam Siddique (`azam-siddique`) — 9
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `cambridge-igcse-islamiyat-0493-q1-checklist-revision-notes` | cambridge igcse islamiyat (0493) | revision-notes | UNVERIFIED | 0 |
+| `cambridge-igcse-islamiyat-0493-q1-choosing-passages-study-guide` | cambridge igcse islamiyat (0493) | study-guides | UNVERIFIED | 0 |
+| `cambridge-igcse-islamiyat-0493-q1-themes-practice-set` | cambridge igcse islamiyat (0493) | practice-questions | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-appendix-1-connections-revision-notes` | cambridge o-level islamiyat (2058) | revision-notes | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-articles-of-faith-essay-technique-study-guide` | cambridge o-level islamiyat (2058) | study-guides | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-articles-pillars-practice-set` | cambridge o-level islamiyat (2058) | practice-questions | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-five-pillars-quick-reference-revision-notes` | cambridge o-level islamiyat (2058) | revision-notes | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-q1-answer-building-study-guide` | cambridge o-level islamiyat (2058) | study-guides | UNVERIFIED | 0 |
+| `cambridge-o-level-islamiyat-2058-q1-themes-practice-set` | cambridge o-level islamiyat (2058) | practice-questions | UNVERIFIED | 0 |
+
+## Lubna Waseem (`lubna-waseem`) — 3
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `edexcel-igcse-english-language-spoken-language-endorsement-choosing-your-form` | edexcel igcse english (4EA1) | study-guides | UNVERIFIED | 1 |
+| `edexcel-igcse-english-language-spoken-language-endorsement-plan-and-respond-practice` | edexcel igcse english (4EA1) | practice-questions | UNVERIFIED | 1 |
+| `edexcel-igcse-english-language-spoken-language-endorsement-responding-and-moderation` | edexcel igcse english (4EA1) | revision-notes | UNVERIFIED | 1 |
+
+## Farhat ul Ain Sehgal (`farhat-ul-ain-sehgal`) — 2
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `aqa-a-level-chemistry-7405-rate-equations-practice` | aqa a-level chemistry (7405) | practice-questions | UNVERIFIED | 1 |
+| `aqa-a-level-chemistry-7405-rate-equations` | aqa a-level chemistry (7405) | study-guides | UNVERIFIED | 1 |
+
+## Nouman Ahmed (`nouman-ahmed`) — 2
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `aqa-a-level-chemistry-7405-rate-equations-practice` | aqa a-level chemistry (7405) | practice-questions | UNVERIFIED | 1 |
+| `aqa-a-level-chemistry-7405-rate-equations` | aqa a-level chemistry (7405) | study-guides | UNVERIFIED | 1 |
+
+## Harris Khan (`harris-khan`) — 1
+
+| Resource | Course | Type | Verification | Also eligible |
+| --- | --- | --- | --- | --- |
+| `aqa-a-level-computer-science-7517-big-data-revision-notes` | aqa a-level computer-science (7517) | revision-notes | UNVERIFIED | 0 |
 
 ## No eligible teacher — 0
 
