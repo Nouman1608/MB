@@ -7,7 +7,7 @@ import { getPrograms } from '../../utils/content/collections';
 import { routes } from '../../utils/urls/routes';
 
 // D-337: the homepage shows only programs Marlbridge teaches now. Programs not
-// taught (e.g. SAT) stay listed, with their status, on /programs/.
+// taught stay listed, with their status, on /programs/.
 const programs = (await getPrograms()).filter((p) => p.data.marlbridgeTeaches === 'teaching');
 ---
 <Section surface="white" labelledby="programs-heading">

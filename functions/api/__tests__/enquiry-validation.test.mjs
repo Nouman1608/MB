@@ -492,9 +492,14 @@ test('validateEnquiry: trial accepts IELTS with no board and no subject', () => 
     assert.equal(schoolOk.data.board, 'not-sure');
   }
   // An unknown programme value is dropped, and the request is treated as school subjects.
-  const tampered = validateEnquiry('trial', { ...base, programme: 'sat' });
+  const tampered = validateEnquiry('trial', { ...base, programme: 'unknown' });
   assert.equal(tampered.ok, false);
   if (!tampered.ok) assert.ok(tampered.errors.subject);
+  const sat = validateEnquiry('trial', { ...base, programme: 'sat', board: 'aqa' });
+  assert.equal(sat.ok, true);
+  assert.equal(sat.data.qualification, 'sat');
+  assert.equal('board' in sat.data, false);
+  assert.ok(renderEmailBody('trial', sat.data).includes('Qualification: SAT'));
   // IELTS still needs name, phone and country.
   const noPhone = validateEnquiry('trial', { name: 'Z', country: 'PK', programme: 'ielts' });
   assert.equal(noPhone.ok, false);

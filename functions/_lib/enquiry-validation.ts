@@ -143,7 +143,8 @@ export const TRIAL_FORMATS = ['group', 'one-to-one', 'help-me-decide'] as const;
  * exam board and no subject list, so an IELTS request skips both questions
  * and needs neither (validateEnquiry below).
  */
-export const TRIAL_PROGRAMMES = ['subjects', 'ielts'] as const;
+const isExamPrep = (value?: string): value is 'ielts' | 'sat' => value === 'ielts' || value === 'sat';
+export const TRIAL_PROGRAMMES = ['subjects', 'ielts', 'sat'] as const;
 export const TRIAL_AVAILABILITY = [
   'weekday-morning', 'weekday-afternoon', 'weekday-evening',
   'weekend-morning', 'weekend-afternoon', 'weekend-evening',
@@ -323,17 +324,15 @@ export function validateEnquiry(
     // "School subjects" overrides an IELTS value carried over from a link.
     // A placement means nothing without the resource it belongs to.
     if (!data.resourceId) delete data.placement;
-    if (data.programme === 'ielts') data.qualification = 'ielts';
-    else if (data.programme === 'subjects' && data.qualification === 'ielts') delete data.qualification;
+    if (data.programme === 'ielts' || data.programme === 'sat') data.qualification = data.programme;
+    else if (data.programme === 'subjects' && isExamPrep(data.qualification)) delete data.qualification;
     delete data.programme;
-    const ielts = data.qualification === 'ielts';
-    if (ielts) {
-      // No exam board or course applies to IELTS; a value sent anyway (a form
-      // without JavaScript still posts the board select) is dropped.
+    const examPrep = isExamPrep(data.qualification);
+    if (examPrep) {
       delete data.board;
       delete data.course;
     }
-    if (!ielts && !data.subject && !data.message && !errors.subject) {
+    if (!examPrep && !data.subject && !data.message && !errors.subject) {
       errors.subject = 'Please tell us which subjects you need help with.';
     }
     // D-438/D-439 (owner, 5 Nov 2026) relax D-293: on the English structured
@@ -342,8 +341,8 @@ export function validateEnquiry(
     // The translated five-field forms send no subject and still need an email.
     // An IELTS request comes from the English structured form, so it follows
     // the same rule (email optional), with no board.
-    if (data.subject || ielts) {
-      if (!data.board && !ielts) data.board = 'not-sure';
+    if (data.subject || examPrep) {
+      if (!data.board && !examPrep) data.board = 'not-sure';
       if (!data.format && !errors.format) data.format = 'help-me-decide';
     } else if (!data.email && !errors.email) {
       errors.email = 'This field is required.';
@@ -483,7 +482,7 @@ export function renderTrialAcknowledgement(data: Record<string, string>): { subj
   lines.push('Next, we will match you with a specialist teacher and confirm a time with you, in the time zone of the country you gave.', '');
   lines.push('What you asked for:');
   const rows: [string, string][] = [
-    ['Programme', data.qualification === 'ielts' ? readable('qualification', 'ielts') : ''],
+    ['Programme', isExamPrep(data.qualification) ? readable('qualification', data.qualification) : ''],
     ['Subjects', data.subject ?? ''],
     ['Exam board', data.board ? readable('board', data.board) : ''],
     ['Group or one-to-one', data.format ? readable('format', data.format) : ''],
