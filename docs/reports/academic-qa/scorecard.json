@@ -5,12 +5,12 @@
     "scope": "src/content/resources (articles and the AP library are not in scope for v1)",
     "resources": 18391,
     "qaState": {
-      "BLOCKED": 2,
+      "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 2,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 18385,
+      "AUTOMATED_CHECK_COMPLETE": 18387,
       "NOT_ASSESSED": 0
     },
     "scoreStatus": {
@@ -31,9 +31,9 @@
     "needingRevision": 0,
     "withOpenHardStop": 0,
     "verificationKinds": {
-      "automatedStructuralPass": 17769,
+      "automatedStructuralPass": 17771,
       "automatedStructuralWarn": 620,
-      "automatedStructuralFail": 2,
+      "automatedStructuralFail": 0,
       "repositorySpecificationCheck": 784,
       "accountableTeacherCredited": 18322,
       "aiAssistedAssessmentCurrent": 2,
@@ -57,9 +57,8 @@
       "6 clarity-accessibility": 1
     },
     "riskTier": {
-      "1": 2,
       "2": 2,
-      "3": 40,
+      "3": 42,
       "4": 154,
       "5": 218,
       "6": 6006,
@@ -93,12 +92,12 @@
     },
     "cambridge": {
       "resources": 6750,
-      "BLOCKED": 2,
+      "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 6745,
+      "AUTOMATED_CHECK_COMPLETE": 6747,
       "NOT_ASSESSED": 0,
       "scored": 2
     },
@@ -150,12 +149,12 @@
   "byQualification": {
     "a-level": {
       "resources": 7965,
-      "BLOCKED": 2,
+      "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 2,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 7961,
+      "AUTOMATED_CHECK_COMPLETE": 7963,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -251,12 +250,12 @@
     },
     "practice-questions": {
       "resources": 6070,
-      "BLOCKED": 2,
+      "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 1,
-      "AUTOMATED_CHECK_COMPLETE": 6066,
+      "AUTOMATED_CHECK_COMPLETE": 6068,
       "NOT_ASSESSED": 0,
       "scored": 1
     },
@@ -385,12 +384,12 @@
     },
     "english-literature": {
       "resources": 322,
-      "BLOCKED": 2,
+      "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 320,
+      "AUTOMATED_CHECK_COMPLETE": 322,
       "NOT_ASSESSED": 0,
       "scored": 0
     },

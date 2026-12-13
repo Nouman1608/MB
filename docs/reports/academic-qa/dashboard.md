@@ -22,19 +22,19 @@ Unassessed resources are not counted as passing: they have no score and are excl
 
 | State | Resources | Share | Meaning |
 | --- | --- | --- | --- |
-| BLOCKED | 2 | 0.0% | Structural FAIL, open error in the repository verification, or open hard-stop finding on current content |
+| BLOCKED | 0 | 0.0% | Structural FAIL, open error in the repository verification, or open hard-stop finding on current content |
 | REVERIFICATION_REQUIRED | 2 | 0.0% | Page changed after its assessment or teacher verification |
 | REVISION_REQUIRED | 0 | 0.0% | Score below 90, open major/critical finding, or teacher requested changes |
 | ACADEMIC_REVIEW_PENDING | 0 | 0.0% | Complete score >= 90 but no documented teacher approval yet (or approval without a score) |
 | VERIFIED_APPROVED | 2 | 0.0% | Documented teacher approval + complete score >= 90 + no open hard-stop or major finding (owner policy D-465) |
-| AUTOMATED_CHECK_COMPLETE | 18385 | 100.0% | Automated structural checks only; no complete rubric assessment |
+| AUTOMATED_CHECK_COMPLETE | 18387 | 100.0% | Automated structural checks only; no complete rubric assessment |
 | NOT_ASSESSED | 0 | 0.0% | Not in the academic-review ledger yet |
 
 ## Kinds of verification (kept separate; never added together)
 
 | Evidence | Resources | What it is not |
 | --- | --- | --- |
-| Automated structural checks: PASS / WARN / FAIL | 17769 / 620 / 2 | Not an academic accuracy check |
+| Automated structural checks: PASS / WARN / FAIL | 17771 / 620 / 0 | Not an academic accuracy check |
 | Repository-side specification check (pending-review-*.json) | 784 | Not a teacher review |
 | Accountable teacher credited (reviewStatus "reviewed", D-379) | 18322 | Not a dated line-by-line check |
 | AI-assisted rubric assessment (current) | 2 | Not a teacher review; never an approval |
@@ -72,7 +72,7 @@ Unassessed resources are not counted as passing: they have no score and are excl
 | Board | Resources | Scored | BLOCKED | REVERIFICATION_REQUIRED | REVISION_REQUIRED | ACADEMIC_REVIEW_PENDING | VERIFIED_APPROVED | AUTOMATED_CHECK_COMPLETE | NOT_ASSESSED |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | aqa | 2734 | 0 | 0 | 1 | 0 | 0 | 0 | 2733 | 0 |
-| cambridge | 6750 | 2 | 2 | 1 | 0 | 0 | 2 | 6745 | 0 |
+| cambridge | 6750 | 2 | 0 | 1 | 0 | 0 | 2 | 6747 | 0 |
 | edexcel | 1975 | 0 | 0 | 0 | 0 | 0 | 0 | 1975 | 0 |
 | ib | 2054 | 0 | 0 | 0 | 0 | 0 | 0 | 2054 | 0 |
 | ocr | 1723 | 0 | 0 | 0 | 0 | 0 | 0 | 1723 | 0 |
@@ -82,7 +82,7 @@ Unassessed resources are not counted as passing: they have no score and are excl
 
 | Qualification | Resources | Scored | BLOCKED | REVERIFICATION_REQUIRED | REVISION_REQUIRED | ACADEMIC_REVIEW_PENDING | VERIFIED_APPROVED | AUTOMATED_CHECK_COMPLETE | NOT_ASSESSED |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| a-level | 7965 | 0 | 2 | 2 | 0 | 0 | 0 | 7961 | 0 |
+| a-level | 7965 | 0 | 0 | 2 | 0 | 0 | 0 | 7963 | 0 |
 | as-level | 318 | 0 | 0 | 0 | 0 | 0 | 0 | 318 | 0 |
 | gcse | 1754 | 0 | 0 | 0 | 0 | 0 | 0 | 1754 | 0 |
 | ib-dp | 1815 | 0 | 0 | 0 | 0 | 0 | 0 | 1815 | 0 |
@@ -96,7 +96,7 @@ Unassessed resources are not counted as passing: they have no score and are excl
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | exam-preparation | 164 | 0 | 0 | 0 | 0 | 0 | 0 | 164 | 0 |
 | past-papers | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 59 | 0 |
-| practice-questions | 6070 | 1 | 2 | 1 | 0 | 0 | 1 | 6066 | 0 |
+| practice-questions | 6070 | 1 | 0 | 1 | 0 | 0 | 1 | 6068 | 0 |
 | revision-notes | 5887 | 0 | 0 | 0 | 0 | 0 | 0 | 5887 | 0 |
 | study-guides | 6046 | 1 | 0 | 1 | 0 | 0 | 1 | 6044 | 0 |
 | subject-guides | 165 | 0 | 0 | 0 | 0 | 0 | 0 | 165 | 0 |
@@ -105,9 +105,9 @@ Unassessed resources are not counted as passing: they have no score and are excl
 
 | Tier | Meaning | Resources |
 | --- | --- | --- |
-| 1 | blocked (structural FAIL or open hard-stop) | 2 |
+| 1 | — | 0 |
 | 2 | reverification required | 2 |
-| 3 | never verified against its specification | 40 |
+| 3 | never verified against its specification | 42 |
 | 4 | partly unverifiable against a public source | 154 |
 | 5 | states assessment details (papers, marks, durations, thresholds) | 218 |
 | 6 | questions and worked answers | 6006 |
