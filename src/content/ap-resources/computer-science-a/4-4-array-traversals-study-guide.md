@@ -315,6 +315,50 @@ while (k < e.length && e[k] != 2) { k++; }
 - **"An enhanced for loop gives me the index."** It does not; use an indexed loop if you need positions.
 - **"The loop variable of an enhanced for is the element itself."** It is a copy of it (for an object, a copy of the reference).
 
+## Worked example 3: comparing neighbours
+
+**Task.** For `int[] a = {4, 2, 7, 7, 9, 1}`, count how many elements are larger than the element just before them.
+
+```java
+int ups = 0;
+for (int i = 1; i < a.length; i++)
+{
+    if (a[i] > a[i - 1])
+    {
+        ups++;
+    }
+}
+System.out.println(ups);
+```
+
+**Why start at 1?** The test looks backward to `a[i - 1]`. At `i = 0` that would be `a[-1]`, which throws `ArrayIndexOutOfBoundsException`. So the loop begins at index 1 and still stops at `i < a.length`. When a test looks forward to `a[i + 1]` instead, the opposite adjustment applies: start at 0 and stop at `i < a.length - 1`.
+
+| `i` | `a[i]` | `a[i - 1]` | larger? | `ups` |
+|---|---|---|---|---|
+| 1 | 2 | 4 | no | 0 |
+| 2 | 7 | 2 | yes | 1 |
+| 3 | 7 | 7 | no (equal) | 1 |
+| 4 | 9 | 7 | yes | 2 |
+| 5 | 1 | 9 | no | 2 |
+
+The program printed `2`. Notice that the enhanced `for` loop cannot do this job at all, because it never gives you the neighbour. Notice also what happens with an empty array: the loop header `i < a.length` is false straight away, so the body never runs and `ups` stays 0. No special case is needed.
+
+## Reading the question
+
+Traversal questions usually give you a loop and ask for an output, an iteration count, or the line that causes an exception. A reliable method is to write the first value of the index, the last value it takes, and the number of iterations before you look at the body. For `for (int i = 2; i < 9; i += 3)` that is 2, 5, 8, so three iterations. Then fill a small trace table.
+
+Command words matter. "Determine the output" wants the exact text, including spaces and the order of printing. "Explain why" wants a cause, such as "the enhanced for variable is a copy, so the array is unchanged". "Rewrite" a loop wants an equivalent traversal, and you should say when that is impossible, for example when the original assigns to `a[i]`.
+
+A second trap is the stopping test of a `while` loop that has two conditions. Take `z = {5, 0, 3, 0}` and a loop that runs while `j < z.length && f == -1`, setting `f = j` when `z[j]` is 0 and then adding 1 to `j`. It stops with `f` equal to 1 but `j` equal to 2, because the update still ran on the iteration that found the zero. Run, it printed `1 2`. Always ask which statements execute in the final iteration.
+
+## Check yourself
+
+1. How many times does `for (int i = 0; i < a.length - 1; i++)` run when `a.length` is 6? *Answer: 5 times, for i from 0 to 4.*
+2. For `int[] w = {2, 9, 4}`, what does `for (int i = w.length - 1; i >= 0; i -= 2)` print if the body prints `w[i]` and a space? *Answer: `4 2 `, because i takes the values 2 and 0.*
+3. Why can an enhanced `for` loop not double every element of an `int` array? *Answer: its variable is a copy of each element, so assigning to it leaves the array unchanged.*
+4. Which end of an indexed loop changes when the body reads `a[i + 1]`? *Answer: the upper bound, which becomes `i < a.length - 1`.*
+5. A `Counter[]` is traversed with an enhanced `for` loop that calls `c.bump()`. Do the stored counters change? *Answer: yes, because the copied reference leads to the same object.*
+
 ## Where this leads
 
 Traversal is the engine of every array algorithm: [Implementing Array Algorithms](/advanced-course-resources/computer-science-a/4-5-implementing-array-algorithms-study-guide/) combines it with the count, total, maximum and reverse plans from [Introduction to Using Data Sets](/advanced-course-resources/computer-science-a/4-2-introduction-using-data-sets-study-guide/). Practise with the [practice questions](/advanced-course-resources/computer-science-a/4-4-array-traversals-practice/), read the [revision notes](/advanced-course-resources/computer-science-a/4-4-array-traversals-revision-notes/) and tick the [topic checklist](/advanced-course-resources/computer-science-a/4-4-array-traversals-checklist/). For array basics, revisit [Array Creation and Access](/advanced-course-resources/computer-science-a/4-3-array-creation-access-study-guide/).

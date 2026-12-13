@@ -210,6 +210,44 @@ The method returns 9.75 / 3 = 3.25. Running `meanOf` on this array printed `3.25
 - **"An `Integer` is always safe to use as an `int`."** If it is `null`, unboxing throws `NullPointerException`.
 - **"`Integer` and `int` behave identically in division."** Division of two `Integer`s unboxes both and uses integer division.
 
+## How this topic is examined
+
+Questions on wrapper classes are usually short code traces or "will this compile?" decisions, so the skill being tested is careful reading rather than long writing. Expect one of three shapes.
+
+**Compile or not.** You are shown a few declarations and asked which line fails. Check each assignment against the exact-match rule: `int` boxes to `Integer`, `double` boxes to `Double`, and nothing else. A line such as `Double d = 7;` is the classic failure, whereas `double d = 7;` is fine because that is widening, not boxing.
+
+**Predict the value.** A mix of `Integer`, `Double`, `int` and `double` is combined in arithmetic. Unbox first, then apply the ordinary rules: two `int` operands give integer division, and any `double` operand makes the result a `double`. Write the type of every sub-expression beside it before you work out the number.
+
+**Parse and combine.** Strings holding numbers are converted and added. The trap is the `+` between two Strings, which joins them. Decide whether each operand is a String or a number before you evaluate.
+
+Marks go to the type decisions as much as to the final value, so write the intermediate types on the exam paper. When a question asks what happens with a bad String, the answer is the exception name, `NumberFormatException`, and that the program stops at that line unless it is handled.
+
+## Worked example 3: totalling stored values
+
+**Task.** An `ArrayList<Integer>` holds 3 and 9. Total it with an enhanced `for` loop and say what is printed.
+
+```java
+ArrayList<Integer> list = new ArrayList<Integer>();
+list.add(3);
+list.add(9);
+int s = 0;
+for (int v : list)
+{
+    s += v;
+}
+System.out.println(s + " " + list.get(1));
+```
+
+**Steps.** `list.add(3)` autoboxes the `int` 3 into an `Integer` because the parameter type is `Integer`. The loop variable `v` is an `int`, so each element is unboxed as it is copied in. Then `s` becomes 3 and then 12. `list.get(1)` returns an `Integer` holding 9, which is converted to text when joined to the String. Running this printed `12 9`.
+
+## Check yourself
+
+1. With `Integer p = 4;`, what does `Double q = p * 1.5;` store? *Answer: `p` unboxes to 4, the product is the `double` 6.0, and it boxes to a `Double`, so `q` holds 6.0.*
+2. Why does `Double d = 3;` fail while `double d = 3;` works? *Answer: boxing needs an exact match and an `int` cannot box to a `Double`; the second line is a widening conversion.*
+3. With `Integer x = 7; Integer y = 2;`, what does `double r = x / y;` store? *Answer: both unbox to `int`, so the division gives 3, and `r` holds 3.0.*
+4. What does `"4" + "10" + "7"` give, and what does adding the three `parseInt` results give? *Answer: the String `"4107"`, then the number 21.*
+5. For `Integer m = 500; Integer n = 500;`, which is true, `m == n` or `m.equals(n)`? *Answer: `m.equals(n)`. The `==` test compares references, and these are two separate objects.*
+
 ## Where this leads
 
 Wrapper classes are what make `ArrayList<Integer>` and `ArrayList<Double>` possible, so they unlock Topic 4.8 and the list algorithms of Topic 4.10. They also finish the file-reading pattern of Topic 4.6, since `split` and `parseInt` turn text into data. Work the [Topic 4.7 practice questions](/advanced-course-resources/computer-science-a/4-7-wrapper-classes-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-7-wrapper-classes-revision-notes/), and use the [checklist](/advanced-course-resources/computer-science-a/4-7-wrapper-classes-checklist/). Next: the [Topic 4.8 study guide on ArrayList methods](/advanced-course-resources/computer-science-a/4-8-arraylist-methods-study-guide/).

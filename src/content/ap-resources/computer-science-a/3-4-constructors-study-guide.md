@@ -315,6 +315,75 @@ The program printed `99 12`.
 - **"The constructor runs when the class is compiled."** It runs each time `new` is executed.
 - **"Overloaded constructors must have different names."** They have the same name, the class name, and different parameter lists.
 
+## Worked example 3: a constructor that protects the state
+
+**Task.** An `Account` class has two constructors. Trace three objects and explain which constructor each call selects.
+
+```java
+public class Account
+{
+    private String owner;
+    private double balance;
+
+    public Account(String ownerName)
+    {
+        owner = ownerName;
+        balance = 0.0;
+    }
+
+    public Account(String ownerName, double opening)
+    {
+        owner = ownerName;
+        if (opening >= 0)
+        {
+            balance = opening;
+        }
+        else
+        {
+            balance = 0.0;
+        }
+    }
+
+    public String summary()
+    {
+        return owner + " has " + balance;
+    }
+}
+```
+
+```java
+Account a = new Account("Mo");
+Account b = new Account("Zed", -5);
+Account c = new Account("Ivy", 40);
+System.out.println(a.summary() + "; " + b.summary() + "; " + c.summary());
+```
+
+**Step 1.** `new Account("Mo")` has one argument, a `String`, so the one-parameter constructor runs. `owner` becomes "Mo" and `balance` is set to 0.0.
+
+**Step 2.** `new Account("Zed", -5)` has two arguments, so the two-parameter constructor runs. The `int` -5 is passed to a `double` parameter by ordinary widening, so `opening` is -5.0. The test `opening >= 0` is false, so the `else` branch runs and `balance` is 0.0. A constructor can contain selection like any other code, and here it stops an object from starting in an invalid state.
+
+**Step 3.** `new Account("Ivy", 40)` passes the `int` 40, widened to 40.0. The test is true, so `balance` is 40.0.
+
+**Output.** `Mo has 0.0; Zed has 0.0; Ivy has 40.0`, which is what the program printed. Note that every path through each constructor assigns **both** instance variables, so none is left at its default.
+
+**Overloading by type.** Overloaded constructors may differ in the type of their parameter, not only the number. If a class has one constructor taking an `int` and another taking a `double`, then `new Box(3)` selects the `int` version and `new Box(3.0)` the `double` version; the call is matched to the closest parameter list. This was checked by running both calls.
+
+## Reading the question
+
+Constructor questions come in a few predictable forms. You may be given a class and asked what a client's `new` expression leaves in each instance variable, which means tracing the constructor and also remembering the defaults for any variable it does not assign. You may be asked whether a call compiles, in which case you compare the number, order and types of the arguments with each constructor header. Or you may be asked to write a constructor from a description, such as "a `Seat` whose row and number are given by the caller".
+
+For a written constructor, the marks usually go to a header with the exact class name and no return type, parameters of the stated types, and an assignment to each instance variable. A common slip is to declare a local variable with the same name as the instance variable (`int lives = start;`), which creates a new local and leaves the instance variable at its default. Another is writing `void` before the name, which turns the constructor into an ordinary method that never runs on `new`.
+
+For a trace, show the defaults first and then each assignment, as the state tables above do. When a reference-type variable is never assigned, remember its value is `null`: calling a method on it, for instance `label.length()`, throws a `NullPointerException`. That exception was confirmed by running exactly that call on an object whose `String` was never set.
+
+## Check yourself
+
+1. A class has only `public Pet(String n, int age)`. Does `new Pet()` compile? *Answer: no, because writing any constructor removes the default one.*
+2. What is wrong with `public void Pet(String n)` inside class `Pet`? *Answer: with a return type it is an ordinary method, not a constructor.*
+3. What is the state of `new Defaults()` for an `int`, a `double`, a `boolean` and a `String` instance variable? *Answer: 0, 0.0, false and null.*
+4. Why does `seat = new Seat(s.getRow(), s.getNumber());` protect a booking better than `seat = s;`? *Answer: it stores a copy, so later changes to the caller's object do not alter the booking.*
+5. In the `Account` class, what does `new Account("Kai", 12)` store as the balance? *Answer: 12.0, because the `int` widens to a `double`.*
+
 ## Where this leads
 
 Constructors set the starting state; methods then change and report it. [Methods: How to Write Them](/advanced-course-resources/computer-science-a/3-5-methods-how-write-them-study-guide/) is next, and [Passing and Returning References of an Object](/advanced-course-resources/computer-science-a/3-6-methods-passing-returning-references-object-study-guide/) builds on the aliasing you met here. Practise with the [practice questions](/advanced-course-resources/computer-science-a/3-4-constructors-practice/), consult the [revision notes](/advanced-course-resources/computer-science-a/3-4-constructors-revision-notes/), and tick the [topic checklist](/advanced-course-resources/computer-science-a/3-4-constructors-checklist/). To revisit the class structure, see [Anatomy of a Class](/advanced-course-resources/computer-science-a/3-3-anatomy-class-study-guide/).

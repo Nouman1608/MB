@@ -361,6 +361,66 @@ bad 0, good 3
 
 The standard algorithms are the raw material of the free-response question on methods and control structures. The question gives a precondition, such as "`n` is positive", and you may rely on it: you do not have to handle zero or negative values unless the problem says so. Decide first which pattern applies (count, sum, minimum or maximum, digits, divisors), write down the accumulator and its starting value, and only then write the loop. Check that the method **returns** a value if the header says so, rather than printing it, and that the accumulator is declared before the loop and returned after it. When tracing code for the multiple-choice section, remember that a method parameter is a copy: changing `n` inside the method does not change the caller's variable.
 
+## Worked example 3: combining a condition with two patterns
+
+**Question.** Write `sumMultiples(int limit)` that returns the sum of the positive integers below `limit` that are divisible by 3 or by 5. Then write `largestDigit(int n)` that returns the largest digit of a positive `n`. Find `sumMultiples(20)` and `largestDigit(4093)`.
+
+```java
+public class Ex {
+    public static int sumMultiples(int limit) {
+        int sum = 0;
+        for (int k = 1; k < limit; k++) {
+            if (k % 3 == 0 || k % 5 == 0) {
+                sum += k;
+            }
+        }
+        return sum;
+    }
+
+    public static int largestDigit(int n) {
+        int best = 0;
+        while (n > 0) {
+            int digit = n % 10;
+            if (digit > best) {
+                best = digit;
+            }
+            n = n / 10;
+        }
+        return best;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(sumMultiples(20));
+        System.out.println(largestDigit(4093));
+    }
+}
+```
+
+**Output:**
+
+```text
+78
+9
+```
+
+**Reasoning for `sumMultiples`.** This is the sum pattern with a compound criterion. The accumulator `sum` starts at 0 before the loop. The test `k % 3 == 0 || k % 5 == 0` uses `||`, so a number qualifies if either remainder is zero. A number divisible by both, such as 15, is added once, because the `if` runs once per `k`. The qualifying values below 20 are 3, 5, 6, 9, 10, 12, 15 and 18, and 3 + 5 + 6 + 9 + 10 + 12 + 15 + 18 = 78. The loop uses `k < limit` because the question says "below", so `limit` itself is not tested.
+
+**Reasoning for `largestDigit`.** This is the maximum pattern applied to the digits. Starting `best` at 0 is safe here because every digit is at least 0 and the precondition says `n` is positive, so a real digit will always be at least as large. This differs from the data sets of Worked example 2, which could be negative. The loop examines 3, 9, 0 and 4 in that order, and `best` goes 3, 9, 9, 9. For a single-digit number such as 7 the loop runs once and returns 7.
+
+**Check.** Counting by hand gives the same list of multiples, and the largest digit of 4093 is visibly 9.
+
+## Choosing the loop
+
+A `for` loop fits when the number of repetitions is known from the start, such as every `k` from 1 up to a limit. A `while` loop fits when the number of repetitions depends on the data, such as the digits of a number, which are removed one at a time until nothing is left. In a `for` loop the update `k++` is written in the header, so it cannot be forgotten. In a `while` loop it is your statement, and a missing `n = n / 10` makes the loop endless. Whatever the form, ask three questions before writing the body: what must be remembered, what must be tested each time, and what is reported afterwards.
+
+## Check yourself
+
+1. What does `17 % 5` give, and what does `17 / 5` give? *Answer: 2 and 3, because integer division discards the remainder.*
+2. Why does a running product start at 1 instead of 0? *Answer: multiplying by 0 would leave every product at 0.*
+3. What does `isPrime(2)` return with the method shown earlier? *Answer: true, because the loop from 2 to less than 2 never runs and the method reaches `return true`.*
+4. A loop sums the digits of `n` but forgets `n = n / 10`. What happens? *Answer: `n % 10` never changes and `n > 0` stays true, so the loop does not end.*
+5. Why is `(double) sum / count` correct but `(double) (sum / count)` not? *Answer: the second divides as `int`s first, dropping the fraction, and only then converts.*
+
 ## Common misconceptions
 
 - **"Start every accumulator at 0."** A sum or count starts at 0, but a product starts at 1, and a minimum or maximum must start at an extreme or at the first value.

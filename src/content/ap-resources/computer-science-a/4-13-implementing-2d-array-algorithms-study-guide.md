@@ -317,6 +317,74 @@ The order inside the `if` matters: `inBounds(...)` must come **before** `m[r + d
 - **"`return true` after the first row means the table passed."** An all test returns `true` only after every row is checked.
 - **"The column count is `m.length`."** It is `m[0].length`.
 
+## Worked example 3: one answer per column, and an any-row test
+
+**Task A.** Return an array holding the sum of each column of `data`. **Task B.** Decide whether at least one row has all its values equal.
+
+```java
+public static int[] colSums(int[][] m)
+{
+    int[] out = new int[m[0].length];
+    for (int r = 0; r < m.length; r++)
+    {
+        for (int c = 0; c < m[r].length; c++)
+        {
+            out[c] += m[r][c];
+        }
+    }
+    return out;
+}
+
+public static boolean anyRowAllSame(int[][] m)
+{
+    for (int[] row : m)
+    {
+        boolean same = true;
+        for (int c = 1; c < row.length; c++)
+        {
+            if (row[c] != row[0])
+            {
+                same = false;
+            }
+        }
+        if (same)
+        {
+            return true;
+        }
+    }
+    return false;
+}
+```
+
+**Reasoning for `colSums`.** The result needs one slot per column, so its length is `m[0].length`, the number of values in a row, not `m.length`. Here the accumulator is not a single variable but the array `out`, indexed by the column number. Because every element is added into the slot for its own column, the outer loop over rows can stay outermost. The new array starts with zeros, which is the correct starting value for a sum.
+
+| After row | `out` |
+|---|---|
+| (start) | 0, 0, 0, 0 |
+| 0: 3, 1, 4, 1 | 3, 1, 4, 1 |
+| 1: 5, 9, 2, 6 | 8, 10, 6, 7 |
+| 2: 5, 3, 5, 8 | 13, 13, 11, 15 |
+
+The method returns `{13, 13, 11, 15}`, which is what the run printed.
+
+**Reasoning for `anyRowAllSame`.** This is an "at least one" test built from an "all" test. The inner loop answers the all question for a single row: assume `same` is true, and let any value different from the first make it false. The outer test then returns `true` the moment one row passes. The final `return false` is reached only after every row has failed. For `data` the result is `false`, since no row has equal values, and for `{ {2, 2, 2}, {1, 2, 3} }` it is `true` because the first row qualifies. The common error is to declare `same` before the outer loop, so one failing row would spoil all later rows.
+
+## Reading the question
+
+Most 2D questions state the region in a sentence, such as "the sum of the values in column `c`" or "the first row in which every value is positive". Underline the region word before you write a loop. A row needs one loop over the column index, a column needs one loop over the row index, and a whole table needs two. Then decide what the answer is *per*: one value for the whole table, one per row, or one per column. A per-row answer means a variable declared inside the outer loop; a per-column answer usually needs an array.
+
+Check the bounds you rely on. A row's length is `m[r].length`, which is safe even for the course's uneven rows, while `m[0].length` is correct for the number of columns only when every row is the same length. A test that looks at a right-hand neighbour stops one column early, and one that looks down stops one row early. Finally, test your code on the corners: a one-row table, a one-column table, and the cell at the last row and last column.
+
+When a method returns a count or a boolean, mark scheme points tend to be the same: correct initial value, loops that cover exactly the stated region, a correct test, and a return after the loops where required. Writing each of those as its own line makes them easy to find.
+
+## Check yourself
+
+1. For `data`, how many even values are there? *Answer: 4 (the values 4, 2, 6 and 8).*
+2. What is the mean of row 1 of `data`, as a `double`? *Answer: 22 divided by 4, which is 5.5, provided the total is converted to a `double` before the division.*
+3. Why must a per-row sum be declared inside the outer loop? *Answer: otherwise it keeps accumulating across rows instead of restarting at 0.*
+4. Which expression gives the number of columns in a rectangular array `m`? *Answer: `m[0].length`.*
+5. In `if (inBounds(m, r, c) && m[r][c] == 1)`, why must the two tests stay in that order? *Answer: `&&` skips the read when the bounds test fails, so no exception is thrown.*
+
 ## Where this leads
 
 These patterns are the heart of the 2D array free-response question, so write them from memory. Searching a 2D array (Topic 4.14) applies a linear search to each row, and the grid-neighbour idea reappears whenever a problem involves adjacent cells. Practise with the [Topic 4.13 practice questions](/advanced-course-resources/computer-science-a/4-13-implementing-2d-array-algorithms-practice/), recap with the [revision notes](/advanced-course-resources/computer-science-a/4-13-implementing-2d-array-algorithms-revision-notes/) and tick off the [checklist](/advanced-course-resources/computer-science-a/4-13-implementing-2d-array-algorithms-checklist/). Next: the [Topic 4.14 study guide on searching algorithms](/advanced-course-resources/computer-science-a/4-14-searching-algorithms-study-guide/).
