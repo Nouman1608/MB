@@ -21,7 +21,7 @@
  *   The syllabus record is not tiered, so no card carries a tier.
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs 'MYP Individuals and
- *               Societies'); origin 'revision-notes'.
+ *               Societies', or by reading the page); origin 'revision-notes'.
  *
  * Plain text only (see types.ts).
  */

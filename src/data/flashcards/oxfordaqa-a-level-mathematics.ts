@@ -9,7 +9,8 @@
  *
  *   No tierScheme: the syllabus record is not tiered, so no card is marked u.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 9660); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 9660, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Written from Marlbridge's own 9660 revision notes and study guides, using
  * g = 9.8 m s⁻² as they do. Plain text only (see types.ts).

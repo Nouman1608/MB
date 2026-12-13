@@ -15,7 +15,8 @@
  * guides. Card text is plain text, so code and HTML are named in words.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 9626); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 9626, or by reading the page);
+ *               origin 'revision-notes'.
  *               The topic 2 and 3 overview notes map to their topic only, so
  *               the first cards on those subtopics carry no src; later cards
  *               cite the per-subtopic 9626 notes (P9626), which do map there.

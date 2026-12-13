@@ -12,7 +12,8 @@
  * renumber. Card text is unchanged.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 7132); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 7132, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Written from Marlbridge's own 7132 revision notes and study guides. Formulas
  * the specification names without printing are given in their standard forms.

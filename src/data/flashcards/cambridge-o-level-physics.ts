@@ -9,7 +9,8 @@
  *
  * 5054 is not tiered, so no card is marked upper tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 5054); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 5054, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for symbols.
  */

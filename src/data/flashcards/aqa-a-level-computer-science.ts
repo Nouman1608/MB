@@ -10,7 +10,8 @@
  * the next unused n, never renumber.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 7517); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 7517, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * AQA sets no pseudocode convention of its own, so code-shaped cards describe
  * the method rather than a syntax. Written from Marlbridge's own 7517 study
@@ -262,7 +263,7 @@ export const DECK_AQA_A_LEVEL_COMPUTER_SCIENCE: FlashcardDeck = {
       { n: 1, f: 'What is the Halting problem?', b: 'The problem of deciding, for any program and input, whether the program will eventually stop. It has been proved that no algorithm can solve it: some problems are not computable.' },
       { n: 2, f: 'What is the difference between tractable and intractable problems?', b: 'Tractable: can be solved in polynomial time or better.\nIntractable: solvable in theory, but no polynomial-time algorithm is known, so heuristic methods are used for large inputs.' },
       { n: 3, f: 'What is the order of complexity of an algorithm that halves the problem each step?', b: 'Logarithmic, O(log n), as in binary search. Constant O(1) < logarithmic < linear O(n) < polynomial O(n²) < exponential O(2ⁿ).' },
-      { n: 4, f: 'What is the Big-O of 3n² + 5n + 20, and which two rules give it?', b: 'O(n²). Keep the fastest-growing term and drop constant multipliers.', src: 'aqa-a-level-computer-science-7517-classification-of-algorithms-revision-notes' },
+      { n: 4, f: 'What is the Big-O of 3n² + 5n + 20, and which two rules give it?', b: 'O(n²). Keep the fastest-growing term and drop constant multipliers. Doubling n then roughly quadruples the work, while an O(n) algorithm would only double it.', src: 'aqa-a-level-computer-science-7517-classification-of-algorithms-revision-notes' },
       { n: 5, f: 'Why does faster hardware barely help an O(2ⁿ) algorithm?', b: 'Each extra item doubles the work, so a machine 1,000 times faster handles only about 10 more items. At a billion steps a second, n = 50 takes about 13 days and n = 60 about 36 years.', src: 'aqa-a-level-computer-science-7517-classification-of-algorithms-revision-notes' },
     ]),
     // 4.4.5 A model of computation
