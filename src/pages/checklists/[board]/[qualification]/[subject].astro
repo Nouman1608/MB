@@ -24,6 +24,7 @@ import { taughtOnly } from '../../../../utils/academic';
 import { PRICING_TERMS, isOneToOneOnlyCourse } from '../../../../data/pricing';
 import ResourceTutoringPrompt from '../../../../components/tools/ResourceTutoringPrompt.astro';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
+import { CHECKLIST_INVITES, checklistTrialHref } from '../../../../data/checklist-invites';
 
 export async function getStaticPaths() {
   const activeKeys = new Set(activeOnly().map((c) => `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`));
@@ -72,6 +73,19 @@ const courseKey = `${board}/${qualification}/${subject}`;
 const oneToOneOnly = board === 'ib' || isOneToOneOnlyCourse(board, subject);
 const promptFormat = oneToOneOnly ? 'one-to-one' : `one-to-one and in small groups of up to ${PRICING_TERMS.maxGroupSize}`;
 const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToOneOnly ? '&format=one-to-one' : ''}&source=resource`;
+
+/**
+ * Checklist invitations (owner brief, 11 Dec 2026) -- a checklist listed in
+ * src/data/checklist-invites.ts gets its own heading and introduction, a
+ * "Print or save as PDF" button that stays the primary action, a compact trial
+ * invitation directly below it, and its own end-of-list box. Both trial links
+ * carry ?resource_id= and ?placement= (top / bottom). Every other checklist is
+ * unchanged. None of the invitations are printed.
+ */
+const invite = taught && Object.hasOwn(CHECKLIST_INVITES, courseKey) ? CHECKLIST_INVITES[courseKey] : undefined;
+if (invite && !invite.intro.includes(` ${version.topics.length} topics`)) {
+  throw new Error(`checklist-invites: the ${courseKey} introduction must name its ${version.topics.length} topics`);
+}
 ---
 <BaseLayout
   title={`${titleCourse} — printable checklist`}
@@ -82,21 +96,40 @@ const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToO
     <Container>
       <div class="mb-6 flex flex-wrap items-center justify-between gap-4 print:hidden">
         <a href={hubHref} class="text-small text-ink-mute hover:text-navy-900">&larr; Back to {subjectName} hub</a>
-        <button type="button" onclick="window.print()" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">Print this checklist</button>
+        {!invite && <button type="button" onclick="window.print()" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">Print this checklist</button>}
       </div>
 
-      <h1 class="m-0 mb-1 text-headline font-semibold text-navy-900">{boardName} {qualificationName} {subjectName}</h1>
+      <h1 class="m-0 mb-1 text-headline font-semibold text-navy-900">{invite ? invite.heading : `${boardName} ${qualificationName} ${subjectName}`}</h1>
+      {invite && <p class="m-0 mb-3 mt-2 max-w-measure text-body leading-[1.6] text-ink">{invite.intro}</p>}
       {/* D-301 -- Pagefind filters (same values as hubs and resources). */}
       <div hidden aria-hidden="true">
         <span data-pagefind-filter="Resource type:Topic checklist"></span>
         <span data-pagefind-filter={`Board:${boardName}`}></span>
         <span data-pagefind-filter={`Qualification:${qualificationName}`}></span>
       </div>
-      <p class="m-0 mb-8 text-small text-ink-mute">
+      <p class:list={['m-0 text-small text-ink-mute', invite ? 'mb-5' : 'mb-8']}>
         Syllabus {codeText} &middot; {version.syllabusSeries} &middot; sourced from
         {' '}<a href={version.sourceUrl} class="underline decoration-teal-500 underline-offset-2">{version.source}</a>,
         topic list verified {version.verifiedDate}.
       </p>
+      {invite && (
+        <div class="mb-10 grid max-w-[60rem] gap-4 print:hidden">
+          <div>
+            <button type="button" onclick="window.print()" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">{invite.printLabel}</button>
+          </div>
+          <aside data-checklist-invite="top" aria-labelledby="checklist-invite-top" class="rounded-sm border border-teal-500 bg-ivory px-4 py-4 sm:px-6 sm:py-5">
+            <h2 id="checklist-invite-top" class="m-0 text-body font-semibold leading-snug text-navy-800">{invite.top.heading}</h2>
+            <p class="m-0 mt-1.5 max-w-[64ch] text-small leading-[1.55] text-ink-mute">{invite.top.body}</p>
+            <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <a href={checklistTrialHref(invite, 'top')} data-cta="checklist-trial-top" data-resource-id={invite.resourceId} data-placement="top" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 bg-white px-5 py-2.5 text-small font-medium text-navy-800 hover:bg-ivory">{invite.top.button}</a>
+              <p class="m-0 text-label leading-snug text-ink-mute">
+                {invite.top.note}{' '}
+                <a href={invite.top.ukLink.href} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{invite.top.ukLink.label}</a>
+              </p>
+            </div>
+          </aside>
+        </div>
+      )}
       {version.subtopicsCaveat && (
         <p class="m-0 -mt-4 mb-8 max-w-measure text-small text-ink-mute" data-subtopics-caveat>{version.subtopicsCaveat}</p>
       )}
@@ -125,7 +158,8 @@ const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToO
         <div class="print:hidden">
           <ResourceTutoringPrompt
             label={`${boardName} ${qualificationName} ${subjectName} (${version.syllabusCode})`}
-            trialHref={promptTrialHref}
+            trialHref={invite ? checklistTrialHref(invite, 'bottom') : promptTrialHref}
+            invite={invite && { ...invite.bottom, whatsappText: invite.whatsappText, resourceId: invite.resourceId, placement: 'bottom' }}
             formatPhrase={promptFormat}
             onlineOnly={ONLINE_ONLY_SUBJECTS.includes(subject)}
             whatsappInterest={qualificationName.startsWith('IB ') ? `${qualificationName} ${subjectName}` : `${boardName} ${qualificationName} ${subjectName}`}
@@ -140,6 +174,7 @@ const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToO
 
 <style>
   @media print {
-    :global(header), :global(footer), :global([data-consent-banner]) { display: none !important; }
+    /* 11 Dec 2026: the floating WhatsApp button and every trial invitation stay off the printed checklist. */
+    :global(header), :global(footer), :global([data-consent-banner]), :global([data-whatsapp-button]), :global([data-checklist-invite]), :global([data-tutoring-prompt]) { display: none !important; }
   }
 </style>

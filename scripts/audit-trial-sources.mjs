@@ -15,6 +15,14 @@ const src = readFileSync('functions/_lib/enquiry-validation.ts', 'utf8');
 const list = src.match(/export const TRIAL_SOURCES = \[([^\]]*)\]/);
 if (!list) { console.error('FAIL: could not read TRIAL_SOURCES from functions/_lib/enquiry-validation.ts'); process.exit(1); }
 const allowed = new Set([...list[1].matchAll(/'([^']+)'/g)].map((m) => m[1]));
+// Checklist invitations (11 Dec 2026): resource_id and placement must be values the server keeps.
+const readList = (name) => {
+  const m = src.match(new RegExp(`export const ${name} = \\[([^\\]]*)\\]`));
+  if (!m) { console.error(`FAIL: could not read ${name} from functions/_lib/enquiry-validation.ts`); process.exit(1); }
+  return new Set([...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]));
+};
+const resourceIds = readList('TRIAL_RESOURCE_IDS');
+const placements = readList('TRIAL_PLACEMENTS');
 
 const problems = [];
 let links = 0;
@@ -28,7 +36,12 @@ const walk = (dir) => {
     const html = readFileSync(p, 'utf8');
     for (const m of html.matchAll(/href="(\/trial\/\?[^"]*)"/g)) {
       const query = m[1].replace(/&amp;/g, '&').split('?')[1];
-      const source = new URLSearchParams(query).get('source');
+      const q = new URLSearchParams(query);
+      const rid = q.get('resource_id');
+      const placement = q.get('placement');
+      if (rid !== null && !resourceIds.has(rid)) problems.push(`${path.relative('dist', p)}: /trial/ link with resource_id=${rid}, which the server does not keep`);
+      if (placement !== null && (rid === null || !placements.has(placement))) problems.push(`${path.relative('dist', p)}: /trial/ link with placement=${placement} but no accepted resource_id/placement`);
+      const source = q.get('source');
       if (source === null) continue;
       links++;
       if (!allowed.has(source)) problems.push(`${path.relative('dist', p)}: /trial/ link with source=${source}, which the trial form does not accept`);
