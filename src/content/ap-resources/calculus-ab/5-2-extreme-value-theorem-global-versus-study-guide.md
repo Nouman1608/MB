@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-calcab-5.2-study-guide"
 title: "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points: Study Guide (Calculus AB 5.2)"
-seoTitle: "Calculus AB 5.2 Extreme Value Theorem Study Guide"
+seoTitle: "5.2 Extreme Value Theorem and Critical Points: AP Calculus AB"
 description: "Learn when a function must have a highest and lowest value, how local and global extrema differ, and how to find critical points where f′ is zero or undefined."
+seoDescription: "5.2 Extreme Value Theorem, AP Calculus AB: when a function must have a maximum and minimum, local vs global extrema, and finding critical points."
 course: "calculus-ab"
 unit: 5
 topics: ["5.2"]

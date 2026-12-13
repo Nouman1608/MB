@@ -17237,3 +17237,9 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Measurement.** The box keeps `data-cta="resource-trial-mid"`, which describes its position again; compare GA4 before and after the release date, against the D-326 baseline, after 30 days.
 - **Not changed.** The other items of audit 4.2 (subject-page button, a box on study-skills articles and flashcard decks, translations, a softer step for readers not ready to enquire).
 - **Checked.** `astro check` 0 errors; a targeted build (8 resource pages and 1 AP page in place of the full library, which runs out of memory on the owner's PC) viewed at 375 px and 1280 px: one box, no sideways scroll. The full build is Cloudflare's.
+## D-568 - Titles and descriptions of the 20 most-shown AP pages lead with topic number, name and course (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.1): the AP library was shown about as often as all other notes and clicked 14 times less. AP students search by topic number and name.
+- **Pages.** The 20 AP resource pages with the most impressions from 14 Nov 2026 to the latest day in the Search Console store (all study guides). Each has a hand-written `seoTitle` ("4.4 Introduction to Related Rates: AP Calculus AB Guide") and `seoDescription` starting the same way. Long topic names are shortened. Headings, body text, review records and `updatedDate` are unchanged.
+- **Rule change.** `apSearchTitle()` keeps a `seoTitle` that starts with a topic number and names the AP course as written, an exception to "every AP title starts with AP" (audit 3, item 28). The AP `seoTitle` limit is 70 characters (was 60); over 60 is accepted since D-529.
+- **To check.** Baseline for these 20 pages, 14 Nov to 11 Dec 2026: 37 clicks on 10,627 impressions (0.35%). Compare four weeks after release. If it rises, apply the form to more pages.
