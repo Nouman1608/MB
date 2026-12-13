@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "market-segmentation-ocr-gcse-business"
 description: "Original practice questions with worked answers on OCR GCSE Business topic 2.3: using age, gender, income, location and lifestyle to target customers."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

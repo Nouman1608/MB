@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "the-sales-process-and-customer-service-ocr-gcse-business"
 description: "Original practice questions with full answers on topic 4.3 of OCR GCSE Business J204: methods of selling, e-commerce, after-sales service, product knowledge and customer engagement."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

@@ -25,8 +25,8 @@
     "reviewStatus": {
       "archived": 27,
       "draft": 9,
-      "review-pending": 68,
-      "reviewed": 18287
+      "review-pending": 33,
+      "reviewed": 18322
     },
     "resourcesByType": {
       "study-guides": 6046,
@@ -485,11 +485,11 @@
       "learningArticleCount": 0,
       "totalResourceCount": 34,
       "resourcesUnder900Words": 0,
-      "reviewedCount": 33,
-      "reviewPendingCount": 1,
+      "reviewedCount": 34,
+      "reviewPendingCount": 0,
       "namedAuthors": "marlbridge-academic-team (34)",
-      "namedReviewers": "kanwal-aslam (33)",
-      "lastTeacherCredit": "2026-11-16",
+      "namedReviewers": "kanwal-aslam (34)",
+      "lastTeacherCredit": "2026-12-13",
       "lastPublishedOrUpdated": "2026-12-13",
       "demand": "NO_DATA",
       "teachingStatus": "teaching",
@@ -498,7 +498,7 @@
       "totalQualifyingWordCount": 59358,
       "evidence": "board",
       "risks": "evidence-is-blanket-authorization-not-subject-specific-confirmation",
-      "nextAction": "Named-reviewer sign-off of review-pending resources."
+      "nextAction": "None."
     },
     {
       "board": "AQA",
@@ -735,11 +735,11 @@
       "learningArticleCount": 0,
       "totalResourceCount": 339,
       "resourcesUnder900Words": 0,
-      "reviewedCount": 337,
-      "reviewPendingCount": 2,
+      "reviewedCount": 339,
+      "reviewPendingCount": 0,
       "namedAuthors": "marlbridge-academic-team (339)",
-      "namedReviewers": "nouman-ahmed (337)",
-      "lastTeacherCredit": "2026-11-20",
+      "namedReviewers": "nouman-ahmed (339)",
+      "lastTeacherCredit": "2026-12-13",
       "lastPublishedOrUpdated": "2026-12-13",
       "demand": "NO_DATA",
       "teachingStatus": "teaching",
@@ -748,7 +748,7 @@
       "totalQualifyingWordCount": 566534,
       "evidence": "la-course",
       "risks": "none",
-      "nextAction": "Named-reviewer sign-off of review-pending resources."
+      "nextAction": "None."
     },
     {
       "board": "AQA",
@@ -785,11 +785,11 @@
       "learningArticleCount": 0,
       "totalResourceCount": 203,
       "resourcesUnder900Words": 0,
-      "reviewedCount": 202,
-      "reviewPendingCount": 1,
+      "reviewedCount": 203,
+      "reviewPendingCount": 0,
       "namedAuthors": "marlbridge-academic-team (203)",
-      "namedReviewers": "harris-khan (202)",
-      "lastTeacherCredit": "2026-11-20",
+      "namedReviewers": "harris-khan (203)",
+      "lastTeacherCredit": "2026-12-13",
       "lastPublishedOrUpdated": "2026-12-13",
       "demand": "NO_DATA",
       "teachingStatus": "teaching",
@@ -798,7 +798,7 @@
       "totalQualifyingWordCount": 292399,
       "evidence": "la-course",
       "risks": "none",
-      "nextAction": "Named-reviewer sign-off of review-pending resources."
+      "nextAction": "None."
     },
     {
       "board": "AQA",
@@ -6485,11 +6485,11 @@
       "learningArticleCount": 0,
       "totalResourceCount": 64,
       "resourcesUnder900Words": 0,
-      "reviewedCount": 33,
-      "reviewPendingCount": 31,
+      "reviewedCount": 64,
+      "reviewPendingCount": 0,
       "namedAuthors": "marlbridge-academic-team (64)",
-      "namedReviewers": "salman-ahmad (33)",
-      "lastTeacherCredit": "2026-11-17",
+      "namedReviewers": "salman-ahmad (64)",
+      "lastTeacherCredit": "2026-12-13",
       "lastPublishedOrUpdated": "2026-12-13",
       "demand": "NO_DATA",
       "teachingStatus": "teaching",
@@ -6498,7 +6498,7 @@
       "totalQualifyingWordCount": 108914,
       "evidence": "board",
       "risks": "evidence-is-blanket-authorization-not-subject-specific-confirmation",
-      "nextAction": "Named-reviewer sign-off of review-pending resources."
+      "nextAction": "None."
     },
     {
       "board": "OCR",

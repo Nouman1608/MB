@@ -17,6 +17,10 @@ syllabusTopics:
     subtopic: "rate-equations-subtopic-7405"
 description: "Original AQA 7405 questions with marked answers on the rate equation: orders, rate constant units, rate calculations, the effect of temperature on k and the Arrhenius equation."
 author: "marlbridge-academic-team"
+reviewer: "nouman-ahmed"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to nouman-ahmed (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---
