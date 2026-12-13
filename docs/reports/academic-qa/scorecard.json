@@ -3,63 +3,67 @@
   "totals": {
     "rubricVersion": "1.0.0",
     "scope": "src/content/resources (articles and the AP library are not in scope for v1)",
-    "resources": 18318,
+    "resources": 18356,
     "qaState": {
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 2,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 4,
-      "AUTOMATED_CHECK_COMPLETE": 18314,
+      "VERIFIED_APPROVED": 2,
+      "AUTOMATED_CHECK_COMPLETE": 18352,
       "NOT_ASSESSED": 0
     },
     "scoreStatus": {
-      "COMPLETE": 4,
-      "NOT_SCORED": 18314
+      "COMPLETE": 2,
+      "NOT_SCORED": 18352,
+      "STALE": 2
     },
-    "withCompleteCurrentScore": 4,
-    "meanScore": 93.3,
-    "medianScore": 92.5,
+    "withCompleteCurrentScore": 2,
+    "meanScore": 94.3,
+    "medianScore": 94.25,
     "scoreDistribution": {
-      "90-100": 4,
+      "90-100": 2,
       "75-89.9": 0,
       "50-74.9": 0,
       "0-49.9": 0
     },
-    "meetingTarget": 4,
+    "meetingTarget": 2,
     "needingRevision": 0,
     "withOpenHardStop": 0,
     "verificationKinds": {
-      "automatedStructuralPass": 17708,
-      "automatedStructuralWarn": 610,
+      "automatedStructuralPass": 17736,
+      "automatedStructuralWarn": 620,
       "automatedStructuralFail": 0,
-      "repositorySpecificationCheck": 785,
-      "accountableTeacherCredited": 18291,
-      "aiAssistedAssessmentCurrent": 4,
+      "repositorySpecificationCheck": 784,
+      "accountableTeacherCredited": 18287,
+      "aiAssistedAssessmentCurrent": 2,
       "humanAssessmentCurrent": 0,
       "documentedTeacherVerification": 4,
-      "finalApproval": 4
+      "finalApproval": 2
     },
     "ledgerOutcome": {
       "ARCHIVED": 23,
       "REPO_PARTIAL_UNVERIFIABLE": 154,
-      "REPO_VERIFIED": 588,
+      "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17510
+      "TEACHER_CREDITED": 17507,
+      "UNVERIFIED": 42
     },
     "findingsOpenBySeverity": {
-      "advisory": 3
+      "advisory": 2
     },
     "findingsOpenByCheck": {
       "5 source-traceability": 1,
-      "6 clarity-accessibility": 2
+      "6 clarity-accessibility": 1
     },
     "riskTier": {
+      "2": 2,
+      "3": 42,
       "4": 154,
-      "5": 219,
-      "6": 5977,
-      "7": 5534,
-      "8": 6434
+      "5": 218,
+      "6": 5973,
+      "7": 5531,
+      "8": 6436
     },
     "searchMetadataCoverageClaims": {
       "NEEDS_REVIEW": 7,
@@ -76,46 +80,46 @@
   },
   "byBoard": {
     "aqa": {
-      "resources": 2739,
+      "resources": 2730,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 1,
-      "AUTOMATED_CHECK_COMPLETE": 2738,
+      "VERIFIED_APPROVED": 0,
+      "AUTOMATED_CHECK_COMPLETE": 2729,
       "NOT_ASSESSED": 0,
-      "scored": 1
+      "scored": 0
     },
     "cambridge": {
-      "resources": 6721,
+      "resources": 6750,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 3,
-      "AUTOMATED_CHECK_COMPLETE": 6718,
+      "VERIFIED_APPROVED": 2,
+      "AUTOMATED_CHECK_COMPLETE": 6747,
       "NOT_ASSESSED": 0,
-      "scored": 3
+      "scored": 2
     },
     "edexcel": {
-      "resources": 1972,
+      "resources": 1975,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1972,
+      "AUTOMATED_CHECK_COMPLETE": 1975,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "ib": {
-      "resources": 2039,
+      "resources": 2054,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 2039,
+      "AUTOMATED_CHECK_COMPLETE": 2054,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -144,15 +148,15 @@
   },
   "byQualification": {
     "a-level": {
-      "resources": 7957,
+      "resources": 7962,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 2,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 7955,
+      "VERIFIED_APPROVED": 0,
+      "AUTOMATED_CHECK_COMPLETE": 7960,
       "NOT_ASSESSED": 0,
-      "scored": 2
+      "scored": 0
     },
     "as-level": {
       "resources": 318,
@@ -166,70 +170,70 @@
       "scored": 0
     },
     "gcse": {
-      "resources": 1725,
+      "resources": 1722,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1725,
+      "AUTOMATED_CHECK_COMPLETE": 1722,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "ib-dp": {
-      "resources": 1809,
+      "resources": 1815,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1809,
+      "AUTOMATED_CHECK_COMPLETE": 1815,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "ib-myp": {
-      "resources": 230,
+      "resources": 239,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 230,
+      "AUTOMATED_CHECK_COMPLETE": 239,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "igcse": {
-      "resources": 4615,
+      "resources": 4623,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 4613,
+      "AUTOMATED_CHECK_COMPLETE": 4621,
       "NOT_ASSESSED": 0,
       "scored": 2
     },
     "o-level": {
-      "resources": 1980,
+      "resources": 1993,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 1,
-      "AUTOMATED_CHECK_COMPLETE": 1979,
+      "AUTOMATED_CHECK_COMPLETE": 1992,
       "NOT_ASSESSED": 0,
       "scored": 1
     }
   },
   "byResourceType": {
     "exam-preparation": {
-      "resources": 165,
+      "resources": 164,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 165,
+      "AUTOMATED_CHECK_COMPLETE": 164,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -245,37 +249,37 @@
       "scored": 0
     },
     "practice-questions": {
-      "resources": 6022,
+      "resources": 6037,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 6020,
+      "VERIFIED_APPROVED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 6035,
       "NOT_ASSESSED": 0,
-      "scored": 2
+      "scored": 1
     },
     "revision-notes": {
-      "resources": 5873,
+      "resources": 5886,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 5873,
+      "AUTOMATED_CHECK_COMPLETE": 5886,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "study-guides": {
-      "resources": 6034,
+      "resources": 6045,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 2,
-      "AUTOMATED_CHECK_COMPLETE": 6032,
+      "VERIFIED_APPROVED": 1,
+      "AUTOMATED_CHECK_COMPLETE": 6043,
       "NOT_ASSESSED": 0,
-      "scored": 2
+      "scored": 1
     },
     "subject-guides": {
       "resources": 165,
@@ -324,15 +328,15 @@
       "scored": 0
     },
     "chemistry": {
-      "resources": 2192,
+      "resources": 2191,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 3,
-      "AUTOMATED_CHECK_COMPLETE": 2189,
+      "VERIFIED_APPROVED": 2,
+      "AUTOMATED_CHECK_COMPLETE": 2188,
       "NOT_ASSESSED": 0,
-      "scored": 3
+      "scored": 2
     },
     "commerce": {
       "resources": 160,
@@ -346,13 +350,13 @@
       "scored": 0
     },
     "computer-science": {
-      "resources": 1001,
+      "resources": 997,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1001,
+      "AUTOMATED_CHECK_COMPLETE": 997,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -368,35 +372,35 @@
       "scored": 0
     },
     "english": {
-      "resources": 285,
+      "resources": 288,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 285,
+      "AUTOMATED_CHECK_COMPLETE": 288,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "english-literature": {
-      "resources": 316,
+      "resources": 322,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 316,
+      "AUTOMATED_CHECK_COMPLETE": 322,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "environmental-management": {
-      "resources": 241,
+      "resources": 240,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 241,
+      "AUTOMATED_CHECK_COMPLETE": 240,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -456,13 +460,13 @@
       "scored": 0
     },
     "islamiyat": {
-      "resources": 211,
+      "resources": 226,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 211,
+      "AUTOMATED_CHECK_COMPLETE": 226,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -489,13 +493,13 @@
       "scored": 0
     },
     "language-b": {
-      "resources": 34,
+      "resources": 40,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 34,
+      "AUTOMATED_CHECK_COMPLETE": 40,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -511,13 +515,13 @@
       "scored": 0
     },
     "mathematics": {
-      "resources": 1827,
+      "resources": 1830,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1827,
+      "AUTOMATED_CHECK_COMPLETE": 1830,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -566,13 +570,13 @@
       "scored": 0
     },
     "myp-language-acquisition": {
-      "resources": 34,
+      "resources": 43,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 34,
+      "AUTOMATED_CHECK_COMPLETE": 43,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
@@ -588,46 +592,46 @@
       "scored": 0
     },
     "pakistan-studies": {
-      "resources": 127,
+      "resources": 129,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 127,
+      "AUTOMATED_CHECK_COMPLETE": 129,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "physics": {
-      "resources": 1697,
+      "resources": 1698,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 1697,
+      "AUTOMATED_CHECK_COMPLETE": 1698,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
     "psychology": {
       "resources": 386,
       "BLOCKED": 0,
-      "REVERIFICATION_REQUIRED": 0,
+      "REVERIFICATION_REQUIRED": 1,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
-      "VERIFIED_APPROVED": 1,
+      "VERIFIED_APPROVED": 0,
       "AUTOMATED_CHECK_COMPLETE": 385,
       "NOT_ASSESSED": 0,
-      "scored": 1
+      "scored": 0
     },
     "sociology": {
-      "resources": 579,
+      "resources": 578,
       "BLOCKED": 0,
       "REVERIFICATION_REQUIRED": 0,
       "REVISION_REQUIRED": 0,
       "ACADEMIC_REVIEW_PENDING": 0,
       "VERIFIED_APPROVED": 0,
-      "AUTOMATED_CHECK_COMPLETE": 579,
+      "AUTOMATED_CHECK_COMPLETE": 578,
       "NOT_ASSESSED": 0,
       "scored": 0
     },
