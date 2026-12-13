@@ -63,8 +63,7 @@ the human sign-off is outstanding for every review-pending resource.
 
 | Result | Resources |
 | --- | --- |
-| FAIL | 2 |
-| PASS | 17769 |
+| PASS | 17771 |
 | WARN | 620 |
 
 FAIL = a hard rule broken (unknown board/topic/author, review-state integrity,
@@ -74,7 +73,7 @@ other-scheme tier wording). See `structuralIssues` in the ledger for each row.
 
 ## Ledger integrity
 
-- verification record for a resource that no longer exists: aqa-gcse-sociology-research-methods
+Every resource appears exactly once; every verification record matches an existing resource.
 
 ## Sign-off queue
 

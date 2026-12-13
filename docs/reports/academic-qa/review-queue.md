@@ -6,16 +6,16 @@ Eligible reviewers are teachers who COULD review under the build's rules; nobody
 
 | # | Tier | Resource | Board / code | Type | QA state | Why | Eligible reviewers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 1 | `cambridge-a-level-english-literature-9695-paper-1-planning-practice` | cambridge 9695 | practice-questions | BLOCKED | blocked (structural FAIL or open hard-stop) | ammar-bilal |
-| 2 | 1 | `cambridge-a-level-english-literature-9695-paper-2-unseen-planning-practice` | cambridge 9695 | practice-questions | BLOCKED | blocked (structural FAIL or open hard-stop) | ammar-bilal |
-| 3 | 2 | `a-level-aqa-chemistry-relative-mass-and-the-mole` | aqa 7405 | study-guides | REVERIFICATION_REQUIRED | reverification required | — |
-| 4 | 2 | `a-level-psychology-clinical-psychology-practice` | cambridge 9990 | practice-questions | REVERIFICATION_REQUIRED | reverification required | — |
-| 5 | 3 | `cambridge-a-level-chemistry-9701-acids-bases-ph-and-titration-exam-style-questions-practice-draft` | cambridge 9701 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
-| 6 | 3 | `cambridge-a-level-chemistry-9701-chemical-equilibria-exam-style-questions-practice-draft` | cambridge 9701 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
-| 7 | 3 | `cambridge-a-level-english-literature-9695-paper-1-exam-card-revision-notes` | cambridge 9695 | revision-notes | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
-| 8 | 3 | `cambridge-a-level-english-literature-9695-paper-1-planning-the-paper-study-guide` | cambridge 9695 | study-guides | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
-| 9 | 3 | `cambridge-a-level-english-literature-9695-paper-2-exam-card-revision-notes` | cambridge 9695 | revision-notes | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
-| 10 | 3 | `cambridge-a-level-english-literature-9695-paper-2-planning-the-paper-study-guide` | cambridge 9695 | study-guides | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 1 | 2 | `a-level-aqa-chemistry-relative-mass-and-the-mole` | aqa 7405 | study-guides | REVERIFICATION_REQUIRED | reverification required | — |
+| 2 | 2 | `a-level-psychology-clinical-psychology-practice` | cambridge 9990 | practice-questions | REVERIFICATION_REQUIRED | reverification required | — |
+| 3 | 3 | `cambridge-a-level-chemistry-9701-acids-bases-ph-and-titration-exam-style-questions-practice-draft` | cambridge 9701 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
+| 4 | 3 | `cambridge-a-level-chemistry-9701-chemical-equilibria-exam-style-questions-practice-draft` | cambridge 9701 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
+| 5 | 3 | `cambridge-a-level-english-literature-9695-paper-1-exam-card-revision-notes` | cambridge 9695 | revision-notes | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 6 | 3 | `cambridge-a-level-english-literature-9695-paper-1-planning-practice` | cambridge 9695 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 7 | 3 | `cambridge-a-level-english-literature-9695-paper-1-planning-the-paper-study-guide` | cambridge 9695 | study-guides | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 8 | 3 | `cambridge-a-level-english-literature-9695-paper-2-exam-card-revision-notes` | cambridge 9695 | revision-notes | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 9 | 3 | `cambridge-a-level-english-literature-9695-paper-2-planning-the-paper-study-guide` | cambridge 9695 | study-guides | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
+| 10 | 3 | `cambridge-a-level-english-literature-9695-paper-2-unseen-planning-practice` | cambridge 9695 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | ammar-bilal |
 | 11 | 3 | `cambridge-a-level-mathematics-9709-differentiation-exam-style-questions-practice-draft` | cambridge 9709 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
 | 12 | 3 | `cambridge-a-level-mathematics-9709-discrete-random-variables-exam-style-questions-practice-draft` | cambridge 9709 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
 | 13 | 3 | `cambridge-a-level-mathematics-9709-functions-and-algebra-exam-style-questions-practice-draft` | cambridge 9709 | practice-questions | AUTOMATED_CHECK_COMPLETE | never verified against its specification | — |
