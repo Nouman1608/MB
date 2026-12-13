@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "organisational-structures-and-different-ways-of-working-ocr-gcse-business"
 description: "Original practice questions with full answers on topic 3.2 of OCR GCSE Business J204: tall and flat structures, organisation chart terms and ways of working."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

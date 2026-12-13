@@ -18,6 +18,10 @@ syllabusTopics:
     subtopic: "the-marketing-mix-ocr-gcse-business"
 description: "Original practice questions with worked answers on OCR GCSE Business topic 2.4: the four Ps, the product life cycle, pricing and market data."
 author: "marlbridge-academic-team"
+reviewer: "salman-ahmad"
+reviewStatus: "reviewed"
+reviewedDate: 2026-12-13
+reviewNote: "2026-12-13: credited to salman-ahmad (accountable teacher, D-379)."
 publishedDate: 2026-12-13
 featured: false
 ---

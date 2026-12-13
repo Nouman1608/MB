@@ -36,7 +36,7 @@ Unassessed resources are not counted as passing: they have no score and are excl
 | --- | --- | --- |
 | Automated structural checks: PASS / WARN / FAIL | 17771 / 620 / 0 | Not an academic accuracy check |
 | Repository-side specification check (pending-review-*.json) | 784 | Not a teacher review |
-| Accountable teacher credited (reviewStatus "reviewed", D-379) | 18287 | Not a dated line-by-line check |
+| Accountable teacher credited (reviewStatus "reviewed", D-379) | 18322 | Not a dated line-by-line check |
 | AI-assisted rubric assessment (current) | 2 | Not a teacher review; never an approval |
 | Human rubric assessment (current) | 0 | Not an approval on its own |
 | Documented teacher verification (teacher-verifications.json) | 4 | — |
@@ -107,12 +107,12 @@ Unassessed resources are not counted as passing: they have no score and are excl
 | --- | --- | --- |
 | 1 | — | 0 |
 | 2 | reverification required | 2 |
-| 3 | never verified against its specification | 77 |
+| 3 | never verified against its specification | 42 |
 | 4 | partly unverifiable against a public source | 154 |
 | 5 | states assessment details (papers, marks, durations, thresholds) | 218 |
-| 6 | questions and worked answers | 5973 |
-| 7 | numerical / scientific content | 5531 |
-| 8 | routine | 6436 |
+| 6 | questions and worked answers | 6006 |
+| 7 | numerical / scientific content | 5532 |
+| 8 | routine | 6437 |
 
 Demand (traffic) is **unknown** for every resource: no reliable Search Console or analytics export is held in the repository, so it is not used. The ranked list is in [review-queue.md](review-queue.md).
 
