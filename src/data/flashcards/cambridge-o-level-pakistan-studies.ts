@@ -17,9 +17,9 @@
  * telecommunications, population and employment) were added on 2026-11-08,
  * written from the 2059 revision notes and study guides for those sections;
  * statistics on those cards are approximate and dated, as on the pages.
- * On 2026-12-13 the thinner Paper 1 Key Questions (KQ2 to KQ5, KQ7 to KQ10,
- * KQ12 to KQ16) were brought to at least five cards each, written from the
- * three Paper 1 section revision notes, which are tagged to every Key Question.
+ * On 2026-12-13 every Paper 1 Key Question (KQ1 to KQ16) was brought to at
+ * least five cards, the new cards written from the three Paper 1 section
+ * revision notes, which are tagged to every Key Question.
  *
  * Not tiered. Plain text only (see types.ts).
  */
@@ -99,6 +99,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 21, k: 5, f: 'What are the advantages of Urdu as the national language?', b: 'It unites people from different provinces, gives Pakistan one national identity, and provides a common language for government, education and the media.', src: CHB },
       { n: 22, k: 5, f: 'What were the disadvantages of making Urdu the national language?', b: 'It was the first language of only a small proportion of people, Bengali speakers in East Pakistan resented it (protesters were killed in Dhaka in 1952), regional cultures felt undervalued, and English still dominated government.', src: CHB },
       { n: 23, k: 5, f: 'How has Sindhi been promoted since 1947?', b: 'Through the Sindhi Adabi Board, teaching in Sindh’s schools, celebration of the poetry of Shah Abdul Latif Bhitai, and the Sindh Language Bill of 1972, which made Sindhi official in Sindh alongside Urdu.', src: CHB },
+      { n: 25, k: 1, f: 'Why did Shah Waliullah write to Ahmad Shah Abdali, and with what result?', b: 'He asked Abdali to defend Muslims against the Marathas. Abdali defeated them at the Battle of Panipat in 1761, weakening the Marathas, but then returned to Afghanistan, leaving a power vacuum.', src: CHB },
       { n: 24, k: 5, f: 'How have Pushto, Balochi and Punjabi been promoted since 1947?', b: 'Pushto: the Pushto Academy, University of Peshawar (1955). Balochi: the Balochi Academy, Quetta (1961). Punjabi, with the most speakers, is used in literature, film and broadcasting and taught at university, but has least official support.', src: CHB },
     ]),
     ...subKq('emergence-of-pakistan-2059', [
@@ -125,6 +126,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 21, k: 9, f: 'Why did the Cabinet Mission Plan (1946) fail?', b: 'It proposed a weak centre with three groups of provinces. The League accepted, but Nehru said Congress would not be bound by the grouping, so the League withdrew and called Direct Action Day (16 August 1946), followed by communal violence.', src: EMG },
       { n: 22, k: 10, f: 'What were Jinnah’s main contributions to the Pakistan Movement?', b: 'The Lucknow Pact (1916), the Fourteen Points (1929), leading the League again from the mid-1930s, the 1940 Resolution, the 1945–46 election victory, and negotiating with Cripps, Gandhi, Wavell, the Cabinet Mission and Mountbatten.', src: EMG },
       { n: 23, k: 10, f: 'How did Rahmat Ali’s idea differ from Iqbal’s?', b: 'Iqbal (1930) proposed a Muslim state in north-west India. Rahmat Ali, a Cambridge student, wanted complete separation in his pamphlet “Now or Never” (1933), but he had little political influence.', src: EMG },
+      { n: 25, k: 6, f: 'Why were the Partition of Bengal (1905) and its reversal (1911) important to Muslims?', b: 'Curzon’s partition created a Muslim-majority province of East Bengal, which Muslims welcomed and Hindus protested against. Its reversal in 1911 made Muslims feel the British could not be relied on.', src: EMG },
       { n: 24, k: 10, f: 'Apart from the Allahabad Address, how did Allama Iqbal help the Pakistan Movement?', b: 'As a poet-philosopher he inspired Muslims with a sense of their identity, and he urged Jinnah to lead the Muslims. He died in 1938, before the Lahore Resolution.', src: EMG },
     ]),
     ...subKq('nationhood-1947-99-2059', [
@@ -156,6 +158,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 26, k: 16, f: 'What have been the main stages of Pakistan’s relations with India since 1947?', b: 'Wars in 1947–48, 1965 and 1971, with Kashmir the central dispute; the Simla Agreement (1972); nuclear rivalry; and the Lahore Declaration of 1999.', src: NAT },
       { n: 27, k: 16, f: 'What were the main issues in Pakistan’s relations with Afghanistan to 1999?', b: 'The Pakhtoonistan dispute over the frontier, then the Soviet invasion of 1979, which brought millions of refugees into Pakistan and large amounts of US aid.', src: NAT },
       { n: 28, k: 16, f: 'How would you describe Pakistan’s relations with China?', b: 'A close partnership, in contrast with Pakistan’s cool relations with the USSR during the Cold War. The Karakoram Highway linking the two countries is its best-known symbol.', src: NAT },
+      { n: 30, k: 11, f: 'What happened to the princely states of Junagadh and Hyderabad in 1947–48?', b: 'Neither joined Pakistan. India occupied Junagadh in 1947 and annexed Hyderabad after military action in September 1948. Exam trap: do not describe Hyderabad’s accession as peaceful.', src: NAT },
       { n: 29, k: 16, f: 'How did Pakistan become a nuclear power?', b: 'Its nuclear programme began in 1972; India tested a nuclear device in 1974; Pakistan carried out its own tests in May 1998. Pakistan has stayed outside the Non-Proliferation Treaty (NPT).', src: NAT },
     ]),
 
