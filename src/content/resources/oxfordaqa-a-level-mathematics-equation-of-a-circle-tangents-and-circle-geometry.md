@@ -40,7 +40,7 @@ You also need straight-line coordinate geometry: gradient, midpoint, distance, p
 
 ## 1. The equation of a circle
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-402-circle-equation-centre-radius.svg" aria-label="Open full-size diagram: math-sub-402-circle-equation-centre-radius"><img src="/public/images/learning/mathematics/math-sub-402-circle-equation-centre-radius.svg" width="1528" height="940" alt="The signs inside brackets are opposite to the centre coordinates (x − a)² + (y − b)² = r²; (x + 5)² + (y − 2)² = 16; Centre C = (−5, 2); Radius r = 4" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Read centre and radius from circle form — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-402-circle-equation-centre-radius.svg" aria-label="Open full-size diagram: math-sub-402-circle-equation-centre-radius"><img src="/images/learning/mathematics/math-sub-402-circle-equation-centre-radius.svg" width="1528" height="940" alt="The signs inside brackets are opposite to the centre coordinates (x − a)² + (y − b)² = r²; (x + 5)² + (y − 2)² = 16; Centre C = (−5, 2); Radius r = 4" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Read centre and radius from circle form — Marlbridge Mathematics</figcaption></figure>
 
 A circle is every point at a fixed distance r (the radius) from a fixed point (a, b) (the centre). Applying the distance formula to a general point (x, y) and squaring gives
 
@@ -95,7 +95,7 @@ Expanded equations always have x² and y² with equal coefficients and no xy ter
 
 ## 2. Completing the square
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-402-complete-square-circle.svg" aria-label="Open full-size diagram: math-sub-402-complete-square-circle"><img src="/public/images/learning/mathematics/math-sub-402-complete-square-circle.svg" width="1528" height="940" alt="Pair x and y terms, add balancing squares, then identify r² x² + y² + 8x − 6y − 24 = 0; (x + 4)² − 16 + (y − 3)² − 9 − 24 = 0; (x + 4)² + (y − 3)² = 49; Centre (−4, 3), radius 7" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Complete the square to find a circle — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-402-complete-square-circle.svg" aria-label="Open full-size diagram: math-sub-402-complete-square-circle"><img src="/images/learning/mathematics/math-sub-402-complete-square-circle.svg" width="1528" height="940" alt="Pair x and y terms, add balancing squares, then identify r² x² + y² + 8x − 6y − 24 = 0; (x + 4)² − 16 + (y − 3)² − 9 − 24 = 0; (x + 4)² + (y − 3)² = 49; Centre (−4, 3), radius 7" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Complete the square to find a circle — Marlbridge Mathematics</figcaption></figure>
 
 To find the centre and radius from an expanded equation:
 
@@ -127,7 +127,7 @@ Centre (−3, 2), radius √18 = 3√2. Leave the radius as a surd unless the qu
 
 ## 3. Translation of circles
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-402-translate-circle.svg" aria-label="Open full-size diagram: math-sub-402-translate-circle"><img src="/public/images/learning/mathematics/math-sub-402-translate-circle.svg" width="1528" height="940" alt="A translation changes the centre; radius and shape stay fixed Original centre (1, −2), r = 3; Translation vector (3, 4); New centre = (1 + 3, −2 + 4) = (4, 2); Image: (x − 4)² + (y − 2)² = 9" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Translate a circle by moving its centre — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-402-translate-circle.svg" aria-label="Open full-size diagram: math-sub-402-translate-circle"><img src="/images/learning/mathematics/math-sub-402-translate-circle.svg" width="1528" height="940" alt="A translation changes the centre; radius and shape stay fixed Original centre (1, −2), r = 3; Translation vector (3, 4); New centre = (1 + 3, −2 + 4) = (4, 2); Image: (x − 4)² + (y − 2)² = 9" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Translate a circle by moving its centre — Marlbridge Mathematics</figcaption></figure>
 
 A translation moves every point without turning or resizing it. So the radius is unchanged and only the centre moves.
 
@@ -155,7 +155,7 @@ To find an unknown translation, compare the two centres: the vector is image cen
 
 ## 4. Circle properties in coordinate form
 
-<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/public/images/learning/mathematics/math-sub-402-circle-chord-properties.svg" aria-label="Open full-size diagram: math-sub-402-circle-chord-properties"><img src="/public/images/learning/mathematics/math-sub-402-circle-chord-properties.svg" width="1528" height="940" alt="Midpoint, distance and perpendicularity connect circle properties Diameter endpoints A(−2,3), B(6,7); Centre = midpoint = (2,5); r² = (−4)² + (−2)² = 20; For chord midpoint M: half-chord² = r² − CM²" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Use diameter and chord geometry — Marlbridge Mathematics</figcaption></figure>
+<figure class="learning-diagram" style="margin:1.5rem 0;"><a href="/images/learning/mathematics/math-sub-402-circle-chord-properties.svg" aria-label="Open full-size diagram: math-sub-402-circle-chord-properties"><img src="/images/learning/mathematics/math-sub-402-circle-chord-properties.svg" width="1528" height="940" alt="Midpoint, distance and perpendicularity connect circle properties Diameter endpoints A(−2,3), B(6,7); Centre = midpoint = (2,5); r² = (−4)² + (−2)² = 20; For chord midpoint M: half-chord² = r² − CM²" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a><figcaption>Use diameter and chord geometry — Marlbridge Mathematics</figcaption></figure>
 
 The specification names three properties. Each one turns into a gradient or distance calculation.
 

@@ -271,7 +271,7 @@ Gradient 3/4, so the perpendicular gradient is −4/3
 
 <!-- marlbridge-diagram:math-b74-ocr-origin-circle-radius -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b74-ocr-origin-circle-radius.svg" aria-label="Open full-size diagram: math-b74-ocr-origin-circle-radius"><img src="/public/images/learning/mathematics/math-b74-ocr-origin-circle-radius.svg" width="1528" height="940" alt="An origin-centred circle passes through (−5,12); the radius 13 follows from a right triangle and gives x²+y²=169." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b74-ocr-origin-circle-radius.svg" aria-label="Open full-size diagram: math-b74-ocr-origin-circle-radius"><img src="/images/learning/mathematics/math-b74-ocr-origin-circle-radius.svg" width="1528" height="940" alt="An origin-centred circle passes through (−5,12); the radius 13 follows from a right triangle and gives x²+y²=169." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>An origin-centred circle passes through (−5,12); the radius 13 follows from a right triangle and gives x²+y²=169.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b74-ocr-origin-circle-radius -->
