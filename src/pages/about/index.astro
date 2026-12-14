@@ -107,12 +107,12 @@ const groups = [
                       <dd class="m-0 inline">{[about.city, about.country].filter(Boolean).join(', ')}</dd>
                     </div>
                   )}
-                  {about.address && (
+                  {about.campuses.map((c) => (
                     <div class="m-0 basis-full">
-                      <dt class="m-0 inline mb-label text-teal-700">Teaching address </dt>
-                      <dd class="m-0 inline">{about.address}</dd>
+                      <dt class="m-0 inline mb-label text-teal-700">{c.name} </dt>
+                      <dd class="m-0 inline">{c.address}</dd>
                     </div>
-                  )}
+                  ))}
                 </dl>
               )}
             </div>

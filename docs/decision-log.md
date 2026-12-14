@@ -17282,3 +17282,19 @@ Each course also has one hub and one checklist. Total: 1,485 distinct resource p
 - **Still to do for Economics.** 330 pages and 448 cards to be checked against 2027-2029 by a subject teacher. Six pages state the old paper format in their own text: the two subject guides, the two exam-preparation pages, the IGCSE inflation and deflation lesson, and the O Level allocation of resources practice set. The decks need re-filing to the new subtopic numbers (with `idMigration`) and removed content taken out. The 2281 diagnostic set was not checked.
 - **Owner to decide.** Who checks the Economics pages and cards, and by when; and whether to rebuild Geography and Business next (the two with the largest changes).
 - **Checked.** `npm run validate:academic`, `test:tools`, `test:api` and `astro check` pass; the new check was seen to fail with an exemption removed, with a stale exemption added and with the date set to 1 December 2027. A targeted build (a few resource pages in place of the full library) was used to view the Economics hubs, checklists, resource and flashcard notes. The full build is Cloudflare's. No page was marked teacher-reviewed.
+
+## D-571 - Owner decisions on the two sites: campuses, audiences, sibling cap, recordings, SAT, translations (14 Dec 2026)
+
+**Source.** Audit of 13 December 2026, cross-site and translation findings. **Answered by the owner:** 14 December 2026.
+
+**Decisions.**
+- **Campuses.** Bahria Town and Al-Kabir Town are both campuses. Both sites show both, labelled. Address text is what the two sites already held; the Al-Kabir Town address has no postcode.
+- **Audiences.** Learners Academy is for families in Pakistan and Pakistani families abroad. Marlbridge is for other international families and the free study resources.
+- **Sibling discount.** Capped at two siblings. This replaces the "no cap" answer of D-332. Wording follows Learners Academy: "10% off for up to 2 siblings". Whether "2 siblings" means two children in total is not yet defined.
+- **Class recordings** are included. No retention or consent terms are stated.
+- **SAT** is offered. No SAT teachers, prices, dates or results are stated.
+- **Translations.** Only home, tutoring, pricing, trial and contact stay indexed in Arabic, Urdu and Bengali. Other translated pages are noindex, out of the sitemaps, hreflang and language switcher; the privacy and cookie pages stay linked from forms and the cookie banner.
+
+**Changes on this site.** Both campuses on /about/, /contact/, /pakistan/, /international-tutoring/, the country pages and the Lahore O Level article. /pakistan/ and that article retitled so they no longer compete with Learners Academy's Lahore page, with links to it; one line for Pakistani families on /gulf/, /uk/, /uae/, /qatar/, /oman/ and /europe/. Sibling wording, the price validator and the fee calculator note follow the cap. "Live, not recorded" removed. The five translated pages in each language corrected from the audit's lists; form failure messages and country names now follow the page language. No price changed and no URL was removed or redirected.
+
+**Not done.** No native speaker has reviewed any translation, and the pages still say so. The translated legal pages were not rewritten. No Bengali web font was added.
