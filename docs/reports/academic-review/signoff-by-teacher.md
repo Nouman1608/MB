@@ -18,17 +18,18 @@ review.
 
 | Teacher | Profile slug | Pages eligible |
 | --- | --- | --- |
-| Ammar Bilal | `ammar-bilal` | 24 |
+| Ammar Bilal | `ammar-bilal` | 25 |
 | Azam Siddique | `azam-siddique` | 9 |
-| Lubna Waseem | `lubna-waseem` | 3 |
+| Lubna Waseem | `lubna-waseem` | 4 |
 | *No eligible teacher* | — | 0 |
 
-33 review-pending pages in total; a page can appear under more than one teacher.
+34 review-pending pages in total; a page can appear under more than one teacher.
 
-## Ammar Bilal (`ammar-bilal`) — 24
+## Ammar Bilal (`ammar-bilal`) — 25
 
 | Resource | Course | Type | Verification | Also eligible |
 | --- | --- | --- | --- | --- |
+| `aqa-a-level-english-language-exam-preparation` | aqa a-level english (7702) | exam-preparation | UNVERIFIED | 1 |
 | `cambridge-a-level-english-literature-9695-paper-1-exam-card-revision-notes` | cambridge a-level english-literature (9695) | revision-notes | UNVERIFIED | 0 |
 | `cambridge-a-level-english-literature-9695-paper-1-planning-practice` | cambridge a-level english-literature (9695) | practice-questions | UNVERIFIED | 0 |
 | `cambridge-a-level-english-literature-9695-paper-1-planning-the-paper-study-guide` | cambridge a-level english-literature (9695) | study-guides | UNVERIFIED | 0 |
@@ -68,10 +69,11 @@ review.
 | `cambridge-o-level-islamiyat-2058-q1-answer-building-study-guide` | cambridge o-level islamiyat (2058) | study-guides | UNVERIFIED | 0 |
 | `cambridge-o-level-islamiyat-2058-q1-themes-practice-set` | cambridge o-level islamiyat (2058) | practice-questions | UNVERIFIED | 0 |
 
-## Lubna Waseem (`lubna-waseem`) — 3
+## Lubna Waseem (`lubna-waseem`) — 4
 
 | Resource | Course | Type | Verification | Also eligible |
 | --- | --- | --- | --- | --- |
+| `aqa-a-level-english-language-exam-preparation` | aqa a-level english (7702) | exam-preparation | UNVERIFIED | 1 |
 | `edexcel-igcse-english-language-spoken-language-endorsement-choosing-your-form` | edexcel igcse english (4EA1) | study-guides | UNVERIFIED | 1 |
 | `edexcel-igcse-english-language-spoken-language-endorsement-plan-and-respond-practice` | edexcel igcse english (4EA1) | practice-questions | UNVERIFIED | 1 |
 | `edexcel-igcse-english-language-spoken-language-endorsement-responding-and-moderation` | edexcel igcse english (4EA1) | revision-notes | UNVERIFIED | 1 |

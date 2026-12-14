@@ -10,14 +10,13 @@ qualifications: ["a-level"]
 syllabusCodes: ["7702"]
 syllabusSeries: "For first teaching 2015"
 order: 3
-description: "Exam preparation for AQA A-Level English Language 7702: how Papers 1 and 2 divide their marks, the 3,500-word NEA, and a worked routine for directed writing."
+description: "Exam preparation for AQA A-Level English Language 7702: how Papers 1 and 2 divide their marks, the 3,500-word NEA, and a worked example for directed writing."
 author: "marlbridge-academic-team"
-reviewer: "ammar-bilal"
-reviewStatus: "reviewed"
-reviewedDate: 2026-11-08
+reviewStatus: "review-pending"
+updatedDate: 2026-12-14
 publishedDate: 2026-09-07
 featured: false
-reviewNote: "2026-11-08 recheck: description rewritten to 140-160 characters naming board and code; please re-review. 2026-11-08 recheck: FAQ added; previously reviewed by ammar-bilal on 2026-09-29; 2026-11-08: credited to ammar-bilal (accountable teacher, D-379)."
+reviewNote: "2026-11-08 recheck: description rewritten to 140-160 characters naming board and code; please re-review. 2026-11-08 recheck: FAQ added; previously reviewed by ammar-bilal on 2026-09-29; 2026-11-08: credited to ammar-bilal (accountable teacher, D-379). 2026-12-13: original directed-writing example added for teacher review. 2026-12-14: aligned the two source viewpoints with the model and clarified AO2 and AO5 against the AQA scheme of assessment."
 ---
 
 AQA A-Level English Language 7702 is a linear, untiered qualification with three components. Paper 1
@@ -49,13 +48,13 @@ That is 70 of the paper's 100 marks in one section, split across two quite diffe
 spending too long on the analysis and leaving the directed writing task -- a full 30 marks -- rushed
 or unfinished.
 
-## The directed writing task is assessed as writing, not as an essay
+## How to show language knowledge in directed writing
 
-The directed writing task asks for a piece written for a specified audience, purpose and form: an
-article, a blog, a script for a talk. It is marked on how well it does that job, not on how much
-linguistics it contains. **Exam-preparation priority**: practise producing genuinely different
-registers, and rehearse the opening two sentences of each form until they are automatic -- an article
-that opens like an essay signals the wrong register before any content is judged.
+AQA assesses both your understanding of language concepts and issues (AO2) and your ability to
+write effectively for the audience, purpose and form (AO5). See the
+[AQA assessment objectives](https://www.aqa.org.uk/subjects/english/a-level/english-7702/specification/scheme-of-assessment).
+For a student magazine, you could explain accent bias through a familiar situation. Show readers
+how the same answer might sound more convincing to an interviewer who shares the speaker’s accent.
 
 ## Language change and diversity essays need named examples, not general claims
 
@@ -103,6 +102,21 @@ into an essay loses marks that proofreading will not recover.
 Step 5 catches the most common failure in this task: candidates who are strong analytical writers tend
 to drift back into analytical register under time pressure.
 
+## Worked example: opening an article for Paper 2 directed writing
+
+**Practice task.** Write the opening of an article for a sixth-form magazine in response to this question: should students avoid regional accents in interviews? Draw on these two invented source extracts and your own knowledge of attitudes to accents.
+
+- **Interview adviser** — “An accent that sounds familiar to the interviewer can put them at ease.”
+- **Student columnist** — “Employers can mistake a familiar voice for a capable candidate.”
+
+**Model opening.** You’ve rehearsed your answers, checked the train times and ironed your shirt. Should you rehearse a different accent, too? One interview adviser says a familiar accent puts employers at ease. That tells us something about the listener’s expectations. It tells us very little about the person doing the talking.
+
+**Why it works.** The opening addresses students directly and builds a recognisable scene before introducing the debate. The rhetorical question moves from interview preparation to pressure to change how you speak. The contrast between “the listener” and “the person doing the talking” uses the columnist’s idea to question whether the interviewer’s comfort tells us anything about the applicant’s ability. In the next paragraph, explain how accent bias could affect two candidates who give equally clear answers.
+
+**Try it.** Write your own opening for the same magazine, then underline the phrase that establishes your stance and the sentence that uses an idea from a source text. This is an original practice example.
+
+[Request a free AQA English Language trial](/trial/?course=aqa%2Fa-level%2Fenglish-language&source=resource) and bring your draft for feedback on how well it fits the audience, purpose and form.
+
 ## Before/during exam checklist
 
 - **Before the exams**: give Paper 1 Section A the larger share of revision, matching its 70 marks;
@@ -136,9 +150,7 @@ AS English Language is a separate qualification (7701) with two 1 hour 30 minute
 **Answers:** 1. Roughly 105 minutes on Section A and 45 on Section B, matching the 70/30 mark split --
 the analysis section carries more than twice the marks and responds better to timed practice.
 2. Analysis of two texts (40 marks) and a directed writing task (30 marks) -- 70 marks in one section;
-the risk is overrunning on the analysis and leaving the 30-mark writing task rushed. 3. On how well it
-serves the specified audience, purpose and form -- register and effectiveness -- rather than on how
-much linguistic terminology it contains. 4. Because 2,000 words cannot support a broad research
+the risk is overrunning on the analysis and leaving the 30-mark writing task rushed. 3. Understanding of language concepts and issues (AO2) and effective writing for the specified audience, purpose and form (AO5). 4. Because 2,000 words cannot support a broad research
 question; a narrow, answerable question analysed thoroughly is the only shape that fits the limit.
 
 *Written against the AQA A-Level English Language 7702 specification-at-a-glance (official AQA
