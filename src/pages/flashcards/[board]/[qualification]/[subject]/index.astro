@@ -10,7 +10,8 @@ import Section from '../../../../../components/layout/Section.astro';
 import Container from '../../../../../components/layout/Container.astro';
 import FlashcardStudy from '../../../../../components/tools/FlashcardStudy.astro';
 import { FLASHCARD_DECKS, flashcardsPath, deckStorageId, codeSuffix, TIER_LABELS, topicCardCounts, type FlashcardDeck } from '../../../../../data/flashcards';
-import { topicsFor } from '../../../../../data/academic/syllabus-topics';
+import { versionForSeries } from '../../../../../data/academic/syllabus-topics';
+import EditionNotice from '../../../../../components/academic/EditionNotice.astro';
 import { syllabusFor } from '../../../../../data/academic/syllabuses';
 import { activeOnly, academicHubPath, type Combination } from '../../../../../utils/academic';
 import { getEntry } from 'astro:content';
@@ -26,7 +27,7 @@ export function getStaticPaths() {
 }
 
 const { deck, c } = Astro.props as { deck: FlashcardDeck; c: Combination };
-const version = topicsFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)!;
+const version = versionForSeries(c.boardSlug, c.qualificationSlug, c.subjectSlug, deck.syllabusSeries)!;
 const syllabus = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
 const courseTitle = syllabus?.officialTitle ?? `${c.board} ${c.qualification} ${c.subject}`;
 const path = flashcardsPath(deck);
@@ -59,6 +60,7 @@ const fromNotes = deck.cards.filter((x) => x.origin === 'revision-notes').length
 >
   <Section surface="white" spacing="md">
     <Container>
+      <EditionNotice syllabuses={[syllabus]} series={deck.syllabusSeries} what="flashcard deck" class="mb-6" />
       <FlashcardStudy code={deckStorageId(deck)} scope="course" tierScheme={deck.tierScheme} idMigration={deck.idMigration} groupNoun="topic" groups={groups} cards={cards} />
     </Container>
   </Section>

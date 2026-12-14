@@ -2,6 +2,8 @@
 resourceId: "mb-ap-chem-7.2-study-guide"
 title: "Direction of Reversible Reactions: Study Guide (Chemistry 7.2)"
 description: "Learn how the forward and reverse rates decide which way a reversible reaction goes, how to compare the rates by calculation and graph, and how to judge particle models of the process."
+seoDescription: "7.2 Direction of Reversible Reactions, AP Chemistry: how forward and reverse rates set the direction, from calculations, graphs and particle models."
+seoTitle: "7.2 Direction of Reversible Reactions: AP Chemistry Guide"
 course: "chemistry"
 unit: 7
 topics: ["7.2"]

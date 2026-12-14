@@ -2,6 +2,8 @@
 resourceId: "mb-ap-chem-5.8-study-guide"
 title: "Reaction Mechanism and Rate Law: Study Guide (Chemistry 5.8)"
 description: "Learn why the slowest step sets the pace of a reaction, how to write the rate law from a mechanism whose first step is rate limiting, and how to test proposed mechanisms against an experimental rate law."
+seoDescription: "5.8 Reaction Mechanism and Rate Law, AP Chemistry: write the rate law when the first step is slow, and test mechanisms against experiment."
+seoTitle: "5.8 Reaction Mechanism and Rate Law: AP Chemistry Guide"
 course: "chemistry"
 unit: 5
 topics: ["5.8"]
