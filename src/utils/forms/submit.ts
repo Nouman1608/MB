@@ -14,7 +14,7 @@
  */
 export type EnquiryKind = 'student' | 'tutoring' | 'school' | 'schools' | 'trial' | 'correction';
 
-export interface SubmitResult { ok: boolean; message?: string; errors?: Record<string, string>; /** D-330: trial only -- the family acknowledgement was accepted by the email provider. */ acknowledged?: boolean }
+export interface SubmitResult { ok: boolean; message?: string; errors?: Record<string, string>; /** D-330: trial only -- the family acknowledgement was accepted by the email provider. */ acknowledged?: boolean; /** The server was never reached. */ network?: boolean }
 
 export const FALLBACK_EMAIL = 'hello@marlbridge.com';
 const ENDPOINT = '/api/enquiry';
@@ -36,6 +36,6 @@ export async function submitEnquiry(kind: EnquiryKind, data: FormData): Promise<
       errors: payload?.errors,
     };
   } catch {
-    return { ok: false, message: 'We could not reach the server. Please check your connection, or email us.' };
+    return { ok: false, network: true, message: 'We could not reach the server. Please check your connection, or email us.' };
   }
 }

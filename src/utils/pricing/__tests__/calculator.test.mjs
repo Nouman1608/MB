@@ -45,7 +45,7 @@ test('group: sibling alone is 10%; mixed IGCSE + A Level baskets get the 20% mul
   const ms = calculateFee({ region: 'Pakistan', format: 'group', igcseSubjects: 2, aLevelSubjects: 1, sibling: true });
   assert.equal(ms.discountPercent, 30);
   assert.equal(ms.total, 43400);
-  assert.ok(ms.notes.some((n) => /Each enrolled brother or sister also gets 10%/.test(n)));
+  assert.ok(ms.notes.some((n) => /10% off for up to 2 siblings/.test(n)));
 });
 
 test('group: 3-decimal currencies keep 3 decimals', () => {

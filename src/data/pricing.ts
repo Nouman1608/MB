@@ -372,14 +372,13 @@ const PAUSE_RULE = "A pause takes effect from the next month: the month you've a
 export const PRICING_TERMS = {
   unit: 'per subject, per month',
   multiSubjectDiscount: { minSubjects: 3, percentOff: 20 },
-  /** D-332 -- owner, 25 Sep 2026: no cap on the number of siblings. Every
-   * enrolled brother or sister gets 10% off their own group fees (D-331 item
-   * 22). The old `maxSiblings: 2` ("up to 2 siblings") was removed so no page
-   * can print a cap the owner never set. `summary` is the one English wording
-   * every page uses; translations mirror it in their own copy objects. */
+  /** D-571 -- owner, 14 Dec 2026: capped at two siblings (replaces the "no
+   * cap" answer of D-332). Wording taken from Learners Academy ("10% off for up
+   * to 2 siblings"); each gets 10% off their own group fees (D-331 item 22).
+   * `summary` is the one English wording pages use; translations mirror it. */
   siblingDiscount: {
     percentOff: 10,
-    summary: "10% off each enrolled sibling's own group fees. Every brother or sister enrolled in group classes gets it, however many children are enrolled.",
+    summary: "10% off for up to 2 siblings, taken from each sibling's own group fees.",
   },
   /** Owner confirmed directly in chat, 2026-08-26 (docs/decision-log.md D-043): the
    * multi-subject and sibling discounts combine (stack) for a family that qualifies
@@ -419,6 +418,8 @@ export const PRICING_TERMS = {
     group: '50 minutes per class, 3 classes a week, per subject.',
     oneToOne: '1 hour per class. How many classes you take is up to you.',
   },
+  /** D-571 -- owner, 14 Dec 2026. No retention or consent terms are stated. */
+  recordings: 'Class recordings are included.',
   /** Owner confirmed directly in chat, 2026-08-26 (D-043).
    * D-517 -- owner, 22 Nov 2026: group tuition is billed per subject per
    * month; one-to-one is billed per class. "Fees are billed monthly" was true
