@@ -17230,6 +17230,14 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Fix.** The image and full-size-link paths are now `/images/...`. No page text changed.
 - **Check.** `validate-markdown-rendering.mjs` now fails the build when a local `<img src>` in content has no file under `public/`.
 
+## D-570 - A copy of each enquiry goes to the school portal's admissions list (14 Dec 2026)
+
+- **Why.** A web enquiry existed only as one email in one inbox (audit item 13): nobody else could see it, and nothing showed which were unanswered.
+- **What.** After the staff email, the Worker sends the enquiry to the portal (`POST /api/intake/leads`), which stores it as an admission with its source (`web-mb/...`). Contact (`student`), `tutoring` and `trial` enquiries only; school interest and correction reports are not sent. Code: `functions/_lib/portal-intake.ts`.
+- **Unchanged.** The form, its checks and messages, the staff email, the family's acknowledgement and the admissions log (D-561). The visitor never waits for the portal (`waitUntil`) and never sees it fail. The email remains the fallback. If the staff email itself fails, the copy is still sent and marked as such.
+- **Off until configured.** The address is `PORTAL_INTAKE_URL` in `wrangler.jsonc`; nothing is sent until the owner sets the secret `PORTAL_INTAKE_SECRET` and the portal has the same value as `LEAD_INTAKE_SECRET_MB`. Each request carries a 60-second HMAC-signed pass for that one enquiry.
+- **Privacy.** The website still stores no personal data. The privacy page (English) now says a copy may be kept in the school's admissions system.
+- **Reverses.** `docs/operations/trial-follow-up.md` said the request lives only in the two emails; updated.
 ## D-567 - The tutoring box follows the lesson again, and the header trial button carries the course (14 Dec 2026)
 
 - **Why.** Audit of 13 Dec 2026 (finding 4.2): on a notes page the first tutoring prompt sat 81% of the way down, where about one reader in eight looks (D-326). Two earlier changes had each assumed another prompt remained.
