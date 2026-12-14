@@ -47,7 +47,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ECONOMICS: FlashcardDeck = {
   syllabusCode: '9640',
   syllabusSeries: 'First teaching September 2020, first AS exams May/June 2021, first A-level exams May/June 2022',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 The operation of markets, market failure and the role of government (AS)
@@ -263,12 +263,15 @@ export const DECK_OXFORDAQA_A_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 1, f: 'Ratio versus fraction: what fraction of the total is the first part of a 3 : 5 ratio?', b: 'A 3 : 5 ratio has 8 parts in all, so the first part is 3/8 of the total, not 3/5.' },
       { n: 2, f: 'Share 200 in the ratio 1 : 4', b: 'Total parts = 5, so one part = 200 ÷ 5 = 40.\nShares: 40 and 160 (check: 40 + 160 = 200).' },
       { n: 3, f: 'Concentration ratio as a ratio skill: firms hold 30%, 20%, 12% and 8% of a market. Find CR3 and CR4.', b: 'CR3 = 30 + 20 + 12 = 62%.\nCR4 = 62 + 8 = 70%.' },
+      { n: 4, f: 'Opportunity cost as a ratio: a worker can make 10 cars or 5 computers. What does one computer cost, and one car?', b: 'One computer costs 10 ÷ 5 = 2 cars; one car costs 5 ÷ 10 = ½ computer. The two figures are reciprocals, so always state “per unit of what”.', src: 'oxfordaqa-a-level-economics-9640-qs1-quantitative-skills-revision-notes' },
+      { n: 5, f: 'Find the multiplier when MPS = 0.1, MPT = 0.2 and MPM = 0.3', b: 'MPW = 0.1 + 0.2 + 0.3 = 0.6, so the multiplier = 1 ÷ 0.6 ≈ 1.67. If only the MPC is given, use 1 ÷ (1 − MPC), not 1 ÷ MPC.', src: 'oxfordaqa-a-level-economics-9640-qs1-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs2-quantitative-skills-oxfordaqa-alevel-economics', 'QS2', [
       { n: 1, f: 'Percentage change: formula and example. A price rises from 50 to 58.', b: 'Percentage change = (new − old) ÷ old × 100, with the old value as the base.\n(58 − 50) ÷ 50 × 100 = +16%.' },
       { n: 2, f: 'Percentage points versus per cent: a rate falls from 8% to 6%', b: 'It falls by 2 percentage points (the gap between two rates), which is a relative fall of 2 ÷ 8 = 25%.' },
       { n: 3, f: 'Successive percentage changes: output rises 10%, falls 5%, then rises 2%', b: 'Multiply the multipliers; do not add the rates.\n1.10 × 0.95 × 1.02 = 1.0659, so output is about 6.6% higher overall.' },
       { n: 4, f: 'Reverse percentage: a price including 20% tax is 120. What was the price before tax?', b: 'Original = new value ÷ multiplier = 120 ÷ 1.20 = 100. The tax is 20.' },
+      { n: 5, f: 'Unemployment rises from 1.8 to 1.9 million while the labour force grows from 30 to 32 million. What happens to the unemployment rate?', b: 'It falls from 6.00% to 5.94%, a fall of 0.06 percentage points, even though 5.6% more people are unemployed. A rate and a level can move in opposite directions.', src: 'oxfordaqa-a-level-economics-9640-qs2-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs3-quantitative-skills-oxfordaqa-alevel-economics', 'QS3', [
       { n: 1, f: 'Mean versus median', b: 'Mean: sum of values ÷ number of values; uses every value and is pulled by extremes.\nMedian: the middle value of ordered data (average the two middle values if the count is even); robust to a few very high values.' },
@@ -282,23 +285,28 @@ export const DECK_OXFORDAQA_A_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Pie chart angle: income tax raises 20 of total tax revenue of 50', b: 'Angle = item ÷ total × 360 = 20 ÷ 50 × 360 = 144°.' },
       { n: 3, f: 'Gradient of a line from (20, 18) to (60, 10)', b: 'Gradient = change in vertical ÷ change in horizontal = (10 − 18) ÷ (60 − 20) = −8 ÷ 40 = −0.2.' },
       { n: 4, f: 'What must every economics diagram show?', b: 'Labelled axes (for example price and quantity), labelled curves (D, S, S1, S2), the original and new equilibrium, and arrows showing the direction of any shift.' },
+      { n: 5, f: 'What does a Lorenz curve show, and how do you read it?', b: 'Cumulative percentage of households (horizontal) against cumulative percentage of income (vertical), from (0, 0) to (100, 100). The further it sags below the 45° line of equality, the more unequal the distribution and the higher the Gini coefficient.', src: 'oxfordaqa-a-level-economics-9640-qs4-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs5-quantitative-skills-oxfordaqa-alevel-economics', 'QS5', [
       { n: 1, f: 'Simple index number: output is 250 in the base year and 275 later', b: 'Index = value ÷ base-year value × 100 = 275 ÷ 250 × 100 = 110. Output is 10% above the base year (base = 100).' },
       { n: 2, f: 'Index points versus per cent: an index rises from 120 to 138', b: 'It rises by 18 index points but by 18 ÷ 120 = 15%. Percent changes are measured against the earlier value, not against 100.' },
       { n: 3, f: 'Weighted index: weights 60 and 40, category indices 110 and 95', b: '(60 × 110 + 40 × 95) ÷ 100 = (6,600 + 3,800) ÷ 100 = 104.0. A larger weight means a given price change moves the overall index more.' },
       { n: 4, f: 'Inflation from a price index that rises from 96.0 to 100.8', b: '(100.8 − 96.0) ÷ 96.0 × 100 = 5.0%. The index is the price level; inflation is its rate of change.' },
+      { n: 5, f: 'Terms of trade: the formula, and what a value above 100 means', b: 'Terms of trade = export price index ÷ import price index × 100. Above 100, a unit of exports buys more imports than in the base year, an improvement since then.', src: 'oxfordaqa-a-level-economics-9640-qs5-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs6-quantitative-skills-oxfordaqa-alevel-economics', 'QS6', [
       { n: 1, f: 'A laundrette has fixed cost 500 a week and variable cost 3 per wash. Find TC and AC at 400 washes.', b: 'VC = 3 × 400 = 1,200.\nTC = 500 + 1,200 = 1,700.\nAC = 1,700 ÷ 400 = 4.25.' },
       { n: 2, f: 'Marginal cost (A2): TC rises from 1,700 at 400 washes to 1,790 at 410 washes', b: 'MC = change in TC ÷ change in output = (1,790 − 1,700) ÷ 10 = 9 per wash.' },
       { n: 3, f: 'Marginal revenue (A2): TR rises from 4,500 to 4,516 when output goes from 250 to 251', b: 'MR = change in TR ÷ change in output = 16 ÷ 1 = 16.' },
       { n: 4, f: 'Profit and profit per unit', b: 'Profit = TR − TC. Profit per unit = AR − AC.\nExample: AR 18, AC 15.60, 250 units: profit per unit 2.40, total profit 2.40 × 250 = 600.' },
+      { n: 5, f: 'Profit-maximising output, using marginal values (A2)', b: 'Where MR = MC; in a table, the last unit for which MR is at least MC. Beyond that output each extra unit adds more to cost than to revenue, so profit falls.', src: 'oxfordaqa-a-level-economics-9640-qs6-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs7-quantitative-skills-oxfordaqa-alevel-economics', 'QS7', [
       { n: 1, f: 'Convert money (nominal) to real terms: nominal income 5,250 when the price index is 105', b: 'Real value = nominal value ÷ price index × 100 = 5,250 ÷ 105 × 100 = 5,000 in base-year prices.' },
       { n: 2, f: 'Real growth: exact and approximate methods', b: 'Exact: (1 + nominal growth) ÷ (1 + inflation) − 1.\nApproximate: nominal growth − inflation.\nExample: nominal pay +3%, inflation 5%: 1.03 ÷ 1.05 − 1 ≈ −1.9%.' },
       { n: 3, f: 'A product costs 6.00 in the base year and 7.50 when the price index is 125. Has its real price changed?', b: 'Real price = 7.50 ÷ 125 × 100 = 6.00. The nominal price rose 25% but the real price is unchanged: it kept pace with prices in general.' },
+      { n: 4, f: 'Real interest rate when the nominal rate is 2% and inflation is 5%', b: 'Approximately 2 − 5 = −3%; exactly 1.02 ÷ 1.05 − 1 ≈ −2.9%. A negative real interest rate transfers purchasing power from savers to borrowers.', src: 'oxfordaqa-a-level-economics-9640-qs7-quantitative-skills-revision-notes' },
+      { n: 5, f: 'Express a 2018 wage of 470 in 2020 prices. The price index is 94 in 2018 (2020 = 100).', b: '470 ÷ 94 × 100 = 500 in 2020 prices. With a mid-series base year, earlier indices are below 100, so their real values are above their money values.', src: 'oxfordaqa-a-level-economics-9640-qs7-quantitative-skills-revision-notes' },
     ]),
     ...sub(T5, 'qs8-quantitative-skills-oxfordaqa-alevel-economics', 'QS8', [
       { n: 1, f: 'PED: price rises from 8 to 10 and quantity falls from 500 to 420', b: 'Price +25%, quantity −16%, so PED = −16 ÷ 25 = −0.64: inelastic.\nRevenue rises from 4,000 to 4,200, as expected for inelastic demand.' },
@@ -312,6 +320,7 @@ export const DECK_OXFORDAQA_A_LEVEL_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Correlation versus causation in data questions', b: 'A pattern between two variables needs a reason (a mechanism) and a check on other factors. A third factor may explain both.' },
       { n: 3, f: 'Questions to ask when evaluating data', b: 'Is it nominal or real? An average or a total? Is the time period long enough? Does the graph truncate an axis or use two scales? Would a share rather than an amount change the message? What is missing?' },
       { n: 4, f: 'Interpreting an extract: what should you do with the figures?', b: 'Extract the figures, quantify them (with unit and year), connect them to a concept, and judge their limits. Note who is speaking, since a firm, a government and a union may present the same figure differently.' },
+      { n: 5, f: 'How should you describe a trend in a data set?', b: 'In four parts: its direction; its size, with figures, units and dates; its shape, such as steady, accelerating or with turning points; and any exceptions or outliers. Describe the pattern rather than listing every number.', src: 'oxfordaqa-a-level-economics-9640-qs9-quantitative-skills-revision-notes' },
     ]),
   ],
 };

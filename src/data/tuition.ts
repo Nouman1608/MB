@@ -60,7 +60,7 @@ export const TUITION_FORMATS = [
     format: PRICING_TERMS.classFormat.group,
     groupSize: `A maximum of ${PRICING_TERMS.maxGroupSize} students per class.`,
     billing: `Charged ${PRICING_TERMS.unit}.`,
-    discounts: `A ${PRICING_TERMS.multiSubjectDiscount.percentOff}% discount applies for ${PRICING_TERMS.multiSubjectDiscount.minSubjects} or more subjects, at either level (IGCSE and A Level subjects count together), and ${PRICING_TERMS.siblingDiscount.percentOff}% off each enrolled sibling's own fees. Both apply to group classes only, and combine if you qualify for both.`,
+    discounts: `A ${PRICING_TERMS.multiSubjectDiscount.percentOff}% discount applies for ${PRICING_TERMS.multiSubjectDiscount.minSubjects} or more subjects, at either level (IGCSE and A Level subjects count together), and ${PRICING_TERMS.siblingDiscount.percentOff}% off for up to 2 siblings. Both apply to group classes only, and combine if you qualify for both.`,
     trial: PRICING_TERMS.trialFormat.group,
   },
   {
@@ -92,7 +92,7 @@ export const TUITION_FAQS: readonly { question: string; answer: string }[] = [
   },
   {
     question: 'How large are group classes?',
-    answer: `Group classes hold a maximum of ${PRICING_TERMS.maxGroupSize} students. ${PRICING_TERMS.classFormat.group}`,
+    answer: `Group classes hold a maximum of ${PRICING_TERMS.maxGroupSize} students. ${PRICING_TERMS.classFormat.group} ${PRICING_TERMS.recordings}`,
   },
   {
     question: 'Can I be taught online?',

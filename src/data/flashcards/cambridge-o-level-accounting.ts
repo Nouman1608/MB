@@ -47,7 +47,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_ACCOUNTING: FlashcardDeck = {
   syllabusCode: '7707',
   syllabusSeries: '2027-2029',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'javaid-iqbal-sabri', reviewedOn: '2026-11-05' },
   cards: [
     // 1 The fundamentals of accounting
@@ -271,6 +271,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Application of accounting policies as a limitation', b: 'Estimates and choices, such as the depreciation method, inventory valuation or the size of the allowance for irrecoverable debts, change profit and asset values.' },
       { n: 3, f: 'Non-financial aspects as a limitation', b: 'Things not measured in money do not appear: workforce skill, business location, the economic climate. A business with strong statements can still fail because of them.' },
       { n: 4, f: 'A $30,000 machine (no residual value): A uses straight-line over 5 years, B 30% reducing balance. First-year difference in profit?', b: 'A charges 6,000; B charges 9,000. B’s profit is $3,000 lower from the policy choice alone.' },
+      { n: 5, f: 'Why can historic cost make one business’s ROCE look better than another’s?', b: 'Assets bought long ago are shown at low book values, so capital employed is small and ROCE looks higher than for a business with recently bought assets, even if both trade equally well.' },
     ]),
 
     // 7 Accounting concepts and modern practice

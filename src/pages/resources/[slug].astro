@@ -36,6 +36,7 @@ import { videosForResource } from '../../utils/content/media';
 import { videoNodes } from '../../utils/schema/video';
 import { faqNode } from '../../utils/schema/faq';
 import { extractFaq } from '../../utils/content/faq-extract';
+import EditionNotice from '../../components/academic/EditionNotice.astro';
 import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
 import DedupeLinks from '../../components/content/DedupeLinks.astro';
 import { normaliseHref } from '../../utils/content/dedupe-links';
@@ -336,25 +337,10 @@ const whatsappInterest = taughtCourse
   ? `${taughtCourse.qualification.startsWith('IB ') ? taughtCourse.qualification : `${taughtCourse.board} ${taughtCourse.qualification}`} ${courseSubjectNames.length === 1 ? courseSubjectNames[0] : taughtCourse.subject}`
   : classesAvailable ? (studyLabel || subject?.data.title) : undefined;
 
-// Audit P13/P17 -- the end-of-page tuition block: the full prompt where classes are
-// offered, a plain wrapper (with the "not offering" note) where they are not.
-// Typed loosely on purpose: the component and the plain 'div' take different props.
-const TuitionBlock: any = classesAvailable ? ResourceTutoringPrompt : 'div';
-const tuitionBlockProps: Record<string, unknown> = classesAvailable
-  ? {
-      label: taughtCourseLabel ?? (studyLabel || subject?.data.title || 'this subject'),
-      trialHref: courseTrialHref,
-      formatPhrase,
-      onlineOnly: matrixSubjects.some((s) => ONLINE_ONLY_SUBJECTS.includes(s)),
-      note: `${oneToOneOnlyFee} ${PRICING_TERMS.enquiryResponse.short}`,
-      class: 'mt-0',
-      compact: true,
-      topic: stuckOn,
-      subjectName: alignedSubjectName,
-      whatsappInterest,
-      pageTitle: d.title,
-    }
-  : { 'data-testid': 'no-classes' };
+// D-567 -- the header's trial button carries the same course (or, failing that,
+// programme) as the tutoring box, counted as source=header (D-443). A page with
+// no classes keeps the header's plain link.
+const headerTrialHref = classesAvailable ? courseTrialHref.replace(/source=resource$/, 'source=header') : undefined;
 ---
 <PageLayout
   title={searchTitle}
@@ -384,6 +370,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
   jsonLd={jsonLd}
   noindex={pageNoindex}
   whatsappInterest={whatsappInterest}
+  headerTrialHref={headerTrialHref}
 >
   {coursePlans.length > 0 && (
     <nav slot="hero-extra" aria-label="Course" data-course-bar class="mt-6 max-w-[72ch] rounded-sm border border-rule bg-white px-4 py-3 text-small">
@@ -516,8 +503,8 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
     )}
     <p class="m-0 mt-1"><a href={correctionHref} class="underline decoration-teal-500 underline-offset-2">Found an error? Report a correction.</a></p>
     {/* D-326 put a one-line trial invitation here. Conversion round (29 Nov
-        2026): removed -- the page now has one tutoring box (end of page) plus
-        the header's trial button, instead of a sales line in every block. */}
+        2026): removed -- the page now has one tutoring box (after the lesson,
+        D-567) plus the header's trial button, instead of a sales line in every block. */}
   </div>
 
   {/* Hidden filter tags -- see the comment above boardNames/qualificationNames.
@@ -533,11 +520,58 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
 
   <Section surface="white">
     <Container>
+      <EditionNotice syllabuses={officialSyllabuses} series={d.syllabusSeries} class="mb-8" />
       <div class="resource-content max-w-[68ch] text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
         <DedupeLinks covered={chromeHrefs}><Content /></DedupeLinks>
       </div>
 
       <VideoSection videos={videos} heading="Watch the lesson" id="resource-videos" />
+
+      {/* D-567 (audit 4.2) -- the ONE tuition box, straight after the lesson and
+          before the topic-sequence links. At the foot of the page it sat 81% of
+          the way down, where about one reader in eight looks (D-326). */}
+      {classesAvailable && (
+        <ResourceTutoringPrompt
+          compact
+          class="mt-12 max-w-[68ch]"
+          label={taughtCourseLabel ?? (studyLabel || subject?.data.title || 'this subject')}
+          trialHref={courseTrialHref}
+          formatPhrase={formatPhrase}
+          onlineOnly={matrixSubjects.some((s) => ONLINE_ONLY_SUBJECTS.includes(s))}
+          note={`${oneToOneOnlyFee} ${PRICING_TERMS.enquiryResponse.short}`}
+          topic={stuckOn}
+          subjectName={alignedSubjectName}
+          whatsappInterest={whatsappInterest}
+          pageTitle={d.title}
+        >
+            {subjectTeachers.length > 0 && (
+              <div data-testid="subject-teachers" class="mt-6">
+                <p class="m-0 mb-3 mb-label text-teal-700">{teacherBoardLabel ? `${teacherBoardLabel} ${subject?.data.title} teachers at Marlbridge` : `${subject?.data.title} teachers at Marlbridge`}</p>
+                <ul class="m-0 flex list-none flex-wrap gap-3 p-0">
+                  {subjectTeachers.map((t) => (
+                    <li class="m-0">
+                      <a href={routes.author(t.id)} class="flex items-center gap-3 rounded-sm border border-rule bg-white py-2 pe-4 ps-2 hover:border-teal-500">
+                        {t.data.image ? (
+                          <TeacherPicture src={t.data.image} size={40}>
+                            <img src={t.data.image} alt={`Photograph of ${t.data.name}`} width="40" height="40" class="h-10 w-10 shrink-0 rounded-full object-cover" loading="lazy" decoding="async" />
+                          </TeacherPicture>
+                        ) : (
+                          <span aria-hidden="true" class="h-10 w-10 shrink-0 rounded-full border border-rule bg-ivory"></span>
+                        )}
+                        <span class="min-w-0">
+                          <span class="block text-small font-semibold leading-snug text-navy-800">{t.data.name}</span>
+                          {t.data.yearsExperience !== undefined && (
+                            <span class="block text-label text-ink-mute">{t.data.yearsExperience} years teaching</span>
+                          )}
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+        </ResourceTutoringPrompt>
+      )}
 
       {(siblings.prev || siblings.next) && (
         <nav aria-label="Topic sequence" class="mt-12 grid gap-4 border-t border-rule pt-6 sm:grid-cols-2">
@@ -572,23 +606,17 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
     </Container>
   </Section>
 
-  {/* Audit P13/P17 (23 Nov 2026) -- ONE tuition block, at the end of the page
-      (D2: the other prompt is the short line under the title). It used to be
-      two blocks (a boxed prompt after the notes, plus this band), each with a
-      small eyebrow line that read as a stray heading, and the country list
-      sat in the middle of the page. The teachers list is this block's slot. */}
-  <Section surface="ivory" spacing="md" searchIgnore border>
-    <Container>
-      <TuitionBlock {...tuitionBlockProps}>
-        {!classesAvailable && (
-          <>
-            <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{subject?.data.title ? `Studying ${subject.data.title}?` : 'Studying this subject?'}</h2>
-            <p class="m-0 mt-4 max-w-measure text-body leading-[1.65] text-ink-mute">
-              This page is free and stays free. Marlbridge is not offering {subject?.data.title ?? 'this subject'} classes
-              at the moment, so there is no tuition to book for it. The free study resources stay open to everyone.
-            </p>
-          </>
-        )}
+  {/* A resources-only subject (D-296) has no tutoring box, only this note and
+      its teachers, at the end of the page. */}
+  {!classesAvailable && (
+    <Section surface="ivory" spacing="md" searchIgnore border>
+      <Container>
+        <div data-testid="no-classes">
+          <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{subject?.data.title ? `Studying ${subject.data.title}?` : 'Studying this subject?'}</h2>
+          <p class="m-0 mt-4 max-w-measure text-body leading-[1.65] text-ink-mute">
+            This page is free and stays free. Marlbridge is not offering {subject?.data.title ?? 'this subject'} classes
+            at the moment, so there is no tuition to book for it. The free study resources stay open to everyone.
+          </p>
           {subjectTeachers.length > 0 && (
             <div data-testid="subject-teachers" class="mt-6">
               <p class="m-0 mb-3 mb-label text-teal-700">{teacherBoardLabel ? `${teacherBoardLabel} ${subject?.data.title} teachers at Marlbridge` : `${subject?.data.title} teachers at Marlbridge`}</p>
@@ -615,12 +643,11 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
               </ul>
             </div>
           )}
-        {!classesAvailable && (
           <p class="m-0 mt-5"><a href={routes.resources} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-white">Browse free resources</a></p>
-        )}
-      </TuitionBlock>
-    </Container>
-  </Section>
+        </div>
+      </Container>
+    </Section>
+  )}
 
   {/* Audit P13 -- the optional revision-email box is the last thing on the page. */}
   <Section surface="white" spacing="md" searchIgnore>

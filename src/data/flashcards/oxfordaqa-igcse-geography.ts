@@ -35,7 +35,7 @@ export const DECK_OXFORDAQA_IGCSE_GEOGRAPHY: FlashcardDeck = {
   syllabusCode: '9230',
   syllabusSeries: 'Version 4.3',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'azam-siddique', reviewedOn: '2026-11-15' },
   idMigration: {
     id: '9230-subtopics-2026-11-20',
@@ -62,12 +62,14 @@ export const DECK_OXFORDAQA_IGCSE_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Immediate response vs long-term response', b: 'Immediate: search and rescue, shelter, medical aid, emergency aid. Long-term: rebuilding to better standards, repairing infrastructure, better monitoring, economic recovery.' },
       { n: 3, f: 'What are the four Ps of managing natural hazards?', b: 'Prediction (monitoring), protection (resistant buildings, defences), preparation (drills, education, supplies) and planning (land-use zoning away from high risk).' },
       { n: 4, f: 'Section structure of 9230 Paper 1 (Component 1)', b: 'A: natural hazards. B: the living world. C: coastal landscapes. D: hot desert OR river landscapes (one chosen). There is no cold environments option.' },
+      { n: 5, f: 'Natural hazard vs disaster, and what makes hazard risk higher?', b: 'A natural hazard is a natural event that threatens people or property; it becomes a disaster when it meets a vulnerable population and causes major harm. Risk rises with hazard severity and vulnerability, and falls with capacity to cope.', src: 'oxfordaqa-igcse-geography-9230-natural-hazards-revision-notes' },
     ]),
     ...sub('living-with-physical-environment-9230', 'tectonic-hazards-9230', '3.1.1.2', [
       { n: 1, f: 'Constructive plate margin: movement and features', b: 'Plates move apart. Shield volcanoes, mid-ocean ridges and minor earthquakes (for example the Mid-Atlantic Ridge).' },
       { n: 2, f: 'Destructive plate margin: movement and features', b: 'Oceanic plate subducts beneath continental plate. Composite volcanoes, ocean trenches and deep-focus earthquakes.' },
       { n: 3, f: 'Which two plate margins have no volcanoes, and why?', b: 'Collision and conservative margins. No crust is being created or destroyed there, so no magma is generated. Collision gives fold mountains; conservative gives powerful earthquakes.' },
       { n: 4, f: 'Why does the same earthquake cause more deaths in a low-income country than a high-income one?', b: 'Weaker building codes and enforcement, fewer emergency resources, harder communications, limited healthcare and less preparation or early warning. The hazard is the same; vulnerability differs.' },
+      { n: 5, f: 'Why do earthquakes happen at plate margins?', b: 'Plates moving against each other stick, so pressure builds up. When they suddenly jerk free, shock waves spread out from the focus underground; the epicentre is the point on the surface directly above it.', src: 'oxfordaqa-igcse-geography-9230-tectonic-hazards-revision-notes' },
     ]),
     ...sub('living-with-physical-environment-9230', 'weather-hazards-9230', '3.1.1.3', [
       { n: 1, f: 'Conditions needed for a tropical storm to form', b: 'Sea temperature above about 27 °C, deep warm ocean, low wind shear and a position roughly 5° to 30° from the equator so the Coriolis effect can start rotation.' },
@@ -123,6 +125,8 @@ export const DECK_OXFORDAQA_IGCSE_GEOGRAPHY: FlashcardDeck = {
       { n: 1, f: 'Four processes of coastal and river erosion', b: 'Hydraulic action, abrasion, attrition and solution.' },
       { n: 2, f: 'Sequence of erosional coastal landforms', b: 'Headland, cave, arch, stack, stump. Erosional landforms also include bays and wave-cut platforms; depositional ones include beaches, spits and bars.' },
       { n: 3, f: 'Hard engineering vs soft engineering', b: 'Hard (dams, sea walls, groynes): effective but costly and visually intrusive. Soft (beach nourishment, managed retreat, afforestation): cheaper and more sustainable but slower and less certain.' },
+      { n: 4, f: 'Longshore drift: how does it move sediment along a coast?', b: 'The prevailing wind drives waves towards the coast at an angle. Swash carries sediment up the beach at that angle; backwash returns it straight down under gravity. Repeated, this moves sediment in a zigzag along the coast.', src: 'oxfordaqa-igcse-geography-9230-coastal-processes-landforms-revision-notes' },
+      { n: 5, f: 'Constructive vs destructive waves', b: 'Constructive: low and gentle, fewer per minute, swash stronger than backwash, so they build beaches.\nDestructive: high and steep, more per minute, backwash stronger than swash, so they erode beaches.', src: 'oxfordaqa-igcse-geography-9230-coastal-processes-landforms-revision-notes' },
     ]),
     ...sub('living-with-physical-environment-9230', 'hot-desert-landscapes-9230', '3.1.4.1', [
       { n: 1, f: 'Three ways wind transports material in a desert', b: 'Surface creep (large grains rolled along the ground), saltation (sand bouncing in short hops) and suspension (fine dust carried high and far).', src: 'oxfordaqa-igcse-geography-9230-hot-desert-landscapes-revision-notes' },
@@ -228,6 +232,7 @@ export const DECK_OXFORDAQA_IGCSE_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Bar chart vs histogram', b: 'Bar chart: separate bars with gaps, for categories. Histogram: touching bars with equal class intervals, for continuous grouped data.' },
       { n: 3, f: 'Interpolation vs extrapolation', b: 'Interpolation estimates within the range of the data. Extrapolation estimates beyond it and is less reliable.' },
       { n: 4, f: 'How should you describe a pattern on a map or graph?', b: 'Overall pattern first, then quote at least two figures with units (or grid references), then name the exception or anomaly. Do not explain reasons if the question only says describe.' },
+      { n: 5, f: 'Which graph suits: change through time; age and sex structure; the spread of values?', b: 'Change through time: a line graph. Age and sex structure: a population pyramid. Spread of values along a scale: a dispersion graph. When asked to suggest a graph, give a reason linked to the data.', src: 'oxfordaqa-igcse-geography-9230-graphical-skills-revision-notes' },
     ]),
     ...sub('geographical-fieldwork-skills-9230', 'numerical-skills-9230', '3.3.1.3', [
       { n: 1, f: 'Percentage change formula', b: '(new − old) ÷ old × 100. Divide by the original value, not the new one. Example: 250 to 310 is a 24% increase.' },
@@ -240,12 +245,15 @@ export const DECK_OXFORDAQA_IGCSE_GEOGRAPHY: FlashcardDeck = {
       { n: 1, f: 'Mean vs median vs mode', b: 'Mean: total ÷ number of values. Median: middle value of ordered data (average the middle two if n is even). Mode: most frequent value.' },
       { n: 2, f: 'Inter-quartile range and quartile positions', b: 'IQR = upper quartile − lower quartile. In ordered data the quartiles sit at positions (n + 1) ÷ 4 and 3(n + 1) ÷ 4.' },
       { n: 3, f: 'Correlation vs cause', b: 'Two variables can change together without one causing the other. A line of best fit shows a link, not a cause.' },
+      { n: 4, f: 'Which average suits skewed data, and why?', b: 'The median, because it resists outliers. The mean uses every value but is pulled by extremes: if the mean is above the median, a few large values are pulling it up. The mode suits categories.', src: 'oxfordaqa-igcse-geography-9230-statistical-skills-revision-notes' },
+      { n: 5, f: 'How do you calculate a mean from grouped data?', b: 'Multiply each class midpoint by its frequency, add these products, then divide by the total frequency. The result is an estimate, because the exact values within each class are not known.', src: 'oxfordaqa-igcse-geography-9230-statistical-skills-revision-notes' },
     ]),
     ...sub('geographical-fieldwork-skills-9230', 'section-b-fieldwork-skills-and-section-c-individual-fieldwork-enquiry-9230', '3.3.2', [
       { n: 1, f: 'Accuracy vs reliability', b: 'Accuracy: how close a reading is to the true value. Reliability: repeating the method gives similar results.' },
       { n: 2, f: 'Random, systematic and stratified sampling', b: 'Random: random numbers pick sites, avoiding bias. Systematic: regular interval (every 20 m), even coverage. Stratified: sample groups in proportion, needs prior information.' },
       { n: 3, f: 'Primary vs secondary data; qualitative vs quantitative', b: 'Primary: collected by you. Secondary: collected by someone else. Qualitative: words and images. Quantitative: numbers.' },
       { n: 4, f: 'The six strands of the fieldwork enquiry', b: 'Suitable question; selecting, measuring and recording; processing and presenting; describing, analysing and explaining; conclusions; evaluation.' },
+      { n: 5, f: 'How is river discharge calculated from fieldwork measurements?', b: 'Cross-sectional area = width × mean depth, with depths measured at equal intervals across the channel. Discharge = cross-sectional area × velocity, using the mean of three timed float runs over 10 m.', src: 'oxfordaqa-igcse-geography-9230-fieldwork-data-collection-revision-notes' },
     ]),
   ],
 };

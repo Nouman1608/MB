@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-calcab-3.4-study-guide"
 title: "Differentiating Inverse Trigonometric Functions: Study Guide (Calculus AB 3.4)"
-seoTitle: "Calculus AB 3.4 Differentiating Inverse Trig Functions Guide"
+seoTitle: "3.4 Differentiating Inverse Trig Functions: AP Calculus AB"
 description: "Derive the derivatives of arcsin, arccos and arctan from the inverse-function idea, then use them with the chain, product and quotient rules."
+seoDescription: "3.4 Differentiating Inverse Trigonometric Functions, AP Calculus AB: derive and use the derivatives of arcsin, arccos and arctan."
 course: "calculus-ab"
 unit: 3
 topics: ["3.4"]

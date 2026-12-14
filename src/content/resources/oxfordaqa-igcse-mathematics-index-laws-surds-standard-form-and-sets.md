@@ -331,7 +331,7 @@ For two sets, add the sizes of A and B, then take away the size of the overlap, 
 
 <!-- marlbridge-diagram:math-b58-oxfordaqa-three-set-venn-club-members -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b58-oxfordaqa-three-set-venn-club-members.svg" aria-label="Open full-size diagram: math-b58-oxfordaqa-three-set-venn-club-members"><img src="/public/images/learning/mathematics/math-b58-oxfordaqa-three-set-venn-club-members.svg" width="1528" height="940" alt="A three-circle Venn diagram for a 60-member club shows 4 in all three sets; exclusive pair regions 4, 5 and 3; only chess, acting and music counts 12, 9 and 10; 13 outside all circles." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b58-oxfordaqa-three-set-venn-club-members.svg" aria-label="Open full-size diagram: math-b58-oxfordaqa-three-set-venn-club-members"><img src="/images/learning/mathematics/math-b58-oxfordaqa-three-set-venn-club-members.svg" width="1528" height="940" alt="A three-circle Venn diagram for a 60-member club shows 4 in all three sets; exclusive pair regions 4, 5 and 3; only chess, acting and music counts 12, 9 and 10; 13 outside all circles." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A three-circle Venn diagram for a 60-member club shows 4 in all three sets; exclusive pair regions 4, 5 and 3; only chess, acting and music counts 12, 9 and 10; 13 outside all circles.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b58-oxfordaqa-three-set-venn-club-members -->

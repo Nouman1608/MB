@@ -63,7 +63,7 @@ export const DECK_EDEXCEL_IGCSE_ECONOMICS: FlashcardDeck = {
   syllabusCode: '4EC1',
   syllabusSeries: 'Issue 3, February 2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1.1 The market system
@@ -80,6 +80,7 @@ export const DECK_EDEXCEL_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Why might consumers not maximise their benefit?', b: 'Poor calculation of benefits and costs (such as ignoring unit prices); habits that are hard to give up; copying others, such as friends or influencers.' },
       { n: 3, f: 'Why might producers not maximise profit?', b: 'Managers may maximise revenue or sales instead; the firm may care for customers (fair prices, free support); it may do charitable work.' },
       { n: 4, f: 'Output 6: revenue 180, cost 120. Output 8: revenue 200, cost 190. Which output maximises profit and which maximises revenue?', b: 'Profit at 6 = 180 − 120 = 60; at 8 = 200 − 190 = 10.\nProfit is maximised at 6; revenue is maximised at 8. A sales-maximising manager choosing 8 gives up 50 of profit.' },
+      { n: 5, f: 'Profit maximisation vs revenue maximisation vs sales maximisation', b: 'Profit maximisation: producing where profit is greatest. Revenue maximisation: producing where total revenue is greatest. Sales maximisation: selling the greatest volume, usually without making a loss.', src: 'edexcel-igcse-economics-4ec1-economic-assumptions-revision-notes' },
     ]),
     ...sub(MKT, 'demand-supply-and-market-equilibrium-edexcel-igcse-economics', '1.1.3', [
       { n: 1, f: 'Demand and supply', b: 'Demand: how much buyers will purchase, being willing and able to pay, at each possible price over a stated period.\nSupply: how much firms will offer for sale at each possible price over a stated period.', src: DSE },
@@ -121,6 +122,7 @@ export const DECK_EDEXCEL_IGCSE_ECONOMICS: FlashcardDeck = {
       { n: 2, f: 'Primary, secondary and tertiary sectors', b: 'Primary: extracting or growing natural resources (farming, fishing, mining).\nSecondary: making and building (manufacturing, construction).\nTertiary: services (retail, banking, education, transport).', src: FOP },
       { n: 3, f: 'How does the importance of the sectors typically change as an economy develops?', b: 'Primary share of jobs falls (machinery needs fewer farm workers; people spend a smaller share of income on food).\nSecondary share rises during industrialisation, then often falls.\nTertiary share rises as higher incomes raise demand for services.' },
       { n: 4, f: 'Services jobs: 30% of 10 million in Year 1, 45% of 12 million in Year 2. Find the change in jobs and in the share', b: 'Jobs: 3.0 million → 5.4 million, a rise of 2.4 ÷ 3.0 × 100 = 80%.\nShare: 45 − 30 = 15 percentage points.' },
+      { n: 5, f: 'Classify as a factor of production: a fishing boat, fish stocks, a delivery driver, money', b: 'Fishing boat: capital (made by people to produce other things). Fish stocks: land (a natural resource). Delivery driver: labour. Money is not a factor of production; it is used to buy capital.', src: 'edexcel-igcse-economics-4ec1-production-revision-notes' },
     ]),
     ...sub(BUS, 'productivity-and-division-of-labour-edexcel-igcse-economics', '1.2.2', [
       { n: 1, f: 'Productivity', b: 'Output per unit of input. Labour productivity = total output ÷ number of workers (or per hour).' },

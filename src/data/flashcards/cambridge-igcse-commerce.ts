@@ -13,7 +13,8 @@
  * Most cards are authored (origin 'authored'), written from Marlbridge's own
  * 0715 study guides and revision notes; the 5.2 Banking cards added on 20 Nov
  * 2026 cite the banking revision notes (`src`), which are tagged to that
- * subtopic. Insurance
+ * subtopic, and the cards added on 13 Dec 2026 (2.2, 2.6, 4.2, 5.1, 5.4, 6.2,
+ * 6.3) likewise cite the 0715 revision notes tagged to their subtopic. Insurance
  * cards keep to what the revision notes give as the syllabus requirement
  * (purposes, named risks, pooling, premiums, documents, brokers), not the
  * classical principles of insurance. Worked figures are invented for
@@ -47,7 +48,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
   syllabusCode: '0715',
   syllabusSeries: '2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
   idMigration: {
@@ -109,6 +110,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Contract manufacturing vs contract logistics', b: 'Contract manufacturing: paying another company to produce goods.\nContract logistics: paying another company to handle storage and distribution.' },
       { n: 3, f: 'Why might an enterprise outsource?', b: 'Lower costs, access to specialist expertise, and freeing capital and management time for its core activities.' },
       { n: 4, f: 'What are the risks of outsourcing?', b: 'Less control over quality and delivery, dependence on the supplier, and damage to reputation if the supplier behaves badly.' },
+      { n: 5, f: 'How can an enterprise control the risks of outsourcing?', b: 'Poor quality: a clear specification, sample approval and inspection. Late delivery: contract dates, penalties and safety stock. Copying of designs: confidentiality clauses. Reliance on one firm: use more than one contractor.', src: 'cambridge-igcse-commerce-0715-outsourcing-revision-notes' },
     ]),
     ...sub(CO, 'retailing-0715', '2.3', [
       { n: 1, f: 'Why do small-scale retailers survive against large ones?', b: 'Personal service, flexible opening hours and additional services, such as delivery or credit for known customers, plus convenience and local knowledge.' },
@@ -137,6 +139,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'How does modern communication help trade?', b: 'Email, websites, video conferencing and messaging let traders agree orders, prices and delivery quickly and cheaply across countries, and allow e-commerce and online tracking.' },
       { n: 3, f: 'What are the limitations of digital communication for businesses?', b: 'The cost of equipment and training, dependence on a reliable network, and risks such as hacking and fraud.' },
       { n: 4, f: 'How should you answer "recommend a communication method"?', b: 'Weigh the factors (urgency, cost, security, distance, importance) against the specific scenario and justify one choice, rather than listing every method.' },
+      { n: 5, f: 'Written, oral, electronic and visual communication: one feature of each', b: 'Written: gives a permanent record. Oral: spoken, with instant feedback. Electronic: sent through digital devices and networks. Visual: uses images, signs, charts or video.', src: 'cambridge-igcse-commerce-0715-communication-0715-commerce-revision-notes' },
     ]),
 
     // 3 Globalisation of trade
@@ -174,6 +177,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Bonded vs cold storage warehouse', b: 'Bonded: holds imported goods until customs duty is paid.\nCold storage: refrigerated or frozen storage for perishable goods such as food and medicines.' },
       { n: 3, f: 'What is a regional distribution centre (RDC)?', b: 'A large warehouse owned by a retail chain; suppliers deliver full loads to it and it sends mixed loads to the chain’s shops in that region.' },
       { n: 4, f: 'Name three uses of automation in warehousing and two benefits', b: 'Uses: robotics, automated sorting and voice picking.\nBenefits: any two of lower labour costs, less human error, improved picking accuracy, improved inventory control and improved customer service.' },
+      { n: 5, f: 'What is a cash and carry warehouse?', b: 'A self-service wholesaler: trade customers, such as small shops and caterers, choose goods, pay at once and take them away themselves. Typical goods are groceries, drinks and catering supplies.', src: 'cambridge-igcse-commerce-0715-warehousing-revision-notes' },
     ]),
 
     // 5 Aids to trade that support commerce
@@ -181,6 +185,8 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 1, f: 'What are the purposes of advertising?', b: 'To inform customers about products and prices, persuade them to choose a brand, remind them of existing products, and build a brand image.' },
       { n: 2, f: 'Informative vs persuasive vs collective vs competitive advertising', b: 'Informative: gives facts.\nPersuasive: creates a desire to buy.\nCollective (generic): promotes a whole product type for an industry.\nCompetitive: compares a brand with its rivals.' },
       { n: 3, f: 'What is sales promotion? Give three methods', b: 'Short-term incentives to raise sales, such as free samples, coupons, special offers, competitions, loss leaders and free gifts.' },
+      { n: 4, f: 'Give one advantage and one disadvantage of collective (generic) advertising', b: 'Advantage: a group of producers shares the cost and the whole market for the product type can grow.\nDisadvantage: rival producers benefit too, so no single brand gains an edge.', src: 'cambridge-igcse-commerce-0715-advertising-revision-notes' },
+      { n: 5, f: 'Factors that affect the choice of advertising media', b: 'The target audience and the media they use, the cost (budget and cost per person reached), cultural and legal factors such as language and advertising rules, and how quickly the advert can be changed.', src: 'cambridge-igcse-commerce-0715-advertising-revision-notes' },
     ]),
     ...sub('aids-to-trade-that-support-commerce-0715', 'banking-0715', '5.2', [
       { n: 1, f: 'Standing order vs direct debit', b: 'Standing order: a fixed amount paid on set dates, set up and changed by the payer.\nDirect debit: the receiver collects an amount that can vary, such as a utility bill.' },
@@ -202,6 +208,7 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 2, f: 'Mark-up % vs gross profit margin %', b: 'Mark-up = (average selling price − unit cost) ÷ unit cost × 100.\nGross profit margin = gross profit ÷ revenue × 100.' },
       { n: 3, f: 'Unit cost $40, selling price $50: what is the mark-up?', b: '(50 − 40) ÷ 40 × 100 = 25%.' },
       { n: 4, f: 'How do you calculate working capital and net profit?', b: 'Working capital = current assets − current liabilities.\nNet profit (profit for the year) = gross profit − expenses.' },
+      { n: 5, f: 'Debt factoring compared with sale and leaseback', b: 'Debt factoring: selling unpaid invoices to a factor for cash now; the factor takes a fee.\nSale and leaseback: selling an asset and renting it back; the business loses ownership and must pay rent.', src: 'cambridge-igcse-commerce-0715-sources-of-finance-and-commercial-performance-revision-notes' },
     ]),
 
     // 6 Sustainability and ethics
@@ -216,11 +223,15 @@ export const DECK_CAMBRIDGE_IGCSE_COMMERCE: FlashcardDeck = {
       { n: 1, f: 'What does ethics mean in commerce?', b: 'Moral principles about what is right and wrong, guiding how a business behaves, often beyond what the law requires.' },
       { n: 2, f: 'What is the role of fair trade in commerce?', b: 'Producers in lower-income countries receive a fair, stable price and decent conditions; consumers get an ethical choice and retailers gain reputation.' },
       { n: 3, f: 'Which two ethical issues does the syllabus name?', b: 'Misleading advertising and harmful disposal of products.' },
+      { n: 4, f: 'What does a fair trade producer receive?', b: 'A guaranteed minimum price that covers costs even if the market price falls, a premium for community projects such as schools or clean water, safe conditions with no child or forced labour, and long-term trading relationships.', src: 'cambridge-igcse-commerce-0715-ethics-revision-notes' },
+      { n: 5, f: 'Why might a business act ethically, and what can it cost?', b: 'Benefits: a good reputation, customer loyalty, motivated staff and avoiding fines or legal action.\nCosts: higher prices paid to suppliers, spending on safe disposal or checks, and lower short-term profit.', src: 'cambridge-igcse-commerce-0715-ethics-revision-notes' },
     ]),
     ...sub('sustainability-and-ethics-0715', 'consumer-protection-0715', '6.3', [
       { n: 1, f: 'Why do consumers need protection?', b: 'Sellers know more than buyers, goods may be unsafe, faulty or not as described, advertising can mislead, and individuals have less power than large businesses.' },
       { n: 2, f: 'What should a buyer do to resolve a complaint?', b: 'Keep the receipt and evidence, complain to the seller first, escalate to the manager or head office, contact a consumer protection organisation, and take legal action as a last resort.' },
       { n: 3, f: 'How should a seller respond to a complaint?', b: 'Listen and record it, offer a repair, replacement or refund, apologise or offer goodwill, investigate the cause and train staff.' },
+      { n: 4, f: 'Why does online and distance selling need consumer protection?', b: 'The buyer cannot see or handle the goods before paying, so the item may differ from the photograph or description, and it is harder to return goods or complain to a seller who is far away.', src: 'cambridge-igcse-commerce-0715-consumer-protection-revision-notes' },
+      { n: 5, f: 'Why should a seller recall unsafe goods and correct the cause of complaints?', b: 'Recalling unsafe goods prevents harm to customers. Correcting the cause, such as a faulty process or poorly trained staff, stops the problem happening again and protects the business’s reputation.', src: 'cambridge-igcse-commerce-0715-consumer-protection-revision-notes' },
     ]),
   ],
 };

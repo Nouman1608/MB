@@ -13,7 +13,7 @@ import { subjectBySlug } from './src/data/academic/subjects.ts';
 import { topicsFor } from './src/data/academic/syllabus-topics.ts';
 import { isIndexableAcademicPage } from './src/utils/seo/indexability.ts';
 import { bodyWordCount } from './src/utils/seo/word-count.ts';
-import { EN_PATH, TRANSLATED_LOCALES } from './src/i18n/routes.ts';
+import { EN_PATH, TRANSLATED_LOCALES, INDEXED_TRANSLATION_KEYS } from './src/i18n/routes.ts';
 import { sitemapGroup, SITEMAP_GROUPS } from './src/utils/seo/sitemap-groups.ts';
 import { practiceLastmods, localizedLastmods } from './src/utils/seo/sitemap-lastmod.ts';
 import { AP_LIBRARY_PUBLIC, AP_LIBRARY_BASE } from './src/data/ap/config.ts';
@@ -323,10 +323,10 @@ const sitemapChunks = Object.fromEntries(
 );
 
 /** hreflang for the pages that have ar/ur/bn counterparts (src/i18n/routes.ts), same rule as Meta.astro. */
-const enPathToKey = new Map(Object.values(EN_PATH).map((p) => [p, p]));
+const indexedEnPaths = new Set(INDEXED_TRANSLATION_KEYS.map((k) => EN_PATH[k]));
 function hreflangLinks(origin, path) {
   const enPath = path.replace(/^\/(?:ar|ur|bn)(?=\/)/, '');
-  if (!enPathToKey.has(enPath) || enPath === '/search/') return undefined;
+  if (!indexedEnPaths.has(enPath)) return undefined;
   return [
     { lang: 'en', url: origin + enPath },
     ...TRANSLATED_LOCALES.map((l) => ({ lang: l, url: origin + '/' + l + enPath })),
@@ -390,6 +390,9 @@ export default defineConfig({
         // entirely client-side) -- excluded from the sitemap for the same
         // reason, not just the English one.
         if (/^\/(ar|ur|bn)\/search\/$/.test(path)) return false;
+        // D-571: only home, tutoring, pricing, trial and contact are indexed in ar/ur/bn.
+        const translated = path.match(/^\/(?:ar|ur|bn)(\/.*)$/);
+        if (translated && !indexedEnPaths.has(translated[1])) return false;
         // Flagship Dominance/Trust Programme, Section 13 -- /admin/ is a
         // gated internal route (practice-question gap dashboard and any
         // future internal reporting page under this prefix), noindexed at

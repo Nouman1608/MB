@@ -17,9 +17,12 @@
  *   5. Any other literal ** or ](url) left in the output, e.g. bold opened straight after a
  *      letter (Zn**(s)**), which Markdown cannot treat as bold. Use <strong> there.
  *
+ * It also checks that every local image address points at a file in public/ (a
+ * "/public/..." prefix renders in the source folder but is a 404 on the live site).
+ *
  * Code spans and fenced code are excluded: Markdown is meant to show literally there.
  */
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { markdownToHtml } from 'satteri';
 
@@ -55,6 +58,8 @@ for (const file of files) {
   const html = noCode(markdownToHtml(src, { features: { smartPunctuation: true } }).html);
   const fail = (what, ctx) => errors.push(`${rel}: ${what}${ctx ? ` -- "${ctx.slice(0, 120)}"` : ''}`);
 
+  for (const m of html.matchAll(/<img\b[^>]*?\ssrc="(\/(?!\/)[^"?#]*)/g))
+    if (!existsSync(join('public', decodeURIComponent(m[1])))) fail('image not found in public/', m[1]);
   for (const m of html.matchAll(/<em><em>[\s\S]*?<\/em>[^<]*<\/em>\**|<\/(?:em|strong)>\*+/g))
     fail('asterisk read as emphasis (escape it as \\*)', strip(html.slice(Math.max(0, m.index - 60), m.index + m[0].length + 30)));
   for (const m of html.matchAll(/<a href="(?!https?:|mailto:|tel:|\/|#)([^"]*)"[^>]*>([\s\S]*?)<\/a>/g))

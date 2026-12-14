@@ -317,7 +317,7 @@ export const ONE_TO_ONE_PRICING: readonly RegionPricing[] = [
   { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', igcse: 3.773, aLevel: 4.312, status: 'indicative' },
   { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', igcse: 4.872, aLevel: 5.568, status: 'indicative' },
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 4.984, aLevel: 5.696, status: 'indicative' },
-  { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 9, aLevel: 11, status: 'indicative' },
+  { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 10, aLevel: 11, status: 'indicative' },
   // Owner-set D-550a (29 Nov 2026).
   { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 11, aLevel: 12, status: 'confirmed' },
   { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 50, aLevel: 60, status: 'confirmed' },
@@ -338,6 +338,9 @@ export const ONE_TO_ONE_TERMS = {
    * Europe rows, D-012). Those rates were not recorded; FX_RATES holds the
    * 2026-08-26 snapshot the rows are checked against. */
   firstConversionRateDate: '2026-08-22',
+  /** D-565 -- date of the rate the UK row was recalculated at (IGCSE £9 to
+   * £10; A Level £11 gives the same figure at this rate). */
+  ukConversionRateDate: '2026-12-13',
   // D-517: the rate sources and dates are no longer written into this
   // sentence; ONE_TO_ONE_RATE_NOTE below builds them from the data.
   // D-550a: Europe, Malaysia and Singapore are set by Marlbridge too.
@@ -369,14 +372,13 @@ const PAUSE_RULE = "A pause takes effect from the next month: the month you've a
 export const PRICING_TERMS = {
   unit: 'per subject, per month',
   multiSubjectDiscount: { minSubjects: 3, percentOff: 20 },
-  /** D-332 -- owner, 25 Sep 2026: no cap on the number of siblings. Every
-   * enrolled brother or sister gets 10% off their own group fees (D-331 item
-   * 22). The old `maxSiblings: 2` ("up to 2 siblings") was removed so no page
-   * can print a cap the owner never set. `summary` is the one English wording
-   * every page uses; translations mirror it in their own copy objects. */
+  /** D-571 -- owner, 14 Dec 2026: capped at two siblings (replaces the "no
+   * cap" answer of D-332). Wording taken from Learners Academy ("10% off for up
+   * to 2 siblings"); each gets 10% off their own group fees (D-331 item 22).
+   * `summary` is the one English wording pages use; translations mirror it. */
   siblingDiscount: {
     percentOff: 10,
-    summary: "10% off each enrolled sibling's own group fees. Every brother or sister enrolled in group classes gets it, however many children are enrolled.",
+    summary: "10% off for up to 2 siblings, taken from each sibling's own group fees.",
   },
   /** Owner confirmed directly in chat, 2026-08-26 (docs/decision-log.md D-043): the
    * multi-subject and sibling discounts combine (stack) for a family that qualifies
@@ -413,9 +415,11 @@ export const PRICING_TERMS = {
    * is a fixed format; one-to-one length is fixed but the number of classes taken is
    * left to the student/family, so no fixed frequency is stated for it. */
   classFormat: {
-    group: '45 to 50 minutes per class, 3 classes a week, per subject.',
+    group: '50 minutes per class, 3 classes a week, per subject.',
     oneToOne: '1 hour per class. How many classes you take is up to you.',
   },
+  /** D-571 -- owner, 14 Dec 2026. No retention or consent terms are stated. */
+  recordings: 'Class recordings are included.',
   /** Owner confirmed directly in chat, 2026-08-26 (D-043).
    * D-517 -- owner, 22 Nov 2026: group tuition is billed per subject per
    * month; one-to-one is billed per class. "Fees are billed monthly" was true
@@ -558,11 +562,15 @@ const indicativeCurrencies = (rows: readonly { readonly currency: string; readon
   rows.filter((r) => r.status === 'indicative').map((r) => r.currency);
 /** Group table: the US dollar row (Malaysia and Singapore are set, D-550a). */
 export const GROUP_RATE_NOTE = fxRateNote(indicativeCurrencies(REGION_PRICING));
-/** One-to-one table. The Gulf, UK and Europe rows were converted at the
- * 2026-08-22 rates (ONE_TO_ONE_TERMS.firstConversionRateDate). */
+/** One-to-one table. The Gulf rows were converted at the 2026-08-22 rates
+ * (ONE_TO_ONE_TERMS.firstConversionRateDate); the UK row was recalculated
+ * later (ukConversionRateDate, D-565). */
 export const ONE_TO_ONE_RATE_NOTE = fxRateNote(
   indicativeCurrencies(ONE_TO_ONE_PRICING),
-  Object.fromEntries(FX_RATES.filter((r) => !r.asOf).map((r) => [r.currency, ONE_TO_ONE_TERMS.firstConversionRateDate])),
+  {
+    ...Object.fromEntries(FX_RATES.filter((r) => !r.asOf).map((r) => [r.currency, ONE_TO_ONE_TERMS.firstConversionRateDate])),
+    GBP: ONE_TO_ONE_TERMS.ukConversionRateDate,
+  },
 );
 /** IB table, and the AP / OCR / OxfordAQA one-to-one-only table. */
 export const IB_RATE_NOTE = fxRateNote(indicativeCurrencies(IB_CONVERSIONS));
@@ -582,6 +590,7 @@ export const PRICING_DATES: Readonly<Record<string, string>> = {
   'US dollar IB fee': IB_USD_PRICING.verifiedDate,
   'AP, OCR and OxfordAQA one-to-one fee': ONE_TO_ONE_ONLY_PRICING.verifiedDate,
   'first one-to-one conversion rates': ONE_TO_ONE_TERMS.firstConversionRateDate,
+  'UK one-to-one conversion rate': ONE_TO_ONE_TERMS.ukConversionRateDate,
   'Malaysia, Singapore and Europe fees set by Marlbridge': D550_SET_DATE,
   ...Object.fromEntries(FX_RATES.map((r) => [`${r.currency} exchange rate`, fxRateDate(r.currency)])),
 };

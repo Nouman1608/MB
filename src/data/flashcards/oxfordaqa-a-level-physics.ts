@@ -62,7 +62,7 @@ export const DECK_OXFORDAQA_A_LEVEL_PHYSICS: FlashcardDeck = {
   syllabusCode: '9630',
   syllabusSeries: 'International AS and A-level',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'iftikhar-azeemi', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Measurements and their errors (AS)
@@ -86,6 +86,7 @@ export const DECK_OXFORDAQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Rough reference sizes: a person\'s mass, an atom\'s diameter, the Earth\'s radius', b: 'Person: about 10² kg.\nAtom: about 10⁻¹⁰ m.\nEarth\'s radius: about 10⁷ m (6.4 × 10⁶ m).' },
       { n: 3, f: 'Method for an estimation question', b: 'State each estimated value, combine them in the relevant equation, round the final answer to an order of magnitude, then check it is plausible.' },
       { n: 4, f: 'Estimate the kinetic energy of a 70 kg sprinter at 8 m s⁻¹', b: '½ × 70 × 8² = 2240 J, so about 10³ J.' },
+      { n: 5, f: 'Estimate the pressure under a standing adult, to the nearest order of magnitude', b: 'Weight ≈ 70 kg × 10 N kg⁻¹ = 700 N; area of two feet ≈ 0.05 m². p = F/A ≈ 700 ÷ 0.05 = 1.4 × 10⁴ Pa, so about 10⁴ Pa.', src: 'oxfordaqa-a-level-physics-9630-estimation-of-physical-quantities-oxfordaqa-revision-notes' },
     ]),
 
     // 2 Mechanics and materials (AS)
@@ -344,6 +345,7 @@ export const DECK_OXFORDAQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Value and unit of the gravitational constant G', b: 'G = 6.67 × 10⁻¹¹ N m² kg⁻² (use the value given in the question).' },
       { n: 3, f: 'The distance between two masses is tripled. What happens to the gravitational force?', b: 'F ∝ 1/r², so it falls to (1/3)² = 1/9 of its original value.' },
       { n: 4, f: 'In F = Gm₁m₂/r² for a satellite, what is r?', b: 'The distance between the centres of mass: planet radius + height above the surface (r = R + h).' },
+      { n: 5, f: 'Force of the Earth on a 1 kg mass at its surface (M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m)', b: 'F = GMm/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 1 ÷ (6.37 × 10⁶)² ≈ 9.81 N. This matches g = 9.81 N kg⁻¹ at the surface.', src: 'oxfordaqa-a-level-physics-9630-newtons-gravitational-law-revision-notes' },
     ]),
     ...sub(GRAV, 'gravitational-field-strength-oxfordaqa', '3.7.2', [
       { n: 1, f: 'Gravitational field strength g', b: 'The force per unit mass acting on a small mass placed at that point in the field: g = F/m. Unit N kg⁻¹ (equivalent to m s⁻²).' },
@@ -437,6 +439,7 @@ export const DECK_OXFORDAQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Flux linkage', b: 'NΦ for a coil of N turns. Unit Wb (often written Wb-turns).' },
       { n: 3, f: 'Flux linkage of a coil at an angle to the field', b: 'NΦ = BAN cos θ, where θ is the angle between B and the normal to the coil.' },
       { n: 4, f: 'A 30-turn coil, 0.12 m × 0.090 m, normal along a 0.35 T field. Flux linkage?', b: 'A = 1.08 × 10⁻² m², Φ = 3.78 × 10⁻³ Wb, NΦ = 30 × 3.78 × 10⁻³ = 0.113 Wb.' },
+      { n: 5, f: 'A coil with its face perpendicular to a field is turned through 180°. What is the change in flux linkage?', b: 'It goes from +BAN to −BAN, so the change is 2BAN. Turning through only 90° gives a change of BAN, because the flux linkage is zero when the plane of the coil lies along the field.', src: 'oxfordaqa-a-level-physics-9630-magnetic-flux-and-flux-linkage-revision-notes' },
     ]),
     ...sub(MAG, 'electromagnetic-induction-oxfordaqa-alevel-physics', '3.10.4', [
       { n: 1, f: 'Faraday\'s law', b: 'The magnitude of the induced emf equals the rate of change of flux linkage: ε = NΔΦ/Δt.' },

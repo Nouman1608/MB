@@ -235,7 +235,7 @@ In a 3D figure you still use only right-angled triangles. The skill is to find t
 
 <!-- marlbridge-diagram:math-b56-oxfordaqa-cuboid-space-diagonal-angle -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b56-oxfordaqa-cuboid-space-diagonal-angle.svg" aria-label="Open full-size diagram: math-b56-oxfordaqa-cuboid-space-diagonal-angle"><img src="/public/images/learning/mathematics/math-b56-oxfordaqa-cuboid-space-diagonal-angle.svg" width="1528" height="940" alt="A 10 cm by 6 cm by 7 cm cuboid shows the base diagonal √136 and space diagonal √185. The angle between the space diagonal and its projection on the base is 31.0°." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b56-oxfordaqa-cuboid-space-diagonal-angle.svg" aria-label="Open full-size diagram: math-b56-oxfordaqa-cuboid-space-diagonal-angle"><img src="/images/learning/mathematics/math-b56-oxfordaqa-cuboid-space-diagonal-angle.svg" width="1528" height="940" alt="A 10 cm by 6 cm by 7 cm cuboid shows the base diagonal √136 and space diagonal √185. The angle between the space diagonal and its projection on the base is 31.0°." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A 10 cm by 6 cm by 7 cm cuboid shows the base diagonal √136 and space diagonal √185. The angle between the space diagonal and its projection on the base is 31.0°.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b56-oxfordaqa-cuboid-space-diagonal-angle -->

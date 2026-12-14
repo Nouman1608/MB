@@ -44,7 +44,7 @@ export const DECK_AQA_GCSE_PHYSICS: FlashcardDeck = {
   syllabusSeries: 'For first teaching 2016',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'iftikhar-azeemi', reviewedOn: '2026-11-05' },
   cards: [
     // 4.1 Energy
@@ -206,6 +206,7 @@ export const DECK_AQA_GCSE_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'How many newton-metres is one joule?', b: '1 J = 1 N m: one joule of work is done when a force of one newton causes a displacement of one metre.' },
       { n: 3, f: 'What happens when work is done against friction?', b: 'Energy is transferred to the thermal store, so the temperature of the object rises.' },
       { n: 4, f: 'A 25 N force moves an object 4.0 m along its line of action. Work done?', b: 'W = 25 × 4.0 = 100 J' },
+      { n: 5, f: 'A waiter carries a tray across a level room. Does his upward push on the tray do work?', b: 'No. A force does work only when the object moves along its line of action. The tray moves horizontally, at right angles to his upward push, so that force does no work on it.', src: 'aqa-gcse-physics-8463-work-done-and-energy-transfer-aqa-revision-notes' },
     ]),
     ...sub('forces-aqa-gcse', 'forces-and-elasticity', '4.5.3', [
       { n: 1, f: 'Why does stretching, bending or compressing an object need more than one force?', b: 'With only one force acting, the object would simply accelerate instead of changing shape.' },
@@ -220,6 +221,7 @@ export const DECK_AQA_GCSE_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Condition for a balanced object (principle of moments)', b: 'Total clockwise moment about a pivot = total anticlockwise moment about that pivot.' },
       { n: 3, f: 'Calculate the moment of a 30 N force acting 0.40 m from a pivot.', b: 'M = 30 × 0.40 = 12 N m' },
       { n: 4, f: 'What do levers and gears do?', b: 'They transmit the rotational effects of forces. A small gear driving a larger gear gives a bigger moment, but the larger gear turns more slowly.' },
+      { n: 5, f: 'A 25 N push 0.80 m from a door hinge gives a moment of 20 N m. What force gives the same moment 0.20 m from the hinge?', b: 'F = M ÷ d = 20 ÷ 0.20 = 100 N. Pushing closer to the pivot needs a larger force for the same turning effect.', src: 'aqa-gcse-physics-8463-moments-levers-and-gears-revision-notes' },
     ]),
     ...sub('forces-aqa-gcse', 'pressure-and-pressure-differences-in-fluids', '4.5.5', [
       { n: 1, f: 'Pressure at a surface: equation and units', b: 'p = F / A\np in Pa, F (force normal to the surface) in N, A in m².' },

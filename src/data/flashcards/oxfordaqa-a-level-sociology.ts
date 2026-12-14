@@ -17,9 +17,10 @@
  *
  * Units 3-5 are written from Marlbridge's own 9690 revision notes and study
  * guides, with researcher names and dates as those pages give them. Units 1
- * and 2 have Marlbridge pages at unit level only, written in outline; their
- * cards follow section 3.1 of the Version 1.1 specification and the
- * sociologists it recommends, without dates, since neither source gives them.
+ * and 2 cards were first written when those units had pages in outline only;
+ * they follow section 3.1 of the Version 1.1 specification and the
+ * sociologists it recommends, without dates. Some Unit 1 and 2 subtopics now
+ * have their own revision notes; the cards there stay authored and undated.
  * Not tiered. Plain text only (see types.ts).
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
@@ -56,7 +57,7 @@ export const DECK_OXFORDAQA_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
   syllabusCode: '9690',
   syllabusSeries: 'Version 1.1',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // Unit 1 – Introducing Sociology
     ...sub(U1, 'families-marriage-kinship-9690', '3.1.1.1', [
@@ -107,6 +108,7 @@ export const DECK_OXFORDAQA_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'What is the sociological imagination (Mills)?', b: 'The ability to connect personal troubles (e.g. one person losing a job) with public issues (e.g. mass unemployment caused by economic change).' },
       { n: 3, f: 'What is a stereotype?', b: 'A fixed, oversimplified image of a group, applied to all its members.' },
       { n: 4, f: 'What are subcultures in multicultural societies?', b: 'Groups within a society, including ethnic groups, with some norms and values of their own alongside those of the wider culture.' },
+      { n: 5, f: 'Ascribed vs achieved status', b: 'A status is a social position. Ascribed status is fixed at birth, such as being a member of a royal family. Achieved status is earned through effort or choice, such as becoming a doctor.' },
     ]),
     ...sub(U2, 'socialisation-9690', '3.1.2.2', [
       { n: 1, f: 'Primary vs secondary socialisation', b: 'Primary socialisation: early learning of culture, mainly in the family. Secondary socialisation: later learning through schools, peers, media, religions and the workplace.' },
@@ -238,12 +240,14 @@ export const DECK_OXFORDAQA_A_LEVEL_SOCIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Panopticon vs synopticon', b: 'Panopticon: the few watch the many (surveillance). Synopticon: the many watch the few, e.g. audiences watching celebrities (Mathiesen).' },
       { n: 3, f: 'What are Wall\'s (2007) categories of cybercrime?', b: 'Crimes against computers (e.g. hacking), crimes using computers (e.g. fraud) and crimes in content (e.g. illegal images). The categories overlap in practice.' },
       { n: 4, f: 'What did Norris (2001) identify about the digital divide?', b: 'Global, social and democratic divides in access to and use of digital technology. Access gaps narrow but skills gaps remain.' },
+      { n: 5, f: 'Social sorting vs the surveillant assemblage', b: 'Social sorting (Lyon, 2003): surveillance sorts people into categories that shape their life chances. Surveillant assemblage (Haggerty and Ericson, 2000): data from many sources is combined into data doubles of individuals.', src: 'oxfordaqa-a-level-sociology-9690-digital-technologies-revision-notes' },
     ]),
     ...sub(U5, 'artificial-intelligence-and-cyborgs-9690', '3.2.3.5', [
       { n: 1, f: 'Narrow AI vs general AI', b: 'Narrow AI is designed for one task, such as image recognition. General AI would have human-level ability across tasks; it has not been achieved.' },
       { n: 2, f: 'What did Buolamwini and Gebru (2018) find in Gender Shades?', b: 'Facial analysis systems had error rates up to 34.7% for darker-skinned women but under 1% for lighter-skinned men, showing algorithms can reproduce inequality.' },
       { n: 3, f: 'Robot vs cyborg', b: 'A robot is a machine acting on its own. A cyborg is a human or other organism combined with technology that extends or replaces a body function.' },
       { n: 4, f: 'What did Haraway (1985) argue in "A Cyborg Manifesto"?', b: 'That boundaries between human and animal, organism and machine, and physical and non-physical are breaking down. Critics question how far the abstract idea helps.' },
+      { n: 5, f: 'Rule-based AI vs machine learning', b: 'Rule-based (symbolic) AI follows human-written if-then rules, as in 1980s expert systems: transparent but brittle. Machine learning finds patterns in examples. Both can carry bias, from the rule-writers or from the training data.', src: 'oxfordaqa-a-level-sociology-9690-artificial-intelligence-and-cyborgs-revision-notes' },
     ]),
   ],
 };

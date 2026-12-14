@@ -193,7 +193,7 @@ Say what type of number x is. D above contains every real number between 1 and 3
 
 <!-- marlbridge-diagram:math-b76-ocr-venn-music-art -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b76-ocr-venn-music-art.svg" aria-label="Open full-size diagram: math-b76-ocr-venn-music-art"><img src="/public/images/learning/mathematics/math-b76-ocr-venn-music-art.svg" width="1528" height="940" alt="Two overlapping sets place 9 in the intersection, then 15 music only, 8 art only and 8 outside; 8/40 learners take art only." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b76-ocr-venn-music-art.svg" aria-label="Open full-size diagram: math-b76-ocr-venn-music-art"><img src="/images/learning/mathematics/math-b76-ocr-venn-music-art.svg" width="1528" height="940" alt="Two overlapping sets place 9 in the intersection, then 15 music only, 8 art only and 8 outside; 8/40 learners take art only." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Two overlapping sets place 9 in the intersection, then 15 music only, 8 art only and 8 outside; 8/40 learners take art only.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b76-ocr-venn-music-art -->

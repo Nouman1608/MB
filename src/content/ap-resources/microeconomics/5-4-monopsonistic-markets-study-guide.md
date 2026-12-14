@@ -2,6 +2,8 @@
 resourceId: "mb-ap-micro-5.4-study-guide"
 title: "Monopsonistic Markets: Study Guide (Microeconomics 5.4)"
 description: "Learn why a monopsony's marginal resource cost is above the wage, how it hires where MRC = MRP and pays the wage on the supply curve, and how its outcome compares with a competitive labour market."
+seoDescription: "5.4 Monopsonistic Markets, AP Microeconomics: why MRC is above the wage, how a monopsony hires where MRC = MRP, and how it compares with competition."
+seoTitle: "5.4 Monopsonistic Markets: AP Microeconomics Guide"
 course: "microeconomics"
 unit: 5
 topics: ["5.4"]

@@ -8,8 +8,8 @@
  * the matching subtopic and took new ids there.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 8132, or a definition from the
- *               page's key-terms table); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 8132, or a definition or
+ *               other point read from the page); origin 'revision-notes'.
  *
  * Not tiered. Plain text only (see types.ts).
  */
@@ -55,7 +55,7 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
   syllabusCode: '8132',
   syllabusSeries: 'For first teaching from September 2017',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Business in the real world
@@ -219,18 +219,21 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Fixed costs £18,000 a month, variable cost £6 per unit. Find the unit cost at 3,000 and at 6,000 units.", b: "3,000: (18,000 + 18,000) ÷ 3,000 = £12.\n6,000: (18,000 + 36,000) ÷ 6,000 = £9.\nFixed costs are spread over more units, which is why flow production lowers unit cost." },
       { n: 3, f: "Lean production", b: "Producing with as little waste as possible: of time, materials, space, effort and money. Techniques include removing unnecessary steps, keeping stock low, fixing faults where they occur and involving workers in improvements.", src: OPS },
       { n: 4, f: "Just in time (JIT)", b: "A lean technique: materials arrive just before they are needed and finished goods go out quickly, so little stock is held.", src: OPS },
+      { n: 5, f: "Kaizen (continuous improvement)", b: "A lean technique in which workers suggest many small improvements on a continuing basis. Together they cut waste of time, materials and effort and make production more efficient.", src: "aqa-gcse-business-8132-production-processes-revision-notes" },
     ]),
     ...sub(T3, 'the-role-of-procurement-aqa-gcse-business', '3.3.2', [
       { n: 1, f: "JIT versus just in case (JIC) stock management", b: "JIT: minimal stock; lower holding costs and less cash tied up, but more frequent deliveries, lost bulk discounts, and a late delivery stops production.\nJIC: buffer stock meets sudden demand, but costs money to hold and may go out of date." },
       { n: 2, f: "Procurement and logistics", b: "Procurement: obtaining the goods and services a business needs from suppliers. Logistics: moving and storing those goods (transport, warehousing, delivery).", src: OPS },
       { n: 3, f: "The three factors in choosing a supplier", b: "Price (lower cuts costs but may mean lower quality), quality (poor materials cause faults and complaints) and reliability (late deliveries disrupt production, especially under JIT)." },
       { n: 4, f: "Supply chain, and what effective supply chain management means", b: "The series of businesses and activities that take a product from raw materials to the final customer. Managing it well means working with suppliers efficiently, getting the best price and value, and cutting waste for fast production." },
+      { n: 5, f: "When does just in case suit a business better than just in time?", b: "When demand is unpredictable or seasonal, running out of stock is costly, suppliers are distant, or big bulk discounts are on offer. JIT suits predictable demand, reliable nearby suppliers and perishable or bulky stock.", src: "aqa-gcse-business-8132-the-role-of-procurement-revision-notes" },
     ]),
     ...sub(T3, 'the-concept-of-quality-aqa-gcse-business', '3.3.3', [
       { n: 1, f: "Total quality management (TQM)", b: "Quality is the responsibility of every employee in every department, aiming to get things right first time rather than checking at the end. Gives fewer defects, less waste and higher customer satisfaction.", src: OPS },
       { n: 2, f: "Costs and benefits of maintaining quality", b: "Costs: inspection, staff training, time and effort in providing services.\nBenefits: additional sales, a better image and reputation, the ability to charge a higher price, fewer costly product recalls." },
       { n: 3, f: "Defect rate: formula and example", b: "Defect rate = faulty items ÷ items produced × 100.\nExample: 45 faulty out of 1,500: 45 ÷ 1,500 × 100 = 3%." },
       { n: 4, f: "Why can outsourcing and franchising cause quality problems as a business grows?", b: "Another business does the work, so the firm has less direct control over standards. A poor supplier or franchisee can damage the whole brand, so it needs clear standards, agreements and checks." },
+      { n: 5, f: "TQM versus end-of-line inspection", b: "End-of-line inspection: inspectors find faults after production, so faulty items have already been made.\nTQM: everyone is responsible and quality is checked at each stage, so fewer faults are made and less is wasted.", src: "aqa-gcse-business-8132-the-concept-of-quality-revision-notes" },
     ]),
     ...sub(T3, 'good-customer-services-aqa-gcse-business', '3.3.4', [
       { n: 1, f: "Methods of good customer service, and the dangers of poor service", b: "Methods: product knowledge, customer engagement, post-sales services (user training, help lines, servicing).\nDangers of poor service: dissatisfied customers, a poor reputation through word of mouth, lower revenue." },
@@ -267,6 +270,7 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Benefits of training the workforce", b: "Increased productivity, the ability to cope with changes in technology, increased motivation, staff retention, high-quality goods and good customer service." },
       { n: 3, f: "Why is induction training useful?", b: "It settles new staff in, covers rules and safe working, gets them productive more quickly and helps keep them. Its drawback is the time before real work starts." },
       { n: 4, f: "How do you choose between on-the-job and off-the-job training for a business?", b: "Say which suits the business and give a reason from the case (cost, size, technology, risk to customers), then weigh the alternative. Off the job suits specialist skills or work where errors in front of customers are costly." },
+      { n: 5, f: "What are the drawbacks of training?", b: "Direct costs such as fees, materials and travel; lost output while staff train and while experienced staff teach them; and trained staff may leave for a better-paid job, taking their new skills with them.", src: "aqa-gcse-business-8132-training-revision-notes" },
     ]),
 
     // 5 Marketing
@@ -274,12 +278,15 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
       { n: 1, f: "Why is it important to identify and satisfy customer needs?", b: "To provide a product customers will buy, increase sales, select the correct marketing mix, avoid costly mistakes and be competitive." },
       { n: 2, f: "How does marketing link to the business's objectives and other functions?", b: "Business objectives are split into functional plans with clear links between operations, human resources, marketing and finance. Marketing plans follow from the objectives and depend on the other functions." },
       { n: 3, f: "What can go wrong if a business does not understand its customers?", b: "It may make a product few will buy, choose the wrong marketing mix, waste money on costly mistakes and lose sales to competitors who meet customer needs better." },
+      { n: 4, f: "Customer versus consumer", b: "Customer: the person or organisation that buys a product or service.\nConsumer: the person who uses it. They are not always the same, as when a parent buys toys for a child.", src: "aqa-gcse-business-8132-identifying-and-understanding-customers-revision-notes" },
+      { n: 5, f: "Name six customer needs a business can meet", b: "Price or value for money, quality, design and features, convenience, choice, and service. Needs differ between customers and change over time, for example with income, technology or attitudes to the environment.", src: "aqa-gcse-business-8132-identifying-and-understanding-customers-revision-notes" },
     ]),
     ...sub(T5, 'segmentation-aqa-gcse-business', '3.5.2', [
       { n: 1, f: "The four types of market segmentation named in the specification", b: "Gender, age, location and income. Segmenting lets the mix fit each group; too narrow a target can limit sales." },
       { n: 2, f: "Market segmentation", b: "Splitting a market into groups so each can be targeted.", src: MKG },
       { n: 3, f: "Give an example of each type of segmentation", b: "Gender: different ranges for men and women. Age: toys for under-fives versus teenagers. Location: raincoats stocked in wet regions. Income: budget and premium versions." },
       { n: 4, f: "Why segment a market?", b: "So the marketing mix fits each group and money is not wasted on customers who will not buy. The risk is that too narrow a target limits sales." },
+      { n: 5, f: "A café has 1,500 customers under 25 spending £4 each and 900 aged 25 and over spending £7 each. Which segment earns more?", b: "Under 25: 1,500 × £4 = £6,000.\n25 and over: 900 × £7 = £6,300.\nThe smaller segment earns more, so spending per customer matters as well as numbers.", src: "aqa-gcse-business-8132-segmentation-revision-notes" },
     ]),
     ...sub(T5, 'the-purpose-and-methods-of-market-research-aqa-gcse-business', '3.5.3', [
       { n: 1, f: "Primary versus secondary market research", b: "Primary: collected first-hand (questionnaires, surveys, interviews, focus groups). Secondary: information that already exists (internet research, the printed press)." },
@@ -305,12 +312,14 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Overdraft versus loan", b: "Overdraft: short term and flexible, for a temporary gap; interest is high and the bank can withdraw it.\nLoan: a fixed amount with set repayments, suited to a big long-term purchase; interest is paid and security may be needed." },
       { n: 3, f: "Why does a start-up find it harder to raise finance than an established business?", b: "It has no retained profit, no track record and little security, so it often relies on the owner's savings, family and friends, grants or a loan backed by a business plan." },
       { n: 4, f: "Hire purchase: a £600 deposit plus 10 payments of £250. What is the total paid?", b: "£600 + (10 × £250) = £3,100. The extra cost is the total paid minus the cash price." },
+      { n: 5, f: "Mortgage: what is it, and what is the main risk?", b: "A long-term loan secured on property, used to raise very large sums for buying premises over many years. If repayments are missed, the lender can take the property.", src: "aqa-gcse-business-8132-sources-of-finance-revision-notes" },
     ]),
     ...sub(T6, 'cash-flow-aqa-gcse-business', '3.6.2', [
       { n: 1, f: "Net cash flow and closing balance: formulas and example", b: "Net cash flow = inflows − outflows. Closing balance = opening balance + net cash flow, and it becomes next month's opening balance.\nExample: opening £2,200, inflows £9,100, outflows £10,000: net −£900, closing £1,300." },
       { n: 2, f: "Why is cash not the same as profit?", b: "A business can make a profit on paper from credit sales while short of cash to pay staff and suppliers now. It can also have plenty of cash from a loan while making a loss." },
       { n: 3, f: "Ways to improve cash flow", b: "Re-schedule payments, use an overdraft, reduce outflows, increase inflows, or find new finance. First identify what caused the problem." },
       { n: 4, f: "Why is cash important to a business, and what can a cash flow problem lead to?", b: "Cash pays staff, suppliers and bills when they are due. Without it a business may miss payments, lose supplier trust, pay overdraft interest or even fail, however profitable it is. Positive cash flow allows it to pay on time and invest." },
+      { n: 5, f: "Four questions for interpreting a cash flow forecast", b: "What happens: does the closing balance go negative or get dangerously low? When: which months? Why: seasonal sales, a large purchase, late payers or high costs? How serious: how large and how long is the shortfall?", src: "aqa-gcse-business-8132-cash-flow-revision-notes" },
     ]),
     ...sub(T6, 'financial-terms-and-calculations-aqa-gcse-business', '3.6.3', [
       { n: 1, f: "Average rate of return (ARR): formula and example", b: "ARR = [(total return − cost of investment) ÷ years] ÷ cost of investment × 100.\nCost £20,000, total return £29,000 over 3 years: £9,000 ÷ 3 = £3,000 a year; 3,000 ÷ 20,000 × 100 = 15%." },
@@ -324,6 +333,7 @@ export const DECK_AQA_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Income statement versus statement of financial position", b: "Income statement: performance over a period (sales revenue, cost of sales, gross profit, expenses, net profit). Statement of financial position: a snapshot on one date of assets, liabilities, net assets and owners' funds." },
       { n: 3, f: "Asset and liability", b: "Asset: what the business owns or is owed. Liability: what it owes.", src: FIN },
       { n: 4, f: "How do you judge a business's financial performance from its statements?", b: "Compare current figures with previous years and with competitors, and look at them from each stakeholder's view: owners want profit, lenders the ability to repay, employees security and suppliers prompt payment." },
+      { n: 5, f: "What does a falling net profit margin with a steady gross profit margin show?", b: "Expenses such as rent, salaries or marketing are rising compared with sales revenue. A falling gross margin would instead point to cost of sales rising faster than revenue, or prices being cut.", src: "aqa-gcse-business-8132-analysing-the-financial-performance-of-a-business-revision-notes" },
     ]),
   ],
 };

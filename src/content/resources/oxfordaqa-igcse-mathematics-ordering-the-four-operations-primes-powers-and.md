@@ -211,7 +211,7 @@ Answers: **38** and **−3**. A root sign covers everything under it, so it acts
 
 <!-- marlbridge-diagram:math-b58-oxfordaqa-prime-factor-trees-hcf-lcm -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b58-oxfordaqa-prime-factor-trees-hcf-lcm.svg" aria-label="Open full-size diagram: math-b58-oxfordaqa-prime-factor-trees-hcf-lcm"><img src="/public/images/learning/mathematics/math-b58-oxfordaqa-prime-factor-trees-hcf-lcm.svg" width="1528" height="940" alt="Two factor trees resolve 540 and 756 into prime factors. A shared-power comparison yields HCF 108 and LCM 3,780; their product equals the product of the original numbers." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b58-oxfordaqa-prime-factor-trees-hcf-lcm.svg" aria-label="Open full-size diagram: math-b58-oxfordaqa-prime-factor-trees-hcf-lcm"><img src="/images/learning/mathematics/math-b58-oxfordaqa-prime-factor-trees-hcf-lcm.svg" width="1528" height="940" alt="Two factor trees resolve 540 and 756 into prime factors. A shared-power comparison yields HCF 108 and LCM 3,780; their product equals the product of the original numbers." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Two factor trees resolve 540 and 756 into prime factors. A shared-power comparison yields HCF 108 and LCM 3,780; their product equals the product of the original numbers.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b58-oxfordaqa-prime-factor-trees-hcf-lcm -->

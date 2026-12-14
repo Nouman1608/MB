@@ -91,6 +91,7 @@ if (invite && !invite.intro.includes(` ${version.topics.length} topics`)) {
   title={`${titleCourse} — printable checklist`}
   description={`Printable checklist of all ${version.topics.length} topics for ${boardName} ${qualificationName} ${subjectName}, syllabus ${version.syllabusCode} (${version.syllabusSeries}).`}
   path={`/checklists/${board}/${qualification}/${subject}/`}
+  headerTrialHref={taught ? promptTrialHref.replace(/source=resource$/, 'source=header') : undefined}
 >
   <Section>
     <Container>
