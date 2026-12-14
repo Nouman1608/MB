@@ -79,6 +79,12 @@
     }
   ],
 
+  // D-570 -- where a copy of each enquiry is sent (the school portal's admissions list). Nothing
+  // is sent until the PORTAL_INTAKE_SECRET secret is also set.
+  "vars": {
+    "PORTAL_INTAKE_URL": "https://portal.learnersacademy.com.pk/api/intake/leads"
+  },
+
   // D-125 -- daily refresh of the D1 snapshot store from the live Search
   // Console API (functions/_lib/gsc-refresh.ts's runGscRefresh, also
   // reachable manually via the dashboard's "Refresh now" button, POST
