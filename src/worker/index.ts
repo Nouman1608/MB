@@ -72,6 +72,9 @@ interface Env {
   ADMIN_API_KEY?: string;
   /** D-561 -- GA4 Measurement Protocol secret for the one trial_booked event per confirmed booking. */
   GA4_API_SECRET?: string;
+  /** D-570 -- copies enquiries to the school's portal. The URL is in wrangler.jsonc, the secret is set by the owner. */
+  PORTAL_INTAKE_URL?: string;
+  PORTAL_INTAKE_SECRET?: string;
 }
 
 /**
@@ -143,7 +146,7 @@ function renamedResourcePath(pathname: string): string | null {
 const APEX_HOST = 'marlbridge.com';
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
 
     // Nov 2026 SEO audit (B1): resource slugs renamed because they broke the
@@ -172,7 +175,8 @@ export default {
     // `trailingSlash: 'always'`, so a form action can legitimately arrive
     // either way depending on how it was authored.
     if (pathname === ENQUIRY_PATH || pathname === `${ENQUIRY_PATH}/`) {
-      if (request.method === 'POST') return onRequestPost({ request, env });
+      // D-570 -- waitUntil lets the copy to the portal finish after the visitor has the answer.
+      if (request.method === 'POST') return onRequestPost({ request, env, waitUntil: ctx && ((work) => ctx.waitUntil(work)) });
       if (request.method === 'GET') return onRequestGet();
       return new Response(
         JSON.stringify({ ok: false, message: 'Method not allowed.' }),
