@@ -42,8 +42,9 @@ Eligibility is not assignment: nobody has accepted this page until a record exis
 - QA-0012 (2026-11-18, ai-assisted, AI-assisted (Claude Code)) — **stale: the page has changed since**
 - QA-0013 (2026-11-18, ai-assisted, AI-assisted (Claude Code)) — **stale: the page has changed since**
 - QA-0014 (2026-11-18, ai-assisted, AI-assisted (Claude Code)) — **stale: the page has changed since**
+- QA-0021 (2026-12-14, ai-assisted, AI-assisted (Claude Code))
 
-Open findings in QA-0014 (an AI-assisted finding is a lead to check, not a conclusion):
+Open findings in QA-0021 (an AI-assisted finding is a lead to check, not a conclusion):
 
 - None.
 

@@ -38,8 +38,9 @@ Eligibility is not assignment: nobody has accepted this page until a record exis
 - QA-0007 (2026-11-17, ai-assisted, AI-assisted (claude-fable-5-2)) — **stale: the page has changed since**
 - QA-0016 (2026-11-22, ai-assisted, AI-assisted (claude-fable-5-2)) — **stale: the page has changed since**
 - QA-0019 (2026-11-22, ai-assisted, AI-assisted (claude-fable-5-2)) — **stale: the page has changed since**
+- QA-0020 (2026-12-14, ai-assisted, AI-assisted (Claude Code))
 
-Open findings in QA-0019 (an AI-assisted finding is a lead to check, not a conclusion):
+Open findings in QA-0020 (an AI-assisted finding is a lead to check, not a conclusion):
 
 - **F12** check 6, advisory — Figure "From a solution to a number of ions": The image rounds the intermediate value to 3.0 x 10^22 NaCl units before doubling, while the text carries 3.01 x 10^22 and rounds once at the end. The final answer is the same. _Evidence:_ Image a-level-aqa-chemistry-relative-mass-and-the-mole--03-solution-to-ions.webp viewed 17 Nov 2026; page Worked example 2, steps 3 and 4.
 
