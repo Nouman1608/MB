@@ -99,6 +99,16 @@ export function versionFor(board: string, qualification: string, subject: string
   return (series ? candidates.find((v) => v.syllabusSeries === series) : undefined) ?? candidates.find((v) => v.status === 'current');
 }
 
+// An edition notice links to the new PDF separately. The citation beside
+// the page's alignment statement must instead match the edition it names.
+export function resourceSpecification(s: import('../../data/academic/syllabuses').Syllabus, series?: string) {
+  if (!s.revisedEdition || !series) return s;
+  const edition = versionFor(s.boardSlug, s.qualificationSlug, s.subjectSlug, [s.code], series);
+  return edition?.syllabusSeries === series && edition.sourceUrl
+    ? { ...s, officialUrl: edition.sourceUrl }
+    : s;
+}
+
 const byNumber = (a: { number: string }, b: { number: string }) => {
   const pa = a.number.split('.').map(Number), pb = b.number.split('.').map(Number);
   return (pa[0] - pb[0]) || ((pa[1] ?? 0) - (pb[1] ?? 0));

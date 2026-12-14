@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { syllabusPointsFor, topicRowSuffix, topicContextText } from '../syllabus-points.ts';
+import { syllabusFor } from '../../../data/academic/syllabuses.ts';
+import { resourceSpecification, syllabusPointsFor, topicRowSuffix, topicContextText } from '../syllabus-points.ts';
 
 const chem = (syllabusTopics, extra = {}) => syllabusPointsFor({ boards: ['cambridge'], subject: 'chemistry', syllabusCodes: ['0620'], syllabusTopics, ...extra });
 const ig = (topic, subtopic, coverage) => ({ qualification: 'igcse', topic, ...(subtopic ? { subtopic } : {}), ...(coverage ? { coverage } : {}) });
@@ -132,4 +133,22 @@ test('D-554: unnumbered subtopics of one topic are all listed, not deduplicated 
     ig('storage-devices-and-media', 'storage-devices-0417'), ig('storage-devices-and-media', 'storage-media-0417'),
   ] });
   assert.deepEqual(g.points.map((p) => p.name), ['Storage devices', 'Storage media']);
+});
+
+test('Economics citations match the study edition while notices keep the revised PDF', () => {
+  for (const [qualification, code, series, oldId, newId] of [
+    ['igcse', '0455', 'For examination in 2026', '697154', '718148'],
+    ['o-level', '2281', '2026', '697295', '718206'],
+  ]) {
+    const course = syllabusFor('cambridge', qualification, 'economics', [code]);
+    const base = 'https://www.cambridgeinternational.org/Images/';
+    const current = base + newId + '-2027-2029-syllabus.pdf';
+    const study = resourceSpecification(course, series);
+    assert.equal(study.officialUrl, base + oldId + '-2026-syllabus.pdf');
+    assert.equal(study.revisedEdition.url, current);
+    assert.equal(course.officialUrl, current);
+    for (const other of [undefined, '2027-2029', 'unrecognised']) {
+      assert.equal(resourceSpecification(course, other).officialUrl, current);
+    }
+  }
 });
