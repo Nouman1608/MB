@@ -1,5 +1,5 @@
 ---
-title: "O Level tuition in Lahore: online or in person?"
+title: "O Level classes: online or in person?"
 excerpt: "Families in Lahore can choose classes at the academy or live online with the same teachers; families elsewhere in Pakistan learn online. How the two compare, and how to decide."
 author: "marlbridge-academic-team"
 reviewer: "nouman-ahmed"
@@ -11,23 +11,27 @@ subjects: []
 levels: ["o-levels", "igcse", "a-levels"]
 featured: false
 tags: ["O Level", "Lahore", "Pakistan", "online tuition", "Cambridge"]
-seoTitle: "O Level Tuition in Lahore: Online or In Person?"
-seoDescription: "Cambridge O Level tuition in Lahore at our Al-Kabir Town academy or live online across Pakistan: how the two formats compare, fees, subjects and the free trial."
+seoTitle: "O Level Classes: Online or In Person? How to Choose"
+seoDescription: "How online and in-person Cambridge O Level classes compare: same teachers, same fees, class recordings and a free trial, with campus classes in Lahore."
 ---
 
 Cambridge O Level in Pakistan is examined in the May/June and October/November series, often
 in several subjects at once, and many families look for extra help in one or two of them. In Lahore the
 first question is often practical: should the classes be at an academy, or online at home?
-At Marlbridge the answer can be either, with the same teachers.
+At Marlbridge the answer can be either, with the same teachers. Marlbridge is the international
+branch of Learners Academy; families in Pakistan can also go straight to its
+[O Level tuition in Lahore](https://learnersacademy.com.pk/o-level-tuition-lahore/) page.
 
 ## The two options
 
-**In person, in Lahore.** Classes are taught at the Learners Academy campus, Commercial 17/18,
-Block B, Al-Kabir Town, Lahore. Marlbridge is the international branch of Learners Academy.
+**In person, in Lahore.** Learners Academy has two campuses in Lahore:
+
+- **Bahria Town campus:** 63 Commercial, Umer Block, Main Boulevard, Bahria Town, Lahore, Punjab 53720
+- **Al-Kabir Town campus:** Commercial 17/18, Block B, Al-Kabir Town, Lahore
 
 **Live online, anywhere in Pakistan.** Students in Karachi, Islamabad, Rawalpindi, Faisalabad
-or elsewhere join the same teachers live online. Online classes are live, not recorded, and
-are priced the same as classes at the academy.
+or elsewhere join the same teachers live online. Online classes are live, class recordings are
+included, and they are priced the same as classes at the academy.
 
 Class times for both are agreed with you before the first class. Pakistan is on UTC+5 all year,
 with no clock changes, so the time is the same in Lahore, Karachi and Islamabad.

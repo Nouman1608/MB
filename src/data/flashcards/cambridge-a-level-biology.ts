@@ -66,7 +66,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: '9700',
   syllabusSeries: 'For examination in 2025, 2026 and 2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Cell structure
@@ -356,6 +356,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How do stomata open?', b: 'Proton pumps (ATP) pump H⁺ out of guard cells; K⁺ channels open and K⁺ diffuses in. Water potential falls and water enters by osmosis. The turgid guard cells bend, because of their uneven walls, and the stoma opens.' },
       { n: 3, f: 'How does abscisic acid (ABA) close stomata?', b: 'Under water stress ABA binds receptors on guard cell membranes. Ca²⁺ enters as a second messenger and proton pumps are inhibited. K⁺ and anions leave, water potential rises, water leaves by osmosis, and the flaccid guard cells close the stoma.' },
       { n: 4, f: 'Features of guard cells', b: 'Thick inner wall next to the pore and thin outer wall; radial cellulose microfibrils; proton pumps, K⁺ channels, chloroplasts and mitochondria.' },
+      { n: 5, f: 'Daily rhythm of stomatal opening', b: 'Stomata open by day and close at night on a cycle of about 24 hours, and may start to open before dawn. The rhythm continues for a while in constant light or darkness, showing an internal timing mechanism.', src: 'cambridge-a-level-biology-9700-homeostasis-in-plants-revision-notes' },
     ]),
 
     // 15 Control and coordination
@@ -375,6 +376,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How does auxin cause cell elongation?', b: 'Auxin stimulates proton pumps, so H⁺ is pumped into the cell wall and acidifies it. Expansins loosen the cellulose; water enters by osmosis and the cell elongates.' },
       { n: 3, f: 'Role of gibberellin in seed germination', b: 'The embryo releases gibberellin, which acts on the aleurone layer: DELLA proteins are broken down, the amylase gene is transcribed, and amylase hydrolyses starch in the endosperm to maltose for the embryo.' },
       { n: 4, f: 'Auxin vs gibberellin', b: 'Auxin: elongation by acid loosening of cell walls.\nGibberellin: germination (and stem elongation) by removing DELLA proteins so genes are transcribed.' },
+      { n: 5, f: 'Why must a Venus fly trap be stimulated twice before it closes?', b: 'A second stimulation within a short time is needed, which prevents closure by raindrops or debris. Each closure is costly and the trap reopens only slowly.', src: 'cambridge-a-level-biology-9700-control-and-coordination-in-plants-cambridge-revision-notes' },
     ]),
 
     // 16 Inheritance
@@ -426,6 +428,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'How can DNA sequence data show relationships between species?', b: 'Compare the base sequence of the same gene. Fewer differences means a more recent common ancestor (more closely related). If mutations build up at a roughly steady rate, the number of differences estimates the time since divergence.' },
       { n: 3, f: 'Allopatric vs sympatric speciation', b: 'Allopatric: populations separated by a geographical barrier (mountains, sea).\nSympatric: isolation in the same area, by ecological or behavioural differences (food, breeding time, courtship).' },
       { n: 4, f: 'Steps in speciation after isolation', b: 'No gene flow between populations → different mutations, selection pressures and drift → gene pools diverge → the populations can no longer interbreed to produce fertile offspring.' },
+      { n: 5, f: 'Limitations of using DNA sequence differences to judge relationships', b: 'Short sections may not represent the genome; mutation rates differ between genes and lineages; a position can mutate twice, hiding a change; and one individual per species ignores variation within a species.', src: 'cambridge-a-level-biology-9700-evolution-revision-notes' },
     ]),
 
     // 18 Classification, biodiversity and conservation
@@ -479,6 +482,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: 'Herbicide-resistant soybean: benefit', b: 'Fields can be sprayed with herbicide to kill weeds without harming the crop, reducing competition and raising yield.' },
       { n: 3, f: 'Bt cotton: gene added and benefit', b: 'The Bt toxin gene from Bacillus thuringiensis. Insect larvae that eat the plant are killed, so less insecticide is needed and yield is higher.' },
       { n: 4, f: 'Environmental and social concerns about GM crops', b: 'Gene flow to wild relatives; herbicide-resistant weeds; insects resistant to Bt toxin; harm to non-target species; seed costs for poorer farmers; control by a few companies; consumer concern.' },
+      { n: 5, f: 'How is the risk from GM salmon escaping into the wild reduced?', b: 'The fish are sterile females farmed in land-based tanks, so any that escape cannot breed with or compete with wild salmon, and the growth hormone gene does not spread into wild populations.', src: 'cambridge-a-level-biology-9700-genetically-modified-organisms-in-agriculture-cambridge-revision-notes' },
     ]),
   ],
 };

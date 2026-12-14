@@ -234,7 +234,7 @@ When you are asked to record results, a tally table with a total row and a relat
 
 <!-- marlbridge-diagram:math-b78-ocr-relative-frequency-bolts -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b78-ocr-relative-frequency-bolts.svg" aria-label="Open full-size diagram: math-b78-ocr-relative-frequency-bolts"><img src="/public/images/learning/mathematics/math-b78-ocr-relative-frequency-bolts.svg" width="1528" height="940" alt="A test sample of 500 bolts with 18 faulty gives estimated probability 0.036; scaling that proportion to 3000 predicts 108 faulty bolts." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b78-ocr-relative-frequency-bolts.svg" aria-label="Open full-size diagram: math-b78-ocr-relative-frequency-bolts"><img src="/images/learning/mathematics/math-b78-ocr-relative-frequency-bolts.svg" width="1528" height="940" alt="A test sample of 500 bolts with 18 faulty gives estimated probability 0.036; scaling that proportion to 3000 predicts 108 faulty bolts." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A test sample of 500 bolts with 18 faulty gives estimated probability 0.036; scaling that proportion to 3000 predicts 108 faulty bolts.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b78-ocr-relative-frequency-bolts -->

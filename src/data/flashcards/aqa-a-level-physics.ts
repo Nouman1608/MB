@@ -40,6 +40,11 @@ const NUC = 'aqa-a-level-physics-nuclear-physics-revision-notes';
 const AST = 'aqa-a-level-physics-astrophysics-revision-notes';
 const MED = 'aqa-a-level-physics-medical-physics-revision-notes';
 const ELN = 'aqa-a-level-physics-electronics-revision-notes';
+const EST = 'aqa-a-level-physics-7408-estimation-of-physical-quantities-revision-notes';
+const FLDS = 'aqa-a-level-physics-7408-fields-revision-notes';
+const BIOM = 'aqa-a-level-physics-7408-biological-measurement-revision-notes';
+const ADS = 'aqa-a-level-physics-7408-analogue-and-digital-signals-revision-notes';
+const ASP = 'aqa-a-level-physics-7408-analogue-signal-processing-revision-notes';
 
 export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
   boardSlug: 'aqa',
@@ -48,7 +53,7 @@ export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
   syllabusCode: '7408',
   syllabusSeries: 'For first teaching 2015',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hassan', reviewedOn: '2026-11-05' },
   cards: [
     // 3.1 Measurements and their errors
@@ -76,6 +81,7 @@ export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Order of magnitude of 2.9 × 10⁴, and of 8 × 10⁵', b: '2.9 × 10⁴ → 10⁴.\n8 × 10⁵ → 10⁶ (8 is above 3.16).' },
       { n: 3, f: 'Steps for a derived estimate', b: 'Split the quantity into parts you can estimate, state each assumption, convert to SI units, combine using the physics, then round to the nearest order of magnitude and check it is sensible.' },
       { n: 4, f: 'Estimate the kinetic energy of a sprinter to the nearest order of magnitude', b: 'm ≈ 80 kg, v ≈ 10 m s⁻¹.\nEk = ½mv² = 0.5 × 80 × 10² = 4 × 10³ J, so the order of magnitude is 10⁴ J.' },
+      { n: 5, f: 'Two values differ by three orders of magnitude. What does that mean?', b: 'One value is about 10³, that is about 1000, times the other. For example a family car (about 10³ kg) is three orders of magnitude heavier than a 1 kg bag of sugar.', src: EST },
     ]),
 
     // 3.2 Particles and radiation
@@ -196,6 +202,8 @@ export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Force field', b: 'A region in which a body experiences a non-contact force.', src: FLD },
       { n: 2, f: 'What produces gravitational, electric and magnetic fields?', b: 'Gravitational: mass. Electric: static charge. Magnetic: moving charge.' },
       { n: 3, f: 'Gravitational vs electrostatic fields: one similarity and one difference', b: 'Similar: both obey inverse-square laws and use field lines, potential and equipotential surfaces.\nDifferent: masses always attract; charges can attract or repel.' },
+      { n: 4, f: 'What do field lines show, and what do they look like in a uniform field?', b: 'The arrow shows the direction of the force on a test object, and the density of the lines shows the field strength; lines never cross. In a uniform field they are parallel and equally spaced.', src: FLDS },
+      { n: 5, f: 'Equipotential surfaces: what they are and how they relate to field lines', b: 'Surfaces of equal potential, perpendicular to the field lines; no work is done moving along one. In a radial field they are concentric spheres, further apart going outwards for equal steps of potential.', src: FLDS },
     ]),
     ...sub('fields-and-their-consequences', 'gravitational-fields-aqa-alevel', '3.7.2', [
       { n: 1, f: 'Newton\'s law of gravitation and field strength in a radial field', b: 'F = Gm₁m₂/r².\ng = F/m; for a radial field g = GM/r², with r measured from the centre of mass.' },
@@ -302,6 +310,8 @@ export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'How is an ECG obtained?', b: 'Electrodes on the limbs and chest; skin cleaned and a conducting gel used for low-resistance contact. A high-gain amplifier with high input impedance amplifies the signal, about 1 mV, for display.' },
       { n: 2, f: 'ECG waveform: what do the P wave, QRS complex and T wave show?', b: 'P: atrial depolarisation.\nQRS: ventricular depolarisation (the largest).\nT: ventricular repolarisation.', src: MED },
       { n: 3, f: 'Why is the QRS complex the largest part of the ECG?', b: 'It comes from the ventricles depolarising and contracting, and the ventricles have the most muscle.' },
+      { n: 4, f: 'Why does an ECG amplifier need a high input impedance and a differential input?', b: 'High input impedance: the skin contact resistance and amplifier input form a potential divider, so most of the p.d. appears across the amplifier. Differential input: interference common to both electrodes, such as mains hum, cancels.', src: BIOM },
+      { n: 5, f: 'An ECG trace at 25 mm s⁻¹ has R peaks 20 mm apart. Find the heart rate', b: 'Period T = 20 mm ÷ 25 mm s⁻¹ = 0.80 s. Heart rate = 60 ÷ 0.80 = 75 beats per minute.', src: BIOM },
     ]),
     ...sub('medical-physics-aqa-alevel', 'non-ionising-imaging-aqa-alevel', '3.10.4', [
       { n: 1, f: 'Acoustic impedance and the fraction of ultrasound reflected at a boundary', b: 'Z = ρc.\nI_r/I_i = ((Z₂ − Z₁)/(Z₂ + Z₁))².' },
@@ -393,12 +403,14 @@ export const DECK_AQA_A_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Pulse code modulation (PCM)', b: 'Each sample is sent as a binary code.', src: ELN },
       { n: 3, f: 'Number of levels and step size for an 8-bit ADC with a 0–5.0 V input', b: 'Levels = 2⁸ = 256.\nStep size = 5.0 ÷ 256 ≈ 0.020 V (19.5 mV).' },
       { n: 4, f: 'Effect of more bits and a faster sampling rate', b: 'Better quality (finer quantisation, follows faster changes) but more data. The highest frequency reproduced is about half the sampling rate.' },
+      { n: 5, f: 'A signal has a highest frequency of 20 kHz. Find the minimum sampling rate and the data rate at 16 bits per sample', b: 'Minimum sampling rate = 2 × 20 kHz = 40 kHz. Data rate = 40 000 × 16 = 640 000 bit s⁻¹ for one channel.', src: ADS },
     ]),
     ...sub('electronics-aqa-alevel', 'analogue-signal-processing-aqa-alevel', '3.13.3', [
       { n: 1, f: 'Resonant frequency of an LC circuit', b: 'f₀ = 1/(2π√(LC)).' },
       { n: 2, f: 'Q factor of an LC filter', b: 'Q = f₀/f_B, where f_B is the bandwidth between the 50% energy points. High Q gives a narrow peak.' },
       { n: 3, f: 'Ideal op-amp', b: 'Infinite open-loop gain and infinite input resistance. Connections: supply rails, V₊, V₋ and output.', src: ELN },
       { n: 4, f: 'Op-amp as a comparator', b: 'V_out = A_OL(V₊ − V₋). Output goes to positive saturation when V₊ > V₋ and negative saturation when V₋ > V₊.', src: ELN },
+      { n: 5, f: 'Find the capacitance for an LC circuit with f₀ = 1.0 kHz and L = 10 mH', b: 'C = 1/(4π²f₀²L) = 1/(4π² × (1.0 × 10³)² × 0.010) ≈ 2.5 × 10⁻⁶ F (2.5 µF).', src: ASP },
     ]),
     ...sub('electronics-aqa-alevel', 'operational-amplifier-aqa-alevel', '3.13.4', [
       { n: 1, f: 'Inverting vs non-inverting amplifier', b: 'Inverting: gain −R_f/R_in; low input resistance.\nNon-inverting: gain 1 + R_f/R₁; very high input resistance.', src: ELN },

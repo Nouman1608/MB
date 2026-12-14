@@ -9,30 +9,33 @@
     "repositoryVerification": "A check of the page against its official specification recorded in docs/reports/academic-review/pending-review-*.json. Not a teacher review and not a sign-off."
   },
   "totals": {
-    "resources": 18318,
+    "resources": 18391,
     "reviewStatus": {
       "archived": 27,
-      "reviewed": 18291
+      "draft": 9,
+      "review-pending": 33,
+      "reviewed": 18322
     },
     "outcome": {
       "ARCHIVED": 23,
       "REPO_PARTIAL_UNVERIFIABLE": 154,
-      "REPO_VERIFIED": 588,
+      "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17510
+      "TEACHER_CREDITED": 17542,
+      "UNVERIFIED": 42
     },
     "structuralValidation": {
-      "PASS": 17708,
-      "WARN": 610
+      "PASS": 17771,
+      "WARN": 620
     },
-    "withVerificationRecord": 785,
+    "withVerificationRecord": 784,
     "withSpecCheck": 0,
     "correctedInThisProgramme": 48,
-    "pendingWithoutReviewer": 0
+    "pendingWithoutReviewer": 33
   },
   "integrity": [],
   "rowsFile": "docs/reports/academic-review/ledger.csv",
-  "rowCount": 18318,
+  "rowCount": 18391,
   "columns": [
     "filename",
     "slug",

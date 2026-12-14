@@ -246,7 +246,7 @@ Some fractions give a decimal that repeats. 5/12 = 0.41666... because the remain
 
 <!-- marlbridge-diagram:math-b79-ocr-recurring-decimal-fraction -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b79-ocr-recurring-decimal-fraction.svg" aria-label="Open full-size diagram: math-b79-ocr-recurring-decimal-fraction"><img src="/public/images/learning/mathematics/math-b79-ocr-recurring-decimal-fraction.svg" width="1528" height="940" alt="Aligned decimal equations show why subtracting 100x−x removes the repeating tail and gives 10/33." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b79-ocr-recurring-decimal-fraction.svg" aria-label="Open full-size diagram: math-b79-ocr-recurring-decimal-fraction"><img src="/images/learning/mathematics/math-b79-ocr-recurring-decimal-fraction.svg" width="1528" height="940" alt="Aligned decimal equations show why subtracting 100x−x removes the repeating tail and gives 10/33." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Aligned decimal equations show why subtracting 100x−x removes the repeating tail and gives 10/33.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b79-ocr-recurring-decimal-fraction -->

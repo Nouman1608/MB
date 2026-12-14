@@ -104,7 +104,7 @@ export const metaDescription = (description: string, maxLength = META_DESCRIPTIO
   // 1. Whole sentences: last ". " / "! " / "? " inside the window. A full stop
   //    after a digit or a single capital (e.g. "Sir A. Khan", "1.") is not a stop.
   let cut = -1;
-  for (const m of window.matchAll(/[.!?](?=\s)/g)) {
+  for (const m of window.matchAll(/[.!?\u0964\u06D4\u061F](?=\s)/g)) {
     const i = m.index ?? 0;
     if (/[A-Z]$|\d$|(?:Mr|Mrs|Ms|Dr|Prof|St|vs|e\.g|i\.e)$/.test(window.slice(0, i))) continue;
     if (i + 1 <= maxLength) cut = i + 1;

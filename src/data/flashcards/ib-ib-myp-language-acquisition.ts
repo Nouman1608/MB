@@ -24,7 +24,7 @@
  *   The syllabus record is not tiered, so no card carries a tier.
  *   Almost every card is authored (origin 'authored'): the only candidates that
  *   scripts/flashcard-candidates.mjs lists are worked-example fragments, not
- *   term/definition pairs. A few cards in the criterion B and C blocks restate
+ *   term/definition pairs. A few cards in the criterion A to D blocks restate
  *   that criterion's own revision-notes page and name it as `src`.
  *
  * Plain text only (see types.ts).
@@ -68,7 +68,7 @@ export const DECK_IB_IB_MYP_LANGUAGE_ACQUISITION: FlashcardDeck = {
   syllabusCode: 'MYP Language Acquisition',
   syllabusSeries: 'From 2020 (first eAssessment May 2023/November 2023)',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   // Old id -> new id for every card in the deck as it stood before the criteria were itemised,
   // so progress saved before the change follows each card. Cards whose id did not change map to themselves.
   idMigration: {
@@ -126,6 +126,7 @@ export const DECK_IB_IB_MYP_LANGUAGE_ACQUISITION: FlashcardDeck = {
       { n: 2, f: 'What does criterion A (Listening) assess?', b: 'Interpreting and constructing meaning from spoken multimodal text, including how images and other spatial aspects work with the speech to convey ideas, values and attitudes.' },
       { n: 3, f: 'Explicit versus implicit information, and what is a distractor?', b: 'Explicit: stated directly. Implicit: suggested, so you infer it from evidence. A distractor sounds like an answer but is not the right one, such as an old time that a speaker then corrects.' },
       { n: 4, f: 'How should you approach a listening task?', b: 'Before: read every question, underline key words and predict answer types. First listen: gist and explicit facts, mark doubts with "?". Second listen: check doubts, listen for corrections, note tone and what the visuals add.' },
+      { n: 5, f: 'Speech and image in a listening text: reinforce, add or contrast?', b: 'Reinforce: the image shows what is said. Add: the image gives information the speaker never says. Contrast: image and speech seem to disagree, which can create humour or criticism.', src: 'ib-myp-language-acquisition-criterion-a-listening-revision-notes' },
     ]),
 
     // 4 Assessment criteria: B Reading
@@ -151,6 +152,8 @@ export const DECK_IB_IB_MYP_LANGUAGE_ACQUISITION: FlashcardDeck = {
       { n: 1, f: 'What does criterion D (Writing) assess?', b: 'Using language suited to audience and purpose (formal and informal, social and academic registers), and applying understanding of language, form, mode and medium to express ideas.' },
       { n: 2, f: 'Cohesion versus coherence in writing', b: 'Cohesion: language that links sentences and paragraphs (connectives, reference words).\nCoherence: whether the ideas make sense in a logical order. A text can use many connectives and still be incoherent.' },
       { n: 3, f: 'How do you decode a writing prompt?', b: 'PATS: purpose, audience, text type, stimulus. Choose the register from the audience, mine the stimulus for 3–4 ideas (including what the image adds), plan one job per paragraph, then check verbs, agreement, spelling and register.' },
+      { n: 4, f: 'Form, mode and medium in a writing task', b: 'Form is the text type and its conventions, such as an email or blog. Mode is how meaning is carried: words, images, layout, sound. Medium is the channel: print, screen or social media.', src: 'ib-myp-language-acquisition-criterion-d-writing-revision-notes' },
+      { n: 5, f: 'How do you use a writing stimulus without copying it?', b: 'Rework its facts in your own words for your purpose and reader. "Free entry. Open 9–5." becomes "You won\'t need to pay anything, and it\'s open all day, so we could go after lunch."', src: 'ib-myp-language-acquisition-criterion-d-writing-revision-notes' },
     ]),
 
     // 5 MYP eAssessment structure and proficiency levels

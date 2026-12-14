@@ -200,7 +200,7 @@ Sum = 1.63386. Estimate = 0.5 × 1.63386 = **0.817** (3 d.p.). The exact value i
 
 <!-- marlbridge-diagram:math-b68-oxfordaqa-simpsons-rule-four-strips -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b68-oxfordaqa-simpsons-rule-four-strips.svg" aria-label="Open full-size diagram: math-b68-oxfordaqa-simpsons-rule-four-strips"><img src="/public/images/learning/mathematics/math-b68-oxfordaqa-simpsons-rule-four-strips.svg" width="1528" height="940" alt="Curve y=x/(x²+1) with four strips, source ordinates, and paired quadratic approximations illustrating Simpson’s rule; estimate 0.808 compared with exact 0.805." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b68-oxfordaqa-simpsons-rule-four-strips.svg" aria-label="Open full-size diagram: math-b68-oxfordaqa-simpsons-rule-four-strips"><img src="/images/learning/mathematics/math-b68-oxfordaqa-simpsons-rule-four-strips.svg" width="1528" height="940" alt="Curve y=x/(x²+1) with four strips, source ordinates, and paired quadratic approximations illustrating Simpson’s rule; estimate 0.808 compared with exact 0.805." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Curve y=x/(x²+1) with four strips, source ordinates, and paired quadratic approximations illustrating Simpson’s rule; estimate 0.808 compared with exact 0.805.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b68-oxfordaqa-simpsons-rule-four-strips -->

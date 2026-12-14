@@ -16,8 +16,10 @@
  * ids are `4-<n>`. Ids are permanent: add a card with the next unused n in its
  * block, never renumber.
  *
- * Written from Marlbridge's 4EA1 study guides and revision notes; no
- * revision-notes page maps to a single section, so every card is authored.
+ * Written from Marlbridge's 4EA1 study guides and revision notes. The original
+ * cards are all authored; the Component 3 cards added on 2026-12-13 (505, 604,
+ * 605) restate the assignment revision notes, which map to their sections,
+ * and carry `src` (origin 'revision-notes').
  * Not tiered.
  * Plain text only (see types.ts).
  */
@@ -49,6 +51,8 @@ const topicOnly = (topic: string, number: string, specs: Spec[]): Flashcard[] =>
 const C1 = 'component-1-non-fiction-texts-and-transactional-writing-4ea1';
 const C2 = 'component-2-poetry-and-prose-texts-and-imaginative-writing-4ea1';
 const C3 = 'component-3-poetry-and-prose-texts-and-imaginative-writing-nea-4ea1';
+const C3A = 'edexcel-igcse-english-language-4ea1-assignment-a-poetry-and-prose-texts-revision-notes';
+const C3B = 'edexcel-igcse-english-language-4ea1-assignment-b-imaginative-writing-revision-notes';
 
 export const DECK_EDEXCEL_IGCSE_ENGLISH_LANGUAGE: FlashcardDeck = {
   boardSlug: 'edexcel',
@@ -59,7 +63,7 @@ export const DECK_EDEXCEL_IGCSE_ENGLISH_LANGUAGE: FlashcardDeck = {
   syllabusCode: '4EA1',
   syllabusSeries: 'For first teaching 2016 (Issue 7, August 2025)',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Component 1 -- Section A Non-fiction texts
     ...sub(C1, 'section-a-non-fiction-texts-4ea1', '', [
@@ -106,12 +110,15 @@ export const DECK_EDEXCEL_IGCSE_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 502, f: 'What does Component 3 Assignment A require?', b: 'A written response of about 1,200 words (advisory) on three or more Part 2 Anthology texts, including at least one poem and one prose text. AO1 12 marks, AO2 18 marks.' },
       { n: 503, f: 'How should Assignment A\'s texts be handled?', b: 'Choose them around one clear, statable idea and discuss them together, not as three separate mini-essays.' },
       { n: 504, f: 'Which assessment objectives does Component 3 test?', b: 'The same as Component 2: AO1 and AO2 in Assignment A, AO4 and AO5 in Assignment B.' },
+      { n: 505, f: 'How do you test whether a focus will work for Assignment A?', b: 'Check that it is central to all three texts, that each writer presents it differently, and that different methods shape it, giving AO2 range. If not, change a text or narrow the focus.', src: C3A },
     ]),
     // 3 Component 3 (non-examined) -- Assignment B
     ...sub(C3, 'assignment-b-imaginative-writing-4ea1', '', [
       { n: 601, f: 'What does Component 3 Assignment B require?', b: 'A single piece of imaginative writing to narrate, describe or entertain, about 700 words (advisory), marked on AO4 and AO5.' },
       { n: 602, f: 'Why is the 700-word guide for Assignment B worth respecting?', b: 'The length is deliberately short: going far over it typically weakens control and precision rather than adding marks.' },
       { n: 603, f: 'What is a cyclical structure in a story?', b: 'Ending where the story began, with a returning image, place or line. It gives a sense of completeness and can show how a character has (or has not) changed.' },
+      { n: 604, f: 'How are the Assignment B marks split, and what teacher feedback is allowed?', b: 'AO4 18 marks and AO5 12 marks. The teacher may give only general suggestions at the draft stage; you make all the corrections, and there is no rewriting after marking.', src: C3B },
+      { n: 605, f: 'What types of task can be set for Assignment B?', b: 'A given opening line (perhaps from an Anthology text), a given closing line, a continuation of a character\'s story, a title, a real or imagined experience, or a response to an image.', src: C3B },
     ]),
 
     // 4 Spoken Language Endorsement

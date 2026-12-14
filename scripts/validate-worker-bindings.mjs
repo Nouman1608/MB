@@ -53,6 +53,8 @@ const PENDING_SECRETS = new Set([
   'ADMIN_API_KEY',
   // D-561 -- GA4 trial_booked on a confirmed booking; without it nothing is sent.
   'GA4_API_SECRET',
+  // D-570 -- signs the copy of each enquiry sent to the portal; without it nothing is sent.
+  'PORTAL_INTAKE_SECRET',
 ]);
 
 const stripJsonc = (s) =>

@@ -217,7 +217,7 @@ So tan α = 1 or tan α = 3, giving α = **45°** or α = **71.6°** (1 d.p.). T
 
 <!-- marlbridge-diagram:math-b66-oxfordaqa-projectile-wall-clearance -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b66-oxfordaqa-projectile-wall-clearance.svg" aria-label="Open full-size diagram: math-b66-oxfordaqa-projectile-wall-clearance"><img src="/public/images/learning/mathematics/math-b66-oxfordaqa-projectile-wall-clearance.svg" width="1528" height="940" alt="A parabolic trajectory for a ball launched at 22 m/s and 30° crosses a 4 m wall 32 m from the launch point at height 4.65 m, clearing it by 0.65 m while descending." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b66-oxfordaqa-projectile-wall-clearance.svg" aria-label="Open full-size diagram: math-b66-oxfordaqa-projectile-wall-clearance"><img src="/images/learning/mathematics/math-b66-oxfordaqa-projectile-wall-clearance.svg" width="1528" height="940" alt="A parabolic trajectory for a ball launched at 22 m/s and 30° crosses a 4 m wall 32 m from the launch point at height 4.65 m, clearing it by 0.65 m while descending." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A parabolic trajectory for a ball launched at 22 m/s and 30° crosses a 4 m wall 32 m from the launch point at height 4.65 m, clearing it by 0.65 m while descending.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b66-oxfordaqa-projectile-wall-clearance -->

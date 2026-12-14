@@ -10,8 +10,8 @@
  *               only" marks on Marlbridge's own 4MA1 revision notes. Foundation
  *               candidates can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 4MA1, or a term in the page's
- *               key-words table); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 4MA1, or a term, fact or
+ *               worked example on the page); origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths. Column vectors are written
  * (x, y), as on the 4MA1 vectors notes.
@@ -64,7 +64,7 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
   syllabusSeries: 'Specification Issue 2, November 2017',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Numbers and the number system
@@ -151,6 +151,7 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Why type brackets when squaring a negative number on a calculator?', b: 'Without brackets the calculator works out −3² = −9. With brackets, (−3)² = 9.' },
       { n: 3, f: 'Interpret the display 2.25 as a time, and 14.7 as money in pounds', b: '2.25 hours = 2 h 15 min (0.25 × 60 = 15).\n14.7 → £14.70 (money to 2 decimal places).' },
       { n: 4, f: 'A calculator shows 4.6E+05. How do you write it?', b: '4.6 × 10⁵ (not 4.6⁵). Always write proper standard form notation.' },
+      { n: 5, f: 'Why must you bracket a fractional power on a calculator? Evaluate 32^(2/5).', b: 'Type 32 ^ (2 ÷ 5), which gives 4. Without the bracket the calculator works out 32 ^ 2 ÷ 5 = 204.8, squaring first and then dividing by 5.', src: 'edexcel-igcse-mathematics-4ma1-electronic-calculators-revision-notes' },
     ]),
 
     // 2 Equations, formulae and identities
@@ -182,6 +183,7 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Solve 6 − (x − 4) = 2x + 1', b: '6 − x + 4 = 2x + 1 (the minus changes both signs in the bracket)\n10 − x = 2x + 1\n9 = 3x, so x = 3' },
       { n: 3, f: 'Solve (x + 2)/4 = (x − 1)/3', b: 'Multiply both sides by 12: 3(x + 2) = 4(x − 1)\n3x + 6 = 4x − 4\nx = 10' },
       { n: 4, f: 'Angles on a straight line are 2y°, (3y + 20)° and (y − 8)°. Find y.', b: '2y + 3y + 20 + y − 8 = 180\n6y + 12 = 180, so y = 28.\nThe angles are 56°, 104° and 20°.' },
+      { n: 5, f: 'Solve x/4 + x/6 = 5', b: 'Multiply every term by 12, the LCM of 4 and 6: 3x + 2x = 60, so 5x = 60 and x = 12. Check: 12/4 + 12/6 = 3 + 2 = 5.', src: 'edexcel-igcse-mathematics-4ma1-linear-equations-revision-notes' },
     ]),
     ...sub(T2, 'proportion-edexcel-igcse-maths', '2.5', [
       { n: 1, f: 'Constant of proportionality', b: 'The number k. It is the same for every pair of values.', u: true, src: PROP },
@@ -260,18 +262,21 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Alternate and allied angles on parallel lines', b: 'Alternate angles are equal; allied (co-interior) angles add to 180°.', src: GT },
       { n: 3, f: 'Acute, obtuse and reflex angles', b: 'Acute: less than 90°.\nObtuse: between 90° and 180°.\nReflex: between 180° and 360°.' },
       { n: 4, f: 'Isosceles triangle: angle fact', b: 'The base angles are equal.' },
+      { n: 5, f: 'Corresponding angles: where are they and what is the fact?', b: 'Angles in matching positions where a transversal crosses two parallel lines. They are equal; write the reason as "corresponding angles are equal".', src: 'edexcel-igcse-mathematics-4ma1-angles-lines-and-triangles-revision-notes' },
     ]),
     ...sub(T4, 'polygons-edexcel-igcse-maths', '4.2', [
       { n: 1, f: 'Sum of the interior angles of an n-sided polygon', b: '(n − 2) × 180°, the same as (2n − 4) × 90°.\nA 12-sided polygon: 10 × 180° = 1800°.' },
       { n: 2, f: 'Exterior and interior angle of a regular polygon', b: 'Exterior = 360° ÷ n.\nInterior = 180° − exterior.\nRegular decagon: exterior 36°, interior 144°.' },
       { n: 3, f: 'Interior and exterior angles', b: 'They add to 180° at each vertex; only the exterior angles always total 360°.', src: GT },
       { n: 4, f: 'A regular polygon has exterior angle 30°. How many sides, and what is the interior angle?', b: 'n = 360° ÷ 30° = 12 sides.\nInterior angle = 180° − 30° = 150°.' },
+      { n: 5, f: 'Properties of a rhombus', b: 'All four sides are equal and opposite sides are parallel. Opposite angles are equal. The diagonals bisect each other at 90° and bisect the angles.', src: 'edexcel-igcse-mathematics-4ma1-polygons-revision-notes' },
     ]),
     ...sub(T4, 'symmetry-edexcel-igcse-maths', '4.3', [
       { n: 1, f: 'Lines of symmetry and order of rotational symmetry: parallelogram', b: '0 lines of symmetry; rotational symmetry of order 2.' },
       { n: 2, f: 'Lines of symmetry and order of rotational symmetry: rhombus and kite', b: 'Rhombus: 2 lines, order 2.\nKite: 1 line, order 1.' },
       { n: 3, f: 'Symmetry of a regular polygon with n sides', b: 'n lines of symmetry and rotational symmetry of order n. A square has 4 and 4.' },
       { n: 4, f: 'Congruent shapes', b: 'The same shape and the same size. Reflected copies count as congruent.' },
+      { n: 5, f: 'Angle of turn for rotational symmetry, and the lowest possible order', b: 'Angle of turn = 360° ÷ order, so order 3 means 120° and order 8 means 45°. The lowest order is 1, meaning no rotational symmetry; there is no order 0.', src: 'edexcel-igcse-mathematics-4ma1-symmetry-revision-notes' },
     ]),
     ...sub(T4, 'measures-edexcel-igcse-maths', '4.4', [
       { n: 1, f: 'Bearings', b: 'Measured from north, clockwise, with three figures. Back bearing = bearing ± 180°.', src: GT },
@@ -285,6 +290,7 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How do you construct the bisector of the angle at B?', b: '1. Draw an arc from B cutting both arms.\n2. From those two points draw equal arcs that cross inside the angle.\n3. Rule a line from B through the crossing.' },
       { n: 3, f: 'Why must you keep construction arcs visible?', b: 'The arcs are the evidence of the construction method; rubbing them out removes the marks that depend on them.' },
       { n: 4, f: 'Scale drawing: how do you find a real length?', b: 'Real length = drawing length × scale factor, then convert units (100 000 cm = 1 km).' },
+      { n: 5, f: 'How do you construct a triangle given three sides, and when is it impossible?', b: 'Draw the longest side, then draw arcs from each end with the other two lengths and join to where they cross. It is impossible unless the two shorter sides add to more than the longest: 5, 6, 12 cannot be drawn.', src: 'edexcel-igcse-mathematics-4ma1-construction-revision-notes' },
     ]),
     ...sub(T4, 'circle-properties-edexcel-igcse-maths', '4.6', [
       { n: 1, f: 'Chord, tangent and radius', b: 'A chord joins two points on the circle; a tangent touches it once; a radius joins the centre to the circumference.', src: GT },
@@ -300,6 +306,7 @@ export const DECK_EDEXCEL_IGCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Angles on a straight line, and angles at a point', b: 'Angles on a straight line add up to 180°.\nAngles at a point add up to 360°.' },
       { n: 3, f: 'Vertically opposite angles, and angles in a quadrilateral', b: 'Vertically opposite angles are equal.\nAngles in a quadrilateral add up to 360°.' },
       { n: 4, f: 'A tangent from P touches a circle of radius 7 cm at T. OP = 25 cm. Find PT.', b: 'The tangent is perpendicular to the radius, so OTP has a right angle at T.\nPT = √(25² − 7²) = √576 = 24 cm.' },
+      { n: 5, f: 'Circle reasons for both tiers: radii, two tangents from a point, and a chord', b: 'Radii are equal, so a triangle with two radii is isosceles. Tangents from an external point are equal in length. The perpendicular from the centre to a chord bisects the chord.', src: 'edexcel-igcse-mathematics-4ma1-geometrical-reasoning-revision-notes' },
     ]),
     ...sub(T4, 'trigonometry-and-pythagoras-theorem-edexcel-igcse-maths', '4.8', [
       { n: 1, f: "Pythagoras' theorem, and the hypotenuse with legs 9 and 12", b: 'a² + b² = c², where c is the hypotenuse.\n√(81 + 144) = √225 = 15.' },

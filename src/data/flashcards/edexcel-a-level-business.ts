@@ -44,7 +44,7 @@ export const DECK_EDEXCEL_A_LEVEL_BUSINESS: FlashcardDeck = {
   syllabusCode: 'YBS11',
   syllabusSeries: 'Issue 1, September 2017',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
@@ -242,6 +242,8 @@ export const DECK_EDEXCEL_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Ansoff\'s Matrix: the four strategies, by risk', b: 'Market penetration (existing products, existing markets) is lowest risk; market development (existing products, new markets); product development (new products, existing markets); diversification (new products, new markets) is highest risk.' },
       { n: 2, f: 'Porter\'s Strategic Matrix (generic strategies)', b: 'Cost leadership, differentiation, cost focus and differentiation focus. A firm competes either on cost or on difference, across a broad market or a narrow focus.' },
       { n: 3, f: 'Porter\'s five forces', b: 'Rivalry among competitors, threat of new entrants, threat of substitutes, buyer power, supplier power. Example: few large buyers → high buyer power, prices squeezed.' },
+      { n: 4, f: 'Mission, aims, objectives, strategy and tactics', b: 'Mission: why the business exists. Aims: long-term goals. Objectives: measurable, time-limited targets. Strategy: the long-term plan to meet the objectives. Tactics: short-term actions that carry it out.', src: 'edexcel-a-level-business-ybs11-business-objectives-and-strategy-revision-notes' },
+      { n: 5, f: 'Strategic vs tactical decisions', b: 'Strategic: long term, affects the whole business, commits major resources and is difficult to reverse. Tactical: short term, affects one function or product, uses existing resources and is easier to reverse.', src: 'edexcel-a-level-business-ybs11-business-objectives-and-strategy-revision-notes' },
     ]),
     ...sub('business-decisions-and-strategy-edexcel-alevel-business', 'business-growth-ybs11', '3.3.2', [
       { n: 1, f: 'Organic vs inorganic growth', b: 'Organic: new products, markets, outlets or capacity; slow but controlled and keeps the culture.\nInorganic: merger (agreed combination) or takeover (buying control); fast but costly and risky.' },
@@ -291,11 +293,14 @@ export const DECK_EDEXCEL_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Off-shoring vs outsourcing', b: 'Off-shoring: moving the firm\'s own production abroad.\nOutsourcing: handing the work to another firm.' },
       { n: 3, f: 'Exchange rate appreciation vs depreciation', b: 'Appreciation (stronger currency) makes exports dearer abroad and imports cheaper. Depreciation does the reverse. Example: a 300-dollar bike costs 1,200 zelds at 4 per dollar and 1,500 at 5, up 25%.' },
       { n: 4, f: 'Reasons for global mergers and joint ventures', b: 'Spread risk and gain scale; enter markets or trading blocs; acquire brands or patents; secure supplies; reduce competition; use local knowledge; meet legal requirements; share costs and risks.' },
+      { n: 5, f: 'Factors in assessing a country as a production location', b: 'Any five of: costs of production, skills and availability of labour, infrastructure, trade bloc membership, government incentives, ease of doing business, political stability, natural resources, return on investment. Judge the whole package, not wages alone.', src: 'edexcel-a-level-business-ybs11-global-markets-and-business-expansion-revision-notes' },
     ]),
     ...sub('global-business-edexcel-alevel-business', 'global-marketing-ybs11', '4.3.3', [
       { n: 1, f: 'Ethnocentric, polycentric and geocentric marketing', b: 'Ethnocentric: home-market methods applied abroad.\nPolycentric: a different approach tailored to each country.\nGeocentric: a blend of standard and local approaches.' },
       { n: 2, f: 'Glocalisation', b: 'A global brand adapted to local tastes and cultures, for example changing product, packaging or promotion for each market.' },
       { n: 3, f: 'Cultural and social factors in global marketing', b: 'Cultural differences, tastes, language and unintended meanings, and inappropriate branding or promotion.' },
+      { n: 4, f: 'What is a global niche market, and what are its risks?', b: 'A small, specialised segment with particular needs, found across many countries and often created by cultural diversity. Loyal customers may pay premium prices, but the firm depends on a small customer base and large rivals may enter.', src: 'edexcel-a-level-business-ybs11-global-marketing-revision-notes' },
+      { n: 5, f: 'Why is a product\'s price abroad rarely the home price converted?', b: 'Costs are added at each stage: freight and any tariff give the landed cost, then distributor and retailer margins are added. Local incomes and exchange rates also limit what can be charged.', src: 'edexcel-a-level-business-ybs11-global-marketing-revision-notes' },
     ]),
     ...sub('global-business-edexcel-alevel-business', 'global-industries-and-companies-ybs11', '4.3.4', [
       { n: 1, f: 'Impact of MNCs on a host economy', b: 'Local: jobs, wages, conditions, local businesses, community and environment.\nNational: growth, FDI, balance of payments, technology and skills transfer, consumers, business culture, tax revenues.' },

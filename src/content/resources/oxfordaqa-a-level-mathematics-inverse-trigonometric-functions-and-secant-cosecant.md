@@ -159,7 +159,7 @@ So the solutions of cosec x = 2 are **x = π/6, 5π/6**, and only **5π/6** also
 
 <!-- marlbridge-diagram:math-b68-oxfordaqa-inverse-trig-principal-range-graphs -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b68-oxfordaqa-inverse-trig-principal-range-graphs.svg" aria-label="Open full-size diagram: math-b68-oxfordaqa-inverse-trig-principal-range-graphs"><img src="/public/images/learning/mathematics/math-b68-oxfordaqa-inverse-trig-principal-range-graphs.svg" width="1528" height="940" alt="Graphs of asin x and acos x on [−1,1], and atan x for all real x, with their principal ranges and tangent inverse asymptotes shown." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b68-oxfordaqa-inverse-trig-principal-range-graphs.svg" aria-label="Open full-size diagram: math-b68-oxfordaqa-inverse-trig-principal-range-graphs"><img src="/images/learning/mathematics/math-b68-oxfordaqa-inverse-trig-principal-range-graphs.svg" width="1528" height="940" alt="Graphs of asin x and acos x on [−1,1], and atan x for all real x, with their principal ranges and tangent inverse asymptotes shown." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Graphs of asin x and acos x on [−1,1], and atan x for all real x, with their principal ranges and tangent inverse asymptotes shown.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b68-oxfordaqa-inverse-trig-principal-range-graphs -->

@@ -9,7 +9,8 @@
  *
  *   No tierScheme: the syllabus record is not tiered, so no card is marked u.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs YMA01); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs YMA01, or read from the
+ *               subtopic's own revision notes); origin 'revision-notes'.
  *
  * Written from Marlbridge's own YMA01 revision notes and study guides. Plain
  * text only (see types.ts). Unicode for maths symbols.
@@ -50,7 +51,7 @@ export const DECK_EDEXCEL_A_LEVEL_MATHEMATICS: FlashcardDeck = {
   syllabusCode: 'YMA01',
   syllabusSeries: 'Specification Issue 3, April 2019',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // Unit P1: Pure Mathematics 1
@@ -227,6 +228,7 @@ export const DECK_EDEXCEL_A_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How do you convert trig parametric equations to cartesian form?', b: 'Write sin t and cos t (or tan t and sec t) in terms of x and y, then use sin²t + cos²t = 1 or 1 + tan²t = sec²t. If the angles are t and 2t, use a double angle formula first.' },
       { n: 3, f: 'Find the cartesian equation of x = sin t, y = cos²t', b: 'cos²t = 1 − sin²t, so y = 1 − x².\nBecause x = sin t, the curve is only the part with −1 ≤ x ≤ 1.' },
       { n: 4, f: 'Find the cartesian equation of x = 1/t, y = t² + t (t > 0)', b: 't = 1/x, so y = 1/x² + 1/x, for x > 0 (since t > 0).' },
+      { n: 5, f: 'How do you test whether a point lies on a parametric curve?', b: 'Solve one of the equations for t, then substitute that value into the other equation. If it gives the point’s other coordinate the point is on the curve; if the two equations need different t values, it is not.', src: 'edexcel-a-level-mathematics-yma01-p4-coordinate-geometry-revision-notes' },
     ]),
     ...sub(P4, 'p4-binomial-expansion-edexcel-alevel-maths', 'P4.4', [
       { n: 1, f: 'The binomial series for (1 + x)ⁿ, n any rational number', b: '(1 + x)ⁿ = 1 + nx + n(n − 1)x²/2! + n(n − 1)(n − 2)x³/3! + …\nValid for |x| < 1 when n is not a positive integer. For a positive integer n it stops and is valid for all x.' },
@@ -354,6 +356,8 @@ export const DECK_EDEXCEL_A_LEVEL_MATHEMATICS: FlashcardDeck = {
       { n: 1, f: 'Statistical model', b: 'A simplified mathematical description of a real situation, used to make predictions. A model gives a prediction, never a certainty.' },
       { n: 2, f: 'The stages of the modelling cycle', b: '1. Define the real problem.\n2. Make assumptions to simplify it.\n3. Build the model and predict.\n4. Compare predictions with data.\n5. Revise the assumptions and repeat.' },
       { n: 3, f: 'How do you comment on a statistical model?', b: 'Name an assumption, say why it may fail in this context, and suggest how to improve the model.' },
+      { n: 4, f: 'Give two advantages and two disadvantages of using a mathematical model', b: 'Advantages: quicker and cheaper than collecting complete data; simplifies a complex situation; predicts situations not yet observed.\nDisadvantages: may leave out an important factor; valid only where its assumptions hold; unreliable outside the range of the data.', src: 'edexcel-a-level-mathematics-yma01-s1-mathematical-models-revision-notes' },
+      { n: 5, f: 'A model says P(heads) = 0.5. In 120 tosses there are 66 heads. Does this cast doubt on the model?', b: 'Expected 120 × 0.5 = 60 heads; observed is 6 more. That is a modest difference for 120 tosses, so there is no strong reason to doubt the model. One result differing from a prediction does not make a probability model wrong.', src: 'edexcel-a-level-mathematics-yma01-s1-mathematical-models-revision-notes' },
     ]),
     ...sub(S1, 's1-representation-and-summary-of-data-edexcel-alevel-maths', 'S1.2', [
       { n: 1, f: 'Histogram with unequal class widths', b: 'Unequal widths mean you must use frequency density (frequency ÷ class width) for the bar height. To find a frequency from a bar, multiply height by width.', src: STATS },

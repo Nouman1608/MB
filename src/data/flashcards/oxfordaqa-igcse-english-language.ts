@@ -48,7 +48,7 @@ export const DECK_OXFORDAQA_IGCSE_ENGLISH_LANGUAGE: FlashcardDeck = {
   syllabusCode: '9270',
   syllabusSeries: 'Version 5.1, for exams May/June 2018 onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // 1 Literary non-fiction and composition (Paper 1)
     ...sub(P1, 'section-a-literary-non-fiction-9270', '3.1.1', [
@@ -80,6 +80,7 @@ export const DECK_OXFORDAQA_IGCSE_ENGLISH_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'How should you plan the directed writing task?', b: 'In about five minutes: one sentence each for audience and purpose, three or four content points in order, and a line on the form\'s required features.' },
       { n: 3, f: 'Which form features should directed writing show?', b: 'Those its form requires, such as a headline and sub-headings for an article, or a greeting, clear purpose and sign-off for a letter.' },
       { n: 4, f: 'How can Section A help with Section B?', b: 'Techniques analysed in the sources (rhetorical questions, direct address, the rule of three) can be used deliberately in your own writing for its audience.' },
+      { n: 5, f: 'How should the Section A sources be used in your Section B writing?', b: 'Take ideas, not sentences; select only what serves your purpose; transform source details into your own form and voice; and add your own examples and reasoning.' },
     ]),
 
     // 3 Non-exam assessment

@@ -117,7 +117,7 @@ So **x = 2.73**.
 
 <!-- marlbridge-diagram:math-b65-exponential-equation-unknown-both-sides -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b65-exponential-equation-unknown-both-sides.svg" aria-label="Open full-size diagram: math-b65-exponential-equation-unknown-both-sides"><img src="/public/images/learning/mathematics/math-b65-exponential-equation-unknown-both-sides.svg" width="1528" height="940" alt="Taking logs of 5^(x+1)=2^(3x) gives x=ln5/(3ln2−ln5)=3.4243…; substitution confirms both powers agree." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b65-exponential-equation-unknown-both-sides.svg" aria-label="Open full-size diagram: math-b65-exponential-equation-unknown-both-sides"><img src="/images/learning/mathematics/math-b65-exponential-equation-unknown-both-sides.svg" width="1528" height="940" alt="Taking logs of 5^(x+1)=2^(3x) gives x=ln5/(3ln2−ln5)=3.4243…; substitution confirms both powers agree." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Taking logs of 5^(x+1)=2^(3x) gives x=ln5/(3ln2−ln5)=3.4243…; substitution confirms both powers agree. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b65-exponential-equation-unknown-both-sides -->

@@ -159,7 +159,7 @@ AG = **1.375 m**. This is on the B side of the midpoint, 1.2 m from A, so the as
 
 <!-- marlbridge-diagram:math-b65-hinge-lamina-moments-and-reaction -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b65-hinge-lamina-moments-and-reaction.svg" aria-label="Open full-size diagram: math-b65-hinge-lamina-moments-and-reaction"><img src="/public/images/learning/mathematics/math-b65-hinge-lamina-moments-and-reaction.svg" width="1528" height="940" alt="For the source uniform 1.2 m, 20 kg flap at 30°, T=10g cos30°=84.9 N. Resolving gives H=42.4 N and V=122.5 N; resultant is about 130 N at 70.9°." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b65-hinge-lamina-moments-and-reaction.svg" aria-label="Open full-size diagram: math-b65-hinge-lamina-moments-and-reaction"><img src="/images/learning/mathematics/math-b65-hinge-lamina-moments-and-reaction.svg" width="1528" height="940" alt="For the source uniform 1.2 m, 20 kg flap at 30°, T=10g cos30°=84.9 N. Resolving gives H=42.4 N and V=122.5 N; resultant is about 130 N at 70.9°." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>For the source uniform 1.2 m, 20 kg flap at 30°, T=10g cos30°=84.9 N. Resolving gives H=42.4 N and V=122.5 N; resultant is about 130 N at 70.9°. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b65-hinge-lamina-moments-and-reaction -->

@@ -62,6 +62,11 @@ export interface FxRate {
   readonly asOf?: string;
   /** Published source of this row's rate where it is not FX_RATE_PROVIDER. */
   readonly source?: string;
+  /** Date of the rate the PUBLISHED converted figures were calculated at,
+   * where the check snapshot has been refreshed since. Pages print this
+   * date, so a refresh never claims old figures used new rates. Remove or
+   * update it when the figures in this currency are recalculated. */
+  readonly figuresConvertedOn?: string;
 }
 
 /** exchangerate-api.com's free, no-key endpoint, PKR as the base currency
@@ -74,7 +79,7 @@ export const FX_RATE_PROVIDER = 'exchangerate-api.com';
 
 /** Date this snapshot was fetched and verified against the live source
  * above. Update this every time FX_RATES is refreshed. */
-export const FX_RATE_ASOF_DATE = '2026-08-26';
+export const FX_RATE_ASOF_DATE = '2026-12-13';
 
 /**
  * Snapshot of PKR-per-unit for every currency ONE_TO_ONE_PRICING converts
@@ -88,16 +93,16 @@ export const FX_RATE_ASOF_DATE = '2026-08-26';
  * scripts/validate-fx-policy.mjs's drift check.
  */
 export const FX_RATES: readonly FxRate[] = [
-  { currency: 'SAR', pkrPerUnit: 74.03 },
-  { currency: 'AED', pkrPerUnit: 75.60 },
-  { currency: 'QAR', pkrPerUnit: 76.28 },
-  { currency: 'KWD', pkrPerUnit: 900.90 },
-  { currency: 'BHD', pkrPerUnit: 738.55 },
-  { currency: 'OMR', pkrPerUnit: 722.02 },
-  { currency: 'GBP', pkrPerUnit: 378.64 },
+  { currency: 'SAR', pkrPerUnit: 73.94, figuresConvertedOn: '2026-08-26' },
+  { currency: 'AED', pkrPerUnit: 75.49, figuresConvertedOn: '2026-08-26' },
+  { currency: 'QAR', pkrPerUnit: 76.17, figuresConvertedOn: '2026-08-26' },
+  { currency: 'KWD', pkrPerUnit: 892.06, figuresConvertedOn: '2026-08-26' },
+  { currency: 'BHD', pkrPerUnit: 737.46, figuresConvertedOn: '2026-08-26' },
+  { currency: 'OMR', pkrPerUnit: 720.98, figuresConvertedOn: '2026-08-26' },
+  { currency: 'GBP', pkrPerUnit: 358.17, figuresConvertedOn: '2026-08-26' },
   // D-550a -- owner, 29 Nov 2026: every euro fee is now owner-set, so no
   // published EUR row is converted at this rate; kept as the record.
-  { currency: 'EUR', pkrPerUnit: 323.83 },
+  { currency: 'EUR', pkrPerUnit: 323.83, asOf: '2026-08-26' },
   // D-297 -- added 2026-09-23 for the Malaysia rows (owner request, same
   // source as the rows above; that day's rate: 1 PKR = 0.014703 MYR).
   // D-550a -- the Malaysia rows are owner-set since 29 Nov 2026; no
@@ -105,7 +110,7 @@ export const FX_RATES: readonly FxRate[] = [
   { currency: 'MYR', pkrPerUnit: 68.01, asOf: '2026-09-23' },
   // D-311 -- added 2026-09-24 for the US dollar rows (owner request, same
   // source; that day's rate: 1 USD = 276.970859 PKR).
-  { currency: 'USD', pkrPerUnit: 276.97, asOf: '2026-09-24' },
+  { currency: 'USD', pkrPerUnit: 277.24, figuresConvertedOn: '2026-09-24' },
   // D-416 -- added 2026-10-10 for the Singapore rows (owner request). The
   // exchangerate-api endpoint was unreachable from the build environment, so
   // this is XE's mid-market rate dated 2026-10-05 (1 SGD = 216.20 PKR);
@@ -119,7 +124,7 @@ export const FX_RATES: readonly FxRate[] = [
 export function fxRateDate(currency: string): string {
   const rate = FX_RATES.find((r) => r.currency === currency);
   if (!rate) throw new Error(`No FX_RATES entry for currency "${currency}"`);
-  return rate.asOf ?? FX_RATE_ASOF_DATE;
+  return rate.figuresConvertedOn ?? rate.asOf ?? FX_RATE_ASOF_DATE;
 }
 
 /**
