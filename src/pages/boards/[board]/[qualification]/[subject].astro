@@ -640,6 +640,7 @@ const jsonLd = [
     { label: `${courseRenamed ? heading : c.subject}${syllabus && hasRealCode ? ` (${syllabus.code})` : ''}`, href: path },
   ]}
   jsonLd={jsonLd}
+  headerTrialHref={classesOffered ? hubTrialHref.replace(/source=hub$/, 'source=header') : undefined}
 >
   {/* D-461: on phones the Board and Qualification links (and the links in "About this
       course" below) carry 14px of padding above and below. They are inline, so the padding

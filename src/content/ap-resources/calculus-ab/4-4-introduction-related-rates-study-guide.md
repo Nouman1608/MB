@@ -2,6 +2,8 @@
 resourceId: "mb-ap-calcab-4.4-study-guide"
 title: "Introduction to Related Rates: Study Guide (Calculus AB 4.4)"
 description: "Learn how the chain rule links the rates of quantities that change together, and how to differentiate equations with respect to time using product and quotient rules."
+seoDescription: "4.4 Introduction to Related Rates, AP Calculus AB: use the chain rule to link changing quantities and differentiate with respect to time."
+seoTitle: "4.4 Introduction to Related Rates: AP Calculus AB Guide"
 course: "calculus-ab"
 unit: 4
 topics: ["4.4"]

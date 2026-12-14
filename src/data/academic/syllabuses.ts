@@ -46,6 +46,20 @@ export interface Syllabus {
    * board states no significant changes affecting teaching (0580 and 9702:
    * docs/content-review/syllabus-changes-0580-9702-2028-2030.md).
    */
+  /**
+   * D-569: set where the current edition replaced one that pages were written
+   * for. Resource and flashcard pages whose series is not `series` show the
+   * note, and /syllabus-updates/ lists it.
+   */
+  revisedEdition?: {
+    /** The current record's syllabusSeries in syllabus-topics.ts. */
+    series: string;
+    firstExam: string;
+    /** What changed, in the words shown to students. */
+    summary: string;
+    /** The board's own PDF for the current edition. */
+    url: string;
+  };
   laterEditionNote?: {
     /** The later edition's exam years, e.g. '2028–2030'. */
     series: string;
@@ -156,8 +170,15 @@ export const SYLLABUSES: readonly Syllabus[] = [
     code: '2281',
     boardSummary:
       'The Cambridge O Level Economics syllabus develops an understanding of economic terminology and principles, and of basic economic theory. Learners find out about the economics of developed and developing nations and how these interrelate.',
-    officialUrl: 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-o-level-economics-2281/',
-    verifiedOn: '2026-08-18',
+    officialUrl: 'https://www.cambridgeinternational.org/Images/718206-2027-2029-syllabus.pdf',
+    verifiedOn: '2026-12-14',
+    notes: 'For exams in 2027, 2028 and 2029 this is a revised syllabus. Paper 1 is now 1 hour for 40 marks and Paper 2 is 2 hours for 80 marks, and some content has been removed or added. Cambridge lists as removed or much reduced: trade unions as a topic of its own, causes and forms of the growth of firms, the role of government, principles of taxation, changing patterns and levels of employment, part of deflation, interpreting population pyramids and fixed exchange rates. Additions include the concept of scarcity and the causes and consequences of changes in globalisation. Marlbridge study pages and flashcards for 2281 were written for the 2026 syllabus and are being checked against this one.',
+    revisedEdition: {
+      series: '2027-2029',
+      firstExam: '2027',
+      summary: 'Paper 1 is now 1 hour for 40 marks and Paper 2 is 2 hours for 80 marks, and some content has been removed or added.',
+      url: 'https://www.cambridgeinternational.org/Images/718206-2027-2029-syllabus.pdf',
+    },
   },
   {
     boardSlug: 'cambridge', qualificationSlug: 'a-level', subjectSlug: 'accounting',
@@ -936,9 +957,15 @@ export const SYLLABUSES: readonly Syllabus[] = [
     code: '0455',
     boardSummary:
       'Cambridge IGCSE Economics gives learners a good foundation for further study, developing an understanding of economic terminology, theory and the tools of economic analysis.',
-    officialUrl: 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-economics-0455/',
-    verifiedOn: '2026-08-19',
-    notes: 'Syllabus for exams in 2026 (Version 2). Six topics: the basic economic problem, the allocation of resources, microeconomic decision makers, government and the macroeconomy, economic development, and international trade and globalisation.',
+    officialUrl: 'https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf',
+    verifiedOn: '2026-12-14',
+    notes: 'For exams in 2027, 2028 and 2029 this is a revised syllabus. Paper 1 is now 1 hour for 40 marks and Paper 2 is 2 hours for 80 marks, and some content has been removed or added. Cambridge lists as removed or much reduced: trade unions as a topic of its own, causes and forms of the growth of firms, the role of government, principles of taxation, changing patterns and levels of employment, part of deflation, interpreting population pyramids and fixed exchange rates. Additions include the concept of scarcity and the causes and consequences of changes in globalisation. Marlbridge study pages and flashcards for 0455 were written for the 2026 syllabus and are being checked against this one.',
+    revisedEdition: {
+      series: '2027-2029',
+      firstExam: '2027',
+      summary: 'Paper 1 is now 1 hour for 40 marks and Paper 2 is 2 hours for 80 marks, and some content has been removed or added.',
+      url: 'https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf',
+    },
   },
   {
     boardSlug: 'edexcel', qualificationSlug: 'a-level', subjectSlug: 'economics',

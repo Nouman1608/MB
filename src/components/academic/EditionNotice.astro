@@ -1,0 +1,25 @@
+---
+/**
+ * D-569 -- shown on a study page or flashcard deck written for an edition that
+ * has since been revised (Syllabus.revisedEdition). Renders nothing otherwise.
+ */
+import type { Syllabus } from '../../data/academic/syllabuses';
+
+interface Props {
+  syllabuses: readonly (Syllabus | undefined)[];
+  /** The series the page or deck was written for. */
+  series?: string;
+  /** "page" or "flashcard deck". */
+  what?: string;
+  class?: string;
+}
+const { syllabuses, series, what = 'page', class: extraClass } = Astro.props;
+const revised = syllabuses.filter((s): s is Syllabus => Boolean(s?.revisedEdition) && s!.revisedEdition!.series !== series);
+---
+{revised.map((s) => (
+  <p data-edition-notice class:list={['m-0 max-w-[68ch] rounded-sm border-s-4 border-gold-500 bg-ivory px-4 py-3 text-small leading-[1.6] text-ink', extraClass]}>
+    <strong class="font-semibold text-navy-800">Syllabus changed for {s.revisedEdition!.firstExam} exams.</strong>{' '}
+    {s.officialTitle}: {s.revisedEdition!.summary} This {what} was written for the earlier syllabus, so check it against{' '}
+    <a href={s.revisedEdition!.url} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">the official {s.revisedEdition!.series.replace('-', '–')} syllabus (PDF)</a>.
+  </p>
+))}

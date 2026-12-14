@@ -12,6 +12,11 @@ const isCurrent = (href: string) => isCurrentSection(href, Astro.url.pathname);
 // A compact trial button now sits in the sticky header on phones and tablets
 // (never on /trial/ itself, where it would link to the page it is on).
 const onTrialPage = Astro.url.pathname.startsWith('/trial');
+
+// D-567 -- a page that belongs to one taught course passes a trial link that
+// carries it, so the form arrives with the subject and board filled in.
+interface Props { trialHref?: string }
+const { trialHref = '/trial/?source=header' } = Astro.props;
 ---
 <header class="sticky top-0 z-50 border-b border-navy-rule bg-navy-800">
   <div class="mx-auto flex h-16 max-w-[var(--container-site)] items-center justify-between gap-3 px-[var(--spacing-gutter)] xl:h-20 xl:gap-8">
@@ -58,7 +63,7 @@ const onTrialPage = Astro.url.pathname.startsWith('/trial');
           (a desktop "Free Trial Class" and a phone "Free trial", data-cta "header-trial-mobile"), one hidden by CSS at each
           size, so the HTML carried two header trial buttons. Below 360px the padding and gap tighten so the longer label
           still fits beside the logo and the menu icon at 320px. On /trial/ it is shown on large screens only, as before. */}
-      <a href="/trial/?source=header" data-cta="header-trial" class={`${onTrialPage ? 'hidden xl:inline-flex' : 'inline-flex'} h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3.5 text-small font-bold text-navy-800 hover:bg-gold-400 hover:text-navy-800 active:brightness-90 max-[359px]:px-2.5 xl:h-auto xl:px-5 xl:py-3 xl:text-small xl:leading-[1.43]`}>Free trial class</a>
+      <a href={trialHref} data-cta="header-trial" class={`${onTrialPage ? 'hidden xl:inline-flex' : 'inline-flex'} h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3.5 text-small font-bold text-navy-800 hover:bg-gold-400 hover:text-navy-800 active:brightness-90 max-[359px]:px-2.5 xl:h-auto xl:px-5 xl:py-3 xl:text-small xl:leading-[1.43]`}>Free trial class</a>
       <button
         type="button"
         id="menu-toggle"

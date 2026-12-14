@@ -17229,3 +17229,48 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Fault.** 119 maths pages (Cambridge 0580, OCR GCSE and A Level, OxfordAQA) pointed at `/public/images/...`, which is a 404 on the live site. All 138 files exist under `public/images/`.
 - **Fix.** The image and full-size-link paths are now `/images/...`. No page text changed.
 - **Check.** `validate-markdown-rendering.mjs` now fails the build when a local `<img src>` in content has no file under `public/`.
+
+## D-567 - The tutoring box follows the lesson again, and the header trial button carries the course (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.2): on a notes page the first tutoring prompt sat 81% of the way down, where about one reader in eight looks (D-326). Two earlier changes had each assumed another prompt remained.
+- **Change.** On resource pages with classes, the one compact "Stuck on <topic>?" box (with the course's teachers) now sits straight after the lesson and any video, before the topic-sequence links. The end-of-page band is kept only for resources-only subjects (the "not offering classes" note). The header's "Free trial class" button on resource, checklist and course pages now links `/trial/?course=...&source=header` (with `format=one-to-one` where the course is one-to-one only; `?program=` where a taught resource page maps to a programme but not one course). Other pages keep `/trial/?source=header`.
+- **Measurement.** The box keeps `data-cta="resource-trial-mid"`, which describes its position again; compare GA4 before and after the release date, against the D-326 baseline, after 30 days.
+- **Not changed.** The other items of audit 4.2 (subject-page button, a box on study-skills articles and flashcard decks, translations, a softer step for readers not ready to enquire).
+- **Checked.** `astro check` 0 errors; a targeted build (8 resource pages and 1 AP page in place of the full library, which runs out of memory on the owner's PC) viewed at 375 px and 1280 px: one box, no sideways scroll. The full build is Cloudflare's.
+## D-568 - Titles and descriptions of the 20 most-shown AP pages lead with topic number, name and course (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.1): the AP library was shown about as often as all other notes and clicked 14 times less. AP students search by topic number and name.
+- **Pages.** The 20 AP resource pages with the most impressions from 14 Nov 2026 to the latest day in the Search Console store (all study guides). Each has a hand-written `seoTitle` ("4.4 Introduction to Related Rates: AP Calculus AB Guide") and `seoDescription` starting the same way. Long topic names are shortened. Headings, body text, review records and `updatedDate` are unchanged.
+- **Rule change.** `apSearchTitle()` keeps a `seoTitle` that starts with a topic number and names the AP course as written, an exception to "every AP title starts with AP" (audit 3, item 28). The AP `seoTitle` limit is 70 characters (was 60); over 60 is accepted since D-529.
+- **To check.** Baseline for these 20 pages, 14 Nov to 11 Dec 2026: 37 clicks on 10,627 impressions (0.35%). Compare four weeks after release. If it rises, apply the form to more pages.
+## D-569 - Sixteen Cambridge courses on ended editions: build rule, Economics 0455 and 2281 moved to 2027-2029 (14 Dec 2026)
+
+- **Why.** Audit of 13 Dec 2026 (finding 4.8): 16 courses were marked current on editions whose last exam was in 2026.
+- **Scope on 14 Dec 2026** (resource pages / flashcards / diagnostic sets). The official 2027 syllabus of every course was downloaded from cambridgeinternational.org; none was unavailable. "What changed" is from each PDF's own "Changes to this syllabus" section, read for scoping only, not a line-by-line comparison.
+
+| Course | Pages | Cards | Diagnostics | Current 2027 edition | What Cambridge says changed |
+|---|---|---|---|---|---|
+| 0455 IGCSE Economics | 174 | 222 | 0 | 2027-2029 | Papers, content removed and added (updated here) |
+| 2281 O Level Economics | 156 | 226 | 1 | 2027-2029 | Same as 0455 (updated here) |
+| 7115 O Level Business Studies | 106 | 161 | 1 | 7081, 2027-2029 | New code and name, revised content, new topics |
+| 0460 IGCSE Geography | 65 | 127 | 0 | 2027-2029 | Physical and human papers, climate change added; settlement, water and weather removed |
+| 2217 O Level Geography | 68 | 127 | 0 | 2027-2029 | Same as 0460 |
+| 9696 A Level Geography | 201 | 305 | 0 | 2027-2029 | All four papers renamed, topics added, combined and removed |
+| 9618 A Level Computer Science | 183 | 237 | 2 | 2027-2029 | No content change recorded; numbered headings identical |
+| 9093 A Level English Language | 37 | 52 | 0 | 2027-2028 | No content change recorded |
+| 1123 O Level English Language | 51 | 24 | 0 | 2027-2028 | "No significant changes which affect teaching" |
+| 9695 A Level Literature | 45 | 43 | 0 | 2027-2028 | Set texts changed; no March series |
+| 0475 IGCSE Literature | 44 | 41 | 0 | 2027 | Set texts changed |
+| 9699 A Level Sociology | 144 | 184 | 0 | 2027-2028 | Papers 3 and 4 weighting 21% and 29% (version 2) |
+| 0470 IGCSE History | 70 | 100 | 0 | 2027-2028 | "No significant changes"; Paper 2 prescribed topics are set by year and were not checked |
+| 2147 O Level History | 72 | 106 | 0 | 2027-2028 | Same as 0470 |
+| 0448 IGCSE Pakistan Studies | 40 | 83 | 0 | 2027 | Reformatted; no change to content or assessment |
+| 2059 O Level Pakistan Studies | 38 | 154 | 0 | 2027 | Same as 0448 |
+
+Each course also has one hub and one checklist. Total: 1,485 distinct resource pages (the rows add to 1,494 because some pages serve two courses) and 2,192 cards. Outside Economics, 1,155 pages, 1,744 cards and 3 diagnostic sets are still to do.
+
+- **Build rule.** `scripts/validate-syllabus-currency.mjs` (in `validate:academic`) fails when a course marked current (topics or assessment record) has a final exam year before the next exam year, or a flashcard deck follows such an edition. The next exam year is the calendar year, and the following year from 1 December. `src/data/academic/syllabus-currency-exemptions.ts` lists the 14 courses and 2 decks not yet updated; an entry that is no longer needed also fails. **The check will fail on 1 December 2027 for courses whose edition ends in 2027** (it names them on every run), including 0475, 0448 and 2059 once they are moved to their 2027 editions.
+- **Economics 0455 and 2281.** Topic records, assessment structure (Paper 1: 1 hour, 40 marks, 30%; Paper 2: 2 hours, 80 marks, 70%) and syllabus records now follow the 2027-2029 PDFs, so hubs, checklists, course FAQs and titles do too. The 2026 topic records are kept as superseded so existing pages keep their mapping and numbering. Study pages and flashcards were **not** rewritten and no review credit changed: every 0455/2281 study page and deck now carries a "Syllabus changed for 2027 exams" note with a link to the official PDF, and `/syllabus-updates/` lists both.
+- **Still to do for Economics.** 330 pages and 448 cards to be checked against 2027-2029 by a subject teacher. Six pages state the old paper format in their own text: the two subject guides, the two exam-preparation pages, the IGCSE inflation and deflation lesson, and the O Level allocation of resources practice set. The decks need re-filing to the new subtopic numbers (with `idMigration`) and removed content taken out. The 2281 diagnostic set was not checked.
+- **Owner to decide.** Who checks the Economics pages and cards, and by when; and whether to rebuild Geography and Business next (the two with the largest changes).
+- **Checked.** `npm run validate:academic`, `test:tools`, `test:api` and `astro check` pass; the new check was seen to fail with an exemption removed, with a stale exemption added and with the date set to 1 December 2027. A targeted build (a few resource pages in place of the full library) was used to view the Economics hubs, checklists, resource and flashcard notes. The full build is Cloudflare's. No page was marked teacher-reviewed.

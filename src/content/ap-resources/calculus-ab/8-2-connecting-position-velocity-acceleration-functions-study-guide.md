@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-calcab-8.2-study-guide"
 title: "Connecting Position, Velocity, and Acceleration Using Integrals: Study Guide (Calculus AB 8.2)"
-seoTitle: "Calculus AB 8.2 Motion Using Integrals Study Guide"
+seoTitle: "8.2 Position, Velocity and Acceleration: AP Calculus AB"
 description: "Learn how integrals turn acceleration into velocity and velocity into position, and why the integral of velocity gives displacement while the integral of speed gives total distance."
+seoDescription: "8.2 Position, Velocity and Acceleration Using Integrals, AP Calculus AB: recover velocity and position, and tell displacement from total distance."
 course: "calculus-ab"
 unit: 8
 topics: ["8.2"]
