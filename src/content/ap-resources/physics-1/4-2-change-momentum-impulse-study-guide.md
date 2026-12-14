@@ -2,6 +2,8 @@
 resourceId: "mb-ap-phys1-4.2-study-guide"
 title: "Change in Momentum and Impulse: Study Guide (Physics 1 4.2)"
 description: "Link force and time to change in momentum: impulse as average force times time, the impulse–momentum theorem, areas under force–time graphs, slopes of momentum–time graphs and Newton's second law."
+seoDescription: "4.2 Change in Momentum and Impulse, AP Physics 1: the impulse-momentum theorem, force-time graph areas and momentum-time graph slopes."
+seoTitle: "4.2 Change in Momentum and Impulse: AP Physics 1 Guide"
 course: "physics-1"
 unit: 4
 topics: ["4.2"]

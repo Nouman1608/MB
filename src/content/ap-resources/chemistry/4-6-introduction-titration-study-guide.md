@@ -2,6 +2,8 @@
 resourceId: "mb-ap-chem-4.6-study-guide"
 title: "Introduction to Titration: Study Guide (Chemistry 4.6)"
 description: "Learn how a titration measures the amount of an unknown substance, how the equivalence point differs from the endpoint, and how to find the equivalence point from amounts."
+seoDescription: "4.6 Introduction to Titration, AP Chemistry: how titration finds an unknown amount, equivalence point vs endpoint, and the calculation."
+seoTitle: "4.6 Introduction to Titration: AP Chemistry Study Guide"
 course: "chemistry"
 unit: 4
 topics: ["4.6"]

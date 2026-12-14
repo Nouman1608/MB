@@ -17,6 +17,8 @@ type Props = SeoProps & {
   headingFont?: 'display' | 'sans';
   /** Passed through to BaseLayout for the WhatsApp prefill. */
   whatsappInterest?: string;
+  /** Passed through to BaseLayout for the header's trial button (D-567). */
+  headerTrialHref?: string;
 };
 const { eyebrow, eyebrowMode, heading, lead, leadHtml, headingFont = 'display', ...seo } = Astro.props;
 const headingClass = headingFont === 'display'
