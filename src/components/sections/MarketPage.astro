@@ -41,6 +41,14 @@ import TutorBySubject from './TutorBySubject.astro';
 import CountryGuides from './CountryGuides.astro';
 
 interface Props { market: Market }
+
+// D-571: Learners Academy serves Pakistani families abroad.
+const LA_PAGE: Partial<Record<Market['slug'], string>> = {
+  uae: 'https://learnersacademy.com.pk/igcse-tuition/dubai/',
+  qatar: 'https://learnersacademy.com.pk/igcse-tuition/qatar/',
+  oman: 'https://learnersacademy.com.pk/igcse-tuition/oman/',
+  europe: 'https://learnersacademy.com.pk/igcse-tuition/europe/',
+};
 const { market: m } = Astro.props;
 
 const group = REGION_PRICING.find((r) => r.region === m.pricingRegion);
@@ -360,8 +368,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
         <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">{t}</p>
       ))}
       <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">
-        Marlbridge is the international branch of Learners Academy. Its only in-person teaching location is {site.about.address}.
+        Marlbridge is the international branch of Learners Academy. It teaches in person only in Lahore, at two campuses: {site.about.address}.
       </p>
+      {LA_PAGE[m.slug] && (
+        <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">
+          A Pakistani family living abroad? Our parent academy has a <a href={LA_PAGE[m.slug]} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Learners Academy page for Pakistani families</a>.
+        </p>
+      )}
     </Container>
   </Section>
 

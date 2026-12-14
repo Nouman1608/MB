@@ -4,7 +4,7 @@ import { absoluteUrl, pageTitle, metaDescription, type SeoProps } from '../../ut
 import { siteGraph, webPageNode } from '../../utils/schema/organization';
 import { breadcrumbNode } from '../../utils/schema/breadcrumb';
 import { locales } from '../../data/navigation';
-import { localePath, TRANSLATED_LOCALES } from '../../i18n/routes';
+import { localePath, TRANSLATED_LOCALES, isIndexedTranslation } from '../../i18n/routes';
 
 type Props = SeoProps & { isHome?: boolean };
 const {
@@ -42,11 +42,11 @@ const graph = [
     drives correct, page-specific, reciprocal hreflang here -- not just on
     the homepage. x-default and the "en" self-reference both point at this
     page's own canonical URL. */}
-{translationKey && TRANSLATED_LOCALES.map((code) => (
+{translationKey && isIndexedTranslation(translationKey) && TRANSLATED_LOCALES.map((code) => (
   <link rel="alternate" hreflang={code} href={absoluteUrl(localePath(code, translationKey))} />
 ))}
-{translationKey && <link rel="alternate" hreflang="en" href={canonical} />}
-{translationKey && <link rel="alternate" hreflang="x-default" href={canonical} />}
+{translationKey && isIndexedTranslation(translationKey) && <link rel="alternate" hreflang="en" href={canonical} />}
+{translationKey && isIndexedTranslation(translationKey) && <link rel="alternate" hreflang="x-default" href={canonical} />}
 
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={site.name} />
