@@ -13,16 +13,16 @@
     "reviewStatus": {
       "archived": 27,
       "draft": 9,
-      "review-pending": 33,
-      "reviewed": 18322
+      "review-pending": 34,
+      "reviewed": 18321
     },
     "outcome": {
       "ARCHIVED": 23,
       "REPO_PARTIAL_UNVERIFIABLE": 154,
       "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17542,
-      "UNVERIFIED": 42
+      "TEACHER_CREDITED": 17541,
+      "UNVERIFIED": 43
     },
     "structuralValidation": {
       "PASS": 17771,
@@ -31,7 +31,7 @@
     "withVerificationRecord": 784,
     "withSpecCheck": 0,
     "correctedInThisProgramme": 48,
-    "pendingWithoutReviewer": 33
+    "pendingWithoutReviewer": 34
   },
   "integrity": [],
   "rowsFile": "docs/reports/academic-review/ledger.csv",
