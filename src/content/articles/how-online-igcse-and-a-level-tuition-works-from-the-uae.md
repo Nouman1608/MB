@@ -24,7 +24,8 @@ of what is taught.
 ## Who teaches, and from where
 
 Our teachers are in Lahore, Pakistan, and each class is delivered live online by a named
-subject teacher. Marlbridge has no UAE office or staff, and nothing is taught from a UAE location.
+subject teacher. Marlbridge has no UAE office or staff, and nothing is taught from a UAE location. Class
+recordings are included.
 Each teacher has a profile on the [tutoring page](/tutoring/) listing the subjects and boards
 they teach.
 

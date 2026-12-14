@@ -64,7 +64,7 @@ to 50 minutes. A course of one-to-one lessons might be one or two hours a week f
 weeks before an exam.
 
 Group fees also have two discounts: 20% off when a student takes three or more subjects, and
-10% off each enrolled sibling's group fees. The [pricing page](/pricing/) lists the fees for
+10% off for up to 2 siblings. The [pricing page](/pricing/) lists the fees for
 each region, and the country pages for [Pakistan](/pakistan/), [the UAE](/uae/),
 [Qatar](/qatar/), [Malaysia](/malaysia/) and [the UK](/uk/) show them in local currency with
 class times in local time.

@@ -7,7 +7,7 @@ import { TRANSLATED_LOCALES, localePath } from '../../../i18n/routes';
 import {
   REGION_PRICING, PRICING_TERMS, PRICING_VERIFIED_DATE, PRICING_LAST_VERIFIED, formatFee, IB_PRICING,
   ONE_TO_ONE_PRICING, ONE_TO_ONE_TERMS, combinedDiscountPercent, discountWorkedExample,
-  isIndicative, priceStatus,
+  isIndicative, priceStatus, IB_USD_PRICING,
 } from '../../../data/pricing';
 import { LOCALE_COPY, TIER_COLUMN_LABEL, regionName } from '../../../i18n/copy';
 
@@ -42,66 +42,78 @@ const rn = (region: string) => regionName(locale, region);
 const T = {
   ar: {
     tableRegion: 'المنطقة', tableIgcse: TIER_COLUMN_LABEL.igcse, tableALevel: TIER_COLUMN_LABEL.aLevel, perSubjectMonth: '/مادة/شهر',
-    unsupportedPrefix: 'دولتك غير مدرجة؟ ', lastVerified: 'آخر تحقق من الأسعار', groupConfirmed: 'آخر تأكيد لرسوم الدروس الجماعية التي يحددها مارلبريدج', ibConfirmed: 'آخر تأكيد لرسوم IB', oneToOneHeading: 'الدروس الفردية (1:1)',
+    unsupportedPrefix: 'دولتك غير مدرجة؟ ', lastVerified: 'آخر تحقق من الأسعار', groupConfirmed: 'آخر تأكيد لرسوم الدروس الجماعية التي يحددها مارلبريدج', ibConfirmed: 'آخر تأكيد لرسوم IB', ibOther: (myp: number, dp: number) => `للأسر في الدول الأخرى: ${myp} USD (برنامج السنوات المتوسطة) أو ${dp} USD (برنامج الدبلوما) لكل درس.`, oneToOneHeading: 'الدروس الفردية (1:1)',
     oneToOneNote: 'تُحتسب الدروس الفردية لكل درس، لا لكل مادة شهريًا. لا تنطبق خصومات المواد المتعددة والأشقاء أعلاه على الدروس الفردية.',
     perClass: '/درس', lastConverted: 'آخر تأكيد لرسوم الدروس الفردية في باكستان', usdSet: 'تحديد رسوم الدروس الفردية بالدولار الأمريكي', ibHeading: 'تدريس البكالوريا الدولية (IB)',
-    ibNote: 'يُسعَّر IB (برنامجا السنوات المتوسطة والدبلوم) بشكل مختلف عن باقي الموقع أعلاه — لكل درس لا لكل مادة شهريًا، وفرديًا فقط.',
+    ibNote: 'تختلف رسوم IB (برنامج السنوات المتوسطة وبرنامج الدبلوما) عن الرسوم الواردة أعلاه: تُحتسب لكل درس لا لكل مادة شهريًا، والدروس فردية فقط.',
     discountsHeading: 'الخصومات والدرس التجريبي', multiSubject: 'مواد متعددة', sibling: 'خصم الأشقاء', trialLabel: 'الدرس التجريبي',
-    multiSubjectBody: (n: number, p: number) => `خصم ${p}% لـ ${n} مواد أو أكثر تُؤخذ معًا، من أي مستوى (تُحتسب مواد IGCSE وA Level معًا).`,
-    siblingBody: (p: number) => `يحصل كل أخ أو أخت مسجَّل على خصم ${p}% من رسومه الخاصة، مهما كان عدد الأبناء المسجَّلين.`,
+    multiSubjectBody: (n: number, p: number) => `خصم ${p}% عند تسجيل ${n} مواد أو أكثر معًا، من أي مستوى (تُحتسب مواد IGCSE وA Level معًا).`,
+    siblingBody: (p: number) => `خصم ${p}% لشقيقين كحدّ أقصى، من رسوم كل منهما.`,
     trialBody: 'الدرس التجريبي الأول مجاني.',
-    combinedBody: (p1: number, p2: number, combined: number) => `يُجمَع الخصمان معًا (${p1}% + ${p2}% = ${combined}% إجمالاً) بدلاً من تطبيقهما بالتتالي.`,
-    workedExample: (n: number, region: string, perSubject: number, currency: string, before: number, combined: number, after: number) => `على سبيل المثال: ${n} مواد في ${region} بسعر ${perSubject} ${currency}/مادة/شهر تُصبح ${before} ${currency}/شهر قبل أي خصم؛ وبتطبيق الخصمين معًا (${combined}%)، تصبح ${after} ${currency}/شهر.`,
+    combinedBody: (p1: number, p2: number, combined: number) => `يُجمَع الخصمان معًا (${p1}% + ${p2}% = ${combined}% إجمالًا) بدلًا من تطبيقهما بالتتالي.`,
+    workedExample: (n: number, region: string, perSubject: string, currency: string, before: string, combined: number, after: string) => `على سبيل المثال: ${n} مواد في ${region} بسعر ${perSubject} ${currency}/مادة/شهر تُصبح ${before} ${currency}/شهر قبل أي خصم؛ وبتطبيق الخصمين معًا (${combined}%)، تصبح ${after} ${currency}/شهر.`,
     faqHeading: 'أسئلة حول الأسعار', readyNote: 'مستعد للبدء؟',
   },
   ur: {
-    tableRegion: 'علاقہ', tableIgcse: TIER_COLUMN_LABEL.igcse, tableALevel: TIER_COLUMN_LABEL.aLevel, perSubjectMonth: '/مضمون/ماہ',
-    unsupportedPrefix: 'آپ کا ملک درج نہیں؟ ', lastVerified: 'فیس کی آخری تصدیق', groupConfirmed: 'مارل برج کی مقرر کردہ گروپ فیس کی آخری تصدیق', ibConfirmed: 'آئی بی فیس کی آخری تصدیق', oneToOneHeading: 'انفرادی (1:1) کلاسیں',
+    tableRegion: 'علاقہ', tableIgcse: TIER_COLUMN_LABEL.igcse, tableALevel: TIER_COLUMN_LABEL.aLevel, perSubjectMonth: 'فی مضمون ماہانہ',
+    unsupportedPrefix: 'آپ کا ملک درج نہیں؟ ', lastVerified: 'فیس کی آخری تصدیق', groupConfirmed: 'مارل برج کی مقرر کردہ گروپ فیس کی آخری تصدیق', ibConfirmed: 'IB فیس کی آخری تصدیق', ibOther: (myp: number, dp: number) => `دیگر ممالک کے خاندانوں کے لیے: MYP کی فی کلاس ${myp} USD اور Diploma کی فی کلاس ${dp} USD۔`, oneToOneHeading: 'انفرادی (1:1) کلاسیں',
     oneToOneNote: 'انفرادی کلاسوں کی قیمت فی مضمون فی ماہ کی بجائے فی کلاس مقرر ہے۔ اوپر دی گئی کئی مضامین اور بہن بھائیوں کی رعایتیں انفرادی کلاسوں پر لاگو نہیں ہوتیں۔',
-    perClass: '/کلاس', lastConverted: 'پاکستان کی انفرادی کلاس فیس کی آخری تصدیق', usdSet: 'امریکی ڈالر میں انفرادی کلاس فیس مقرر ہونے کی تاریخ', ibHeading: 'آئی بی (IB) تدریس',
-    ibNote: 'آئی بی (مڈل ائیرز اور ڈپلومہ پروگرام) کی قیمت باقی سائٹ سے مختلف ہے — فی مضمون فی ماہ کی بجائے فی کلاس، اور صرف انفرادی۔',
-    discountsHeading: 'رعایتیں اور ٹرائل', multiSubject: 'کئی مضامین', sibling: 'بہن بھائی رعایت', trialLabel: 'ٹرائل کلاس',
-    multiSubjectBody: (n: number, p: number) => `${n}+ مضامین اکٹھے لینے پر ${p}% رعایت، کسی بھی لیول پر (IGCSE اور A Level کے مضامین ایک ساتھ گنے جاتے ہیں)۔`,
-    siblingBody: (p: number) => `ہر داخل شدہ بہن یا بھائی کو اپنی فیس پر ${p}% رعایت ملتی ہے، چاہے کتنے ہی بچے داخل ہوں۔`,
-    trialBody: 'پہلا ٹرائل سبق مفت ہے۔',
+    perClass: 'فی کلاس', lastConverted: 'پاکستان کی انفرادی کلاس فیس کی آخری تصدیق', usdSet: 'امریکی ڈالر میں انفرادی کلاس فیس مقرر ہونے کی تاریخ', ibHeading: 'آئی بی (IB) تدریس',
+    ibNote: 'IB (مڈل ایئرز اور ڈپلومہ پروگرام) کی فیس اوپر دی گئی فیس سے مختلف ہے: فی مضمون ماہانہ کی بجائے فی کلاس، اور صرف انفرادی کلاسیں۔',
+    discountsHeading: 'رعایتیں اور ٹرائل', multiSubject: 'کئی مضامین', sibling: 'بہن بھائیوں کے لیے رعایت', trialLabel: 'ٹرائل کلاس',
+    multiSubjectBody: (n: number, p: number) => `${n} یا زیادہ مضامین اکٹھے لینے پر ${p}% رعایت، کسی بھی لیول پر (IGCSE اور A Level کے مضامین ایک ساتھ گنے جاتے ہیں)۔`,
+    siblingBody: (p: number) => `زیادہ سے زیادہ 2 بہن بھائیوں کے لیے ${p}% رعایت، ہر ایک کی اپنی فیس پر۔`,
+    trialBody: 'پہلی ٹرائل کلاس مفت ہے۔',
     combinedBody: (p1: number, p2: number, combined: number) => `دونوں رعایتیں اکٹھی جمع ہوتی ہیں (${p1}% + ${p2}% = مجموعی ${combined}%)، ایک کے بعد ایک لاگو نہیں ہوتیں۔`,
-    workedExample: (n: number, region: string, perSubject: number, currency: string, before: number, combined: number, after: number) => `مثال کے طور پر: ${region} میں ${n} مضامین بحساب ${perSubject} ${currency}/مضمون/ماہ کی مجموعی رقم بغیر رعایت کے ${before} ${currency}/ماہ بنتی ہے؛ دونوں رعایتیں (${combined}%) لگانے کے بعد یہ ${after} ${currency}/ماہ ہو جاتی ہے۔`,
+    workedExample: (n: number, region: string, perSubject: string, currency: string, before: string, combined: number, after: string) => `مثال کے طور پر: ${region} میں ${n} مضامین بحساب ${perSubject} ${currency}/مضمون/ماہ کی مجموعی رقم بغیر رعایت کے ${before} ${currency}/ماہ بنتی ہے؛ دونوں رعایتیں (${combined}%) لگانے کے بعد یہ ${after} ${currency}/ماہ ہو جاتی ہے۔`,
     faqHeading: 'فیس کے بارے میں سوالات', readyNote: 'شروع کرنے کے لیے تیار ہیں؟',
   },
   bn: {
     tableRegion: 'অঞ্চল', tableIgcse: TIER_COLUMN_LABEL.igcse, tableALevel: TIER_COLUMN_LABEL.aLevel, perSubjectMonth: '/বিষয়/মাস',
-    unsupportedPrefix: 'আপনার দেশ তালিকায় নেই? ', lastVerified: 'ফি সর্বশেষ যাচাই', groupConfirmed: 'মার্লব্রিজ নির্ধারিত গ্রুপ ফির সর্বশেষ নিশ্চিতকরণ', ibConfirmed: 'IB ফির সর্বশেষ নিশ্চিতকরণ', oneToOneHeading: 'একক (১:১) ক্লাস',
-    oneToOneNote: 'একক ক্লাসের মূল্য প্রতি বিষয়ে প্রতি মাসের পরিবর্তে প্রতি ক্লাসে নির্ধারিত। উপরের একাধিক বিষয় ও ভাইবোন ছাড় একক ক্লাসে প্রযোজ্য নয়।',
-    perClass: '/ক্লাস', lastConverted: 'পাকিস্তানের একক ক্লাস ফির সর্বশেষ নিশ্চিতকরণ', usdSet: 'মার্কিন ডলারে একক ক্লাস ফি নির্ধারণের তারিখ', ibHeading: 'IB টিউশন',
-    ibNote: 'IB (মিডল ইয়ার্স ও ডিপ্লোমা প্রোগ্রাম) উপরের সাইটের বাকি অংশ থেকে ভিন্নভাবে মূল্য নির্ধারিত — প্রতি বিষয়ে প্রতি মাসের পরিবর্তে প্রতি ক্লাসে, এবং শুধুমাত্র একক।',
+    unsupportedPrefix: 'আপনার দেশ তালিকায় নেই? ', lastVerified: 'ফি সর্বশেষ যাচাই', groupConfirmed: 'মার্লব্রিজ নির্ধারিত গ্রুপ ফি-র সর্বশেষ নিশ্চিতকরণ', ibConfirmed: 'IB ফি-র সর্বশেষ নিশ্চিতকরণ', ibOther: (myp: number, dp: number) => `অন্যান্য দেশের পরিবারের জন্য: প্রতি ক্লাসে ${myp} USD (MYP) বা ${dp} USD (Diploma)।`, oneToOneHeading: 'ওয়ান-টু-ওয়ান (১:১) ক্লাস',
+    oneToOneNote: 'ওয়ান-টু-ওয়ান ক্লাসের ফি প্রতি বিষয়ে মাসিক নয়, প্রতি ক্লাসে। উপরের একাধিক বিষয় ও ভাইবোন ছাড় ওয়ান-টু-ওয়ান ক্লাসে প্রযোজ্য নয়।',
+    perClass: '/ক্লাস', lastConverted: 'পাকিস্তানের ওয়ান-টু-ওয়ান ক্লাস ফি-র সর্বশেষ নিশ্চিতকরণ', usdSet: 'মার্কিন ডলারে ওয়ান-টু-ওয়ান ক্লাস ফি নির্ধারণের তারিখ', ibHeading: 'IB টিউশন',
+    ibNote: 'IB-র (মিডল ইয়ার্স ও ডিপ্লোমা প্রোগ্রাম) ফি উপরের টেবিলগুলোর মতো নয়: প্রতি বিষয়ে মাসিক ফি নয়, প্রতি ক্লাসের ফি; এবং শুধু ওয়ান-টু-ওয়ান ক্লাসে।',
     discountsHeading: 'ছাড় ও ট্রায়াল', multiSubject: 'একাধিক বিষয়', sibling: 'ভাইবোন ছাড়', trialLabel: 'ট্রায়াল ক্লাস',
     multiSubjectBody: (n: number, p: number) => `${n}+ বিষয় একসাথে নিলে ${p}% ছাড়, যেকোনো স্তরে (IGCSE ও A Level বিষয় একসাথে গণনা করা হয়)।`,
-    siblingBody: (p: number) => `ভর্তি হওয়া প্রত্যেক ভাই বা বোন নিজের ফিতে ${p}% ছাড় পায়, যত সন্তানই ভর্তি হোক না কেন।`,
+    siblingBody: (p: number) => `সর্বোচ্চ 2 জন ভাইবোনের জন্য ${p}% ছাড়, প্রত্যেকের নিজ নিজ ফি থেকে।`,
     trialBody: 'প্রথম ট্রায়াল ক্লাসটি বিনামূল্যে।',
     combinedBody: (p1: number, p2: number, combined: number) => `দুটি ছাড় একসাথে যোগ হয় (${p1}% + ${p2}% = মোট ${combined}%), একটির পর একটি প্রয়োগ হয় না।`,
-    workedExample: (n: number, region: string, perSubject: number, currency: string, before: number, combined: number, after: number) => `উদাহরণস্বরূপ: ${region}-এ ${n}টি বিষয় প্রতি বিষয়ে ${perSubject} ${currency}/মাস হারে মোট ${before} ${currency}/মাস (ছাড়ের আগে); উভয় ছাড় (${combined}%) প্রয়োগের পর তা হয় ${after} ${currency}/মাস।`,
-    faqHeading: 'মূল্য সম্পর্কে প্রশ্ন', readyNote: 'শুরু করতে প্রস্তুত?',
+    workedExample: (n: number, region: string, perSubject: string, currency: string, before: string, combined: number, after: string) => `উদাহরণস্বরূপ: ${region}-এ ${n}টি বিষয় প্রতি বিষয়ে ${perSubject} ${currency}/মাস হারে মোট ${before} ${currency}/মাস (ছাড়ের আগে); উভয় ছাড় (${combined}%) প্রয়োগের পর তা হয় ${after} ${currency}/মাস।`,
+    faqHeading: 'ফি সম্পর্কে প্রশ্ন', readyNote: 'শুরু করতে প্রস্তুত?',
   },
 }[locale];
 
 const faqTemplates: Record<LocaleCode, () => { question: string; answer: string }[]> = {
   ar: () => [
-    { question: 'كم تكلفة تدريس مارلبريدج؟', answer: `تُحتسب الدروس الجماعية ${PRICING_TERMS.unit === 'per subject, per month' ? 'لكل مادة شهريًا' : ''}، أما الدروس الفردية وتدريس IB فتُحتسب لكل درس. في الدروس الجماعية، تُحتسب GCSE وIGCSE وO Level بسعر IGCSE؛ وتُحتسب AS الدولية وAS وA Level بسعر A Level. راجع الجداول أعلاه لمنطقتك.` },
-    { question: 'هل هناك خصومات للمواد المتعددة أو الأشقاء؟', answer: `نعم. ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${PRICING_TERMS.discountsStack ? T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent) : ''} ${T.workedExample(example.subjectCount, rn(example.region), example.perSubject, example.currency, example.beforeDiscount, combinedPercent, example.afterDiscount)} ينطبق كلا الحسمين على الدروس الجماعية فقط.` },
-    { question: 'ما مدة الدروس ووتيرتها؟', answer: 'الدروس الجماعية: 45 إلى 50 دقيقة لكل درس، 3 دروس أسبوعيًا لكل مادة. الدروس الفردية: ساعة واحدة لكل درس.' },
+    { question: 'كم تبلغ رسوم الدروس في مارلبريدج؟', answer: 'تُحتسب الدروس الجماعية لكل مادة شهريًا، أما الدروس الفردية وتدريس IB فتُحتسب لكل درس. في الدروس الجماعية، تُحتسب GCSE وIGCSE وO Level بسعر IGCSE؛ وتُحتسب AS الدولية وAS وA Level بسعر A Level. راجع الجداول أعلاه لمنطقتك.' },
+    { question: 'هل هناك خصومات للمواد المتعددة أو الأشقاء؟', answer: `نعم. ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} ${T.workedExample(example.subjectCount, rn(example.region), formatFee(example.perSubject, example.currency), example.currency, formatFee(example.beforeDiscount, example.currency), combinedPercent, formatFee(example.afterDiscount, example.currency))} ينطبق الخصمان كلاهما على الدروس الجماعية فقط.` },
+    { question: 'ما مدة الدروس ووتيرتها؟', answer: 'الدروس الجماعية: 50 دقيقة لكل درس، 3 دروس أسبوعيًا لكل مادة. الدروس الفردية: ساعة واحدة لكل درس، وعدد الدروس كما تختار. تسجيلات الدروس مشمولة.' },
     { question: 'هل يوجد درس تجريبي مجاني؟', answer: T.trialBody },
+    { question: 'كيف ومتى أدفع؟ وهل توجد رسوم تسجيل؟', answer: 'يبدأ احتساب الرسوم بعد الدرس التجريبي. تُرسل أول فاتورة للدروس الجماعية بعد الدرس التجريبي وتُدفع قبل الدرس الثاني، وتُصدر فواتير الدروس الفردية شهريًا ومقدَّمًا عن الدروس المحجوزة. الدفع بحوالة مصرفية أو حوالة دولية. لا توجد رسوم تسجيل منفصلة.' },
+    { question: 'ماذا لو انضممت في منتصف الشهر؟', answer: 'في الدروس الجماعية تُحتسب رسوم الشهر الأول بنسبة عدد الدروس المتبقية فيه.' },
+    { question: 'ماذا لو أردت الإلغاء أو التوقف مؤقتًا؟', answer: 'يمكنك الإلغاء أو التوقف مؤقتًا في أي وقت. في الدروس الجماعية يبدأ التوقف من الشهر التالي: يستمر الشهر المدفوع حتى نهايته ثم تتوقف الفوترة، ولا تُردّ رسوم الشهر المدفوع.' },
+    { question: 'هل ستبقى الرسوم كما هي؟', answer: 'تُراجَع هذه الرسوم دوريًا، ولا نضمن بقاءها دون تغيير.' },
   ],
   ur: () => [
-    { question: 'مارل برج کی تعلیم کی قیمت کتنی ہے؟', answer: 'گروپ کلاسوں کی فیس فی مضمون فی ماہ ہے؛ انفرادی کلاسوں اور آئی بی کی تدریس کی فیس فی کلاس ہے۔ گروپ کلاسوں میں جی سی ایس ای، IGCSE اور او لیول کو IGCSE کی شرح پر لیا جاتا ہے؛ انٹرنیشنل اے ایس، اے ایس اور اے لیول کو اے لیول کی شرح پر۔ اپنے علاقے کے لیے اوپر دیے گئے جدول دیکھیں۔' },
-    { question: 'کیا کئی مضامین یا بہن بھائیوں کے لیے رعایت ہے؟', answer: `جی ہاں۔ ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} ${T.workedExample(example.subjectCount, rn(example.region), example.perSubject, example.currency, example.beforeDiscount, combinedPercent, example.afterDiscount)} دونوں صرف گروپ کلاسوں پر لاگو ہوتی ہیں۔` },
-    { question: 'کلاسیں کتنی دیر اور کتنی بار ہوتی ہیں؟', answer: 'گروپ کلاسیں: 45 سے 50 منٹ فی کلاس، فی مضمون ہفتے میں 3 کلاسیں۔ انفرادی کلاسیں: فی کلاس 1 گھنٹہ۔' },
+    { question: 'مارل برج کی فیس کتنی ہے؟', answer: 'گروپ کلاسوں کی فیس فی مضمون ماہانہ ہے؛ انفرادی اور IB کلاسوں کی فیس فی کلاس ہے۔ گروپ کلاسوں میں GCSE، IGCSE اور O Level پر IGCSE کی شرح، اور International AS، AS اور A Level پر A Level کی شرح لاگو ہوتی ہے۔ اپنے علاقے کے لیے اوپر دیے گئے جدول دیکھیں۔' },
+    { question: 'کیا کئی مضامین یا بہن بھائیوں کے لیے رعایت ہے؟', answer: `جی ہاں۔ ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} ${T.workedExample(example.subjectCount, rn(example.region), formatFee(example.perSubject, example.currency), example.currency, formatFee(example.beforeDiscount, example.currency), combinedPercent, formatFee(example.afterDiscount, example.currency))} دونوں صرف گروپ کلاسوں پر لاگو ہوتی ہیں۔` },
+    { question: 'کلاسیں کتنی دیر اور کتنی بار ہوتی ہیں؟', answer: 'گروپ کلاسیں: 50 منٹ فی کلاس، فی مضمون ہفتے میں 3 کلاسیں۔ انفرادی کلاسیں: فی کلاس 1 گھنٹہ، اور کلاسوں کی تعداد آپ طے کرتے ہیں۔ کلاس ریکارڈنگ شامل ہیں۔' },
     { question: 'کیا مفت ٹرائل ہے؟', answer: T.trialBody },
+    { question: 'ادائیگی کیسے اور کب کرنی ہے، اور کیا رجسٹریشن فیس ہے؟', answer: 'فیس کا حساب مفت ٹرائل کلاس کے بعد شروع ہوتا ہے۔ گروپ کلاسوں کا پہلا بل ٹرائل کے بعد بھیجا جاتا ہے اور دوسری کلاس سے پہلے ادا ہوتا ہے۔ انفرادی کلاسوں کا بل ہر ماہ، بک کی گئی کلاسوں کے لیے، پیشگی بھیجا جاتا ہے۔ ادائیگی بینک ٹرانسفر یا بین الاقوامی وائر ٹرانسفر سے ہوتی ہے۔ کوئی الگ رجسٹریشن فیس نہیں۔' },
+    { question: 'اگر مہینے کے درمیان میں داخلہ لوں تو؟', answer: 'گروپ کلاسوں میں پہلے مہینے کی فیس اس مہینے کی باقی کلاسوں کے حساب سے لی جاتی ہے۔' },
+    { question: 'اگر میں کلاسیں بند یا عارضی طور پر روکنا چاہوں تو؟', answer: 'آپ کسی بھی وقت کلاسیں بند یا عارضی طور پر روک سکتے ہیں۔ گروپ کلاسوں میں وقفہ اگلے مہینے سے شروع ہوتا ہے: ادا شدہ مہینہ آخر تک چلتا ہے، اس کی فیس واپس نہیں ہوتی، اور اس کے بعد کوئی نیا بل نہیں آتا۔' },
+    { question: 'کیا فیس یہی رہے گی؟', answer: 'ان فیسوں پر وقتاً فوقتاً نظرثانی ہوتی ہے، اور ان کے تبدیل نہ ہونے کی ضمانت نہیں۔' },
   ],
   bn: () => [
-    { question: 'মার্লব্রিজের টিউশনের মূল্য কত?', answer: 'গ্রুপ ক্লাসের ফি প্রতি বিষয়ে প্রতি মাসে; একক ক্লাস ও IB টিউশনের ফি প্রতি ক্লাসে। গ্রুপ ক্লাসে GCSE, IGCSE এবং O Level কে IGCSE হারে ধরা হয়; International AS, AS এবং A Level কে A Level হারে। আপনার অঞ্চলের জন্য উপরের টেবিলগুলো দেখুন।' },
-    { question: 'একাধিক বিষয় বা ভাইবোনদের জন্য কি ছাড় আছে?', answer: `হ্যাঁ। ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} ${T.workedExample(example.subjectCount, rn(example.region), example.perSubject, example.currency, example.beforeDiscount, combinedPercent, example.afterDiscount)} উভয়ই শুধুমাত্র গ্রুপ ক্লাসে প্রযোজ্য।` },
-    { question: 'ক্লাস কতক্ষণ এবং কত ঘন ঘন হয়?', answer: 'গ্রুপ ক্লাস: প্রতি ক্লাস ৪৫ থেকে ৫০ মিনিট, প্রতি বিষয়ে সপ্তাহে ৩টি ক্লাস। একক ক্লাস: প্রতি ক্লাস ১ ঘণ্টা।' },
-    { question: 'কি ফ্রি ট্রায়াল আছে?', answer: T.trialBody },
+    { question: 'মার্লব্রিজের টিউশন ফি কত?', answer: 'গ্রুপ ক্লাসের ফি প্রতি বিষয়ে প্রতি মাসে; ওয়ান-টু-ওয়ান ও IB ক্লাসের ফি প্রতি ক্লাসে। গ্রুপ ক্লাসে GCSE, IGCSE ও O Level-এ IGCSE হার এবং International AS, AS ও A Level-এ A Level হার প্রযোজ্য। আপনার অঞ্চলের জন্য উপরের টেবিলগুলো দেখুন।' },
+    { question: 'একাধিক বিষয় বা ভাইবোনদের জন্য ছাড় আছে কি?', answer: `হ্যাঁ। ${T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)} ${T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)} ${T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} ${T.workedExample(example.subjectCount, rn(example.region), formatFee(example.perSubject, example.currency), example.currency, formatFee(example.beforeDiscount, example.currency), combinedPercent, formatFee(example.afterDiscount, example.currency))} দুটি ছাড়ই শুধু গ্রুপ ক্লাসে প্রযোজ্য।` },
+    { question: 'প্রতিটি ক্লাস কতক্ষণের, আর সপ্তাহে কয়টি ক্লাস হয়?', answer: 'গ্রুপ ক্লাস: প্রতি ক্লাস 50 মিনিট, প্রতি বিষয়ে সপ্তাহে 3টি ক্লাস। ওয়ান-টু-ওয়ান: প্রতি ক্লাস 1 ঘণ্টা, আর কয়টি ক্লাস নেবেন তা আপনি ঠিক করেন। ক্লাসের রেকর্ডিং অন্তর্ভুক্ত।' },
+    { question: 'ফ্রি ট্রায়াল ক্লাস আছে কি?', answer: T.trialBody },
+    { question: 'কখন ও কীভাবে টাকা দিতে হয়, রেজিস্ট্রেশন ফি আছে কি?', answer: 'ফ্রি ট্রায়াল ক্লাসের পর থেকে ফি গণনা শুরু হয়। গ্রুপ ক্লাসের প্রথম ইনভয়েস ট্রায়ালের পরে পাঠানো হয় এবং দ্বিতীয় ক্লাসের আগে পরিশোধ করতে হয়। ওয়ান-টু-ওয়ান ক্লাসের ইনভয়েস প্রতি মাসে বুক করা ক্লাসের জন্য আগাম পাঠানো হয়। ব্যাংক ট্রান্সফার বা আন্তর্জাতিক ওয়্যার ট্রান্সফারে পরিশোধ করা যায়। আলাদা কোনো রেজিস্ট্রেশন ফি নেই।' },
+    { question: 'মাসের মাঝখানে ভর্তি হলে কী হবে?', answer: 'গ্রুপ ক্লাসে প্রথম মাসের ফি সেই মাসের বাকি ক্লাসের সংখ্যা অনুপাতে ধরা হয়।' },
+    { question: 'বন্ধ বা সাময়িক বিরতি নিতে চাইলে?', answer: 'আপনি যেকোনো সময় বন্ধ বা বিরতি নিতে পারেন। গ্রুপ ক্লাসে বিরতি পরের মাস থেকে কার্যকর হয়: যে মাসের ফি দেওয়া হয়েছে সেটি শেষ পর্যন্ত চলে, সেই ফি ফেরত দেওয়া হয় না, এরপর আর বিল করা হয় না।' },
+    { question: 'ফি কি একই থাকবে?', answer: 'এই ফি সময়ে সময়ে পর্যালোচনা করা হয়; অপরিবর্তিত থাকার কোনো নিশ্চয়তা নেই।' },
   ],
 };
 const faqs = faqTemplates[locale]();
@@ -176,6 +188,7 @@ const faqs = faqTemplates[locale]();
       <p class="m-0 text-body text-ink">{IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} <span class="text-label text-ink-mute">{T.perClass}</span></p>
       <p class="m-0 mt-2 text-label text-ink-mute">{L.statusLabel.confirmed}</p>
     </div>
+    <p class="m-0 mt-4 text-small text-ink">{T.ibOther(IB_USD_PRICING.myp, IB_USD_PRICING.dp)}</p>
     <p class="m-0 mt-4 text-label text-ink-mute">{T.ibConfirmed}: {IB_PRICING.verifiedDate}.</p>
   </div>
 
@@ -196,7 +209,7 @@ const faqs = faqTemplates[locale]();
       </li>
     </ul>
     <p class="m-0 mt-5 max-w-measure text-small leading-relaxed text-ink-mute">
-      {T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} {T.workedExample(example.subjectCount, rn(example.region), example.perSubject, example.currency, example.beforeDiscount, combinedPercent, example.afterDiscount)}
+      {T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} {T.workedExample(example.subjectCount, rn(example.region), formatFee(example.perSubject, example.currency), example.currency, formatFee(example.beforeDiscount, example.currency), combinedPercent, formatFee(example.afterDiscount, example.currency))}
     </p>
   </div>
 
