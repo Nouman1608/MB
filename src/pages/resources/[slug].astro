@@ -16,7 +16,7 @@ import { schemaAuthor } from '../../utils/schema/person';
 import { resourceSearchTitle } from '../../utils/seo/resource-title';
 import { routes, resourceUrl } from '../../utils/urls/routes';
 import { syllabusFor } from '../../data/academic/syllabuses';
-import { syllabusPointsFor, topicRowSuffix, topicContextText } from '../../utils/academic/syllabus-points';
+import { resourceSpecification, syllabusPointsFor, topicRowSuffix, topicContextText } from '../../utils/academic/syllabus-points';
 import { sourceKind } from '../../utils/academic/assessment-faq';
 import { PRICING_TERMS, ONE_TO_ONE_ONLY_PRICING, isOneToOneOnlyCourse, formatFee } from '../../data/pricing';
 import { LEVEL_FOR_QUALIFICATION, taughtOnly, activeOnly, academicHubPath } from '../../utils/academic';
@@ -171,7 +171,8 @@ const qualificationNames = d.qualifications.map((slug) => qualificationBySlug(sl
 const officialSyllabuses = d.boards
   .flatMap((b) => d.qualifications.map((q) => syllabusFor(b, q, d.subject.id, d.syllabusCodes)))
   .filter((s): s is NonNullable<typeof s> => Boolean(s))
-  .filter((s, i, arr) => arr.findIndex((x) => x.code === s.code) === i);
+  .filter((s, i, arr) => arr.findIndex((x) => x.code === s.code) === i)
+  .map((s) => resourceSpecification(s, d.syllabusSeries));
 /**
  * Flagship Dominance/Trust programme, Section 9 (2026-08-31, D-095):
  * replaces the earlier mailto: link with the structured corrections form
@@ -465,7 +466,7 @@ const headerTrialHref = classesAvailable ? courseTrialHref.replace(/source=resou
         <>
           {' '}
           <a href={s.officialUrl} rel="noopener" class="underline decoration-teal-500 underline-offset-2">
-            {officialLinkLabel(s.officialUrl)}{officialSyllabuses.length > 1 && ` (${qualificationBySlug(s.qualificationSlug)?.name ?? s.qualificationSlug})`}
+            {officialLinkLabel(s.officialUrl)}{s.revisedEdition && !d.syllabusSeries && ` (${s.revisedEdition.series})`}{officialSyllabuses.length > 1 && ` (${qualificationBySlug(s.qualificationSlug)?.name ?? s.qualificationSlug})`}
           </a>
           {officialSyllabuses.indexOf(s) === officialSyllabuses.length - 1 ? '.' : ';'}
         </>
