@@ -6,6 +6,12 @@ test('a hand-written seoTitle wins, with AP added', () => {
   assert.equal(apSearchTitle('Anything: Study Guide (Biology 1.1)', 'Water and Hydrogen Bonding'), 'AP Water and Hydrogen Bonding');
 });
 
+test('a seoTitle that leads with the topic number and names the AP course is kept as written (D-568)', () => {
+  const t = '4.4 Introduction to Related Rates: AP Calculus AB Guide';
+  assert.equal(apSearchTitle('Introduction to Related Rates: Study Guide (Calculus AB 4.4)', t), t);
+  assert.equal(apSearchTitle('Anything', '4.4 Introduction to Related Rates'), 'AP 4.4 Introduction to Related Rates');
+});
+
 test('the fullest course-first form is used when it fits in 60 characters', () => {
   assert.equal(apSearchTitle('Moles and Molar Mass: Study Guide (Chemistry 1.1)'), 'AP Chemistry 1.1: Moles and Molar Mass Study Guide');
 });

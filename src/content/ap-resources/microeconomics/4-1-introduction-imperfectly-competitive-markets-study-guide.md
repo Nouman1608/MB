@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-micro-4.1-study-guide"
 title: "Introduction to Imperfectly Competitive Markets: Study Guide (Microeconomics 4.1)"
-seoTitle: "Microeconomics 4.1 Imperfect Competition Study Guide"
+seoTitle: "4.1 Imperfectly Competitive Markets: AP Microeconomics"
 description: "Learn what makes a market imperfectly competitive, why marginal revenue falls below price, why price above marginal cost is inefficient, and how barriers to entry protect profit."
+seoDescription: "4.1 Introduction to Imperfectly Competitive Markets, AP Microeconomics: why MR is below price, inefficiency and barriers to entry."
 course: "microeconomics"
 unit: 4
 topics: ["4.1"]
