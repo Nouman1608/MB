@@ -68,6 +68,7 @@ import {
   type EnquiryKind,
 } from '../_lib/enquiry-validation.ts';
 import { insertEnquiry, discardEnquiry, type AdmissionsDb } from '../_lib/admissions.ts';
+import { mbIntakeBody, sendToPortal, PORTAL_KINDS, type IntakeEnv } from '../_lib/portal-intake.ts';
 
 const SITE_ORIGIN = 'https://marlbridge.com';
 const MAX_BODY_BYTES = 20_000;
@@ -219,7 +220,7 @@ interface KVLike {
   get(key: string): Promise<string | null>;
   put(key: string, value: string, opts?: { expirationTtl?: number }): Promise<void>;
 }
-interface Env {
+interface Env extends IntakeEnv {
   TURNSTILE_SECRET_KEY?: string;
   ENQUIRY_RATE_LIMIT?: KVLike;
   RESEND_API_KEY?: string;
@@ -227,7 +228,7 @@ interface Env {
   DB?: AdmissionsDb;
 }
 
-export const onRequestPost = async (context: { request: Request; env: Env }): Promise<Response> => {
+export const onRequestPost = async (context: { request: Request; env: Env; waitUntil?: (work: Promise<unknown>) => void }): Promise<Response> => {
   const { request, env } = context;
 
   if (!isSameOrigin(request)) {
@@ -317,6 +318,14 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       logged = false;
     }
   }
+  // D-570 -- the same enquiry to the portal's admissions list, after the staff email, whether or
+  // not that email went. The visitor never waits for it (waitUntil) and never sees it fail.
+  const toPortal = async (emailFailed: boolean) => {
+    if (!(PORTAL_KINDS as readonly string[]).includes(kind)) return;
+    const sending = sendToPortal(env, mbIntakeBody(kind, result.data, enquiryId, emailFailed));
+    if (context.waitUntil) context.waitUntil(sending);
+    else await sending;
+  };
   try {
     const body = renderEmailBody(kind, result.data, { enquiryId, logged });
     const attribution = kind === 'trial' ? attributionLabel(result.data) : '';
@@ -338,6 +347,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
     });
   } catch {
     if (logged && env.DB) await discardEnquiry(env.DB, enquiryId).catch(() => undefined);
+    await toPortal(true);
     return jsonResponse(502, { ok: false, message: 'Something went wrong sending your enquiry. Please try again, or email us.' });
   }
 
@@ -358,6 +368,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       acknowledged = false;
     }
   }
+  await toPortal(false);
   return jsonResponse(200, kind === 'trial' ? { ok: true, acknowledged, enquiryId } : { ok: true });
 };
 
