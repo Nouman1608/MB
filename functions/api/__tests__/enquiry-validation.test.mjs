@@ -8,10 +8,43 @@ import {
   isHoneypotTripped,
   validateEnquiry,
   renderEmailBody,
+  renderTrialAcknowledgement,
   ALLOWED_FIELDS_BY_KIND,
   CORRECTION_ISSUE_TYPES,
   ACK_RESPONSE_SUMMARY,
 } from '../../_lib/enquiry-validation.ts';
+
+const trialBase = { name: 'Example', phone: '+971 50 123 4567', country: 'United Arab Emirates', subject: 'Biology' };
+test('trial: individual courses cannot submit a group booking', () => {
+  for (const selection of [
+    { board: 'ib' }, { qualification: 'ib-myp' }, { qualification: 'ib-dp' },
+    { qualification: 'ap' }, { board: 'college-board' }, { board: 'ocr' },
+    { board: 'oxfordaqa', subject: 'IGCSE Pakistan Studies' }, { board: 'oxfordaqa', subject: 'Islamiyat' },
+  ]) {
+    const invalid = validateEnquiry('trial', { ...trialBase, ...selection, format: 'group' });
+    assert.equal(invalid.ok, false);
+    assert.ok(invalid.errors.format);
+    const valid = validateEnquiry('trial', { ...trialBase, ...selection, format: 'help-me-decide' });
+    assert.equal(valid.ok, true);
+    assert.equal(valid.data.format, 'one-to-one');
+  }
+  const unsure = validateEnquiry('trial', { ...trialBase, board: 'ib' });
+  assert.equal(unsure.data.qualification, undefined);
+  const myp = validateEnquiry('trial', { ...trialBase, board: 'ib', qualification: 'ib-myp' });
+  assert.match(renderTrialAcknowledgement(myp.data).text, /IB MYP/);
+  assert.equal(validateEnquiry('trial', { ...trialBase, board: 'oxfordaqa', format: 'group' }).data.format, 'group');
+});
+
+test('trial: changing a board, IB level or exam drops conflicting course details', () => {
+  const old = { ...trialBase, course: 'edexcel/igcse/biology', qualification: 'igcse', board: 'cambridge' };
+  assert.equal(validateEnquiry('trial', old).data.course, undefined);
+  assert.equal(validateEnquiry('trial', { ...old, board: 'ib', qualification: 'ib-myp', course: 'ib/ib-dp/biology' }).data.course, undefined);
+  for (const programme of ['ielts', 'sat']) {
+    const { data } = validateEnquiry('trial', { ...old, programme });
+    assert.equal(data.qualification, programme);
+    for (const field of ['course', 'subject', 'board']) assert.equal(data[field], undefined);
+  }
+});
 
 test('sanitizeField strips CRLF and control chars (header-injection defence)', () => {
   const dirty = 'Real Name\r\nBcc: attacker@evil.example\nX-Injected: yes';
@@ -241,12 +274,11 @@ test('validateEnquiry: trial with a typed subject needs name, phone and country,
   const shortPhone = validateEnquiry('trial', { ...base, phone: '12345' });
   assert.equal(shortPhone.ok, false);
   if (!shortPhone.ok) assert.ok(shortPhone.errors.phone);
-  // The translated five-field forms (no subject) still need an email, and since D-517 a phone too.
+  // Translated trials also accept a phone without email.
   const translated = validateEnquiry('trial', { name: 'Z', email: 'z@example.com', phoneCountry: 'PK', phone: '03001234567', country: 'PK', message: 'A Level Maths please' });
   assert.equal(translated.ok, true);
   const translatedNoEmail = validateEnquiry('trial', { name: 'Z', phoneCountry: 'PK', phone: '03001234567', country: 'PK', message: 'A Level Maths please' });
-  assert.equal(translatedNoEmail.ok, false);
-  if (!translatedNoEmail.ok) assert.ok(translatedNoEmail.errors.email);
+  assert.equal(translatedNoEmail.ok, true);
   const translatedNoPhone = validateEnquiry('trial', { name: 'Z', email: 'z@example.com', country: 'PK', message: 'A Level Maths please' });
   assert.equal(translatedNoPhone.ok, false);
   if (!translatedNoPhone.ok) assert.equal(translatedNoPhone.errors.phone, 'Please enter a phone or WhatsApp number.');

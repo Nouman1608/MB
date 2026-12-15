@@ -196,7 +196,7 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <TutorBySubject
     heading={`Online tutors by subject for students in ${place}`}
     intro={`Courses taught live online for families ${cityList ? `in ${cityList} and across ${place === 'the UAE' ? 'the country' : place}` : `across ${place}`}. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in.`}
-    courses={tutorCourses}
+    courses={tutorCourses.map(t => ({ ...t, trialHref: `${t.trialHref}&market=${m.slug}` }))}
   />
 
   <CountryGuides country={m.slug} audience={`families in ${place}`} />
@@ -388,6 +388,6 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <CTA
     heading={`Request a free trial class from ${m.name === 'United Arab Emirates' ? 'the UAE' : m.name}. Tell us the board, subject and the times that suit you, and we will confirm a teacher and a time by email.`}
     buttonLabel="Request a free trial"
-    buttonHref={`${routes.trial}?source=region`}
+    buttonHref={`${routes.trial}?source=region&market=${m.slug}`}
   />
 </PageLayout>
