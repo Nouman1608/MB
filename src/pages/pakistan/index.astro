@@ -138,7 +138,7 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
   <TutorBySubject
     heading="O Level, IGCSE and A Level tutors by subject"
     intro="These courses are available live online throughout Pakistan. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in."
-    courses={tutorCourses}
+    courses={tutorCourses.map(t => ({ ...t, trialHref: `${t.trialHref}&market=pakistan` }))}
   />
 
   <CountryGuides country="pakistan" audience="families in Pakistan" />
@@ -226,6 +226,6 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
     surface="ivory"
     heading="Ready to see how a class works? Request a free trial and we'll confirm a teacher and a time by email."
     buttonLabel="Request a Free Trial"
-    buttonHref={`${routes.trial}?source=region`}
+    buttonHref={`${routes.trial}?source=region&market=pakistan`}
   />
 </PageLayout>

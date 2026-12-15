@@ -144,7 +144,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
   {kind === 'school' && <FormField name="school" label={t.school} required><Input name="school" autocomplete="organization" required /></FormField>}
   {kind === 'school' && <FormField name="role" label={t.role} required><Select name="role" options={t.roleOptions} placeholder={t.rolePlaceholder} required /></FormField>}
 
-  <FormField name="email" label={t.email} required><Input name="email" type="email" autocomplete="email" inputmode="email" required /></FormField>
+  <FormField name="email" label={t.email} required={kind !== 'trial'}><Input name="email" type="email" autocomplete="email" inputmode="email" required={kind !== 'trial'} /></FormField>
   {/* D-517 (owner, 22 Nov 2026): on a trial request the phone is required, with a
       country code, as on the English trial form (TrialRequestForm.astro, D-466).
       The server joins the two, or rejects a number without a code

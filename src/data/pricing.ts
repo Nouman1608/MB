@@ -280,13 +280,7 @@ export const oneToOneOnlyConversionFor = (region: string): IbConversion | undefi
   ONE_TO_ONE_ONLY_CONVERSIONS.find((r) => r.region === region);
 
 /** Board + subject slugs taught one-to-one only (D-335). */
-const ONE_TO_ONE_ONLY_BOARDS: readonly string[] = ['ocr'];
-const ONE_TO_ONE_ONLY_BOARD_SUBJECTS: Readonly<Record<string, readonly string[]>> = {
-  oxfordaqa: ['islamiyat', 'pakistan-studies'],
-};
-export function isOneToOneOnlyCourse(boardSlug: string, subjectSlug: string): boolean {
-  return ONE_TO_ONE_ONLY_BOARDS.includes(boardSlug) || (ONE_TO_ONE_ONLY_BOARD_SUBJECTS[boardSlug]?.includes(subjectSlug) ?? false);
-}
+export { individualCourse as isOneToOneOnlyCourse } from '../../functions/_lib/trial-selection.ts';
 
 /**
  * One-to-one (1:1) class pricing for IGCSE and A Level tiers -- a separate

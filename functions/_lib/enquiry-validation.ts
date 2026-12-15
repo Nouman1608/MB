@@ -9,6 +9,7 @@
  * dispatch) around it.
  */
 import { TRIAL_TEACHERS } from './trial-teachers.ts';
+import { individualTrial, programmeBoard } from './trial-selection.ts';
 import { DIAL_CODES, DIAL_OTHER, hasInternationalPrefix, joinPhone } from './dial-codes.ts';
 
 
@@ -118,8 +119,7 @@ const FIELDS_BY_KIND: Record<EnquiryKind, { required: string[]; optional: string
   // as a hidden value filled from ?course / ?program, and `timezone` stays
   // allow-listed so an older cached page still submits cleanly.
   trial: {
-    // D-439: email is checked below instead -- optional on the English form
-    // (which requires a phone), still compulsory on the translated forms.
+    // Every trial requires a phone. Email is optional in all languages.
     required: ['name', 'country'],
     optional: ['email', 'phone', 'phoneCountry', 'programme', 'qualification', 'board', 'subject', 'course', 'format', 'timezone', 'availability', 'teacher', 'source', 'resourceId', 'placement', 'message'],
   },
@@ -331,6 +331,21 @@ export function validateEnquiry(
     if (examPrep) {
       delete data.board;
       delete data.course;
+      delete data.subject;
+    } else if (data.subject) {
+      const expected = programmeBoard(data.qualification || '');
+      if (expected && (!data.board || data.board === 'not-sure')) data.board = expected;
+      if (expected && expected !== data.board) delete data.qualification;
+      if (data.board === 'college-board') data.qualification = 'ap';
+      if (data.board === 'ib' && !['ib-dp', 'ib-myp'].includes(data.qualification)) delete data.qualification;
+      if (data.course) {
+        const [board, level] = data.course.split('/');
+        if (board !== data.board || level !== data.qualification) delete data.course;
+      }
+      if (individualTrial(data.board || '', data.course || '', data.subject)) {
+        if (data.format === 'group') errors.format = 'This course is one-to-one only. Please choose one-to-one.';
+        else data.format = 'one-to-one';
+      }
     }
     if (!examPrep && !data.subject && !data.message && !errors.subject) {
       errors.subject = 'Please tell us which subjects you need help with.';
@@ -338,14 +353,12 @@ export function validateEnquiry(
     // D-438/D-439 (owner, 5 Nov 2026) relax D-293: on the English structured
     // form subjects, name, phone/WhatsApp and country are compulsory; email is
     // optional. A missing board or format means "Not sure" / "Help me decide".
-    // The translated five-field forms send no subject and still need an email.
+    // The translated five-field forms send a message instead of a subject.
     // An IELTS request comes from the English structured form, so it follows
     // the same rule (email optional), with no board.
     if (data.subject || examPrep) {
       if (!data.board && !examPrep) data.board = 'not-sure';
       if (!data.format && !errors.format) data.format = 'help-me-decide';
-    } else if (!data.email && !errors.email) {
-      errors.email = 'This field is required.';
     }
   }
 
@@ -482,7 +495,7 @@ export function renderTrialAcknowledgement(data: Record<string, string>): { subj
   lines.push('Next, we will match you with a specialist teacher and confirm a time with you, in the time zone of the country you gave.', '');
   lines.push('What you asked for:');
   const rows: [string, string][] = [
-    ['Programme', isExamPrep(data.qualification) ? readable('qualification', data.qualification) : ''],
+    ['Programme', data.qualification ? readable('qualification', data.qualification) : ''],
     ['Subjects', data.subject ?? ''],
     ['Exam board', data.board ? readable('board', data.board) : ''],
     ['Group or one-to-one', data.format ? readable('format', data.format) : ''],
