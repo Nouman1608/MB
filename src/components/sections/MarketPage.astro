@@ -41,6 +41,14 @@ import TutorBySubject from './TutorBySubject.astro';
 import CountryGuides from './CountryGuides.astro';
 
 interface Props { market: Market }
+
+// D-571: Learners Academy serves Pakistani families abroad.
+const LA_PAGE: Partial<Record<Market['slug'], string>> = {
+  uae: 'https://learnersacademy.com.pk/igcse-tuition/dubai/',
+  qatar: 'https://learnersacademy.com.pk/igcse-tuition/qatar/',
+  oman: 'https://learnersacademy.com.pk/igcse-tuition/oman/',
+  europe: 'https://learnersacademy.com.pk/igcse-tuition/europe/',
+};
 const { market: m } = Astro.props;
 
 const group = REGION_PRICING.find((r) => r.region === m.pricingRegion);
@@ -121,6 +129,10 @@ const pageTitle = m.pageTitle ?? (m.cities.length > 0
 const pageDescription = m.pageDescription ?? `Live online IGCSE, A Level and IB tutors for students in ${cityList ?? place}: ${boardRows.map((r) => r.name).slice(0, 3).join(', ')}, fees in ${group?.currency ?? 'local currency'}, class times in local time, first class free.`;
 const tutorCourses = tutorCoursesFor(m.focusBoards, 12)
   .filter((t) => !(m.tutorListExcludes ?? []).includes(t.key.split('/')[1]));
+if (m.slug === 'uae') {
+  const chemistry = tutorCoursesFor(['cambridge'], 100).find(t => t.key === 'cambridge/igcse/chemistry');
+  if (chemistry && !tutorCourses.some(t => t.key === chemistry.key)) tutorCourses.push(chemistry);
+}
 
 const summary = `Marlbridge teaches ${m.name}-based students live online, one-to-one or in small groups of up to ${PRICING_TERMS.maxGroupSize}, from its academy in Lahore, Pakistan. ${m.name} is ${diffText}. ${PRICING_TERMS.freeTrial}`;
 ---
@@ -188,7 +200,7 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <TutorBySubject
     heading={`Online tutors by subject for students in ${place}`}
     intro={`Courses taught live online for families ${cityList ? `in ${cityList} and across ${place === 'the UAE' ? 'the country' : place}` : `across ${place}`}. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in.`}
-    courses={tutorCourses}
+    courses={tutorCourses.map(t => ({ ...t, trialHref: `${t.trialHref}&market=${m.slug}` }))}
   />
 
   <CountryGuides country={m.slug} audience={`families in ${place}`} />
@@ -360,8 +372,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
         <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">{t}</p>
       ))}
       <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">
-        Marlbridge is the international branch of Learners Academy. Its only in-person teaching location is {site.about.address}.
+        Marlbridge is the international branch of Learners Academy. It teaches in person only in Lahore, at two campuses: {site.about.address}.
       </p>
+      {LA_PAGE[m.slug] && (
+        <p class="m-0 mt-4 max-w-measure text-small leading-[1.65] text-ink-mute">
+          A Pakistani family living abroad? Our parent academy has a <a href={LA_PAGE[m.slug]} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Learners Academy page for Pakistani families</a>.
+        </p>
+      )}
     </Container>
   </Section>
 
@@ -375,6 +392,6 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <CTA
     heading={`Request a free trial class from ${m.name === 'United Arab Emirates' ? 'the UAE' : m.name}. Tell us the board, subject and the times that suit you, and we will confirm a teacher and a time by email.`}
     buttonLabel="Request a free trial"
-    buttonHref={`${routes.trial}?source=region`}
+    buttonHref={`${routes.trial}?source=region&market=${m.slug}`}
   />
 </PageLayout>

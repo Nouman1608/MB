@@ -54,6 +54,15 @@ export type TranslatedLocale = 'ar' | 'ur' | 'bn';
 
 export const TRANSLATED_LOCALES: readonly TranslatedLocale[] = ['ar', 'ur', 'bn'];
 
+/**
+ * D-571 -- owner, 14 Dec 2026: only these translated pages are indexed. The
+ * other translated pages are still built (the forms and cookie banner link the
+ * translated privacy and cookie policies) but are noindex, out of the sitemaps
+ * and out of hreflang and the language switcher.
+ */
+export const INDEXED_TRANSLATION_KEYS: readonly TranslationKey[] = ['home', 'tutoring', 'pricing', 'trial', 'contact'];
+export const isIndexedTranslation = (key: TranslationKey): boolean => INDEXED_TRANSLATION_KEYS.includes(key);
+
 /** '/about/' + 'ar' -> '/ar/about/'. '/' + 'ar' -> '/ar/'. */
 export function localePath(locale: TranslatedLocale, key: TranslationKey): string {
   return `/${locale}${EN_PATH[key]}`;

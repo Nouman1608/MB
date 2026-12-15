@@ -40,7 +40,7 @@ export const DECK_CAMBRIDGE_IGCSE_URDU_LANGUAGE: FlashcardDeck = {
   syllabusCode: '0539',
   syllabusSeries: '2025-2027',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'farheen-zehra', reviewedOn: '2026-11-15' },
   idMigration: {
     id: '0539-subtopics-2026-11-20',
@@ -85,6 +85,7 @@ export const DECK_CAMBRIDGE_IGCSE_URDU_LANGUAGE: FlashcardDeck = {
       { n: 2, f: 'What do the supplied headings tell you before you read?', b: 'They tell you what information to look for. Read the headings first, then scan the text for each one in turn.' },
       { n: 3, f: 'What should good notes look like?', b: 'Short phrases or key words placed under the right heading, not long copied sentences. Leave out examples and repetition.' },
       { n: 4, f: 'Exercise 3 (note-making) or Exercise 4 (summary): what is the difference?', b: 'Exercise 3: brief notes under supplied headings, 9 marks. Exercise 4: a continuous paragraph of up to 100 words in your own words, 10 marks.' },
+      { n: 5, f: 'Exercise 3: why can a correct note score nothing?', b: 'It is under the wrong heading. A note scores only under the heading it answers, so take care with paired headings such as فائدے / نقصانات (advantages and disadvantages) or مسائل / حل (problems and solutions).' },
     ]),
     ...sub(P1, 'exercise-4-summary-0539', '4', [
       { n: 1, f: 'Exercise 4 (10 marks): length and language rule?', b: 'A paragraph-length summary of up to 100 words, using your own words as far as possible.' },
@@ -142,6 +143,7 @@ export const DECK_CAMBRIDGE_IGCSE_URDU_LANGUAGE: FlashcardDeck = {
       { n: 52, f: 'How do you keep track of six speakers?', b: 'Jot a one- or two-word cue for each speaker on the first playing, then check against the options on the second. Note one distinguishing detail, not just the topic.' },
       { n: 53, f: 'Which objectives does Exercise 3 test?', b: 'L3 and L4: a step up from Exercises 1 and 2, because you must separate speakers or viewpoints, not just pick out one fact.' },
       { n: 54, f: 'Opinion phrases: مجھے پسند ہے، مجھے پسند نہیں', b: 'مجھے پسند ہے I like it; مجھے پسند نہیں I do not like it. Also میں متفق ہوں (I agree) and میں متفق نہیں ہوں (I disagree).' },
+      { n: 55, f: 'Paper 2 Exercise 3: a speaker says پہلے ... اب ... Which view do you match?', b: 'پہلے ... اب ... (before ... now ...) signals a change of mind. Match the option to the اب (now) view, not to the view the speaker used to hold.' },
     ]),
     ...sub(P2, 'p2-exercise-4-multiple-choice-questions-0539', '4', [
       { n: 51, f: 'Paper 2 Exercise 4 (8 marks): what is the task?', b: 'You hear a discussion between two speakers and answer multiple-choice comprehension questions on what was said.' },
@@ -157,12 +159,14 @@ export const DECK_CAMBRIDGE_IGCSE_URDU_LANGUAGE: FlashcardDeck = {
       { n: 102, f: 'Component 5: total marks and length of the test?', b: '60 marks. The syllabus gives the whole test as approximately 10-12 minutes.' },
       { n: 103, f: 'Component 5 Part 1: what is it and how long?', b: 'Presentation, 2-3 minutes. You choose the topic in advance, related to Urdu-speaking society or culture, and give a prepared outline. You may use a small card of prompt headings.' },
       { n: 104, f: 'How should you choose a Part 1 topic?', b: 'Choose a topic connected to Urdu-speaking society or culture that you can speak about in depth, for example a festival or family tradition. It must sustain Part 1 and the discussion in Part 2.' },
+      { n: 105, f: 'Part 1 presentation: what support may you bring into the room?', b: 'One cue card only, in Urdu, no larger than a postcard, with at most five headings. A written copy is not allowed, and three or four illustrative items at most, giving no extra written support.' },
     ]),
     ...sub(C5, 'part-2-topic-conversation-0539', '2', [
       { n: 101, f: 'Component 5 Part 2: what is it and how long?', b: 'Discussion, 3-4 minutes. The examiner discusses your presentation with you and you must explain and justify your opinions in natural, unscripted Urdu.' },
       { n: 102, f: 'Why can Part 2 and Part 3 not be memorised?', b: 'Part 2 asks real follow-up questions, and Part 3 topics are unknown. Practise answering why and what-do-you-think questions aloud, with vocabulary banks, not scripts.' },
       { n: 103, f: 'Phrases to ask for help in a speaking test', b: 'معاف کیجیے (excuse me); کیا آپ دوبارہ کہہ سکتے ہیں؟ (can you say that again?); میں سمجھا نہیں (I did not understand, male speaker). Use آپ with the examiner.' },
       { n: 104, f: 'Component 5: how do you give an opinion with a reason?', b: 'Use میرے خیال میں ... کیونکہ ... (in my opinion ... because ...). A reason and an example make a spoken answer fuller and more natural.' },
+      { n: 105, f: 'Component 5 Part 2: how are its 20 marks split?', b: 'Two criteria of 10 marks each: comprehension and responsiveness (natural, spontaneous replies that keep the conversation going without frequent prompting) and quality of language (vocabulary, pronunciation and intonation, structures).' },
     ]),
     ...sub(C5, 'part-3-general-conversation-0539', '3', [
       { n: 101, f: 'Component 5 Part 3: what is it, how long, how many marks?', b: 'General conversation, 3-4 minutes, 20 marks, on two or three general topics that you do not know in advance.' },

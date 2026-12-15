@@ -58,7 +58,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
   syllabusCode: '9696',
   syllabusSeries: '2025-2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-15',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'azam-siddique', reviewedOn: '2026-11-15' },
   cards: [
     // 1 Hydrology and fluvial geomorphology
@@ -123,6 +123,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Other urban climate effects', b: 'Lower humidity and wind speed, more cloud and precipitation downwind, and more pollution and fog.' },
       { n: 3, f: 'Ways to reduce urban heat islands', b: 'Green spaces and roofs, reflective materials, water features and less energy-generating waste heat.' },
       { n: 4, f: 'Effect of human activity on global climate', b: 'Burning fossil fuels, deforestation and farming increase greenhouse gases, enhancing the greenhouse effect.' },
+      { n: 5, f: 'Enhanced greenhouse effect', b: 'Extra warming caused by human emissions of greenhouse gases, such as carbon dioxide, methane and nitrous oxide, on top of the natural greenhouse effect.', src: 'a-level-geography-9696-atmosphere-human-impact-revision-notes' },
     ]),
 
     // 3 Rocks and weathering
@@ -154,6 +155,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Methods to reduce mass movement', b: 'Grading or terracing the slope, drainage, rock bolting, netting, pinning, retaining walls and afforestation.' },
       { n: 3, f: 'How do trees help stabilise slopes?', b: 'Roots bind soil, canopies intercept rain, and transpiration removes water from the soil.' },
       { n: 4, f: 'Why does drainage reduce mass movement?', b: 'It lowers pore water pressure and reduces the weight of the slope material.' },
+      { n: 5, f: 'Soil nailing and shotcrete', b: 'Soil nailing: steel bars drilled into a soil slope and grouted to reinforce it. Shotcrete: concrete sprayed onto a slope surface to seal it against water.', src: 'a-level-geography-9696-slopes-human-impact-revision-notes' },
     ]),
 
     // 4 Population
@@ -216,6 +218,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Ways countries encourage immigration', b: 'Skills-based visas, recruitment of workers, and policies to address labour shortages.' },
       { n: 3, f: 'Asylum seeker', b: 'A person who has applied for refugee status and is awaiting a decision.' },
       { n: 4, f: 'Challenges of controlling migration', b: 'Irregular crossings, enforcement cost, human rights concerns and differing views within the population.' },
+      { n: 5, f: 'Assimilation vs multiculturalism', b: 'Assimilation: migrants adopt the culture of the host society. Multiculturalism: groups keep their distinct cultures within a shared society. Both are approaches to integrating migrants.', src: 'a-level-geography-9696-management-of-international-migration-revision-notes' },
     ]),
 
     // 6 Settlement dynamics
@@ -328,6 +331,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Triggers of mass movement', b: 'Heavy rainfall, earthquakes, undercutting by rivers or waves, deforestation and human loading or excavation.' },
       { n: 3, f: 'Lahar', b: 'A mudflow of volcanic ash and water, often triggered by eruption melting ice or by heavy rain.', src: HAZ },
       { n: 4, f: 'Reducing mass movement hazard', b: 'Monitoring, slope stabilisation, drainage, restricting building and hazard mapping.' },
+      { n: 5, f: 'Factor of safety (slopes)', b: 'Resisting forces (shear strength) divided by driving forces (shear stress). A slope is likely to fail when the factor of safety falls to 1 or below.', src: 'cambridge-a-level-geography-9696-hazards-resulting-from-mass-movements-revision-notes' },
     ]),
     ...sub(T9, 'hazards-resulting-from-atmospheric-disturbances-9696', '9.3', [
       { n: 1, f: 'Tropical cyclone hazards', b: 'High winds, storm surges, flooding from heavy rain and landslides.' },
@@ -365,6 +369,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Salinisation', b: 'Accumulation of salts in the soil surface layer as evaporation exceeds rainfall, harming plants.', src: ARID },
       { n: 3, f: 'Xerophytic adaptations', b: 'Deep or widespread roots, small waxy leaves, water storage in stems, and shedding leaves in drought.' },
       { n: 4, f: 'Ephemeral plants', b: 'Plants that complete their life cycle in a short time after rain and survive dry periods as seeds.', src: ARID },
+      { n: 5, f: 'Physical vs physiological drought', b: 'Physical drought: too little water in the soil. Physiological drought: water is present but plants cannot take it up, for example because the soil is too salty.', src: 'cambridge-a-level-geography-9696-soils-and-vegetation-revision-notes' },
     ]),
     ...sub(T10, 'sustainable-management-of-hot-arid-and-semi-arid-environments-9696', '10.4', [
       { n: 1, f: 'Desertification', b: 'Land degradation in dry areas, caused by climate variation and human activity, which reduces land productivity.', src: ARID },
@@ -403,6 +408,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Strategies to regenerate industrial areas', b: 'Redeveloping brownfield sites, grants and tax incentives, new service industries, infrastructure upgrades and skills training.' },
       { n: 3, f: 'Special economic zone', b: 'A designated area with incentives such as tax breaks to attract investment and industry.' },
       { n: 4, f: 'Multiplier effect in industry', b: 'New investment creates jobs and demand that stimulate further jobs and growth in the region.' },
+      { n: 5, f: 'Import substitution vs export orientation', b: 'Import substitution: protecting infant industries with tariffs and quotas so they supply the home market. Export orientation: export zones, tax relief and cheap credit to help firms sell abroad.', src: 'cambridge-a-level-geography-9696-the-management-of-change-in-manufacturing-industry-revision-notes' },
     ]),
 
     // 12 Environmental management
@@ -419,6 +425,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Energy conservation vs energy efficiency', b: 'Conservation is using less energy overall. Efficiency is getting more output from each unit of energy.' },
       { n: 3, f: 'Barriers to renewable energy', b: 'High set-up costs, intermittent supply, grid limits and public objections.' },
       { n: 4, f: 'Nuclear power: advantages and disadvantages', b: 'Large output with low carbon emissions, but high costs, radioactive waste and accident risk.' },
+      { n: 5, f: 'Factors affecting the location of a power station', b: 'Access to the fuel or energy resource, water for cooling, stable ground and space, distance from settlements for safety, and connection to the grid and to centres of demand.' },
     ]),
     ...sub(T12, 'environmental-degradation-9696', '12.3', [
       { n: 1, f: 'Environmental degradation', b: 'The deterioration of the environment through depletion of resources, loss of ecosystems and pollution.' },
@@ -432,6 +439,7 @@ export const DECK_CAMBRIDGE_A_LEVEL_GEOGRAPHY: FlashcardDeck = {
       { n: 2, f: 'Polluter pays principle', b: 'Those who cause pollution should pay the costs of managing or cleaning it up.' },
       { n: 3, f: 'Role of governments and international agreements', b: 'They set laws and standards, give incentives and coordinate action across borders.' },
       { n: 4, f: 'Environmental impact assessment', b: 'A study of the likely environmental effects of a project before it goes ahead.' },
+      { n: 5, f: 'Problems vs issues in managing a degraded environment', b: 'Problems are consequences of the degradation, such as effects on health, livelihoods and ecosystems. Issues are difficulties in fixing it, such as cost, governance, conflict, physical limits and maintenance.', src: 'cambridge-a-level-geography-9696-the-management-of-a-degraded-environment-revision-notes' },
     ]),
 
     // 13 Global interdependence

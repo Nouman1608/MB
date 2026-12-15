@@ -57,7 +57,7 @@ export const DECK_OXFORDAQA_IGCSE_ACCOUNTING: FlashcardDeck = {
   syllabusCode: '9215',
   syllabusSeries: '2024-onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'javaid-iqbal-sabri', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Sources and recording of data (no subtopics)
@@ -174,6 +174,7 @@ export const DECK_OXFORDAQA_IGCSE_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Main strength and weakness of each type of business', b: 'Sole trader: keeps all profit and decides quickly; but bears the risk with limited capital.\nPartnership: shared skills and workload; but disputes and shared risk.\nCompany: limited liability and continuity; but rules, cost, loss of control.' },
       { n: 3, f: 'Share capital compared with loan capital', b: 'Share capital: provided by shareholders, who own the company and share its profit through dividends; part of equity.\nLoan capital: provided by lenders, who are owed repayment and fixed interest; a liability.' },
       { n: 4, f: 'Why might a sole trader become a limited company?', b: 'Shareholders have limited liability, and the company can raise capital by selling shares and by borrowing. The cost is more rules and a shared say in running the business.' },
+      { n: 5, f: 'A company has 8% debentures of $50,000. What is the annual interest, and how is it treated?', b: '8% × $50,000 = $4,000 a year. It is an expense in the income statement and must be paid whether profit is high or low; the debentures are a non-current liability, not equity.', src: 'oxfordaqa-igcse-accounting-9215-business-organisations-compared-revision-notes' },
     ]),
     ...unnumbered(T4, 'sole-trader-statements-oxfordaqa-igcse-accounting', 13, [
       { n: 1, f: 'Layout of a sole trader’s income statement', b: 'Revenue; less cost of sales (opening inventory + purchases less own use + carriage inwards − closing inventory) = gross profit; add other income; less adjusted expenses = net profit.' },

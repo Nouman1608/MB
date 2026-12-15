@@ -14,7 +14,8 @@
  *
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs YAC11, or a definition table,
- *               formula table or worked reminder on the page); origin 'revision-notes'.
+ *               formula table, worked reminder or other point on the page);
+ *               origin 'revision-notes'.
  *
  * The course is not tiered (Unit 1 is the International AS unit), so no card is
  * marked upper tier. Amounts are plain figures, as on most of the course's notes.
@@ -76,7 +77,7 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
   syllabusCode: 'YAC11',
   syllabusSeries: '2015-onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'javaid-iqbal-sabri', reviewedOn: '2026-11-05' },
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
@@ -131,6 +132,7 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Five ways accounting is an aid to management', b: 'Planning, controlling, decision making, assessing performance and safeguarding assets.', src: ROLE },
       { n: 3, f: 'What do a lender, a supplier and the tax authority each want to know from the accounts?', b: 'Lender: ability to repay the loan and interest.\nSupplier: likelihood of being paid on time.\nTax authority: taxable profit.', src: ROLE },
       { n: 4, f: 'Revenue 90,000, cost of sales 54,000. Gross profit as a percentage of revenue?', b: 'Gross profit 36,000. 36,000 ÷ 90,000 × 100 = 40.0%. If last year was 44%, the manager asks why the margin fell.', src: ROLE },
+      { n: 5, f: 'Financial accounting vs management accounting', b: 'Financial: statements of the whole business, mainly for external users, about past periods, in standard IAS formats.\nManagement: detailed, flexible information for internal users on products, departments or projects, used to plan and decide.', src: 'edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting-revision-notes' },
     ]),
     ...sub(T11, 'the-double-entry-system-yac11', '1.1.3-1.1.7', [
       { n: 1, f: 'Debit and credit rules for assets, expenses, liabilities, capital and income', b: 'Assets, expenses and drawings: debit to increase, credit to decrease.\nLiabilities, capital, revenue and other income: credit to increase, debit to decrease.', src: DE },
@@ -185,6 +187,7 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Which items go in the debit column and which in the credit column of a trial balance?', b: 'Debit: assets, expenses, purchases, drawings, discount allowed.\nCredit: liabilities (including a bank overdraft), capital, revenue, discount received.', src: TBE },
       { n: 3, f: 'Trade payables account: credits 18,900, debits 14,250. Balance and trial balance column?', b: 'Balance 4,650, brought down on the credit side, so it goes in the credit column.', src: TBE },
       { n: 4, f: 'Limitations of an agreeing trial balance', b: 'It misses omission, posting to the wrong account of the right type, posting to the wrong type of account, the same wrong figure on both sides, reversal and compensating errors. It also gives no profit or financial position.', src: TBE },
+      { n: 5, f: 'Trial balance totals differ by 1,500. What single misplaced balance could explain it?', b: 'Moving a balance of x from the correct column to the wrong one changes the difference between the totals by 2x. So a balance of 750 entered on the wrong side would explain the 1,500 gap.', src: 'edexcel-a-level-accounting-yac11-trial-balance-revision-notes' },
     ]),
     ...sub(T12, 'control-accounts-yac11', '1.2.3-1.2.4', [
       { n: 1, f: 'Control account, and why it is an independent check', b: 'A summary account totalling a sales or purchases ledger. Its balance should equal the total of the personal accounts. It is built from different data (book of prime entry totals), so a mismatch reveals an error.', src: CTRL },
@@ -241,6 +244,7 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Fixed capital vs fluctuating capital accounts', b: 'Fixed: the capital account holds only capital introduced or withdrawn; salaries, interest, profit shares and drawings go to a current account.\nFluctuating: everything goes through the capital account; no current account.', src: FSO },
       { n: 3, f: 'Section 24, Partnership Act 1890: rules where there is no agreement', b: 'Profits and losses shared equally; no salaries; no interest on capital; no interest on drawings; 5% a year on loans beyond agreed capital, charged against profit.', src: FSO },
       { n: 4, f: 'Goodwill of 40,000 (not kept in the books) on admitting Z. New ratio X 2 : Y 2 : Z 1. Debit to Z?', b: 'Old partners are credited in the old ratio; all new partners are debited in the new ratio. Z: 40,000 × 1/5 = 8,000 debit.', src: FSO },
+      { n: 5, f: 'How is a retiring partner\'s balance settled?', b: 'Their current account is transferred to their capital account, and the total due is paid in cash or moved to a loan account. Goodwill not kept in the books is credited to the old partners in the old ratio first.', src: FSO },
     ]),
     ...sub('financial-statements-of-organisations', 'clubs-and-non-profit-making-organisations-yac11', '1.3.14-1.3.19', [
       { n: 1, f: 'A club receives subscriptions of 4,870, including 120 owed from last year and 210 for next year. Income for the year?', b: '4,870 − 120 − 210 = 4,540.', src: FSO },
@@ -262,12 +266,15 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 1, f: 'FIFO vs LIFO in rising prices, and which IAS 2 allows', b: 'FIFO values closing inventory at the latest prices and gives higher profit; LIFO at the oldest prices and lower profit. LIFO is not permitted under IAS 2.', src: COSTI },
       { n: 2, f: 'An item cost 52. It sells for 64 after completion costs of 9 and selling costs of 6. Inventory value?', b: 'NRV = 64 − 9 − 6 = 49, below cost, so 49. This applies prudence.', src: COSTI },
       { n: 3, f: 'Buy 100 units at 4, then 50 at 5, then issue 120. Closing inventory under FIFO and LIFO?', b: '30 units left.\nFIFO: 30 × 5 = 150.\nLIFO: 30 × 4 = 120.', src: COSTI },
+      { n: 4, f: 'How does a higher closing inventory value affect profit this year and next?', b: 'Cost of sales = opening inventory + purchases − closing inventory, so a higher closing inventory lowers cost of sales and raises gross profit and current assets. It becomes next year\'s opening inventory, so the effect reverses.', src: COSTI },
+      { n: 5, f: 'Perpetual vs periodic inventory records: when do FIFO and LIFO results change?', b: 'Perpetual: updated after every receipt and issue. Periodic: one calculation at the period end. FIFO gives the same closing value either way; LIFO perpetual and LIFO periodic usually differ.', src: COSTI },
     ]),
     ...sub('introduction-to-costing', 'labour-costs-yac11', '1.4.4-1.4.6', [
       { n: 1, f: 'Halsey bonus: time allowed 30 hours, time taken 24, rate 15 an hour. Total earnings?', b: 'Bonus = 50% × 6 hours saved × 15 = 45. Earnings = 24 × 15 + 45 = 405.', src: COSTI },
       { n: 2, f: 'Rowan bonus: time allowed 30 hours, time taken 24, rate 15 an hour. Total earnings?', b: 'Bonus = (24 ÷ 30) × 6 × 15 = 72. Earnings = 360 + 72 = 432.', src: COSTI },
       { n: 3, f: 'Gross pay 500; employer\'s contributions 11% of gross pay. Employer cost?', b: '500 × 1.11 = 555. The employee\'s own tax and contributions come out of gross pay and are never added to employer cost.', src: COSTI },
       { n: 4, f: 'Day work vs piecework: one advantage and one disadvantage each', b: 'Day work: simple, steady pay, quality not rushed; but no incentive to raise output.\nPiecework: rewards effort, fixed labour cost per unit; but quality risk and pay hit by breakdowns.', src: COSTI },
+      { n: 5, f: 'Group bonus: how is each worker\'s share found, and what is the drawback?', b: 'Share = bonus pool × (worker\'s hours or pay ÷ team total). It encourages teamwork and suits team-based tasks, but faster workers subsidise slower ones.', src: COSTI },
     ]),
     ...sub('introduction-to-costing', 'overhead-costs-yac11', '1.4.7-1.4.11', [
       { n: 1, f: 'Machine hour rate 8.00. Actual 9,400 machine hours; actual overhead 73,100. Over- or under-absorbed?', b: 'Absorbed 9,400 × 8 = 75,200, above actual 73,100: over-absorbed by 2,100, which is added to profit.', src: COSTI },
@@ -311,6 +318,7 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Goods with a selling price of 6,000 (cost plus 25%) are recorded as sold before delivery. Effect and concept broken?', b: 'Cost 6,000 ÷ 1.25 = 4,800, so profit is overstated by 1,200. It breaks realisation.', src: SOC },
       { n: 3, f: 'Draft profit 18,600; current assets 21,360; current liabilities 12,000. A 1,350 electricity bill owed is left out. Correct figures?', b: 'Profit 18,600 − 1,350 = 17,250.\nCurrent ratio 21,360 ÷ 13,350 = 1.60 : 1, not 1.78 : 1. Leaving it out misleads lenders and suppliers.', src: SOC },
       { n: 4, f: 'Unethical vs illegal', b: 'Many unethical treatments are not crimes. Name the concept broken and the misleading effect instead of calling it illegal.', src: SOC },
+      { n: 5, f: 'Five steps for answering an accounting ethics scenario', b: 'Identify each proposed treatment; state the correct treatment and the concept it follows; calculate the effect on profit and any ratio; say who would be misled and what harm could follow; state what the accountant should do: explain, refuse, record or escalate.', src: SOC },
     ]),
 
     // 2.1 Limited companies
@@ -318,6 +326,8 @@ export const DECK_EDEXCEL_A_LEVEL_ACCOUNTING: FlashcardDeck = {
       { n: 1, f: 'Company statement of profit or loss: the subtotals in order', b: 'Gross profit; profit from operations (after distribution costs and administrative expenses); profit before tax (after finance costs); profit for the year from continuing operations (after tax); profit for the year; total comprehensive income.', src: LTD },
       { n: 2, f: 'A warranty provision is to be 1.5% of revenue of 820,000; last year\'s provision was 14,000. Entry in profit or loss?', b: 'Required 12,300, so the provision falls by 1,700, credited to profit or loss.', src: LTD },
       { n: 3, f: 'How are discontinued operations shown, and why?', b: 'As a single amount on the face of the statement, with detail in the notes, so users can forecast from continuing operations only.', src: LTD },
+      { n: 4, f: 'The Auditors\' Report: who writes it, for whom, and what does it give?', b: 'Independent auditors report to the shareholders, checking the directors\' stewardship. It gives an opinion on whether the statements show a true and fair view, with the basis for it; a modified (for example qualified) opinion is a warning.', src: LTD },
+      { n: 5, f: 'Exceptional items: what are they, and why are they disclosed separately?', b: 'Material items whose nature and amount are disclosed separately under IAS 1, so that one-off gains or losses do not distort judgements about the company\'s normal performance.', src: LTD },
     ]),
     ...sub('limited-companies-yac', 'capital-structure-yac11', '2.1.4-2.1.11', [
       { n: 1, f: '250,000 ordinary shares of 0.40 are issued at 0.90 for cash. Entries?', b: 'Debit bank 225,000; credit share capital 100,000; credit share premium 125,000.', src: LTD },

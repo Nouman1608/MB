@@ -54,7 +54,7 @@ export const DECK_OCR_A_LEVEL_CHEMISTRY: FlashcardDeck = {
   syllabusCode: 'H432',
   syllabusSeries: 'Version 3.1 (May 2026), for first assessment in 2017',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   cards: [
     // Module 1 Development of practical skills in chemistry
@@ -63,18 +63,21 @@ export const DECK_OCR_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Steps in writing a practical plan', b: 'Name the independent and dependent variables with units; choose apparatus and say why; choose quantities to fit the apparatus; name the controlled variables and how each is controlled; describe measurements and repeats; say how results are processed.' },
       { n: 3, f: 'A plan expects about 80 cm³ of gas in a 50 cm³ gas syringe. What is wrong, and how is it fixed?', b: 'The reading would overflow the apparatus, so the method is not appropriate. Use a 100 cm³ syringe or less reactant.' },
       { n: 4, f: 'Three checks that a method is appropriate', b: 'Does it measure the right quantity? Are readings within range and large enough for a small percentage uncertainty? Is anything lost, gained or side-reacting?' },
+      { n: 5, f: 'Range vs interval vs resolution', b: 'Range: the lowest and highest values of the independent variable. Interval: the step between those values. Resolution: the smallest change an instrument can show.', src: 'ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1-revision-notes' },
     ]),
     ...sub(T1, s('1-1-2'), '1.1.2', [
       { n: 1, f: 'How should column headings and readings appear in a results table?', b: 'Headings as quantity / unit, with no units in the body. Independent variable in the first column. The same number of decimal places down a column, matching the resolution.' },
       { n: 2, f: 'To how many decimal places is a burette reading recorded?', b: 'Two decimal places, ending in 0 or 5 (e.g. 23.45 cm³).' },
       { n: 3, f: 'Units of Kc = [C]² ÷ ([A][B]³)', b: '(mol dm⁻³)² ÷ (mol dm⁻³)⁴ = (mol dm⁻³)⁻² = dm⁶ mol⁻².' },
       { n: 4, f: 'Why rinse a burette with the titrant and a pipette with the solution it delivers?', b: 'So that any water left inside does not dilute the solution, which would change its concentration.' },
+      { n: 5, f: 'Parallax error, and how to avoid it when reading a burette or pipette', b: 'A reading error from viewing a scale at an angle instead of at eye level. Read with your eye level with the bottom of the meniscus for aqueous solutions.', src: 'ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2-revision-notes' },
     ]),
     ...sub(T1, s('1-1-3'), '1.1.3', [
       { n: 1, f: '1.37 g NaCl (M = 58.44) made up to 250.0 cm³. Concentration to the correct significant figures?', b: '1.37 ÷ 58.44 ÷ 0.2500 = 0.09377…; the mass has 3 s.f., so 0.0938 mol dm⁻³.' },
       { n: 2, f: 'How do you find the gradient of a curve at a point?', b: 'Draw a tangent at that point, then gradient = Δy ÷ Δx using two well-separated points on the tangent.' },
       { n: 3, f: 'Graph-plotting rules', b: 'Independent variable on the x-axis; axes labelled quantity / unit; points fill more than half the grid; scale steps of 1, 2 or 5; small crosses; one thin best-fit line or smooth curve.' },
       { n: 4, f: 'Finding an intercept when the axis does not start at zero', b: 'Use c = y − mx with a point on the line; do not read it off the axis.' },
+      { n: 5, f: 'How many significant figures are in 0.00450, 25.0 and 1200?', b: '0.00450: 3 (leading zeros do not count; the final zero does).\n25.0: 3 (the trailing zero records precision).\n1200: ambiguous (2, 3 or 4), so write it in standard form, such as 1.20 × 10³.', src: 'ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-3-revision-notes' },
     ]),
     ...sub(T1, s('1-1-4'), '1.1.4', [
       { n: 1, f: 'Accurate vs precise', b: 'Accurate: close to the true or accepted value.\nPrecise: repeated values are close to one another.' },
@@ -88,6 +91,7 @@ export const DECK_OCR_A_LEVEL_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Hazard vs risk', b: 'Hazard: something that could cause harm.\nRisk: the chance it does cause harm in your method. The control measure must match the named hazard.' },
       { n: 3, f: 'What are the five CPAC areas?', b: 'Follows written procedures; applies investigative approaches; works safely; makes and records observations; researches, references and reports.' },
       { n: 4, f: 'What should a source citation include?', b: 'Author, title, date, and for a website the URL and access date.' },
+      { n: 5, f: 'Contemporaneous record', b: 'A record made at the time of the practical activity, not written up afterwards. Keeping a dated, contemporaneous record of each activity is one of the practical skills for the Practical Endorsement.', src: 'ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-1-revision-notes' },
     ]),
     ...sub(T1, s('1-2-2'), '1.2.2', [
       { n: 1, f: 'How do you make up a standard solution?', b: 'Weigh the solid by difference, dissolve in distilled water in a beaker, transfer to a volumetric flask with washings, make up so the bottom of the meniscus is on the mark at eye level, stopper and invert.' },

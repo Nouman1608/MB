@@ -46,7 +46,7 @@ export const DECK_EDEXCEL_IGCSE_BUSINESS: FlashcardDeck = {
   syllabusCode: '4BS1',
   syllabusSeries: 'Issue 2, February 2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Business activity and influences on business
@@ -102,6 +102,7 @@ export const DECK_EDEXCEL_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Social factors: examples and effects', b: 'An ageing population, changing tastes, ethical attitudes. They affect the product range, advertising and staffing.' },
       { n: 3, f: 'Technological factors: examples and effects', b: 'Automation, online selling, new software. They affect costs, sales channels and the need for retraining.' },
       { n: 4, f: 'Environmental and political factors: examples', b: 'Environmental: pollution, waste, resource use, climate concern (affecting packaging, energy use, reputation).\nPolitical: government policy, elections, stability (affecting planning, tax, trade and laws).' },
+      { n: 5, f: 'A machine costs 40,000, saves wages of 25,000 a year and costs 5,000 a year to run. How long does it take to recover its cost?', b: 'Net yearly saving = 25,000 − 5,000 = 20,000. Recovery time = cost ÷ yearly saving = 40,000 ÷ 20,000 = 2 years. Also weigh non-financial effects such as staff morale and the risk of the technology dating.', src: 'edexcel-igcse-business-4bs1-external-factors-revision-notes' },
     ]),
     ...sub(T1, 'what-makes-a-business-successful-4bs1', '1.8', [
       { n: 1, f: 'Ways of measuring business success named in the specification', b: 'Revenue, market share, customer satisfaction, profit, growth, owner/shareholder satisfaction, and employee satisfaction.' },
@@ -242,6 +243,7 @@ export const DECK_EDEXCEL_IGCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Capital-intensive and labour-intensive', b: 'Capital-intensive: a high proportion of capital to labour (car plant, bottling line); low unit cost at scale but high fixed costs.\nLabour-intensive: a high proportion of labour to capital (salon, care home); flexible and personal, but wage costs.' },
       { n: 3, f: 'Why does the mix of factors change?', b: 'Machines get cheaper or more capable, wages change relative to equipment prices, the business grows, it changes where it sells (such as online), or the entrepreneur takes on more risk.' },
       { n: 4, f: 'Wages 60,000, equipment 20,000, other costs 20,000. Is the business labour- or capital-intensive?', b: 'Labour share = 60,000 ÷ 100,000 × 100 = 60%, so labour-intensive. Always compare with another business or period.' },
+      { n: 5, f: 'Substitution between factors of production', b: 'Replacing one factor with another, such as machines replacing workers. The same output can come from different mixes, but a move towards capital usually raises fixed costs and so raises the owner’s risk.', src: 'edexcel-igcse-business-4bs1-factors-of-production-revision-notes' },
     ]),
     ...sub(T5, 'quality-4bs1', '5.4', [
       { n: 1, f: 'Quality', b: 'How well a good or service meets or exceeds customer expectations and the business’s own standard.' },

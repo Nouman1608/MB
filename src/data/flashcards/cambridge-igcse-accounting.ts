@@ -43,7 +43,7 @@ export const DECK_CAMBRIDGE_IGCSE_ACCOUNTING: FlashcardDeck = {
   syllabusCode: '0452',
   syllabusSeries: '2027-2029',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'javaid-iqbal-sabri', reviewedOn: '2026-11-05' },
   cards: [
     // 1 The fundamentals of accounting
@@ -267,6 +267,7 @@ export const DECK_CAMBRIDGE_IGCSE_ACCOUNTING: FlashcardDeck = {
       { n: 2, f: 'Application of accounting policies as a limitation', b: 'Estimates and choices, such as the depreciation method, inventory valuation or the size of the allowance for irrecoverable debts, change profit and asset values.' },
       { n: 3, f: 'Non-financial aspects as a limitation', b: 'Things not measured in money do not appear: workforce skill, business location, the economic climate. A business with strong statements can still fail because of them.' },
       { n: 4, f: 'A $30,000 machine (no residual value): A uses straight-line over 5 years, B 30% reducing balance. First-year difference in profit?', b: 'A charges 6,000; B charges 9,000. B’s profit is $3,000 lower from the policy choice alone.' },
+      { n: 5, f: 'Why can a business with old, heavily depreciated assets show a misleadingly high ROCE?', b: 'Under historic cost its assets appear at a low net book value, so capital employed is small. Dividing profit by a small capital employed gives a high ROCE, even though replacing the assets would cost far more.' },
     ]),
 
     // 7 Accounting concepts and modern practice

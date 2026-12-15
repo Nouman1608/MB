@@ -23,6 +23,12 @@ export interface WhatsAppContext {
   about?: string;
   /** The page the visitor wrote from (its title), shown as "(from: ...)". */
   from?: string;
+  /**
+   * Checklist invitations (11 Dec 2026): a complete authored message, used as
+   * it is instead of the built one (whitespace tidied, no length cut). Still
+   * build-time data only, never anything from a URL or the visitor.
+   */
+  text?: string;
 }
 
 /** Longest page title carried into the message, so the prefill stays short. */
@@ -38,6 +44,8 @@ export function tidy(text: string | undefined, max = MAX_FROM): string {
 }
 
 export function whatsappMessage(ctx: WhatsAppContext = {}): string {
+  const text = (ctx.text ?? '').replace(/\s+/g, ' ').trim();
+  if (text) return text;
   const interest = tidy(ctx.interest, 80);
   const lead = interest ? `I'm interested in ${interest} tuition` : `I'd like to ask ${tidy(ctx.about, 80) || 'about Marlbridge tuition'}`;
   const from = tidy(ctx.from);

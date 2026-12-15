@@ -68,6 +68,11 @@ const EN_LABELS: EnquiryFormLabels = {
   genericFieldError: 'Please check this field.',
 };
 const t = labels ?? EN_LABELS;
+// Translated forms: country names in the page's language (the calling code is
+// isolated left-to-right), and failure messages never fall back to the
+// server's English.
+const regionNames = t.lang ? new Intl.DisplayNames([t.lang], { type: 'region' }) : undefined;
+const countryName = (d: { id: string; name: string }) => regionNames?.of(d.id) ?? d.name;
 
 const mailto = 'mailto:' + FALLBACK_EMAIL;
 const turnstileSiteKey = site.turnstile.siteKey;
@@ -93,6 +98,7 @@ const clientStrings = JSON.stringify({
   requiredError: t.requiredError, emailError: t.emailError, genericFieldError: t.genericFieldError,
   phoneError: t.phoneError,
   needsError: 'Please tick what your school needs, or tell us in the message.',
+  translated: t.lang !== undefined,
 });
 // D-517: country name (and aliases) -> dial-code id, as on the English trial
 // form, so typing a listed country pre-selects its calling code.
@@ -109,7 +115,7 @@ const isSchools = kind === 'schools';
 const SCHOOLS_ROLE_OPTIONS = ['Head of school', 'Head of department', 'Teacher', 'Coordinator', 'Administrator', 'Other'];
 const schoolNeedOptions = SCHOOL_NEEDS.map((value) => ({ value, label: SCHOOL_NEED_LABEL[value] }));
 const phoneWithCode = phoneRequired || isSchools;
-const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) => [d.name, ...(d.aliases ?? [])].map((n) => [n.toLowerCase(), d.id]))));
+const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) => [d.name, countryName(d), ...(d.aliases ?? [])].map((n) => [n.toLowerCase(), d.id]))));
 ---
 {/*
   v1.2 WS3 — action now points at the real /api/enquiry Cloudflare Pages
@@ -138,7 +144,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
   {kind === 'school' && <FormField name="school" label={t.school} required><Input name="school" autocomplete="organization" required /></FormField>}
   {kind === 'school' && <FormField name="role" label={t.role} required><Select name="role" options={t.roleOptions} placeholder={t.rolePlaceholder} required /></FormField>}
 
-  <FormField name="email" label={t.email} required><Input name="email" type="email" autocomplete="email" inputmode="email" required /></FormField>
+  <FormField name="email" label={t.email} optionalLabel={` ${t.optional}`} required={kind !== 'trial'}><Input name="email" type="email" autocomplete="email" inputmode="email" required={kind !== 'trial'} /></FormField>
   {/* D-517 (owner, 22 Nov 2026): on a trial request the phone is required, with a
       country code, as on the English trial form (TrialRequestForm.astro, D-466).
       The server joins the two, or rejects a number without a code
@@ -151,7 +157,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
         <label for="phoneCountry" class="sr-only">{t.phoneCountryLabel}</label>
         <select id="phoneCountry" name="phoneCountry" autocomplete="tel-country-code" data-phone-country data-dial-by-country={dialByCountry} class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
           <option value="">{t.phoneCountryPlaceholder}</option>
-          {DIAL_CODES.map((d) => <option value={d.id}>{`${d.name} ${d.dial}`}</option>)}
+          {DIAL_CODES.map((d) => <option value={d.id}>{t.lang ? `${countryName(d)} \u2066${d.dial}\u2069` : `${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>{t.phoneCountryOther}</option>
         </select>
         <Input name="phone" type="tel" autocomplete="tel-national" inputmode="tel" required={phoneRequired} />
@@ -201,7 +207,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
       against TURNSTILE_SECRET_KEY. */}
   {turnstileSiteKey && (
     <div class="sm:col-span-2">
-      <div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="light"></div>
+      <div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="light" data-language={t.lang === 'ar' ? 'ar' : undefined}></div>
     </div>
   )}
 
@@ -238,7 +244,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
   interface ClientStrings {
     sending: string; success: string; genericError: string; networkError: string;
     requiredError: string; emailError: string; genericFieldError: string; phoneError: string;
-    needsError: string;
+    needsError: string; translated?: boolean;
   }
 
   document.querySelectorAll<HTMLFormElement>('[data-enquiry-form]').forEach((form) => {
@@ -330,7 +336,9 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
         });
         form.reset();
       } else {
-        status.textContent = result.message ?? strings.genericError;
+        status.textContent = strings.translated
+          ? (result.network ? strings.networkError : strings.genericError)
+          : (result.message ?? strings.genericError);
         status.className = 'sm:col-span-2 mt-2 rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error';
       }
     });

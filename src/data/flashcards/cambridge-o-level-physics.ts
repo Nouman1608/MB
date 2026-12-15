@@ -9,7 +9,8 @@
  *
  * 5054 is not tiered, so no card is marked upper tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 5054); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 5054, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for symbols.
  */
@@ -40,7 +41,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PHYSICS: FlashcardDeck = {
   syllabusCode: '5054',
   syllabusSeries: '2026-2028',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hassan', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Motion, forces and energy
@@ -133,6 +134,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Absolute zero, and converting °C to K. What is 25 °C in kelvin?', b: 'Absolute zero, −273 °C = 0 K, is the lowest possible temperature (particles have least kinetic energy). T = θ + 273, so 25 °C = 298 K.' },
       { n: 3, f: 'Explain why a sealed rigid can of gas has a higher pressure when warm', b: 'Gas pressure is the force per unit area from particles hitting the walls. Warmer particles move faster, so they hit the walls more often and with greater force.' },
       { n: 4, f: 'Gas at 90 kPa and 50 cm³ is compressed to 30 cm³ at constant temperature. New pressure?', b: 'p₁V₁ = p₂V₂ (fixed mass, constant temperature): p₂ = 90 × 50 ÷ 30 = 150 kPa.' },
+      { n: 5, f: 'Why does a gas at constant pressure expand when it is heated?', b: 'The particles move faster, so they hit the walls more often and harder, pushing the walls outwards. The volume increases until the collision rate per unit area falls enough to restore the original pressure.', src: 'cambridge-o-level-physics-5054-kinetic-particle-model-of-matter-revision-notes' },
     ]),
     ...sub('thermal-physics', 'thermal-properties-and-temperature', '2.2', [
       { n: 1, f: 'What happens to particles when a substance expands on heating? Which state expands most?', b: 'They move or vibrate more, so their average spacing increases; the particles do not get bigger. Gases expand most, then liquids, then solids.' },
@@ -156,18 +158,21 @@ export const DECK_CAMBRIDGE_O_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Wave speed and period. Waves of 12 Hz have λ = 0.25 m: speed?', b: 'v = fλ and T = 1/f.\nv = 12 × 0.25 = 3.0 m/s.' },
       { n: 3, f: 'What happens to speed, wavelength and frequency when a wave refracts?', b: 'Speed and wavelength change; frequency stays the same. Entering a slower medium the ray bends towards the normal.' },
       { n: 4, f: 'When is diffraction through a gap greatest?', b: 'When the gap is about one wavelength wide. A much wider gap gives little spreading; a longer wavelength spreads more.' },
+      { n: 5, f: 'Define frequency, wavelength and amplitude', b: 'Frequency: the number of wavelengths passing a point per unit time (Hz).\nWavelength: the distance between two consecutive identical points, such as two crests (m).\nAmplitude: the maximum distance from the mean position (m).', src: 'cambridge-o-level-physics-5054-general-properties-of-waves-revision-notes' },
     ]),
     ...sub('waves', 'light', '3.2', [
       { n: 1, f: 'Plane mirror: law of reflection and the image', b: 'Angle of incidence = angle of reflection (from the normal). The image is the same size, as far behind the mirror as the object is in front, and virtual.' },
       { n: 2, f: 'Refractive index and critical angle. Find c for glass with n = 1.5.', b: 'n = sin i / sin r (i in air). sin c = 1/n = 0.667, so c = 41.8°.' },
       { n: 3, f: 'Two conditions for total internal reflection, and two advantages of optical fibres', b: 'Light travels from the more dense to the less dense medium, and the angle of incidence is greater than the critical angle.\nFibres carry a large amount of information and avoid electrical interference.' },
       { n: 4, f: 'Converging lens images: object beyond 2F, between F and 2F, inside F', b: 'Beyond 2F: inverted, real, diminished.\nBetween F and 2F: inverted, real, magnified.\nInside F: upright, virtual, magnified (magnifying glass).' },
+      { n: 5, f: 'Real image vs virtual image', b: 'Real: formed where rays actually converge, so it can be caught on a screen.\nVirtual: formed where diverging rays appear to come from, so it cannot be caught on a screen. A diverging lens always gives a virtual, upright, diminished image.', src: 'cambridge-o-level-physics-5054-light-revision-notes' },
     ]),
     ...sub('waves', 'electromagnetic-spectrum', '3.3', [
       { n: 1, f: 'Electromagnetic spectrum order and speed', b: 'Increasing frequency: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays. All travel at 3.0 × 10⁸ m/s in a vacuum.' },
       { n: 2, f: 'Which electromagnetic waves are ionising, and what harm do they do?', b: 'Ultraviolet (skin cancer, cataracts), X-rays and gamma rays (cell mutation, cancer). Microwaves and infrared cause heating of tissue and burns.' },
       { n: 3, f: 'Uses of radio waves, microwaves and infrared', b: 'Radio: radio and television communications, astronomy.\nMicrowaves: satellite television, mobile phones, Bluetooth, microwave ovens.\nInfrared: remote controllers, intruder alarms, thermal imaging, optical fibres, household appliances such as toasters.' },
       { n: 4, f: 'Uses of visible light, ultraviolet, X-rays and gamma rays', b: 'Visible: vision and photography.\nUltraviolet: security marking, detecting forged bank notes, sterilising water.\nX-rays: medical imaging, security scanners, detecting cracks in metal.\nGamma: killing cancer cells, sterilising food and medical equipment.' },
+      { n: 5, f: 'Find the wavelength of a 100 MHz radio broadcast', b: 'Convert the prefix first: 100 MHz = 1.0 × 10⁸ Hz.\nλ = v ÷ f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.', src: 'cambridge-o-level-physics-5054-electromagnetic-spectrum-revision-notes' },
     ]),
     ...sub('waves', 'sound', '3.4', [
       { n: 1, f: 'Sound: nature, audible range, speed in air, ultrasound', b: 'Longitudinal; cannot travel in a vacuum. Audible range 20 Hz to 20 000 Hz. Speed in air about 330–350 m/s (faster in liquids, faster still in solids). Ultrasound: above 20 kHz.' },
@@ -183,12 +188,14 @@ export const DECK_CAMBRIDGE_O_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Induced magnetism', b: 'A magnetic material (iron, steel, nickel, cobalt) placed near a magnet becomes a magnet itself, with the end nearest the magnet an opposite pole, so it is attracted.' },
       { n: 3, f: 'How are magnetic field lines plotted, and what does their spacing show?', b: 'With a plotting compass (its N end points along the field direction) or with iron filings. Lines closer together show a stronger field, so the field is strongest near the poles.' },
       { n: 4, f: 'Uses of permanent magnets and electromagnets', b: 'Permanent: compasses, loudspeakers, motors, fridge door seals.\nElectromagnets (can be switched off and their strength changed): relays, electric bells, scrapyard cranes.' },
+      { n: 5, f: 'Magnetic vs non-magnetic materials', b: 'Magnetic: iron, steel, nickel and cobalt, which are attracted to either pole of a magnet.\nNon-magnetic: copper, aluminium, brass, gold, wood, plastic and glass, which feel no force from a magnet.', src: 'cambridge-o-level-physics-5054-simple-magnetism-and-magnetic-fields-revision-notes' },
     ]),
     ...sub('electricity-and-magnetism', 'electrical-quantities', '4.2', [
       { n: 1, f: 'Charging by friction', b: 'Only electrons move. The object that gains electrons becomes negative; the one that loses them becomes positive. Like charges repel; unlike attract.' },
       { n: 2, f: 'Current and charge. 540 C passes a point in 30 minutes: current?', b: 'I = Q/t. t = 1800 s, so I = 540 ÷ 1800 = 0.30 A.' },
       { n: 3, f: 'e.m.f. vs p.d.', b: 'e.m.f.: work done by a source per unit charge, E = W/Q.\np.d.: work done by unit charge passing through a component, V = W/Q. Both in volts (J/C).' },
       { n: 4, f: 'Ohm\'s law and the I–V graphs of a resistor, a filament lamp and a diode', b: 'Current is proportional to p.d. at constant temperature (resistor: straight line through origin). Filament lamp: curve flattening (hot filament, higher R). Diode: conducts one way only.' },
+      { n: 5, f: 'Electric field: definition, direction, and the field between parallel plates', b: 'A region in which an electric charge experiences a force. Its direction is the force on a positive charge. Between parallel plates the lines are parallel, evenly spaced and run from + to −, so the field is uniform.', src: 'cambridge-o-level-physics-5054-electrical-quantities-revision-notes' },
     ]),
     ...sub('electricity-and-magnetism', 'electric-circuits', '4.3', [
       { n: 1, f: 'Combined resistance of 6.0 Ω and 12 Ω in parallel, and in series', b: 'Parallel: R = (R₁ × R₂) ÷ (R₁ + R₂) = 72 ÷ 18 = 4.0 Ω.\nSeries: 6.0 + 12 = 18 Ω.' },
@@ -216,6 +223,8 @@ export const DECK_CAMBRIDGE_O_LEVEL_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'What does an oscilloscope show, and what do the Y-gain and timebase set?', b: 'It displays a waveform as a trace. The Y-gain sets the p.d. per vertical division; the timebase sets the time per horizontal division.' },
       { n: 2, f: 'Y-gain 5.0 V/div, timebase 2.0 ms/div. The peak is 2.4 divisions above the centre and one cycle spans 5.0 divisions. Find the peak p.d., period and frequency.', b: 'Peak p.d. = 2.4 × 5.0 = 12 V.\nPeriod = 5.0 × 2.0 = 10 ms = 0.010 s.\nFrequency = 1 ÷ 0.010 = 100 Hz.' },
       { n: 3, f: 'On an oscilloscope trace, what shows a louder note and what shows a higher note?', b: 'Louder: a taller trace (larger amplitude). Higher pitch: more complete waves across the screen (shorter period, higher frequency).' },
+      { n: 4, f: 'Oscilloscope with the timebase off: what do no signal, d.c. and a.c. show?', b: 'No signal: a spot at the centre.\nd.c.: the spot is displaced up or down.\na.c.: a vertical line whose length is the peak-to-peak p.d.', src: 'cambridge-o-level-physics-5054-uses-of-an-oscilloscope-revision-notes' },
+      { n: 5, f: 'How do you set an oscilloscope for the most precise reading?', b: 'Set the Y-gain so the trace is as tall as possible while staying on the screen, and the timebase so one to a few cycles are visible. Measure the largest distance available, such as peak-to-peak or several cycles, and divide.', src: 'cambridge-o-level-physics-5054-uses-of-an-oscilloscope-revision-notes' },
     ]),
 
     // 5 Nuclear physics

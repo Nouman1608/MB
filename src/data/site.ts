@@ -87,8 +87,14 @@ export const site = {
     /** Owner-confirmed 2026-09-21 (round 50, U76 (3)). */
     city: 'Lahore' as string | undefined,
     country: 'Pakistan' as string | undefined,
-    /** Teaching address of the founding academy, owner-confirmed 2026-09-21. */
-    address: 'Commercial 17/18, Block B, Al-Kabir Town, Lahore, Pakistan' as string | undefined,
+    /** Both Lahore campuses, owner-confirmed 14 December 2026 (D-571). The
+     * address text is as held in the Marlbridge and Learners Academy sites. */
+    campuses: [
+      { name: 'Bahria Town campus', address: '63 Commercial, Umer Block, Main Boulevard, Bahria Town, Lahore, Punjab 53720' },
+      { name: 'Al-Kabir Town campus', address: 'Commercial 17/18, Block B, Al-Kabir Town, Lahore, Pakistan' },
+    ],
+    /** Both campuses in one string, for sentences. */
+    address: 'Bahria Town campus, 63 Commercial, Umer Block, Main Boulevard, Bahria Town, Lahore, Punjab 53720; Al-Kabir Town campus, Commercial 17/18, Block B, Al-Kabir Town, Lahore, Pakistan' as string | undefined,
     /** Longer founding narrative, once written and approved. */
     story: undefined as string | undefined,
   },

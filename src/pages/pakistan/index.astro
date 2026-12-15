@@ -62,7 +62,7 @@ const taught = taughtOnly().length;
 const faqs = [
   {
     question: 'Where is the academy?',
-    answer: `In-person classes are at the academy: ${site.about.address}. Students elsewhere in Pakistan are taught live online.`,
+    answer: `There are two campuses in Lahore: ${site.about.address}. In-person tuition in Lahore covers IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English. Learners Academy in Lahore also offers Grades 2–8 classes and Aitchison entrance test preparation.`,
   },
   {
     question: 'Can I study online from another city in Pakistan?',
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     question: 'Are there discounts for more than one subject or for siblings?',
-    answer: `Yes, for group classes: ${PRICING_TERMS.multiSubjectDiscount.percentOff}% off for ${PRICING_TERMS.multiSubjectDiscount.minSubjects} or more subjects, at either level, and ${PRICING_TERMS.siblingDiscount.percentOff}% off each enrolled sibling's own fees. They can combine; the full terms are on the pricing page.`,
+    answer: `Yes, for group classes: ${PRICING_TERMS.multiSubjectDiscount.percentOff}% off for ${PRICING_TERMS.multiSubjectDiscount.minSubjects} or more subjects, at either level, and ${PRICING_TERMS.siblingDiscount.percentOff}% off for up to 2 siblings. They can combine; the full terms are on the pricing page.`,
   },
   {
     question: 'Do you offer classes in every subject listed on this site?',
@@ -94,12 +94,12 @@ const jsonLd = [faqNode(faqs)].filter(Boolean) as Record<string, unknown>[];
 const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 3, PAKISTAN_QUALIFICATION_ORDER);
 ---
 <PageLayout
-  title="O Level, IGCSE & A Level Tutors in Lahore and Online"
-  description="O Level, IGCSE, A Level and IB tuition in Pakistan: in person at our Lahore academy, or live online from Karachi, Islamabad and anywhere else. Fees in PKR, first class free."
+  title="O Level, IGCSE & A Level in Pakistan: Boards and PKR Fees"
+  description="Syllabus pages, free study resources and PKR fees for students in Pakistan from Marlbridge, the international branch of Learners Academy, Lahore."
   path={path}
   eyebrow="Pakistan"
   heading="Marlbridge in Pakistan"
-  lead="Marlbridge is the international branch of Learners Academy in Lahore. Students in Pakistan can be taught in person at the academy or live online, in group or one-to-one classes. IB is taught one-to-one only, OCR is not offered by Learners Academy directly, and SAT preparation is not yet offered."
+  lead="Marlbridge is the international branch of Learners Academy, our academy for families in Pakistan. This page sets out the boards, PKR fees and free syllabus pages for students there. In-person classes in Lahore cover IGCSE and A Level Chemistry, Physics, Maths, Computer Science and English. IB is taught one-to-one only, and OCR is not offered by Learners Academy directly. We also offer online SAT preparation."
   breadcrumbs={[{ label: 'Home', href: routes.home }, { label: 'International tutoring', href: '/international-tutoring/' }, { label: 'Pakistan', href: path }]}
   jsonLd={jsonLd}
 >
@@ -108,8 +108,9 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Where classes are taught</h2>
       <p class="m-0 max-w-measure text-small leading-[1.65] text-ink">
         {site.about.address
-          ? <>In-person classes are taught at the Learners Academy campus, {site.about.address}.</>
-          : <>In-person classes are taught at the Learners Academy campus in Lahore.</>}
+          ? <>In-person classes are taught at the Learners Academy campuses in Lahore: {site.about.address}.</>
+          : <>In-person classes are taught at the Learners Academy campuses in Lahore.</>}
+        {' '}Families in Pakistan can see classes and enrol with <a href="https://learnersacademy.com.pk/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Learners Academy</a>, including its <a href="https://learnersacademy.com.pk/o-level-tuition-lahore/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">O Level tuition in Lahore</a>.
         {' '}Students elsewhere in Pakistan join the same teachers live online, and class times are agreed with you before the first class. Most Cambridge syllabuses are examined in
         the June and November series, and some in June only; each syllabus page states its series.
         {' '}Students outside Pakistan: see <a href="/international-tutoring/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">international online tutoring</a>.
@@ -136,8 +137,8 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
 
   <TutorBySubject
     heading="O Level, IGCSE and A Level tutors by subject"
-    intro="Courses taught in person at the Lahore academy and live online for students in Karachi, Islamabad, Rawalpindi, Faisalabad and the rest of Pakistan. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in."
-    courses={tutorCourses}
+    intro="These courses are available live online throughout Pakistan. Each course page has the syllabus, the topics and the teachers; the free trial books a first class with the course already filled in."
+    courses={tutorCourses.map(t => ({ ...t, trialHref: `${t.trialHref}&market=pakistan` }))}
   />
 
   <CountryGuides country="pakistan" audience="families in Pakistan" />
@@ -225,6 +226,6 @@ const tutorCourses = tutorCoursesFor(['cambridge', 'edexcel', 'oxfordaqa'], 15, 
     surface="ivory"
     heading="Ready to see how a class works? Request a free trial and we'll confirm a teacher and a time by email."
     buttonLabel="Request a Free Trial"
-    buttonHref={`${routes.trial}?source=region`}
+    buttonHref={`${routes.trial}?source=region&market=pakistan`}
   />
 </PageLayout>

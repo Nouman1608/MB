@@ -53,7 +53,7 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
   syllabusCode: '1BS0',
   syllabusSeries: 'Issue 2, July 2022',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // 1.1 Enterprise and entrepreneurship
@@ -86,6 +86,7 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Why identify customer needs? Generating sales", b: "Offering what customers want means more of them buy.", src: OPP },
       { n: 3, f: "Why identify customer needs? Business survival", b: "A small business cannot afford to make something nobody needs.", src: OPP },
       { n: 4, f: "Give one business response to each customer need: price, quality, choice, convenience", b: "Price: value ranges, discounts. Quality: better materials, checks. Choice: more flavours, sizes or styles. Convenience: late opening, delivery, online ordering." },
+      { n: 5, f: "Why can a business not meet every customer need equally?", b: "The needs involve trade-offs: better quality, more choice or more convenience usually raise costs, which pushes prices up and conflicts with the price need. A business focuses on the needs its target customers value most.", src: 'edexcel-gcse-business-1bs0-customer-needs-revision-notes' },
     ]),
     ...sub('spotting-a-business-opportunity-1bs0', 'market-research-1bs0', '1.2.2', [
       { n: 1, f: "The four purposes of market research", b: "Identify and understand customer needs; identify gaps in the market; reduce risk (not remove it); inform business decisions." },
@@ -171,6 +172,7 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "The two purposes of planning", b: "Minimising risk (tests the idea against research; forecasts show whether profit is possible and warn of cash shortages) and obtaining finance (gives lenders and investors evidence, so the business looks a lower risk)." },
       { n: 3, f: "Does a business plan remove risk?", b: "No. It reduces risk but cannot remove it, because forecasts are estimates." },
       { n: 4, f: "Price £8, 650 customers, fixed costs £1,900, variable cost £3.20 per customer. Find the forecast profit.", b: "Revenue = 8 × 650 = £5,200. Total variable costs = 3.20 × 650 = £2,080. Total cost = 1,900 + 2,080 = £3,980. Profit = £1,220." },
+      { n: 5, f: "Why does a business plan include a cash-flow forecast?", b: "It estimates the cash coming in and going out each month, with opening and closing balances, so the owner can spot months with a cash shortage and arrange finance, such as an overdraft, in advance.", src: 'edexcel-gcse-business-1bs0-business-plans-revision-notes' },
     ]),
 
     // 1.5 Understanding external influences on business
@@ -225,6 +227,7 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "How aims and objectives change", b: "Focus on survival or growth; entering or exiting markets; growing or reducing the workforce; increasing or decreasing the product range." },
       { n: 3, f: "Give an example of a change in performance leading to a change in aims", b: "A falling profit margin leads a business to switch from a growth aim to a survival aim, perhaps closing a loss-making branch or dropping weak product lines." },
       { n: 4, f: "A firm cuts staff from 40 to 34 as its aims change. What is the percentage reduction?", b: "(40 − 34) ÷ 40 × 100 = 15%." },
+      { n: 5, f: "How might new legislation change a business's aims and objectives?", b: "A new law can add costs, such as higher wages, or restrict or ban a product. The business may switch from growth to survival, reduce its workforce, or exit a market or product line.", src: 'edexcel-gcse-business-1bs0-changes-in-business-aims-revision-notes' },
     ]),
     ...sub('growing-the-business-1bs0', 'business-and-globalisation-1bs0', '2.1.3', [
       { n: 1, f: "Globalisation, imports and exports", b: "Globalisation: businesses and markets in different countries becoming more closely linked. Imports: goods or services bought from overseas. Exports: goods or services sold to overseas markets.", src: GLB },
@@ -269,12 +272,14 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Strengths and weaknesses of selling through retailers", b: "Strengths: customers can see, try and collect at once. Weaknesses: the retailer takes a share of the selling price, and sales are limited to the shop's customers." },
       { n: 3, f: "Strengths and weaknesses of e-tailing", b: "Strengths: wide reach, open at any hour, the business controls its website. Weaknesses: delivery, packaging and returns, and customers cannot handle the product." },
       { n: 4, f: "A retailer buys a jacket for £18 and sells it for £30. What share of the selling price does it keep?", b: "£30 − £18 = £12. 12 ÷ 30 × 100 = 40%." },
+      { n: 5, f: "Own website or online marketplace: strengths and weaknesses for a producer", b: "Own website: keeps the full price, controls presentation and gathers customer data, but pays for the site, advertising, delivery and returns. Marketplace: huge reach and trusted payments, but fees and intense competition on the same page.", src: 'edexcel-gcse-business-1bs0-place-revision-notes' },
     ]),
     ...sub('making-marketing-decisions-1bs0', 'using-the-marketing-mix-1bs0', '2.2.5', [
       { n: 1, f: "Competitive advantage", b: "Something a business does better or differently from rivals that makes customers prefer it. It must matter to the target market.", src: PRO },
       { n: 2, f: "Integrated marketing mix", b: "A mix where product, price, promotion and place support each other and give the customer one clear offer. It is hard for a rival to copy because it relies on four connected decisions.", src: PRO },
       { n: 3, f: "How can a change in one element of the mix affect the others? Give two examples.", b: "Higher quality product: higher costs and price, and promotion must show the quality. Heavy promotion creating high demand: product supply and place must be able to cope." },
       { n: 4, f: "Give an example of a mix that sends mixed messages", b: "A premium product sold in a discount outlet with a low-price advert. The inconsistent mix weakens the competitive advantage." },
+      { n: 5, f: "Low-cost advantage versus differentiation advantage", b: "Low-cost advantage wins customers through lower prices made possible by lower costs. Differentiation advantage wins customers through a product they see as different or better.", src: 'edexcel-gcse-business-1bs0-using-the-marketing-mix-revision-notes' },
     ]),
 
     // 2.3 Making operational decisions
@@ -305,6 +310,7 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Post-sales service", b: "Support after purchase, such as repairs, returns and guarantees.", src: QS },
       { n: 3, f: "Why is good customer service important?", b: "Repeat purchases and loyalty, a good reputation and word of mouth, standing out from rivals (a competitive advantage) and possibly a higher price. But good service costs money: training, extra staff, returns policies." },
       { n: 4, f: "500 customers, 30% buy again spending £22 each. Better service lifts repeat buying to 36%. What is the extra revenue?", b: "Before: 150 × £22 = £3,300. After: 180 × £22 = £3,960. Increase = £660." },
+      { n: 5, f: "Conversion rate", b: "Sales ÷ enquiries or visitors × 100. Example: 45 sales from 300 visitors gives a conversion rate of 15%. Better product knowledge and customer engagement can raise it.", src: 'edexcel-gcse-business-1bs0-the-sales-process-revision-notes' },
     ]),
 
     // 2.4 Making financial decisions
@@ -338,12 +344,14 @@ export const DECK_EDEXCEL_GCSE_BUSINESS: FlashcardDeck = {
       { n: 2, f: "Application form versus CV", b: "Application form: a standard form designed by the business, with the same questions for all. CV: written by the candidate, summarising education, experience and skills.", src: ORG },
       { n: 3, f: "Internal versus external recruitment", b: "Internal: cheaper and quicker, known skills, shows promotion is possible, but no new ideas and leaves a gap elsewhere. External: a larger pool with new skills and ideas, but dearer and slower, and the new person must learn the business." },
       { n: 4, f: "An agency charges 10% of a £24,000 salary and the advert costs £350. What is the total external recruitment cost?", b: "10% × £24,000 = £2,400, plus £350 = £2,750." },
+      { n: 5, f: "Shortlisting", b: "Choosing which applicants go on to the next stage of recruitment by comparing their application forms or CVs with the person specification.", src: 'edexcel-gcse-business-1bs0-effective-recruitment-revision-notes' },
     ]),
     ...sub('making-human-resource-decisions-1bs0', 'effective-training-and-development-1bs0', '2.5.3', [
       { n: 1, f: "Formal training, informal training and self-learning", b: "Formal: planned and structured, often away from work, may give a qualification; costly. Informal: learning during work, such as shadowing or coaching; cheap but depends on the teacher. Self-learning: the employee takes charge; own pace but needs discipline." },
       { n: 2, f: "Target setting and performance reviews", b: "A target is a goal to be reached by a set time. A performance review is a meeting to assess work against targets, give feedback and agree next steps; it finds training needs but takes manager time.", src: TM },
       { n: 3, f: "Why do businesses train and develop staff?", b: "Training builds confidence and satisfaction, which can raise motivation and improve retention (saving recruitment costs). Retraining for new technology means the investment is used well. Risk: a trained employee may leave for a rival." },
       { n: 4, f: "Training versus development", b: "Training teaches skills for the present job. Development prepares an employee for more responsibility in the future." },
+      { n: 5, f: "Ongoing training for all employees", b: "Training that continues throughout employment for everyone, not only new starters. It keeps all staff up to date in a fast-changing business, but it is a continuing cost in money and time.", src: 'edexcel-gcse-business-1bs0-effective-training-and-development-revision-notes' },
     ]),
     ...sub('making-human-resource-decisions-1bs0', 'motivation-1bs0', '2.5.4', [
       { n: 1, f: "The three reasons motivation matters, named in the specification", b: "Attracting employees, retaining employees and productivity." },

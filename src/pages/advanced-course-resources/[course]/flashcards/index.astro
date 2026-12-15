@@ -9,6 +9,8 @@
  * validate-ap-library.mjs rejects a resource file named flashcards.md.
  */
 import PageLayout from '../../../../layouts/PageLayout.astro';
+import { studyTrial, studyHeader } from '../../../../utils/forms/study-trial';
+import StudyTrial from '../../../../components/tools/StudyTrial.astro';
 import Section from '../../../../components/layout/Section.astro';
 import Container from '../../../../components/layout/Container.astro';
 import ApDraftBanner from '../../../../components/ap/ApDraftBanner.astro';
@@ -33,6 +35,8 @@ const parent = deck.inheritsFrom ? apCourse(deck.inheritsFrom) : undefined;
 const path = apFlashcardsPath(c.slug);
 const coursePath = apUrls.course(c.slug);
 const visible = apVisibleName(c);
+const trialTopic = undefined;
+const studyLink = studyTrial(path, { ap: c.slug }, trialTopic);
 const withCards = new Map(apUnitsWithCards(c.slug).map((x) => [x.unit.number, x.count]));
 const cards = apCardsForCourse(c.slug);
 const total = cards.length;
@@ -52,6 +56,7 @@ const itemList = {
 const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800';
 ---
 <PageLayout
+  headerTrialHref={studyHeader(studyLink)}
   title={`${apMetaName(c)} Flashcards: ${total} Cards by Unit`}
   description={`${total} free flashcards for ${apMetaName(c)}, one set per unit (${unitWord(withCards.size)}, ${topicsWithCards} topics, 2026–27 framework). Study online or print.`}
   path={path}
@@ -90,6 +95,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
           );
         })}
       </ol>
+      <StudyTrial href={studyLink} course={visible} topic={trialTopic} placement="ap-flashcards" />
     </Container>
   </Section>
 

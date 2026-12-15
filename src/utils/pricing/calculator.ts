@@ -23,7 +23,7 @@ import {
   THREE_DECIMAL_CURRENCIES, ibConversionFor, isIndicative, formatFee, INDICATIVE_NOTE,
 } from '../../data/pricing.ts';
 
-export type Format = 'group' | 'one-to-one' | 'ib' | 'one-to-one-only';
+export type Format = 'group' | 'one-to-one' | 'ib' | 'ap' | 'one-to-one-only';
 export type Tier = 'igcse' | 'aLevel';
 
 export interface CalcInput {
@@ -99,7 +99,7 @@ export function calculateFee(input: CalcInput): CalcResult {
     }
     if (input.sibling) {
       discountPercent += PRICING_TERMS.siblingDiscount.percentOff;
-      notes.push(`${PRICING_TERMS.siblingDiscount.percentOff}% sibling discount, applied to this learner's fees. Each enrolled brother or sister also gets ${PRICING_TERMS.siblingDiscount.percentOff}% off their own fees, however many children are enrolled.`);
+      notes.push(`${PRICING_TERMS.siblingDiscount.percentOff}% sibling discount, applied to this learner's fees. It is 10% off for up to 2 siblings, taken from each sibling's own fees.`);
     }
     if (discountPercent > PRICING_TERMS.multiSubjectDiscount.percentOff && input.sibling) {
       notes.push('The two discounts are added together, not applied one after the other.');
@@ -128,7 +128,7 @@ export function calculateFee(input: CalcInput): CalcResult {
   }
 
   // D-335: OCR courses and OxfordAQA Islamiyat / Pakistan Studies -- one-to-one only, per class, no discounts.
-  if (input.format === 'one-to-one-only') {
+  if (input.format === 'ap' || input.format === 'one-to-one-only') {
     let currency = ONE_TO_ONE_ONLY_PRICING.currency as string;
     let perClass = ONE_TO_ONE_ONLY_PRICING.perClass as number;
     let indicative = false;

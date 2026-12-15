@@ -48,7 +48,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
   syllabusSeries: '2026-2028',
   tierScheme: 'core-extended',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'farhat-ul-ain-sehgal', reviewedOn: '2026-11-05' },
   cards: [
     // 1 States of matter
@@ -69,6 +69,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Effect of temperature on the rate of diffusion', b: 'Higher temperature → faster diffusion, because the particles move faster.' },
       { n: 3, f: 'Effect of relative molecular mass (Mr) on the rate of diffusion of a gas', b: 'Lower Mr → faster diffusion. Lighter particles move faster at the same temperature.', u: true },
       { n: 4, f: 'Ammonia and hydrogen chloride diffuse from opposite ends of a tube. Where does the white ring form, and why?', b: 'Nearer the hydrogen chloride end. NH₃ (Mr 17) is lighter than HCl (Mr 36.5), so it diffuses faster and travels further. The white solid is ammonium chloride.', u: true },
+      { n: 5, f: 'Why do liquids diffuse more slowly than gases, and why do solids not diffuse?', b: 'Liquid particles move more slowly and are close together, colliding very often, so they spread slowly. In a solid the particles only vibrate about fixed positions, so solids do not diffuse at this level.', src: 'cambridge-igcse-chemistry-0620-diffusion-revision-notes' },
     ]),
 
     // 2 Atoms, elements and compounds
@@ -77,6 +78,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Compound', b: 'A substance made of two or more elements chemically combined.' },
       { n: 3, f: 'Mixture', b: 'Two or more substances that are not chemically combined.' },
       { n: 4, f: 'How can you tell a mixture from a compound?', b: 'A mixture can be separated by physical methods (such as filtration or distillation), and each part keeps its own properties. A compound has different properties from its elements and can only be split by a chemical reaction.' },
+      { n: 5, f: 'Is O₂ an element or a compound? Is CO?', b: 'O₂ is an element: every atom is the same type, even though the atoms are bonded in pairs. CO, carbon monoxide, is a compound of two elements; Co with a lower-case o is the element cobalt.', src: 'cambridge-igcse-chemistry-0620-elements-compounds-and-mixtures-revision-notes' },
     ]),
     ...sub('atoms-elements-and-compounds', 'atomic-structure-and-the-periodic-table', '2.2', [
       { n: 1, f: 'Relative charge and relative mass of a proton, a neutron and an electron', b: 'Proton: charge +1, mass 1.\nNeutron: charge 0, mass 1.\nElectron: charge −1, mass 1/1836 (negligible).' },
@@ -91,6 +93,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'How many neutrons are in chlorine-35 and chlorine-37? (proton number 17)', b: 'Chlorine-35: 18 neutrons.\nChlorine-37: 20 neutrons.' },
       { n: 3, f: 'Why do isotopes of an element have the same chemical properties?', b: 'They have the same number of electrons, and so the same number of outer-shell electrons (the same electronic configuration).', u: true },
       { n: 4, f: 'Chlorine is 75% chlorine-35 and 25% chlorine-37. Calculate its relative atomic mass.', b: '(75 × 35 + 25 × 37) ÷ 100 = 35.5', u: true },
+      { n: 5, f: 'Are ³⁹₁₉K and ³⁹₁₉K⁺ isotopes? Are ¹⁴₆C and ¹⁴₇N?', b: 'Neither pair. ³⁹K and ³⁹K⁺ are an atom and its ion. ¹⁴C and ¹⁴N have different proton numbers, so they are different elements. Isotopes have the same proton number but different mass numbers.', src: 'cambridge-igcse-chemistry-0620-isotopes-revision-notes' },
     ]),
     ...sub('atoms-elements-and-compounds', 'ions-and-ionic-bonds', '2.4', [
       { n: 1, f: 'Ion', b: 'An atom or group of atoms that has gained or lost electrons, so it carries a charge.' },
@@ -123,6 +126,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'How metallic bonding forms', b: 'Metal atoms lose their outer electrons into a delocalised sea, leaving positive ions.', u: true, src: BOND },
       { n: 3, f: 'Explain why metals conduct electricity', b: 'The delocalised electrons can move through the structure and carry charge.', u: true },
       { n: 4, f: 'Explain why metals are malleable and ductile', b: 'The layers of positive ions can slide over each other without the metallic bonding being broken.', u: true },
+      { n: 5, f: 'Why does a metal conduct when solid and molten, but an ionic compound only when molten or aqueous?', b: 'In a metal the charge is carried by delocalised electrons, which are free to move in both states. In an ionic compound it is carried by ions, which can move only when the lattice is broken up by melting or dissolving.', u: true, src: 'cambridge-igcse-chemistry-0620-metallic-bonding-revision-notes' },
     ]),
 
     // 3 Stoichiometry
@@ -140,6 +144,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Relative molecular mass, Mr', b: 'The sum of the relative atomic masses of all the atoms in a molecule. (For an ionic compound: relative formula mass.)' },
       { n: 3, f: 'Mr of carbon dioxide, CO₂ (Ar: C = 12, O = 16)', b: '12 + 2 × 16 = 44' },
       { n: 4, f: 'Mr of calcium carbonate, CaCO₃ (Ar: Ca = 40, C = 12, O = 16)', b: '40 + 12 + 3 × 16 = 100' },
+      { n: 5, f: 'Mr of magnesium nitrate, Mg(NO₃)₂ (Ar: Mg = 24, N = 14, O = 16)', b: 'NO₃ = 14 + 3 × 16 = 62, and the subscript 2 outside the bracket doubles it: 24 + 2 × 62 = 148. Mr has no units.', src: 'cambridge-igcse-chemistry-0620-relative-masses-of-atoms-and-molecules-revision-notes' },
     ]),
     ...sub('stoichiometry', 'the-mole-and-the-avogadro-constant', '3.3', [
       { n: 1, f: 'Two units for the concentration of a solution', b: 'g/dm³ and mol/dm³' },
@@ -169,6 +174,8 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Hydrogen–oxygen fuel cell', b: 'Uses hydrogen and oxygen to produce electricity. The only product is water.' },
       { n: 2, f: 'Advantages of a hydrogen fuel cell over a petrol engine', b: 'Only water is produced, so no CO₂ at the point of use. More efficient than combustion.', u: true },
       { n: 3, f: 'Disadvantages of a hydrogen fuel cell', b: 'Hydrogen is hard to store and transport, highly flammable and expensive, and producing it may itself release CO₂.', u: true },
+      { n: 4, f: 'Word and symbol equations for the overall reaction in a hydrogen–oxygen fuel cell', b: 'hydrogen + oxygen → water\n2H₂ + O₂ → 2H₂O\nThere is no flame: the energy is released directly as electricity.', src: 'cambridge-igcse-chemistry-0620-hydrogen-oxygen-fuel-cells-revision-notes' },
+      { n: 5, f: 'Pollutants from a petrol engine that a hydrogen fuel-cell vehicle does not emit', b: 'Carbon dioxide (a greenhouse gas), carbon monoxide from incomplete combustion (toxic), oxides of nitrogen (acid rain and smog), and unburnt hydrocarbons and particulates. A fuel cell emits only water.', u: true, src: 'cambridge-igcse-chemistry-0620-hydrogen-oxygen-fuel-cells-revision-notes' },
     ]),
 
     // 5 Chemical energetics
@@ -186,6 +193,8 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Physical change', b: 'No new substance is formed, and the change is usually easy to reverse (for example, melting ice).' },
       { n: 2, f: 'Chemical change', b: 'A new substance is formed, and the change is usually hard to reverse (for example, burning).' },
       { n: 3, f: 'Signs that a chemical change has happened', b: 'A new substance forms — often shown by a colour change, a gas given off (effervescence), a precipitate, or a temperature change.' },
+      { n: 4, f: 'Is dissolving sugar in water a physical or chemical change? Is mass conserved?', b: 'Physical: no new substance forms, and the sugar can be recovered by evaporating the water. Mass is conserved in both physical and chemical changes, so it is not a way to tell them apart.', src: 'cambridge-igcse-chemistry-0620-physical-and-chemical-changes-revision-notes' },
+      { n: 5, f: 'A candle burns. Which part is a physical change and which is chemical?', b: 'The wax melting is a physical change, because no new substance forms. The wax burning is a chemical change, because new substances such as carbon dioxide and water are formed.', src: 'cambridge-igcse-chemistry-0620-physical-and-chemical-changes-revision-notes' },
     ]),
     ...sub('chemical-reactions', 'rate-of-reaction', '6.2', [
       { n: 1, f: 'Four ways to increase the rate of a reaction', b: 'Raise the temperature; increase the concentration (or the pressure of a gas); increase the surface area (use smaller pieces); add a catalyst.' },
@@ -234,6 +243,8 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Acidic oxides', b: 'Oxides of non-metals, such as SO₂ and CO₂. They react with bases and alkalis.' },
       { n: 2, f: 'Basic oxides', b: 'Oxides of metals, such as CuO and CaO. They react with acids.' },
       { n: 3, f: 'Amphoteric oxides', b: 'Oxides that react with both acids and bases to form a salt and water. Examples: aluminium oxide, Al₂O₃, and zinc oxide, ZnO.', u: true },
+      { n: 4, f: 'Carbon dioxide reacts with sodium hydroxide: word and symbol equations', b: 'carbon dioxide + sodium hydroxide → sodium carbonate + water\nCO₂ + 2NaOH → Na₂CO₃ + H₂O\nAn acidic oxide reacts with an alkali to form a salt and water.', src: 'cambridge-igcse-chemistry-0620-oxides-revision-notes' },
+      { n: 5, f: 'Copper(II) oxide is warmed with dilute sulfuric acid. What forms and what do you see?', b: 'CuO + H₂SO₄ → CuSO₄ + H₂O. The black solid dissolves to give a blue solution of copper(II) sulfate, showing that copper(II) oxide is a basic oxide.', src: 'cambridge-igcse-chemistry-0620-oxides-revision-notes' },
     ]),
     ...sub('acids-bases-and-salts', 'preparation-of-salts', '7.3', [
       { n: 1, f: 'Making a soluble salt from an acid and an insoluble base (or carbonate or metal)', b: 'Add the solid in excess to the acid, filter off the leftover solid, then crystallise the filtrate.' },
@@ -251,17 +262,22 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'How is the Periodic Table arranged?', b: 'In order of increasing proton number. Columns are groups; rows are periods.' },
       { n: 2, f: 'How does character change across a period?', b: 'From metallic on the left to non-metallic on the right.' },
       { n: 3, f: 'Why do elements in the same group have similar chemical properties?', b: 'They have the same number of outer-shell electrons.' },
+      { n: 4, f: 'An element has the electronic configuration 2,8,5. Which period and group is it in?', b: 'Period 3, because it has three occupied shells. Group V, because it has five outer-shell electrons. It is phosphorus, a non-metal.', src: 'cambridge-igcse-chemistry-0620-arrangement-of-elements-revision-notes' },
+      { n: 5, f: 'How does the group number predict the charge on an ion?', b: 'Metals in Groups I to III lose their outer electrons, giving positive ions with a charge equal to the group number. Non-metals in Groups V to VII gain (8 − group number) electrons, giving 3−, 2− and 1− ions.', src: 'cambridge-igcse-chemistry-0620-arrangement-of-elements-revision-notes' },
     ]),
     ...sub('the-periodic-table', 'group-i-properties', '8.2', [
       { n: 1, f: 'Physical properties of lithium, sodium and potassium', b: 'Relatively soft metals with low density and low melting points.' },
       { n: 2, f: 'Group I: trends down the group', b: 'Reactivity increases. Melting point decreases. Density generally increases.' },
       { n: 3, f: 'Group I metal + water →', b: 'metal hydroxide + hydrogen\ne.g. 2Na + 2H₂O → 2NaOH + H₂' },
+      { n: 4, f: 'What do you see when sodium is added to cold water?', b: 'It floats, melts into a ball, moves about on the surface, fizzes rapidly and disappears. The solution becomes alkaline because sodium hydroxide forms.', src: 'cambridge-igcse-chemistry-0620-group-i-properties-revision-notes' },
+      { n: 5, f: 'Why are Group I metals stored under oil?', b: 'They react quickly with oxygen and water vapour in the air: a freshly cut surface is shiny but soon tarnishes. The oil keeps out air and water.', src: 'cambridge-igcse-chemistry-0620-group-i-properties-revision-notes' },
     ]),
     ...sub('the-periodic-table', 'group-vii-properties', '8.3', [
       { n: 1, f: 'Colour and state of chlorine, bromine and iodine at room temperature', b: 'Chlorine: pale yellow-green gas.\nBromine: red-brown liquid.\nIodine: grey-black solid.' },
       { n: 2, f: 'Group VII: trends down the group', b: 'Reactivity decreases. Colour gets darker. Density and melting point increase.' },
       { n: 3, f: 'Chlorine water is added to potassium bromide solution. What happens?', b: 'Chlorine is more reactive, so it displaces bromine: chlorine + potassium bromide → potassium chloride + bromine. The solution turns orange.' },
       { n: 4, f: 'Halogen molecules', b: 'Diatomic: Cl₂, Br₂, I₂.' },
+      { n: 5, f: 'Bromine water is added to potassium chloride solution. What happens, and why?', b: 'No reaction: the mixture stays the orange colour of the bromine water. Bromine is less reactive than chlorine, and a halogen can displace only the halides below it in the group.', src: 'cambridge-igcse-chemistry-0620-group-vii-properties-revision-notes' },
     ]),
     ...sub('the-periodic-table', 'transition-elements', '8.4', [
       { n: 1, f: 'Properties of transition elements', b: 'High densities and high melting points. They form coloured compounds, and they and their compounds often act as catalysts.' },
@@ -283,12 +299,15 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'General physical properties of metals', b: 'Good conductors of heat and electricity, malleable, ductile, and usually high melting and boiling points.' },
       { n: 2, f: 'General physical properties of non-metals', b: 'Poor conductors of heat and electricity, brittle when solid, and usually low melting and boiling points.' },
       { n: 3, f: 'metal + dilute acid →\nmetal + oxygen →', b: 'salt + hydrogen\nmetal oxide' },
+      { n: 4, f: 'Metal + cold water and metal + steam: the general products', b: 'Cold water: metal hydroxide + hydrogen, e.g. 2Na + 2H₂O → 2NaOH + H₂.\nSteam: metal oxide + hydrogen, e.g. Mg + H₂O → MgO + H₂.', src: 'cambridge-igcse-chemistry-0620-properties-of-metals-revision-notes' },
+      { n: 5, f: 'Best single test for whether a solid element is a metal, and the exception', b: 'Test whether it conducts electricity. A solid element that conducts is a metal, unless it is graphite, a form of carbon that is a non-metal but conducts.', src: 'cambridge-igcse-chemistry-0620-properties-of-metals-revision-notes' },
     ]),
     ...sub('metals', 'uses-of-metals', '9.2', [
       { n: 1, f: 'Aluminium: two uses and the property behind each', b: 'Aircraft parts — low density.\nFood containers — resistance to corrosion.' },
       { n: 2, f: 'Copper: a use and the properties behind it', b: 'Electrical wiring — good electrical conductor and ductile.' },
       { n: 3, f: 'Aluminium in overhead electrical cables: which properties?', b: 'Low density and good electrical conductivity.' },
       { n: 4, f: 'Copper in electrical wiring: which properties, and what does ductile mean?', b: 'Good electrical conductivity and ductility. Ductile means it can be drawn out into wires.' },
+      { n: 5, f: 'Copper is the better conductor, so why are overhead power cables made of aluminium?', b: 'Copper is over three times as dense (about 9.0 g/cm³ against 2.7 g/cm³). For the same mass, aluminium carries current better, and lighter cables need less support between pylons.', src: 'cambridge-igcse-chemistry-0620-uses-of-metals-revision-notes' },
     ]),
     ...sub('metals', 'alloys-and-their-properties', '9.3', [
       { n: 1, f: 'Alloy', b: 'A mixture of a metal with other elements.' },
@@ -302,6 +321,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Which metals react with cold water, and which only with steam?', b: 'Cold water: potassium, sodium, calcium.\nSteam: magnesium (very slow with cold water), zinc and iron.' },
       { n: 3, f: 'Will magnesium displace zinc from zinc sulfate solution?', b: 'Yes. Magnesium is more reactive than zinc, so it gives up electrons more readily and displaces it.', u: true },
       { n: 4, f: 'Why does aluminium seem unreactive?', b: 'It is covered by a thin, protective layer of aluminium oxide.', u: true },
+      { n: 5, f: 'How do you compare the reactivity of metals with dilute acid fairly?', b: 'Use the same mass and particle size of each metal, and the same volume, concentration and starting temperature of acid. The more reactive metal bubbles faster, gives more gas in a fixed time, or a larger temperature rise.', src: 'cambridge-igcse-chemistry-0620-reactivity-series-revision-notes' },
     ]),
     ...sub('metals', 'corrosion-of-metals', '9.5', [
       { n: 1, f: 'What two things are needed for iron to rust?', b: 'Water and oxygen.' },
@@ -325,11 +345,15 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Two chemical tests for water', b: 'Anhydrous copper(II) sulfate turns from white to blue.\nAnhydrous cobalt(II) chloride turns from blue to pink.' },
       { n: 2, f: 'Physical test for pure water', b: 'It melts at exactly 0 °C and boils at exactly 100 °C.' },
       { n: 3, f: 'Stages of water treatment, in order', b: '1. Sedimentation and filtration — remove solids.\n2. Carbon — removes tastes and odours.\n3. Chlorination — kills bacteria.' },
+      { n: 4, f: 'Why is distilled water, not tap water, used in practical chemistry?', b: 'Tap water contains dissolved impurities such as metal ions and chloride ions. These could give false test results, react with the chemicals or change concentrations. Distilled water contains fewer impurities.', src: 'cambridge-igcse-chemistry-0620-water-revision-notes' },
+      { n: 5, f: 'Which substances from fertilisers pollute natural water, and why are they harmful?', b: 'Nitrates (from fertilisers) and phosphates (from fertilisers and detergents). They cause deoxygenation of the water and damage aquatic life.', src: 'cambridge-igcse-chemistry-0620-water-revision-notes' },
     ]),
     ...sub('chemistry-of-the-environment', 'fertilisers', '10.2', [
       { n: 1, f: 'NPK fertilisers: the three elements', b: 'Nitrogen, phosphorus and potassium.' },
       { n: 2, f: 'Role of nitrogen, phosphorus and potassium in plants', b: 'Nitrogen: protein synthesis, leaf growth.\nPhosphorus: root growth.\nPotassium: flowering, fruit, disease resistance.' },
       { n: 3, f: 'Two types of compound used as nitrogen fertilisers', b: 'Ammonium salts and nitrates.' },
+      { n: 4, f: 'Which elements do these provide: ammonium phosphate, potassium nitrate, potassium chloride?', b: 'Ammonium phosphate, (NH₄)₃PO₄: nitrogen and phosphorus.\nPotassium nitrate, KNO₃: potassium and nitrogen.\nPotassium chloride, KCl: potassium.', src: 'cambridge-igcse-chemistry-0620-fertilisers-revision-notes' },
+      { n: 5, f: 'Why should lime and an ammonium fertiliser not be added to soil together?', b: 'A base such as lime reacts with ammonium salts to release ammonia gas, so the nitrogen is lost: (NH₄)₂SO₄ + Ca(OH)₂ → CaSO₄ + 2NH₃ + 2H₂O.', src: 'cambridge-igcse-chemistry-0620-fertilisers-revision-notes' },
     ]),
     ...sub('chemistry-of-the-environment', 'air-quality-and-climate', '10.3', [
       { n: 1, f: 'Composition of clean, dry air', b: 'About 78% nitrogen and 21% oxygen. The rest is mainly argon, with a little carbon dioxide.' },
@@ -355,6 +379,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Name C₂H₅OH and CH₃COOH', b: 'Ethanol and ethanoic acid.' },
       { n: 3, f: 'Name the two unbranched alkenes with formula C₄H₈', b: 'But-1-ene and but-2-ene.', u: true },
       { n: 4, f: 'Name the ester formed from propanoic acid and methanol', b: 'Methyl propanoate — the alcohol part is named first.', u: true },
+      { n: 5, f: 'Name the organic product of: ethene + bromine; fermentation of glucose', b: 'Ethene + bromine gives 1,2-dibromoethane, as bromine adds across the C=C bond. Fermentation of glucose gives ethanol, with carbon dioxide.', src: 'cambridge-igcse-chemistry-0620-naming-organic-compounds-revision-notes' },
     ]),
     ...sub('organic-chemistry', 'fuels', '11.3', [
       { n: 1, f: 'Three fossil fuels, and the main constituent of natural gas', b: 'Coal, natural gas and petroleum. Natural gas is mainly methane.' },
@@ -368,6 +393,7 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Reactivity of alkanes', b: 'Generally unreactive, apart from combustion. They are saturated hydrocarbons.' },
       { n: 3, f: 'Products of the complete combustion of an alkane', b: 'Carbon dioxide and water.' },
       { n: 4, f: 'Reaction of methane with chlorine: type, condition and equation', b: 'Substitution, in ultraviolet light.\nCH₄ + Cl₂ → CH₃Cl + HCl', u: true },
+      { n: 5, f: 'Balanced equation for the complete combustion of ethane', b: '2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. Balance carbon, then hydrogen, then oxygen; with an even number of carbons the equation is doubled to avoid half an O₂.', src: 'cambridge-igcse-chemistry-0620-alkanes-revision-notes' },
     ]),
     ...sub('organic-chemistry', 'alkenes', '11.5', [
       { n: 1, f: 'General formula of the alkenes', b: 'CₙH₂ₙ' },
@@ -413,6 +439,8 @@ export const DECK_CAMBRIDGE_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 1, f: 'Apparatus for an acid–base titration', b: 'Burette, volumetric pipette, conical flask and a suitable indicator.' },
       { n: 2, f: 'When do you stop adding from the burette, and how many runs do you need?', b: 'Stop when the indicator just changes colour (the end-point). Repeat until you have concordant titres.' },
       { n: 3, f: 'Why not use universal indicator in a titration?', b: 'It changes colour gradually across the pH range, so it gives no sharp end-point. Use methyl orange or thymolphthalein.' },
+      { n: 4, f: 'End-point colour of thymolphthalein when acid is run into alkali, and of methyl orange', b: 'Thymolphthalein: blue to colourless. Methyl orange: yellow to orange. Always give both the starting and the final colour.', src: 'cambridge-igcse-chemistry-0620-acid-base-titrations-revision-notes' },
+      { n: 5, f: 'How do you work out a titre, and which titres go into the mean?', b: 'Titre = final burette reading − initial reading, each to 2 decimal places. Leave out the rough titre and average only concordant titres, within about 0.10 cm³ of each other.', src: 'cambridge-igcse-chemistry-0620-acid-base-titrations-revision-notes' },
     ]),
     ...sub('experimental-techniques-and-chemical-analysis', 'chromatography', '12.3', [
       { n: 1, f: 'Why is the baseline on a chromatogram drawn in pencil, above the solvent?', b: 'Pencil does not dissolve and run. Above the solvent so the spots do not dissolve into the solvent in the beaker.' },

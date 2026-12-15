@@ -176,7 +176,7 @@ OM = 8 cm
 
 <!-- marlbridge-diagram:math-b77-ocr-radius-tangent -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b77-ocr-radius-tangent.svg" aria-label="Open full-size diagram: math-b77-ocr-radius-tangent"><img src="/public/images/learning/mathematics/math-b77-ocr-radius-tangent.svg" width="1528" height="940" alt="Circle with centre O and tangent at P; radius OP meets the tangent at a clearly marked right angle." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b77-ocr-radius-tangent.svg" aria-label="Open full-size diagram: math-b77-ocr-radius-tangent"><img src="/images/learning/mathematics/math-b77-ocr-radius-tangent.svg" width="1528" height="940" alt="Circle with centre O and tangent at P; radius OP meets the tangent at a clearly marked right angle." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Circle with centre O and tangent at P; radius OP meets the tangent at a clearly marked right angle.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b77-ocr-radius-tangent -->

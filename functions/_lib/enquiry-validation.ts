@@ -9,6 +9,7 @@
  * dispatch) around it.
  */
 import { TRIAL_TEACHERS } from './trial-teachers.ts';
+import { individualTrial, programmeBoard, isStudyPage } from './trial-selection.ts';
 import { DIAL_CODES, DIAL_OTHER, hasInternationalPrefix, joinPhone } from './dial-codes.ts';
 
 
@@ -28,7 +29,7 @@ export const SCHOOL_NEED_LABEL: Record<(typeof SCHOOL_NEEDS)[number], string> = 
   'exam-year-revision': 'Revision classes for an exam year',
   'teacher-cover': 'Teacher cover for a subject',
   'cohort-online-classes': 'Online classes for a cohort',
-  'resources-licence': 'Study resources licence',
+  'resources-licence': 'Licence to adapt study resources',
   other: 'Other',
 };
 /**
@@ -118,10 +119,9 @@ const FIELDS_BY_KIND: Record<EnquiryKind, { required: string[]; optional: string
   // as a hidden value filled from ?course / ?program, and `timezone` stays
   // allow-listed so an older cached page still submits cleanly.
   trial: {
-    // D-439: email is checked below instead -- optional on the English form
-    // (which requires a phone), still compulsory on the translated forms.
+    // Every trial requires a phone. Email is optional in all languages.
     required: ['name', 'country'],
-    optional: ['email', 'phone', 'phoneCountry', 'programme', 'qualification', 'board', 'subject', 'course', 'format', 'timezone', 'availability', 'teacher', 'source', 'message'],
+    optional: ['email', 'phone', 'phoneCountry', 'programme', 'qualification', 'board', 'subject', 'course', 'tier', 'format', 'timezone', 'availability', 'teacher', 'source', 'resourceId', 'placement', 'studyPage', 'message'],
   },
   // Deliberately NOT name/phone/country -- a correction report is not a
   // tuition enquiry and shouldn't ask for enrolment-shaped fields. pageUrl
@@ -143,12 +143,34 @@ export const TRIAL_FORMATS = ['group', 'one-to-one', 'help-me-decide'] as const;
  * exam board and no subject list, so an IELTS request skips both questions
  * and needs neither (validateEnquiry below).
  */
-export const TRIAL_PROGRAMMES = ['subjects', 'ielts'] as const;
+const isExamPrep = (value?: string): value is 'ielts' | 'sat' => value === 'ielts' || value === 'sat';
+export const TRIAL_PROGRAMMES = ['subjects', 'ielts', 'sat'] as const;
 export const TRIAL_AVAILABILITY = [
   'weekday-morning', 'weekday-afternoon', 'weekday-evening',
   'weekend-morning', 'weekend-afternoon', 'weekend-evening',
 ] as const;
 export const TRIAL_SOURCES = ['home', 'header', 'trial-page', 'teacher', 'tuition-page', 'hub', 'diagnostic', 'resource', 'planner', 'practice', 'program', 'pricing', 'region', 'other'] as const;
+/**
+ * Checklist invitations (owner brief, 11 Dec 2026). `source` says the kind of
+ * page (resource); these say WHICH resource and which of its two invitations.
+ * The URL carries them as ?resource_id= and ?placement=; the form posts them
+ * as resourceId and placement. A value outside these lists is dropped (the
+ * request is still accepted, with the attribution left unknown).
+ * The copy for each id lives in src/data/checklist-invites.ts.
+ */
+export const TRIAL_RESOURCE_IDS = ['aqa-7405-checklist'] as const;
+export type TrialResourceId = (typeof TRIAL_RESOURCE_IDS)[number];
+export const TRIAL_PLACEMENTS = ['top', 'bottom'] as const;
+/** Short attribution names admissions sees, e.g. "AQA 7405 checklist / top". */
+export const TRIAL_RESOURCE_LABEL: Record<TrialResourceId, string> = {
+  'aqa-7405-checklist': 'AQA 7405 checklist',
+};
+/** "AQA 7405 checklist / top", or "" when no known resource is attributed. */
+export function attributionLabel(data: Record<string, string>): string {
+  const rid = data.resourceId as TrialResourceId | undefined;
+  if (!rid || !Object.hasOwn(TRIAL_RESOURCE_LABEL, rid)) return '';
+  return data.placement ? `${TRIAL_RESOURCE_LABEL[rid]} / ${data.placement}` : TRIAL_RESOURCE_LABEL[rid];
+}
 
 const TRIAL_RULES: Record<string, (v: string) => boolean> = {
   qualification: (v) => (TRIAL_QUALIFICATIONS as readonly string[]).includes(v),
@@ -161,6 +183,10 @@ const TRIAL_RULES: Record<string, (v: string) => boolean> = {
   // D-330: must name a real teacher profile (TRIAL_TEACHERS), not just look like a slug.
   teacher: (v) => /^[a-z0-9-]{3,60}$/.test(v) && Object.hasOwn(TRIAL_TEACHERS, v),
   source: (v) => (TRIAL_SOURCES as readonly string[]).includes(v),
+  studyPage: isStudyPage,
+  tier: (v) => ['Core', 'Extended', 'Foundation', 'Higher'].includes(v),
+  resourceId: (v) => (TRIAL_RESOURCE_IDS as readonly string[]).includes(v),
+  placement: (v) => (TRIAL_PLACEMENTS as readonly string[]).includes(v),
   subject: (v) => v.length <= 300,
   // D-466: the phone field's country-code select (ISO id, or "other").
   phoneCountry: (v) => v === DIAL_OTHER || DIAL_CODES.some((d) => d.id === v),
@@ -171,7 +197,7 @@ const TRIAL_RULES: Record<string, (v: string) => boolean> = {
  * limit. `subject` is deliberately not here: D-286/D-292 allow up to 300
  * characters and report a friendly error above that.
  */
-const SHORT_FIELDS = new Set(['phone', 'phoneCountry', 'programme', 'timezone', 'availability', 'course', 'teacher', 'source', 'role', 'needs']);
+const SHORT_FIELDS = new Set(['phone', 'phoneCountry', 'programme', 'timezone', 'availability', 'course', 'teacher', 'source', 'resourceId', 'placement', 'role', 'needs']);
 const SHORT_FIELD_LENGTH = 200;
 
 const MAX_FIELD_LENGTH = 2000;
@@ -298,30 +324,44 @@ export function validateEnquiry(
     // D2 (audit round 3): "IELTS" chosen on the form, or a stale page that
     // sent only the hidden qualification from ?program=ielts. Choosing
     // "School subjects" overrides an IELTS value carried over from a link.
-    if (data.programme === 'ielts') data.qualification = 'ielts';
-    else if (data.programme === 'subjects' && data.qualification === 'ielts') delete data.qualification;
+    // A placement means nothing without the resource it belongs to.
+    if (!data.resourceId) delete data.placement;
+    if (data.programme === 'ielts' || data.programme === 'sat') data.qualification = data.programme;
+    else if (data.programme === 'subjects' && isExamPrep(data.qualification)) delete data.qualification;
     delete data.programme;
-    const ielts = data.qualification === 'ielts';
-    if (ielts) {
-      // No exam board or course applies to IELTS; a value sent anyway (a form
-      // without JavaScript still posts the board select) is dropped.
+    const examPrep = isExamPrep(data.qualification);
+    if (examPrep) {
       delete data.board;
       delete data.course;
+      delete data.subject;
+    } else if (data.subject) {
+      const expected = programmeBoard(data.qualification || '');
+      if (expected && (!data.board || data.board === 'not-sure')) data.board = expected;
+      if (expected && expected !== data.board) delete data.qualification;
+      if (data.board === 'college-board') data.qualification = 'ap';
+      if (data.board === 'ib' && !['ib-dp', 'ib-myp'].includes(data.qualification)) delete data.qualification;
+      if (data.course) {
+        const [board, level] = data.course.split('/');
+        if (board !== data.board || level !== data.qualification) delete data.course;
+      }
+      if (individualTrial(data.board || '', data.course || '', data.subject)) {
+        if (data.format === 'group') errors.format = 'This course is one-to-one only. Please choose one-to-one.';
+        else data.format = 'one-to-one';
+      }
     }
-    if (!ielts && !data.subject && !data.message && !errors.subject) {
+    if (!data.course) delete data.tier;
+    if (!examPrep && !data.subject && !data.message && !errors.subject) {
       errors.subject = 'Please tell us which subjects you need help with.';
     }
     // D-438/D-439 (owner, 5 Nov 2026) relax D-293: on the English structured
     // form subjects, name, phone/WhatsApp and country are compulsory; email is
     // optional. A missing board or format means "Not sure" / "Help me decide".
-    // The translated five-field forms send no subject and still need an email.
+    // The translated five-field forms send a message instead of a subject.
     // An IELTS request comes from the English structured form, so it follows
     // the same rule (email optional), with no board.
-    if (data.subject || ielts) {
-      if (!data.board && !ielts) data.board = 'not-sure';
+    if (data.subject || examPrep) {
+      if (!data.board && !examPrep) data.board = 'not-sure';
       if (!data.format && !errors.format) data.format = 'help-me-decide';
-    } else if (!data.email && !errors.email) {
-      errors.email = 'This field is required.';
     }
   }
 
@@ -392,6 +432,8 @@ const FIELD_LABEL: Record<string, string> = {
   qualification: 'Qualification', board: 'Exam board', subject: 'Subjects',
   availability: 'Preferred times', course: 'Course id', format: 'Group or one-to-one',
   timezone: 'Time zone', teacher: 'Teacher asked for', source: 'Came from',
+  resourceId: 'Resource', placement: 'Resource invitation',
+  studyPage: 'Original study page', tier: 'Exam tier',
   pageUrl: 'Page', issueType: 'Issue type', description: 'What looks wrong',
   needs: 'What the school needs',
 };
@@ -402,6 +444,8 @@ const VALUE_LABEL: Record<string, Record<string, string>> = {
   qualification: { igcse: 'IGCSE', 'o-level': 'O Level', gcse: 'GCSE', 'as-level': 'AS Level', 'a-level': 'A Level', 'ib-myp': 'IB MYP', 'ib-dp': 'IB Diploma', ap: 'AP (Advanced Placement)', ielts: 'IELTS', sat: 'SAT', 'not-sure': 'Not sure' },
   board: { cambridge: 'Cambridge', edexcel: 'Pearson Edexcel', aqa: 'AQA', ocr: 'OCR', oxfordaqa: 'OxfordAQA', ib: 'IB', 'college-board': 'College Board (AP)', 'not-sure': 'Not sure' },
   format: { group: 'Group classes', 'one-to-one': 'One-to-one', 'help-me-decide': 'Help me decide' },
+  resourceId: { 'aqa-7405-checklist': 'AQA A Level Chemistry revision checklist (7405)' },
+  placement: { top: 'Top of the checklist', bottom: 'End of the checklist' },
 };
 export const readable = (field: string, value: string): string => {
   if (field === 'needs') return value.split(',').map((x) => SCHOOL_NEED_LABEL[x.trim() as keyof typeof SCHOOL_NEED_LABEL] ?? x.trim()).join(', ');
@@ -411,10 +455,18 @@ export const readable = (field: string, value: string): string => {
   return VALUE_LABEL[field]?.[value] ?? value;
 };
 
-export function renderEmailBody(kind: EnquiryKind, data: Record<string, string>): string {
+export function renderEmailBody(kind: EnquiryKind, data: Record<string, string>, meta: { enquiryId?: string; logged?: boolean } = {}): string {
   if (!Object.hasOwn(FIELDS_BY_KIND, kind)) return '';
   const spec = FIELDS_BY_KIND[kind];
   const lines = [`${KIND_LABEL[kind]} via marlbridge.com`, ''];
+  // Checklist brief (11 Dec 2026): the enquiry ID and the attribution go first,
+  // so admissions can copy both into the booking record as they are.
+  if (meta.enquiryId) lines.push(`Enquiry ID: ${meta.enquiryId}`);
+  if (kind === 'trial') lines.push(`Attribution: ${attributionLabel(data) || 'unknown'}`);
+  // D-561 -- where admissions confirms, reschedules and marks it attended.
+  if (meta.logged === true && meta.enquiryId) lines.push(`Admissions log: https://marlbridge.com/admin/admissions/?id=${meta.enquiryId}`);
+  if (meta.logged === false) lines.push('Admissions log: NOT saved (the log could not be reached). This email is the only record.');
+  if (meta.enquiryId || kind === 'trial') lines.push('');
   for (const field of [...spec.required, ...spec.optional]) {
     if (data[field]) lines.push(`${FIELD_LABEL[field] ?? field}: ${readable(field, data[field])}`);
   }
@@ -447,8 +499,9 @@ export function renderTrialAcknowledgement(data: Record<string, string>): { subj
   lines.push('Next, we will match you with a specialist teacher and confirm a time with you, in the time zone of the country you gave.', '');
   lines.push('What you asked for:');
   const rows: [string, string][] = [
-    ['Programme', data.qualification === 'ielts' ? readable('qualification', 'ielts') : ''],
+    ['Programme', data.qualification ? readable('qualification', data.qualification) : ''],
     ['Subjects', data.subject ?? ''],
+    ['Exam tier', data.tier ?? ''],
     ['Exam board', data.board ? readable('board', data.board) : ''],
     ['Group or one-to-one', data.format ? readable('format', data.format) : ''],
     ['Teacher preference', data.teacher && Object.hasOwn(TRIAL_TEACHERS, data.teacher) ? `${TRIAL_TEACHERS[data.teacher]} (we will tell you honestly whether they have room at your level and time)` : ''],

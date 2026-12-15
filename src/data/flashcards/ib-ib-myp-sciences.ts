@@ -20,7 +20,8 @@
  *
  *   The syllabus record is not tiered, so no card carries a tier.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 'MYP Sciences'); origin
+ *               scripts/flashcard-candidates.mjs 'MYP Sciences', or read
+ *               from the criterion's own revision notes); origin
  *               'revision-notes'.
  *
  * Plain text only (see types.ts).
@@ -68,7 +69,7 @@ export const DECK_IB_IB_MYP_SCIENCES: FlashcardDeck = {
   syllabusCode: 'MYP Sciences',
   syllabusSeries: 'From 2014',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   // Old id -> new id for every card in the deck as it stood before the criteria were itemised,
   // so progress saved before the change follows each card. Cards whose id did not change map to themselves.
   idMigration: {
@@ -139,6 +140,8 @@ export const DECK_IB_IB_MYP_SCIENCES: FlashcardDeck = {
       { n: 1, f: 'What does criterion B (Inquiring and designing) require?', b: 'Formulating your own testable research question and hypothesis, identifying the independent, dependent and controlled variables, and designing and justifying a method that could answer the question.' },
       { n: 2, f: 'What makes a hypothesis testable?', b: 'It states a specific, measurable relationship between the independent and dependent variables, ideally with a scientific reason. Example: as salt concentration increases, potato mass decreases more, because water leaves the cells by osmosis.' },
       { n: 3, f: 'Why must controlled variables be named and justified?', b: 'An uncontrolled variable can affect the dependent variable independently and confound the results. Example: temperature affects the rate of osmosis, so it must be kept constant when testing salt concentration.' },
+      { n: 4, f: 'What is the if, then, because template for a hypothesis, and how do you check it?', b: 'If [the independent variable changes in a stated way], then [the dependent variable changes in a stated way], because [scientific reason]. Check that it names both variables, gives the direction of change and uses a scientific idea in the because.', src: 'ib-myp-sciences-criterion-b-inquiring-and-designing-revision-notes' },
+      { n: 5, f: 'How many values of the independent variable and how many repeats should a method plan for, and why?', b: 'At least five values, spread over a sensible range, so the pattern shows; two values only show that something differs. At least three repeats at each value, so a mean can be calculated and a result that does not fit can be spotted.', src: 'ib-myp-sciences-criterion-b-inquiring-and-designing-revision-notes' },
     ]),
     // 4 Assessment criteria: C Processing and evaluating
     ...sub(AC, `${AC}-c-processing-and-evaluating`, 'C', [
@@ -154,6 +157,8 @@ export const DECK_IB_IB_MYP_SCIENCES: FlashcardDeck = {
       { n: 1, f: 'What does criterion D (Reflecting on the impacts of science) require?', b: 'Explaining how science is applied to a real problem (strand i); discussing and evaluating its implications using a named factor (strand ii); using precise scientific language (strand iii); and documenting sources (strand iv).' },
       { n: 2, f: 'What is the year 5 command-term ladder for criterion D?', b: 'Strand i: outline (1–2), summarize (3–4), describe (5–6), explain (7–8).\nStrand ii: outline (1–2), describe (3–4), discuss (5–6), discuss and evaluate (7–8). 7–8 needs a two-sided discussion ending in a judgement.' },
       { n: 3, f: 'What do the command terms discuss and evaluate require?', b: 'Discuss: a considered, balanced review of a range of arguments or factors.\nEvaluate: weigh strengths and limitations (benefits and risks) and reach a justified judgement.' },
+      { n: 4, f: 'Name the seven factors a criterion D answer can interact with', b: 'Moral, ethical, social, economic, political, cultural and environmental. Strand ii asks you to reflect on the implications of using science through one chosen factor, which may be linked to others.', src: 'ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science-revision-notes' },
+      { n: 5, f: 'In criterion D, how does a moral factor differ from an ethical factor?', b: 'Moral: principles of right or wrong behaviour derived from a particular society (is it acceptable to that society’s standards?). Ethical: rational inquiry to decide whether actions are right or wrong, judged by reasoning such as fairness, harm and consent.', src: 'ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science-revision-notes' },
     ]),
 
     // 5 MYP eAssessment structure and on-screen examination topics

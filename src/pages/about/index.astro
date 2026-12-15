@@ -107,12 +107,12 @@ const groups = [
                       <dd class="m-0 inline">{[about.city, about.country].filter(Boolean).join(', ')}</dd>
                     </div>
                   )}
-                  {about.address && (
+                  {about.campuses.map((c) => (
                     <div class="m-0 basis-full">
-                      <dt class="m-0 inline mb-label text-teal-700">Teaching address </dt>
-                      <dd class="m-0 inline">{about.address}</dd>
+                      <dt class="m-0 inline mb-label text-teal-700">{c.name} </dt>
+                      <dd class="m-0 inline">{c.address}</dd>
                     </div>
-                  )}
+                  ))}
                 </dl>
               )}
             </div>
@@ -219,7 +219,7 @@ const groups = [
             — an organisational byline, not a person. The other {namedBylineCount.toLocaleString('en-US')} resources carry a real, named author from the Marlbridge teaching team, credited on the resource page and linked to their own profile.
           </p>
           <p class="m-0 mt-5 text-body text-ink-mute">
-            Authorship and review are separate roles: a "Reviewed by" line names the subject teacher accountable for a page's accuracy, who is never its author; it is not a record of a dated, line-by-line check. See our <a href="/legal/editorial-policy/" class="underline decoration-teal-500 underline-offset-2">editorial and trust policy</a> for how content is written, reviewed and corrected.
+            Authorship and review are separate roles: a "Responsible teacher" line names the subject teacher accountable for a page's accuracy, who is never its author; it is not a record of a dated, line-by-line check. See our <a href="/legal/editorial-policy/" class="underline decoration-teal-500 underline-offset-2">editorial and trust policy</a> for how content is written, reviewed and corrected.
           </p>
         </div>
       </div>

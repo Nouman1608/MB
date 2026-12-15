@@ -197,7 +197,13 @@ const indexEntries = [...indexXml.matchAll(/<sitemap>([\s\S]*?)<\/sitemap>/g)].m
   loc: m[1].match(/<loc>([^<]+)<\/loc>/)?.[1], lastmod: m[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1],
 }));
 for (const e of indexEntries) {
-  if (!e.lastmod) { fail('index-lastmod', `${e.loc} has no <lastmod> in sitemap-index.xml`); continue; }
+  if (!e.lastmod) {
+    // D-571: the only indexed translated pages (home, tutoring, pricing, trial,
+    // contact) have no real change date, and a build date is never used.
+    const dated = files.find((f) => e.loc?.endsWith(f.file))?.urls.some((u) => u.lastmod);
+    if (dated || !/sitemap-localized-\d+\.xml$/.test(e.loc ?? '')) fail('index-lastmod', `${e.loc} has no <lastmod> in sitemap-index.xml`);
+    continue;
+  }
   const child = files.find((f) => f.url === e.loc);
   const newest = child?.urls.map((u) => u.lastmod).filter(Boolean).sort().pop();
   if (newest && newest !== e.lastmod) fail('index-lastmod', `${e.loc} index lastmod ${e.lastmod} is not the newest of its URLs (${newest})`);

@@ -49,7 +49,11 @@
       if (!cta) return;
       const location = cta.dataset.cta ?? 'unspecified';
       if (!location.includes('trial')) return;
-      send('trial_cta_click', { cta_location: location });
+      // Checklist invitations (11 Dec 2026): authored resource id and placement, never visitor data.
+      const extra: Record<string, string> = {};
+      if (cta.dataset.resourceId) extra.resource_id = cta.dataset.resourceId;
+      if (cta.dataset.placement) extra.placement = cta.dataset.placement;
+      send('trial_cta_click', { cta_location: location, ...extra });
     });
 
     // 2. First interaction with the trial form only. `once: true` means a

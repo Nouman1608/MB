@@ -271,7 +271,7 @@ Arc = 80/360 × 2 × π × 9 = 2/9 × 18π = 4π cm
 
 <!-- marlbridge-diagram:math-b74-ocr-composite-window-perimeter -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b74-ocr-composite-window-perimeter.svg" aria-label="Open full-size diagram: math-b74-ocr-composite-window-perimeter"><img src="/public/images/learning/mathematics/math-b74-ocr-composite-window-perimeter.svg" width="1528" height="940" alt="A window combines a rectangle and semicircle; the shared inside join is excluded and the exposed sides plus arc give perimeter 6.08 m." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b74-ocr-composite-window-perimeter.svg" aria-label="Open full-size diagram: math-b74-ocr-composite-window-perimeter"><img src="/images/learning/mathematics/math-b74-ocr-composite-window-perimeter.svg" width="1528" height="940" alt="A window combines a rectangle and semicircle; the shared inside join is excluded and the exposed sides plus arc give perimeter 6.08 m." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A window combines a rectangle and semicircle; the shared inside join is excluded and the exposed sides plus arc give perimeter 6.08 m.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b74-ocr-composite-window-perimeter -->

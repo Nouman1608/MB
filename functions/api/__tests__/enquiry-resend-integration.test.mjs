@@ -267,7 +267,8 @@ test(
       const response = await onRequestPost({ request: makeRequest(validTrialFields()), env: { RESEND_API_KEY: 'k' } });
       const json = await response.json();
       assert.equal(response.status, 200);
-      assert.deepEqual(json, { ok: true, acknowledged: true });
+      assert.match(json.enquiryId, /^MB-\d{6}-[2-9A-HJ-NP-Z]{6}$/);
+      assert.deepEqual(json, { ok: true, acknowledged: true, enquiryId: json.enquiryId });
       const sends = calls.filter((c) => c.url === 'https://api.resend.com/emails').map((c) => JSON.parse(c.init.body));
       assert.equal(sends.length, 2, 'staff notification first, then one acknowledgement');
       const [staff, ack] = sends;
@@ -284,6 +285,29 @@ test(
       assert.match(ack.text, /within an hour/);
       assert.doesNotMatch(ack.text, /noumanahmed1989/, 'the private staff inbox never appears in the family email');
       assert.doesNotMatch(ack.text, /Came from|Course id/, 'no internal attribution fields in the family email');
+      assert.match(staff.text, new RegExp(`Enquiry ID: ${json.enquiryId}`));
+      assert.match(staff.text, /Attribution: unknown/);
+      assert.ok(staff.subject.endsWith(`(${json.enquiryId})`));
+    },
+  ),
+);
+
+test(
+  'trial: checklist resource id and placement reach the staff email, subject and body; never the family email',
+  withMockFetch(
+    () => new Response('{}', { status: 200 }),
+    async (calls) => {
+      const fields = validTrialFields({ teacher: '', source: 'resource', course: 'aqa/a-level/chemistry', subject: 'A Level Chemistry (7405)', board: 'aqa', format: 'one-to-one', country: 'United Kingdom', resourceId: 'aqa-7405-checklist', placement: 'bottom' });
+      const response = await onRequestPost({ request: makeRequest(fields), env: { RESEND_API_KEY: 'k' } });
+      const json = await response.json();
+      assert.equal(response.status, 200);
+      const [staff, ack] = calls.map((c) => JSON.parse(c.init.body));
+      assert.match(staff.subject, /\[AQA 7405 checklist \/ bottom\] \(MB-/);
+      assert.match(staff.text, new RegExp(`Enquiry ID: ${json.enquiryId}\\nAttribution: AQA 7405 checklist / bottom`));
+      assert.match(staff.text, /Resource: AQA A Level Chemistry revision checklist \(7405\)/);
+      assert.match(staff.text, /Resource invitation: End of the checklist/);
+      assert.match(staff.text, /Country: United Kingdom/);
+      assert.doesNotMatch(ack.text, /checklist \/|Resource/);
     },
   ),
 );
@@ -309,7 +333,8 @@ test(
     async () => {
       const response = await onRequestPost({ request: makeRequest(validTrialFields()), env: { RESEND_API_KEY: 'k' } });
       assert.equal(response.status, 200);
-      assert.deepEqual(await response.json(), { ok: true, acknowledged: false });
+      const json = await response.json();
+      assert.deepEqual(json, { ok: true, acknowledged: false, enquiryId: json.enquiryId });
     },
   ),
 );
@@ -381,4 +406,11 @@ test('onRequestPost rejects a schools submission with nothing ticked and no mess
   const json = await response.json();
   assert.equal(response.status, 400);
   assert.ok(json.errors.needs);
+});
+
+test('newEnquiryId: date plus six unambiguous characters', async () => {
+  const { newEnquiryId } = await import('../enquiry.ts');
+  assert.equal(newEnquiryId(new Date('2026-12-11T10:00:00Z'), () => new Uint8Array([0, 1, 31, 32, 255, 8])), 'MB-261211-23Z2ZA');
+  const ids = new Set(Array.from({ length: 200 }, () => newEnquiryId()));
+  assert.equal(ids.size, 200);
 });

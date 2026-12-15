@@ -45,7 +45,7 @@ test('group: sibling alone is 10%; mixed IGCSE + A Level baskets get the 20% mul
   const ms = calculateFee({ region: 'Pakistan', format: 'group', igcseSubjects: 2, aLevelSubjects: 1, sibling: true });
   assert.equal(ms.discountPercent, 30);
   assert.equal(ms.total, 43400);
-  assert.ok(ms.notes.some((n) => /Each enrolled brother or sister also gets 10%/.test(n)));
+  assert.ok(ms.notes.some((n) => /10% off for up to 2 siblings/.test(n)));
 });
 
 test('group: 3-decimal currencies keep 3 decimals', () => {
@@ -184,4 +184,11 @@ test('visitor region: time zone first, then a listed country in the browser lang
   for (const zone of ['Asia/Karachi', 'Asia/Riyadh', 'Asia/Qatar', 'Asia/Kuwait', 'Asia/Bahrain', 'Asia/Muscat', 'Asia/Kuala_Lumpur', 'America/New_York']) {
     assert.ok(regions.includes(guessVisitorRegion({ timeZone: zone }, regions)), zone);
   }
+});
+
+test('eight AP classes in Pakistan use the specialist fee, including when a sibling is enrolled', () => {
+  const result = calculateFee({ region: 'Pakistan', format: 'ap', classes: 8, sibling: true });
+  assert.equal(result.currency, 'PKR');
+  assert.equal(result.total, 48000);
+  assert.equal(result.discountPercent, 0);
 });

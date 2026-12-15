@@ -1,0 +1,363 @@
+---
+/**
+ * D-561 (owner, 13 Dec 2026) -- the admissions log.
+ *
+ * Unlisted, noindex, excluded from the sitemap (astro.config.mjs filters
+ * /admin/), like /admin/search-demand/. A static shell: everything comes from
+ * /api/admin/admissions (functions/api/admin/admissions.ts), which needs the
+ * ADMIN_API_KEY Worker secret. The key is kept in sessionStorage for this tab
+ * only, under the same name the search-demand page uses.
+ *
+ * What admissions does here:
+ *   - finds an enquiry (the staff email links to ?id=MB-...),
+ *   - confirms the trial with its agreed time, reschedules it, marks it
+ *     attended or a no-show, or cancels it,
+ *   - adds an enquiry that arrived on WhatsApp, with the source
+ *     "AQA 7405 checklist / WhatsApp" only when the checklist's prefilled
+ *     message arrived (otherwise unknown),
+ * and the owner reads the monthly counts and downloads a CSV.
+ *
+ * Every value from the API is written with textContent, never as HTML.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/layout/Section.astro';
+import Container from '../../components/layout/Container.astro';
+import { CHECKLIST_INVITES } from '../../data/checklist-invites';
+
+const checklist = CHECKLIST_INVITES['aqa/a-level/chemistry'];
+const btn = 'inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-4 py-2 text-small font-medium text-navy-800 hover:bg-ivory disabled:opacity-50';
+const btnPrimary = 'inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-4 py-2 text-small font-medium text-ivory hover:bg-navy-700 disabled:opacity-50';
+const input = 'min-h-11 rounded-sm border border-rule bg-white px-3 text-small text-ink';
+const label = 'mb-1 block text-small font-medium text-navy-900';
+const h2 = 'm-0 mb-4 text-large font-semibold leading-[1.4] text-navy-900';
+---
+<BaseLayout title="Admissions log" description="Internal: trial enquiries, bookings and attendance." path="/admin/admissions/" noindex={true}>
+  <Section>
+    <Container>
+      <p class="mb-2 text-small font-medium uppercase tracking-wide text-ink-mute">Internal — not linked from the site</p>
+      <h1 class="m-0 mb-3 text-headline font-semibold text-navy-900">Admissions log</h1>
+      <p class="mb-6 max-w-measure text-navy-700">
+        One row per trial enquiry, by enquiry ID. Names, phone numbers, emails and messages are only in the enquiry email, never here.
+        A booking counts once, from the day it is first confirmed; rescheduling changes the time, not the count. The source an enquiry arrived with never changes.
+      </p>
+
+      <form id="adm-key-form" class="mb-6 flex max-w-[68ch] flex-wrap items-end gap-3" autocomplete="off">
+        <div>
+          <label for="adm-key" class={label}>Admin key</label>
+          <input id="adm-key" type="password" class={input} aria-describedby="adm-key-help" />
+        </div>
+        <button type="submit" class={btn}>Unlock</button>
+        <p id="adm-key-help" class="m-0 w-full text-label text-ink-mute">The ADMIN_API_KEY secret on the mb Worker. Kept only for this browser tab.</p>
+      </form>
+
+      <div id="adm-status" role="status" aria-live="polite" class="mb-8 max-w-[68ch] rounded-sm border border-rule bg-ivory p-4 text-small text-ink-mute">Enter the admin key to load the log.</div>
+
+      <div id="adm-content" hidden>
+        {/* ---------- Monthly report ---------- */}
+        <section aria-labelledby="adm-report-h" class="mb-12">
+          <h2 id="adm-report-h" class={h2}>Monthly counts</h2>
+          <form id="adm-report-form" class="mb-4 flex flex-wrap items-end gap-4">
+            <div><label for="adm-from" class={label}>From</label><input id="adm-from" type="month" class={input} /></div>
+            <div><label for="adm-to" class={label}>To</label><input id="adm-to" type="month" class={input} /></div>
+            <div>
+              <label for="adm-resource" class={label}>Source</label>
+              <select id="adm-resource" class={input}>
+                <option value={checklist.resourceId}>AQA 7405 checklist</option>
+                <option value="">All trial enquiries</option>
+              </select>
+            </div>
+            <label class="flex min-h-11 items-center gap-2 text-small"><input id="adm-uk" type="checkbox" checked class="h-4 w-4" />UK students only (country on the enquiry)</label>
+            <button type="submit" class={btnPrimary}>Show</button>
+            <button type="button" id="adm-csv" class={btn}>Download CSV</button>
+          </form>
+          <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Monthly counts, scrolls sideways on small screens">
+            <table class="w-full min-w-[860px] border-collapse text-small">
+              <thead>
+                <tr class="text-left text-ink-mute">
+                  <th rowspan="2" class="border-b border-rule py-1.5 pr-4 align-bottom font-medium">Month</th>
+                  <th colspan="5" class="border-b border-rule py-1.5 pr-4 font-semibold text-navy-900">Enquiries</th>
+                  <th colspan="5" class="border-b border-rule py-1.5 pr-4 font-semibold text-navy-900">Confirmed bookings</th>
+                  <th colspan="5" class="border-b border-rule py-1.5 font-semibold text-navy-900">Attended trials</th>
+                </tr>
+                <tr class="border-b border-rule text-left text-ink-mute">
+                  {[0, 1, 2].map(() => ['Top', 'Bottom', 'WhatsApp', 'Other', 'Total'].map((s) => <th class="py-1.5 pr-3 font-medium">{s}</th>))}
+                </tr>
+              </thead>
+              <tbody id="adm-report-body"></tbody>
+            </table>
+          </div>
+          <p class="mt-2 max-w-measure text-label text-ink-mute">Top and Bottom are the checklist's two trial buttons; WhatsApp is enquiries admissions recorded from the checklist's prefilled message; Other is anything without one of those. Months are UTC. Enquiries count in the month received, bookings in the month first confirmed, attended trials in the month marked attended.</p>
+        </section>
+
+        {/* ---------- Enquiries ---------- */}
+        <section aria-labelledby="adm-list-h" class="mb-12 border-t border-rule pt-8">
+          <h2 id="adm-list-h" class={h2}>Enquiries</h2>
+          <form id="adm-list-form" class="mb-4 flex flex-wrap items-end gap-4">
+            <div><label for="adm-id" class={label}>Enquiry ID</label><input id="adm-id" class={input} placeholder="MB-261211-7KQ4XP" maxlength="16" /></div>
+            <div>
+              <label for="adm-status-filter" class={label}>Status</label>
+              <select id="adm-status-filter" class={input}>
+                <option value="">Any</option><option value="requested">Requested</option><option value="confirmed">Confirmed</option>
+                <option value="attended">Attended</option><option value="no_show">No-show</option><option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+            <button type="submit" class={btnPrimary}>Find</button>
+            <p class="m-0 w-full text-label text-ink-mute">Without an ID, this lists the months, source and UK setting chosen above.</p>
+          </form>
+          <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Enquiries, scrolls sideways on small screens">
+            <table class="w-full min-w-[980px] border-collapse text-small">
+              <thead>
+                <tr class="border-b border-rule text-left text-ink-mute">
+                  {['Enquiry ID', 'Received (UK)', 'Source', 'Course', 'Format', 'Country', 'Status', 'Trial (UK / Pakistan)', 'Moves', ''].map((h) => <th class="py-1.5 pr-3 font-medium">{h}</th>)}
+                </tr>
+              </thead>
+              <tbody id="adm-list-body"></tbody>
+            </table>
+          </div>
+
+          <form id="adm-action-form" hidden class="mt-6 grid max-w-[68ch] gap-4 rounded-sm border border-navy-800 bg-ivory p-5">
+            <h3 id="adm-action-title" class="m-0 text-body font-semibold text-navy-900"></h3>
+            <div data-needs-time class="flex flex-wrap items-end gap-4">
+              <div><label for="adm-trial-at" class={label}>Trial date and time</label><input id="adm-trial-at" type="datetime-local" class={input} /></div>
+              <div>
+                <label for="adm-trial-tz" class={label}>Time entered in</label>
+                <select id="adm-trial-tz" class={input}>
+                  <option value="Europe/London">UK time</option>
+                  <option value="Asia/Karachi">Pakistan time</option>
+                </select>
+              </div>
+              <div><label for="adm-ref" class={label}>Booking reference (optional)</label><input id="adm-ref" class={input} maxlength="200" /></div>
+            </div>
+            <div><label for="adm-note" class={label}>Note (optional, no personal details)</label><input id="adm-note" class={`${input} w-full`} maxlength="200" /></div>
+            <div class="flex flex-wrap gap-3">
+              <button type="submit" id="adm-action-submit" class={btnPrimary}></button>
+              <button type="button" id="adm-action-cancel" class={btn}>Close</button>
+            </div>
+          </form>
+        </section>
+
+        {/* ---------- WhatsApp ---------- */}
+        <section aria-labelledby="adm-wa-h" class="border-t border-rule pt-8">
+          <h2 id="adm-wa-h" class={h2}>Add an enquiry that came on WhatsApp</h2>
+          <p class="mb-4 max-w-measure text-small text-ink-mute">Add one only when a message has arrived and the student wants a trial. Someone opening WhatsApp from the site is not an enquiry and is never counted here.</p>
+          <form id="adm-wa-form" class="grid max-w-[68ch] gap-4">
+            <fieldset class="m-0 grid gap-2 border-0 p-0">
+              <legend class={label}>Source</legend>
+              <label class="flex items-start gap-2 text-small"><input type="radio" name="wa-source" value={checklist.resourceId} class="mt-1 h-4 w-4" checked />
+                <span><strong>{checklist.whatsappSourceLabel}</strong> — the message is the checklist's: “{checklist.whatsappText.split(' The topic')[0]}…”</span></label>
+              <label class="flex items-start gap-2 text-small"><input type="radio" name="wa-source" value="unknown" class="mt-1 h-4 w-4" />
+                <span><strong>Unknown</strong> — any other message, or you cannot tell</span></label>
+            </fieldset>
+            <div class="flex flex-wrap items-end gap-4">
+              <div><label for="adm-wa-country" class={label}>Country the student gave</label><input id="adm-wa-country" class={input} maxlength="80" required /></div>
+              <div>
+                <label for="adm-wa-format" class={label}>Format asked for</label>
+                <select id="adm-wa-format" class={input}><option value="">Not said</option><option value="one-to-one">One-to-one</option><option value="group">Group</option><option value="help-me-decide">Help me decide</option></select>
+              </div>
+              <button type="submit" class={btnPrimary}>Add WhatsApp enquiry</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </Container>
+  </Section>
+</BaseLayout>
+
+<script>
+  const API = '/api/admin/admissions';
+  const KEY_STORE = 'mb-admin-key';
+  type Rec = Record<string, string | number | null>;
+  type Counts = Record<'top' | 'bottom' | 'whatsapp' | 'other' | 'total', number>;
+  type MonthRow = { month: string; enquiries: Counts; confirmed: Counts; attended: Counts };
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const statusEl = $('adm-status');
+  const content = $('adm-content');
+  const getKey = () => { try { return sessionStorage.getItem(KEY_STORE) ?? ''; } catch { return ''; } };
+  const headers = (json = false): Record<string, string> => ({ ...(getKey() ? { Authorization: `Bearer ${getKey()}` } : {}), ...(json ? { 'Content-Type': 'application/json' } : {}) });
+  const say = (msg: string, bad = false) => { statusEl.textContent = msg; statusEl.className = `mb-8 max-w-[68ch] rounded-sm border p-4 text-small ${bad ? 'border-error-200 bg-error-50 text-error' : 'border-rule bg-ivory text-ink-mute'}`; };
+
+  // ---- time zones: trials are agreed in UK time; admissions may work in Pakistan time ----
+  const fmtIn = (iso: string | number | null, tz: string) => (iso ? new Intl.DateTimeFormat('en-GB', { timeZone: tz, dateStyle: 'medium', timeStyle: 'short' }).format(new Date(String(iso))) : '—');
+  function offsetMs(date: Date, tz: string): number {
+    const p = new Intl.DateTimeFormat('en-GB', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(date);
+    const g = (t: string) => Number(p.find((x) => x.type === t)?.value);
+    return Date.UTC(g('year'), g('month') - 1, g('day'), g('hour'), g('minute'), g('second')) - date.getTime();
+  }
+  /** "2026-12-15T17:00" read as wall-clock time in `tz` -> UTC ISO. */
+  function wallToUtc(wall: string, tz: string): string {
+    const [d, t] = wall.split('T');
+    const [y, mo, da] = d.split('-').map(Number);
+    const [h, mi] = t.split(':').map(Number);
+    const naive = Date.UTC(y, mo - 1, da, h, mi);
+    let utc = naive;
+    for (let i = 0; i < 2; i++) utc = naive - offsetMs(new Date(utc), tz);
+    return new Date(utc).toISOString();
+  }
+
+  const thisMonth = new Date().toISOString().slice(0, 7);
+  const fromIn = $<HTMLInputElement>('adm-from');
+  const toIn = $<HTMLInputElement>('adm-to');
+  const resIn = $<HTMLSelectElement>('adm-resource');
+  const ukIn = $<HTMLInputElement>('adm-uk');
+  const idIn = $<HTMLInputElement>('adm-id');
+  const stIn = $<HTMLSelectElement>('adm-status-filter');
+  const yearStart = `${thisMonth.slice(0, 4)}-01`;
+  fromIn.value = yearStart;
+  toIn.value = thisMonth;
+  const urlId = new URLSearchParams(location.search).get('id') ?? '';
+  if (/^MB-\d{6}-[A-Z0-9]{6}$/i.test(urlId)) idIn.value = urlId.toUpperCase();
+
+  const query = (view: string, withId = true) => {
+    const q = new URLSearchParams({ view, from: fromIn.value || yearStart, to: toIn.value || thisMonth });
+    if (ukIn.checked) q.set('uk', '1');
+    if (resIn.value) q.set('resource', resIn.value);
+    if (view !== 'report' && stIn.value) q.set('status', stIn.value);
+    if (withId && view === 'list' && idIn.value.trim()) q.set('id', idIn.value.trim().toUpperCase());
+    return `${API}?${q}`;
+  };
+  async function api<T>(url: string, init?: RequestInit): Promise<T> {
+    const res = await fetch(url, { ...init, headers: { ...headers(Boolean(init?.body)), ...(init?.headers ?? {}) } });
+    const body = await res.json().catch(() => ({ ok: false, message: `HTTP ${res.status}` }));
+    if (!res.ok || !body.ok) throw new Error(body.message ?? `HTTP ${res.status}`);
+    return body as T;
+  }
+  const td = (text: string | number, cls = 'py-1.5 pr-3') => { const c = document.createElement('td'); c.className = cls; c.textContent = String(text); return c; };
+
+  async function loadReport() {
+    const r = await api<{ months: MonthRow[]; totals: Omit<MonthRow, 'month'> }>(query('report'));
+    const body = $('adm-report-body');
+    body.replaceChildren();
+    const addRow = (label: string, row: Omit<MonthRow, 'month'>, strong = false) => {
+      const tr = document.createElement('tr');
+      tr.className = `border-b border-rule ${strong ? 'font-semibold text-navy-900' : ''}`;
+      tr.append(td(label, 'whitespace-nowrap py-1.5 pr-4'));
+      for (const m of ['enquiries', 'confirmed', 'attended'] as const) for (const s of ['top', 'bottom', 'whatsapp', 'other', 'total'] as const) tr.append(td(row[m][s], `py-1.5 pr-3 tabular-nums ${s === 'total' ? 'font-semibold' : ''}`));
+      body.append(tr);
+    };
+    for (const m of r.months) addRow(new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${m.month}-01T00:00:00Z`)), m);
+    addRow('Total', r.totals, true);
+  }
+
+  const STATUS: Record<string, string> = { requested: 'Requested', confirmed: 'Confirmed', attended: 'Attended', no_show: 'No-show', cancelled: 'Cancelled' };
+  const ACTIONS: Record<string, [string, string][]> = {
+    requested: [['confirm', 'Confirm'], ['cancel', 'Cancel']],
+    confirmed: [['reschedule', 'Reschedule'], ['attended', 'Attended'], ['no_show', 'No-show'], ['cancel', 'Cancel']],
+  };
+  async function loadList() {
+    const r = await api<{ records: Rec[] }>(query('list'));
+    const body = $('adm-list-body');
+    body.replaceChildren();
+    if (!r.records.length) { const tr = document.createElement('tr'); tr.append(td('No enquiries match.', 'py-3 text-ink-mute')); body.append(tr); return; }
+    for (const rec of r.records) {
+      const tr = document.createElement('tr');
+      tr.className = 'border-b border-rule align-top';
+      tr.append(
+        td(String(rec.enquiry_id), 'py-1.5 pr-3 font-mono text-label'),
+        td(fmtIn(rec.created_at, 'Europe/London')),
+        td(String(rec.attribution)),
+        td(rec.course ?? '—'),
+        td(rec.format ?? '—'),
+        td(rec.country ?? '—'),
+        td(STATUS[String(rec.status)] ?? String(rec.status)),
+        td(rec.trial_at ? `${fmtIn(rec.trial_at, 'Europe/London')} / ${fmtIn(rec.trial_at, 'Asia/Karachi')}` : '—'),
+        td(Number(rec.reschedule_count) || 0),
+      );
+      const cell = document.createElement('td');
+      cell.className = 'py-1.5';
+      for (const [action, text] of ACTIONS[String(rec.status)] ?? []) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'mb-1 me-1 min-h-9 rounded-sm border border-rule px-2 text-label font-medium text-navy-800 hover:bg-ivory';
+        b.textContent = text;
+        b.addEventListener('click', () => openAction(String(rec.enquiry_id), action, text));
+        cell.append(b);
+      }
+      tr.append(cell);
+      body.append(tr);
+    }
+  }
+
+  // ---- one action at a time ----
+  const actionForm = $<HTMLFormElement>('adm-action-form');
+  let pending: { id: string; action: string } | null = null;
+  function openAction(id: string, action: string, text: string) {
+    pending = { id, action };
+    $('adm-action-title').textContent = `${text}: ${id}`;
+    (actionForm.querySelector('[data-needs-time]') as HTMLElement).hidden = !(action === 'confirm' || action === 'reschedule');
+    $<HTMLButtonElement>('adm-action-submit').textContent = text;
+    $<HTMLInputElement>('adm-trial-at').value = '';
+    $<HTMLInputElement>('adm-note').value = '';
+    $<HTMLInputElement>('adm-ref').value = '';
+    actionForm.hidden = false;
+    actionForm.scrollIntoView({ block: 'nearest' });
+    (actionForm.querySelector('input:not([hidden])') as HTMLInputElement | null)?.focus();
+  }
+  $('adm-action-cancel').addEventListener('click', () => { actionForm.hidden = true; pending = null; });
+  actionForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!pending) return;
+    const wall = $<HTMLInputElement>('adm-trial-at').value;
+    const needsTime = pending.action === 'confirm' || pending.action === 'reschedule';
+    if (needsTime && !wall) { say('Enter the trial date and time.', true); return; }
+    try {
+      const r = await api<{ record: Rec; analytics: string }>(API, { method: 'POST', body: JSON.stringify({
+        action: pending.action, enquiryId: pending.id,
+        trialAt: needsTime ? wallToUtc(wall, $<HTMLSelectElement>('adm-trial-tz').value) : undefined,
+        bookingRef: $<HTMLInputElement>('adm-ref').value || undefined,
+        note: $<HTMLInputElement>('adm-note').value || undefined,
+      }) });
+      const ga = r.analytics === 'sent' ? ' Booking sent to Google Analytics.' : r.analytics === 'failed' ? ' Google Analytics did not accept the booking event; it will be retried on the next change.' : '';
+      say(`${pending.id}: ${STATUS[String(r.record.status)]}${r.record.trial_at ? `, trial ${fmtIn(r.record.trial_at, 'Europe/London')} UK time` : ''}.${ga}`);
+      actionForm.hidden = true;
+      pending = null;
+      await Promise.all([loadList(), loadReport()]);
+    } catch (err) { say((err as Error).message, true); }
+  });
+
+  $<HTMLFormElement>('adm-wa-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const source = (document.querySelector('input[name="wa-source"]:checked') as HTMLInputElement | null)?.value ?? 'unknown';
+    try {
+      const r = await api<{ record: Rec }>(API, { method: 'POST', body: JSON.stringify({
+        action: 'add_whatsapp', source, country: $<HTMLInputElement>('adm-wa-country').value, format: $<HTMLSelectElement>('adm-wa-format').value || undefined,
+      }) });
+      say(`Added ${r.record.enquiry_id} (${r.record.attribution}). Confirm it below once a time is agreed.`);
+      idIn.value = String(r.record.enquiry_id);
+      $<HTMLInputElement>('adm-wa-country').value = '';
+      await Promise.all([loadList(), loadReport()]);
+    } catch (err) { say((err as Error).message, true); }
+  });
+
+  $('adm-csv').addEventListener('click', async () => {
+    try {
+      const res = await fetch(query('csv', false), { headers: headers() });
+      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).message ?? `HTTP ${res.status}`);
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(await res.blob());
+      a.download = `admissions-${fromIn.value}-to-${toIn.value}.csv`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    } catch (err) { say((err as Error).message, true); }
+  });
+
+  async function loadAll() {
+    if (!getKey()) { say('Enter the admin key to load the log.'); return; }
+    say('Loading…');
+    try {
+      await Promise.all([loadReport(), loadList()]);
+      content.hidden = false;
+      say('Loaded.');
+    } catch (err) { content.hidden = true; say((err as Error).message, true); }
+  }
+  $<HTMLFormElement>('adm-report-form').addEventListener('submit', (e) => { e.preventDefault(); idIn.value = ''; loadAll(); });
+  $<HTMLFormElement>('adm-list-form').addEventListener('submit', (e) => { e.preventDefault(); loadList().catch((err) => say(err.message, true)); });
+  $<HTMLFormElement>('adm-key-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const k = $<HTMLInputElement>('adm-key');
+    try { sessionStorage.setItem(KEY_STORE, k.value.trim()); } catch { /* storage unavailable */ }
+    k.value = '';
+    loadAll();
+  });
+  loadAll();
+</script>

@@ -21,7 +21,7 @@
  *   The syllabus record is not tiered, so no card carries a tier.
  *   src: '...'  The card restates that revision-notes page (found with
  *               scripts/flashcard-candidates.mjs 'MYP Individuals and
- *               Societies'); origin 'revision-notes'.
+ *               Societies', or by reading the page); origin 'revision-notes'.
  *
  * Plain text only (see types.ts).
  */
@@ -67,7 +67,7 @@ export const DECK_IB_IB_MYP_INDIVIDUALS_AND_SOCIETIES: FlashcardDeck = {
   syllabusCode: 'MYP Individuals and Societies',
   syllabusSeries: 'From 2014',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   // Old id -> new id for every card in the deck as it stood before the criteria were itemised,
   // so progress saved before the change follows each card. Cards whose id did not change map to themselves.
   idMigration: {
@@ -163,6 +163,7 @@ export const DECK_IB_IB_MYP_INDIVIDUALS_AND_SOCIETIES: FlashcardDeck = {
       { n: 2, f: 'How do you evaluate a source using origin and purpose?', b: 'Origin: who made it and when. Purpose: why and for whom. Value: what it can genuinely tell a researcher for this question. Limitation: what it cannot reliably tell. Value and limitation usually come from the same fact about origin and purpose.' },
       { n: 3, f: 'Give a value and a limitation of a government press release issued the week before an election', b: 'Value: a primary, dated record of what the policy officially is, when and by whom it was announced.\nLimitation: likely to show the policy in the best light, so unreliable for judging its effectiveness or public reception.' },
       { n: 4, f: 'How do you compare the usefulness of two sources?', b: 'Use a shared criterion tied to the research question (for example, which is more useful for understanding public reaction), weigh the origin, purpose, value and limitation of each against it, and reach a judgement.' },
+      { n: 5, f: 'What three steps interpret a perspective for criterion D strand iv?', b: 'Identify the perspective: who holds it and what their view is. Explain why they hold it: position, interests, values or experience. State the implication: what follows for people or events if that view is accepted.', src: 'ib-myp-individuals-and-societies-criterion-d-thinking-critically-revision-notes' },
     ]),
 
     // 6 MYP eAssessment topics
