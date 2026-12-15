@@ -6,6 +6,7 @@
  * built (src/data/ap/config.ts).
  */
 import PageLayout from '../../../layouts/PageLayout.astro';
+import { studyTrial, studyHeader } from '../../../utils/forms/study-trial';
 import Section from '../../../components/layout/Section.astro';
 import Container from '../../../components/layout/Container.astro';
 import FAQ from '../../../components/ui/FAQ.astro';
@@ -41,6 +42,8 @@ const forTopic = (n: string): ApEntry[] => resources.filter((r) => r.data.topics
 const unitLevel = (u: number): ApEntry[] => resources.filter((r) => r.data.unit === u && r.data.topics.length === 0 && r.data.resourceType !== 'exam-skills');
 const examSkills = resources.filter((r) => r.data.resourceType === 'exam-skills');
 const visible = apVisibleName(c);
+const trialTopic = undefined;
+const studyLink = studyTrial(path, { ap: c.slug }, trialTopic);
 const topicCount = c.units.reduce((n, u) => n + u.topics.length, 0);
 const coveredTopics = new Set(resources.flatMap((r) => r.data.topics)).size;
 const bcOnlyCount = c.units.flatMap((u) => u.topics).filter((t) => t.bcOnly).length;
@@ -87,6 +90,7 @@ const usdFee = usdRow && usdRow.currency === 'USD' && usdRow.status === 'confirm
 const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800';
 ---
 <PageLayout
+  headerTrialHref={studyHeader(studyLink)}
   title={`${apMetaName(c)}: Unit Roadmap and Study Guides`}
   description={hubDescription}
   path={path}
@@ -132,7 +136,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
 
       <p class="m-0 mt-8 max-w-measure rounded-sm border border-gold-500 bg-ivory px-5 py-4 text-small leading-[1.6]">
         <strong class="text-navy-800">Want a teacher?</strong> Marlbridge teaches {visible} one-to-one online, {ONE_TO_ONE_ONLY_PRICING.symbol} {ONE_TO_ONE_ONLY_PRICING.perClass.toLocaleString('en-US')} per class in {ONE_TO_ONE_ONLY_PRICING.region}{usdFee && <> or {usdFee.symbol} {usdFee.perClass.toLocaleString('en-US')} per class in {usdFee.region.toLowerCase()}</>}, and the first class is free.
-        <a href="/programs/ap/" class="underline decoration-teal-500 underline-offset-2">About AP tuition</a> · <a href="/trial/?program=ap&amp;format=one-to-one&amp;source=resource" class="underline decoration-teal-500 underline-offset-2">Request a free trial</a>
+        <a href="/programs/ap/" class="underline decoration-teal-500 underline-offset-2">About AP tuition</a> · <a href={studyLink} data-cta="ap-course-trial" class="underline decoration-teal-500 underline-offset-2">Request a free trial</a>
       </p>
 
       <section aria-labelledby="roadmap" class="mt-[clamp(48px,6vw,80px)]">

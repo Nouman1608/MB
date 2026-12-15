@@ -15,6 +15,23 @@ import {
 } from '../../_lib/enquiry-validation.ts';
 
 const trialBase = { name: 'Example', phone: '+971 50 123 4567', country: 'United Arab Emirates', subject: 'Biology' };
+test('study trial: preserve a public study path and tier, never arbitrary URLs or scores', () => {
+  const body = { ...trialBase, board: 'cambridge', qualification: 'igcse', course: 'cambridge/igcse/chemistry',
+    subject: 'IGCSE Chemistry (0620)', tier: 'Core', studyPage: '/resources/cambridge-igcse-chemistry-0620-electrolysis-practice/',
+    message: 'Topic: Electrolysis', source: 'resource' };
+  const result = validateEnquiry('trial', body);
+  assert.equal(result.ok, true);
+  assert.equal(result.data.studyPage, body.studyPage);
+  assert.match(renderEmailBody('trial', result.data), /electrolysis-practice/);
+  assert.match(renderTrialAcknowledgement(result.data).text, /Exam tier: Core/);
+  for (const studyPage of ['https://example.com/', '/resources/../test/', '/practice/0620/?score=6', '/unrelated/']) {
+    const { data } = validateEnquiry('trial', { ...body, studyPage, tier: 'invalid', score: '6' });
+    assert.equal(data.studyPage, undefined);
+    assert.equal(data.tier, undefined);
+    assert.equal(data.score, undefined);
+  }
+});
+
 test('trial: individual courses cannot submit a group booking', () => {
   for (const selection of [
     { board: 'ib' }, { qualification: 'ib-myp' }, { qualification: 'ib-dp' },
