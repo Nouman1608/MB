@@ -130,7 +130,7 @@ promised to treat an attack on one as an attack on all. When West Germany joined
 **Warsaw Pact** (May 1955).
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-world-history-0470-blame-cold-war--04-berlin-blockade.webp" width="900" height="614" alt="Three causes, different aims for Germany, Bizonia (1947) and the Deutschmark (June 1948), lead to the Blockade and Airlift from 24 June 1948 to 12 May 1949. Three consequences follow: a propaganda defeat for Stalin, two German states in 1949, and NATO (April 1949)." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-igcse-world-history-0470-blame-cold-war--04-berlin-blockade-v2.webp" width="900" height="635" alt="Three causes, different aims for Germany, Bizonia (1947) and the Deutschmark (June 1948), lead to the Blockade (24 June 1948 to 12 May 1949) and the Airlift, whose flights went on to 30 September 1949. Three consequences follow: a propaganda defeat for Stalin, two German states in 1949, and NATO (April 1949)." loading="lazy">
   <figcaption>The blockade backfired: it divided Germany and created NATO.</figcaption>
 </figure>
 

@@ -552,14 +552,14 @@ F('03-action-reaction', 'Action and reaction, 1946-49', 'Drawn to scale: Soviet 
 'Each side\'s move looked like aggression to the other, and drew a reply.', H2.us);
 
 // 04 Berlin blockade cause and consequence
-F('04-berlin-blockade', 'The Berlin Blockade: causes and consequences', 'June 1948 to May 1949', [
+F('04-berlin-blockade-v2', 'The Berlin Blockade: causes and consequences', 'Blockade June 1948 to May 1949; airlift flights to September 1949', [
   (y) => row(y, [
     { title: 'Different aims', body: 'USSR: reparations, a weak Germany. West: German recovery' },
     { title: 'Bizonia (1947)', body: 'British and US zones merged' },
     { title: 'Deutschmark (June 1948)', body: 'New currency without Soviet agreement' },
   ], { gap: 14, card: { size: 15, tsize: 17, pad: 15, fill: C.cream, edge: C.olive } }),
   (y) => ({ s: [165, 450, 735].map((x) => arrow(x, y - 14, 450 + (x - 450) * 0.3, y + 22)).join(''), h: 24 }),
-  (y) => card(150, y, 600, { kicker: '24 JUNE 1948 - 12 MAY 1949', title: 'Blockade and Airlift', body: 'Road, rail and canal links cut; food and fuel flown in for almost a year', fill: C.mustard, edge: C.ink, bfill: C.ink, align: 'middle', size: 16, tsize: 21 }),
+  (y) => card(150, y, 600, { kicker: '24 JUNE 1948 - 12 MAY 1949', title: 'Blockade and Airlift', body: 'Road, rail and canal links cut; food and fuel flown in. Stalin lifted the blockade on 12 May 1949; the flights went on to 30 September 1949', fill: C.mustard, edge: C.ink, bfill: C.ink, align: 'middle', size: 16, tsize: 21 }),
   (y) => ({ s: [165, 450, 735].map((x) => arrow(450 + (x - 450) * 0.3, y - 14, x, y + 22)).join(''), h: 24 }),
   (y) => row(y, [
     { title: 'Propaganda defeat for Stalin', body: 'The USA would stay in Europe' },
@@ -567,7 +567,7 @@ F('04-berlin-blockade', 'The Berlin Blockade: causes and consequences', 'June 19
     { title: 'NATO (April 1949)', body: 'An attack on one is an attack on all; Warsaw Pact followed in 1955' },
   ], { gap: 14, card: { size: 15, tsize: 17, pad: 15, fill: C.tealLight, edge: C.tealDark } }),
 ],
-'Three causes, different aims for Germany, Bizonia (1947) and the Deutschmark (June 1948), lead to the Blockade and Airlift from 24 June 1948 to 12 May 1949. Three consequences follow: a propaganda defeat for Stalin, two German states in 1949, and NATO (April 1949).',
+'Three causes, different aims for Germany, Bizonia (1947) and the Deutschmark (June 1948), lead to the Blockade (24 June 1948 to 12 May 1949) and the Airlift, whose flights went on to 30 September 1949. Three consequences follow: a propaganda defeat for Stalin, two German states in 1949, and NATO (April 1949).',
 'The blockade backfired: it divided Germany and created NATO.', H2.ber);
 
 // 05 Blame balance

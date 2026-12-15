@@ -57,7 +57,7 @@ These notes condense world history topic 12 for Paper 2: the origins, developmen
 - 1949: NATO (April); two German states; Soviet atomic bomb (August); People's Republic of China (October).
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-world-history-dp-history-ib-dp-world-history-world-history-topics-12--03-origins-timeline.webp" width="900" height="517" alt="A vertical timeline: 1945 Yalta and Potsdam; 1946 the Long Telegram and the iron curtain speech; 1947 the Truman Doctrine and Marshall Plan make containment US policy; 1948-49 the Berlin Blockade and airlift, with NATO formed in April 1949; 1949 the Soviet atomic test and the People's Republic of China." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-world-history-topics-12--03-origins-timeline-v2.webp" width="900" height="517" alt="A vertical timeline: 1945 Yalta and Potsdam; 1946 the Long Telegram and the iron curtain speech; 1947 the Truman Doctrine and Marshall Plan make containment US policy; 1948-49 the Berlin Blockade (June 1948 to May 1949) and the airlift (to September 1949), with NATO formed in April 1949; 1949 the Soviet atomic test and the People's Republic of China." loading="lazy">
   <figcaption>Five years turned wartime allies into nuclear-armed rivals in Europe and Asia.</figcaption>
 </figure>
 

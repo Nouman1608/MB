@@ -127,7 +127,7 @@ pleasure (Sura 9.100). The best-known example is Sa'd ibn al-Rabi', who offered 
 half his wealth; Abd al-Rahman thanked him and asked only to be shown the market.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-islamiyat-2058-first-islamic-community--05-supporters-and-opponents.webp" width="900" height="697" alt="Two columns of name cards. Supporters: Abu Talib, Hamza, Bilal, Mus'ab ibn Umayr, Zayd ibn Haritha and Salman al-Farsi, each with a key fact. Opponents: Abu Lahab, Abu Jahl, Abu Sufyan and Khalid ibn al-Walid, the last two of whom later accepted Islam." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-o-level-islamiyat-2058-first-islamic-community--05-supporters-and-opponents-v2.webp" width="900" height="718" alt="Two columns of name cards. Supporters: Abu Talib (protector; Sunni Muslims hold that he never accepted Islam, Shi'a Muslims that he believed), Hamza, Bilal, Mus'ab ibn Umayr, Zayd ibn Haritha and Salman al-Farsi, each with a key fact. Opponents: Abu Lahab, Abu Jahl, Abu Sufyan and Khalid ibn al-Walid, the last two of whom later accepted Islam." loading="lazy">
   <figcaption>Know one key fact for each supporter and opponent; two opponents later accepted Islam.</figcaption>
 </figure>
 

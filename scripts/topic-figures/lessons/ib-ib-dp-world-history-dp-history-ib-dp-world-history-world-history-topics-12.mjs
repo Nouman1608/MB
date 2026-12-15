@@ -373,16 +373,16 @@ F('02-origins-grid', 'Why the grand alliance broke down', 'Three factors, seen f
 'Ideology, fear and economics each had a Western and a Soviet side.', H2.key);
 
 // 03 1945-49 timeline
-F('03-origins-timeline', 'From allies to rivals, 1945-49', '', [
+F('03-origins-timeline-v2', 'From allies to rivals, 1945-49', '', [
   (y) => vtimeline(y, [
     { d: '1945', title: 'Yalta (February) and Potsdam (July-August)', body: 'Disputes over Poland and Germany; atomic bomb used against Japan' },
     { d: '1946', title: 'Kennan\'s "Long Telegram"; Churchill\'s "iron curtain" speech', body: 'A Western interpretation of Soviet behaviour takes shape' },
     { d: '1947', title: 'Truman Doctrine (March); Marshall Plan announced (June)', body: 'Containment becomes US policy', fill: C.cream, edge: C.olive },
-    { d: '1948-49', title: 'Berlin Blockade and airlift (June 1948 to May 1949)', body: 'Germany divided; NATO formed (April 1949)' },
+    { d: '1948-49', title: 'Berlin Blockade (June 1948 to May 1949) and airlift (to September 1949)', body: 'Germany divided; NATO formed (April 1949)' },
     { d: '1949', title: 'Soviet atomic test (August); People\'s Republic of China (October)', body: 'Rivalry extends to nuclear weapons and Asia', fill: C.cream, edge: C.olive },
   ], { lx: 140 }),
 ],
-'A vertical timeline: 1945 Yalta and Potsdam; 1946 the Long Telegram and the iron curtain speech; 1947 the Truman Doctrine and Marshall Plan make containment US policy; 1948-49 the Berlin Blockade and airlift, with NATO formed in April 1949; 1949 the Soviet atomic test and the People\'s Republic of China.',
+'A vertical timeline: 1945 Yalta and Potsdam; 1946 the Long Telegram and the iron curtain speech; 1947 the Truman Doctrine and Marshall Plan make containment US policy; 1948-49 the Berlin Blockade (June 1948 to May 1949) and the airlift (to September 1949), with NATO formed in April 1949; 1949 the Soviet atomic test and the People\'s Republic of China.',
 'Five years turned wartime allies into nuclear-armed rivals in Europe and Asia.', H2.key);
 
 // 04 Two lanes: superpowers and China
