@@ -1,0 +1,21 @@
+---
+interface Props {
+  href?: string;
+  course: string;
+  topic?: string;
+  placement: 'flashcards' | 'ap-resource' | 'ap-flashcards';
+}
+const { href, course, topic, placement } = Astro.props;
+---
+{href && (
+  <aside data-pagefind-ignore class="mt-8 max-w-measure rounded-sm border border-teal-500 bg-ivory p-5 print:hidden">
+    <h2 class="m-0 text-title font-semibold leading-snug text-navy-800">
+      {topic ? `Need help with ${topic}?` : `Want help with ${course}?`}
+    </h2>
+    <p class="m-0 mt-2 text-small leading-relaxed text-ink">
+      Bring a question from {placement === 'ap-resource' ? 'this lesson' : 'these flashcards'} to a free {placement === 'flashcards' ? '' : 'one-to-one '}{course} trial.
+      Ask a teacher to walk you through the step you found difficult.
+    </p>
+    <a href={href} data-cta={`${placement}-trial`} class="mt-4 inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory hover:bg-navy-700 hover:text-ivory">Request a free trial class</a>
+  </aside>
+)}

@@ -9,7 +9,7 @@
  * dispatch) around it.
  */
 import { TRIAL_TEACHERS } from './trial-teachers.ts';
-import { individualTrial, programmeBoard } from './trial-selection.ts';
+import { individualTrial, programmeBoard, isStudyPage } from './trial-selection.ts';
 import { DIAL_CODES, DIAL_OTHER, hasInternationalPrefix, joinPhone } from './dial-codes.ts';
 
 
@@ -121,7 +121,7 @@ const FIELDS_BY_KIND: Record<EnquiryKind, { required: string[]; optional: string
   trial: {
     // Every trial requires a phone. Email is optional in all languages.
     required: ['name', 'country'],
-    optional: ['email', 'phone', 'phoneCountry', 'programme', 'qualification', 'board', 'subject', 'course', 'format', 'timezone', 'availability', 'teacher', 'source', 'resourceId', 'placement', 'message'],
+    optional: ['email', 'phone', 'phoneCountry', 'programme', 'qualification', 'board', 'subject', 'course', 'tier', 'format', 'timezone', 'availability', 'teacher', 'source', 'resourceId', 'placement', 'studyPage', 'message'],
   },
   // Deliberately NOT name/phone/country -- a correction report is not a
   // tuition enquiry and shouldn't ask for enrolment-shaped fields. pageUrl
@@ -183,6 +183,8 @@ const TRIAL_RULES: Record<string, (v: string) => boolean> = {
   // D-330: must name a real teacher profile (TRIAL_TEACHERS), not just look like a slug.
   teacher: (v) => /^[a-z0-9-]{3,60}$/.test(v) && Object.hasOwn(TRIAL_TEACHERS, v),
   source: (v) => (TRIAL_SOURCES as readonly string[]).includes(v),
+  studyPage: isStudyPage,
+  tier: (v) => ['Core', 'Extended', 'Foundation', 'Higher'].includes(v),
   resourceId: (v) => (TRIAL_RESOURCE_IDS as readonly string[]).includes(v),
   placement: (v) => (TRIAL_PLACEMENTS as readonly string[]).includes(v),
   subject: (v) => v.length <= 300,
@@ -347,6 +349,7 @@ export function validateEnquiry(
         else data.format = 'one-to-one';
       }
     }
+    if (!data.course) delete data.tier;
     if (!examPrep && !data.subject && !data.message && !errors.subject) {
       errors.subject = 'Please tell us which subjects you need help with.';
     }
@@ -430,6 +433,7 @@ const FIELD_LABEL: Record<string, string> = {
   availability: 'Preferred times', course: 'Course id', format: 'Group or one-to-one',
   timezone: 'Time zone', teacher: 'Teacher asked for', source: 'Came from',
   resourceId: 'Resource', placement: 'Resource invitation',
+  studyPage: 'Original study page', tier: 'Exam tier',
   pageUrl: 'Page', issueType: 'Issue type', description: 'What looks wrong',
   needs: 'What the school needs',
 };
@@ -497,6 +501,7 @@ export function renderTrialAcknowledgement(data: Record<string, string>): { subj
   const rows: [string, string][] = [
     ['Programme', data.qualification ? readable('qualification', data.qualification) : ''],
     ['Subjects', data.subject ?? ''],
+    ['Exam tier', data.tier ?? ''],
     ['Exam board', data.board ? readable('board', data.board) : ''],
     ['Group or one-to-one', data.format ? readable('format', data.format) : ''],
     ['Teacher preference', data.teacher && Object.hasOwn(TRIAL_TEACHERS, data.teacher) ? `${TRIAL_TEACHERS[data.teacher]} (we will tell you honestly whether they have room at your level and time)` : ''],

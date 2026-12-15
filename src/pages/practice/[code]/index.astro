@@ -23,6 +23,7 @@ import PageLayout from '../../../layouts/PageLayout.astro';
 import Section from '../../../components/layout/Section.astro';
 import Container from '../../../components/layout/Container.astro';
 import { flagshipSpecs, academicHubPath } from '../../../utils/academic/index.ts';
+import { studyTrial } from '../../../utils/forms/study-trial';
 import { practiceQuestionsForCode } from '../../../utils/practice/bank.ts';
 import { syllabusFor } from '../../../data/academic/syllabuses.ts';
 import { topicsFor } from '../../../data/academic/syllabus-topics.ts';
@@ -93,7 +94,7 @@ if (tiered && !tierScheme) throw new Error(`practice/${spec.code}: tiered syllab
 const tierNames = tierScheme ? TIER_NAMES[tierScheme] : null;
 // D-286: the trial form now takes the exact course (validated there against
 // the taught-course allow-list), replacing the D-149 programme-only link.
-const trialHref = `/trial/?course=${encodeURIComponent(`${spec.boardSlug}/${spec.qualificationSlug}/${spec.subjectSlug}`)}&source=practice`;
+const trialHref = studyTrial(path, { course: spec.combination })?.replace('source=resource', 'source=practice');
 // D-286: where a 10-minute diagnostic exists for this code, it replaces the
 // older in-page "Diagnostic check" mode (25 questions, answers shown as you
 // go) so there are not two competing diagnostics for the same syllabus.
@@ -109,6 +110,7 @@ const topicNames = Object.fromEntries((topicsFor(spec.boardSlug, spec.qualificat
 const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQuestions, topicNames)).map(([k, v]) => [k, [v.label, tiered && coreFilterApplies(v) ? 1 : 0]]));
 ---
 <PageLayout
+  headerTrialHref={trialHref?.replace('source=practice', 'source=header')}
   title={`${subjectTitle} — Free Practice Questions`}
   description={`Self-check practice for ${subjectTitle} (${spec.code}): ${clientQuestions.length} original exam-style questions with full worked answers. Attempt, reveal, mark yourself, track weak topics. No account needed.`}
   path={path}
@@ -204,6 +206,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             <hr class="my-5 border-rule" />
             <p class="m-0 mb-2 mb-label text-teal-700">Worked answer</p>
             <div id="mb-practice-answer" class="prose-question text-body leading-[1.65] text-ink"></div>
+            {trialHref && <a id="practice-topic-trial" href={trialHref} data-cta="practice-answer-trial" class="mt-4 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-4">Need help with this question? Request a free trial class.</a>}
           </div>
           <div class="mt-6 flex flex-wrap items-center gap-3">
             <button id="mb-practice-reveal" type="button" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Reveal answer</button>
@@ -230,7 +233,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <p class="m-0 mt-6 text-label text-ink-mute">A simple, deterministic check based on the questions you were just given, spread across the syllabus topics this bank covers — not a validated diagnostic assessment, and not a prediction of exam performance.</p>
           <div class="mt-5 flex flex-wrap items-center gap-3">
             <a href={hubPath} class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Review the syllabus hub</a>
-            <a href={trialHref} id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Get teacher support</a>
+            {trialHref && <a href={trialHref} data-cta="practice-summary-trial" id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Request a free trial class</a>}
             <button type="button" id="mb-practice-diag-restart" class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Back to standard practice</button>
           </div>
         </div>
@@ -391,6 +394,15 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
        * earlier run in the same page visit.
        */
       let selectedTier = null;
+      function updateTrial(link, topic) {
+        if (!link) return;
+        const url = new URL(link.href);
+        url.searchParams.delete('topic');
+        url.searchParams.delete('tier');
+        if (topic) url.searchParams.set('topic', topic.slice(0, 120));
+        if (selectedTier === 'core' || selectedTier === 'extended') url.searchParams.set('tier', selectedTier);
+        link.href = url.pathname + url.search;
+      }
 
       /**
        * B9 (2026-09-27) -- topic filter from ?topic=<key> ("Retest this
@@ -834,6 +846,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
         const byTopic = topicResultsFor(ids, diagnosticRun);
         const strengths = [...byTopic.values()].filter((t) => t.correct === t.total);
         const weak = [...byTopic.entries()].filter(([, t]) => t.correct < t.total);
+        updateTrial(els.teacherSupport, weak.length === 1 ? weak[0][1].label : '');
         els.diagStrengths.innerHTML = strengths.length
           ? strengths.map((t) => '<li class="mb-1">' + t.label + '</li>').join('')
           : '<li class="text-ink-mute">None yet -- try again after reviewing the weak areas below.</li>';
@@ -940,6 +953,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
         els.empty.hidden = true;
         if (index >= filtered.length) index = 0;
         const q = filtered[index];
+        updateTrial(document.getElementById('practice-topic-trial'), q.topics[0]?.label);
         revealed = false;
         els.qnum.textContent = 'Question ' + (index + 1) + ' of ' + filtered.length;
         els.marks.textContent = q.marks + (q.marks === 1 ? ' mark' : ' marks');
