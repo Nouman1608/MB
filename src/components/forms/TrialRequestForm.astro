@@ -59,6 +59,9 @@ import { DIAL_CODES, DIAL_OTHER } from '../../../functions/_lib/dial-codes';
 import LazyTurnstile from './LazyTurnstile.astro';
 import { whatsappHref } from '../../utils/contact/whatsapp';
 import { TRIAL_FORM_RESOURCES } from '../../data/checklist-invites';
+import { AP_COURSES } from '../../data/ap/frameworks';
+import { topicsFor } from '../../data/academic/syllabus-topics';
+import { tierSchemeFor, TIER_NAMES } from '../../utils/practice/question-tier';
 
 const BOARDS = [
   { value: 'not-sure', label: 'Not sure' },
@@ -77,8 +80,10 @@ const PROGRAM_TO_QUAL: Record<string, string> = {
 // Taught courses only, used to pre-fill the typed subject from a link.
 const courses = Object.fromEntries(activeOnly().filter(offersClasses).map((c) => {
   const code = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.code;
-  const qual = c.qualification.startsWith('IB ') ? c.qualification : c.qualification;
-  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, wa: `${qual.startsWith('IB ') ? qual : `${c.board} ${qual}`} ${c.subject}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
+  const qual = c.qualification;
+  const scheme = topicsFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.tiered && tierSchemeFor(c.boardSlug, c.qualificationSlug);
+  const tiers = scheme ? [TIER_NAMES[scheme].lower, TIER_NAMES[scheme].upper] : undefined;
+  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { tiers, q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, wa: `${qual.startsWith('IB ') ? qual : `${c.board} ${qual}`} ${c.subject}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
 }));
 const teachers = Object.fromEntries((await getAuthors()).filter((a) => a.data.entityType === 'person' && a.data.subjectsTaught.length > 0).map((a) => [a.id, a.data.name]));
 // D-311: 'Other countries' is a pricing row (USD), not a country; de-duplicated.
@@ -103,7 +108,8 @@ const countryByDial = Object.fromEntries(DIAL_CODES
 // link matched the build-time allow-list, the script below also names that
 // course (authored data only, never what the visitor typed; D-149).
 const WA_FROM = 'Free trial class page';
-const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
+const apSubjects = Object.fromEntries(AP_COURSES.map(c => [c.slug, c.officialName]));
+const data = JSON.stringify({ courses, apSubjects, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
 const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-small font-medium text-ink';
@@ -112,6 +118,7 @@ const labelCls = 'text-small font-medium text-ink';
   <script type="application/json" data-trial-data set:html={data} />
   <input type="hidden" name="enquiryKind" value="trial" />
   <input type="hidden" name="source" value="trial-page" data-trial-source />
+  <input type="hidden" name="studyPage" value="" data-trial-study />
   <input type="hidden" name="course" value="" data-trial-course />
   <input type="hidden" name="qualification" value="" data-trial-qualification />
   <input type="hidden" name="teacher" value="" data-trial-teacher />
@@ -164,6 +171,12 @@ const labelCls = 'text-small font-medium text-ink';
         {BOARDS.map((b) => <option value={b.value} selected={b.value === 'not-sure'}>{b.label}</option>)}
       </select>
       <p id="trial-board-err" data-error-for="board" hidden class="m-0 text-label text-error"></p>
+    </div>
+    <div hidden data-tier-field class="sm:col-span-2">
+      <label for="trial-tier" class={labelCls}>Exam tier (optional)</label>
+      <select id="trial-tier" disabled name="tier" class={`mt-1.5 w-full ${field}`}>
+        <option value="">Not sure yet</option>
+      </select>
     </div>
     <div hidden data-ib-level class="sm:col-span-2">
       <label for="trial-ib-level" class={labelCls}>Which IB programme?</label>
@@ -265,11 +278,12 @@ const labelCls = 'text-small font-medium text-ink';
 
 <script>
   import { submitEnquiry } from '../../utils/forms/submit';
-  import { individualTrial, programmeBoard } from '../../../functions/_lib/trial-selection';
+  import { individualTrial, programmeBoard, isStudyPage } from '../../../functions/_lib/trial-selection';
   import { whatsappHref } from '../../utils/contact/whatsapp';
 
   interface Data {
-    courses: Record<string, { q: string; b: string; label: string; wa: string; hub: string }>;
+    courses: Record<string, { q: string; b: string; label: string; wa: string; hub: string; tiers?: string[] }>;
+    apSubjects: Record<string, string>;
     teachers: Record<string, string>;
     programToQual: Record<string, string>;
     sources: string[];
@@ -338,6 +352,15 @@ const labelCls = 'text-small font-medium text-ink';
     const params = new URLSearchParams(window.location.search);
     const notes: string[] = [];
     const courseId = params.get('course') ?? '';
+    const apSlug = params.get('apCourse') ?? '';
+    const apName = !courseId && params.get('program') === 'ap' && has(data.apSubjects, apSlug) ? data.apSubjects[apSlug] : '';
+    const study = params.get('study') ?? '';
+    const studyPage = isStudyPage(study) ? study : '';
+    form.querySelector<HTMLInputElement>('[data-trial-study]')!.value = studyPage;
+    if (apName) {
+      subject.value = apName;
+      notes.push(apName);
+    }
     if (has(data.courses, courseId)) {
       const c = data.courses[courseId];
       subject.value = c.label;
@@ -374,7 +397,7 @@ const labelCls = 'text-small font-medium text-ink';
     // Plain text only, length-capped, letters/digits/basic punctuation; it is
     // written into the message box as text (never as HTML) and can be edited.
     const topic = (params.get('topic') ?? '').trim();
-    if (topic && topic.length <= 120 && /^[\p{L}\p{N} ,.'&()\-–:\/]+$/u.test(topic)) {
+    if (topic && topic.length <= 120 && /^[\p{L}\p{M}\p{N}\p{P}\p{Sm} ]+$/u.test(topic) && !/[<>]/.test(topic)) {
       const msg = form.querySelector<HTMLTextAreaElement>('#trial-message');
       if (msg && !msg.value) {
         msg.value = `Topic I'd like help with: ${topic}`;
@@ -445,6 +468,12 @@ const labelCls = 'text-small font-medium text-ink';
     const formatNote = form.querySelector<HTMLElement>('[data-format-note]')!;
     const normalNote = formatNote.textContent;
     const original = has(data.courses, courseId) ? data.courses[courseId] : null;
+    const tier = form.querySelector<HTMLSelectElement>('#trial-tier')!;
+    if (original?.tiers) {
+      for (const name of original.tiers) tier.add(new Option(name, name));
+      const requested = params.get('tier');
+      if (requested === 'core' || requested === 'extended') tier.value = original.tiers[requested === 'core' ? 0 : 1];
+    }
     const initialLevel = selectedExam() || programmeBoard(qualIn.value) ? '' : qualIn.value;
     const genericPlaceholder = subject.placeholder;
     let locked = false;
@@ -461,6 +490,10 @@ const labelCls = 'text-small font-medium text-ink';
       const match = !exam && original && original.b === board.value &&
         subject.value.trim() === original.label && (!ib || original.q === ibLevel.value);
       courseIn.value = match ? courseId : '';
+      const apMatch = ap && apName && subject.value.trim() === apName;
+      tier.disabled = !match || !original.tiers;
+      form.querySelector<HTMLElement>('[data-tier-field]')!.hidden = tier.disabled;
+      if (tier.disabled) tier.value = '';
       qualIn.value = exam || (ib ? ibLevel.value : ap ? 'ap' :
         match ? original.q : !original ? initialLevel : '');
       const individual = !exam && individualTrial(board.value, courseIn.value, subject.value);
@@ -475,10 +508,10 @@ const labelCls = 'text-small font-medium text-ink';
       const programmeName = exam?.toUpperCase() || (ib ? (ibLevel.value === 'ib-myp' ? 'IB MYP' :
         ibLevel.value === 'ib-dp' ? 'IB Diploma' : 'IB') : ap ? 'AP' : '');
       const link = whatsappHref(data.wa.number, {
-        interest: match ? original.wa : programmeName, about: 'about a free trial class', from: data.wa.from,
+        interest: match ? original.wa : apMatch ? apName : programmeName, about: 'about a free trial class', from: data.wa.from,
       });
       form.querySelectorAll<HTMLAnchorElement>('a[data-trial-whatsapp], a[data-trial-whatsapp-success]').forEach(a => { a.href = link; });
-      if (!courseCleared && ((original && !match) || (exam && topic))) {
+      if (!courseCleared && ((original && !match) || (apName && !apMatch) || (exam && topic))) {
         courseCleared = true;
         ctx.hidden = true;
         form.querySelector<HTMLElement>('[data-trial-resource-heading]')!.hidden = true;
@@ -496,7 +529,7 @@ const labelCls = 'text-small font-medium text-ink';
       }
     };
     const clearPrefill = () => {
-      if (subject.value.trim() === original?.label) subject.value = '';
+      if (subject.value.trim() === original?.label || subject.value.trim() === apName) subject.value = '';
       if (original) {
         teacherIn.value = '';
         prefBox.hidden = true;
@@ -628,6 +661,7 @@ const labelCls = 'text-small font-medium text-ink';
         const rows: [string, string][] = [
           ['Programme', exam?.toUpperCase() || (board.value === 'ib' ? ibLevel.selectedOptions[0]?.textContent || 'IB' : board.value === 'college-board' ? 'AP' : '')],
           ['Subjects', exam ? '' : subject.value.trim()],
+          ['Exam tier', tier.disabled ? '' : tier.value],
           ['Exam board', exam ? '' : boardLabel],
           ['Group or one-to-one', fmtLabel],
           ['Teacher preference', teacherIn.value ? `${data.teachers[teacherIn.value]} (a preference, not yet confirmed)` : ''],
@@ -657,6 +691,7 @@ const labelCls = 'text-small font-medium text-ink';
         (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'generate_lead', {
           enquiry_kind: 'trial',
           trial_source: sourceIn.value || 'trial-page',
+          ...(studyPage ? { study_section: studyPage.split('/')[1].toLowerCase() } : {}),
           format: formatVal() || 'help-me-decide',
           // Checklist invitations: authored ids only (never the topic typed in the message).
           ...(form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value ? {

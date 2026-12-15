@@ -24,6 +24,7 @@ import Container from '../../../../components/layout/Container.astro';
 import SubscribeBox from '../../../../components/tools/SubscribeBox.astro';
 import { DIAGNOSTIC_SETS, diagnosticPath, diagnosticsForCode, diagnosticTopicSlugs, diagnosticSizeLabel, type DiagnosticSet } from '../../../../data/diagnostics';
 import { flagshipSpecs, academicHubPath } from '../../../../utils/academic';
+import { studyTrial } from '../../../../utils/forms/study-trial';
 import { syllabusFor } from '../../../../data/academic/syllabuses';
 import { topicsFor } from '../../../../data/academic/syllabus-topics';
 import { buildClientQuestions } from '../../../../utils/practice/client-questions';
@@ -109,9 +110,12 @@ const otherSets = diagnosticsForCode(set.code).filter((s) => s.slug !== set.slug
 
 // '<' escaped so no question text can ever close the JSON script element.
 const payload = JSON.stringify({ code: set.code, set: set.slug, courseId, questions, recs, retest, minutes: set.minutes }).replace(/</g, '\\u003c');
-const trialHref = `/trial/?course=${encodeURIComponent(courseId)}&source=diagnostic`;
+const baseTrial = studyTrial(path, { course: c })?.replace('source=resource', 'source=diagnostic');
+const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].includes(set.slug)
+  ? `${baseTrial}&tier=${set.slug}` : baseTrial;
 ---
 <PageLayout
+  headerTrialHref={trialHref?.replace('source=diagnostic', 'source=header')}
   title={`${c.qualification} ${c.subject} (${set.code}) 10-Minute Diagnostic${({ core: diagnosticsForCode(set.code).length > 1 ? ' — Core' : '', extended: ' — Extended', as: ' — AS Topics', 'a-level': ' — A Level Topics', 'paper-2': ' — Paper 2 Topics' } as Record<string, string>)[set.slug] ?? ''}`}
   description={`Free 10-minute study check for ${courseTitle}, ${set.scopeLabel.replace(/ \(.*\)$/, '')}: ${questions.length} questions, worked answers and topics to practise next. Not a predicted grade.`}
   path={path}
@@ -207,11 +211,11 @@ const trialHref = `/trial/?course=${encodeURIComponent(courseId)}&source=diagnos
                 <a href={`/practice/${set.code}/`} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">Practise more {set.code} questions</a>
               </div>
             </div>
-            <div id="diag-trial-box" class="rounded-sm border border-rule bg-white p-5">
+            {trialHref && <div id="diag-trial-box" class="rounded-sm border border-rule bg-white p-5">
               <p id="diag-trial-text" class="m-0 text-small text-ink">Want help with these topics? Request a free class with a {c.subject} teacher.</p>
               <a id="diag-trial-link" href={trialHref} data-cta="diagnostic-trial" data-subject={c.subject} class="mt-3 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Request a free trial class</a>
               <p class="m-0 mt-2 text-label text-ink-mute">Optional. Your results are not sent with it.</p>
-            </div>
+            </div>}
           </div>
         </div>
         <h3 class="m-0 mb-3 mt-10 text-body font-semibold text-navy-800">Worked answers</h3>

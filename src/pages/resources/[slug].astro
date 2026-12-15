@@ -25,6 +25,7 @@ import { courseSubjectNameOverride, ONLINE_ONLY_SUBJECTS } from '../../data/acad
 import { teachersForSubjectTitle } from '../../utils/content/subject-teachers';
 import ResourceNextSteps from '../../components/tools/ResourceNextSteps.astro';
 import ResourceTutoringPrompt from '../../components/tools/ResourceTutoringPrompt.astro';
+import { studyTrial, studyHeader } from '../../utils/forms/study-trial';
 import SubscribeBox from '../../components/tools/SubscribeBox.astro';
 import { resourceNextSteps, resourceCoursePlans } from '../../utils/content/resource-next-steps';
 import { topicAnchor } from '../../utils/academic/course-topics';
@@ -99,7 +100,8 @@ const studyLabel = [subject?.data.title, levels].filter(Boolean).join(' ');
  */
 const matrixSubjects = matrixSlugsFor(d.subject.id);
 const classesAvailable = taughtOnly().some(
-  (c) => matrixSubjects.includes(c.subjectSlug) && (d.boards.length === 0 || d.boards.includes(c.boardSlug)),
+  (c) => matrixSubjects.includes(c.subjectSlug) && (d.boards.length === 0 || d.boards.includes(c.boardSlug))
+    && (d.qualifications.length === 0 || d.qualifications.includes(c.qualificationSlug)),
 );
 const ibOnly = d.boards.length > 0 && d.boards.every((b) => b === 'ib');
 // D-335 -- OCR courses and OxfordAQA Islamiyat / Pakistan Studies are taught one-to-one only.
@@ -117,9 +119,6 @@ const taughtMatches = classesAvailable && d.boards.length === 1 && d.qualificati
 const taughtCourse = taughtMatches.length === 1 ? taughtMatches[0] : undefined;
 const taughtCourseCode = taughtCourse ? syllabusFor(taughtCourse.boardSlug, taughtCourse.qualificationSlug, taughtCourse.subjectSlug)?.code : undefined;
 const taughtCourseLabel = taughtCourse ? `${taughtCourse.qualification} ${taughtCourse.subject}${taughtCourseCode ? ` (${taughtCourseCode})` : ''}` : undefined;
-const courseTrialHref = taughtCourse
-  ? `${routes.trial}?course=${encodeURIComponent(`${taughtCourse.boardSlug}/${taughtCourse.qualificationSlug}/${taughtCourse.subjectSlug}`)}${oneToOneOnly ? '&format=one-to-one' : ''}&source=resource`
-  : trialHref;
 const formatPhrase = ibOnly || oneToOneOnly ? 'one-to-one' : `one-to-one and in small groups of up to ${PRICING_TERMS.maxGroupSize}`;
 const oneToOneOnlyFee = oneToOneOnly ? ` One-to-one only for this course: ${ONE_TO_ONE_ONLY_PRICING.symbol} ${formatFee(ONE_TO_ONE_ONLY_PRICING.perClass, ONE_TO_ONE_ONLY_PRICING.currency)} per class in Pakistan, with other currencies on the fees page.` : '';
 
@@ -341,7 +340,10 @@ const whatsappInterest = taughtCourse
 // D-567 -- the header's trial button carries the same course (or, failing that,
 // programme) as the tutoring box, counted as source=header (D-443). A page with
 // no classes keeps the header's plain link.
-const headerTrialHref = classesAvailable ? courseTrialHref.replace(/source=resource$/, 'source=header') : undefined;
+const courseTrialHref = taughtCourse
+  ? studyTrial(path, { course: taughtCourse }, d.topic || primaryPlan?.topic?.name) ?? trialHref
+  : trialHref;
+const headerTrialHref = classesAvailable ? studyHeader(courseTrialHref) : undefined;
 ---
 <PageLayout
   title={searchTitle}
