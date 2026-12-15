@@ -12,7 +12,8 @@
  * renumber. Card text is unchanged.
  *
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs 7132); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs 7132, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Written from Marlbridge's own 7132 revision notes and study guides. Formulas
  * the specification names without printing are given in their standard forms.
@@ -50,7 +51,7 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
   syllabusCode: '7132',
   syllabusSeries: 'For first teaching from September 2023',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   // Old id -> new id for every card, so progress saved before the cards were re-filed under
   // the new subtopics follows each card. Runs once per browser, on marks dated before 2026-11-20.
@@ -179,6 +180,7 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Confidence interval and extrapolation', b: 'Confidence interval: the range likely to contain the true population value; narrower means more reliable (a larger, representative sample narrows it).\nExtrapolation: extending a trend beyond the data; reliable only close to existing data.' },
       { n: 3, f: 'Interpreting PED for pricing', b: 'PED above 1 (ignoring sign): elastic, so a price cut raises revenue. Below 1: inelastic, so a price rise raises revenue. The specification asks you to interpret elasticity, not calculate it.' },
       { n: 4, f: 'Interpreting YED', b: 'Above 0: normal good. Above 1: demand rises faster than income (luxury-type). Below 0: inferior good, demand falls as income rises. Useful for choosing markets in a boom or recession.' },
+      { n: 5, f: 'Random, stratified and quota sampling', b: 'Random: everyone has an equal chance, but small groups may be missed.\nStratified: groups sampled in proportion to their size (group ÷ population × sample size).\nQuota: set numbers of each type chosen by the interviewer, so not random and open to bias.', src: 'aqa-a-level-business-7132-understanding-markets-and-customers-revision-notes' },
     ]),
     ...sub('marketing-management-aqa-alevel-business', 'making-marketing-decisions-segmentation-targeting-positioning-aqa-alevel-business', '3.3.3', [
       { n: 1, f: 'The four segmentation methods in the specification', b: 'Demographic, geographic, income and behavioural.' },
@@ -192,6 +194,7 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Boston Matrix: categories and actions', b: 'Axes: market growth and relative market share (own share ÷ largest rival\'s share). Star (high growth, high share): invest. Question mark (high growth, low share): build or drop. Cash cow (low growth, high share): harvest. Dog: consider withdrawal.' },
       { n: 3, f: 'Penetration vs skimming pricing', b: 'Penetration: a low entry price to win share. Skimming: a high entry price to take margin from early adopters; suits a novel product with few rivals or the need to recover high development costs.' },
       { n: 4, f: 'Digital marketing and e-commerce: value and drawbacks', b: 'Value: reach, targeting, measurability, lower costs; supports relationship marketing. Drawbacks: competition, delivery and returns, security, skills needed.' },
+      { n: 5, f: 'Product life cycle: extension strategies', b: 'Actions to prolong a product\'s life, usually in maturity: new uses or markets, redesign or new packaging, added features, new promotion, new channels, price changes and new variants.', src: 'aqa-a-level-business-7132-using-the-marketing-mix-revision-notes' },
     ]),
     // 3.4 Operational management
     ...sub('operational-management-aqa-alevel-business', 'setting-operational-objectives-aqa-alevel-business', '3.4.1', [
@@ -205,12 +208,15 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Labour productivity, unit cost and capacity utilisation', b: 'Labour productivity = output ÷ employees.\nUnit cost = total costs ÷ units produced.\nCapacity utilisation = actual output ÷ capacity × 100.' },
       { n: 2, f: '9,600 units, 32 staff, capacity 12,000, total costs £36,480. Productivity, unit cost, utilisation?', b: 'Productivity 9,600 ÷ 32 = 300 per employee. Unit cost 36,480 ÷ 9,600 = £3.80. Utilisation 9,600 ÷ 12,000 = 80%.' },
       { n: 3, f: 'Why does capacity utilisation matter?', b: 'Too little capacity means lost sales and late orders; too much means idle fixed costs. Higher utilisation spreads fixed costs, lowering unit cost.' },
+      { n: 4, f: 'Fixed costs £90,000, variable cost £3 a unit. Unit cost at 48,000 and at 54,000 units?', b: '48,000: (90,000 + 144,000) ÷ 48,000 = £4.875.\n54,000: (90,000 + 162,000) ÷ 54,000 = £4.67.\nUnit cost falls because the same fixed costs are spread over more units.', src: 'aqa-a-level-business-7132-analysing-operational-performance-revision-notes' },
+      { n: 5, f: 'Output 3,600 then 3,780; staff 12 then 14; total costs £288,000 then £321,300. What happened to efficiency?', b: 'Productivity fell from 300 to 270 per employee (10%). Unit cost rose from £80 to £85 (6.25%). Output grew, but efficiency worsened because staff and costs rose faster.', src: 'aqa-a-level-business-7132-analysing-operational-performance-revision-notes' },
     ]),
     ...sub('operational-management-aqa-alevel-business', 'making-operational-decisions-to-improve-performance-increasing-efficiency-and-productivity-aqa-alevel-business', '3.4.3', [
       { n: 1, f: 'Labour intensive vs capital intensive', b: 'Labour intensive: low fixed, high variable costs; flexible; suits small or varied output.\nCapital intensive: high fixed, low variable costs; consistent quality; suits large, steady output.' },
       { n: 2, f: 'Lean production and Just in Time (JIT)', b: 'Lean: cut waste of every kind while meeting customer needs. JIT is part of lean: stock arrives as needed. Benefits: lower holding cost, less cash tied up. Difficulties: relies on reliable suppliers, little buffer if demand jumps.' },
       { n: 3, f: 'Mass customisation', b: 'Making products to individual customer wishes at close to mass-production cost.' },
       { n: 4, f: 'Ways of matching supply to demand in the specification', b: 'Outsourcing; temporary and part-time employees; producing to order.' },
+      { n: 5, f: 'How can a business use spare capacity, and when should it rationalise?', b: 'Find new customers or markets, take subcontract work, hire out space or machines, or run promotions in quiet periods. Rationalise only if spare capacity is permanent: it saves costs but may mean redundancies, lost skills and bad publicity.', src: 'aqa-a-level-business-7132-increasing-efficiency-and-productivity-revision-notes' },
     ]),
     ...sub('operational-management-aqa-alevel-business', 'making-operational-decisions-to-improve-performance-improving-quality-aqa-alevel-business', '3.4.4', [
       { n: 1, f: 'Quality control vs quality assurance', b: 'Control: inspect output and remove faults (detects).\nAssurance: agreed standards at every stage, supplier checks and staff responsible for their own work (prevents).' },
@@ -232,12 +238,14 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Revenue £200,000; cost of sales £120,000; operating expenses £52,000. Margins?', b: 'Gross profit £80,000 (40.0%). Profit from operations £28,000 (14.0%).' },
       { n: 3, f: 'Return on investment: formula and example', b: 'Profit gained ÷ amount invested × 100. A £50,000 press adding £6,500 a year: 13%.' },
       { n: 4, f: 'Debt as a share of long-term funding', b: 'Long-term debt ÷ (long-term debt + equity) × 100. £90,000 loans and £210,000 equity: 90 ÷ 300 = 30%.' },
+      { n: 5, f: 'Why can a profitable business have negative cash flow?', b: 'Profit counts credit sales when made and spreads equipment costs through depreciation; cash counts money only when it moves. Profit £30,000 with £40,000 of sales unpaid, £20,000 of costs unpaid and a £25,000 oven bought for cash gives net cash flow of −£15,000.', src: 'aqa-a-level-business-7132-setting-financial-objectives-revision-notes' },
     ]),
     ...sub('financial-management-aqa-alevel-business', 'analysing-financial-performance-aqa-alevel-business', '3.5.2', [
       { n: 1, f: 'Variance: how to label it', b: 'Variance = actual − budget, labelled by its effect on profit. Revenue above budget is favourable; costs above budget are adverse; costs below budget are favourable. Example: materials budget £15,000, actual £16,200 → £1,200 adverse.' },
       { n: 2, f: 'Price £15, variable cost £6, fixed costs £27,000. Break-even, and profit at 3,600 units?', b: 'Contribution £9; break-even 27,000 ÷ 9 = 3,000 units. Margin of safety 600; profit 9 × 3,600 − 27,000 = £5,400.' },
       { n: 3, f: 'Effect on break-even of higher price, higher variable cost, higher fixed costs', b: 'Higher price: revenue line steeper, break-even falls. Higher variable cost: total cost line steeper, break-even rises. Higher fixed costs: total cost line starts higher, break-even rises.' },
       { n: 4, f: 'Output needed for a target profit', b: '(Fixed costs + target profit) ÷ contribution per unit. Round break-even and target outputs up to a whole unit.' },
+      { n: 5, f: 'Value and limits of budgets', b: 'Value: targets, control of spending, coordination, early warning through variances, allocation of resources, and motivation when agreed.\nLimits: inaccurate forecasts, time-consuming, rigid, and managers may pad budgets or spend to the limit.', src: 'aqa-a-level-business-7132-analysing-financial-performance-revision-notes' },
     ]),
     ...sub('financial-management-aqa-alevel-business', 'making-financial-decisions-sources-of-finance-aqa-alevel-business', '3.5.3', [
       { n: 1, f: 'Debt factoring: invoices £20,000, 90% advanced, 2% fee', b: 'Advance now: £18,000. Fee: £400. Total received: £19,600. Gives immediate cash, but costs a fee and the factor deals with customers.' },
@@ -272,11 +280,15 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'Delegation vs decentralisation', b: 'Delegation: passing authority for a task down; accountability stays above.\nDecentralisation: a structure where decisions are taken lower down, by branches or teams.' },
       { n: 2, f: '90 staff with a span of control of 6: how many layers of management?', b: '90 ÷ 6 = 15 supervisors; 15 ÷ 6 = 2.5, round up to 3 managers; then 1 director. Three layers above the staff.' },
       { n: 3, f: 'The human resource flow', b: 'Human resource plan (forecast need, compare with supply, plan the gap), recruitment, training, redeployment, redundancy.' },
+      { n: 4, f: 'Matrix structure: how it works, benefits and drawbacks', b: 'Staff are organised by both function and project or product, so they report to two bosses. It makes flexible use of specialists and encourages teamwork, but authority can be unclear, causing conflict and slow decisions.', src: 'aqa-a-level-business-7132-organisational-design-and-human-resource-flow-revision-notes' },
+      { n: 5, f: 'HR plan: 240 staff needed, 250 employed, labour turnover 12%. Gap?', b: 'Leavers = 12% × 250 = 30, so supply = 220 and the shortfall is 20. Close it by recruiting, retraining, redeploying, raising productivity or using overtime.', src: 'aqa-a-level-business-7132-organisational-design-and-human-resource-flow-revision-notes' },
     ]),
     ...sub('human-resource-management-aqa-alevel-business', 'making-human-resource-decisions-improving-motivation-and-engagement-aqa-alevel-business', '3.6.4', [
       { n: 1, f: 'Hackman and Oldham: core job characteristics and psychological states', b: 'Skill variety, task identity and task significance → experienced meaningfulness.\nAutonomy → experienced responsibility for outcomes.\nFeedback → knowledge of results.' },
       { n: 2, f: 'Taylor, Maslow and Herzberg in one line each', b: 'Taylor: people work mainly for pay; simple tasks, supervision, output-based pay.\nMaslow: satisfy whichever of the five levels is still unmet.\nHerzberg: hygiene factors prevent dissatisfaction; motivators create satisfaction.' },
       { n: 3, f: 'Financial methods of motivation and the main risk of each', b: 'Piece rate: quality falls. Commission: pressure on customers. Salary: weak link to effort. Performance-related pay: unfair or poorly set targets.' },
+      { n: 4, f: 'Job enrichment vs job rotation', b: 'Enrichment: more responsibility and challenge in a job (vertical), meeting esteem and self-actualisation needs.\nRotation: moving between jobs at the same level (horizontal); less boredom and broader skills, but no added challenge.', src: 'aqa-a-level-business-7132-motivation-and-engagement-revision-notes' },
+      { n: 5, f: 'Basic pay £1,200 plus 5% commission on sales above £20,000. Pay on sales of £36,000?', b: 'Commission = 5% × (36,000 − 20,000) = £800, so pay = £1,200 + £800 = £2,000. Commission is a strong sales incentive but can encourage hard selling and gives unstable income.', src: 'aqa-a-level-business-7132-motivation-and-engagement-revision-notes' },
     ]),
     ...sub('human-resource-management-aqa-alevel-business', 'making-human-resource-decisions-improving-employer-employee-relations-aqa-alevel-business', '3.6.5', [
       { n: 1, f: 'Trade union vs works council', b: 'Trade union: independent of the employer; represents members and bargains on pay and conditions.\nWorks council: employee and management representatives inside the business who share information and consult.' },
@@ -297,6 +309,8 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 1, f: 'ROCE and gearing', b: 'Capital employed = total equity + non-current liabilities.\nROCE = operating profit ÷ capital employed × 100.\nGearing = non-current liabilities ÷ capital employed × 100.' },
       { n: 2, f: 'Operating profit £54k; equity £300k; non-current liabilities £100k. ROCE and gearing?', b: 'Capital employed £400k. ROCE = 54 ÷ 400 × 100 = 13.5%. Gearing = 100 ÷ 400 × 100 = 25.0%.' },
       { n: 3, f: 'Receivables days, payables days and inventory turnover', b: 'Receivables days = receivables ÷ revenue × 365.\nPayables days = payables ÷ cost of sales × 365.\nInventory turnover = cost of sales ÷ inventories (times a year).' },
+      { n: 4, f: 'Current ratio: formula and warning signs', b: 'Current assets ÷ current liabilities, written x : 1. Below 1 warns of a risk of not meeting short-term debts; far above 2 suggests idle assets.', src: 'aqa-a-level-business-7132-internal-position-financial-ratio-analysis-revision-notes' },
+      { n: 5, f: 'Limits of financial ratio analysis', b: 'Ratios are historic and the balance sheet shows one date; accounting policies and industries differ; ratios give no reasons and ignore non-financial factors; and one ratio on its own can mislead.', src: 'aqa-a-level-business-7132-internal-position-financial-ratio-analysis-revision-notes' },
     ]),
     ...sub('analysing-the-strategic-position-of-a-business-aqa-alevel-business', 'analysing-the-existing-internal-position-of-a-business-to-assess-strengths-and-weaknesses-overall-performance-aqa-alevel-business', '3.7.3', [
       { n: 1, f: 'SWOT: value and weakness', b: 'Internal strengths and weaknesses; external opportunities and threats. Useful for organising evidence, but it is only a list, subjective and quickly dated. Rank the points and reach a choice.' },
@@ -396,6 +410,7 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Lewin\'s force field analysis: method', b: 'List driving forces (for the change) and restraining forces (against), score each, total each side and find the net score. Then reduce the strongest restrainers or strengthen drivers. Scores are subjective.' },
       { n: 3, f: 'Kotter and Schlesinger: four reasons for resistance to change', b: 'Parochial self-interest; misunderstanding; low tolerance of change; different assessments of the situation.' },
       { n: 4, f: 'Kotter and Schlesinger: six ways of overcoming resistance', b: 'Education and communication; participation and involvement; facilitation and support; negotiation and agreement; manipulation and co-optation; explicit and implicit coercion (fast but damages trust).' },
+      { n: 5, f: 'Delayering: 100 operatives, span of control widened from 5 to 10. Saving at £40,000 per manager?', b: 'Span 5: 20 + 4 + 1 = 25 managers. Span 10: 10 + 1 = 11. Reduction 14, saving £560,000, but remaining managers carry heavier workloads and promotion routes shrink.', src: 'aqa-a-level-business-7132-managing-change-revision-notes' },
     ]),
     ...sub('managing-strategic-change-aqa-alevel-business', 'managing-organisational-culture-aqa-alevel-business', '3.10.2', [
       { n: 1, f: 'Handy\'s four cultures', b: 'Power: one person or small group controls. Role: rules, procedures and defined jobs. Task: teams built around projects and expertise. Person: individuals matter most.' },
@@ -416,6 +431,7 @@ export const DECK_AQA_A_LEVEL_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Emergent strategy', b: 'Grows from day-to-day decisions and responses; flexible, uses front-line knowledge; may lack direction.', src: CHG },
       { n: 3, f: 'Strategic drift', b: 'Strategy slowly moves out of line with the environment, often after success. Causes: complacency, strong culture, slow monitoring.', src: CHG },
       { n: 4, f: 'Contingency planning', b: 'Ready responses to possible shocks. Faster reaction, less panic; costs time and cannot cover everything.', src: CHG },
+      { n: 5, f: 'Divorce of ownership and control, and corporate governance', b: 'In a large company the shareholders who own it are not the managers who control it, so managers may chase their own aims. Corporate governance (board structure, independent non-executive directors, committees, transparency, shareholder votes) tries to reduce the gap.', src: CHG },
     ]),
   ],
 };

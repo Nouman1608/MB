@@ -222,7 +222,7 @@ r = √63.66... = 7.98 cm (3 s.f.)
 
 <!-- marlbridge-diagram:math-b75-sector-area-fraction-of-circle -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b75-sector-area-fraction-of-circle.svg" aria-label="Open full-size diagram: math-b75-sector-area-fraction-of-circle"><img src="/public/images/learning/mathematics/math-b75-sector-area-fraction-of-circle.svg" width="1528" height="940" alt="A sector with r=8 cm and θ=135° is 135/360=3/8 of the circle. Its area is 3/8×π×8²=24π≈75.4 cm²." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b75-sector-area-fraction-of-circle.svg" aria-label="Open full-size diagram: math-b75-sector-area-fraction-of-circle"><img src="/images/learning/mathematics/math-b75-sector-area-fraction-of-circle.svg" width="1528" height="940" alt="A sector with r=8 cm and θ=135° is 135/360=3/8 of the circle. Its area is 3/8×π×8²=24π≈75.4 cm²." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>A sector with r=8 cm and θ=135° is 135/360=3/8 of the circle. Its area is 3/8×π×8²=24π≈75.4 cm². Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b75-sector-area-fraction-of-circle -->

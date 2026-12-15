@@ -130,6 +130,10 @@ Subject: Your free trial class: a change
 
 ## Privacy and retention
 
-The request lives only in the two emails; the site stores no copy. It is used only to
-respond (see `/legal/privacy/`). Delete threads for families who do not continue, in line
-with the privacy policy.
+The request lives in the two emails and, once the portal connection is switched on (D-570),
+as an admission in the school's portal (Admissions, source `web-mb/...`). The website itself
+keeps no personal data. It is used only to respond (see `/legal/privacy/`). Delete threads
+and admissions for families who do not continue, in line with the privacy policy.
+
+On the portal, an unanswered website enquiry shows on Today until its status is changed from
+New to Contacted.

@@ -17,6 +17,9 @@
  * telecommunications, population and employment) were added on 2026-11-08,
  * written from the 2059 revision notes and study guides for those sections;
  * statistics on those cards are approximate and dated, as on the pages.
+ * On 2026-12-13 every Paper 1 Key Question (KQ1 to KQ16) was brought to at
+ * least five cards, the new cards written from the three Paper 1 section
+ * revision notes, which are tagged to every Key Question.
  *
  * Not tiered. Plain text only (see types.ts).
  */
@@ -56,6 +59,9 @@ const IND = 'o-level-pakistan-studies-industrial-development-revision-notes';
 const TRD = 'o-level-pakistan-studies-trade-revision-notes';
 const TRN = 'o-level-pakistan-studies-transport-and-telecommunications-revision-notes';
 const POP = 'o-level-pakistan-studies-population-and-employment-revision-notes';
+const CHB = 'cambridge-o-level-pakistan-studies-2059-cultural-historical-background-revision-notes';
+const EMG = 'o-level-pakistan-studies-emergence-of-pakistan-1906-47-revision-notes';
+const NAT = 'o-level-pakistan-studies-nationhood-1947-99-revision-notes';
 
 export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
   boardSlug: 'cambridge',
@@ -66,7 +72,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
   syllabusCode: '2059',
   syllabusSeries: '2026',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // Paper 1 The History and Culture of Pakistan
     ...subKq('cultural-historical-background-2059', [
@@ -80,6 +86,21 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 8, k: 4, f: 'What did Sir Syed Ahmad Khan (1817–98) contribute?', b: 'He founded the Muhammadan Anglo-Oriental school at Aligarh in 1875 (a college from 1877), promoted modern scientific education with Islamic values, wrote The Causes of the Indian Revolt, and advanced the Two Nation Theory.' },
       { n: 9, k: 4, f: 'What is the Two Nation Theory?', b: 'The idea that Hindus and Muslims are two distinct nations, with different religions, cultures, laws and histories, and therefore need separate political arrangements.' },
       { n: 10, k: 1, f: 'Why were the pre-1857 reform movements important to the Pakistan Movement?', b: 'They show that Muslim political and religious consciousness came before British policy, rather than simply being a reaction to it.' },
+      { n: 11, k: 2, f: 'What was the Doctrine of Lapse, and which states were annexed under it?', b: 'A policy of Lord Dalhousie (1848–56): a dependent state without a natural male heir passed to the Company. Satara, Jhansi and Nagpur were annexed this way, angering Indian rulers.', src: CHB },
+      { n: 12, k: 2, f: 'Exam trap: was Awadh annexed under the Doctrine of Lapse?', b: 'No. Awadh was annexed in 1856 for alleged misgovernment, not under the Doctrine of Lapse. The Punjab was annexed in 1849 after the Anglo-Sikh wars.', src: CHB },
+      { n: 13, k: 2, f: 'Why was the East India Company able to expand its power in India?', b: 'Weak and divided Indian rulers, disciplined armies with modern weapons, the revenue of Bengal, subsidiary alliances, annexation under the Doctrine of Lapse or for “misgovernment”, and the defeat of the Sikhs.', src: CHB },
+      { n: 14, k: 3, f: 'Where did the War of Independence begin, and how did it spread?', b: 'Sepoys mutinied at Meerut in May 1857, marched on Delhi and proclaimed Bahadur Shah Zafar their leader. Fighting spread to Lucknow, Kanpur, Jhansi and Awadh. Delhi was retaken in September 1857 and Lucknow in March 1858.', src: CHB },
+      { n: 15, k: 3, f: 'Why did the War of Independence of 1857–58 fail?', b: 'Fighting was confined to the north and centre, many rulers (the Nizam of Hyderabad, the Sikh princes) stayed loyal, there was no single leader or plan, and the British had better weapons, discipline, the telegraph and loyal Sikh, Gurkha and Punjabi troops.', src: CHB },
+      { n: 16, k: 3, f: 'What did Queen Victoria’s Proclamation of 1858 promise?', b: 'No further annexations of Indian states, no interference in Indian religion, and government posts open to Indians. It followed the Government of India Act 1858, under which the Governor-General became Viceroy.', src: CHB },
+      { n: 17, k: 4, f: 'What was the Hindi-Urdu Controversy?', b: 'A Hindu campaign, beginning at Benares in 1867, to replace Urdu in the Persian script with Hindi in Devanagari as the official language. It led Sir Syed to state that Hindus and Muslims were separate nations.', src: CHB },
+      { n: 18, k: 4, f: 'Why did Sir Syed advise Muslims to stay out of Congress?', b: 'Congress (founded 1885) wanted majority-rule elections, in which Hindus would outvote Muslims. He believed Muslims should instead protect their own interests and rebuild trust with the British.', src: CHB },
+      { n: 19, k: 4, f: 'Exam trap: did Sir Syed Ahmad Khan demand a separate Muslim state?', b: 'No. He wanted Muslim interests protected within British India. Also do not confuse him with Syed Ahmad Barelvi, who led the Jihad Movement against the Sikhs.', src: CHB },
+      { n: 20, k: 5, f: 'Why was Urdu chosen as Pakistan’s national language?', b: 'It was a symbol of Muslim identity in the Pakistan Movement, its Persian-Arabic script and vocabulary linked it to Islam, it had a rich literature, it was not the language of one province, and it was already a link language in West Pakistan.', src: CHB },
+      { n: 21, k: 5, f: 'What are the advantages of Urdu as the national language?', b: 'It unites people from different provinces, gives Pakistan one national identity, and provides a common language for government, education and the media.', src: CHB },
+      { n: 22, k: 5, f: 'What were the disadvantages of making Urdu the national language?', b: 'It was the first language of only a small proportion of people, Bengali speakers in East Pakistan resented it (protesters were killed in Dhaka in 1952), regional cultures felt undervalued, and English still dominated government.', src: CHB },
+      { n: 23, k: 5, f: 'How has Sindhi been promoted since 1947?', b: 'Through the Sindhi Adabi Board, teaching in Sindh’s schools, celebration of the poetry of Shah Abdul Latif Bhitai, and the Sindh Language Bill of 1972, which made Sindhi official in Sindh alongside Urdu.', src: CHB },
+      { n: 25, k: 1, f: 'Why did Shah Waliullah write to Ahmad Shah Abdali, and with what result?', b: 'He asked Abdali to defend Muslims against the Marathas. Abdali defeated them at the Battle of Panipat in 1761, weakening the Marathas, but then returned to Afghanistan, leaving a power vacuum.', src: CHB },
+      { n: 24, k: 5, f: 'How have Pushto, Balochi and Punjabi been promoted since 1947?', b: 'Pushto: the Pushto Academy, University of Peshawar (1955). Balochi: the Balochi Academy, Quetta (1961). Punjabi, with the most speakers, is used in literature, film and broadcasting and taught at university, but has least official support.', src: CHB },
     ]),
     ...subKq('emergence-of-pakistan-2059', [
       { n: 1, k: 6, f: 'What was the Simla Deputation (1906)?', b: 'A group of Muslim leaders led by the Aga Khan who met the Viceroy, Lord Minto, in October 1906 to ask for separate electorates and safeguards for Muslims.' },
@@ -93,6 +114,20 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 9, k: 9, f: 'What was the Lahore Resolution (23 March 1940)?', b: 'The Muslim League’s demand for independent states in the Muslim-majority areas of north-west and east India, later called the Pakistan Resolution.' },
       { n: 10, k: 9, f: 'What was the 3 June Plan (1947)?', b: 'Mountbatten’s plan for the partition of British India into two dominions, India and Pakistan. The Radcliffe Award drew the boundaries, and Pakistan became independent on 14 August 1947.' },
       { n: 11, k: 10, f: 'Why did Jinnah change from “ambassador of Hindu–Muslim unity” to leader of the demand for Pakistan?', b: 'Congress rule in the provinces and the failure of constitutional guarantees to protect Muslim interests convinced him that a separate state was necessary.' },
+      { n: 12, k: 7, f: 'What was the Hijrat Movement (1920)?', b: 'As part of the Khilafat protest, many Muslims migrated from India to Afghanistan. Afghanistan then closed its border, and the migrants, who had sold or left their property, returned to economic hardship.', src: EMG },
+      { n: 13, k: 7, f: 'Why did the Khilafat Movement fail?', b: 'Delegations to Britain were rejected (1920), the Hijrat brought hardship, the Moplah uprising (1921) damaged Hindu–Muslim trust, Gandhi suspended Non-Cooperation after Chauri Chaura (1922), and Turkey abolished the caliphate in 1924.', src: EMG },
+      { n: 14, k: 7, f: 'Why did Muslims feel let down by Gandhi in 1922?', b: 'After violence at Chauri Chaura he called off the Non-Cooperation Movement, which the Khilafat leaders had joined. Muslims felt Congress had abandoned their cause and lost trust in it.', src: EMG },
+      { n: 15, k: 7, f: 'What impact did the Khilafat Movement have on Indian Muslims?', b: 'It mobilised ordinary Muslims politically on a mass scale and produced new leaders, but it also left them distrustful of Congress, and the Hijrat caused economic hardship.', src: EMG },
+      { n: 16, k: 8, f: 'Why was the Simon Commission (1927) boycotted?', b: 'All its members were British, with no Indian on it. Indian parties boycotted it, and Indians were challenged to write their own constitution, which led to the Nehru Report of 1928.', src: EMG },
+      { n: 17, k: 8, f: 'What was the Communal Award (1932)?', b: 'A British decision, made after the three Round Table Conferences (1930–32) failed to agree on minorities, that kept separate electorates for Muslims and other minorities.', src: EMG },
+      { n: 18, k: 8, f: 'What did the Government of India Act 1935 introduce, and what followed in 1937?', b: 'Provincial autonomy. In the 1937 provincial elections Congress won most provinces and the Muslim League did poorly. The planned all-India federation was never introduced.', src: EMG },
+      { n: 19, k: 9, f: 'What did the Cripps Mission (1942) offer, and how was it received?', b: 'Dominion status for India after the Second World War. Both Congress and the Muslim League rejected it, and Congress launched the Quit India Movement in August 1942, after which its leaders were jailed.', src: EMG },
+      { n: 20, k: 9, f: 'Why did the Simla Conference (1945) fail?', b: 'Wavell’s conference broke down over who should nominate the Muslim members of the proposed Executive Council: Jinnah insisted that only the Muslim League could nominate them.', src: EMG },
+      { n: 21, k: 9, f: 'Why did the Cabinet Mission Plan (1946) fail?', b: 'It proposed a weak centre with three groups of provinces. The League accepted, but Nehru said Congress would not be bound by the grouping, so the League withdrew and called Direct Action Day (16 August 1946), followed by communal violence.', src: EMG },
+      { n: 22, k: 10, f: 'What were Jinnah’s main contributions to the Pakistan Movement?', b: 'The Lucknow Pact (1916), the Fourteen Points (1929), leading the League again from the mid-1930s, the 1940 Resolution, the 1945–46 election victory, and negotiating with Cripps, Gandhi, Wavell, the Cabinet Mission and Mountbatten.', src: EMG },
+      { n: 23, k: 10, f: 'How did Rahmat Ali’s idea differ from Iqbal’s?', b: 'Iqbal (1930) proposed a Muslim state in north-west India. Rahmat Ali, a Cambridge student, wanted complete separation in his pamphlet “Now or Never” (1933), but he had little political influence.', src: EMG },
+      { n: 25, k: 6, f: 'Why were the Partition of Bengal (1905) and its reversal (1911) important to Muslims?', b: 'Curzon’s partition created a Muslim-majority province of East Bengal, which Muslims welcomed and Hindus protested against. Its reversal in 1911 made Muslims feel the British could not be relied on.', src: EMG },
+      { n: 24, k: 10, f: 'Apart from the Allahabad Address, how did Allama Iqbal help the Pakistan Movement?', b: 'As a poet-philosopher he inspired Muslims with a sense of their identity, and he urged Jinnah to lead the Muslims. He died in 1938, before the Lahore Resolution.', src: EMG },
     ]),
     ...subKq('nationhood-1947-99-2059', [
       { n: 1, k: 11, f: 'What was the refugee problem Pakistan faced in 1947?', b: 'Several million people crossed the border amid terrible violence, needing food, shelter and work. A Ministry of Refugees and Rehabilitation set up camps and allocated evacuee property, but resources were far too small.' },
@@ -105,6 +140,26 @@ export const DECK_CAMBRIDGE_O_LEVEL_PAKISTAN_STUDIES: FlashcardDeck = {
       { n: 8, k: 14, f: 'What were Zulfiqar Ali Bhutto’s main policies (1971–77)?', b: 'The 1973 Constitution, the Simla Agreement with India (1972), nationalisation of major industries and banks, and land reforms.' },
       { n: 9, k: 14, f: 'How did General Zia-ul-Haq come to power, and what was his main policy?', b: 'He overthrew Bhutto in a military coup in July 1977 and pursued Islamisation, including the Hudood Ordinances (1979).' },
       { n: 10, k: 15, f: 'What happened in Pakistan in May 1998 and October 1999?', b: 'May 1998: Pakistan carried out nuclear tests at Chagai, after India’s tests. October 1999: General Pervez Musharraf removed Prime Minister Nawaz Sharif in a military coup.' },
+      { n: 11, k: 12, f: 'Compare the 1956, 1962 and 1973 Constitutions', b: '1956: Islamic Republic, parliamentary, Urdu and Bengali national languages. 1962: presidential, with Basic Democracies as the electoral college. 1973: parliamentary federal system, Islam the state religion, Muslim President and Prime Minister.', src: NAT },
+      { n: 12, k: 12, f: 'What was One Unit?', b: 'The 1955 merger of the provinces of West Pakistan into a single province. It was resented in Sindh, Balochistan and the Frontier, and Yahya Khan ended it in 1970.', src: NAT },
+      { n: 13, k: 12, f: 'What weakened political stability between 1951 and 1958?', b: 'Liaquat Ali Khan’s assassination (1951), Ghulam Muhammad’s dismissal of Nazimuddin (1953) and dissolution of the Constituent Assembly (1954), frequent changes of prime minister, and martial law in October 1958.', src: NAT },
+      { n: 14, k: 13, f: 'Why did the language dispute alienate East Pakistan?', b: 'Bengali was the majority language, but Urdu was chosen as the national language. Protesters were killed in Dhaka in February 1952, and Bengali became a national language only in the 1956 Constitution.', src: NAT },
+      { n: 15, k: 13, f: 'What political and economic grievances did East Pakistan have against the West?', b: 'Political domination by West Pakistan, economic disparity between the two wings, an army and civil service recruited mainly from the West, and slow relief after the 1970 cyclone.', src: NAT },
+      { n: 16, k: 13, f: 'What did Sheikh Mujib’s Six Points (1966) demand?', b: 'Wide autonomy for East Pakistan: the federal government would keep only defence and foreign affairs, while the provinces would control taxation, their own foreign-exchange earnings and a militia, with safeguards against capital leaving the East.' },
+      { n: 17, k: 13, f: 'When and how did the 1971 war in East Pakistan end?', b: 'With the surrender of Pakistani forces in Dhaka on 16 December 1971, after India intervened militarily in December. It ended the conflict that began with military action in East Pakistan in March 1971.', src: NAT },
+      { n: 18, k: 14, f: 'Why was Zulfiqar Ali Bhutto removed from power in 1977?', b: 'The opposition accused him of rigging the March 1977 election, and mass protests followed. Resentment of his rule, including his use of the Federal Security Force, added to the crisis, and General Zia removed him in July 1977.', src: NAT },
+      { n: 19, k: 14, f: 'Which Islamisation measures did Zia introduce besides the Hudood Ordinances?', b: 'Zakat and ushr (Islamic taxes on wealth and farm produce), the Federal Shariat Court, and Shariat Benches in the courts to judge whether laws agreed with Islam.', src: NAT },
+      { n: 20, k: 14, f: 'What was the Lahore Islamic Summit (1974)?', b: 'A meeting of leaders of Muslim countries hosted by Zulfiqar Ali Bhutto in Lahore. It raised Pakistan’s standing in the Muslim world, and Pakistan recognised Bangladesh at the time of the summit.', src: NAT },
+      { n: 21, k: 15, f: 'Which governments held power from 1988 to 1999, and how did each end?', b: 'Benazir Bhutto 1988–90 (dismissed); Nawaz Sharif 1990–93 (dismissed, restored, then resigned); Benazir Bhutto 1993–96 (dismissed by President Leghari); Nawaz Sharif 1997–99 (removed by General Musharraf).', src: NAT },
+      { n: 22, k: 15, f: 'What was the Eighth Amendment, and why did it matter in the 1990s?', b: 'Introduced under Zia in 1985, it gave the president power to dismiss the National Assembly and the prime minister. It was used against elected governments in the 1990s until the Thirteenth Amendment (1997) removed it.', src: NAT },
+      { n: 23, k: 15, f: 'What problems did Pakistan’s governments face throughout the 1990s?', b: 'Inflation, unemployment, corruption charges, tension with India over Kashmir, IMF pressure and devaluation of the rupee, and the threat of dismissal by the president.', src: NAT },
+      { n: 24, k: 15, f: 'Apart from the nuclear tests, what marked Nawaz Sharif’s governments?', b: 'Privatisation of state industries, the BCCI collapse and loss of US aid in his first term, the Thirteenth Amendment (1997), and in 1999 the Lahore Declaration with India followed by the Kargil conflict.', src: NAT },
+      { n: 25, k: 16, f: 'Which alliances did Pakistan join and leave between 1954 and 1989?', b: 'It joined SEATO (1954) and CENTO (1955) with the USA and UK, left SEATO in 1972 and CENTO in 1979, then joined the Non-Aligned Movement. It left the Commonwealth in 1972 and rejoined in 1989.', src: NAT },
+      { n: 26, k: 16, f: 'What have been the main stages of Pakistan’s relations with India since 1947?', b: 'Wars in 1947–48, 1965 and 1971, with Kashmir the central dispute; the Simla Agreement (1972); nuclear rivalry; and the Lahore Declaration of 1999.', src: NAT },
+      { n: 27, k: 16, f: 'What were the main issues in Pakistan’s relations with Afghanistan to 1999?', b: 'The Pakhtoonistan dispute over the frontier, then the Soviet invasion of 1979, which brought millions of refugees into Pakistan and large amounts of US aid.', src: NAT },
+      { n: 28, k: 16, f: 'How would you describe Pakistan’s relations with China?', b: 'A close partnership, in contrast with Pakistan’s cool relations with the USSR during the Cold War. The Karakoram Highway linking the two countries is its best-known symbol.', src: NAT },
+      { n: 30, k: 11, f: 'What happened to the princely states of Junagadh and Hyderabad in 1947–48?', b: 'Neither joined Pakistan. India occupied Junagadh in 1947 and annexed Hyderabad after military action in September 1948. Exam trap: do not describe Hyderabad’s accession as peaceful.', src: NAT },
+      { n: 29, k: 16, f: 'How did Pakistan become a nuclear power?', b: 'Its nuclear programme began in 1972; India tested a nuclear device in 1974; Pakistan carried out its own tests in May 1998. Pakistan has stayed outside the Non-Proliferation Treaty (NPT).', src: NAT },
     ]),
 
     // Paper 2 The Environment of Pakistan

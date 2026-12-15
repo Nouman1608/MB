@@ -36,6 +36,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { MATRIX } from '../src/data/academic/matrix.ts';
+import { resourceSpecification } from '../src/utils/academic/syllabus-points.ts';
 import { SYLLABUSES } from '../src/data/academic/syllabuses.ts';
 import { SYLLABUS_TOPICS } from '../src/data/academic/syllabus-topics.ts';
 import { SUBJECTS } from '../src/data/academic/subjects.ts';
@@ -120,6 +121,8 @@ for (const v of SYLLABUS_TOPICS) addCode(`${v.boardSlug}|${v.qualificationSlug}|
 const officialUrlByCombo = new Map(SYLLABUSES.filter((s) => s.officialUrl).map((s) => [`${s.boardSlug}|${s.qualificationSlug}|${s.subjectSlug}`, s.officialUrl]));
 
 const topicIndex = new Map();
+const revisedByCombo = new Map(SYLLABUSES.filter((s) => s.revisedEdition)
+  .map((s) => [`${s.boardSlug}|${s.qualificationSlug}|${s.subjectSlug}`, s]));
 const sourceByCombo = new Map();
 for (const s of SYLLABUS_TOPICS) {
   if (s.status === 'future') continue;
@@ -378,7 +381,12 @@ for (const d of docs) {
     reviewedDate,
     eligibleReviewers: reviewStatus === 'review-pending' ? eligible : [],
     specCheck,
-    officialSourceUrl: v?.specSourceUsed || combos.map((c) => sourceByCombo.get(c)).find(Boolean) || '',
+    officialSourceUrl: v?.specSourceUsed || combos.map((c) => {
+      const revised = revisedByCombo.get(c);
+      return revised && codes.includes(revised.code)
+        ? resourceSpecification(revised, scalar(fm, 'syllabusSeries')).officialUrl
+        : sourceByCombo.get(c);
+    }).find(Boolean) || '',
     structuralValidation: structural,
     structuralIssues: [...fails, ...warns],
     academicContent: academic,

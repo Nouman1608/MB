@@ -104,7 +104,7 @@ Rearrangement (A) homes in on α = 1.7625 to 4 decimal places. Rearrangement (B)
 
 <!-- marlbridge-diagram:math-b67-cobweb-fixed-point-iteration -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b67-cobweb-fixed-point-iteration.svg" aria-label="Open full-size diagram: math-b67-cobweb-fixed-point-iteration"><img src="/public/images/learning/mathematics/math-b67-cobweb-fixed-point-iteration.svg" width="1528" height="940" alt="For g(x)=∛(9−2x), starting x₁=1.5 produces 1.8171, 1.7507, 1.7650… and approaches α≈1.7625. The cobweb alternates across the fixed point; source gives |g′(α)|≈0.215&lt;1." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b67-cobweb-fixed-point-iteration.svg" aria-label="Open full-size diagram: math-b67-cobweb-fixed-point-iteration"><img src="/images/learning/mathematics/math-b67-cobweb-fixed-point-iteration.svg" width="1528" height="940" alt="For g(x)=∛(9−2x), starting x₁=1.5 produces 1.8171, 1.7507, 1.7650… and approaches α≈1.7625. The cobweb alternates across the fixed point; source gives |g′(α)|≈0.215&lt;1." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>For g(x)=∛(9−2x), starting x₁=1.5 produces 1.8171, 1.7507, 1.7650… and approaches α≈1.7625. The cobweb alternates across the fixed point; source gives |g′(α)|≈0.215&lt;1. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b67-cobweb-fixed-point-iteration -->

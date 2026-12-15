@@ -28,7 +28,7 @@ This page is a guide to Cambridge O Level Economics (2281) past papers for the J
 
 Cambridge publishes recent papers, mark schemes, examiner reports and grade thresholds on the syllabus's past-papers page; older series are available to schools through the School Support Hub.
 
-Use the three documents together. Sit the paper under timed conditions first. Then mark it with the mark scheme, which shows what earned credit. Finally, read the examiner report (or our notes below) to see why other candidates lost marks on the same questions. The papers below were set on earlier editions of the 2281 syllabus. The current edition is for exams in 2026 only, and Cambridge has published a new 2281 syllabus for 2027 to 2029. Check the syllabus version on the paper's front cover against the current syllabus before you rely on a question.
+Use the three documents together. Sit the paper under timed conditions first. Then mark it with the mark scheme, which shows what earned credit. Finally, read the examiner report (or our notes below) to see why other candidates lost marks on the same questions. The papers below were set on earlier editions of the 2281 syllabus. For exams in 2027, 2028 or 2029, check each question against the [Cambridge 2281 syllabus for 2027–2029](https://www.cambridgeinternational.org/Images/718206-2027-2029-syllabus.pdf). The 2026 syllabus applied only to exams in that year.
 
 ## Series index
 

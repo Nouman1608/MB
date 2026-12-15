@@ -148,7 +148,7 @@ For this unit, x is an angle in degrees, and you are expected to recognise and s
 
 <!-- marlbridge-diagram:math-b79-ocr-cosine-key-graph -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b79-ocr-cosine-key-graph.svg" aria-label="Open full-size diagram: math-b79-ocr-cosine-key-graph"><img src="/public/images/learning/mathematics/math-b79-ocr-cosine-key-graph.svg" width="1528" height="940" alt="Cosine graph over 0° to 360° with maximum, zeros, minimum, period and range labeled." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b79-ocr-cosine-key-graph.svg" aria-label="Open full-size diagram: math-b79-ocr-cosine-key-graph"><img src="/images/learning/mathematics/math-b79-ocr-cosine-key-graph.svg" width="1528" height="940" alt="Cosine graph over 0° to 360° with maximum, zeros, minimum, period and range labeled." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Cosine graph over 0° to 360° with maximum, zeros, minimum, period and range labeled.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b79-ocr-cosine-key-graph -->

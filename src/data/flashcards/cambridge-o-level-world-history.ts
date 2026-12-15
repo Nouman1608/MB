@@ -124,7 +124,7 @@ export const DECK_CAMBRIDGE_O_LEVEL_WORLD_HISTORY: FlashcardDeck = {
       { n: 1, f: 'What were the Yalta (February 1945) and Potsdam (July–August 1945) conferences?', b: 'Wartime conferences of the Allied leaders that agreed to divide Germany into zones. By Potsdam, with Truman replacing Roosevelt, disagreement over Germany and Eastern Europe was growing.' },
       { n: 2, f: 'What was the “Iron Curtain” speech?', b: 'Churchill’s speech at Fulton, Missouri (March 1946), saying an iron curtain had descended across Europe, dividing the Soviet-controlled East from the West.' },
       { n: 3, f: 'What were the Truman Doctrine and the Marshall Plan (1947)?', b: 'The Truman Doctrine pledged US support to countries resisting communism. The Marshall Plan gave economic aid to rebuild Europe so that communism would be less attractive.' },
-      { n: 4, f: 'What was the Berlin Blockade (1948–49)?', b: 'The USSR cut road, rail and canal links to West Berlin. The West supplied the city by air (the Berlin Airlift) until the blockade was lifted in May 1949. NATO was formed in April 1949.' },
+      { n: 4, f: 'What was the Berlin Blockade (1948–49)?', b: 'The USSR cut road, rail and canal links to West Berlin. The West supplied the city by air (the Berlin Airlift). The blockade was lifted in May 1949, and the flights continued to September 1949. NATO was formed in April 1949.' },
       { n: 5, f: 'What are the three main historical views on who caused the Cold War?', b: 'Traditional: Soviet expansionism. Revisionist: US economic and nuclear pressure. Post-revisionist: mutual misunderstanding and mistrust on both sides.' },
     ]),
     ...sub(B, 'containment-communism-2147', '2.5', [

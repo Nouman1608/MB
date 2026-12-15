@@ -212,7 +212,7 @@ This is also the reason rates scale with the interval in section 3. A count over
 
 <!-- marlbridge-diagram:math-b64-oxfordaqa-poisson-independent-sum-faults -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b64-oxfordaqa-poisson-independent-sum-faults.svg" aria-label="Open full-size diagram: math-b64-oxfordaqa-poisson-independent-sum-faults"><img src="/public/images/learning/mathematics/math-b64-oxfordaqa-poisson-independent-sum-faults.svg" width="1528" height="940" alt="Two independent sensor sets with Poisson rates 1.4 and 2.2 per day feed into a total Poisson rate 3.6; the chance of exactly five faults is 0.1377." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b64-oxfordaqa-poisson-independent-sum-faults.svg" aria-label="Open full-size diagram: math-b64-oxfordaqa-poisson-independent-sum-faults"><img src="/images/learning/mathematics/math-b64-oxfordaqa-poisson-independent-sum-faults.svg" width="1528" height="940" alt="Two independent sensor sets with Poisson rates 1.4 and 2.2 per day feed into a total Poisson rate 3.6; the chance of exactly five faults is 0.1377." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Two independent sensor sets with Poisson rates 1.4 and 2.2 per day feed into a total Poisson rate 3.6; the chance of exactly five faults is 0.1377.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b64-oxfordaqa-poisson-independent-sum-faults -->

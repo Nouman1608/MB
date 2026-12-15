@@ -156,7 +156,7 @@ On a velocity-time graph the vertical axis is speed (or velocity). A horizontal 
 
 <!-- marlbridge-diagram:math-b60-oxfordaqa-train-velocity-time-area -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b60-oxfordaqa-train-velocity-time-area.svg" aria-label="Open full-size diagram: math-b60-oxfordaqa-train-velocity-time-area"><img src="/public/images/learning/mathematics/math-b60-oxfordaqa-train-velocity-time-area.svg" width="1528" height="940" alt="Velocity-time graph rises from rest to 20 m/s in 40 s, stays constant for 100 s, then returns to zero in 60 s; triangle and rectangle areas total 3,000 m in 200 s." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b60-oxfordaqa-train-velocity-time-area.svg" aria-label="Open full-size diagram: math-b60-oxfordaqa-train-velocity-time-area"><img src="/images/learning/mathematics/math-b60-oxfordaqa-train-velocity-time-area.svg" width="1528" height="940" alt="Velocity-time graph rises from rest to 20 m/s in 40 s, stays constant for 100 s, then returns to zero in 60 s; triangle and rectangle areas total 3,000 m in 200 s." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Velocity-time graph rises from rest to 20 m/s in 40 s, stays constant for 100 s, then returns to zero in 60 s; triangle and rectangle areas total 3,000 m in 200 s.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b60-oxfordaqa-train-velocity-time-area -->

@@ -88,7 +88,7 @@ Worked answers may be "not applicable" only when the page has no questions, answ
   "findings": "<what you found, or 'no errors'>",
   "corrections": [],
   "approval": "<approved | approved-after-corrections | changes-requested>",
-  "evidence": "<where the approval is evidenced, e.g. the owner's report in a project session, an email date or the teacher's note; no signed copy needed (D-561)>",
+  "evidence": "<where the approval is evidenced, e.g. the owner's report in a project session, an email date or the teacher's note; no signed copy needed (D-572)>",
   "contentSha256": "1e0a36a5473da04e27efd72ed51c94d10ced68090f57475ef83528545ece268a"
 }
 ```

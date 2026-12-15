@@ -42,7 +42,7 @@ export const DECK_OXFORDAQA_IGCSE_PHYSICS: FlashcardDeck = {
   syllabusCode: '9203',
   syllabusSeries: 'For exams May/June 2018 onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'iftikhar-azeemi', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Forces and their effects
@@ -340,6 +340,7 @@ export const DECK_OXFORDAQA_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'Why does fusion need very high temperature and pressure?', b: 'Both nuclei are positive and repel. High temperature makes them move fast and high pressure keeps them close, so the repulsion is overcome and they can fuse.' },
       { n: 3, f: 'Where does fusion release energy naturally?', b: 'In stars.' },
       { n: 4, f: 'Fission vs fusion', b: 'Fission: a large nucleus splits, after absorbing a neutron; used in reactors.\nFusion: light nuclei join, once repulsion is overcome; happens in stars.' },
+      { n: 5, f: 'Complete the fusion equation ²₁H + ³₁H → ⁴₂He + ?', b: 'A neutron, ¹₀n. Mass numbers: 2 + 3 = 5 and 5 − 4 = 1. Atomic numbers: 1 + 1 = 2 and 2 − 2 = 0. Mass number balances, but the actual mass falls slightly and becomes energy.' },
     ]),
 
     // 8 Space physics

@@ -183,7 +183,7 @@ The cos x case follows the same steps from cos(x + h) = cos x cos h − sin x si
 
 <!-- marlbridge-diagram:math-b61-power-rule-roots-reciprocals -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b61-power-rule-roots-reciprocals.svg" aria-label="Open full-size diagram: math-b61-power-rule-roots-reciprocals"><img src="/public/images/learning/mathematics/math-b61-power-rule-roots-reciprocals.svg" width="1528" height="940" alt="The source rewrites (x²+3)/√x as x^(3/2)+3x^(−1/2), then differentiates to (3/2)x^(1/2)−(3/2)x^(−3/2). At x=4, this is 3−3/16=45/16." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/mathematics/math-b61-power-rule-roots-reciprocals.svg" aria-label="Open full-size diagram: math-b61-power-rule-roots-reciprocals"><img src="/images/learning/mathematics/math-b61-power-rule-roots-reciprocals.svg" width="1528" height="940" alt="The source rewrites (x²+3)/√x as x^(3/2)+3x^(−1/2), then differentiates to (3/2)x^(1/2)−(3/2)x^(−3/2). At x=4, this is 3−3/16=45/16." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>The source rewrites (x²+3)/√x as x^(3/2)+3x^(−1/2), then differentiates to (3/2)x^(1/2)−(3/2)x^(−3/2). At x=4, this is 3−3/16=45/16. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b61-power-rule-roots-reciprocals -->

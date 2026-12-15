@@ -31,6 +31,7 @@ const diagSyllabuses = new Set(DIAGNOSTIC_SETS.map((d) => d.code)).size;
 // The flashcard numbers come from the deck registry, like the diagnostic count above.
 const cardCount = FLASHCARD_DECKS.reduce((n, d) => n + d.cards.length, 0);
 const subjects = await getSubjects();
+const SUBJECT_PREVIEW_COUNT = 8;
 const withResources = (await Promise.all(subjects.map(async (s) => ((await resourcesForSubject(s.id)).length > 0 ? s : null)))).filter((s): s is NonNullable<typeof s> => !!s);
 
 const actions = [
@@ -76,13 +77,12 @@ const actions = [
     <nav aria-labelledby="home-subjects-label" class="mt-8 border-t border-rule pt-6">
       <p id="home-subjects-label" class="m-0 mb-3 text-small text-ink">Know your subject but not your exam board? Start with the subject:</p>
       <ul class="m-0 flex list-none flex-wrap gap-x-4 gap-y-2 p-0 text-small">
-        {/* D-438: the first 8 subjects on phones; the rest stay in the page for wider screens. */}
-        {withResources.map((s, i) => (
-          <li class:list={['m-0', i >= 8 && 'max-sm:hidden']}><a href={routes.subject(s.id)} class="inline-flex min-h-11 items-center text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 sm:min-h-0">{s.data.title}</a></li>
+        {withResources.slice(0, SUBJECT_PREVIEW_COUNT).map((s) => (
+          <li class="m-0"><a href={routes.subject(s.id)} class="inline-flex min-h-11 items-center text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 sm:min-h-0">{s.data.title}</a></li>
         ))}
       </ul>
       <p class="m-0 mt-4 flex flex-wrap gap-x-6 gap-y-2 text-small">
-        {withResources.length > 8 && <a href={routes.subjects} class="inline-flex min-h-11 items-center font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 sm:hidden">All {withResources.length} subjects</a>}
+        {withResources.length > SUBJECT_PREVIEW_COUNT && <a href={routes.subjects} class="inline-flex min-h-11 items-center font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 sm:hidden">All {withResources.length} subjects</a>}
         <a href={routes.resources} class="inline-flex min-h-11 items-center font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 sm:min-h-0">All study resources</a>
       </p>
     </nav>

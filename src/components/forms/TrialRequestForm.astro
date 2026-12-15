@@ -58,6 +58,10 @@ import { TRIAL_SOURCES } from '../../../functions/_lib/enquiry-validation';
 import { DIAL_CODES, DIAL_OTHER } from '../../../functions/_lib/dial-codes';
 import LazyTurnstile from './LazyTurnstile.astro';
 import { whatsappHref } from '../../utils/contact/whatsapp';
+import { TRIAL_FORM_RESOURCES } from '../../data/checklist-invites';
+import { AP_COURSES } from '../../data/ap/frameworks';
+import { topicsFor } from '../../data/academic/syllabus-topics';
+import { tierSchemeFor, TIER_NAMES } from '../../utils/practice/question-tier';
 
 const BOARDS = [
   { value: 'not-sure', label: 'Not sure' },
@@ -70,14 +74,16 @@ const BOARDS = [
   { value: 'college-board', label: 'College Board (AP)' },
 ];
 const PROGRAM_TO_QUAL: Record<string, string> = {
-  igcse: 'igcse', 'o-levels': 'o-level', 'a-levels': 'a-level', gcse: 'gcse', ib: 'ib-dp', ap: 'ap', ielts: 'ielts',
+  igcse: 'igcse', 'o-levels': 'o-level', 'a-levels': 'a-level', gcse: 'gcse', 'ib-myp': 'ib-myp', 'ib-dp': 'ib-dp', ap: 'ap', ielts: 'ielts', sat: 'sat',
 };
 
 // Taught courses only, used to pre-fill the typed subject from a link.
 const courses = Object.fromEntries(activeOnly().filter(offersClasses).map((c) => {
   const code = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.code;
-  const qual = c.qualification.startsWith('IB ') ? c.qualification : c.qualification;
-  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, wa: `${qual.startsWith('IB ') ? qual : `${c.board} ${qual}`} ${c.subject}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
+  const qual = c.qualification;
+  const scheme = topicsFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.tiered && tierSchemeFor(c.boardSlug, c.qualificationSlug);
+  const tiers = scheme ? [TIER_NAMES[scheme].lower, TIER_NAMES[scheme].upper] : undefined;
+  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { tiers, q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, wa: `${qual.startsWith('IB ') ? qual : `${c.board} ${qual}`} ${c.subject}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
 }));
 const teachers = Object.fromEntries((await getAuthors()).filter((a) => a.data.entityType === 'person' && a.data.subjectsTaught.length > 0).map((a) => [a.id, a.data.name]));
 // D-311: 'Other countries' is a pricing row (USD), not a country; de-duplicated.
@@ -102,7 +108,8 @@ const countryByDial = Object.fromEntries(DIAL_CODES
 // link matched the build-time allow-list, the script below also names that
 // course (authored data only, never what the visitor typed; D-149).
 const WA_FROM = 'Free trial class page';
-const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
+const apSubjects = Object.fromEntries(AP_COURSES.map(c => [c.slug, c.officialName]));
+const data = JSON.stringify({ courses, apSubjects, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
 const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-small font-medium text-ink';
@@ -111,14 +118,18 @@ const labelCls = 'text-small font-medium text-ink';
   <script type="application/json" data-trial-data set:html={data} />
   <input type="hidden" name="enquiryKind" value="trial" />
   <input type="hidden" name="source" value="trial-page" data-trial-source />
+  <input type="hidden" name="studyPage" value="" data-trial-study />
   <input type="hidden" name="course" value="" data-trial-course />
   <input type="hidden" name="qualification" value="" data-trial-qualification />
   <input type="hidden" name="teacher" value="" data-trial-teacher />
   <input type="hidden" name="availability" value="" data-trial-availability />
+  <input type="hidden" name="resourceId" value="" data-trial-resource />
+  <input type="hidden" name="placement" value="" data-trial-placement />
   <div aria-hidden="true" class="pointer-events-none absolute start-0 top-0 h-px w-px overflow-hidden whitespace-nowrap opacity-0 [clip-path:inset(50%)]">
     <label for="trial-website">Website</label><input type="text" id="trial-website" name="website" tabindex={-1} autocomplete="off" />
   </div>
 
+  <h2 data-trial-resource-heading hidden class="m-0 -mb-4 text-title font-semibold leading-snug text-navy-800"></h2>
   <p data-trial-context hidden class="m-0 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-small text-navy-800"></p>
 
   {/* D-407 -- GA4: 3 of 15 visitors who left this form went to WhatsApp from
@@ -141,13 +152,13 @@ const labelCls = 'text-small font-medium text-ink';
     <fieldset id="trial-programme" class="m-0 border-0 p-0 sm:col-span-2">
       <legend class={`mb-2 p-0 ${labelCls}`}>What is the trial class for?</legend>
       <div class="flex flex-wrap gap-2">
-        {[['subjects', 'School subjects'], ['ielts', 'IELTS']].map(([v, l]) => (
+        {[['subjects', 'School subjects'], ['ielts', 'IELTS'], ['sat', 'SAT']].map(([v, l]) => (
           <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
             <input type="radio" name="programme" value={v} checked={v === 'subjects'} data-trial-programme class="h-4 w-4" />{l}
           </label>
         ))}
       </div>
-      <p data-trial-ielts-note hidden class="m-0 mt-1.5 text-label text-ink-mute">IELTS has no exam board or subject to choose, so those questions are skipped.</p>
+      <p data-trial-exam-note hidden class="m-0 mt-1.5 text-label text-ink-mute">You can add your target score or test date in the message below.</p>
     </fieldset>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-subject" class={labelCls}>Subjects<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
@@ -161,8 +172,22 @@ const labelCls = 'text-small font-medium text-ink';
       </select>
       <p id="trial-board-err" data-error-for="board" hidden class="m-0 text-label text-error"></p>
     </div>
+    <div hidden data-tier-field class="sm:col-span-2">
+      <label for="trial-tier" class={labelCls}>Exam tier (optional)</label>
+      <select id="trial-tier" disabled name="tier" class={`mt-1.5 w-full ${field}`}>
+        <option value="">Not sure yet</option>
+      </select>
+    </div>
+    <div hidden data-ib-level class="sm:col-span-2">
+      <label for="trial-ib-level" class={labelCls}>Which IB programme?</label>
+      <select id="trial-ib-level" class={`mt-1.5 w-full ${field}`}>
+        <option value="">Not sure yet</option>
+        <option value="ib-myp">Middle Years Programme (MYP)</option>
+        <option value="ib-dp">Diploma Programme (DP)</option>
+      </select>
+    </div>
     <fieldset id="trial-format" tabindex="-1" class="m-0 border-0 p-0 sm:col-span-2" aria-describedby="trial-format-err">
-      <legend class={`mb-2 p-0 ${labelCls}`}>Group classes or one-to-one?</legend>
+      <legend class={`mb-2 p-0 ${labelCls}`}>Class format</legend>
       <div class="flex flex-wrap gap-2">
         {[['help-me-decide', 'Help me decide'], ['group', `Group (up to ${PRICING_TERMS.maxGroupSize}, fee per month)`], ['one-to-one', 'One-to-one (fee per class)']].map(([v, l]) => (
           <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
@@ -170,7 +195,7 @@ const labelCls = 'text-small font-medium text-ink';
           </label>
         ))}
       </div>
-      <p class="m-0 mt-1.5 text-label text-ink-mute">Group fees are per subject, per month; one-to-one fees are per class. <a href="/pricing/" class="underline decoration-teal-500 underline-offset-2">See fees</a>.</p>
+      <p class="m-0 mt-1.5 text-label text-ink-mute"><span data-format-note aria-live="polite">Group fees are per subject, per month. One-to-one fees are per class.</span> <a href="/pricing/" class="underline decoration-teal-500 underline-offset-2">See fees</a>.</p>
       <p id="trial-format-err" data-error-for="format" hidden class="m-0 mt-1.5 text-label text-error"></p>
     </fieldset>
   </fieldset>
@@ -215,8 +240,8 @@ const labelCls = 'text-small font-medium text-ink';
       </div>
     </details>
     <details class="sm:col-span-2" data-message>
-      <summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
-      <label for="trial-message" class="sr-only">Message</label>
+      <summary data-trial-message-summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
+      <label for="trial-message" data-trial-message-label class="sr-only">Message</label>
       <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
     </details>
   </fieldset>
@@ -253,13 +278,16 @@ const labelCls = 'text-small font-medium text-ink';
 
 <script>
   import { submitEnquiry } from '../../utils/forms/submit';
+  import { individualTrial, programmeBoard, isStudyPage } from '../../../functions/_lib/trial-selection';
   import { whatsappHref } from '../../utils/contact/whatsapp';
 
   interface Data {
-    courses: Record<string, { q: string; b: string; label: string; wa: string; hub: string }>;
+    courses: Record<string, { q: string; b: string; label: string; wa: string; hub: string; tiers?: string[] }>;
+    apSubjects: Record<string, string>;
     teachers: Record<string, string>;
     programToQual: Record<string, string>;
     sources: string[];
+    resources: Record<string, { course: string; heading: string; format: string; messageLabel: string; messagePlaceholder: string }>;
     dialByCountry: Record<string, string>;
     countryByDial: Record<string, string>;
     wa: { number: string; from: string };
@@ -281,28 +309,19 @@ const labelCls = 'text-small font-medium text-ink';
     const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
     const phoneCountry = form.querySelector<HTMLSelectElement>('[data-trial-phone-country]')!;
 
-    // ---- D2 (audit round 3): "IELTS" skips the subjects and exam board ----
-    // The two questions are hidden and disabled (so they are not sent), and
-    // the hidden qualification says ielts. "School subjects" brings them back.
+    // SAT and IELTS requests skip the school subject and board fields.
     const programmeRadios = [...form.querySelectorAll<HTMLInputElement>('[data-trial-programme]')];
-    const ieltsNote = form.querySelector<HTMLElement>('[data-trial-ielts-note]')!;
-    const isIelts = () => programmeRadios.some((r) => r.checked && r.value === 'ielts');
-    let qualBeforeIelts = '';
+    const examNote = form.querySelector<HTMLElement>('[data-trial-exam-note]')!;
+    const selectedExam = () => programmeRadios.find((r) => r.checked && r.value !== 'subjects')?.value;
+    const ibLevel = form.querySelector<HTMLSelectElement>('#trial-ib-level')!;
     const applyProgramme = () => {
-      const ielts = isIelts();
+      const exam = selectedExam();
       form.querySelectorAll<HTMLElement>('[data-trial-school-only]').forEach((el) => {
-        el.hidden = ielts;
-        el.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((c) => { c.disabled = ielts; });
+        el.hidden = !!exam;
+        el.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((c) => { c.disabled = !!exam; });
       });
-      ieltsNote.hidden = !ielts;
-      if (ielts) {
-        if (qualIn.value !== 'ielts') qualBeforeIelts = qualIn.value;
-        qualIn.value = 'ielts';
-      } else if (qualIn.value === 'ielts') {
-        qualIn.value = qualBeforeIelts;
-      }
+      examNote.hidden = !exam;
     };
-    programmeRadios.forEach((r) => r.addEventListener('change', applyProgramme));
 
     // ---- D-466: the Country field pre-selects the calling code until the
     // visitor chooses a code themselves ----
@@ -333,6 +352,15 @@ const labelCls = 'text-small font-medium text-ink';
     const params = new URLSearchParams(window.location.search);
     const notes: string[] = [];
     const courseId = params.get('course') ?? '';
+    const apSlug = params.get('apCourse') ?? '';
+    const apName = !courseId && params.get('program') === 'ap' && has(data.apSubjects, apSlug) ? data.apSubjects[apSlug] : '';
+    const study = params.get('study') ?? '';
+    const studyPage = isStudyPage(study) ? study : '';
+    form.querySelector<HTMLInputElement>('[data-trial-study]')!.value = studyPage;
+    if (apName) {
+      subject.value = apName;
+      notes.push(apName);
+    }
     if (has(data.courses, courseId)) {
       const c = data.courses[courseId];
       subject.value = c.label;
@@ -340,19 +368,17 @@ const labelCls = 'text-small font-medium text-ink';
       courseIn.value = courseId;
       qualIn.value = c.q;
       notes.push(c.label);
-      // The WhatsApp links name the allow-listed course (authored data, D-149).
-      const wa = whatsappHref(data.wa.number, { interest: c.wa, from: data.wa.from });
-      form.querySelectorAll<HTMLAnchorElement>('a[data-trial-whatsapp], a[data-trial-whatsapp-success]').forEach((a) => { a.href = wa; });
     } else {
       const program = params.get('program') ?? '';
       if (has(data.programToQual, program)) qualIn.value = data.programToQual[program];
+      board.value = program === 'ib' ? 'ib' : programmeBoard(qualIn.value) || 'not-sure';
       // D2: a link for IELTS opens the form on "IELTS".
-      if (qualIn.value === 'ielts') {
-        const r = programmeRadios.find((x) => x.value === 'ielts');
+      if (['sat', 'ielts'].includes(qualIn.value)) {
+        const r = programmeRadios.find((x) => x.value === qualIn.value);
         if (r) r.checked = true;
       }
     }
-    applyProgramme();
+    if (board.value === 'ib') ibLevel.value = qualIn.value;
     const teacher = params.get('teacher') ?? '';
     const prefBox = form.querySelector<HTMLElement>('[data-trial-teacher-pref]')!;
     if (has(data.teachers, teacher)) {
@@ -371,7 +397,7 @@ const labelCls = 'text-small font-medium text-ink';
     // Plain text only, length-capped, letters/digits/basic punctuation; it is
     // written into the message box as text (never as HTML) and can be edited.
     const topic = (params.get('topic') ?? '').trim();
-    if (topic && topic.length <= 120 && /^[\p{L}\p{N} ,.'&()\-–:\/]+$/u.test(topic)) {
+    if (topic && topic.length <= 120 && /^[\p{L}\p{M}\p{N}\p{P}\p{Sm} ]+$/u.test(topic) && !/[<>]/.test(topic)) {
       const msg = form.querySelector<HTMLTextAreaElement>('#trial-message');
       if (msg && !msg.value) {
         msg.value = `Topic I'd like help with: ${topic}`;
@@ -386,17 +412,145 @@ const labelCls = 'text-small font-medium text-ink';
       if (r) r.checked = true;
     }
     const src = params.get('source') ?? '';
+    const markets: Record<string, string> = {
+      uae: 'United Arab Emirates', qatar: 'Qatar', malaysia: 'Malaysia', singapore: 'Singapore',
+      oman: 'Oman', uk: 'United Kingdom', pakistan: 'Pakistan',
+    };
+    const market = params.get('market') || '';
+    if (src === 'region' && has(markets, market) && !countryIn.value) {
+      countryIn.value = markets[market];
+      countryIn.dispatchEvent(new Event('change'));
+    }
     if (data.sources.includes(src)) sourceIn.value = src;
     else if (teacherIn.value) sourceIn.value = 'teacher';
+
+    // ---- Checklist invitations (owner brief, 11 Dec 2026) ----
+    // Only a link with an allow-listed ?resource_id=, the resource's own
+    // ?course= and source=resource gets the checklist heading and defaults;
+    // every other link to this form behaves as before. The resource id and
+    // placement (top / bottom) are posted with the request and stay with it
+    // whatever the visitor changes below. ?format= still wins over the default.
+    const resourceId = params.get('resource_id') ?? '';
+    const resource = has(data.resources ?? {}, resourceId) ? data.resources[resourceId] : null;
+    const fromResource = Boolean(resource && resource.course === courseId && src === 'resource');
+    if (resource && fromResource) {
+      form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value = resourceId;
+      const placement = params.get('placement') ?? '';
+      if (placement === 'top' || placement === 'bottom') form.querySelector<HTMLInputElement>('[data-trial-placement]')!.value = placement;
+      const h = form.querySelector<HTMLElement>('[data-trial-resource-heading]')!;
+      h.textContent = resource.heading;
+      h.hidden = false;
+      if (fmt !== 'group' && fmt !== 'one-to-one') {
+        const r = form.querySelector<HTMLInputElement>(`input[name="format"][value="${resource.format}"]`);
+        if (r) r.checked = true;
+      }
+      // The existing optional message field, opened and asked as the topic question.
+      const det = form.querySelector<HTMLDetailsElement>('details[data-message]');
+      const msg = form.querySelector<HTMLTextAreaElement>('#trial-message');
+      if (det && msg) {
+        det.open = true;
+        form.querySelector<HTMLElement>('[data-trial-message-summary]')!.textContent = `${resource.messageLabel} (optional)`;
+        form.querySelector<HTMLElement>('[data-trial-message-label]')!.textContent = resource.messageLabel;
+        msg.placeholder = resource.messagePlaceholder;
+      }
+      notes.length = 0;
+      // (formatVal() is declared further down, so read the radio directly here.)
+      ctx.textContent = form.querySelector<HTMLInputElement>('input[name="format"]:checked')?.value === 'one-to-one'
+        ? 'We have filled in the course and one-to-one for you; you can change the format or anything else below. After you send this, we confirm the trial time with you.'
+        : 'We have filled in the course for you; you can change anything below. After you send this, we confirm the trial time with you.';
+      ctx.hidden = false;
+    }
     if (notes.length) {
       ctx.textContent = `You're asking about a free trial class for ${notes.join(' ')}. You can change anything below.`;
       ctx.hidden = false;
     }
-    // If the student retypes the subjects, the pre-filled course no longer applies.
-    const prefilled = subject.value;
-    subject.addEventListener('input', () => {
-      if (subject.value.trim() !== prefilled) { courseIn.value = ''; }
+    const formats = [...form.querySelectorAll<HTMLInputElement>('input[name="format"]')];
+    const formatNote = form.querySelector<HTMLElement>('[data-format-note]')!;
+    const normalNote = formatNote.textContent;
+    const original = has(data.courses, courseId) ? data.courses[courseId] : null;
+    const tier = form.querySelector<HTMLSelectElement>('#trial-tier')!;
+    if (original?.tiers) {
+      for (const name of original.tiers) tier.add(new Option(name, name));
+      const requested = params.get('tier');
+      if (requested === 'core' || requested === 'extended') tier.value = original.tiers[requested === 'core' ? 0 : 1];
+    }
+    const initialLevel = selectedExam() || programmeBoard(qualIn.value) ? '' : qualIn.value;
+    const genericPlaceholder = subject.placeholder;
+    let locked = false;
+    let courseCleared = false;
+    // Only authored names go into wa.me URLs. A typed subject stays private.
+    const syncSelection = () => {
+      applyProgramme();
+      const exam = selectedExam();
+      const ib = !exam && board.value === 'ib';
+      const ap = !exam && board.value === 'college-board';
+      form.querySelector<HTMLElement>('[data-ib-level]')!.hidden = !ib;
+      ibLevel.disabled = !ib;
+      subject.placeholder = ib ? 'e.g. Mathematics, Biology' : ap ? 'e.g. AP Calculus AB' : genericPlaceholder;
+      const match = !exam && original && original.b === board.value &&
+        subject.value.trim() === original.label && (!ib || original.q === ibLevel.value);
+      courseIn.value = match ? courseId : '';
+      const apMatch = ap && apName && subject.value.trim() === apName;
+      tier.disabled = !match || !original.tiers;
+      form.querySelector<HTMLElement>('[data-tier-field]')!.hidden = tier.disabled;
+      if (tier.disabled) tier.value = '';
+      qualIn.value = exam || (ib ? ibLevel.value : ap ? 'ap' :
+        match ? original.q : !original ? initialLevel : '');
+      const individual = !exam && individualTrial(board.value, courseIn.value, subject.value);
+      for (const radio of formats) {
+        radio.disabled = individual && radio.value !== 'one-to-one';
+        radio.closest('label')!.style.display = radio.disabled ? 'none' : '';
+        if (individual) radio.checked = radio.value === 'one-to-one';
+        else if (locked) radio.checked = radio.value === 'help-me-decide';
+      }
+      locked = individual;
+      formatNote.textContent = individual ? 'This course is taught one-to-one only. Fees are per class.' : normalNote;
+      const programmeName = exam?.toUpperCase() || (ib ? (ibLevel.value === 'ib-myp' ? 'IB MYP' :
+        ibLevel.value === 'ib-dp' ? 'IB Diploma' : 'IB') : ap ? 'AP' : '');
+      const link = whatsappHref(data.wa.number, {
+        interest: match ? original.wa : apMatch ? apName : programmeName, about: 'about a free trial class', from: data.wa.from,
+      });
+      form.querySelectorAll<HTMLAnchorElement>('a[data-trial-whatsapp], a[data-trial-whatsapp-success]').forEach(a => { a.href = link; });
+      if (!courseCleared && ((original && !match) || (apName && !apMatch) || (exam && topic))) {
+        courseCleared = true;
+        ctx.hidden = true;
+        form.querySelector<HTMLElement>('[data-trial-resource-heading]')!.hidden = true;
+        const msg = form.querySelector<HTMLTextAreaElement>('#trial-message')!;
+        if (topic && msg.value === `Topic I'd like help with: ${topic}`) msg.value = '';
+        if (fromResource) {
+          form.querySelector<HTMLElement>('[data-trial-message-summary]')!.textContent = 'Additional information (optional)';
+          form.querySelector<HTMLElement>('[data-trial-message-label]')!.textContent = 'Additional information';
+          msg.placeholder = '';
+        }
+      }
+      if (original && !match) {
+        teacherIn.value = '';
+        prefBox.hidden = true;
+      }
+    };
+    const clearPrefill = () => {
+      if (subject.value.trim() === original?.label || subject.value.trim() === apName) subject.value = '';
+      if (original) {
+        teacherIn.value = '';
+        prefBox.hidden = true;
+      }
+    };
+    board.addEventListener('change', () => {
+      clearPrefill();
+      ibLevel.value = '';
+      syncSelection();
     });
+    ibLevel.addEventListener('change', () => {
+      if (original && original.q !== ibLevel.value) clearPrefill();
+      syncSelection();
+    });
+    programmeRadios.forEach(r => r.addEventListener('change', () => {
+      teacherIn.value = '';
+      prefBox.hidden = true;
+      syncSelection();
+    }));
+    subject.addEventListener('input', syncSelection);
+    syncSelection();
 
     // ---- D-407 analytics: where the form is abandoned ----
     // GA4 (6 Sep-7 Oct 2026): 21 visitors started this form, 6 sent it, 3 left
@@ -426,8 +580,8 @@ const labelCls = 'text-small font-medium text-ink';
       });
     };
     let abandonReported = false;
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') reportAbandon(); });
-    window.addEventListener('pagehide', reportAbandon);
+    // Changing tabs or opening WhatsApp does not end the booking session.
+    window.addEventListener('pagehide', (event) => { if (!event.persisted) reportAbandon(); });
 
     // ---- validation and submit ----
     const setError = (name: string, message: string | null) => {
@@ -443,7 +597,7 @@ const labelCls = 'text-small font-medium text-ink';
     // compulsory. An empty one gets a red * on its label plus a message. Board
     // and format start on "Not sure" / "Help me decide"; email is checked only if given.
     const rules: [string, () => string, () => string | null][] = [
-      ['subject', () => (isIelts() ? 'ielts' : val('subject')), () => (isIelts() || val('subject') ? null : 'Please type your subjects, for example "A Level Maths, IGCSE Chemistry".')],
+      ['subject', () => (selectedExam() ?? val('subject')), () => (selectedExam() || val('subject') ? null : 'Please type your subjects, for example "A Level Maths, IGCSE Chemistry".')],
       ['name', () => val('name'), () => (val('name') ? null : 'Please enter your name.')],
       ['email', () => val('email'), () => (!val('email') || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email')) ? null : 'Please enter a valid email address.')],
       ['phone', () => val('phone'), () => (!phoneOk(val('phone')) ? 'Please enter your phone or WhatsApp number.'
@@ -473,7 +627,8 @@ const labelCls = 'text-small font-medium text-ink';
     let sent = false;
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (sent) return;
+      if (sent || button.disabled) return;
+      syncSelection();
       tried = true;
       const first = validate();
       if (first) {
@@ -486,7 +641,12 @@ const labelCls = 'text-small font-medium text-ink';
       button.disabled = true;
       status.className = 'text-small text-ink-mute';
       status.textContent = 'Sending…';
-      const result = await submitEnquiry('trial', new FormData(form));
+      const payload = new FormData(form);
+      // Keep the confirmation and WhatsApp handoff aligned with the request in flight.
+      const controls = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement | HTMLButtonElement>('input:enabled, select:enabled, textarea:enabled, button:enabled')];
+      controls.forEach(control => { control.disabled = true; });
+      const result = await submitEnquiry('trial', payload);
+      controls.forEach(control => { control.disabled = false; });
       if (result.ok) {
         sent = true;
         status.className = 'sr-only';
@@ -497,11 +657,12 @@ const labelCls = 'text-small font-medium text-ink';
         const dl = panel.querySelector<HTMLElement>('[data-trial-summary]')!;
         const boardLabel = board.selectedOptions[0]?.textContent ?? '';
         const fmtLabel = form.querySelector<HTMLInputElement>('input[name="format"]:checked')?.closest('label')?.textContent?.trim() ?? '';
-        const ielts = isIelts();
+        const exam = selectedExam();
         const rows: [string, string][] = [
-          ['Programme', ielts ? 'IELTS' : ''],
-          ['Subjects', ielts ? '' : subject.value.trim()],
-          ['Exam board', ielts ? '' : boardLabel],
+          ['Programme', exam?.toUpperCase() || (board.value === 'ib' ? ibLevel.selectedOptions[0]?.textContent || 'IB' : board.value === 'college-board' ? 'AP' : '')],
+          ['Subjects', exam ? '' : subject.value.trim()],
+          ['Exam tier', tier.disabled ? '' : tier.value],
+          ['Exam board', exam ? '' : boardLabel],
           ['Group or one-to-one', fmtLabel],
           ['Teacher preference', teacherIn.value ? `${data.teachers[teacherIn.value]} (a preference, not yet confirmed)` : ''],
         ];
@@ -519,10 +680,10 @@ const labelCls = 'text-small font-medium text-ink';
         const course = courseIn.value && has(data.courses, courseIn.value) ? data.courses[courseIn.value] : null;
         const a = document.createElement('a');
         a.className = 'underline decoration-teal-500 underline-offset-2';
-        if (course && !ielts) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
+        if (course && !exam) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
         else { a.href = '/diagnostics/'; a.textContent = '10-minute diagnostics'; }
         // The diagnostics are for school subjects, so an IELTS request gets no "while you wait" link.
-        if (ielts) next.replaceChildren();
+        if (exam) next.replaceChildren();
         else next.replaceChildren('While you wait, you can use our ', a, '. They are free, with no sign-up.');
         panel.hidden = false;
         panel.focus();
@@ -530,7 +691,13 @@ const labelCls = 'text-small font-medium text-ink';
         (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'generate_lead', {
           enquiry_kind: 'trial',
           trial_source: sourceIn.value || 'trial-page',
+          ...(studyPage ? { study_section: studyPage.split('/')[1].toLowerCase() } : {}),
           format: formatVal() || 'help-me-decide',
+          // Checklist invitations: authored ids only (never the topic typed in the message).
+          ...(form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value ? {
+            resource_id: form.querySelector<HTMLInputElement>('[data-trial-resource]')!.value,
+            placement: form.querySelector<HTMLInputElement>('[data-trial-placement]')!.value || 'unknown',
+          } : {}),
         });
         form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('input, select, textarea').forEach((i) => { i.disabled = true; });
         return;

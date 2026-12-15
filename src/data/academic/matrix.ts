@@ -308,10 +308,6 @@ const BASE_MATRIX: readonly Combination[] = [
     // through its final exam series in 2026; from 2027 it is replaced (same
     // qualification lineage, new code and shortened name) by 7081 "Cambridge
     // O Level Business". Recorded as 7115 since 2026 is the current year.
-    // No accounting code here: Learners Academy's own nav does not list
-    // Accounting at O Level (only at IGCSE and A Level; Cambridge does also
-    // offer an O Level Accounting 7707, but that is board-only evidence, not
-    // la-course evidence, so accounting is deliberately absent from this row).
     codes: {
       chemistry: '5070', mathematics: '4024', physics: '5054', biology: '5090',
       business: '7115', economics: '2281',
@@ -356,17 +352,11 @@ const BASE_MATRIX: readonly Combination[] = [
     notes: `${OWNER_TEACHES_ALL} Edexcel International GCSE — genuinely IGCSE, unlike AQA.`,
   }),
 
-  // Owner request in chat, 2026-10-25 (D-431): "complete all resources for
-  // accounting for all levels and boards". Two Accounting qualifications that
-  // exist at the board but were not on the site are added as free resources
-  // only (classesOffered: false -- Learners Academy's own course list does not
-  // include them, so no classes or enrolment are offered).
   ...rows('cambridge', 'o-level', ['accounting'], {
     boardOfferingStatus: 'ACTIVE', marlbridgeStatus: 'ACTIVE', evidence: 'board',
     source: 'https://www.cambridgeinternational.org/Images/718213-2027-2029-syllabus.pdf -- Cambridge O Level Accounting 7707 syllabus for 2027, 2028 and 2029 (Version 1), read in full 2026-10-25',
     codes: { accounting: '7707' },
-    notes: 'Owner request in chat 2026-10-25: resources for Accounting at every level and board. Cambridge offers O Level Accounting 7707; its subject content is word-for-word the same as IGCSE Accounting 0452 for 2027-2029 (compared section by section 2026-10-25), so the 0452 resources are tagged to both. Free resources only: Learners Academy does not list Accounting at O Level, so no classes are offered.',
-    classesOffered: false,
+    notes: 'Owner confirmed on 2026-12-12 that Marlbridge and Learners Academy both teach Cambridge O Level Accounting 7707. Resources shared with IGCSE Accounting 0452 cover the same subject content for 2027-2029.',
   }),
   ...rows('edexcel', 'igcse', ['accounting'], {
     boardOfferingStatus: 'ACTIVE', marlbridgeStatus: 'ACTIVE', evidence: 'board',

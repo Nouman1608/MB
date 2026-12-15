@@ -47,7 +47,7 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
   syllabusCode: '4PH1',
   syllabusSeries: 'Issue 4',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hassan', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Forces and motion
@@ -55,6 +55,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'SI units of speed, acceleration, force and gravitational field strength', b: 'Speed: metre/second (m/s).\nAcceleration: metre/second² (m/s²).\nForce: newton (N).\nGravitational field strength: newton/kilogram (N/kg).' },
       { n: 2, f: 'Unit of the moment of a force', b: 'Newton metre (N m). (Paper 2 only)' },
       { n: 3, f: 'Unit of momentum', b: 'Kilogram metre/second (kg m/s). (Paper 2 only)' },
+      { n: 4, f: 'Show that N/kg and m/s² are the same unit', b: '1 N = 1 kg m/s², so N/kg = (kg m/s²) ÷ kg = m/s². So g = 10 N/kg also means a free-fall acceleration of 10 m/s².', src: 'edexcel-igcse-physics-4ph1-units-forces-and-motion-revision-notes' },
+      { n: 5, f: 'Convert 54 km/h to m/s', b: 'Divide by 3.6, because 1 km/h = 1000 m ÷ 3600 s. 54 ÷ 3.6 = 15 m/s. To go from m/s to km/h, multiply by 3.6.', src: 'edexcel-igcse-physics-4ph1-units-forces-and-motion-revision-notes' },
     ]),
     ...sub(T1, 'movement-and-position', '1b', [
       { n: 1, f: 'Average speed', b: 'Average speed = distance moved ÷ time taken.' },
@@ -86,6 +88,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Units of charge and current', b: 'Charge: coulomb (C). Current: ampere (A). 1 A = 1 C/s.' },
       { n: 2, f: 'Units of voltage and resistance', b: 'Voltage: volt (V); 1 V = 1 J/C. Resistance: ohm (Ω).' },
       { n: 3, f: 'Units of energy and power', b: 'Energy: joule (J). Power: watt (W); 1 W = 1 J/s. Time in seconds (s).' },
+      { n: 4, f: 'Convert 350 mA and 4.7 kΩ to base units', b: '350 mA ÷ 1000 = 0.35 A. 4.7 kΩ × 1000 = 4700 Ω. Convert prefixes before substituting into an equation.', src: 'edexcel-igcse-physics-4ph1-units-electricity-revision-notes' },
+      { n: 5, f: 'Show that current × voltage gives watts', b: 'I × V = (C/s) × (J/C). The coulombs cancel, leaving J/s, and 1 J/s = 1 W.', src: 'edexcel-igcse-physics-4ph1-units-electricity-revision-notes' },
     ]),
     ...sub(T2, 'mains-electricity', '2b', [
       { n: 1, f: 'a.c. vs d.c.', b: 'Mains is alternating current (a.c.), reversing direction periodically. Cells and batteries supply direct current (d.c.), flowing one way only.' },
@@ -111,6 +115,7 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 2, f: 'How does rubbing two insulators charge them?', b: 'Electrons are transferred. The surface that loses electrons becomes positive; the one that gains electrons becomes negative. Charge is not created. (Paper 2 only)' },
       { n: 3, f: 'Forces between charges', b: 'Like charges repel; unlike charges attract. (Paper 2 only)' },
       { n: 4, f: 'Uses and dangers of electrostatic charge', b: 'Uses: photocopiers, inkjet printers.\nDanger: sparks while fuelling aircraft or tankers, so fuelling equipment is designed to dissipate static. (Paper 2 only)' },
+      { n: 5, f: 'Why is a charged balloon attracted to a neutral wall?', b: 'Electrons in the wall move slightly, so the near side of the wall gets the opposite charge to the balloon. Attraction to the near side is stronger than repulsion from the far side. (Paper 2 only)', src: 'edexcel-igcse-physics-4ph1-electric-charge-revision-notes' },
     ]),
 
     // 3 Waves
@@ -118,6 +123,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Unit of frequency', b: 'Hertz (Hz): one wave (oscillation) per second.' },
       { n: 2, f: 'Units of wavelength, wave speed and period', b: 'Wavelength: metre (m). Wave speed: metre/second (m/s). Period: second (s).' },
       { n: 3, f: 'Unit of the angles of incidence, reflection and refraction', b: 'Degrees (°), measured from the normal.' },
+      { n: 4, f: 'Show that frequency × wavelength gives m/s', b: 'Hz × m = (1/s) × m = m/s, because 1 Hz is one wave per second, so 1 Hz = 1/s.', src: 'edexcel-igcse-physics-4ph1-units-waves-revision-notes' },
+      { n: 5, f: 'What is the unit of refractive index?', b: 'It has no unit: n = sin i ÷ sin r is a ratio of sines. Any refractive index is greater than 1; for glass it is about 1.5.', src: 'edexcel-igcse-physics-4ph1-units-waves-revision-notes' },
     ]),
     ...sub(T3, 'properties-of-waves', '3b', [
       { n: 1, f: 'Transverse vs longitudinal waves', b: 'Transverse: oscillations perpendicular to the direction of travel (light, water waves).\nLongitudinal: oscillations parallel to the direction of travel (sound).' },
@@ -153,6 +160,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Unit of energy and work done', b: 'Joule (J).' },
       { n: 2, f: 'Unit of power', b: 'Watt (W). 1 W = 1 J/s.' },
       { n: 3, f: 'Units in kinetic energy = ½ × mass × speed²', b: 'Mass in kilograms (kg), speed in metre/second (m/s), energy in joules (J).' },
+      { n: 4, f: 'What is the unit of efficiency?', b: 'Efficiency has no unit: it is energy divided by energy (or power by power), so the units cancel. Give it as a decimal or a percentage.', src: 'edexcel-igcse-physics-4ph1-units-energy-resources-revision-notes' },
+      { n: 5, f: 'Kilowatt (kW) vs kilojoule (kJ)', b: 'A kilowatt is a unit of power: 1000 J transferred every second. A kilojoule is a unit of energy: 1000 J. They are not interchangeable; energy = power × time.', src: 'edexcel-igcse-physics-4ph1-units-energy-resources-revision-notes' },
     ]),
     ...sub(T4, 'energy-transfers', '4b', [
       { n: 1, f: 'Energy stores', b: 'Kinetic, gravitational potential, elastic potential, chemical, thermal, nuclear, magnetic, electrostatic.' },
@@ -188,6 +197,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Units of density and of pressure', b: 'Density: kilogram/metre³ (kg/m³).\nPressure: pascal (Pa); 1 Pa = 1 N/m².' },
       { n: 2, f: 'Units of temperature', b: 'Degree Celsius (°C) and kelvin (K). A change of 1 K equals a change of 1 °C.' },
       { n: 3, f: 'Unit of specific heat capacity', b: 'Joules per kilogram degree Celsius (J/kg °C). (Paper 2 only)' },
+      { n: 4, f: 'How do you convert between °C and kelvin?', b: 'Add 273 to go from °C to K, subtract 273 to go back: 27 °C = 300 K. Use kelvin whenever temperature is in a ratio, as in p₁/T₁ = p₂/T₂.', src: 'edexcel-igcse-physics-4ph1-units-solids-liquids-and-gases-revision-notes' },
+      { n: 5, f: 'Convert 50 cm² to m² and 200 cm³ to m³', b: '1 m² = 10 000 cm², so 50 cm² = 0.0050 m². 1 m³ = 1 000 000 cm³, so 200 cm³ = 2.0 × 10⁻⁴ m³.', src: 'edexcel-igcse-physics-4ph1-units-solids-liquids-and-gases-revision-notes' },
     ]),
     ...sub(T5, 'density-and-pressure', '5b', [
       { n: 1, f: 'Density equation', b: 'Density = mass ÷ volume, ρ = m/V.' },
@@ -219,6 +230,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Units of current, voltage and power used in electromagnetism', b: 'Current: ampere (A). Voltage: volt (V). Power: watt (W).' },
       { n: 2, f: 'Express 1 watt in terms of amperes and volts', b: '1 W = 1 A × 1 V, since power = current × voltage.' },
       { n: 3, f: 'Units in the ideal transformer relation Vp × Ip = Vs × Is', b: 'Voltages in volts (V), currents in amperes (A); each side is a power in watts (W).' },
+      { n: 4, f: 'What is the unit of a transformer\'s turns ratio?', b: 'It has no unit. Np/Ns is a ratio of numbers of turns, and Vp/Vs, which equals it, has the volts cancel. (Paper 2 only)', src: 'edexcel-igcse-physics-4ph1-units-magnetism-revision-notes' },
+      { n: 5, f: 'A generator supplies 4.0 A at 230 V. What is its power output?', b: 'P = I × V = 4.0 A × 230 V = 920 W. Current in amperes multiplied by voltage in volts gives power in watts.' },
     ]),
     ...sub(T6, 'magnetism', '6b', [
       { n: 1, f: 'What do magnets attract and repel?', b: 'Magnets repel and attract other magnets (like poles repel, unlike attract), and attract magnetic substances.' },
@@ -254,6 +267,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Unit of activity', b: 'The becquerel (Bq): one decay per second.' },
       { n: 2, f: 'Units for half-life', b: 'Any unit of time: seconds (s), minutes (min) or hours (h), chosen to suit the isotope.' },
       { n: 3, f: 'Which unit is used for how far radiation travels through air?', b: 'Centimetres (cm). For example, alpha particles travel only a few cm in air.' },
+      { n: 4, f: 'Activity vs count rate', b: 'Activity is the number of nuclei decaying per second, in becquerels (Bq). Count rate is the number detected per second or per minute, in counts/s or counts/min, not Bq, and is lower than the activity.', src: 'edexcel-igcse-physics-4ph1-units-radioactivity-revision-notes' },
+      { n: 5, f: '600 counts are recorded in 2.0 minutes. What is the count rate in counts per second?', b: '600 ÷ 2.0 = 300 counts/min. 300 ÷ 60 = 5.0 counts/s.', src: 'edexcel-igcse-physics-4ph1-units-radioactivity-revision-notes' },
     ]),
     ...sub(T7, 'radioactivity', '7b', [
       { n: 1, f: 'Atomic number and mass number', b: 'Atomic number: number of protons. Mass number: protons + neutrons. Nuclide notation shows the mass number above and the atomic number below the symbol.' },
@@ -286,6 +301,8 @@ export const DECK_EDEXCEL_IGCSE_PHYSICS: FlashcardDeck = {
       { n: 1, f: 'Unit of gravitational field strength', b: 'Newton/kilogram (N/kg).' },
       { n: 2, f: 'Units in orbital speed = 2π × orbital radius ÷ time period', b: 'Orbital radius in metres (m), time period in seconds (s), orbital speed in metre/second (m/s).' },
       { n: 3, f: 'Units in weight = mass × gravitational field strength', b: 'Weight in newtons (N), mass in kilograms (kg), g in N/kg.' },
+      { n: 4, f: 'How many seconds are in one day, and why convert?', b: '1 day = 24 × 3600 = 86 400 s. Periods must be in seconds and radii in metres so that orbital speed = 2πr ÷ T comes out in m/s.', src: 'edexcel-igcse-physics-4ph1-units-astrophysics-revision-notes' },
+      { n: 5, f: 'Mass vs weight: units, and which changes with location', b: 'Mass, in kilograms (kg), is the same everywhere. Weight, in newtons (N), is a gravitational force and changes with location: W = m × g, and g on the Moon is about 1.6 N/kg.', src: 'edexcel-igcse-physics-4ph1-units-astrophysics-revision-notes' },
     ]),
     ...sub(T8, 'motion-in-the-universe', '8b', [
       { n: 1, f: 'The universe, galaxies and our solar system', b: 'The universe is a large collection of billions of galaxies; a galaxy is a large collection of billions of stars. Our solar system is in the Milky Way galaxy.' },

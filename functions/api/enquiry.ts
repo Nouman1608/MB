@@ -63,9 +63,12 @@ import {
   isHoneypotTripped,
   renderEmailBody,
   renderTrialAcknowledgement,
+  attributionLabel,
   MULTI_VALUE_FIELDS,
   type EnquiryKind,
 } from '../_lib/enquiry-validation.ts';
+import { insertEnquiry, discardEnquiry, type AdmissionsDb } from '../_lib/admissions.ts';
+import { mbIntakeBody, sendToPortal, PORTAL_KINDS, type IntakeEnv } from '../_lib/portal-intake.ts';
 
 const SITE_ORIGIN = 'https://marlbridge.com';
 const MAX_BODY_BYTES = 20_000;
@@ -83,6 +86,20 @@ const ENQUIRY_SENDER = 'Marlbridge <hello@marlbridge.com>';
  * secret (an email address is a routing decision, not a credential), so
  * it is safe to keep as a plain constant rather than an env var. */
 export const ENQUIRY_RECIPIENT = 'noumanahmed1989@gmail.com';
+
+/**
+ * Checklist brief (11 Dec 2026) -- one stable reference per accepted
+ * enquiry, e.g. MB-261211-7KQ4XP: the date (UTC) plus six random characters
+ * from an alphabet without 0/O/1/I, so it can be read aloud or retyped. It
+ * goes in the staff email (subject and body) and the JSON response, so
+ * admissions can carry it into whatever records the booking.
+ */
+const ID_ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+export function newEnquiryId(now = new Date(), random: (n: number) => Uint8Array = (n) => crypto.getRandomValues(new Uint8Array(n))): string {
+  const ymd = now.toISOString().slice(2, 10).replace(/-/g, '');
+  const tail = [...random(6)].map((b) => ID_ALPHABET[b % ID_ALPHABET.length]).join('');
+  return `MB-${ymd}-${tail}`;
+}
 
 function jsonResponse(status: number, body: unknown): Response {
   return new Response(JSON.stringify(body), {
@@ -203,13 +220,15 @@ interface KVLike {
   get(key: string): Promise<string | null>;
   put(key: string, value: string, opts?: { expirationTtl?: number }): Promise<void>;
 }
-interface Env {
+interface Env extends IntakeEnv {
   TURNSTILE_SECRET_KEY?: string;
   ENQUIRY_RATE_LIMIT?: KVLike;
   RESEND_API_KEY?: string;
+  /** D-561 -- the admissions log (D1, same database as the search-demand store). */
+  DB?: AdmissionsDb;
 }
 
-export const onRequestPost = async (context: { request: Request; env: Env }): Promise<Response> => {
+export const onRequestPost = async (context: { request: Request; env: Env; waitUntil?: (work: Promise<unknown>) => void }): Promise<Response> => {
   const { request, env } = context;
 
   if (!isSameOrigin(request)) {
@@ -279,8 +298,37 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
     });
   }
 
+  const enquiryId = newEnquiryId();
+  // D-561 -- the admissions log: every trial request gets a row (no personal
+  // data) before the staff email goes, and loses it again if that email
+  // fails, so the log never holds a request the visitor was told had failed.
+  // A log failure never blocks the request: the email says it was not saved.
+  let logged: boolean | undefined;
+  if (kind === 'trial' && env.DB) {
+    try {
+      const d = result.data;
+      logged = await insertEnquiry(env.DB, {
+        enquiryId, createdAt: new Date().toISOString(), channel: 'form',
+        course: d.course, qualification: d.qualification, board: d.board, format: d.format, country: d.country,
+        source: d.source, resourceId: d.resourceId, placement: d.placement,
+        attribution: attributionLabel(d) || 'unknown',
+      });
+    } catch (err) {
+      console.error('admissions log insert failed', String((err as Error)?.message ?? err));
+      logged = false;
+    }
+  }
+  // D-570 -- the same enquiry to the portal's admissions list, after the staff email, whether or
+  // not that email went. The visitor never waits for it (waitUntil) and never sees it fail.
+  const toPortal = async (emailFailed: boolean) => {
+    if (!(PORTAL_KINDS as readonly string[]).includes(kind)) return;
+    const sending = sendToPortal(env, mbIntakeBody(kind, result.data, enquiryId, emailFailed));
+    if (context.waitUntil) context.waitUntil(sending);
+    else await sending;
+  };
   try {
-    const body = renderEmailBody(kind, result.data);
+    const body = renderEmailBody(kind, result.data, { enquiryId, logged });
+    const attribution = kind === 'trial' ? attributionLabel(result.data) : '';
     // Corrections are labelled distinctly (D-095, Flagship Dominance/Trust
     // programme) -- they have no `name` field, and the point of Section 9's
     // "distinguishable from tuition enquiries" requirement is exactly that
@@ -288,7 +336,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
     const subject = kind === 'correction'
       ? `Marlbridge correction report — ${result.data.issueType ?? 'unspecified'}`
       : kind === 'trial'
-        ? `Marlbridge trial request — ${result.data.name ?? 'unknown'}${result.data.subject ? ` — ${result.data.subject}` : ''}`
+        ? `Marlbridge trial request — ${result.data.name ?? 'unknown'}${result.data.subject ? ` — ${result.data.subject}` : ''}${attribution ? ` [${attribution}]` : ''} (${enquiryId})`
         : kind === 'schools'
           ? `Marlbridge schools interest — ${result.data.school ?? 'unknown'} (${result.data.country ?? 'unknown'})`
           : `Marlbridge enquiry — ${result.data.name ?? 'unknown'}`;
@@ -298,6 +346,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       replyTo: typeof result.data.email === 'string' ? result.data.email : undefined,
     });
   } catch {
+    if (logged && env.DB) await discardEnquiry(env.DB, enquiryId).catch(() => undefined);
+    await toPortal(true);
     return jsonResponse(502, { ok: false, message: 'Something went wrong sending your enquiry. Please try again, or email us.' });
   }
 
@@ -318,7 +368,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       acknowledged = false;
     }
   }
-  return jsonResponse(200, kind === 'trial' ? { ok: true, acknowledged } : { ok: true });
+  await toPortal(false);
+  return jsonResponse(200, kind === 'trial' ? { ok: true, acknowledged, enquiryId } : { ok: true });
 };
 
 export const onRequestGet = async (): Promise<Response> => jsonResponse(405, { ok: false, message: 'Method not allowed.' });

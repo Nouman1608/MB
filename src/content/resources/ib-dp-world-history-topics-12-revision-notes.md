@@ -18,7 +18,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -53,7 +53,7 @@ These notes condense world history topic 12 for Paper 2: the origins, developmen
 - 1946: Kennan's Long Telegram; Churchill's "iron curtain" speech.
 - March 1947: Truman Doctrine; June 1947: Marshall Plan announced; Cominform founded (September 1947).
 - February 1948: communist takeover in Czechoslovakia.
-- June 1948-May 1949: Berlin Blockade and airlift.
+- June 1948-May 1949: Berlin Blockade; the airlift ran from June 1948 to September 1949.
 - 1949: NATO (April); two German states; Soviet atomic bomb (August); People's Republic of China (October).
 
 <figure class="topic-figure">

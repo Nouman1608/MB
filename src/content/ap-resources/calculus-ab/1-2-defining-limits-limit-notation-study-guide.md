@@ -1,8 +1,9 @@
 ---
 resourceId: "mb-ap-calcab-1.2-study-guide"
 title: "Defining Limits and Using Limit Notation: Study Guide (Calculus AB 1.2)"
-seoTitle: "Calculus AB 1.2 Defining Limits and Limit Notation Guide"
+seoTitle: "1.2 Defining Limits and Limit Notation: AP Calculus AB"
 description: "Learn what a limit means, how to read and write limit notation correctly, and how one limit statement looks as a graph, a table and a formula."
+seoDescription: "1.2 Defining Limits and Using Limit Notation, AP Calculus AB: what a limit means, how to write it, and reading it from graphs, tables and formulas."
 course: "calculus-ab"
 unit: 1
 topics: ["1.2"]

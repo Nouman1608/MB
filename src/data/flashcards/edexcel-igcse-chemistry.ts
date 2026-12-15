@@ -49,7 +49,7 @@ export const DECK_EDEXCEL_IGCSE_CHEMISTRY: FlashcardDeck = {
   syllabusCode: '4CH1',
   syllabusSeries: 'Issue 3, September 2024',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'nouman-ahmed', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '4ch1-subtopics-2026-11-20',
@@ -304,11 +304,14 @@ export const DECK_EDEXCEL_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'More collisions vs more successful collisions', b: 'Only temperature and catalysts change the proportion of collisions that succeed. Concentration, pressure and surface area just make collisions more frequent.', src: PHYS },
       { n: 3, f: 'Catalyst', b: 'A substance that increases the rate of a reaction and is chemically unchanged at the end. It provides an alternative pathway with a lower activation energy; ΔH is unchanged.' },
       { n: 4, f: 'Marble chips + dilute HCl rate practical: what to measure and what to keep the same', b: 'Measure mass loss (cotton wool plug) or gas volume at regular times. Change chip size or acid concentration only; keep the mass of chips, volume of acid and temperature the same.', src: PHYS },
+      { n: 5, f: 'Comparing solid catalysts for the decomposition of hydrogen peroxide: method', b: 'Use the same volume and concentration of hydrogen peroxide and the same mass of each solid. Collect the oxygen in a gas syringe and compare the volumes produced in the same time.', src: PHYS },
     ]),
     ...sub('physical-chemistry-4ch1', 'reversible-reactions-and-equilibria-4ch1', '3c', [
       { n: 1, f: 'Heating hydrated copper(II) sulfate, then adding water to the product', b: 'Heating: blue → white (endothermic).\nAdding water: white → blue, and it gets hot (exothermic).' },
       { n: 2, f: 'Equal rates vs equal concentrations at equilibrium (Paper 2 only)', b: 'At dynamic equilibrium the forward and reverse rates are equal; the concentrations stay constant, but are not necessarily equal. It needs a sealed container.', src: PHYS },
       { n: 3, f: 'Effect of temperature, pressure and a catalyst on the position of equilibrium (Paper 2 only)', b: 'Temperature up: shifts in the endothermic direction.\nPressure up: shifts to the side with fewer moles of gas.\nCatalyst: no change in position — equilibrium is reached sooner.' },
+      { n: 4, f: 'Heating ammonium chloride in a test tube: what is seen?', b: 'The white solid disappears on heating as it decomposes into ammonia and hydrogen chloride gases: NH₄Cl ⇌ NH₃ + HCl. The white solid re-forms at the cool top of the tube.', src: PHYS },
+      { n: 5, f: 'CaCO₃(s) ⇌ CaO(s) + CO₂(g): effect of raising the pressure (Paper 2 only)', b: 'Count only moles of gas: none on the left, one (CO₂) on the right. Higher pressure moves the position to the side with fewer moles of gas, so to the left, and less CaO forms.' },
     ]),
 
     // 4 Organic chemistry (no subtopics itemised)
@@ -324,6 +327,7 @@ export const DECK_EDEXCEL_IGCSE_CHEMISTRY: FlashcardDeck = {
       { n: 2, f: 'Complete vs incomplete combustion', b: 'Complete (plenty of oxygen): CO₂ and H₂O.\nIncomplete: CO and/or C (soot). CO is poisonous: it reduces the blood’s capacity to carry oxygen.', src: ORG },
       { n: 3, f: 'Nitrogen oxides vs sulfur dioxide from engines and power stations', b: 'Nitrogen oxides: N₂ and O₂ from the air react at high temperature.\nSulfur dioxide: sulfur impurities in the fuel. Both cause acid rain.', src: ORG },
       { n: 4, f: 'Cracking: products, conditions and why it is done', b: 'Long-chain alkane → shorter alkane + alkene. Silica or alumina catalyst, 600–700 °C. Supply of long-chain fractions exceeds demand; demand for short-chain fractions such as gasoline exceeds supply.' },
+      { n: 5, f: 'Balance the complete combustion of butane, C₄H₁₀', b: '4CO₂ and 5H₂O contain 13 oxygen atoms, needing 6½O₂. Doubled to whole numbers: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.', src: ORG },
     ]),
     ...sub('organic-chemistry-4ch1', 'alkanes-4ch1', '4c', [
       { n: 1, f: 'Addition vs substitution', b: 'Alkenes add (one product), e.g. C₂H₄ + Br₂ → C₂H₄Br₂.\nAlkanes substitute in UV light (two products, one is HX), e.g. C₃H₈ + Cl₂ → C₃H₇Cl + HCl.', src: ORG },

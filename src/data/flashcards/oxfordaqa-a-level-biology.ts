@@ -67,7 +67,7 @@ export const DECK_OXFORDAQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
   syllabusCode: '9610',
   syllabusSeries: 'Version 5.1, for International A-level exams May/June 2018 onwards',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-20',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'hina-mogul', reviewedOn: '2026-11-05' },
   idMigration: {
     id: '9610-subtopics-2026-11-20',
@@ -113,6 +113,7 @@ export const DECK_OXFORDAQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Starch compared with cellulose", b: "Starch: α-glucose; amylose (unbranched, coiled) and amylopectin (branched); insoluble, compact energy store in plants.\nCellulose: β-glucose; straight, unbranched chains joined by hydrogen bonds into microfibrils, giving the cell wall high tensile strength.", src: BMOL },
       { n: 3, f: "Test for a non-reducing sugar", b: "After a negative Benedict's test, boil a fresh sample with dilute hydrochloric acid, neutralise with sodium hydrogencarbonate, then heat with Benedict's reagent. A coloured precipitate shows a non-reducing sugar (the acid hydrolysed it).", src: BMOL },
       { n: 4, f: "Triglyceride compared with phospholipid", b: "Triglyceride: one glycerol and three fatty acids joined by ester bonds in condensation reactions.\nPhospholipid: one fatty acid is replaced by a phosphate-containing group, giving a hydrophilic head and hydrophobic tails.", src: BMOL },
+      { n: 5, f: "Biuret test for protein", b: "Add biuret reagent to the sample. A colour change from blue to purple shows that protein is present, because the reagent reacts with peptide bonds.", src: 'oxfordaqa-a-level-biology-biological-molecules-enzymes-membranes-and-nucleic-acids-revision-notes' },
     ]),
     ...sub('the-diversity-of-living-organisms-oxfordaqa-alevel-biology', 'cells-and-cell-structure-oxfordaqa-alevel-biology', '3.1.2', [
       { n: 1, f: "Magnification formula, with a worked example", b: "Magnification = size of image ÷ size of object, in the same units. Example: a 2.4 mm image of an 8 µm object is 2.4 mm ÷ 0.008 mm = ×300. Remember 1 mm = 1 000 µm.", src: 'oxfordaqa-a-level-biology-9610-cells-and-cell-structure-revision-notes' },
@@ -186,12 +187,14 @@ export const DECK_OXFORDAQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 2, f: "Species", b: "A group of organisms with similar characteristics that can interbreed to produce fertile offspring. A mule (infertile offspring of a horse and a donkey) shows why 'fertile' is essential.", src: DIV },
       { n: 3, f: "How is a binomial name written?", b: "Genus then species. The genus has a capital letter, the species is lower case, and both are in italics (or underlined when handwritten).", src: DIV },
       { n: 4, f: "Phylogenetic classification, and the evidence used for it", b: "Grouping by evolutionary relationships and common ancestry. Evidence: DNA base sequences, mRNA sequences and amino acid sequences of proteins; the more similar, the more recent the common ancestor.", src: DIV },
+      { n: 5, f: "Why is a universal binomial naming system useful?", b: "Each species has one agreed scientific name used worldwide, which avoids the confusion caused by different local common names for the same organism.", src: 'oxfordaqa-a-level-biology-diversity-revision-notes' },
     ]),
     ...sub('the-diversity-of-living-organisms-oxfordaqa-alevel-biology', 'biodiversity-within-a-community-oxfordaqa-alevel-biology', '3.1.11', [
       { n: 1, f: "Species richness and species diversity", b: "Species richness: the number of different species present.\nSpecies diversity: the number of species and the number of individuals in each.", src: DIV },
       { n: 2, f: "A community has 3 species with 10, 4 and 1 individuals. Calculate the index of diversity, d = N(N − 1) ÷ Σn(n − 1).", b: "N = 15, so N(N − 1) = 210. Σn(n − 1) = 90 + 12 + 0 = 102. d = 210 ÷ 102 = 2.06" },
       { n: 3, f: "How can genetic diversity be measured (3.1.11.1)?", b: "By comparing the base sequence of DNA or of mRNA, the frequency of specific base sequences or alleles in populations, or the amino acid sequence of the proteins they code for.", src: DIV },
       { n: 4, f: "Why are quadrats placed at random coordinates, and why does sample size matter?", b: "Random coordinates remove bias from the person sampling, so the sample represents the area. The sample must be large enough for a reliable mean; a small one may miss species by chance.", src: DIV },
+      { n: 5, f: "How does farming reduce biodiversity, and how can biodiversity be conserved on farms?", b: "Monoculture, hedgerow removal, pesticides and herbicides reduce diversity. Conservation measures include keeping hedgerows, planting field margins, rotating crops and using fewer pesticides, but they can conflict with food production.", src: 'oxfordaqa-a-level-biology-diversity-revision-notes' },
     ]),
 
     // 2 Biological systems and disease
@@ -332,6 +335,8 @@ export const DECK_OXFORDAQA_A_LEVEL_BIOLOGY: FlashcardDeck = {
       { n: 1, f: "Habitat and niche", b: "Habitat: the place where an organism lives.\nNiche: the role of a species in its habitat, set by its adaptations to biotic and abiotic conditions. Habitat is where; niche is how.", src: POPC },
       { n: 2, f: "Why does a predator population peak after its prey?", b: "More prey means more food for predators, so predator numbers rise after a delay; more predators then reduce the prey, and predator numbers fall in turn." },
       { n: 3, f: "How does primary succession lead to a climax community?", b: "Pioneer species (lichens, mosses) colonise bare ground; their remains build soil. Each stage changes the environment, making it suitable for newcomers with different adaptations, which may out-compete earlier species, until a relatively stable climax community forms." },
+      { n: 4, f: "Intraspecific vs interspecific competition: effect on populations", b: "Intraspecific (same species): each individual gets a smaller share of a limited resource, which stabilises the population around a level the environment can support.\nInterspecific (different species): niches overlap, so the better competitor increases and the weaker falls or disappears.", src: 'oxfordaqa-a-level-biology-populations-communities-and-ecological-succession-revision-notes' },
+      { n: 5, f: "Carrying capacity, and why population growth levels off", b: "The maximum population size an environment can support. As numbers rise, limiting factors such as food, space and disease increase until births and deaths balance, so the S-shaped growth curve levels off.", src: 'oxfordaqa-a-level-biology-populations-communities-and-ecological-succession-revision-notes' },
     ]),
     ...sub('populations-and-genes-oxfordaqa-alevel-biology', 'photosynthesis-oxfordaqa-alevel-biology', '3.3.2', [
       { n: 1, f: "Photolysis of water in the light-dependent reaction", b: "2H₂O → 4H⁺ + 4e⁻ + O₂. Electrons replace those lost from chlorophyll; protons combine with NADP to form reduced NADP; oxygen is released." },

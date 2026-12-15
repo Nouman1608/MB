@@ -9,22 +9,30 @@
  * for the named studies those pages do not describe (Murdock, Gilchrist and
  * Nesberg, Bruner and Minturn, Penfield, Tulving, Wiles), from section 3 of the
  * specification. Neither the pages nor the specification date the named
- * studies, so no dates are given. The pages map to the papers, not to the
- * subtopics, so every card is authored. Not tiered. Plain text only (see
- * types.ts). Unicode for symbols.
+ * studies, so no dates are given. Most pages map to the papers or whole
+ * sections, so most cards are authored. The 3.1.4.1 Data handling cards
+ * (added 2026-12-13) restate the research methods revision notes, which are
+ * tagged to data-handling-8182:
+ *
+ *   src: '...'  The card restates that revision-notes page; origin 'revision-notes'.
+ *
+ * Not tiered. Plain text only (see types.ts). Unicode for symbols.
  */
 import type { Flashcard, FlashcardDeck } from './types.ts';
 
-interface Spec { n: number; f: string; b: string }
+interface Spec { n: number; f: string; b: string; src?: string }
 
 const sub = (topic: string, number: string, specs: Spec[]): Flashcard[] =>
-  specs.map(({ n, f, b }) => ({
+  specs.map(({ n, f, b, src }) => ({
     id: `${number}-${n}`,
     topic,
     front: f,
     back: b,
-    origin: 'authored' as const,
+    origin: src ? 'revision-notes' as const : 'authored' as const,
+    ...(src ? { source: src } : {}),
   }));
+
+const RM = 'aqa-gcse-psychology-8182-research-methods-revision-notes';
 
 export const DECK_AQA_GCSE_PSYCHOLOGY: FlashcardDeck = {
   boardSlug: 'aqa',
@@ -35,7 +43,7 @@ export const DECK_AQA_GCSE_PSYCHOLOGY: FlashcardDeck = {
   syllabusCode: '8182',
   syllabusSeries: 'first teaching 2017',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-08',
+  updated: '2026-12-13',
   cards: [
     // Paper 1 – Cognition and Behaviour
     ...sub('memory-8182', '3.1.1', [
@@ -79,6 +87,13 @@ export const DECK_AQA_GCSE_PSYCHOLOGY: FlashcardDeck = {
       { n: 8, f: 'Primary vs secondary data', b: 'Primary data are collected first-hand by the researcher for the study. Secondary data were collected by someone else for another purpose, e.g. government statistics.' },
       { n: 9, f: 'What are the characteristics of a normal distribution?', b: 'A symmetrical, bell-shaped curve in which the mean, median and mode are the same and most scores cluster around the middle.' },
       { n: 10, f: 'Name the main ethical issues in the BPS guidelines', b: 'Informed consent, deception, protection from harm, right to withdraw, confidentiality and debriefing.' },
+    ]),
+    ...sub('data-handling-8182', '3.1.4.1', [
+      { n: 1, f: 'Quantitative vs qualitative data', b: 'Quantitative data are numbers, such as words recalled out of 20. Qualitative data are words or descriptions, such as a participant\'s account of how they felt.', src: RM },
+      { n: 2, f: 'How do you calculate the mean, median and mode, and what is a weakness of each?', b: 'Mean: total divided by the number of scores (distorted by extreme scores). Median: the middle value when scores are in order (ignores most values). Mode: the most frequent value (there can be more than one).', src: RM },
+      { n: 3, f: 'Find the mean, median, mode and range of 4, 6, 6, 7, 12', b: 'Mean 7 (35 ÷ 5). Median 6 (the middle value). Mode 6 (the most frequent). Range 8 (highest minus lowest: 12 − 4), a measure of spread.', src: RM },
+      { n: 4, f: 'When do you use a bar chart, a histogram and a scatter diagram?', b: 'Bar chart: separate categories, with gaps between the bars. Histogram: continuous data such as reaction times, with no gaps. Scatter diagram: the relationship between two co-variables in a correlation.', src: RM },
+      { n: 5, f: 'Write 0.0032 and 45,000 in standard form, and give 9.375 to 2 significant figures', b: '0.0032 = 3.2 × 10⁻³ and 45,000 = 4.5 × 10⁴. 9.375 to 2 s.f. is 9.4. Remember also: percentage = part ÷ whole × 100, and a ratio such as 18:6 simplifies to 3:1.', src: RM },
     ]),
 
     // Paper 2 – Social Context and Behaviour

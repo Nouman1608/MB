@@ -48,7 +48,7 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
   syllabusCode: 'DP Business Management',
   syllabusSeries: 'First assessments 2024',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'salman-ahmad', reviewedOn: '2026-11-05' },
   cards: [
     // Unit 1: Introduction to business management
@@ -94,6 +94,7 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Possible benefits of an MNC to a host country', b: 'Jobs, wages and training; capital and technology; tax revenue and export earnings; supplier contracts for local firms; more consumer choice; skills transfer.' },
       { n: 3, f: 'Possible costs of an MNC to a host country', b: 'Low pay or insecure jobs; profits repatriated abroad; tax avoidance and political influence; local firms lose to bigger rivals; cultural change and pollution.' },
       { n: 4, f: 'An MNC makes 18m profit, pays 30% tax and repatriates 60% of the rest. How much stays?', b: 'Tax 5.4m; 12.6m left; 7.56m repatriated and 5.04m reinvested. Tax plus reinvestment = 10.44m stays in the host country.' },
+      { n: 5, f: 'Spillovers from an MNC, and when they are largest', b: 'Benefits that spread beyond the MNC: technology transfer, skills as trained staff move to local firms, and supplier linkages. They are larger when local content is high and local staff hold skilled roles.', src: 'ib-dp-business-1-6-revision-notes' },
     ]),
     // Unit 2: Human resource management
     ...sub(U2, 'ib-dp-business-2-1', '2.1', [
@@ -155,6 +156,7 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Capital vs revenue expenditure', b: 'Capital: spending on non-current assets that last beyond a year, or on improving them (machines, vehicles, buildings).\nRevenue: everyday running costs whose benefit ends within the year (wages, materials, rent, ordinary repairs).' },
       { n: 3, f: 'Classify: a USD 12,000 van and USD 1,350 of fuel and tyres', b: 'The van is capital expenditure (USD 12,000). The fuel and tyres are revenue expenditure (USD 1,350).' },
       { n: 4, f: 'How is capital expenditure usually financed, compared with revenue expenditure?', b: 'Capital spending usually needs longer-term finance. Revenue spending is met from trading cash.' },
+      { n: 5, f: 'Repair that restores a machine to working order vs a major upgrade: capital or revenue?', b: 'The repair is revenue expenditure: it only keeps the business running this year. An extension or major upgrade that adds value or life is capital expenditure, shown as an asset on the statement of financial position.', src: 'ib-dp-business-3-1-revision-notes' },
     ]),
     ...sub(U3, 'ib-dp-business-3-2', '3.2', [
       { n: 1, f: 'Internal sources of finance', b: 'Personal funds (for sole traders), retained profit (profit after tax minus dividends) and sale of assets.' },
@@ -234,6 +236,7 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Limitations of sales forecasting', b: 'Assumes past patterns continue; external change (competitors, tastes, economy); one-off shocks; longer forecasts carry more error; thin data for new products; bias; cost and time; false confidence. (HL only)' },
       { n: 3, f: 'Simple linear regression: line of best fit', b: 'y = a + bx, with gradient b = Sxy ÷ Sxx and intercept a = ȳ − b·x̄. Example: sales 120, 132, 145, 151, 166 give y = 109.5 + 11.1x, so year 6 ≈ 176. (HL only)' },
       { n: 4, f: 'Correlation, interpolation and extrapolation', b: 'Correlation (r from −1 to +1) shows how closely points follow a straight line. Interpolation reads within the data; extrapolation extends beyond it and is less reliable. A strong fit describes the past only. (HL only)' },
+      { n: 5, f: 'Trend and scatter diagram in sales forecasting', b: 'Trend: the general direction of sales over time, such as steady growth or decline. A scatter diagram plots time (x) against sales (y), so a line of best fit can show the trend. (HL only)', src: 'ib-dp-business-management-sales-forecasting-hl-only-revision-notes' },
     ]),
     ...sub(U4, 'ib-dp-business-4-4', '4.4', [
       { n: 1, f: 'Why do organizations carry out market research?', b: 'To reduce risk before spending, understand customer needs and habits, test a product, price or promotion, measure market size and share, and find trends and gaps.' },
@@ -264,6 +267,7 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'Responsibilities of operations management', b: 'Decide output and manage capacity, keep quality, control costs, deliver on time and manage stock, choose the production method, manage suppliers, and handle waste, energy and working conditions.' },
       { n: 3, f: 'How do changes in operations affect other business activities?', b: 'Finance (investment and unit costs), human resources (automation may cut jobs but raise training needs), marketing (quality, delivery, price). Operational changes can also affect the ethical stance.' },
       { n: 4, f: 'Capacity utilization: 450 units on a 600-unit line', b: 'Output ÷ capacity × 100 = 450 ÷ 600 × 100 = 75%.' },
+      { n: 5, f: 'Goods vs services: what does the difference mean for operations?', b: 'Goods are tangible and can be stored, so producers can use stock as a buffer. Services are intangible and produced and consumed together, so staff must be matched to demand as it happens.', src: 'ib-dp-business-5-1-revision-notes' },
     ]),
     ...sub(U5, 'ib-dp-business-5-2', '5.2', [
       { n: 1, f: 'Job, batch, mass/flow production and mass customization', b: 'Job: a one-off product to a customer\'s specification. Batch: groups of identical items, then reset. Mass/flow: large numbers of a standard product on a continuous line. Mass customization: standard modules used to personalize each unit.' },
@@ -307,12 +311,14 @@ export const DECK_IB_IB_DP_BUSINESS: FlashcardDeck = {
       { n: 2, f: 'The four factors affecting effective crisis management', b: 'Transparency (openness about what happened), communication (who is told, by whom, how), speed (detecting, deciding and acting fast), and control (clear authority and defined roles). (HL only)' },
       { n: 3, f: 'Impact of contingency planning: cost, time, risks, safety', b: 'For: lower losses, quicker decisions, lower impact of some events, protects people. Against: equipment, training and staff time; time to write and rehearse; cannot cover every event; false confidence. (HL only)' },
       { n: 4, f: 'Backup costs 30,000 over 3 years; 20% yearly chance of a failure costing 90,000 (15,000 with backup)', b: 'Without: 0.2 × 90,000 × 3 = 54,000. With: 30,000 + 0.2 × 15,000 × 3 = 39,000. The backup is 15,000 better on these estimates. (HL only)' },
+      { n: 5, f: 'What is a crisis, in business terms?', b: 'A sudden, serious event that threatens people, operations, finances or reputation and needs a quick response, usually made on real but incomplete facts. (HL only)', src: 'ib-dp-business-management-crisis-management-and-contingency-planning-hl-only-revision-notes' },
     ]),
     ...sub(U5, 'ib-dp-business-5-8', '5.8', [
       { n: 1, f: 'Research and development (R&D) and unmet needs', b: 'R&D: work to discover new knowledge and turn it into new or improved products or processes. An unmet need is one no good product satisfies: known if customers can name it, latent if they cannot. (HL only)' },
       { n: 2, f: 'Copyright, patent and trademark', b: 'Copyright protects original creative works; a patent protects a new invention; a trademark protects a sign that identifies a brand. The owner may license them for a fee. (HL only)' },
       { n: 3, f: 'Incremental vs disruptive innovation', b: 'Incremental: small improvements to what exists; lower risk and reward. Disruptive: a change that reshapes how a market works; higher risk, possibly higher reward. (HL only)' },
       { n: 4, f: 'Importance of R&D: for and against', b: 'For: new products, competitive advantage, lower costs through better processes, new markets. Against: spending is certain and results are not, payback can be slow, a product may not meet a real need. (HL only)' },
+      { n: 5, f: 'Market pull vs technology push', b: 'Market pull: developing a product in response to evidence of customer need. Technology push: developing a capability first, then finding a market use for it. (HL only)', src: 'ib-dp-business-5-8-revision-notes' },
     ]),
     ...sub(U5, 'ib-dp-business-5-9', '5.9', [
       { n: 1, f: 'Big data, data analytics and data mining', b: 'Big data: very large, fast, varied data sets. Data analytics: examining data for patterns to support decisions. Data mining: searching large datasets for patterns; a pattern is not a cause. (HL only)' },

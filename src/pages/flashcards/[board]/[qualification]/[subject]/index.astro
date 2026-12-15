@@ -6,11 +6,14 @@
  * publishable (validate-flashcards.mjs checks the syllabus mapping).
  */
 import PageLayout from '../../../../../layouts/PageLayout.astro';
+import { studyTrial, studyHeader } from '../../../../../utils/forms/study-trial';
+import StudyTrial from '../../../../../components/tools/StudyTrial.astro';
 import Section from '../../../../../components/layout/Section.astro';
 import Container from '../../../../../components/layout/Container.astro';
 import FlashcardStudy from '../../../../../components/tools/FlashcardStudy.astro';
 import { FLASHCARD_DECKS, flashcardsPath, deckStorageId, codeSuffix, TIER_LABELS, topicCardCounts, type FlashcardDeck } from '../../../../../data/flashcards';
-import { topicsFor } from '../../../../../data/academic/syllabus-topics';
+import { versionForSeries } from '../../../../../data/academic/syllabus-topics';
+import EditionNotice from '../../../../../components/academic/EditionNotice.astro';
 import { syllabusFor } from '../../../../../data/academic/syllabuses';
 import { activeOnly, academicHubPath, type Combination } from '../../../../../utils/academic';
 import { getEntry } from 'astro:content';
@@ -26,11 +29,13 @@ export function getStaticPaths() {
 }
 
 const { deck, c } = Astro.props as { deck: FlashcardDeck; c: Combination };
-const version = topicsFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)!;
+const version = versionForSeries(c.boardSlug, c.qualificationSlug, c.subjectSlug, deck.syllabusSeries)!;
 const syllabus = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
 const courseTitle = syllabus?.officialTitle ?? `${c.board} ${c.qualification} ${c.subject}`;
 const path = flashcardsPath(deck);
 const hub = academicHubPath(c);
+const trialTopic = undefined;
+const studyLink = studyTrial(path, { course: c }, trialTopic);
 const counts = topicCardCounts(deck);
 const topicLabel = (t: (typeof version.topics)[number]) => `${t.stage ? `${t.stage === 'A' ? 'A Level' : 'AS'} ` : ''}Topic ${t.number}: ${t.name}`;
 const groups = version.topics.filter((t) => counts[t.slug]).map((t) => ({ key: t.slug, label: topicLabel(t) }));
@@ -45,6 +50,7 @@ const reviewer = deck.deckReview ? await getEntry('authors', deck.deckReview.rev
 const fromNotes = deck.cards.filter((x) => x.origin === 'revision-notes').length;
 ---
 <PageLayout
+  headerTrialHref={studyHeader(studyLink)}
   title={`${c.qualification} ${c.subject}${cs} Flashcards`}
   description={`${deck.cards.length} free flashcards for ${courseTitle} (${deck.syllabusSeries}), one set per syllabus topic and subtopic. Study online, track what you know, or print.`}
   path={path}
@@ -59,7 +65,9 @@ const fromNotes = deck.cards.filter((x) => x.origin === 'revision-notes').length
 >
   <Section surface="white" spacing="md">
     <Container>
+      <EditionNotice syllabuses={[syllabus]} series={deck.syllabusSeries} what="flashcard deck" class="mb-6" />
       <FlashcardStudy code={deckStorageId(deck)} scope="course" tierScheme={deck.tierScheme} idMigration={deck.idMigration} groupNoun="topic" groups={groups} cards={cards} />
+      <StudyTrial href={studyLink} course={`${c.qualification} ${c.subject}`} topic={trialTopic} placement="flashcards" />
     </Container>
   </Section>
 

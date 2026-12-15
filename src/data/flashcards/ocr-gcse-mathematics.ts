@@ -31,6 +31,15 @@ const sub = (topic: string, subtopic: string, number: string, specs: Spec[]): Fl
   }));
 
 const RATIO = 'ocr-gcse-mathematics-ratio-simplifying-dividing-ratios-and-fractions-and-revision-notes';
+const INT = 'ocr-gcse-mathematics-j560-calculations-with-integers-revision-notes';
+const COMB = 'ocr-gcse-mathematics-j560-combining-arithmetic-operations-revision-notes';
+const INVO = 'ocr-gcse-mathematics-j560-inverse-operations-revision-notes';
+const ORD = 'ocr-gcse-mathematics-j560-ordering-fractions-decimals-and-percentages-revision-notes';
+const LOF = 'ocr-gcse-mathematics-j560-language-of-functions-revision-notes';
+const ANG = 'ocr-gcse-mathematics-j560-angles-revision-notes';
+const SOL = 'ocr-gcse-mathematics-j560-three-dimensional-shapes-revision-notes';
+const PER = 'ocr-gcse-mathematics-j560-perimeter-calculations-revision-notes';
+const SAMP = 'ocr-gcse-mathematics-j560-sampling-revision-notes';
 
 const T1 = 'number-operations-and-integers-ocr-gcse-maths';
 const T2 = 'fractions-decimals-and-percentages-ocr-gcse-maths';
@@ -53,7 +62,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
   syllabusSeries: 'Version 2.1 (August 2026), for first assessment in 2017',
   tierScheme: 'foundation-higher',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'sajawal-zahid', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Number operations and integers
@@ -62,6 +71,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Signs when multiplying or dividing', b: 'Same signs give a positive answer; different signs give a negative answer. With many factors, an even number of negatives gives a positive.' },
       { n: 3, f: 'Work out (−4) × (−9) + (−20) ÷ 5', b: 'Multiply and divide first: 36 + (−4) = 32.' },
       { n: 4, f: 'How do you check a whole-number calculation quickly?', b: 'Estimate first by rounding (18 × 23 ≈ 20 × 20 = 400, so 414 fits). Reverse a division by multiplying back and a subtraction by adding back.' },
+      { n: 5, f: 'Work out 50 ÷ 8 as a quotient and remainder, and check it', b: '50 ÷ 8 = 6 remainder 2. Check: quotient × divisor + remainder = dividend, so 6 × 8 + 2 = 50.', src: INT },
     ]),
     ...sub(T1, 'whole-number-theory-ocr-gcse-maths', '1.02', [
       { n: 1, f: 'Prime number, and the primes under 20', b: 'A number with exactly two factors. 1 is neither prime nor composite.\nPrimes under 20: 2, 3, 5, 7, 11, 13, 17, 19.' },
@@ -76,12 +86,14 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Work out 20 − 12 ÷ 4 + 2', b: 'Divide first: 20 − 3 + 2, then left to right: 19.' },
       { n: 3, f: 'Work out 2 × (3 + 4)² − 5 × 6', b: '2 × 49 − 30 = 98 − 30 = 68' },
       { n: 4, f: 'Work out 5 + 2 × (√100 − 4)²', b: 'Root inside the bracket first: 5 + 2 × 6² = 5 + 2 × 36 = 5 + 72 = 77.' },
+      { n: 5, f: 'Work out (5² − 1)/(2³ − 2)', b: 'The fraction line acts as a bracket round the top and the bottom: (25 − 1) ÷ (8 − 2) = 24 ÷ 6 = 4.', src: COMB },
     ]),
     ...sub(T1, 'inverse-operations-ocr-gcse-maths', '1.04', [
       { n: 1, f: 'Inverse operations', b: 'Add ↔ subtract. Multiply ↔ divide. Square ↔ square root. Cube ↔ cube root.' },
       { n: 2, f: 'How do you solve a "think of a number" puzzle?', b: '1. Write the steps in the order given.\n2. Reverse the order.\n3. Replace each step with its inverse.\n4. Check by running the original steps forward.' },
       { n: 3, f: 'I square a positive number and add 11 to get 92. What was the number?', b: 'Reverse: 92 − 11 = 81, and √81 = 9. Check: 9² + 11 = 92.' },
       { n: 4, f: 'Use inverse operations to work out 17 × 25 mentally', b: '× 25 is the same as × 100 ÷ 4: 1700 ÷ 4 = 425.' },
+      { n: 5, f: 'Use compensation to work out 538 + 297 mentally', b: 'Add the round number, then undo the extra: 538 + 300 − 3 = 835.', src: INVO },
     ]),
 
     // 2 Fractions, decimals and percentages
@@ -111,6 +123,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Order smallest first: 0.4, 3/8, 38%, −1/2', b: 'As decimals: 0.400, 0.375, 0.380, −0.500.\nOrder: −1/2, 3/8, 38%, 0.4' },
       { n: 3, f: 'Which inequality symbols include the end value?', b: '≤ (less than or equal to) and ≥ (greater than or equal to) include it. < and > do not.' },
       { n: 4, f: 'List the integers n with −1 < n ≤ 3', b: '0, 1, 2, 3 (−1 is excluded, 3 is included).' },
+      { n: 5, f: 'Compare 4/9 and 5/11 by cross-multiplying', b: '4 × 11 = 44 and 9 × 5 = 45. Since 44 is less than 45, 4/9 is less than 5/11.', src: ORD },
     ]),
 
     // 3 Indices and surds
@@ -212,6 +225,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'How do you find the inverse of a function machine?', b: 'Reverse the order of the steps and replace each with its opposite.\ny = (x − 4)/5 (− 4, then ÷ 5) has inverse × 5, then + 4: x = 5y + 4.', u: true },
       { n: 3, f: 'Composite functions: machine C multiplies by 4, machine D subtracts 3', b: 'C then D: 4x − 3 (input 6 gives 21).\nD then C: 4(x − 3) (input 6 gives 12).\nThe order changes the result.', u: true },
       { n: 4, f: 'What happens when you reverse a squaring step?', b: 'You get both a positive and a negative square root.', u: true },
+      { n: 5, f: 'Write y = 3(x + 2) as a function machine and find the output for input 4', b: 'Add 2, then multiply by 3. Input 4: (4 + 2) × 3 = 18.', src: LOF },
     ]),
     ...sub(T6, 'sequences-ocr-gcse-maths', '6.06', [
       { n: 1, f: 'Term-to-term rule compared with position-to-term rule', b: 'Term-to-term: builds each term from the one before (needs a starting term).\nPosition-to-term: a formula for the nth term.' },
@@ -279,6 +293,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Angles with parallel lines', b: 'Alternate angles are equal. Corresponding angles are equal. Co-interior angles sum to 180°.' },
       { n: 3, f: 'Exterior angle of a triangle', b: 'Equals the sum of the two opposite interior angles. Example: angles 47° and 68° give an exterior angle of 115° at the third vertex.' },
       { n: 4, f: 'Alternate angles are 4k + 6 and 6k − 34. Find the angle.', b: 'Alternate angles are equal: 4k + 6 = 6k − 34, so 40 = 2k and k = 20. The angle is 86°.' },
+      { n: 5, f: 'Find the interior angle of a regular pentagon', b: 'Exterior angle = 360° ÷ 5 = 72°, so interior angle = 180° − 72° = 108°. Check: the interior angles sum to 5 × 108° = 540°.', src: ANG },
     ]),
     ...sub(T8, 'properties-of-polygons-ocr-gcse-maths', '8.04', [
       { n: 1, f: 'Interior and exterior angles of polygons', b: 'Interior angles of an n-sided polygon sum to (n − 2) × 180°. Exterior angles of any polygon sum to 360°. Interior + exterior = 180° at each vertex.' },
@@ -300,6 +315,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Prism and pyramid with an n-sided base: faces, edges, vertices', b: 'Prism: n + 2 faces, 3n edges, 2n vertices.\nPyramid: n + 1 faces, 2n edges, n + 1 vertices.' },
       { n: 3, f: 'Check for counting faces, vertices and edges of a flat-faced solid', b: 'faces + vertices − edges = 2' },
       { n: 4, f: 'Plan compared with elevation', b: 'Plan: the view from above. Elevation: the view from the front or side. A standing cylinder has a circle as its plan and a rectangle as its front elevation.' },
+      { n: 5, f: 'What is a cross-section, and which solids have a constant one?', b: 'The shape you get by slicing through a solid. A prism (including a cube and a cuboid) has the same cross-section all the way through.', src: SOL },
     ]),
 
     // 9 Congruence and similarity
@@ -347,6 +363,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Arc length for angle θ and radius r', b: 'Arc length = (θ/360) × 2πr' },
       { n: 3, f: 'Perimeter of a sector and of a semicircle', b: 'Sector: arc length + 2r.\nSemicircle: πr + 2r.' },
       { n: 4, f: 'Perimeter of a rectangle with a corner notch cut out', b: 'The same as the outer rectangle: the two inner edges of the notch replace the two missing outer lengths.' },
+      { n: 5, f: 'How does cutting a rectangular notch from the middle of an edge change the perimeter?', b: 'It adds twice the depth of the notch, because the two side edges of the slot are new. A notch cut from a corner leaves the perimeter unchanged.', src: PER },
     ]),
     ...sub(T10, 'area-calculations-ocr-gcse-maths', '10.03', [
       { n: 1, f: 'Area of a triangle, parallelogram and trapezium', b: 'Triangle: ½ × base × perpendicular height.\nParallelogram: base × perpendicular height.\nTrapezium: ½ × (a + b) × h, where a and b are the parallel sides.' },
@@ -399,6 +416,7 @@ export const DECK_OCR_GCSE_MATHEMATICS: FlashcardDeck = {
       { n: 2, f: 'Simple random sample, and how to take one', b: 'Every member has an equal chance of selection. Number everyone in the sampling frame, generate random numbers in that range, select the matching members and skip repeats.' },
       { n: 3, f: 'Sources of bias in a sample', b: 'Sampling at only one place or time; a sampling frame that misses people; volunteers only; leading questions. A very small sample is unreliable, which is a separate issue from bias.' },
       { n: 4, f: 'How do you estimate a population figure from a sample?', b: 'Proportion in the sample × population size, and say it is an estimate. A larger unbiased sample is more reliable.' },
+      { n: 5, f: 'Census compared with sample, and reasons to sample', b: 'A census collects data from every member of the population. Sample when the population is large or hard to list, a census costs too much or takes too long, or testing destroys the item.', src: SAMP },
     ]),
     ...sub(T12, 'interpreting-and-representing-data-ocr-gcse-maths', '12.02', [
       { n: 1, f: 'Pie chart: 24 pupils, 5 chose walking. What angle?', b: '360 ÷ 24 = 15° per pupil, so 5 × 15 = 75°. Check the angles add to 360°.' },

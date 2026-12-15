@@ -17,7 +17,7 @@
  * wired into `npm run audit:all` alongside test-sitemap-noindex.mjs.
  */
 import { readFile, access } from 'node:fs/promises';
-import { EN_PATH, TRANSLATED_LOCALES } from '../src/i18n/routes.ts';
+import { EN_PATH, TRANSLATED_LOCALES, isIndexedTranslation } from '../src/i18n/routes.ts';
 
 let problems = 0;
 const fail = (msg) => { console.error(`  ✗ ${msg}`); problems++; };
@@ -35,6 +35,8 @@ async function fileExists(p) {
   try { await access(p); return true; } catch { return false; }
 }
 
+// D-571: `expectedHreflangTargets` is null for a translated page that is not
+// indexed (noindex, no alternates) and for its English page (no alternates).
 async function checkPage(locale, path, expectedHreflangTargets) {
   const file = distFileFor(path);
   if (!(await fileExists(file))) {
@@ -57,6 +59,13 @@ async function checkPage(locale, path, expectedHreflangTargets) {
     .map(([, code, href]) => [code, href]);
   const hreflangMap = Object.fromEntries(hreflangLinks);
 
+  const noindex = /<meta name="robots" content="noindex/.test(html);
+  if (expectedHreflangTargets === null) {
+    if (hreflangLinks.length > 0) fail(`${path} -- has hreflang links but its translations are not indexed`);
+    if (locale !== 'en' && !noindex) fail(`${path} -- translated page outside the indexed five is missing noindex`);
+    return;
+  }
+  if (noindex) fail(`${path} -- indexed translated route carries noindex`);
   for (const [code, expectedHref] of Object.entries(expectedHreflangTargets)) {
     if (hreflangMap[code] !== expectedHref) {
       fail(`${path} -- hreflang "${code}" is "${hreflangMap[code] ?? '(missing)'}", expected "${expectedHref}"`);
@@ -84,7 +93,8 @@ async function main() {
       bn: `https://marlbridge.com${localePaths.bn}`,
       'x-default': `https://marlbridge.com${enPath}`,
     };
-    await checkPage('en', enPath, expectedForEn);
+    const indexed = isIndexedTranslation(key);
+    await checkPage('en', enPath, indexed ? expectedForEn : null);
 
     for (const locale of TRANSLATED_LOCALES) {
       const expectedForLocale = {
@@ -94,13 +104,13 @@ async function main() {
         bn: `https://marlbridge.com${localePaths.bn}`,
         'x-default': `https://marlbridge.com${enPath}`,
       };
-      await checkPage(locale, localePaths[locale], expectedForLocale);
+      await checkPage(locale, localePaths[locale], indexed ? expectedForLocale : null);
     }
   }
 
   const totalRoutes = keys.length - 1; // minus 'search'
   if (problems === 0) {
-    ok(`All ${totalRoutes} translated routes (× 4 locales incl. English = ${totalRoutes * 4} pages) have correct self-canonical, reciprocal hreflang, and lang/dir.`);
+    ok(`All ${totalRoutes} translated routes (× 4 locales incl. English = ${totalRoutes * 4} pages) have correct self-canonical and lang/dir; the indexed ones reciprocal hreflang, the others noindex and none.`);
     ok('Search shells (/search/, /ar/search/, /ur/search/, /bn/search/) checked separately -- noindexed, one-directional hreflang accepted by design.');
   }
 

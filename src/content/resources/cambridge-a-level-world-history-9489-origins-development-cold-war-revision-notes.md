@@ -19,7 +19,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: Please check the one-line summaries of named historians' arguments against their works before teacher sign-off."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: Please check the one-line summaries of named historians' arguments against their works before teacher sign-off. 2026-12-08: Berlin Airlift dates corrected: the blockade ended in May 1949, the flights in September 1949 (owner-approved)."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -70,7 +70,7 @@ featured: false
 | June-July 1947 | Marshall Plan; Soviet walk-out from Paris talks | Economics; security dilemma |
 | Sept 1947 | Cominform founded | Soviet consolidation as reaction |
 | Feb 1948 | Communist coup in Czechoslovakia | Traditionalist evidence of expansion |
-| June 1948-May 1949 | Berlin Blockade and Airlift | Both sides' security; personalities |
+| June 1948-May 1949 | Berlin Blockade (the Airlift ran from June 1948 to September 1949) | Both sides' security; personalities |
 | April 1949 | NATO founded | Defensive alliance or bloc-building |
 
 <figure class="topic-figure">

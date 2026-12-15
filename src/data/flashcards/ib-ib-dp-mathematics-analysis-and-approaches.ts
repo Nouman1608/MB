@@ -11,7 +11,8 @@
  *               following the syllabus record and Marlbridge's own AA revision
  *               notes. SL students can hide these cards.
  *   src: '...'  The card restates that revision-notes page (found with
- *               scripts/flashcard-candidates.mjs); origin 'revision-notes'.
+ *               scripts/flashcard-candidates.mjs, or by reading the page);
+ *               origin 'revision-notes'.
  *
  * Plain text only (see types.ts). Unicode for maths.
  */
@@ -54,7 +55,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
   syllabusSeries: 'First assessment 2021',
   tierScheme: 'sl-hl',
   author: 'marlbridge-academic-team',
-  updated: '2026-11-05',
+  updated: '2026-12-13',
   deckReview: { reviewerSlug: 'muhammad-ghazali-siddiqui', reviewedOn: '2026-11-05' },
   cards: [
     // 1 Number and algebra
@@ -63,6 +64,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'How do you multiply or divide two numbers in the form a × 10ᵏ?', b: 'Multiply (or divide) the a values and add (or subtract) the powers of 10. Then adjust so that 1 ≤ a < 10.\nExample: (6 × 10⁴)(4 × 10⁻⁹) = 24 × 10⁻⁵ = 2.4 × 10⁻⁴.' },
       { n: 3, f: 'How do you add 4.3 × 10⁵ + 2.1 × 10⁴ without a calculator?', b: 'First write both with the same power of 10:\n4.3 × 10⁵ + 0.21 × 10⁵ = 4.51 × 10⁵.' },
       { n: 4, f: 'Write 0.000 407 in the form a × 10ᵏ', b: '4.07 × 10⁻⁴\n(40.7 × 10⁻⁵ is not in the required form, because 40.7 is not less than 10.)' },
+      { n: 5, f: 'Find √(4.9 × 10⁷) without a calculator', b: 'Make the power of 10 divisible by the root: 4.9 × 10⁷ = 49 × 10⁶. Then √49 × √10⁶ = 7 × 10³.', src: 'ib-dp-mathematics-analysis-and-approaches-1-1-revision-notes' },
     ]),
     ...sub(T1, ss('1.2'), '1.2', [
       { n: 1, f: 'nth term of an arithmetic sequence', b: 'uₙ = u₁ + (n − 1)d\nu₁ is the first term and d is the common difference (d = u₂ − u₁).' },
@@ -98,6 +100,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'How do you lay out an LHS to RHS proof?', b: '1. Write "LHS =" and start from the left-hand side only.\n2. Transform it one algebraic step per line.\n3. Finish with "= RHS".\nDo not work on both sides at once or start from the result. Check with a numerical value.' },
       { n: 3, f: 'Show that (2x + 1)² − (2x − 1)² ≡ 8x', b: 'LHS = (4x² + 4x + 1) − (4x² − 4x + 1)\n= 4x² + 4x + 1 − 4x² + 4x − 1\n= 8x = RHS' },
       { n: 4, f: 'Numerical proof vs algebraic proof', b: 'A numerical proof shows one case, such as 1/3 − 1/5 = 2/15.\nAn algebraic proof shows the general case for all allowed values, such as 1/n − 1/(n + 2) ≡ 2/(n(n + 2)).' },
+      { n: 5, f: 'Proving the sum of two odd numbers is even: how must the numbers be written?', b: 'With different letters: 2m + 1 and 2n + 1, m, n ∈ ℤ. Sum = 2(m + n + 1), and m + n + 1 is an integer, so the sum is even. One letter would prove only that an odd number plus itself is even.', src: 'ib-dp-mathematics-analysis-and-approaches-1-6-revision-notes' },
     ]),
     ...sub(T1, ss('1.7'), '1.7', [
       { n: 1, f: 'Rational exponents: a^(1/m) and a^(n/m)', b: 'a^(1/m) = ᵐ√a and a^(n/m) = (ᵐ√a)ⁿ.\nTake the root first: 16^(3/4) = (⁴√16)³ = 2³ = 8.' },
@@ -113,6 +116,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Find S∞ for 81 + 27 + 9 + …', b: 'r = 1/3, so S∞ = 81/(1 − 1/3) = 81/(2/3) = 121.5' },
       { n: 3, f: 'Write 0.888… as a fraction using a geometric series', b: '0.8 + 0.08 + 0.008 + …: u₁ = 0.8, r = 0.1\nS∞ = 0.8/(1 − 0.1) = 8/9' },
       { n: 4, f: 'For what values of x does the geometric series with r = x − 2 converge?', b: '|x − 2| < 1, so −1 < x − 2 < 1, giving 1 < x < 3. The inequality is strict.' },
+      { n: 5, f: 'Find Σ (k = 1 to ∞) 3(0.2)ᵏ', b: 'The first term is at the lower limit k = 1: u₁ = 3 × 0.2 = 0.6, r = 0.2.\nS∞ = 0.6/(1 − 0.2) = 0.75. Starting at k = 0 would give 3/0.8 = 3.75.', src: 'ib-dp-mathematics-analysis-and-approaches-1-8-revision-notes' },
     ]),
     ...sub(T1, ss('1.9'), '1.9', [
       { n: 1, f: 'The binomial theorem for n ∈ ℕ', b: '(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ, summed from r = 0 to n.\nGeneral term: ⁿCᵣ aⁿ⁻ʳ bʳ.' },
@@ -134,6 +138,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'How do you find A and B in partial fractions?', b: '1. Factorise the denominator.\n2. Multiply both sides by it.\n3. Substitute each root of the denominator, or equate coefficients.\n4. Check with one value of x. It is an identity, so any x works.', u: true },
       { n: 3, f: 'Express 5/((x − 2)(x + 3)) in partial fractions', b: '5 ≡ A(x + 3) + B(x − 2). x = 2 gives A = 1; x = −3 gives B = −1.\n1/(x − 2) − 1/(x + 3)', u: true },
       { n: 4, f: 'Express 3x/((x + 1)(x − 2)) in partial fractions', b: '3x ≡ A(x − 2) + B(x + 1). x = −1 gives A = 1; x = 2 gives B = 2.\n1/(x + 1) + 2/(x − 2)', u: true },
+      { n: 5, f: 'What is the cover-up method for partial fractions?', b: 'For the fraction over (ax + b), cover that factor in the original and substitute its root, x = −b/a, into what is left. For 5/((x − 2)(x + 3)): cover (x − 2), put x = 2 into 5/(x + 3), so A = 1.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-1-11-revision-notes' },
     ]),
     ...sub(T1, ss('1.12'), '1.12', [
       { n: 1, f: 'i', b: 'The number with i² = −1. Powers cycle: i, −1, −i, 1.', u: true, src: CPX },
@@ -172,6 +177,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'After elimination the last line is cz = d. What does it tell you?', b: 'c ≠ 0: a unique solution.\nc = 0, d ≠ 0: no solution (inconsistent).\nc = 0, d = 0: infinitely many solutions; let z = λ and back-substitute.', u: true },
       { n: 3, f: 'Find the general solution of x + y + z = 2, y − z = 1', b: 'Let z = λ. Then y = 1 + λ and x = 2 − y − z = 1 − 2λ.\nx = 1 − 2λ, y = 1 + λ, z = λ, λ ∈ ℝ', u: true },
       { n: 4, f: 'Solve x + y = 3, 2x + 2y = 7', b: 'Doubling the first gives 2x + 2y = 6, which contradicts 2x + 2y = 7. The system is inconsistent: no solution.', u: true },
+      { n: 5, f: 'A reduced system ends with (k² − 4)z = k − 2. When is there one solution, none, or infinitely many?', b: 'Solve k² − 4 = 0 first.\nk ≠ ±2: unique solution.\nk = 2: 0 = 0, infinitely many solutions.\nk = −2: 0 = −4, no solution (inconsistent).', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-1-16-revision-notes' },
     ]),
 
     // 2 Functions
@@ -195,12 +201,14 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'What must you label on a sketch of a graph?', b: 'The axes and every key feature: intercepts, maxima and minima, the vertex and any asymptotes (as equations). Mark end points if the domain is restricted.' },
       { n: 3, f: 'How do you copy a graph from a GDC screen correctly?', b: 'Match the viewing window: note where the curve enters and leaves the window, and mark end points if the domain is restricted. Label the key features you found.' },
       { n: 4, f: 'Which graphs does the course expect you to produce with technology?', b: 'Graphs of functions, including sums and differences of functions such as y = f(x) + g(x), and graphs of two functions together to find where they meet.' },
+      { n: 5, f: 'On a graph, how are end points of a restricted domain and asymptotes shown?', b: 'Closed dot: end point included. Open dot: end point excluded. Asymptotes are dashed lines labelled with their equations.', src: 'ib-dp-mathematics-analysis-and-approaches-2-3-revision-notes' },
     ]),
     ...sub(T2, ss('2.4'), '2.4', [
       { n: 1, f: 'Key features of a graph you should be able to identify', b: 'Maximum and minimum values, intercepts, symmetry, vertex, zeros of functions (roots of equations), and vertical and horizontal asymptotes.' },
       { n: 2, f: 'Zeros, roots and x-intercepts: how are they linked?', b: 'The zeros of f are the roots of the equation f(x) = 0, which are the x-intercepts of the graph y = f(x).' },
       { n: 3, f: 'How do you find key features and intersections with a GDC?', b: '1. Graph in a window showing all turning points and intercepts.\n2. Use the zero, maximum, minimum and intersect tools; f(0) gives the y-intercept.\n3. Give values to 3 s.f. and points as coordinates.' },
       { n: 4, f: 'A GDC graph of y = 3 + 2/(x − 1). How do you state its asymptotes?', b: 'As equations, not numbers: vertical asymptote x = 1 and horizontal asymptote y = 3.' },
+      { n: 5, f: 'How can f(x) show that its graph has line or rotational symmetry?', b: 'If f(−x) = f(x), the graph is symmetric about the y-axis. If f(−x) = −f(x), it has rotational symmetry about the origin: a 180° turn leaves it unchanged.', src: 'ib-dp-mathematics-analysis-and-approaches-2-4-revision-notes' },
     ]),
     ...sub(T2, ss('2.5'), '2.5', [
       { n: 1, f: 'Composite function (f ∘ g)(x)', b: '(f ∘ g)(x) = f(g(x)). Apply g first, then f. Usually (f ∘ g)(x) ≠ (g ∘ f)(x).' },
@@ -264,6 +272,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Find the asymptotes of y = (x² + 2x)/(x − 1)', b: 'x² + 2x = (x − 1)(x + 3) + 3, so y = x + 3 + 3/(x − 1).\nVertical asymptote x = 1; oblique asymptote y = x + 3.', u: true },
       { n: 3, f: 'State the asymptotes of y = (x + 5)/(x² − 9)', b: 'Vertical x = 3 and x = −3 (denominator zero); horizontal y = 0 (numerator of lower degree).', u: true },
       { n: 4, f: 'How do you sketch a rational function of higher degree?', b: '1. Factorise the denominator: vertical asymptotes.\n2. Compare degrees for y = 0 or y = mx + k.\n3. Intercepts: x = 0, and numerator = 0.\n4. Check signs between critical values to place each branch.', u: true },
+      { n: 5, f: 'For (ax + b)/(cx² + dx + e), how does the discriminant of the denominator decide the vertical asymptotes?', b: 'Δ > 0: two vertical asymptotes and three branches.\nΔ = 0: one vertical asymptote, with both sides heading the same way.\nΔ < 0: none; one smooth curve with a maximum and a minimum.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-2-13-revision-notes' },
     ]),
     ...sub(T2, ss('2.14'), '2.14', [
       { n: 1, f: 'Odd and even functions: definitions and graph symmetry', b: 'Even: f(−x) = f(x); symmetric in the y-axis (for example cos x).\nOdd: f(−x) = −f(x); rotational symmetry of order 2 about the origin (for example sin x, tan x).', u: true },
@@ -277,6 +286,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Solve x³ ≥ 2x² + 5x − 6', b: 'x³ − 2x² − 5x + 6 = (x − 1)(x + 2)(x − 3) ≥ 0.\nSo −2 ≤ x ≤ 1 or x ≥ 3.', u: true },
       { n: 3, f: 'Solve x² ≤ 4x', b: 'x² − 4x ≤ 0, so x(x − 4) ≤ 0, giving 0 ≤ x ≤ 4. (Dividing by x would lose solutions.)', u: true },
       { n: 4, f: 'Solve eˣ ≥ x + 2 with a GDC', b: 'The graphs meet at x = −1.84 and x = 1.15 (3 s.f.), so x ≤ −1.84 or x ≥ 1.15.', u: true },
+      { n: 5, f: 'Signs of a cubic h(x) with positive leading coefficient and single roots a < b < c', b: 'From left to right: −, +, −, + across a, b and c. A squared factor (x − r)² gives no sign change at r, although h(r) = 0.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-2-15-revision-notes' },
     ]),
     ...sub(T2, ss('2.16'), '2.16', [
       { n: 1, f: 'Graph of y = |f(x)| vs y = f(|x|)', b: '|f(x)|: parts below the x-axis are reflected up (sharp corners where the graph crossed).\nf(|x|): keep the part for x ≥ 0 and mirror it in the y-axis; always even.', u: true },
@@ -330,6 +340,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Double angle identities for sin 2θ and cos 2θ', b: 'sin 2θ = 2 sin θ cos θ\ncos 2θ = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ' },
       { n: 3, f: 'cos θ = −1/3 and θ is in the second quadrant. Find sin θ and tan θ exactly.', b: 'sin²θ = 1 − 1/9 = 8/9, and sin is positive in the second quadrant, so sin θ = 2√2/3.\ntan θ = (2√2/3) ÷ (−1/3) = −2√2' },
       { n: 4, f: 'Given sin x = 1/3, find cos 2x', b: 'cos 2x = 1 − 2sin²x = 1 − 2/9 = 7/9' },
+      { n: 5, f: 'Power reduction formulas for cos²θ and sin²θ', b: 'cos²θ = (1 + cos 2θ)/2 and sin²θ = (1 − cos 2θ)/2, rearranged from cos 2θ = 2cos²θ − 1 = 1 − 2sin²θ.', src: 'ib-dp-mathematics-analysis-and-approaches-3-6-revision-notes' },
     ]),
     ...sub(T3, ss('3.7'), '3.7', [
       { n: 1, f: 'f(x) = a sin(b(x + c)) + d: amplitude, period, principal axis', b: 'Amplitude |a|; maximum d + |a|, minimum d − |a|.\nPeriod 2π/b (b is not the period).\nPrincipal axis y = d. Horizontal shift −c.' },
@@ -365,6 +376,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'sin x = 0.4 has the solution α in [0, π/2]. Find the other solution in [0, π].', b: 'π − α, because sin(π − θ) = sin θ.', u: true },
       { n: 3, f: 'sin(π/2 − θ) and cos(π/2 − θ)', b: 'sin(π/2 − θ) = cos θ and cos(π/2 − θ) = sin θ. The graph of cos x is the graph of sin x translated π/2 to the left.', u: true },
       { n: 4, f: 'What symmetry of the graph of y = sin x does sin(π − x) = sin x show?', b: 'The graph is symmetric about the line x = π/2: points at equal distances either side of π/2 have the same height.', u: true },
+      { n: 5, f: 'sin(π + θ), cos(π + θ) and tan(π + θ)', b: 'sin(π + θ) = −sin θ, cos(π + θ) = −cos θ, tan(π + θ) = tan θ. Imagine θ small and positive: π + θ is in the third quadrant, where only tan is positive.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-11-revision-notes' },
     ]),
     ...sub(T3, ss('3.12'), '3.12', [
       { n: 1, f: 'Displacement vector', b: 'AB = b − a ("end minus start").', u: true, src: VEC },
@@ -379,30 +391,35 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Find t so that (t, 2, −1) is perpendicular to (3, t, 4)', b: 'Perpendicular ⇔ scalar product 0: 3t + 2t − 4 = 0, so t = 4/5.', u: true },
       { n: 3, f: 'Find the angle between lines with directions (1, 2, 2) and (2, −1, 2)', b: 'cos θ = |2 − 2 + 4|/(3 × 3) = 4/9, so θ = 63.6°. For lines take the acute angle, using the modulus.', u: true },
       { n: 4, f: 'Properties of the scalar product to quote', b: 'v · w = w · v; v · v = |v|²; v · (w + u) = v · w + v · u; (kv) · w = k(v · w). For non-zero vectors, v · w = 0 means perpendicular.', u: true },
+      { n: 5, f: 'What does the sign of v · w tell you about the angle between v and w?', b: 'Positive: acute. Zero: a right angle (for non-zero vectors). Negative: obtuse. Use it to check a calculated angle.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-13-revision-notes' },
     ]),
     ...sub(T3, ss('3.14'), '3.14', [
       { n: 1, f: 'Vector equation of a line', b: 'r = a + λb, where a is the position vector of a point on the line and b is a direction vector. For a line through A and B, use b = AB.', u: true },
       { n: 2, f: 'Parametric and Cartesian forms of a line through (x₀, y₀, z₀) with direction (l, m, n)', b: 'Parametric: x = x₀ + λl, y = y₀ + λm, z = z₀ + λn\nCartesian: (x − x₀)/l = (y − y₀)/m = (z − z₀)/n', u: true },
       { n: 3, f: 'Write r = (3, −1, 0) + λ(2, 5, −4) in Cartesian form', b: '(x − 3)/2 = (y + 1)/5 = z/(−4)', u: true },
       { n: 4, f: 'An object has position r = (4, 1) + t(6, −8). What are its velocity and speed?', b: 'Velocity (6, −8) (the direction vector); speed |(6, −8)| = 10 units per unit time. The start position is (4, 1).', u: true },
+      { n: 5, f: 'Write the line (x − 1)/2 = (4 − y)/3 = z in vector form', b: '(4 − y)/3 = (y − 4)/(−3) and z = (z − 0)/1, so the point is (1, 4, 0) and the direction (2, −3, 1).\nr = (1, 4, 0) + λ(2, −3, 1)', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-14-revision-notes' },
     ]),
     ...sub(T3, ss('3.15'), '3.15', [
       { n: 1, f: 'Skew lines', b: 'Non-parallel lines that do not intersect (three dimensions only).', u: true, src: VEC },
       { n: 2, f: 'How do you decide whether two lines are coincident, parallel, intersecting or skew?', b: '1. Directions multiples: parallel or coincident; test one point of L₁ in L₂.\n2. Otherwise set a + λb = c + μd (different parameters).\n3. Solve two component equations for λ and μ.\n4. Third equation true: intersect. False: skew.', u: true },
       { n: 3, f: 'Two lines have directions (1, −2, 3) and (−2, 4, −6). Can they be skew?', b: 'No. The second direction is −2 times the first, so the lines are parallel or coincident.', u: true },
       { n: 4, f: 'Two objects move along lines with time t. Collision vs paths crossing: what is the difference in method?', b: 'Collision: use the same t for both objects (same place at the same time).\nPaths crossing: use different parameters for the two lines.', u: true },
+      { n: 5, f: 'Coincident, parallel, intersecting and skew lines: how many points does each pair share?', b: 'Coincident: infinitely many. Parallel: none. Intersecting: exactly one. Skew: none, and not parallel, which is possible only in three dimensions.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-15-revision-notes' },
     ]),
     ...sub(T3, ss('3.16'), '3.16', [
       { n: 1, f: 'Vector product of v and w in components', b: 'v × w = (v₂w₃ − v₃w₂, v₃w₁ − v₁w₃, v₁w₂ − v₂w₁)\nThe result is a vector perpendicular to both v and w. Check with scalar products.', u: true },
       { n: 2, f: 'Magnitude of v × w, and the areas it gives', b: '|v × w| = |v||w| sin θ.\nParallelogram with sides v and w: area |v × w|.\nTriangle ABC: area ½|AB × AC|.', u: true },
       { n: 3, f: 'Find (1, 0, 2) × (0, 1, 3) and the area of the parallelogram with these sides', b: '(0 × 3 − 2 × 1, 2 × 0 − 1 × 3, 1 × 1 − 0 × 0) = (−2, −3, 1)\nArea = √(4 + 9 + 1) = √14', u: true },
       { n: 4, f: 'Properties of the vector product', b: 'v × w = −w × v; v × v = 0; it distributes over addition; (kv) × w = k(v × w). A zero vector product means the vectors are parallel.', u: true },
+      { n: 5, f: 'Scalar product vs vector product: type of result, and what zero means', b: 'v · w is a number, |v||w| cos θ; zero means perpendicular.\nv × w is a vector of magnitude |v||w| sin θ; zero means parallel.\nv · w = w · v, but v × w = −w × v.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-16-revision-notes' },
     ]),
     ...sub(T3, ss('3.17'), '3.17', [
       { n: 1, f: 'Normal to a plane', b: 'A vector perpendicular to every direction in the plane.', u: true, src: VEC },
       { n: 2, f: 'Three forms of the equation of a plane', b: 'Vector: r = a + λb + μc\nNormal (scalar product): r · n = a · n\nCartesian: ax + by + cz = d, with normal (a, b, c)', u: true },
       { n: 3, f: 'How do you find the plane through three points A, B and C?', b: '1. Find AB and AC.\n2. n = AB × AC (simplify by a common factor).\n3. d = a · n; write ax + by + cz = d.\n4. Check the other two points.', u: true },
       { n: 4, f: 'Find the Cartesian equation of the plane through (1, −2, 4) with normal (3, 1, −2)', b: 'd = 3(1) + 1(−2) − 2(4) = −7, so 3x + y − 2z = −7.', u: true },
+      { n: 5, f: 'What does a plane equation with no z term, such as 2x + y = 4, tell you?', b: 'The normal (2, 1, 0) has zero z-component, so the plane is parallel to the z-axis. Separately, a plane with d = 0 passes through the origin.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-3-17-revision-notes' },
     ]),
     ...sub(T3, ss('3.18'), '3.18', [
       { n: 1, f: 'How do you find where a line meets a plane?', b: '1. Write the line in parametric form.\n2. Substitute x, y, z into the plane equation.\n3. Solve for the parameter and substitute back for the point.', u: true },
@@ -470,6 +487,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Mean and variance of X ~ B(n, p), and their values for B(10, 0.3)', b: 'E(X) = np and Var(X) = np(1 − p).\nB(10, 0.3): E(X) = 3, Var(X) = 2.1.' },
       { n: 3, f: 'How do you rewrite P(X ≥ 4) and P(X < 4) for a binomial cdf?', b: 'P(X ≥ 4) = 1 − P(X ≤ 3)\nP(X < 4) = P(X ≤ 3)\nUse binomial pdf for "=" and binomial cdf for "≤".' },
       { n: 4, f: 'Why does sampling without replacement not give a binomial model?', b: 'The probability changes from one trial to the next and the trials are not independent.' },
+      { n: 5, f: 'X ~ B(n, p) has E(X) = 6 and Var(X) = 4.2. Find n and p.', b: '1 − p = Var(X)/E(X) = 4.2/6 = 0.7, so p = 0.3. Then n = E(X)/p = 6/0.3 = 20.', src: 'ib-dp-mathematics-analysis-and-approaches-4-8-revision-notes' },
     ]),
     ...sub(T4, ss('4.9'), '4.9', [
       { n: 1, f: 'Normal distribution N(μ, σ²)', b: 'Symmetric about μ; mean = median = mode. About 68% of values lie within μ ± σ, 95% within μ ± 2σ and 99.7% within μ ± 3σ. The z-value gives the number of standard deviations from the mean.', src: PROB },
@@ -482,24 +500,29 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 1, f: 'y on x vs x on y', b: 'Predict y from x with the y on x line; predict x from y with the x on y line. Never rearrange one to get the other. The lines are different unless r = ±1.', src: STAT },
       { n: 2, f: 'You are given a value of y and need to estimate x. Which regression line do you use?', b: 'The regression line of x on y, x = cy + d.' },
       { n: 3, f: 'How do you find the regression line of x on y with a GDC?', b: 'Run linear regression with the lists swapped (y as the independent list), and write it as x = cy + d. Predict with unrounded coefficients.' },
+      { n: 4, f: 'Where do the y on x and x on y regression lines meet?', b: 'At the mean point (x̄, ȳ). Given both equations, solve them simultaneously to find x̄ and ȳ: a typical calculator-free task.', src: 'ib-dp-mathematics-analysis-and-approaches-4-10-revision-notes' },
+      { n: 5, f: 'When is an estimate of x from the x on y line reliable?', b: 'When |r| is close to 1 and the given y lies inside the observed range of y values (interpolation). A y value outside that range is extrapolation, which is unreliable.', src: 'ib-dp-mathematics-analysis-and-approaches-4-10-revision-notes' },
     ]),
     ...sub(T4, ss('4.11'), '4.11', [
       { n: 1, f: 'Formal definition of conditional probability', b: 'P(A | B) = P(A ∩ B)/P(B), for P(B) > 0.' },
       { n: 2, f: 'Formal test for independence', b: 'A and B are independent if P(A | B) = P(A) = P(A | B′), equivalently P(A ∩ B) = P(A)P(B).' },
       { n: 3, f: 'P(A) = 0.45, P(B) = 0.3, P(A ∩ B) = 0.12. Find P(A | B). Are A and B independent?', b: 'P(A | B) = 0.12/0.3 = 0.4 ≠ 0.45 = P(A), so not independent (also 0.45 × 0.3 = 0.135 ≠ 0.12).' },
       { n: 4, f: 'Is P(A | B) the same as P(B | A)?', b: 'No, in general they are different. P(A | B) = P(A ∩ B)/P(B), while P(B | A) = P(A ∩ B)/P(A).' },
+      { n: 5, f: 'Can two events with non-zero probabilities be both independent and mutually exclusive?', b: 'No. Mutually exclusive means P(A ∩ B) = 0, but independent means P(A ∩ B) = P(A)P(B), which is greater than 0.', src: 'ib-dp-mathematics-analysis-and-approaches-4-11-revision-notes' },
     ]),
     ...sub(T4, ss('4.12'), '4.12', [
       { n: 1, f: 'Standardized value z', b: 'z = (x − μ)/σ: the number of standard deviations x is from the mean. Z ~ N(0, 1).' },
       { n: 2, f: 'X ~ N(70, 5²). Find the z-value of x = 62.', b: 'z = (62 − 70)/5 = −1.6' },
       { n: 3, f: 'How do you find an unknown μ or σ of a normal distribution?', b: '1. Use inverse normal on N(0, 1) with the area to the LEFT to get z.\n2. Solve x = μ + zσ.\nTwo unknowns need two equations.' },
       { n: 4, f: 'X ~ N(120, σ²) and P(X > 130) = 0.2. Find σ.', b: 'Area to the left of 130 is 0.8, so z = 0.8416.\nσ = (130 − 120)/0.8416 = 11.9 (3 s.f.)' },
+      { n: 5, f: 'Find the z-values that bound the middle 95% of a normal distribution', b: 'Use the left area (1 + 0.95)/2 = 0.975 with inverse normal on N(0, 1): z = ±1.960.', src: 'ib-dp-mathematics-analysis-and-approaches-4-12-revision-notes' },
     ]),
     ...sub(T4, ss('4.13'), '4.13', [
       { n: 1, f: 'Bayes’ theorem for two events', b: 'P(B | A) = P(B)P(A | B) / [P(B)P(A | B) + P(B′)P(A | B′)]', u: true },
       { n: 2, f: 'How do you set up a Bayes’ theorem problem?', b: '1. Tree diagram: the "cause" events first, the observed event second.\n2. P(observed) = sum of all branches ending in it.\n3. P(cause | observed) = that cause’s branch ÷ P(observed).', u: true },
       { n: 3, f: 'P(B) = 0.4, P(A | B) = 0.5, P(A | B′) = 0.2. Find P(B | A).', b: 'P(A) = 0.4 × 0.5 + 0.6 × 0.2 = 0.2 + 0.12 = 0.32\nP(B | A) = 0.2/0.32 = 0.625', u: true },
       { n: 4, f: 'Bayes’ theorem with three mutually exclusive causes B₁, B₂, B₃', b: 'P(Bᵢ | A) = P(Bᵢ)P(A | Bᵢ) / [P(B₁)P(A | B₁) + P(B₂)P(A | B₂) + P(B₃)P(A | B₃)]', u: true },
+      { n: 5, f: 'Why can P(B | A) stay low even when the evidence A is strong?', b: 'When the prior P(B) is small, the many B′ cases produce most of the A results, so even strong evidence can leave P(B | A) well below 1.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-4-13-revision-notes' },
     ]),
     ...sub(T4, ss('4.14'), '4.14', [
       { n: 1, f: 'Variance of a random variable in terms of expectations', b: 'Var(X) = E(X²) − [E(X)]²', u: true },
@@ -515,30 +538,35 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Derivative as a gradient function', b: 'f′(x) is the gradient function. f′(a) is the gradient of the tangent at x = a, found as the limit of the gradients of chords as they shrink towards that point.' },
       { n: 3, f: 'Table: (x⁴ − 1)/(x − 1) is 3.940399 at x = 0.99 and 4.060401 at x = 1.01. Estimate the limit as x → 1.', b: 'The values approach 4 from both sides, so the limit is 4.' },
       { n: 4, f: 'The derivative as a rate of change: what do dV/dr and ds/dt mean?', b: 'dV/dr is the rate of change of V with respect to r; ds/dt is the rate of change of s with respect to time t.' },
+      { n: 5, f: '(x² − 4)/(x − 2) is undefined at x = 2. Does it have a limit there?', b: 'Yes, 4. What happens exactly at x = 2 does not matter; the graph has a hole there. If the left and right approaches gave different values, the limit would not exist.', src: 'ib-dp-mathematics-analysis-and-approaches-5-1-revision-notes' },
     ]),
     ...sub(T5, ss('5.2'), '5.2', [
       { n: 1, f: 'Increasing and decreasing functions in terms of f′(x)', b: 'Increasing on an interval where f′(x) > 0; decreasing where f′(x) < 0.' },
       { n: 2, f: 'How do you find the intervals where a function is increasing or decreasing?', b: '1. Find f′(x) and factorise it.\n2. Solve f′(x) = 0.\n3. Test the sign of f′ in each interval.\n4. State the intervals with strict inequalities.' },
       { n: 3, f: 'For what values of x is g(x) = 2x³ − 9x² + 12x decreasing?', b: 'g′(x) = 6x² − 18x + 12 = 6(x − 1)(x − 2) < 0 for 1 < x < 2.' },
       { n: 4, f: 'Reading a graph of y = f′(x): where is f increasing, and where are its stationary points?', b: 'f is increasing where the graph of f′ is above the x-axis and decreasing where it is below. The zeros of f′ are the stationary points of f.' },
+      { n: 5, f: 'At a repeated root of f′, such as (x − 2)², what does f do?', b: 'f′ touches zero but does not change sign, so f is stationary there but keeps the same direction: it is not a turning point.', src: 'ib-dp-mathematics-analysis-and-approaches-5-2-revision-notes' },
     ]),
     ...sub(T5, ss('5.3'), '5.3', [
       { n: 1, f: 'Derivative of f(x) = axⁿ', b: 'f′(x) = anxⁿ⁻¹. The derivative of a constant is 0, and a sum is differentiated term by term.' },
       { n: 2, f: 'Differentiate y = 7/x³ − 2√x', b: 'Rewrite first: y = 7x⁻³ − 2x^(1/2).\ndy/dx = −21x⁻⁴ − x^(−1/2)' },
       { n: 3, f: 'Differentiate y = 6x⁻² + x³/3', b: 'dy/dx = −12x⁻³ + x²' },
       { n: 4, f: 'Exam trap: differentiating 3/x or 1/√x', b: 'Rewrite as 3x⁻¹ or x^(−1/2) before using the power rule: d/dx(3x⁻¹) = −3x⁻², d/dx(x^(−1/2)) = −½x^(−3/2).' },
+      { n: 5, f: 'Differentiate y = (x⁴ + 2x)/x²', b: 'Divide term by term first: y = x² + 2x⁻¹.\ndy/dx = 2x − 2x⁻²', src: 'ib-dp-mathematics-analysis-and-approaches-5-3-revision-notes' },
     ]),
     ...sub(T5, ss('5.4'), '5.4', [
       { n: 1, f: 'How do you find the tangent and normal to y = f(x) at x = a?', b: '1. Point: y₁ = f(a).\n2. Tangent gradient m = f′(a).\n3. Tangent: y − y₁ = m(x − a).\n4. Normal gradient −1/m; normal: y − y₁ = (−1/m)(x − a).' },
       { n: 2, f: 'Find the tangent and normal to y = e²ˣ at x = 0', b: 'Point (0, 1); dy/dx = 2e²ˣ, so m = 2.\nTangent y = 2x + 1. Normal y = −x/2 + 1.' },
       { n: 3, f: 'Find the equation of the tangent to y = √x at x = 9', b: 'Point (9, 3). dy/dx = 1/(2√x) = 1/6 at x = 9.\ny − 3 = (1/6)(x − 9), so y = x/6 + 3/2.' },
       { n: 4, f: 'Exam trap: the y-coordinate of the point of contact', b: 'Substitute into f(x), not f′(x). And the normal gradient is −1/m, not 1/m or m.' },
+      { n: 5, f: 'If f′(x₁) = 0, what are the tangent and normal at (x₁, y₁)?', b: 'The tangent is horizontal, y = y₁, and the normal is vertical, x = x₁.', src: 'ib-dp-mathematics-analysis-and-approaches-5-4-revision-notes' },
     ]),
     ...sub(T5, ss('5.5'), '5.5', [
       { n: 1, f: 'Anti-derivative and indefinite integral', b: 'F is an anti-derivative of f if F′(x) = f(x).\n∫ f(x) dx = F(x) + C: a family of functions, so include + C.' },
       { n: 2, f: 'Integral of xⁿ', b: '∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C, for n ≠ −1.' },
       { n: 3, f: 'dy/dx = 3x² + 2 and y = 1 when x = 1. Find y.', b: 'y = x³ + 2x + C. Substitute: 1 = 1 + 2 + C, so C = −2.\ny = x³ + 2x − 2 (write the full function).' },
       { n: 4, f: 'How do you find the area between a curve and the x-axis with technology, where f(x) > 0?', b: 'Area = ∫ₐᵇ f(x) dx. Write the integral with its limits on the page, then evaluate it with the GDC and give 3 s.f.' },
+      { n: 5, f: 'Indefinite vs definite integral', b: 'Indefinite: a family of functions, so always add + C. Definite: a single number with no + C; when f(x) > 0 on [a, b] it gives the area under the curve.', src: 'ib-dp-mathematics-analysis-and-approaches-5-5-revision-notes' },
     ]),
     ...sub(T5, ss('5.6'), '5.6', [
       { n: 1, f: 'Derivatives of sin x, cos x, eˣ and ln x', b: 'sin x → cos x\ncos x → −sin x\neˣ → eˣ\nln x → 1/x\n(Trig results need x in radians.)' },
@@ -553,6 +581,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'At a local maximum of f, what does the graph of f′ do? And at a local minimum?', b: 'Local maximum: f′ crosses the x-axis from + to −.\nLocal minimum: f′ crosses from − to +.' },
       { n: 3, f: 'Concave-up and concave-down: what do f′ and f″ do?', b: 'Concave-up: f′ increasing, f″(x) > 0.\nConcave-down: f′ decreasing, f″(x) < 0.' },
       { n: 4, f: 'A point of inflexion on f: what does it look like on the graphs of f′ and f″?', b: 'f′ has a turning point there, and f″ crosses the x-axis.' },
+      { n: 5, f: 'What is the concavity of ln x and of eᵏˣ?', b: 'ln x: f″(x) = −1/x² < 0, so concave-down everywhere (x > 0).\neᵏˣ: f″(x) = k²eᵏˣ > 0, so concave-up everywhere.', src: 'ib-dp-mathematics-analysis-and-approaches-5-7-revision-notes' },
     ]),
     ...sub(T5, ss('5.8'), '5.8', [
       { n: 1, f: 'How do you find and classify stationary points?', b: '1. Solve f′(x) = 0.\n2. Find y from f(x), not f′(x).\n3. f″(x) > 0: minimum; f″(x) < 0: maximum; f″(x) = 0: use the sign of f′ either side.' },
@@ -567,6 +596,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Velocity vs speed', b: 'Velocity has a sign (direction). Speed = |v|, never negative.' },
       { n: 3, f: 'Displacement vs total distance travelled between t₁ and t₂', b: 'Displacement = ∫ v(t) dt (can be negative).\nDistance = ∫ |v(t)| dt (never negative). They differ when the particle turns round.' },
       { n: 4, f: 'v(t) = 4 − 2t for 0 ≤ t ≤ 3. Find the displacement and the total distance.', b: 'Displacement = [4t − t²]₀³ = 3 m.\nv = 0 at t = 2: ∫₀² v dt = 4, ∫₂³ v dt = −1, so distance = 4 + 1 = 5 m.' },
+      { n: 5, f: 'When is a particle speeding up, and when is it slowing down?', b: 'Speeding up when v and a have the same sign; slowing down when they have opposite signs. It changes direction where v = 0 and v changes sign.', src: 'ib-dp-mathematics-analysis-and-approaches-5-9-revision-notes' },
     ]),
     ...sub(T5, ss('5.10'), '5.10', [
       { n: 1, f: 'Standard integrals of 1/x, sin x, cos x and eˣ', b: '∫ 1/x dx = ln x + C\n∫ sin x dx = −cos x + C\n∫ cos x dx = sin x + C\n∫ eˣ dx = eˣ + C' },
@@ -625,6 +655,7 @@ export const DECK_IB_IB_DP_MATHEMATICS_ANALYSIS_AND_APPROACHES: FlashcardDeck = 
       { n: 2, f: 'Volume of revolution about the x-axis and about the y-axis', b: 'About the x-axis: V = π ∫ₐᵇ y² dx (x-limits).\nAbout the y-axis: V = π ∫ₐᵇ x² dy (y-limits).', u: true },
       { n: 3, f: 'Find the area between y = x³ and the y-axis for 1 ≤ y ≤ 8', b: 'x = y^(1/3), so area = ∫₁⁸ y^(1/3) dy = [(3/4)y^(4/3)]₁⁸ = (3/4)(16 − 1) = 45/4.', u: true },
       { n: 4, f: 'The region under y = √x from x = 0 to x = 4 is rotated 2π about the x-axis. Find the volume.', b: 'V = π ∫₀⁴ (√x)² dx = π ∫₀⁴ x dx = π[x²/2]₀⁴ = 8π', u: true },
+      { n: 5, f: 'Volume when the region between two curves is rotated about the x-axis', b: 'Use washers: V = π ∫ (outer² − inner²) dx, where outer and inner are the larger and smaller radii. A volume is never negative; a negative result means a limit or sign is wrong.', u: true, src: 'ib-dp-mathematics-analysis-and-approaches-5-17-revision-notes' },
     ]),
     ...sub(T5, ss('5.18'), '5.18', [
       { n: 1, f: 'Euler’s method for dy/dx = f(x, y) with step h', b: 'xₙ₊₁ = xₙ + h\nyₙ₊₁ = yₙ + h f(xₙ, yₙ)\nKeep full calculator values; round only the final answer. A smaller h usually gives a better estimate.', u: true },

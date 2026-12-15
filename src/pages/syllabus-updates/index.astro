@@ -35,8 +35,11 @@ import { flagshipSpecs } from '../../utils/academic/index.ts';
 import { MATRIX, academicHubPath, isPublishable } from '../../utils/academic/index.ts';
 import { routes } from '../../utils/urls/routes';
 import CTA from '../../components/ui/CTA.astro';
+import { SYLLABUSES } from '../../data/academic/syllabuses';
 
 const path = '/syllabus-updates/';
+/** D-569 -- same code, new edition: these never appear in the specification groups below. */
+const revised = SYLLABUSES.filter((s) => s.revisedEdition);
 
 /** Print the paper code and title once: when the title already starts with the code, show the title only (same rule as componentLabel in assessment-faq.ts on the integration branch). */
 function componentLabel(paperCode: string, title: string): string {
@@ -186,6 +189,20 @@ const flagshipInTransition = [...future, ...legacy].some((r) => flagshipCodes.ha
 >
   <Section surface="white">
     <Container>
+      {revised.length > 0 && (
+        <div class="mb-12" data-revised-editions>
+          <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Revised syllabuses (same code, new edition)</h2>
+          <p class="m-0 mb-6 max-w-measure text-small leading-[1.6] text-ink-mute">The list below is not complete: other syllabuses have new editions that Marlbridge has not yet applied.</p>
+          <ul class="m-0 list-none space-y-4 p-0">
+            {revised.map((s) => (
+              <li class="m-0 max-w-measure text-small leading-[1.6] text-ink">
+                <strong class="font-semibold text-navy-800">{s.officialTitle}</strong>, for exams from {s.revisedEdition!.firstExam}. {s.revisedEdition!.summary}{' '}
+                <a href={s.revisedEdition!.url} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">Official {s.revisedEdition!.series.replace('-', '–')} syllabus (PDF)</a>.
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {future.length > 0 && (
         <div class="mb-12">
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Upcoming specifications</h2>
