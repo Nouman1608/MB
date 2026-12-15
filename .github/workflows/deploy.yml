@@ -1,16 +1,28 @@
 name: CI gate
 
-# This workflow validates every push to main. It does NOT deploy.
+# This workflow validates every pull request and every push to main. It does NOT deploy.
 #
 # Production deploys to marlbridge.com are handled by Cloudflare's own Git
 # integration on the `mb` Worker, which builds from this repository on push.
 # See docs/decision-log.md, D-103, for why the wrangler-action deploy step
 # that used to live at the end of this job was removed rather than repaired.
+#
+# Because Cloudflare publishes whatever reaches main, these checks must pass
+# BEFORE a change is merged (audit 5.8.2: twice in early December the checks
+# failed after the change had already gone live). So they also run on every
+# pull request, and main is protected: a pull request can only be merged once
+# the "validate" job below has passed.
 
 on:
+  pull_request: {}
   push:
     branches: [main]
   workflow_dispatch: {}
+
+# A newer push to the same pull request replaces the run still going for it
+concurrency:
+  group: ci-gate-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate:
