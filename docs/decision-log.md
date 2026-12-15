@@ -17299,7 +17299,7 @@ Each course also has one hub and one checklist. Total: 1,485 distinct resource p
 
 **Not done.** No native speaker has reviewed any translation, and the pages still say so. The translated legal pages were not rewritten. No Bengali web font was added.
 
-## D-572 - No signed copy needed for a teacher verification; second check of the 0620 atomic structure guide (8 Dec 2026)
+## D-573 - No signed copy needed for a teacher verification; second check of the 0620 atomic structure guide (8 Dec 2026)
 
 Source: the owner, project working session of 8 Dec 2026 (9 Dec, Pakistan time): "no need for signed copies, change the rule that says signed copies are required, she has reviewed and approved".
 
