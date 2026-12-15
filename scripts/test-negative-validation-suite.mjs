@@ -1082,8 +1082,13 @@ withMutation(
     const reg = JSON.parse(text);
     const records = reg.results.filter((r) => r.resource === 'igcse-chemistry-0620-elements-atomic-structure-and-isotopes');
     const newest = records.reduce((best, r) => (!best || r.date >= best.date ? r : best), null);
-    const target = newest.findings.find((f) => f.status === 'open');
-    if (!target) throw new Error(`AX fixture: ${newest.id} has no open finding to plant a hard-stop in`);
+    // When the newest record has no open finding left (QA-0020 closed the last one), a new open
+    // finding is planted instead, so the fixture does not depend on the page having open findings.
+    let target = newest.findings.find((f) => f.status === 'open');
+    if (!target) {
+      target = { id: 'FX1', check: 2, severity: 'minor', hardStop: null, location: 'fixture', description: 'Planted by the AX fixture.', evidence: 'Fixture only.', status: 'open' };
+      newest.findings.push(target);
+    }
     target.severity = 'critical';
     target.hardStop = 'MATERIAL_FACTUAL_ERROR';
     return `${JSON.stringify(reg, null, 2)}\n`;
