@@ -23,11 +23,11 @@ Status values: `answered` (owner has responded, implemented), `open`
 - **Recommendation:** (a) — reuse the address already shown publicly
   everywhere as `FALLBACK_EMAIL`.
 - **Owner response:** Key is already set. Send From hello@marlbridge.com,
-  but deliver To noumanahmed1989@gmail.com (a private inbox, not the
+  but deliver To the owner's personal email address (a private inbox, not the
   public address) — given as a follow-up in chat after the initial
   multiple-choice answer.
 - **Final decision:** `ENQUIRY_SENDER = 'Marlbridge <hello@marlbridge.com>'`,
-  `ENQUIRY_RECIPIENT = 'noumanahmed1989@gmail.com'` (private, never shown
+  `ENQUIRY_RECIPIENT = 'the owner's personal email address'` (private, never shown
   publicly), Reply-To set to the visitor's own validated email on every
   send.
 - **Implementation consequence:** `functions/api/enquiry.ts` rewritten to
@@ -4492,7 +4492,7 @@ once merged, for the cookie-consent/Zaraz/Clarity consent-gating work.)*
 - **What was done:** using browser automation, navigated to the live production `/trial/` page on
   `https://marlbridge.com`, dismissed both cookie-consent interfaces present (see the note below),
   and submitted a real, clearly-labelled synthetic enquiry -- Name "WS5 Delivery Test — Please
-  Ignore", Email `noumanahmed1989@gmail.com` (the owner's own address, already the hardcoded
+  Ignore", Email `the owner's personal email address` (the owner's own address, already the hardcoded
   `ENQUIRY_RECIPIENT` in `functions/api/enquiry.ts`, so this doubled as both sender-visible reply-to
   and the real delivery target), Phone/Country marked "N/A (automated test)", and a Message
   explicitly stating this was an automated WS5 verification test with no real trial requested.
@@ -4502,8 +4502,8 @@ once merged, for the cookie-consent/Zaraz/Clarity consent-gating work.)*
 - **Result: full success, verified at every layer.** The email arrived in the owner's inbox within
   seconds (submitted 17:57:35 UTC, delivered 17:57:36 UTC), landed in Inbox (not spam), and the raw
   message headers confirm: `From: Marlbridge <hello@marlbridge.com>` (matches `ENQUIRY_SENDER`),
-  `To: noumanahmed1989@gmail.com` (matches `ENQUIRY_RECIPIENT`), `Reply-To:
-  noumanahmed1989@gmail.com` (matches the submitted enquirer email, confirming reply-to wiring
+  `To: the owner's personal email address` (matches `ENQUIRY_RECIPIENT`), `Reply-To:
+  the owner's personal email address` (matches the submitted enquirer email, confirming reply-to wiring
   works), `Subject: Marlbridge enquiry — WS5 Delivery Test — Please Ignore` (matches the
   `Marlbridge enquiry — ${name}` template), sent via Resend/Amazon SES infrastructure with DKIM
   passing for both `marlbridge.com` and `amazonses.com`, and SPF passing. The body correctly
@@ -6248,7 +6248,7 @@ filled.
   `/admin/search-demand/` dashboard, gated on first getting real API access.
 - **Credential setup (owner-performed, not this session):** the owner created a dedicated GCP
   project (`ace-axon-507414-r0`), enabled the Search Console API, created a service account
-  (`gsc-marlbridge-readonly@ace-axon-507414-r0.iam.gserviceaccount.com`), and added it as a
+  (`the Search Console service account`), and added it as a
   **Restricted** user on the `sc-domain:marlbridge.com` Search Console property (already
   DNS-verified per D-003). The owner then stored the downloaded service-account JSON key as a
   Cloudflare Worker secret (`GSC_SERVICE_ACCOUNT_JSON`) on the `mb` Worker, confirmed present via
