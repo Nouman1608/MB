@@ -36,6 +36,8 @@ export interface SearchAnalyticsQueryBody {
   endDate: string;
   dimensions: string[];
   rowLimit: number;
+  /** Zero-based index of the first row to return (for paging). */
+  startRow?: number;
 }
 
 export function parseServiceAccountKey(json: string): ServiceAccountKey {

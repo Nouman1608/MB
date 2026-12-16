@@ -79,6 +79,11 @@ interface Props {
    * the actions. The visitor's time zone still picks the local line, but
    * never reorders the two actions.
    */
+  /**
+   * December 2026: the tuition programme page for the course's qualification
+   * (utils/content/program-link.ts), linked in the box when given.
+   */
+  program?: { name: string; href: string };
   invite?: {
     heading: string;
     body: string;
@@ -89,7 +94,7 @@ interface Props {
     placement: 'bottom';
   };
 }
-const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle, invite } = Astro.props;
+const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle, invite, program } = Astro.props;
 
 // D-405 -- the UK line names GCSE/A Level, evening UK times and the set GBP group fee.
 const ukRow = REGION_PRICING.find((r) => r.region === 'United Kingdom');
@@ -126,6 +131,7 @@ const MARKET_LINKS = [
     <Button href={trialHref} variant="highlight" data-cta="resource-trial-mid" data-prompt-action="trial">Book a free trial class</Button>
     <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-small text-ink-mute underline decoration-whatsapp underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
   </div>
+  {program && <p data-tutoring-program class="m-0 mt-3 text-small text-ink-mute">How {program.name} classes run: <a href={program.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {program.name} tutoring</a>.</p>}
   <slot />
 </aside>
 ) : invite ? (
@@ -163,6 +169,7 @@ const MARKET_LINKS = [
     <Button href={trialHref} variant="highlight" data-cta="resource-trial-mid" data-prompt-action="trial">Book a free trial class</Button>
     <Button href={whatsappHref} variant="secondary" target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp">Ask on WhatsApp</Button>
   </div>
+  {program && <p data-tutoring-program class="m-0 mt-3 text-small text-ink-mute">How {program.name} classes run: <a href={program.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {program.name} tutoring</a>.</p>}
   <slot />
   <p data-market-list class="m-0 mt-4 text-small leading-[1.6] text-ink-mute">
     Local fees and class times:{' '}

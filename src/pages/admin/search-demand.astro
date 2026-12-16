@@ -167,9 +167,10 @@ import Container from '../../components/layout/Container.astro';
       </div>
 
       <p class="mt-8 max-w-measure text-label text-ink-mute leading-[1.333]">
-        Row caps and window sizes (per-run: last 7 days re-fetched, up to 1,000 rows/day/dimension) are
-        documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap, not a claim of
-        exhaustive coverage — see that file for why the caps were set where they are.
+        Row caps and window sizes (per-run: last 7 days re-fetched, in pages of 1,000 rows, up to 5,000
+        rows/day/dimension) are documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap,
+        not a claim of exhaustive coverage: the refresh log notes any day that reached it — see that file for
+        why the caps were set where they are.
       </p>
     </Container>
   </Section>

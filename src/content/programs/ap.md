@@ -1,8 +1,8 @@
 ---
 title: "AP"
 heading: "Online AP Tutoring — Sciences, Maths, Computer Science, English and Economics"
-seoTitle: "Online Advanced Course Tutoring (US Curriculum)"
-seoDescription: "One-to-one online tuition for US advanced courses in sciences, maths, computer science, English and economics, plus free study guides for 2026–27."
+seoTitle: "Online AP Tutoring — 15 AP Courses, One-to-One"
+seoDescription: "One-to-one online AP tuition in sciences, maths, computer science, English and economics, plus free AP study guides for the 2026–27 courses."
 order: 5.5
 level: "ap"
 marlbridgeTeaches: "teaching"

@@ -33,7 +33,7 @@ export type SitemapGroup = (typeof SITEMAP_GROUPS)[number];
 /** What each group holds, for the test output and the docs. */
 export const SITEMAP_GROUP_DESCRIPTIONS: Record<SitemapGroup, string> = {
   pages: 'Home, tuition, pricing, regional landing pages, programmes, tools and legal pages',
-  courses: 'Board, qualification, subject and course hubs, checklists, past-paper pages and resource listings',
+  courses: 'Board, qualification, subject and course hubs, syllabus-code pages, checklists, past-paper pages and resource listings',
   resources: 'Study guides, revision notes, practice sets and other single resources',
   practice: 'Practice-question banks and diagnostics',
   flashcards: 'Flashcard decks and per-topic flashcard pages',
@@ -65,6 +65,6 @@ export function sitemapGroup(path: string): SitemapGroup {
     if (seg.length === 3 && RESOURCE_TYPES.has(second)) return 'courses';
     return 'resources';
   }
-  if (first === 'boards' || first === 'levels' || first === 'subjects' || first === 'checklists' || first === 'past-papers') return 'courses';
+  if (first === 'boards' || first === 'levels' || first === 'subjects' || first === 'checklists' || first === 'past-papers' || first === 'syllabus') return 'courses';
   return 'pages';
 }

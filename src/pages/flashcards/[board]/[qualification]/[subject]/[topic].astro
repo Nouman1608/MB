@@ -19,7 +19,7 @@ import { topicAnchor } from '../../../../../utils/academic/course-topics';
 import { getResources } from '../../../../../utils/content/collections';
 import { resourcesForCombination, STUDY_KIND } from '../../../../../utils/academic/combination-resources';
 import { routes } from '../../../../../utils/urls/routes';
-import { flashcardSearchTitle } from '../../../../../utils/flashcards/search-title';
+import { flashcardSearchTitle, boardQualificationPhrase } from '../../../../../utils/flashcards/search-title';
 import IbTrademarkNote from '../../../../../components/ib/IbTrademarkNote.astro';
 import SubscribeBox from '../../../../../components/tools/SubscribeBox.astro';
 
@@ -65,7 +65,12 @@ const study = (['learn', 'review', 'practice'] as const).flatMap((k) => {
   return r ? [{ kind: KIND_LABEL[k], title: r.data.title, href: routes.resource(r.id) }] : [];
 });
 // D-482 -- shortened <title>; the heading keeps the full topic name.
-const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, subject: c.subject, code: cs ? deck.syllabusCode : '', codeWord });
+// December 2026: both name the board and the syllabus code, so the same topic
+// on two boards' decks no longer has the same heading.
+const boardQual = boardQualificationPhrase(c.board, c.qualification);
+const titleBoard = c.boardSlug === 'ib' ? 'IB' : c.board;
+const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, subject: c.subject, code: cs ? deck.syllabusCode : '', codeWord, board: titleBoard, boardQualification: boardQual });
+const courseName = `${boardQual} ${c.subject}${cs ? ` ${deck.syllabusCode}` : ''}`;
 ---
 <PageLayout
   headerTrialHref={studyHeader(studyLink)}
@@ -73,7 +78,7 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
   description={`${topicCards.length} free flashcards on ${topic.name} for ${c.board} ${c.qualification} ${c.subject}${cs ? ` ${deck.syllabusCode}` : ''} (${deck.syllabusSeries})${subNumbers.length ? `, covering ${subNumbers.join(', ')}` : ''}.`}
   path={path}
   eyebrow={`Flashcards · ${codeWord} · ${topicWord}`}
-  heading={`${topic.name}${stageLabel ? ` (${stageLabel})` : ''} flashcards`}
+  heading={`${topic.name}${stageLabel ? ` (${stageLabel})` : ''} flashcards — ${courseName}`}
   lead={`${topicCards.length} cards on ${topicWord}${subNumbers.length > 1 ? `, subtopics ${subNumbers[0]} to ${subNumbers[subNumbers.length - 1]}` : ''}. Pick a subtopic or study them all.`}
   breadcrumbs={[
     { label: 'Home', href: routes.home },

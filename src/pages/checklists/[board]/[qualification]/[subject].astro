@@ -32,6 +32,7 @@ import ResourceTutoringPrompt from '../../../../components/tools/ResourceTutorin
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
 import { CHECKLIST_INVITES, checklistTrialHref } from '../../../../data/checklist-invites';
 import SubscribeBox from '../../../../components/tools/SubscribeBox.astro';
+import { programLinkFor } from '../../../../utils/content/program-link';
 
 export async function getStaticPaths() {
   const activeKeys = new Set(activeOnly().map((c) => `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`));
@@ -193,6 +194,7 @@ const box = 'mt-0.5 size-4 shrink-0 cursor-pointer accent-navy-800 print:accent-
             onlineOnly={ONLINE_ONLY_SUBJECTS.includes(subject)}
             whatsappInterest={qualificationName.startsWith('IB ') ? `${qualificationName} ${subjectName}` : `${boardName} ${qualificationName} ${subjectName}`}
             pageTitle={`${titleCourse} printable checklist`}
+            program={programLinkFor(qualification)}
           />
         </div>
       )}

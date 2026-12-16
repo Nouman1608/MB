@@ -21,6 +21,9 @@ import { courseNode } from '../../utils/schema/course';
 import { faqNode } from '../../utils/schema/faq';
 import { routes } from '../../utils/urls/routes';
 import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
+import { taughtOnly, academicHubPath } from '../../utils/academic';
+import { syllabusFor } from '../../data/academic/syllabuses';
+import { PROGRAM_QUALIFICATIONS, programLinkFor } from '../../utils/content/program-link';
 
 export async function getStaticPaths() {
   const programs = await getPrograms();
@@ -43,6 +46,33 @@ const { Content } = await render(program);
 const path = routes.program(program.id);
 
 const subjects = (await Promise.all(d.subjects.map((ref) => getEntry(ref)))).filter(Boolean);
+
+/**
+ * December 2026 -- the courses this programme teaches, read from the academic
+ * matrix (taughtOnly: approved courses with classes), grouped by board and
+ * linked to each course page. Some programme pages had little more than a
+ * sentence (GCSE: 75 words) and linked to no course at all. Nothing here is
+ * written by hand, so it follows the matrix as courses are added or closed.
+ */
+const programQualifications = PROGRAM_QUALIFICATIONS[program.id] ?? [];
+const programCourses = d.marlbridgeTeaches === 'teaching'
+  ? taughtOnly().filter((c) => programQualifications.includes(c.qualificationSlug))
+  : [];
+const coursesByBoard = [...new Set(programCourses.map((c) => c.board))].map((board) => ({
+  board,
+  courses: programCourses
+    .filter((c) => c.board === board)
+    .map((c) => {
+      const code = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.code;
+      const name = programQualifications.length > 1 ? `${c.qualification} ${c.subject}` : c.subject;
+      return { href: academicHubPath(c), label: c.boardSlug !== 'ib' && code ? `${name} (${code})` : name };
+    })
+    .sort((a, b) => a.label.localeCompare(b.label)),
+}));
+/** Academic Support is offered "at any level we teach": link those levels' programme pages. */
+const levelPrograms = program.id === 'academic-support'
+  ? (await getPrograms()).filter((p) => p.data.marlbridgeTeaches === 'teaching' && (programLinkFor(p.id) || p.id === 'ap'))
+  : [];
 const resources = await relatedResources({ level: d.level, limit: 3 });
 /** Navigation round (6 Oct 2026): where this programme's free study resources start. */
 const QUALIFICATION_FOR_PROGRAM: Record<string, string> = { igcse: 'igcse', 'o-levels': 'o-level', 'a-levels': 'a-level', gcse: 'gcse' };
@@ -217,6 +247,28 @@ const jsonLd = [
           ))}
         </RelatedGrid>
       )}
+      {coursesByBoard.length > 0 && (
+        <section aria-labelledby="program-courses" class="mt-[clamp(48px,6vw,80px)] max-w-[80ch]">
+          <h2 id="program-courses" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{d.title} courses Marlbridge teaches</h2>
+          <p class="m-0 mb-5 text-body leading-relaxed text-ink-mute">Each course page lists the syllabus topics, how the course is assessed, and the free study guides, revision notes and practice questions for it.</p>
+          <ul class="m-0 grid list-none gap-4 p-0 text-small leading-[1.7]">
+            {coursesByBoard.map((g) => (
+              <li class="m-0"><strong class="font-semibold text-navy-800">{g.board}:</strong>{' '}
+                {g.courses.map((x, i) => <>{i > 0 && ', '}<a href={x.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{x.label}</a></>)}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {levelPrograms.length > 0 && (
+        <p class="m-0 mt-8 max-w-[68ch] text-body leading-relaxed text-ink-mute">
+          {d.title} is one-to-one, at the levels Marlbridge teaches:{' '}
+          {levelPrograms.map((p, i) => <>{i > 0 && (i === levelPrograms.length - 1 ? ' and ' : ', ')}<a href={routes.program(p.id)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{p.data.title}</a></>)}.
+          {' '}Each of those pages lists the courses and how classes run.
+        </p>
+      )}
+
       <p class="m-0 mt-5 text-small text-ink-mute">
         Free study resources: <a href={resourcesStart} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">choose your exam board and subject</a> to see each course's topics, notes and practice questions.
       </p>

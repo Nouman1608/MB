@@ -20,6 +20,10 @@ export const deckFor = (boardSlug: string, qualificationSlug: string, subjectSlu
 export const flashcardsPath = (d: Pick<FlashcardDeck, 'boardSlug' | 'qualificationSlug' | 'subjectSlug'>, topicSlug?: string): string =>
   `/flashcards/${d.boardSlug}/${d.qualificationSlug}/${d.subjectSlug}/${topicSlug ? `${topicSlug}/` : ''}`;
 
+/** The deck file a course's flashcard hub loads for an all-topics session (src/pages/flashcards-data/). */
+export const flashcardsDataPath = (d: Pick<FlashcardDeck, 'boardSlug' | 'qualificationSlug' | 'subjectSlug'>): string =>
+  `/flashcards-data/${d.boardSlug}/${d.qualificationSlug}/${d.subjectSlug}.json`;
+
 export const cardsForTopic = (d: FlashcardDeck, topicSlug: string): Flashcard[] => d.cards.filter((c) => c.topic === topicSlug);
 
 /** Topic slug -> card count, for the hub's per-topic links. */

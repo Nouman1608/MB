@@ -1,9 +1,15 @@
 ---
 /**
- * D-444 -- /flashcards/{board}/{qualification}/{subject}/: every card in a
- * course's deck, studied by topic or all together, with links to one page per
- * topic. Built only for decks in src/data/flashcards/ whose course is
- * publishable (validate-flashcards.mjs checks the syllabus mapping).
+ * D-444 -- /flashcards/{board}/{qualification}/{subject}/: a course's deck,
+ * studied by topic or all together, with links to one page per topic. Built
+ * only for decks in src/data/flashcards/ whose course is publishable
+ * (validate-flashcards.mjs checks the syllabus mapping).
+ *
+ * December 2026: this page is the deck's hub. It lists the topics, each
+ * linking to its own page of cards, and no longer prints every card: that
+ * repeated the topic pages' text on one page. The all-topics study session
+ * still works; its cards load from /flashcards-data/ (flashcardsDataPath).
+ * The heading and title name the board and the syllabus code.
  */
 import PageLayout from '../../../../../layouts/PageLayout.astro';
 import { studyTrial, studyHeader } from '../../../../../utils/forms/study-trial';
@@ -11,7 +17,8 @@ import StudyTrial from '../../../../../components/tools/StudyTrial.astro';
 import Section from '../../../../../components/layout/Section.astro';
 import Container from '../../../../../components/layout/Container.astro';
 import FlashcardStudy from '../../../../../components/tools/FlashcardStudy.astro';
-import { FLASHCARD_DECKS, flashcardsPath, deckStorageId, codeSuffix, TIER_LABELS, topicCardCounts, type FlashcardDeck } from '../../../../../data/flashcards';
+import { FLASHCARD_DECKS, flashcardsPath, flashcardsDataPath, deckStorageId, codeSuffix, TIER_LABELS, topicCardCounts, type FlashcardDeck } from '../../../../../data/flashcards';
+import { flashcardDeckTitle, boardQualificationPhrase } from '../../../../../utils/flashcards/search-title';
 import { versionForSeries } from '../../../../../data/academic/syllabus-topics';
 import EditionNotice from '../../../../../components/academic/EditionNotice.astro';
 import { syllabusFor } from '../../../../../data/academic/syllabuses';
@@ -49,44 +56,49 @@ const codeWord = cs ? deck.syllabusCode : c.subject;
 const author = await getEntry('authors', deck.author);
 const reviewer = deck.deckReview ? await getEntry('authors', deck.deckReview.reviewerSlug) : undefined;
 const fromNotes = deck.cards.filter((x) => x.origin === 'revision-notes').length;
+const boardQual = boardQualificationPhrase(c.board, c.qualification);
+const codeText = cs ? ` ${deck.syllabusCode}` : '';
+const deckTitle = flashcardDeckTitle({ boardQualification: boardQual, board: c.board, qualification: c.qualification, subject: c.subject, code: cs ? deck.syllabusCode : '' });
+const topicsWithCards = version.topics.filter((t) => counts[t.slug]);
 ---
 <PageLayout
   headerTrialHref={studyHeader(studyLink)}
-  title={`${c.qualification} ${c.subject}${cs} Flashcards`}
-  description={`${deck.cards.length} free flashcards for ${courseTitle} (${deck.syllabusSeries}), one set per syllabus topic and subtopic. Study online, track what you know, or print.`}
+  title={deckTitle}
+  description={`${deck.cards.length} free flashcards for ${courseTitle} (${deck.syllabusSeries}), on ${topicsWithCards.length} topic pages, one per syllabus topic. Study a topic or mix them all, and track what you know.`}
   path={path}
   eyebrow={`Free flashcards · ${c.board} ${c.qualification}${cs ? ` · ${deck.syllabusCode}` : ''}`}
-  heading={`${c.subject} flashcards`}
-  lead={`${deck.cards.length} cards covering every topic of the ${cs ? `${deck.syllabusCode} ` : ''}syllabus (${deck.syllabusSeries}). Study one topic or mix them all, turn each card, and mark yourself honestly.`}
+  heading={`${boardQual} ${c.subject}${codeText} flashcards`}
+  lead={`${deck.cards.length} cards covering every topic of the ${cs ? `${deck.syllabusCode} ` : ''}syllabus (${deck.syllabusSeries}), one page per topic. Open a topic to see its cards, or mix topics below; turn each card and mark yourself honestly.`}
   breadcrumbs={[
     { label: 'Home', href: routes.home },
     { label: 'Flashcards', href: '/flashcards/' },
     { label: `${c.qualification} ${c.subject}${cs}`, href: path },
   ]}
 >
-  <Section surface="white" spacing="md">
+  <Section surface="white" spacing="md" labelledby="fc-topics-heading">
     <Container>
       <EditionNotice syllabuses={[syllabus]} series={deck.syllabusSeries} what="flashcard deck" class="mb-6" />
-      <FlashcardStudy code={deckStorageId(deck)} scope="course" tierScheme={deck.tierScheme} idMigration={deck.idMigration} groupNoun="topic" groups={groups} cards={cards} />
-      <StudyTrial href={studyLink} course={`${c.qualification} ${c.subject}`} topic={trialTopic} placement="flashcards" />
-    </Container>
-  </Section>
-
-  <Section surface="ivory" spacing="md" border labelledby="fc-topics-heading">
-    <Container>
-      <h2 id="fc-topics-heading" class="m-0 mb-5 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Flashcards by topic</h2>
+      <h2 id="fc-topics-heading" class="m-0 mb-5 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{codeWord} flashcards by topic</h2>
       <ol class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
-        {version.topics.filter((t) => counts[t.slug]).map((t) => (
+        {topicsWithCards.map((t) => (
           <li class="m-0">
             <a href={flashcardsPath(deck, t.slug)} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500">
-              <span class="mb-label text-teal-700">Topic {t.number}</span>
+              <span class="mb-label text-teal-700">{t.stage ? `${t.stage === 'A' ? 'A Level' : 'AS'} ` : ''}Topic {t.number}</span>
               <span class="mt-1 block text-body font-semibold text-navy-800">{t.name}</span>
               <span class="mt-1 block text-small text-ink-mute">{counts[t.slug]} card{counts[t.slug] === 1 ? '' : 's'}{t.subtopics.length > 0 && ` · ${t.subtopics.length} subtopic${t.subtopics.length === 1 ? '' : 's'}`}</span>
             </a>
           </li>
         ))}
       </ol>
-      <div class="mt-8 max-w-[75ch] text-small leading-[1.6] text-ink-mute">
+      <StudyTrial href={studyLink} course={`${c.qualification} ${c.subject}`} topic={trialTopic} placement="flashcards" />
+    </Container>
+  </Section>
+
+  <Section surface="ivory" spacing="md" border labelledby="fc-mix-heading">
+    <Container>
+      <h2 id="fc-mix-heading" class="m-0 mb-5 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Study several topics together</h2>
+      <FlashcardStudy code={deckStorageId(deck)} scope="course" tierScheme={deck.tierScheme} idMigration={deck.idMigration} groupNoun="topic" groups={groups} cards={cards} cardsUrl={flashcardsDataPath(deck)} />
+      <div class="mt-10 max-w-[75ch] text-small leading-[1.6] text-ink-mute">
         <p class="m-0">Written for {courseTitle}, {cs ? `syllabus ${deck.syllabusCode} ` : ''}({deck.syllabusSeries}).{examInfo.length > 0 && ` ${examInfo.map((e) => e.label).join("; ")}.`}{tl && upperCount > 0 && ` ${upperCount} cards cover ${tl.upper} content only; ${tl.lower} students can hide them with “${tl.lower} only”.`}</p>
         <p class="m-0 mt-3">Cards by <a href={routes.author(deck.author)} class="underline decoration-teal-500 underline-offset-2">{author?.data.name ?? deck.author}</a>{fromNotes > 0 && `; ${fromNotes} restate definitions from the ${codeWord} revision notes`}.
           {reviewer

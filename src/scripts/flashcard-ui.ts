@@ -32,10 +32,23 @@ import { tallySession, sessionSummary } from './flashcard-session';
 
 interface Card { id: string; f: string; b: string; g: string; sup: boolean }
 interface Group { key: string; label: string }
-interface Data { code: string; scope: 'course' | 'topic' | 'unit'; badge: string; groupNoun: string; groups: Group[]; cards: Card[]; idMigration?: IdMigration }
+interface Data { code: string; scope: 'course' | 'topic' | 'unit'; badge: string; groupNoun: string; groups: Group[]; cards: Card[]; idMigration?: IdMigration; cardsUrl?: string }
 
 const dataEl = document.getElementById('fc-data');
-if (dataEl) init(JSON.parse(dataEl.textContent ?? '{}') as Data);
+if (dataEl) {
+  const d = JSON.parse(dataEl.textContent ?? '{}') as Data;
+  // A course's flashcard hub does not embed its cards: they are loaded from
+  // the deck file. If that fails, the no-JavaScript note stays and points to
+  // the topic pages, which list their cards.
+  if (d.cardsUrl) {
+    fetch(d.cardsUrl)
+      .then((r) => (r.ok ? (r.json() as Promise<Card[]>) : Promise.reject(new Error(`HTTP ${r.status}`))))
+      .then((cards) => init({ ...d, cards }))
+      .catch(() => { /* study mode unavailable; topic pages still work */ });
+  } else {
+    init(d);
+  }
+}
 
 /**
  * Where does a card the student marked "Again" go back into the queue?
