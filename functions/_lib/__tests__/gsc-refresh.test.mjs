@@ -13,7 +13,7 @@
 //   node --experimental-strip-types --test functions/_lib/__tests__/gsc-refresh.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { runGscRefresh } from '../gsc-refresh.ts';
+import { runGscRefresh, GSC_PAGE_SIZE, GSC_MAX_PAGES_PER_DAY, GSC_MAX_QUERY_CALLS_PER_RUN } from '../gsc-refresh.ts';
 
 const FAKE_KEY = {
   client_email: 'test@example.iam.gserviceaccount.com',
@@ -41,6 +41,7 @@ function withMockFetch(handler, fn) {
 // object the fake batch() can execute against an in-memory row store.
 function makeFakeDb() {
   const tables = { gsc_snapshots: [], gsc_refresh_log: [] };
+  const snapshotIndex = new Map();
 
   function prepare(sql) {
     return {
@@ -55,12 +56,11 @@ function makeFakeDb() {
     for (const stmt of statements) {
       if (stmt.sql.includes('INSERT OR REPLACE INTO gsc_snapshots')) {
         const [date, dimension, key, clicks, impressions, ctr, position, fetched_at] = stmt.values;
-        const existingIdx = tables.gsc_snapshots.findIndex(
-          (r) => r.date === date && r.dimension === dimension && r.key === key,
-        );
+        const id = `${date}|${dimension}|${key}`;
+        const existingIdx = snapshotIndex.get(id);
         const row = { date, dimension, key, clicks, impressions, ctr, position, fetched_at };
-        if (existingIdx >= 0) tables.gsc_snapshots[existingIdx] = row;
-        else tables.gsc_snapshots.push(row);
+        if (existingIdx !== undefined) tables.gsc_snapshots[existingIdx] = row;
+        else snapshotIndex.set(id, tables.gsc_snapshots.push(row) - 1);
       } else if (stmt.sql.includes('INSERT INTO gsc_refresh_log')) {
         const [run_at, date_range_start, date_range_end, dimension, row_count, status, detail] = stmt.values;
         tables.gsc_refresh_log.push({ run_at, date_range_start, date_range_end, dimension, row_count, status, detail });
@@ -168,5 +168,89 @@ test('runGscRefresh: a per-day API failure is recorded, not thrown, and other da
     const withErrors = result.dimensions.find((d) => d.errors.length > 0);
     assert.ok(withErrors, 'the dimension containing the failed call should record an error');
     assert.equal(withErrors.daysFailed, 1);
+  })();
+});
+
+function fullPage(prefix, startRow, size) {
+  return Array.from({ length: size }, (_, i) => ({
+    keys: [`${prefix}-${startRow + i}`],
+    clicks: 0,
+    impressions: 1,
+    ctr: 0,
+    position: 50,
+  }));
+}
+
+test('runGscRefresh: a full page is followed by the next page (startRow), a short page ends the day', async () => {
+  const serviceAccountJson = await makeTestServiceAccountJson();
+  const db = makeFakeDb();
+  const startRows = [];
+
+  await withMockFetch(async (url, init) => {
+    const u = String(url);
+    if (u.includes('oauth2.googleapis.com/token')) {
+      return new Response(JSON.stringify({ access_token: 'fake-token' }), { status: 200 });
+    }
+    if (u.includes('searchAnalytics/query')) {
+      const body = JSON.parse(init.body);
+      const startRow = body.startRow ?? 0;
+      assert.equal(body.rowLimit, GSC_PAGE_SIZE);
+      // The page dimension has 1.5 pages of rows every day; queries fit in one.
+      if (body.dimensions[0] === 'page') {
+        startRows.push(startRow);
+        const size = startRow === 0 ? GSC_PAGE_SIZE : GSC_PAGE_SIZE / 2;
+        return new Response(JSON.stringify({ rows: fullPage(`p-${body.startDate}`, startRow, size) }), { status: 200 });
+      }
+      return new Response(JSON.stringify({ rows: fullPage(`q-${body.startDate}`, 0, 3) }), { status: 200 });
+    }
+    throw new Error(`Unexpected fetch in test: ${u}`);
+  }, async () => {
+    const result = await runGscRefresh({ GSC_SERVICE_ACCOUNT_JSON: serviceAccountJson, DB: db });
+    assert.equal(result.ok, true);
+    const page = result.dimensions.find((d) => d.dimension === 'page');
+    assert.equal(page.pagesFetched, 14, 'two pages for each of 7 days');
+    assert.equal(page.daysAtRowCap, 0, 'every day ended on a short page');
+    assert.deepEqual([...new Set(startRows)].sort((a, b) => a - b), [0, GSC_PAGE_SIZE]);
+    const pageRows = db._tables.gsc_snapshots.filter((r) => r.dimension === 'page');
+    assert.equal(pageRows.length, 7 * GSC_PAGE_SIZE * 1.5);
+    assert.ok(db._tables.gsc_refresh_log.every((r) => r.status === 'ok' && r.detail === null));
+  })();
+});
+
+test('runGscRefresh: paging stops at the per-day page cap and the call budget, and every day still gets its first page', async () => {
+  const serviceAccountJson = await makeTestServiceAccountJson();
+  const db = makeFakeDb();
+  let queryCalls = 0;
+  const firstPageDays = new Set();
+
+  await withMockFetch(async (url, init) => {
+    const u = String(url);
+    if (u.includes('oauth2.googleapis.com/token')) {
+      return new Response(JSON.stringify({ access_token: 'fake-token' }), { status: 200 });
+    }
+    if (u.includes('searchAnalytics/query')) {
+      queryCalls += 1;
+      const body = JSON.parse(init.body);
+      const startRow = body.startRow ?? 0;
+      if (startRow === 0) firstPageDays.add(`${body.dimensions[0]}|${body.startDate}`);
+      // Every page is full: the data never runs out.
+      return new Response(
+        JSON.stringify({ rows: fullPage(`${body.dimensions[0]}-${body.startDate}`, startRow, GSC_PAGE_SIZE) }),
+        { status: 200 },
+      );
+    }
+    throw new Error(`Unexpected fetch in test: ${u}`);
+  }, async () => {
+    const result = await runGscRefresh({ GSC_SERVICE_ACCOUNT_JSON: serviceAccountJson, DB: db });
+    assert.equal(result.ok, true);
+    assert.equal(queryCalls, GSC_MAX_QUERY_CALLS_PER_RUN, 'never more query calls than the run budget');
+    assert.ok(queryCalls + 1 <= 50, 'token call + query calls stay under 50 subrequests');
+    assert.equal(firstPageDays.size, 14, 'all 7 days x 2 dimensions got their first page');
+    const total = result.dimensions.reduce((n, d) => n + d.daysAtRowCap, 0);
+    assert.equal(total, 14, 'every day ended on a full page, so every day is reported at the cap');
+    for (const d of result.dimensions) {
+      assert.ok(d.pagesFetched <= 7 * GSC_MAX_PAGES_PER_DAY);
+    }
+    assert.ok(db._tables.gsc_refresh_log.every((r) => /reached the \d+-row cap/.test(r.detail ?? '')));
   })();
 });

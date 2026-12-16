@@ -37,14 +37,26 @@
  *   nor, with D1_BATCH_CHUNK_SIZE raised to 250, the number of D1 batch
  *   calls by much. It is still a real cap, not a guarantee of
  *   completeness, and is stated as such on the dashboard.
+ * - December 2026: the page dimension then hit 1000 of 1000 rows every
+ *   day as well, so each day is now fetched in pages: GSC_PAGE_SIZE rows
+ *   per call, asking for the next page (startRow) only while the previous
+ *   one came back full, up to GSC_MAX_PAGES_PER_DAY pages (so at most
+ *   GSC_PAGE_SIZE x GSC_MAX_PAGES_PER_DAY rows per day per dimension).
+ *   Extra pages cost extra subrequests, so a run makes at most
+ *   GSC_MAX_QUERY_CALLS_PER_RUN query calls (plus the one token call),
+ *   and the first page of every day is always reserved before any extra
+ *   page is fetched: a busy day can never starve a later day of its first
+ *   page. Days that still ended on a full page are counted in
+ *   daysAtRowCap, so the dashboard can say when the cap was reached.
  * - History accumulates in D1 across every daily run (old dates are never
  *   deleted), so the queryable trend range grows day by day from whenever
  *   this first started running -- the 7-day re-fetch window is about
  *   correcting recent data, not limiting how much history the dashboard
  *   can show.
- * - Per-run subrequest budget: 1 OAuth token exchange + (7 days x 2
- *   dimensions) = 15 fetch() calls to Google, comfortably under the
- *   Workers Free plan's 50-subrequest-per-invocation limit. The OAuth
+ * - Per-run subrequest budget: 1 OAuth token exchange + at least (7 days x
+ *   2 dimensions) = 15 fetch() calls to Google, and never more than
+ *   1 + GSC_MAX_QUERY_CALLS_PER_RUN = 41 with paging, under the Workers
+ *   Free plan's 50-subrequest-per-invocation limit. The OAuth
  *   token is fetched once per run and reused for every query call, both to
  *   stay under that budget and because signing/exchanging a JWT is the one
  *   real CPU-bound step here -- not worth repeating 14 times.
@@ -89,7 +101,14 @@ export interface GscRefreshEnv {
 const PROPERTY = 'sc-domain:marlbridge.com';
 const DIMENSIONS = ['query', 'page'] as const;
 const GSC_LOOKBACK_DAYS = 7;
-const GSC_ROW_LIMIT_PER_DAY = 1000;
+/** Rows asked for in one searchAnalytics.query call (one page). */
+export const GSC_PAGE_SIZE = 1000;
+/** Pages fetched at most for one day and one dimension. */
+export const GSC_MAX_PAGES_PER_DAY = 5;
+/** The most rows stored for one day and one dimension. */
+const GSC_ROW_LIMIT_PER_DAY = GSC_PAGE_SIZE * GSC_MAX_PAGES_PER_DAY;
+/** Query calls allowed in one run (the token call comes on top). */
+export const GSC_MAX_QUERY_CALLS_PER_RUN = 40;
 const D1_BATCH_CHUNK_SIZE = 250;
 
 function isoDate(d: Date): string {
@@ -125,6 +144,10 @@ export interface DimensionRefreshResult {
   rowsWritten: number;
   daysAttempted: number;
   daysFailed: number;
+  /** Search Console pages fetched for this dimension (all days). */
+  pagesFetched: number;
+  /** Days whose last fetched page was full: more rows may exist. */
+  daysAtRowCap: number;
   errors: string[];
 }
 
@@ -135,6 +158,7 @@ export interface GscRefreshResult {
   dateRange: { start: string; end: string };
   lookbackDays: number;
   rowLimitPerDay: number;
+  pageSize: number;
   dimensions: DimensionRefreshResult[];
 }
 
@@ -151,6 +175,7 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
       dateRange,
       lookbackDays: GSC_LOOKBACK_DAYS,
       rowLimitPerDay: GSC_ROW_LIMIT_PER_DAY,
+      pageSize: GSC_PAGE_SIZE,
       dimensions: [],
     };
   }
@@ -162,6 +187,7 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
       dateRange,
       lookbackDays: GSC_LOOKBACK_DAYS,
       rowLimitPerDay: GSC_ROW_LIMIT_PER_DAY,
+      pageSize: GSC_PAGE_SIZE,
       dimensions: [],
     };
   }
@@ -178,6 +204,7 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
       dateRange,
       lookbackDays: GSC_LOOKBACK_DAYS,
       rowLimitPerDay: GSC_ROW_LIMIT_PER_DAY,
+      pageSize: GSC_PAGE_SIZE,
       dimensions: [],
     };
   }
@@ -185,12 +212,20 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
   const db = env.DB;
   const dimensionResults: DimensionRefreshResult[] = [];
 
+  // Call budget: every (dimension, day) pair's first page is reserved up
+  // front; an extra page is fetched only if the calls left after it would
+  // still cover every first page not yet fetched.
+  let queryCallsMade = 0;
+  let firstPagesOutstanding = DIMENSIONS.length * dates.length;
+
   for (const dimension of DIMENSIONS) {
     const result: DimensionRefreshResult = {
       dimension,
       rowsWritten: 0,
       daysAttempted: 0,
       daysFailed: 0,
+      pagesFetched: 0,
+      daysAtRowCap: 0,
       errors: [],
     };
 
@@ -199,20 +234,38 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
 
     for (const date of dates) {
       result.daysAttempted += 1;
-      let rows: SearchAnalyticsRow[] = [];
+      const rows: SearchAnalyticsRow[] = [];
+      let lastPageFull = false;
       try {
-        const response = await querySearchAnalytics(accessToken, PROPERTY, {
-          startDate: date,
-          endDate: date,
-          dimensions: [dimension],
-          rowLimit: GSC_ROW_LIMIT_PER_DAY,
-        });
-        rows = response.rows ?? [];
+        for (let page = 0; page < GSC_MAX_PAGES_PER_DAY; page++) {
+          if (page === 0) {
+            firstPagesOutstanding -= 1;
+          } else if (queryCallsMade + 1 + firstPagesOutstanding > GSC_MAX_QUERY_CALLS_PER_RUN) {
+            break;
+          }
+          queryCallsMade += 1;
+          const response = await querySearchAnalytics(accessToken, PROPERTY, {
+            startDate: date,
+            endDate: date,
+            dimensions: [dimension],
+            rowLimit: GSC_PAGE_SIZE,
+            startRow: page * GSC_PAGE_SIZE,
+          });
+          result.pagesFetched += 1;
+          const pageRows = response.rows ?? [];
+          rows.push(...pageRows);
+          lastPageFull = pageRows.length >= GSC_PAGE_SIZE;
+          if (!lastPageFull) break;
+        }
       } catch (err) {
+        // A failed later page keeps the rows of the pages before it: they
+        // are complete for their positions, and the next run retries.
         result.daysFailed += 1;
         result.errors.push(`${date}: ${err instanceof Error ? err.message : String(err)}`);
-        continue;
+        lastPageFull = false;
+        if (rows.length === 0) continue;
       }
+      if (lastPageFull) result.daysAtRowCap += 1;
 
       for (const row of rows) {
         const key = row.keys?.[0];
@@ -262,7 +315,11 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
             dimension,
             result.rowsWritten,
             result.errors.length === 0 ? 'ok' : 'partial_error',
-            result.errors.length > 0 ? result.errors.join(' | ').slice(0, 2000) : null,
+            result.errors.length > 0
+              ? result.errors.join(' | ').slice(0, 2000)
+              : result.daysAtRowCap > 0
+                ? `${result.daysAtRowCap} day(s) reached the ${GSC_ROW_LIMIT_PER_DAY}-row cap`
+                : null,
           ),
       ])
       .catch((err) => {
@@ -280,6 +337,7 @@ export async function runGscRefresh(env: GscRefreshEnv): Promise<GscRefreshResul
     dateRange,
     lookbackDays: GSC_LOOKBACK_DAYS,
     rowLimitPerDay: GSC_ROW_LIMIT_PER_DAY,
+    pageSize: GSC_PAGE_SIZE,
     dimensions: dimensionResults,
   };
 }
