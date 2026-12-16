@@ -204,10 +204,12 @@ export default {
       return request.method === 'POST' ? onSubscribePost({ request, env }) : METHOD_NOT_ALLOWED();
     }
     if (route === '/api/subscribe/confirm') {
-      return request.method === 'GET' ? onSubscribeConfirm({ request, env }) : METHOD_NOT_ALLOWED();
+      // GET shows a page with one button; the button's POST confirms.
+      return request.method === 'GET' || request.method === 'POST' ? onSubscribeConfirm({ request, env }) : METHOD_NOT_ALLOWED();
     }
     if (route === '/api/subscribe/unsubscribe') {
-      // POST is the RFC 8058 one-click unsubscribe used by mail clients.
+      // GET shows a page with one button. POST is that button, or the
+      // RFC 8058 one-click unsubscribe used by mail clients.
       return request.method === 'GET' || request.method === 'POST' ? onUnsubscribe({ request, env }) : METHOD_NOT_ALLOWED();
     }
     if (route === '/api/workshop-register') {
