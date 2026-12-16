@@ -26,6 +26,7 @@ import { PRICING_TERMS, isOneToOneOnlyCourse } from '../../../../data/pricing';
 import ResourceTutoringPrompt from '../../../../components/tools/ResourceTutoringPrompt.astro';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
 import { CHECKLIST_INVITES, checklistTrialHref } from '../../../../data/checklist-invites';
+import SubscribeBox from '../../../../components/tools/SubscribeBox.astro';
 
 export async function getStaticPaths() {
   const activeKeys = new Set(activeOnly().map((c) => `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`));
@@ -169,6 +170,12 @@ if (invite && !invite.intro.includes(` ${version.topics.length} topics`)) {
           />
         </div>
       )}
+    </Container>
+  </Section>
+  {/* The optional revision-email box, last on the page as on study notes and diagnostics. */}
+  <Section surface="white" spacing="md" searchIgnore class="print:hidden">
+    <Container>
+      <SubscribeBox source="checklist" preset={{ qualification, courseId: courseKey }} />
     </Container>
   </Section>
   {board === 'ib' && <IbTrademarkNote />}

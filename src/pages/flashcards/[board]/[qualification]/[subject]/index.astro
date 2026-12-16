@@ -20,6 +20,7 @@ import { getEntry } from 'astro:content';
 import { routes } from '../../../../../utils/urls/routes';
 import { deckExamInfo } from '../../../../../data/flashcards/exam-years';
 import IbTrademarkNote from '../../../../../components/ib/IbTrademarkNote.astro';
+import SubscribeBox from '../../../../../components/tools/SubscribeBox.astro';
 
 export function getStaticPaths() {
   return FLASHCARD_DECKS.flatMap((deck) => {
@@ -94,6 +95,12 @@ const fromNotes = deck.cards.filter((x) => x.origin === 'revision-notes').length
           {' '}<a href={routes.reportCorrection} class="underline decoration-teal-500 underline-offset-2">Report an error</a>.</p>
         <p class="m-0 mt-3"><a href={hub} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">All {codeWord} notes, practice and topics</a></p>
       </div>
+    </Container>
+  </Section>
+  {/* The optional revision-email box, last on the page as on study notes and diagnostics. */}
+  <Section surface="white" spacing="md" searchIgnore class="print:hidden">
+    <Container>
+      <SubscribeBox source="flashcards" preset={{ qualification: c.qualificationSlug, courseId: `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}` }} />
     </Container>
   </Section>
   {c.boardSlug === 'ib' && <IbTrademarkNote />}

@@ -21,6 +21,7 @@ import { resourcesForCombination, STUDY_KIND } from '../../../../../utils/academ
 import { routes } from '../../../../../utils/urls/routes';
 import { flashcardSearchTitle } from '../../../../../utils/flashcards/search-title';
 import IbTrademarkNote from '../../../../../components/ib/IbTrademarkNote.astro';
+import SubscribeBox from '../../../../../components/tools/SubscribeBox.astro';
 
 export function getStaticPaths() {
   return FLASHCARD_DECKS.flatMap((deck) => {
@@ -107,6 +108,12 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
         <a href={coursePath} class="underline decoration-teal-500 underline-offset-2">All {codeWord} flashcards</a>
         <a href={`${hub}#${topicAnchor(topic.slug)}`} class="underline decoration-teal-500 underline-offset-2">{topic.name} on the {codeWord} course page</a>
       </nav>
+    </Container>
+  </Section>
+  {/* The optional revision-email box, last on the page as on study notes and diagnostics. */}
+  <Section surface="white" spacing="md" searchIgnore class="print:hidden">
+    <Container>
+      <SubscribeBox source="flashcards" preset={{ qualification: c.qualificationSlug, courseId: `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}` }} />
     </Container>
   </Section>
   {c.boardSlug === 'ib' && <IbTrademarkNote />}
