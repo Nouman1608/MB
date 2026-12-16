@@ -230,7 +230,7 @@ The topic-level [Reproduction practice questions](/resources/igcse-biology-repro
 - [Reproduction revision notes](/resources/igcse-biology-0610-reproduction-revision-notes/) and [study guide](/resources/igcse-biology-0610-reproduction/) (sections 16.5 and 16.6).
 - [Reproduction practice questions](/resources/igcse-biology-reproduction-practice/) for the rest of topic 16.
 - [Course hub](/boards/cambridge/igcse/biology/) and [printable checklist](/checklists/cambridge/igcse/biology/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

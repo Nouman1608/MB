@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide teaches **Section J: Vectors (J1 to J5)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification lists Section J under **Paper 2**, alongside the mechanics sections, so vectors are examined there. A calculator is required in every 7357 paper, but "show that" and geometric proof questions still need every step written out.
 
-Use it with the [Vectors revision notes](/resources/aqa-a-level-mathematics-vectors-revision-notes/) and the [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [Vectors revision notes](/resources/aqa-a-level-mathematics-vectors-revision-notes/) and the [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free short diagnostics](/diagnostics/).
 
 ## What Section J covers
 
@@ -312,7 +312,7 @@ For AP : PB = m : n, move from A a fraction m/(m + n) of the vector →AB. For e
 - Test yourself: [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/).
 - Resolving forces with sine and cosine: [Trigonometry study guide](/resources/aqa-a-level-mathematics-trigonometry/).
 - How proof and modelling are examined: [Overarching themes](/resources/aqa-a-level-mathematics-overarching-themes/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
 
 ## Official syllabus

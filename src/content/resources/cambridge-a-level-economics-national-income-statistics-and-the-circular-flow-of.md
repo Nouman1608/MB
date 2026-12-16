@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This guide covers sections 4.1 (National income statistics) and 4.2 (Introduction to the circular flow of income) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 4 is AS Level content. A Level candidates study it too, and the syllabus treats AS content as assumed knowledge for A Level Papers 3 and 4. Every country, firm and figure below is invented for illustration. None is a real statistic.
 
-Start from the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) or the [printable checklist](/checklists/cambridge/a-level/economics/). After this guide, use the [revision notes](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of-revision-notes/) and the [practice questions](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of-practice/). To see where you stand first, take a [free 10-minute diagnostic](/diagnostics/).
+Start from the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) or the [printable checklist](/checklists/cambridge/a-level/economics/). After this guide, use the [revision notes](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of-revision-notes/) and the [practice questions](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of-practice/). To see where you stand first, take a [free short diagnostic](/diagnostics/).
 
 ## What this guide covers
 

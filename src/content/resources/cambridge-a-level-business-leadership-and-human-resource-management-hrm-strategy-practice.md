@@ -126,7 +126,7 @@ All businesses are invented. Money is in dollars.
 
 - Revise with the [revision notes](/resources/cambridge-a-level-business-leadership-and-human-resource-management-hrm-strategy-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-leadership-and-human-resource-management-hrm-strategy/).
 - Go to the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) or the [printable checklist](/checklists/cambridge/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

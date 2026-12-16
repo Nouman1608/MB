@@ -173,7 +173,7 @@ Before starting, work through the [amines study guide](/resources/oxfordaqa-a-le
 - Recap with the [revision notes for amines](/resources/oxfordaqa-a-level-chemistry-amines-revision-notes/)
 - Re-read the [study guide for amines](/resources/oxfordaqa-a-level-chemistry-amines/)
 - More substitution work: [halogenoalkanes practice](/resources/oxfordaqa-a-level-chemistry-halogenoalkanes-practice/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - The OxfordAQA chemistry [course hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Book a free trial class](/trial/)
 - A [checklist you can print](/checklists/oxfordaqa/a-level/chemistry/) for the whole course

@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 1.3.2 Consumer behaviour and demand, items 1 to 3, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. The content is in Unit 1 (labelled IAS, and also part of the full IAL). All figures are invented, in invented currency units.
 
-Links: [study guide](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand/), [revision notes](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand/), [revision notes](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -134,7 +134,7 @@ Links: [study guide](/resources/edexcel-ial-economics-rational-choice-demand-and
 
 - Review the [revision notes](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand/).
 - Use the [Edexcel economics hub](/boards/edexcel/a-level/economics/) and the [printable checklist](/checklists/edexcel/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

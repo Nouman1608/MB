@@ -173,7 +173,7 @@ Clear all fractions and collect every term on one side so that a, b and c are in
 - [Pure Mathematics 1 mixed practice](/resources/a-level-mathematics-pure-1-mixed-practice/)
 - [A Level Mathematics hub](/boards/cambridge/a-level/mathematics/)
 - [Printable 9709 checklist](/checklists/cambridge/a-level/mathematics/)
-- [AS Level diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free 10-minute diagnostics](/diagnostics/)
+- [AS Level diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

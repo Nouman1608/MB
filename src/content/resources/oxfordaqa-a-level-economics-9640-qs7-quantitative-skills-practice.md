@@ -171,7 +171,7 @@ D: Real GDP per head must rise.
 - Recheck the method in the [QS7 study guide](/resources/oxfordaqa-a-level-economics-9640-qs7-quantitative-skills/).
 - Recap with the [QS7 revision notes](/resources/oxfordaqa-a-level-economics-9640-qs7-quantitative-skills-revision-notes/).
 - Mix in the [index numbers and real terms practice questions](/resources/oxfordaqa-a-level-economics-index-numbers-and-money-to-real-terms-practice/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

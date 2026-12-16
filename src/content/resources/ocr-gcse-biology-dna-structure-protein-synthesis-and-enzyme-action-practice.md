@@ -152,7 +152,7 @@ These questions cover module B1.2 of OCR GCSE (9-1) Gateway Science Biology A (J
 
 - Review the [revision notes](/resources/ocr-gcse-biology-dna-structure-protein-synthesis-and-enzyme-action-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-dna-structure-protein-synthesis-and-enzyme-action/).
 - See the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - Revisit the wider topic in [Cell level systems practice](/resources/ocr-gcse-biology-cell-level-practice/).
 - [Book a free trial class](/trial/).
 

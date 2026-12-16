@@ -143,7 +143,7 @@ Typical errors include dropping the sign on a balance, subtracting credits from 
 - Revise with the [revision notes](/resources/ocr-a-level-economics-the-balance-of-payments-revision-notes/).
 - Reread the [study guide](/resources/ocr-a-level-economics-the-balance-of-payments/).
 - Visit the [course hub](/boards/ocr/a-level/economics/) and print the [checklist](/checklists/ocr/a-level/economics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

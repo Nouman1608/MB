@@ -218,7 +218,7 @@ The perimeter of a sector is the arc length plus both radii. For a segment it is
 - Revise with the [revision notes](/resources/edexcel-ial-mathematics-triangle-trigonometry-radians-and-trigonometric-graphs-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-triangle-trigonometry-radians-and-trigonometric-graphs/).
 - Return to the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/) or the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

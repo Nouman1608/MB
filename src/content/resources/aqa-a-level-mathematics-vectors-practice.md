@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover **Section J: Vectors (J1 to J5)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification assesses Section J on Paper 2. A calculator is required in every 7357 paper, but "show that" parts need every step written out. Give answers to 3 significant figures unless a question asks for an exact value.
 
-Learn the content first with the [Vectors study guide](/resources/aqa-a-level-mathematics-vectors/) and the [Vectors revision notes](/resources/aqa-a-level-mathematics-vectors-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+Learn the content first with the [Vectors study guide](/resources/aqa-a-level-mathematics-vectors/) and the [Vectors revision notes](/resources/aqa-a-level-mathematics-vectors-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where to start? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -207,7 +207,7 @@ Section J: Vectors (J1 to J5) of the AQA 7357 specification covers vectors in tw
 - Minimising a function, as in question 10(d): [Differentiation practice questions](/resources/aqa-a-level-mathematics-differentiation-practice/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/).
 - Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

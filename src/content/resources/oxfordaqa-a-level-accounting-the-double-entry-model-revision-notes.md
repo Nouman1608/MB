@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 For full explanations and worked examples, use the [double entry model study guide](/resources/oxfordaqa-a-level-accounting-the-double-entry-model/). These notes condense section **3.1.3 The double entry model** of the OxfordAQA International AS and A-level Accounting (9615) specification, Version 1.2, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. All of 3.1.3 is International AS content; the specification includes it in the content for Paper 1 and Paper 2. Amounts are in dollars and all examples are invented.
 
-Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-the-double-entry-model-practice/) · [free 10-minute diagnostics](/diagnostics/) · [concepts recap](/resources/a-accounting-role-revision-notes/)
+Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-the-double-entry-model-practice/) · [free short diagnostics](/diagnostics/) · [concepts recap](/resources/a-accounting-role-revision-notes/)
 
 ## 1. The rule
 

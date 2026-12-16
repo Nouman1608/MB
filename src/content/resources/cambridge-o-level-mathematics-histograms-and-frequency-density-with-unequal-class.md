@@ -267,7 +267,7 @@ Use any bar you can read to find its frequency, subtract the known frequencies f
 
 ## More on this topic
 
-Work through the [practice questions](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-practice/), then use the [revision notes](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-revision-notes/) for quick recall. If you are not sure where your gaps are, try the [free 10-minute diagnostics](/diagnostics/).
+Work through the [practice questions](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-practice/), then use the [revision notes](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-revision-notes/) for quick recall. If you are not sure where your gaps are, try the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

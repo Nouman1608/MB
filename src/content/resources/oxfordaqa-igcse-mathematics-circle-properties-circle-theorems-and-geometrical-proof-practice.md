@@ -171,7 +171,7 @@ Support: [study guide](/resources/oxfordaqa-igcse-mathematics-circle-properties-
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof/).
 - Check the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) for help with proofs.
 
 ## Frequently asked questions

@@ -157,7 +157,7 @@ These questions follow section 3.1 (3.1.1 to 3.1.3) of the *OxfordAQA Internatio
 
 - Review with the [revision notes](/resources/oxfordaqa-a-level-physics-si-units-and-conversions-error-treatment-and-order-of-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-si-units-and-conversions-error-treatment-and-order-of/).
 - Go to the [OxfordAQA A-level Physics hub](/boards/oxfordaqa/a-level/physics/) or the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

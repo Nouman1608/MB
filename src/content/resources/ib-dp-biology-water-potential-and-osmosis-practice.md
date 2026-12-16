@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover section D2.3 (Water potential) of the IB *Biology guide*, first assessment 2025, for DP Biology. Questions 1 to 9 test statements D2.3.1 to D2.3.7 (SL and HL). Questions 10 to 12 test D2.3.8 to D2.3.11 and are labelled HL only.
 
-Read the [study guide](/resources/ib-dp-biology-water-potential-and-osmosis/) first and use the [revision notes](/resources/ib-dp-biology-water-potential-and-osmosis-revision-notes/) for recall. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and [Membranes and membrane transport](/resources/ib-dp-biology-membranes-and-membrane-transport/). Not sure where to start? Take a [free 10-minute diagnostic](/diagnostics/).
+Read the [study guide](/resources/ib-dp-biology-water-potential-and-osmosis/) first and use the [revision notes](/resources/ib-dp-biology-water-potential-and-osmosis-revision-notes/) for recall. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and [Membranes and membrane transport](/resources/ib-dp-biology-membranes-and-membrane-transport/). Not sure where to start? Take a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -180,7 +180,7 @@ Read the [study guide](/resources/ib-dp-biology-water-potential-and-osmosis/) fi
 - Revise with the [revision notes](/resources/ib-dp-biology-water-potential-and-osmosis-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-biology-water-potential-and-osmosis/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

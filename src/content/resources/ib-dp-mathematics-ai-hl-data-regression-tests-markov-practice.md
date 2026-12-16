@@ -242,7 +242,7 @@ r = **0.819** [1], p = **0.00645** [1]
 - Review the [revision notes](/resources/ib-dp-mathematics-ai-hl-data-regression-tests-markov-revision-notes/) and the [study guide](/resources/ib-dp-mathematics-ai-hl-data-regression-tests-markov/).
 - See the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/) and the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Read the [exam preparation guide](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

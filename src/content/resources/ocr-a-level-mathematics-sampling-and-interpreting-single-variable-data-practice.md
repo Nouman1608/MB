@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow sections 2.01a to 2.01d and 2.02a, 2.02b and 2.02f to 2.02j of the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026). All of the content is Stage 1, shared with AS Level. Give estimates as estimates and state any definition of outlier you use.
 
-Read the [study guide](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data/) first if a topic is new, and use the [revision notes](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data-revision-notes/) for a quick recap. The [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and [printable checklist](/checklists/ocr/a-level/mathematics/) show the rest of the course, and the free [10-minute diagnostics](/diagnostics/) help you pick what to practise next.
+Read the [study guide](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data/) first if a topic is new, and use the [revision notes](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data-revision-notes/) for a quick recap. The [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and [printable checklist](/checklists/ocr/a-level/mathematics/) show the rest of the course, and the free [short diagnostics](/diagnostics/) help you pick what to practise next.
 
 ## Questions
 
@@ -178,7 +178,7 @@ Comment on both a measure of average and a measure of spread, in context. Compar
 - Recap with the [revision notes](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data/).
 - Open the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Try all the free [10-minute diagnostics](/diagnostics/).
+- Try all the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

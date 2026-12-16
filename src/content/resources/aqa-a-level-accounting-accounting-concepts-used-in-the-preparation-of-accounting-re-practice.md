@@ -240,7 +240,7 @@ Give points on both sides and finish with a supported judgement. A balanced list
 - Re-read the full [study guide](/resources/aqa-a-level-accounting-accounting-concepts-used-in-the-preparation-of-accounting-re/)
 - Browse the [AQA A-Level Accounting hub](/boards/aqa/a-level/accounting/)
 - Tick off topics on the [printable checklist](/checklists/aqa/a-level/accounting/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

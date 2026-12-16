@@ -145,7 +145,7 @@ These questions cover sections 3.1.2.5 to 3.1.2.7 of the OxfordAQA International
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-economics-price-determination-linked-markets-and-the-allocation-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-price-determination-linked-markets-and-the-allocation/).
 - Go to the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -172,7 +172,7 @@ These questions cover topic 12 of the Cambridge O Level Statistics 4040 syllabus
 
 * Re-read the [revision notes](/resources/cambridge-o-level-statistics-discrete-probability-distributions-expectation-and-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-discrete-probability-distributions-expectation-and/) for any method you missed.
 * Check your coverage on the [O Level Statistics course page](/boards/cambridge/o-level/statistics/) and the [syllabus checklist](/checklists/cambridge/o-level/statistics/).
-* Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak topics.
+* Take one of the [free short diagnostics](/diagnostics/) to find weak topics.
 * [Book a free trial class](/trial/) if you want help with any of these topics.
 
 ## Frequently asked questions

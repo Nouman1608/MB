@@ -230,7 +230,7 @@ then Passage C in full is block comparison and weakens the argument.
   guide](/resources/ib-dp-language-a-language-literature-language-context-culture-and-power/)
 - [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide follows the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics specification (Issue 3, April 2019). It covers Unit S1: Statistics 1, sections 1.1 and 2.1 to 2.4. The specification states that S1 is an optional unit for IAS Mathematics and Further Mathematics, and an optional unit for IAL Mathematics and Further Mathematics.
 
-Use the [course hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/) alongside this page. The [revision notes](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-revision-notes/) condense it, and the [practice set](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-practice/) tests it. Unsure where you stand? Try the [free 10-minute diagnostics](/diagnostics/).
+Use the [course hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/) alongside this page. The [revision notes](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-revision-notes/) condense it, and the [practice set](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-practice/) tests it. Unsure where you stand? Try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

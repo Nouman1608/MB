@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense sub-topic E.4, Fission, from the IB *Physics guide* for first assessment 2025. The content is the same for SL and HL, since the guide adds no extra HL material to E.4. For full explanations and extra worked examples, use the [study guide](/resources/ib-dp-physics-nuclear-fission-and-power-plants/).
 
-Test yourself afterwards with the [practice questions](/resources/ib-dp-physics-nuclear-fission-and-power-plants-practice/), tick off outcomes on the [printable checklist](/checklists/ib/ib-dp/physics/), and see the [IB DP Physics hub](/boards/ib/ib-dp/physics/). The [free 10-minute diagnostics](/diagnostics/) show which topics to prioritise. Binding energy basics are in the [nuclear structure revision notes](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of-revision-notes/), and half-life is in the [decay law notes](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law-revision-notes/).
+Test yourself afterwards with the [practice questions](/resources/ib-dp-physics-nuclear-fission-and-power-plants-practice/), tick off outcomes on the [printable checklist](/checklists/ib/ib-dp/physics/), and see the [IB DP Physics hub](/boards/ib/ib-dp/physics/). The [free short diagnostics](/diagnostics/) show which topics to prioritise. Binding energy basics are in the [nuclear structure revision notes](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of-revision-notes/), and half-life is in the [decay law notes](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law-revision-notes/).
 
 ## Core ideas in one place
 

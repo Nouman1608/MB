@@ -239,7 +239,7 @@ cheaper, and review the decision before the lease expires [1]. **[10]**
 - [Manufacturing accounts study guide](/resources/oxfordaqa-a-level-accounting-manufacturing-accounts/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

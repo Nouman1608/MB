@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense **sections 3.1.3.1 (demand) and 3.1.3.2 (supply)** of the AQA GCSE Economics (8136) specification, first taught from September 2017, part of Paper 1, How markets work. The specification has no tiers. Longer explanations and fuller worked examples are in the [study guide](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements/). When you have revised, try the [practice questions](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-practice/), the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [10-minute diagnostics](/diagnostics/). All names and figures below are invented.
+These notes condense **sections 3.1.3.1 (demand) and 3.1.3.2 (supply)** of the AQA GCSE Economics (8136) specification, first taught from September 2017, part of Paper 1, How markets work. The specification has no tiers. Longer explanations and fuller worked examples are in the [study guide](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements/). When you have revised, try the [practice questions](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-practice/), the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [short diagnostics](/diagnostics/). All names and figures below are invented.
 
 ## Key definitions
 

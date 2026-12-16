@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 1.3.3 (Supply), items 1 and 2, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics (YEC11) specification, Issue 2, June 2018. Section 1.3.3 sits in Unit 1, Markets in action. The specification labels Unit 1 as an International Advanced Subsidiary (IAS) unit, and its content also counts towards the full International Advanced Level. The extra content for the full qualification is called International A2 (IA2) in the specification.
 
-Use the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) for all topics and the [printable checklist](/checklists/edexcel/a-level/economics/) to tick off outcomes. Not sure where you stand? Try the [free 10-minute diagnostics](/diagnostics/). After this guide, use the [revision notes](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-revision-notes/) and the [practice questions](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-practice/).
+Use the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) for all topics and the [printable checklist](/checklists/edexcel/a-level/economics/) to tick off outcomes. Not sure where you stand? Try the [free short diagnostics](/diagnostics/). After this guide, use the [revision notes](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-revision-notes/) and the [practice questions](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-practice/).
 
 Every number below is made up for teaching and is not a real statistic.
 

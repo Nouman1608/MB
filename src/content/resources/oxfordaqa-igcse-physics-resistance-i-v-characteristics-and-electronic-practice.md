@@ -176,7 +176,7 @@ These questions follow the OxfordAQA International GCSE Physics (9203) specifica
 - Recap with the [revision notes](/resources/oxfordaqa-igcse-physics-resistance-i-v-characteristics-and-electronic-revision-notes/) or re-read the [study guide](/resources/oxfordaqa-igcse-physics-resistance-i-v-characteristics-and-electronic/)
 - Tick off what you know on the [printable checklist](/checklists/oxfordaqa/igcse/physics/)
 - Return to the [OxfordAQA Physics hub](/boards/oxfordaqa/igcse/physics/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - Plan your revision with the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/)
 - [Book a free trial class](/trial/)
 

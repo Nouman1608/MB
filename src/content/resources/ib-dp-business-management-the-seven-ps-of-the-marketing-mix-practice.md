@@ -148,7 +148,7 @@ These questions cover section 4.5, The seven Ps of the marketing mix, from the I
 
 - Review the [revision notes](/resources/ib-dp-business-management-the-seven-ps-of-the-marketing-mix-revision-notes/) and [study guide](/resources/ib-dp-business-management-the-seven-ps-of-the-marketing-mix/).
 - Visit the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

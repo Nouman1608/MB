@@ -161,7 +161,7 @@ Link each stakeholder to the measures that match its interests, such as liquidit
 
 * Re-read the [study guide](/resources/ocr-a-level-business-measures-of-performance-financial-and-non-financial/) and the [revision notes](/resources/ocr-a-level-business-measures-of-performance-financial-and-non-financial-revision-notes/).
 * Go to the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [printable checklist](/checklists/ocr/a-level/business/).
-* Take the free [10-minute diagnostics](/diagnostics/) to find weak spots.
+* Take the free [short diagnostics](/diagnostics/) to find weak spots.
 * [Book a free trial class](/trial/).
 
 ## Official syllabus

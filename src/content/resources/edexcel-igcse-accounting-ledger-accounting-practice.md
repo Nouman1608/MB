@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover section 2.3, Ledger accounting, of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. They test the three ledgers and double entry. The specification lists no tiers or paper-only markers for this section. All businesses, people and amounts are invented, and amounts are in dollars.
 
-Links: [Edexcel IGCSE Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free 10-minute diagnostics](/diagnostics/), the [ledger accounting study guide](/resources/edexcel-igcse-accounting-ledger-accounting/) and the [revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/).
+Links: [Edexcel IGCSE Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free short diagnostics](/diagnostics/), the [ledger accounting study guide](/resources/edexcel-igcse-accounting-ledger-accounting/) and the [revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/).
 
 ## Questions
 
@@ -131,7 +131,7 @@ Links: [Edexcel IGCSE Accounting course hub](/boards/edexcel/igcse/accounting/),
 
 ## More on this topic
 
-Use the [revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/), the [study guide](/resources/edexcel-igcse-accounting-ledger-accounting/), tick off the [checklist](/checklists/edexcel/igcse/accounting/), explore the [course hub](/boards/edexcel/igcse/accounting/) and try the [free 10-minute diagnostics](/diagnostics/). [Book a free trial class](/trial/).
+Use the [revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/), the [study guide](/resources/edexcel-igcse-accounting-ledger-accounting/), tick off the [checklist](/checklists/edexcel/igcse/accounting/), explore the [course hub](/boards/edexcel/igcse/accounting/) and try the [free short diagnostics](/diagnostics/). [Book a free trial class](/trial/).
 
 ## Frequently asked questions
 

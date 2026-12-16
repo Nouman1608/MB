@@ -159,7 +159,7 @@ The actual significance level is 0.0107, about 1%, which is well below 5%. The d
 - Tighten your method with the [revision notes](/resources/oxfordaqa-a-level-mathematics-hypothesis-testing-for-a-proportion-and-a-poisson-mean-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-hypothesis-testing-for-a-proportion-and-a-poisson-mean/) for any unfamiliar step.
 - Go to the [OxfordAQA A-level Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class on the [trial page](/trial/).
 
 ## Frequently asked questions

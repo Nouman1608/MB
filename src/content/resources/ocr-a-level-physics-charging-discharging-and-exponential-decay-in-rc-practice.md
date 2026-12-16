@@ -180,7 +180,7 @@ Compare the model with the exact value as a difference or a percentage, state wh
 
 - Revise with the [revision notes](/resources/ocr-a-level-physics-charging-discharging-and-exponential-decay-in-rc-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-charging-discharging-and-exponential-decay-in-rc/).
 - Check the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

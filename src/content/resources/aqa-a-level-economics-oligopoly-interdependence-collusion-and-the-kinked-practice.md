@@ -155,7 +155,7 @@ Explain why the cartel may fail as well as how it works, since each member has a
 
 - Revise with the [revision notes](/resources/aqa-a-level-economics-oligopoly-interdependence-collusion-and-the-kinked-revision-notes/) and return to the [study guide](/resources/aqa-a-level-economics-oligopoly-interdependence-collusion-and-the-kinked/).
 - Tick off the topic on the [checklist](/checklists/aqa/a-level/economics/) and see the [course hub](/boards/aqa/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

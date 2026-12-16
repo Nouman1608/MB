@@ -182,7 +182,7 @@ Relative areas **3 : 1 : 3** [1].
 - [Spectroscopy and chromatography study guide](/resources/edexcel-ial-chemistry-spectroscopy-and-chromatography/) to relearn anything you missed
 - [Edexcel IAL Chemistry hub](/boards/edexcel/a-level/chemistry/) for the other units
 - [Edexcel chemistry checklist](/checklists/edexcel/a-level/chemistry/): mark outcomes 15.17 to 15.23 as done
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - Prefer working with a teacher? [Book a free trial class](/trial/) with our tutors
 
 ## Frequently asked questions

@@ -183,7 +183,7 @@ Yes. The questions are in English, so redo each task in your target language to 
 - [Criteria in practice questions](/resources/ib-myp-language-acquisition-criteria-in-practice-practice/)
 - [Course hub](/boards/ib/ib-myp/myp-language-acquisition/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-language-acquisition/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

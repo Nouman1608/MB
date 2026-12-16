@@ -29,7 +29,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-These notes condense sections 3.4.1 and 3.4.6 of the OxfordAQA International GCSE Biology (9201) specification, Version 5.2, for exams May/June 2018 onwards. The qualification is untiered. For full explanations read the [study guide](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour/). Then try the [practice questions](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-practice/). Course pages: the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/), the [checklist](/checklists/oxfordaqa/igcse/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+These notes condense sections 3.4.1 and 3.4.6 of the OxfordAQA International GCSE Biology (9201) specification, Version 5.2, for exams May/June 2018 onwards. The qualification is untiered. For full explanations read the [study guide](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour/). Then try the [practice questions](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-practice/). Course pages: the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/), the [checklist](/checklists/oxfordaqa/igcse/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Key terms
 

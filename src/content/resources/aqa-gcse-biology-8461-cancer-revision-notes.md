@@ -39,7 +39,7 @@ The normal cell cycle and mitosis are in the [Cell division revision notes](/res
 Carcinogens and other risk factors are covered alongside other non-communicable diseases in the
 [Health issues and lifestyle revision notes](/resources/aqa-gcse-biology-8461-health-issues-and-lifestyle-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## What is cancer?
 

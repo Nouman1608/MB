@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. It covers **sub-topic 2.2 Supply** of Unit 2 Microeconomics. The core of 2.2 is for SL and HL. One part is marked **HL only**: the assumptions behind the law of supply. Every market in this guide is invented and labelled as illustrative.
 
-For the full course map see the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/). The [revision notes](/resources/ib-dp-economics-supply-revision-notes/) condense this guide, and the [practice set](/resources/ib-dp-economics-supply-practice/) tests it. Supply meets demand in the [demand, supply and market equilibrium guide](/resources/ib-dp-economics-demand-supply-equilibrium/). To find out what you already know, take a free [10-minute diagnostic](/diagnostics/).
+For the full course map see the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/). The [revision notes](/resources/ib-dp-economics-supply-revision-notes/) condense this guide, and the [practice set](/resources/ib-dp-economics-supply-practice/) tests it. Supply meets demand in the [demand, supply and market equilibrium guide](/resources/ib-dp-economics-demand-supply-equilibrium/). To find out what you already know, take a free [short diagnostic](/diagnostics/).
 
 ## What 2.2 asks you to do
 

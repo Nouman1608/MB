@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 These notes condense section 2.2.2 a), b) and c) of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026: free trade, reasons for protection, and tariff, quota and subsidy diagrams. The topic sits in Paper 2 (Macroeconomics and the Global Economy), with one tier of entry. The full explanations and the tile-market worked example are in the [study guide](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy/). Practice follows in the [practice questions](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-practice/).
 
-Other links: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [checklist](/checklists/edexcel/igcse/economics/), [the current account](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments/) and the [free 10-minute diagnostics](/diagnostics/). Trading blocs, the WTO and trade patterns are not covered here.
+Other links: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [checklist](/checklists/edexcel/igcse/economics/), [the current account](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments/) and the [free short diagnostics](/diagnostics/). Trading blocs, the WTO and trade patterns are not covered here.
 
 All figures are invented for illustration (a made-up Country B and its bicycle market).
 

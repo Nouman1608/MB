@@ -160,7 +160,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-first-law-of-thermod
 
 - Recheck the [revision notes](/resources/oxfordaqa-a-level-physics-first-law-of-thermodynamics-heating-and-conduction-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-first-law-of-thermodynamics-heating-and-conduction/).
 - Visit the [OxfordAQA A-level Physics course page](/boards/oxfordaqa/a-level/physics/) and the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Next, [book a free trial class](/trial/).
 
 ## Frequently asked questions

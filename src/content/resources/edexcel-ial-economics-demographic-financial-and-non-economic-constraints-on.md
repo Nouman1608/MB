@@ -29,7 +29,7 @@ This guide covers the Pearson Edexcel International Advanced Subsidiary/Advanced
 
 Commodity price volatility, primary product dependency, the savings gap, the foreign currency gap and capital flight are the other statements in 2a. They sit in a separate guide. Development strategies, debt relief and aid are also separate. Here you learn why a country struggles to grow and develop, not how it is rescued.
 
-Related pages: [revision notes](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-revision-notes/), [practice questions](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-practice/), [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-revision-notes/), [practice questions](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-practice/), [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 All figures below are invented. Country A, Country B and the other labels are fictional and illustrative.
 

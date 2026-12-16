@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the second half of Fiscal policy in the OCR A Level Economics (H460) specification, version 3.0 (June 2026), for first assessment in 2021. All countries and figures are invented. Teaching is in the [study guide](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal/) and [revision notes](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-revision-notes/). See also the [OCR Economics hub](/boards/ocr/a-level/economics/), the [checklist](/checklists/ocr/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover the second half of Fiscal policy in the OCR A Level Economics (H460) specification, version 3.0 (June 2026), for first assessment in 2021. All countries and figures are invented. Teaching is in the [study guide](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal/) and [revision notes](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-revision-notes/). See also the [OCR Economics hub](/boards/ocr/a-level/economics/), the [checklist](/checklists/ocr/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -135,7 +135,7 @@ These questions cover the second half of Fiscal policy in the OCR A Level Econom
 
 - Review the [revision notes](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal/).
 - Open the [OCR Economics hub](/boards/ocr/a-level/economics/) and tick off the [checklist](/checklists/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

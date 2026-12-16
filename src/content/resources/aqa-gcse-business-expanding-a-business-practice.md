@@ -151,7 +151,7 @@ Judgement [1]: for example, the takeover is worthwhile only if the loan repaymen
 
 - Review the [revision notes](/resources/aqa-gcse-business-expanding-a-business-revision-notes/) and the [study guide](/resources/aqa-gcse-business-expanding-a-business/).
 - Go to the [AQA GCSE Business hub](/boards/aqa/gcse/business/) and the [printable checklist](/checklists/aqa/gcse/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

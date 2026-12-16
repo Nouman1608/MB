@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches section **3.1.10 Marginal costing** of the OxfordAQA International AS and A-level Accounting (9615) specification, Version 1.2. It is International AS content, assessed on Paper 2: Financial & Management Accounting. The comparison of marginal, absorption and activity based costing belongs to 3.2.2, which is International A-level only. All figures are in dollars and all the businesses are fictional.
 
-Use it with the [revision notes](/resources/oxfordaqa-a-level-accounting-marginal-costing-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/). Management accounting is introduced in the [role of the accountant guide](/resources/a-level-oxfordaqa-accounting-role-of-the-accountant/); paper layouts are in [exam preparation](/resources/oxfordaqa-a-level-accounting-exam-preparation/). Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [free 10-minute diagnostic](/diagnostics/).
+Use it with the [revision notes](/resources/oxfordaqa-a-level-accounting-marginal-costing-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/). Management accounting is introduced in the [role of the accountant guide](/resources/a-level-oxfordaqa-accounting-role-of-the-accountant/); paper layouts are in [exam preparation](/resources/oxfordaqa-a-level-accounting-exam-preparation/). Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [free short diagnostic](/diagnostics/).
 
 ## What 3.1.10 covers
 

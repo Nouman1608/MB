@@ -162,7 +162,7 @@ Dark matter does not emit light but has gravitational effects, such as galaxies 
 
 * Re-read the [study guide](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang/) and the [revision notes](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang-revision-notes/).
 * Go to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick off the [printable checklist](/checklists/ocr/a-level/physics/).
-* Try the [free 10-minute diagnostics](/diagnostics/).
+* Try the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Official syllabus

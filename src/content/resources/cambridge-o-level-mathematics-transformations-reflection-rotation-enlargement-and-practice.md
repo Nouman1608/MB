@@ -141,7 +141,7 @@ The area is multiplied by the square of the scale factor. For example, a scale f
 - Recap quickly with the [revision notes](/resources/cambridge-o-level-mathematics-transformations-reflection-rotation-enlargement-and-revision-notes/).
 - Revisit the methods in the [study guide](/resources/cambridge-o-level-mathematics-transformations-reflection-rotation-enlargement-and/).
 - Go to the [Cambridge O Level Mathematics hub](/boards/cambridge/o-level/mathematics/) and the [printable checklist](/checklists/cambridge/o-level/mathematics/).
-- Use the [free 10-minute diagnostics](/diagnostics/) to see which other topics need work.
+- Use the [free short diagnostics](/diagnostics/) to see which other topics need work.
 - [Book a free trial class](/trial/) for help with this unit.
 
 ## Official syllabus

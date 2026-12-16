@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 6.03a and 6.03b of the OCR GCSE (9-1) Mathematics specification, Version 2.1 (August 2026): solving linear and quadratic equations. Questions 1 to 6 suit both tiers. Questions 7 to 12 are labelled "(Higher tier only)" because they use the quadratic formula, rearranging, completing the square or algebraic fractions. Learn the methods from the [study guide](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations/) or the [revision notes](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations-revision-notes/). Course pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 6.03a and 6.03b of the OCR GCSE (9-1) Mathematics specification, Version 2.1 (August 2026): solving linear and quadratic equations. Questions 1 to 6 suit both tiers. Questions 7 to 12 are labelled "(Higher tier only)" because they use the quadratic formula, rearranging, completing the square or algebraic fractions. Learn the methods from the [study guide](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations/) or the [revision notes](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations-revision-notes/). Course pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ These questions cover sections 6.03a and 6.03b of the OCR GCSE (9-1) Mathematics
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-solving-linear-and-quadratic-equations/).
 - Tick off the topic on the [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/) and visit the [course hub](/boards/ocr/gcse/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

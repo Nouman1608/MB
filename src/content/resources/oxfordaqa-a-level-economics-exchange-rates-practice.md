@@ -146,7 +146,7 @@ Disadvantage: the rate cannot adjust to shocks [1], so if the peg is set too hig
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-economics-exchange-rates-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-exchange-rates/).
 - Check the [course hub](/boards/oxfordaqa/a-level/economics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

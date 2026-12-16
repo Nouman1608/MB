@@ -212,7 +212,7 @@ End with a reasoned judgement tied to the business in the question. Without a co
 - [Revision notes](/resources/aqa-a-level-accounting-budgeting-revision-notes/) and [study guide](/resources/aqa-a-level-accounting-budgeting/).
 - Review [preparation of financial statements of sole traders](/resources/aqa-a-level-accounting-preparation-of-financial-statements-of-sole-traders/) for the statement formats.
 - Go back to the [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/) and [checklist](/checklists/aqa/a-level/accounting/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

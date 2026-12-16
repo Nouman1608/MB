@@ -158,7 +158,7 @@ Use the data supplied in the question rather than statistics quoted from memory.
 - [Study guide](/resources/edexcel-ial-economics-industrialisation-aid-debt-relief-and-international/)
 - [Course hub](/boards/edexcel/a-level/economics/)
 - [Checklist](/checklists/edexcel/a-level/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

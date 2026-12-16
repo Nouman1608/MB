@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These revision notes are aligned to the Cambridge O Level Mathematics (Syllabus D) 4024 syllabus for examination in 2025, 2026 and 2027, and cover topic 1, Number, sections 1.1 to 1.18. The syllabus is not tiered. For full explanations and worked examples, read the [study guide](/resources/o-level-mathematics-number/) first.
 
-Test yourself with the [number practice set](/resources/o-level-mathematics-number-practice/). The [course hub](/boards/cambridge/o-level/mathematics/) and the printable [checklist](/checklists/cambridge/o-level/mathematics/) show the rest of the course, and the free [10-minute diagnostics](/diagnostics/) help you find weak spots. Paper 1 is non-calculator and Paper 2 needs a scientific calculator, so know which methods you can do by hand.
+Test yourself with the [number practice set](/resources/o-level-mathematics-number-practice/). The [course hub](/boards/cambridge/o-level/mathematics/) and the printable [checklist](/checklists/cambridge/o-level/mathematics/) show the rest of the course, and the free [short diagnostics](/diagnostics/) help you find weak spots. Paper 1 is non-calculator and Paper 2 needs a scientific calculator, so know which methods you can do by hand.
 
 ## Key facts at a glance
 

@@ -185,7 +185,7 @@ Use the figures in the table to support each point, show the working for any per
 
 - Revisit the [revision notes](/resources/cambridge-o-level-economics-supply-side-policy-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-supply-side-policy/).
 - Check coverage on the [course hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find other gaps.
+- Try the [free short diagnostics](/diagnostics/) to find other gaps.
 - [Book a free trial class](/trial/) if you want to talk through a topic.
 
 ## Official syllabus

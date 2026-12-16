@@ -165,7 +165,7 @@ These questions follow Module 3 (Exchange and transport, sections 3.1.1 to 3.1.3
 
 - Revise with the [revision notes](/resources/ocr-a-level-biology-exchange-and-transport-revision-notes/) and [study guide](/resources/ocr-a-level-biology-exchange-and-transport/).
 - Course hub: [OCR A Level Biology](/boards/ocr/a-level/biology/) and [checklist](/checklists/ocr/a-level/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

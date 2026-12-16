@@ -166,7 +166,7 @@ Where a question gives bond enthalpies, use the values supplied.
 - More mechanism questions: [Reactivity 3 mechanisms practice](/resources/ib-dp-chemistry-reactivity-3-mechanisms-practice/)
 - The [IB DP chemistry course hub](/boards/ib/ib-dp/chemistry/)
 - Tick off this unit on the [printable checklist](/checklists/ib/ib-dp/chemistry/)
-- Take [all free 10-minute diagnostics](/diagnostics/)
+- Take [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

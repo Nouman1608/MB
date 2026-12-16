@@ -199,7 +199,7 @@ Give answers exactly or to 3 significant figures, and money to the nearest cent,
 - [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/)
 - More AI practice: [statistics and probability](/resources/ib-dp-mathematics-ai-statistics-probability/) and [geometry and trigonometry](/resources/ib-dp-mathematics-ai-geometry-trigonometry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ This study guide is aligned to the Pearson Edexcel International Advanced Subsid
 
 The places, firms and numbers in the examples are made up to show the method. They are not real data. Items 4 to 6 of 1.3.5 (imperfect information, moral hazard, speculation and bubbles) are taught on separate pages, so here they appear only as a short overview.
 
-Where to go next: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-revision-notes/), the [practice set](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free 10-minute diagnostics](/diagnostics/).
+Where to go next: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-revision-notes/), the [practice set](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free short diagnostics](/diagnostics/).
 
 ## Scope of this guide
 

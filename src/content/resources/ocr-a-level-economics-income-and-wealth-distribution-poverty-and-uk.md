@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers two topics from the area of study "Economic policy objectives and indicators of macroeconomic performance" in Component 2, Macroeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. They are "Income distribution and welfare" and "Trends in macroeconomic indicators". The specification labels no content as AS or extension: all of it is A Level. Growth, development, unemployment and inflation have their own pages. Figures are invented and illustrative unless stated as real-world facts.
 
-Companion pages: the [revision notes](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-revision-notes/) and the [practice questions](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-practice/). Also see the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/), the [free 10-minute diagnostics](/diagnostics/) and the [Macroeconomics overview](/resources/ocr-a-level-economics-macroeconomics/).
+Companion pages: the [revision notes](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-revision-notes/) and the [practice questions](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-practice/). Also see the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/), the [free short diagnostics](/diagnostics/) and the [Macroeconomics overview](/resources/ocr-a-level-economics-macroeconomics/).
 
 ## What this unit covers
 

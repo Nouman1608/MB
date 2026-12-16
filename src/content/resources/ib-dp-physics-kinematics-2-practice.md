@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the IB Diploma Programme *Physics guide*, first assessment 2025, section **A.1 Kinematics**. The content is the same at SL and HL. Use g = 9.81 m s⁻² and ignore fluid resistance unless told otherwise.
 
-Links: [revision notes for this set](/resources/ib-dp-physics-kinematics-2-revision-notes/), the [A.1 study guide](/resources/ib-dp-physics-kinematics/), the [earlier A.1 practice questions](/resources/ib-dp-physics-kinematics-practice/) (a different set), the [IB Physics hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [revision notes for this set](/resources/ib-dp-physics-kinematics-2-revision-notes/), the [A.1 study guide](/resources/ib-dp-physics-kinematics/), the [earlier A.1 practice questions](/resources/ib-dp-physics-kinematics-practice/) (a different set), the [IB Physics hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -183,7 +183,7 @@ Links: [revision notes for this set](/resources/ib-dp-physics-kinematics-2-revis
 - Recap with the [revision notes](/resources/ib-dp-physics-kinematics-2-revision-notes/) and the [study guide](/resources/ib-dp-physics-kinematics/).
 - Move on to [A.2 Forces and momentum](/resources/ib-dp-physics-forces-and-momentum/).
 - Go to the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) for all subjects.
+- Try the [free short diagnostics](/diagnostics/) for all subjects.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

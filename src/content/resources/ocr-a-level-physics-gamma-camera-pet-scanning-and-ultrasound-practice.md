@@ -164,7 +164,7 @@ Use the angle between the ultrasound beam and the direction of blood flow in Δf
 
 - Re-read the [revision notes](/resources/ocr-a-level-physics-gamma-camera-pet-scanning-and-ultrasound-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-gamma-camera-pet-scanning-and-ultrasound/).
 - Check coverage on the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

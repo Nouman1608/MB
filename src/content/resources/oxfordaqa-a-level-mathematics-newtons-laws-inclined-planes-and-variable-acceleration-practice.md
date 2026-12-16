@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover section M2.4 (Newton's Law of Motion) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. This content is part of International A-level Unit M2 (Mechanics) and is not examined at International AS. Use g = 9.8 m s⁻² and round answers to 3 significant figures unless told otherwise. In vector questions, i, j and k are perpendicular unit vectors, force is in newtons, time in seconds, distance in metres and velocity in m s⁻¹.
 
-Learn the content first with the [study guide](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration-revision-notes/). Course hub: [/boards/oxfordaqa/a-level/mathematics/](/boards/oxfordaqa/a-level/mathematics/). Checklist: [/checklists/oxfordaqa/a-level/mathematics/](/checklists/oxfordaqa/a-level/mathematics/). Try the [free 10-minute diagnostics](/diagnostics/) to check where you stand.
+Learn the content first with the [study guide](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration-revision-notes/). Course hub: [/boards/oxfordaqa/a-level/mathematics/](/boards/oxfordaqa/a-level/mathematics/). Checklist: [/checklists/oxfordaqa/a-level/mathematics/](/checklists/oxfordaqa/a-level/mathematics/). Try the [free short diagnostics](/diagnostics/) to check where you stand.
 
 ## Questions
 
@@ -178,7 +178,7 @@ At t = 4/3: i component = 64/27 − 4 = −44/27 [1]
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-mathematics-newtons-laws-inclined-planes-and-variable-acceleration/).
 - Course hub: [/boards/oxfordaqa/a-level/mathematics/](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

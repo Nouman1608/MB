@@ -160,7 +160,7 @@ These questions follow the Pearson Edexcel International Advanced Subsidiary/Adv
 
 - Review the [revision notes](/resources/edexcel-ial-biology-cell-ultrastructure-and-microscopy-revision-notes/) and the [study guide](/resources/edexcel-ial-biology-cell-ultrastructure-and-microscopy/).
 - Visit the [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/) and tick off topics on the [checklist](/checklists/edexcel/a-level/biology/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

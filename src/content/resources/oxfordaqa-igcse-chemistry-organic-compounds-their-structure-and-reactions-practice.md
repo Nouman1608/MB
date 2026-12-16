@@ -191,7 +191,7 @@ J is CH₃CH₂COOH. K is CH₃COOCH₃.
 - Go back over weak spots in the [study guide](/resources/oxfordaqa-igcse-chemistry-organic-compounds-their-structure-and-reactions/).
 - Sharpen mole calculations using [OxfordAQA quantitative questions](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - Browse every 9202 unit from the [chemistry hub](/boards/oxfordaqa/igcse/chemistry/), and record progress on the [topic checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Take a [10-minute diagnostic, free](/diagnostics/), to find weak areas.
+- Take a [short diagnostic, free](/diagnostics/), to find weak areas.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

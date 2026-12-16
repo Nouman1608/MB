@@ -135,7 +135,7 @@ These questions cover D3.2.1 to D3.2.15 (Inheritance, first part) of the IB *Bio
 
 - Revise with the [revision notes](/resources/ib-dp-biology-inheritance-alleles-monohybrid-crosses-pedigrees-and-revision-notes/) and [study guide](/resources/ib-dp-biology-inheritance-alleles-monohybrid-crosses-pedigrees-and/).
 - Visit the [IB Biology hub](/boards/ib/ib-dp/biology/) and the [checklist](/checklists/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

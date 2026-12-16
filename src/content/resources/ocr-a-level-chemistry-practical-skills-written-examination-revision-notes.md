@@ -258,7 +258,7 @@ Worked reminders:
 - Full explanations: [study guide](/resources/ocr-a-level-chemistry-practical-skills-written-examination/)
 - Exam-style questions: [practice set](/resources/ocr-a-level-chemistry-practical-skills-written-examination-practice/)
 - Titration calculations: [amount of substance revision notes](/resources/ocr-a-level-chemistry-amount-of-substance-revision-notes/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

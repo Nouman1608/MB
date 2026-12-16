@@ -138,7 +138,7 @@ Give the share premium its own account rather than combining it with share capit
 - [Revision notes](/resources/cambridge-a-level-accounting-preparation-of-financial-statements-as-revision-notes/)
 - [Study guide](/resources/cambridge-a-level-accounting-preparation-of-financial-statements-as/)
 - [Course hub](/boards/cambridge/a-level/accounting/) and [checklist](/checklists/cambridge/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

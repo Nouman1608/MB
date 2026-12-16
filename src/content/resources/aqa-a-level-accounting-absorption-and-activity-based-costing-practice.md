@@ -266,7 +266,7 @@ Make points on both sides using figures from the question, then reach a decision
 - [Study guide](/resources/aqa-a-level-accounting-absorption-and-activity-based-costing/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [Printable checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

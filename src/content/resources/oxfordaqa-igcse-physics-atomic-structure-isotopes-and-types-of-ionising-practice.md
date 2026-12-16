@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, sections 3.7.1 a to f (atomic structure) and 3.7.2 a to g (ionizing radiation from the nucleus). The qualification is untiered. Take the radius of a nucleus to be about 10⁻¹⁵ m where a question does not give it.
 
-Links: [study guide](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising/), [revision notes](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising/), [revision notes](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/).
 
 ## Questions
 

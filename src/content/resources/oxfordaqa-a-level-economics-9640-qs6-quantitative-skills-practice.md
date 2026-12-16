@@ -175,7 +175,7 @@ D: Average revenue is greater than average cost.
 - Recheck weak areas in the [QS6 study guide](/resources/oxfordaqa-a-level-economics-9640-qs6-quantitative-skills/).
 - Use the [QS6 revision notes](/resources/oxfordaqa-a-level-economics-9640-qs6-quantitative-skills-revision-notes/) for a final recap.
 - Try the [cost, revenue and elasticity practice questions](/resources/oxfordaqa-a-level-economics-cost-revenue-and-profit-calculations-and-elasticity-practice/) for mixed practice.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

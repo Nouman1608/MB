@@ -181,7 +181,7 @@ List each control variable and say how it is kept constant. Listing variables wi
 - [Study guide](/resources/ib-myp-sciences-states-and-properties-of-matter/) for full explanations.
 - More design and data practice: [criteria in practice questions](/resources/ib-myp-sciences-criteria-in-practice-practice/).
 - [IB MYP Sciences hub](/boards/ib/ib-myp/myp-sciences/) and [printable checklist](/checklists/ib/ib-myp/myp-sciences/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

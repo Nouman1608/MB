@@ -168,7 +168,7 @@ Use G = 6.67 × 10⁻¹¹ N m² kg⁻². Other data is given in each question. G
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-physics-newtons-law-of-gravitation-and-gravitational-field-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-newtons-law-of-gravitation-and-gravitational-field/) for anything you missed.
 - Check the [course hub](/boards/oxfordaqa/a-level/physics/) and tick off the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to see what to revise next.
 - [Book a free trial class](/trial/) if you want help with any of these questions.
 
 ## Frequently asked questions

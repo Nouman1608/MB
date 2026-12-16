@@ -145,7 +145,7 @@ The tails outside a central 90% interval each hold 5%, so look up Φ(z) = 0.95, 
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-the-normal-distribution-standardising-tables-and/) for any question that cost you marks.
 - Use the [revision notes](/resources/edexcel-ial-mathematics-the-normal-distribution-standardising-tables-and-revision-notes/) for a quick recap.
 - Open the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/) and tick the topic off on the [checklist](/checklists/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/) if you would like a teacher to go through the questions with you.
 
 ## Official syllabus

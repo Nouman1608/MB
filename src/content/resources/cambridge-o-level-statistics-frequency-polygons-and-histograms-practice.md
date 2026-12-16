@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 3.2, representation in frequency polygons and histograms, of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027. The syllabus is not tiered. Learn the methods first in the [study guide](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms/) or the [revision notes](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms-revision-notes/). Course pages: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/). For a wider check, use the [free 10-minute diagnostics](/diagnostics/).
+These questions cover section 3.2, representation in frequency polygons and histograms, of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027. The syllabus is not tiered. Learn the methods first in the [study guide](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms/) or the [revision notes](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms-revision-notes/). Course pages: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/). For a wider check, use the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -190,7 +190,7 @@ These questions cover section 3.2, representation in frequency polygons and hist
 - Revisit the method in the [study guide](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms/).
 - Use the [revision notes](/resources/cambridge-o-level-statistics-frequency-polygons-and-histograms-revision-notes/) as a quick reference.
 - Go to the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and tick off the [printable checklist](/checklists/cambridge/o-level/statistics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

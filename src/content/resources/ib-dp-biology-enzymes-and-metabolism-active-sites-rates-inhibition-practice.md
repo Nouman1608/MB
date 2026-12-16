@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions practise IB Diploma Programme Biology section C1.1 (Enzymes and metabolism) from the IB *Biology guide*, first assessment 2025. Questions 1 to 9 are SL and HL. Questions 10 to 12 are **HL only**.
 
-Learn the content first from the [study guide](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition/) and the [revision notes](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-revision-notes/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). Diagnostics: [all free 10-minute diagnostics](/diagnostics/).
+Learn the content first from the [study guide](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition/) and the [revision notes](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-revision-notes/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). Diagnostics: [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -160,7 +160,7 @@ Learn the content first from the [study guide](/resources/ib-dp-biology-enzymes-
 
 - Revise with the [revision notes](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-revision-notes/) and the [study guide](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition/).
 - Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/), and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Find gaps with the [all free 10-minute diagnostics](/diagnostics/).
+- Find gaps with the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

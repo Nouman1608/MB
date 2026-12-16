@@ -148,7 +148,7 @@ Say who gains and who loses, follow a chain from the wage to costs to the outcom
 - [Revision notes](/resources/aqa-a-level-economics-the-national-minimum-wage-and-discrimination-in-labour-revision-notes/)
 - [Study guide](/resources/aqa-a-level-economics-the-national-minimum-wage-and-discrimination-in-labour/)
 - [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/)
-- All [free 10-minute diagnostics](/diagnostics/)
+- All [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

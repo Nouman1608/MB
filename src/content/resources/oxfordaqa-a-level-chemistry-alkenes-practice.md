@@ -52,7 +52,7 @@ If stuck, revisit the [alkenes study guide](/resources/oxfordaqa-a-level-chemist
 or the [alkenes revision notes](/resources/oxfordaqa-a-level-chemistry-alkenes-revision-notes/). The
 [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) list the whole course, and the
-[free 10-minute diagnostics](/diagnostics/) show where to focus. For the mole work in questions 5 and 11,
+[free short diagnostics](/diagnostics/) show where to focus. For the mole work in questions 5 and 11,
 see [amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/). Relative atomic
 masses: O = 16.0, N = 14.0, C = 12.0, H = 1.0.
 
@@ -244,7 +244,7 @@ mixing units gives answers a million times out.
 - [Shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

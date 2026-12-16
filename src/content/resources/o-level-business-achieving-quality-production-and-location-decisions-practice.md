@@ -161,7 +161,7 @@ Make a clear choice, support it with figures from the case and compare it with t
 
 - Review the [revision notes](/resources/o-level-business-achieving-quality-production-and-location-decisions-revision-notes/) and the [study guide](/resources/o-level-business-achieving-quality-production-and-location-decisions/).
 - Check your syllabus coverage with the [printable checklist](/checklists/cambridge/o-level/business/) and the [course hub](/boards/cambridge/o-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Take the [free short diagnostics](/diagnostics/) to find weak areas.
 - For help with this topic, [book a free trial class](/trial/).
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide follows the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026). It covers content statements 6.01e (factorising), 6.01f (completing the square) and 6.01g (algebraic fractions). Common factors, quadratics of the form x² + bx + c and the difference of two squares are on both tiers. Factorising ax² + bx + c, completing the square and algebraic fractions are **Higher tier only**. Every skill here is done by hand.
 
-Related pages: [revision notes](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -129,7 +129,7 @@ These questions cover sections 8.3.1 to 8.3.7 of the Cambridge International AS 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-labour-demand-supply-and-wage-determination-in-perfect-revision-notes/) for the formulas and self-test.
 - Return to the [study guide](/resources/cambridge-a-level-economics-labour-demand-supply-and-wage-determination-in-perfect/) for full explanations.
 - Course hub: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/), and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

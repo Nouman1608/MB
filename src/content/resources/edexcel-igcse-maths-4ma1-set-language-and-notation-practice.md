@@ -215,7 +215,7 @@ n(A) is the number of elements in set A, so the answer is a number, not a list. 
 - Re-read any weak section in the [set language study guide](/resources/edexcel-igcse-maths-4ma1-set-language-and-notation/).
 - Try more questions across topic 1 in the [Numbers and the number system practice questions](/resources/edexcel-igcse-mathematics-number-practice/).
 - Go to the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/) or tick off topics on the [4MA1 checklist](/checklists/edexcel/igcse/mathematics/).
-- Find your weak spots with [all free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

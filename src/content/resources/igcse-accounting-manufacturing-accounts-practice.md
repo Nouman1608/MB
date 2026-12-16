@@ -168,7 +168,7 @@ Raw materials consumed [1] with correct figure [1]; prime cost [1]; power [1]; r
 
 - Review the [revision notes](/resources/igcse-accounting-manufacturing-accounts-revision-notes/) and the [study guide](/resources/igcse-accounting-manufacturing-accounts/).
 - Open the [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/) and the [checklist](/checklists/cambridge/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

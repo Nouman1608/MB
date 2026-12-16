@@ -142,7 +142,7 @@ These questions cover section 1.1 Enterprise (1.1.1 to 1.1.3) of the Cambridge I
 - Recap the topic with the [revision notes](/resources/cambridge-a-level-business-enterprise-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/cambridge-a-level-business-enterprise/).
 - Go to the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [printable checklist](/checklists/cambridge/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -162,7 +162,7 @@ To see where this unit sits in the course, use the [IB DP chemistry hub](/boards
 - Go back over the [revision notes](/resources/ib-dp-chemistry-how-fast-rates-and-collision-theory-revision-notes/)
 - Re-read the [study guide](/resources/ib-dp-chemistry-how-fast-rates-and-collision-theory/)
 - See the [IB DP chemistry hub](/boards/ib/ib-dp/chemistry/) and print the [checklist](/checklists/ib/ib-dp/chemistry/)
-- Browse [all free 10-minute diagnostics](/diagnostics/)
+- Browse [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

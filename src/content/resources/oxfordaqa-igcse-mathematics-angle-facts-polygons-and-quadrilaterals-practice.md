@@ -165,7 +165,7 @@ L ---------- T ------ M
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-mathematics-angle-facts-polygons-and-quadrilaterals-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-angle-facts-polygons-and-quadrilaterals/).
 - Return to the [OxfordAQA IGCSE Mathematics course page](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 Condensed recall for specification content P1.1 (Algebra) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification states this content is part of International AS Unit P1 (Pure Maths, section 3.1). The [study guide](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations/), with full explanations and worked examples, sits behind these notes. Then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations-practice/).
 
-Course links: [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [free 10-minute diagnostics](/diagnostics/) and the [Pure Maths 1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/) for the rest of the unit.
+Course links: [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [free short diagnostics](/diagnostics/) and the [Pure Maths 1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/) for the rest of the unit.
 
 ## Key results at a glance
 

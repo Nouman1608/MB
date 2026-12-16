@@ -39,7 +39,7 @@ Learn the ideas first in the [study guide](/resources/aqa-a-level-chemistry-amin
 and the [revision notes](/resources/aqa-a-level-chemistry-amino-acids-proteins-and-dna-revision-notes/). The
 course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you decide what to revise first.
+[free short diagnostics](/diagnostics/) help you decide what to revise first.
 
 **Data.** Mr values: glycine 75.0, alanine 89.0, valine 117.0, cysteine 121.1,
 water 18.0. Valine is H₂N–CH(CH(CH₃)₂)–COOH, alanine is H₂N–CH(CH₃)–COOH, cysteine is H₂N–CH(CH₂SH)–COOH and
@@ -222,7 +222,7 @@ Name the groups involved, such as the C=O and N–H groups of peptide links in s
 - [Amino acids, proteins and DNA study guide](/resources/aqa-a-level-chemistry-amino-acids-proteins-and-dna/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

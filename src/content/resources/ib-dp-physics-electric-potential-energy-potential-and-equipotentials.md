@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-This guide covers the additional higher level (AHL) part of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). Everything here is HL only (about six hours of teaching); SL candidates do not study it. It teaches each understanding from scratch, with worked calculations. For quick recall use the [revision notes](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-revision-notes/), then try the [practice questions](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-practice/). Find your gaps first with the [free 10-minute diagnostics](/diagnostics/).
+This guide covers the additional higher level (AHL) part of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). Everything here is HL only (about six hours of teaching); SL candidates do not study it. It teaches each understanding from scratch, with worked calculations. For quick recall use the [revision notes](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-revision-notes/), then try the [practice questions](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-practice/). Find your gaps first with the [free short diagnostics](/diagnostics/).
 
 Related: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [syllabus guide](/resources/ib-dp-physics-syllabus-guide/).
 

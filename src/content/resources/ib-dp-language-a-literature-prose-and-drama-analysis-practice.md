@@ -245,7 +245,7 @@ one per text, read as two single-text essays placed side by side.
   [readers, writers and texts practice](/resources/ib-dp-language-a-literature-readers-writers-texts-practice/)
 - [Language A: Literature course hub](/boards/ib/ib-dp/language-a-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

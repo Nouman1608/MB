@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topic 4.4, Economic integration. Agreements, blocs, their advantages and disadvantages, monetary union and the WTO are SL and HL. Trade creation, trade diversion and the evaluation of monetary union are HL only and are marked so. For fuller explanations, read the [study guide](/resources/ib-dp-economics-economic-integration/).
 
-Test yourself with the [practice questions](/resources/ib-dp-economics-economic-integration-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks progress. For a quick check of weak areas, use the [free 10-minute diagnostics](/diagnostics/). All countries and figures below are fictional.
+Test yourself with the [practice questions](/resources/ib-dp-economics-economic-integration-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks progress. For a quick check of weak areas, use the [free short diagnostics](/diagnostics/). All countries and figures below are fictional.
 
 ## Definitions to know
 

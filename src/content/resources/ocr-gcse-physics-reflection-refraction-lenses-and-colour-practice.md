@@ -134,7 +134,7 @@ Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](
 
 - Review the [revision notes](/resources/ocr-gcse-physics-reflection-refraction-lenses-and-colour-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-reflection-refraction-lenses-and-colour/).
 - Visit the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

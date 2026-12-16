@@ -129,7 +129,7 @@ Add a reason to each point (because, so, which led to) and then an example.
 - [Criterion A study guide](/resources/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

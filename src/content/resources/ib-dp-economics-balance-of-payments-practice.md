@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topic 4.6, Balance of payments. Questions 1 to 5 suit SL and HL. Questions 6 to 11 are labelled "HL only". All countries and figures are invented. The [1] points in the answers are a revision aid, not IB marks.
 
-Read the [study guide](/resources/ib-dp-economics-balance-of-payments/) or the [revision notes](/resources/ib-dp-economics-balance-of-payments-revision-notes/) first. See also the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ib-dp-economics-balance-of-payments/) or the [revision notes](/resources/ib-dp-economics-balance-of-payments-revision-notes/) first. See also the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ Common slips include writing "deficit in the balance of payments" without naming
 - Review the [revision notes](/resources/ib-dp-economics-balance-of-payments-revision-notes/) and the [study guide](/resources/ib-dp-economics-balance-of-payments/).
 - Go to the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and tick off the [printable checklist](/checklists/ib/ib-dp/economics/).
 - Link this unit to [exchange rates](/resources/ib-dp-economics-exchange-rates/) in the same course.
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

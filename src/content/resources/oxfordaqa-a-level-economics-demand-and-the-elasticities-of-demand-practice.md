@@ -140,7 +140,7 @@ The questions cover sections 3.1.2.1 and 3.1.2.2 of OxfordAQA's economics specif
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand/).
 - Return to the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

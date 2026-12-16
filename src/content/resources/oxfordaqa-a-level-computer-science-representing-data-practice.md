@@ -197,7 +197,7 @@ Links: [study guide](/resources/oxfordaqa-a-level-computer-science-representing-
 - [Representing data study guide](/resources/oxfordaqa-a-level-computer-science-representing-data/)
 - [Exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/) and [printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

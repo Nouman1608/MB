@@ -39,7 +39,7 @@ Energetics, Group Chemistry, Halogenoalkanes and Alcohols. If you get stuck, go 
 [revision notes](/resources/edexcel-ial-chemistry-the-elements-of-groups-1-and-2-revision-notes/).
 For the wider course, see the [course hub](/boards/edexcel/a-level/chemistry/) and the
 [printable checklist](/checklists/edexcel/a-level/chemistry/); our free
-[10-minute diagnostics](/diagnostics/) show which areas need most work.
+[short diagnostics](/diagnostics/) show which areas need most work.
 
 **Use these values:** molar masses (g mol⁻¹) CO₂ 44.0, MgCO₃ 84.3, HCl 36.5, Ca(OH)₂ 74.1,
 H₂C₂O₄·2H₂O 126.0. At room temperature and pressure, one mole of gas occupies 24.0 dm³.

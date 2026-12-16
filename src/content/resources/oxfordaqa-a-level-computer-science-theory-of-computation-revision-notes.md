@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 These revision notes cover section **3.13 Theory of computation** (3.13.1 to 3.13.5) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). Everything here is **International A-level only**, examined in Unit 4: Advanced concepts and principles of computer science, a written exam. Go to the [study guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/) when you need a topic taught from the start.
 
-Course links: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free 10-minute diagnostics](/diagnostics/) · [theory of computation practice set](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/)
+Course links: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free short diagnostics](/diagnostics/) · [theory of computation practice set](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/)
 
 Pseudo-code and diagram notation here is language-neutral; the specification does not define its own conventions for this section.
 
@@ -262,7 +262,7 @@ Efficiency is measured **time-wise** and **space-wise** (memory). A heuristic me
 - Quoting O(log n) for every binary search tree search, ignoring the unbalanced worst case.
 - Saying the Halting problem is "very slow" rather than unsolvable without running the program.
 
-Next: try the [practice questions](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/), then check gaps with the [free 10-minute diagnostics](/diagnostics/). Related: [searching and sorting revision notes](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-revision-notes/) and [advanced data structures revision notes](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures-revision-notes/).
+Next: try the [practice questions](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/), then check gaps with the [free short diagnostics](/diagnostics/). Related: [searching and sorting revision notes](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-revision-notes/) and [advanced data structures revision notes](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures-revision-notes/).
 
 ## Frequently asked questions
 

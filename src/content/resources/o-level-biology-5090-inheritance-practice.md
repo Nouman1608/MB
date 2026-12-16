@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 17, Inheritance, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every section from 17.1 Variation to 17.4 Selection. The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-inheritance/) and the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free 10-minute diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5 and 6. All data are made-up values for the question, not reference figures to learn.
+Revise first with the [study guide](/resources/o-level-biology-5090-inheritance/) and the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free short diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5 and 6. All data are made-up values for the question, not reference figures to learn.
 
 ## Questions
 
@@ -174,7 +174,7 @@ Correct parental genotypes XX and XY [1]; gametes X from the mother, X or Y from
 - Go back over weak points with the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/) and the [study guide](/resources/o-level-biology-5090-inheritance/).
 - Link mutation back to protein shape in [Enzymes](/resources/enzymes-practice/), and antibiotic resistance to [Disease and immunity](/resources/o-level-biology-5090-disease-and-immunity-practice/).
 - See every topic on the [course hub](/boards/cambridge/o-level/biology/) and tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

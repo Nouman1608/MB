@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows the OxfordAQA International GCSE Economics (9214) specification, version 1.0, for exams from May/June 2025. It covers sections 3.2.1.1 (interest rates, saving, borrowing, spending and investment) and 3.2.1.2 (government income and expenditure), which open section 3.2, How economies work. All figures are invented and illustrative.
 
-Related: the [revision notes](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and-practice/), the next sub-topic in [government objectives](/resources/igcse-oxfordaqa-economics-government-objectives/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the free [10-minute diagnostics](/diagnostics/).
+Related: the [revision notes](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and-practice/), the next sub-topic in [government objectives](/resources/igcse-oxfordaqa-economics-government-objectives/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the free [short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

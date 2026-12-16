@@ -27,7 +27,7 @@ This guide teaches **Section Q: Kinematics (Q1 to Q5)** of the AQA A-level Mathe
 
 Kinematics describes motion without asking what causes it; forces come in Section R ([Forces and Newton's laws study guide](/resources/aqa-a-level-mathematics-forces-and-newtons-laws/)) and turning effects in Section S ([Moments study guide](/resources/aqa-a-level-mathematics-moments/)).
 
-Use this guide with the [Kinematics revision notes](/resources/aqa-a-level-mathematics-kinematics-revision-notes/) and the [Kinematics practice questions](/resources/aqa-a-level-mathematics-kinematics-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free 10-minute diagnostics](/diagnostics/).
+Use this guide with the [Kinematics revision notes](/resources/aqa-a-level-mathematics-kinematics-revision-notes/) and the [Kinematics practice questions](/resources/aqa-a-level-mathematics-kinematics-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free short diagnostics](/diagnostics/).
 
 ## What Section Q covers
 

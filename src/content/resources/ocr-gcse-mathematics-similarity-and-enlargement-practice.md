@@ -143,7 +143,7 @@ These questions cover OCR GCSE (9-1) Mathematics (J560), Version 2.1 (August 202
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-similarity-and-enlargement-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-similarity-and-enlargement/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

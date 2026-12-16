@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions are aligned to the OCR GCSE (9-1) Gateway Science Physics A specification (J249), Version 5.0, July 2026, first assessment in 2018. They cover statements P2.2m, P2.2n and P2.2o, which are assessed in both tiers. Where a question needs g, use 10 N/kg.
 
-Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [study guide](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces/), [revision notes](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-revision-notes/), [OCR GCSE Physics forces practice](/resources/ocr-gcse-physics-forces-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [study guide](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces/), [revision notes](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-revision-notes/), [OCR GCSE Physics forces practice](/resources/ocr-gcse-physics-forces-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](
 - Revise with the [revision notes](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-revision-notes/).
 - Re-read the [study guide](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

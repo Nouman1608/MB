@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions test the Cambridge O Level Economics 2281 syllabus for examination in 2026, statements 4.3.1 to 4.3.6: budget, spending, tax types, tax qualities and tax effects. All countries, firms and figures are invented and illustrative. Read the [study guide](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation/) first if a method is unfamiliar. The [revision notes](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation-revision-notes/) give quick recall. Course links: the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/). The [free 10-minute diagnostics](/diagnostics/) show where to start.
+These questions test the Cambridge O Level Economics 2281 syllabus for examination in 2026, statements 4.3.1 to 4.3.6: budget, spending, tax types, tax qualities and tax effects. All countries, firms and figures are invented and illustrative. Read the [study guide](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation/) first if a method is unfamiliar. The [revision notes](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation-revision-notes/) give quick recall. Course links: the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/). The [free short diagnostics](/diagnostics/) show where to start.
 
 ## Questions
 
@@ -149,7 +149,7 @@ These questions test the Cambridge O Level Economics 2281 syllabus for examinati
 - Review with the [revision notes](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-o-level-economics-government-budget-spending-and-taxation/).
 - See the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

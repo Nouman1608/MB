@@ -142,7 +142,7 @@ Financial support includes export credit insurance or guarantees, bank trade fin
 
 - Read the [study guide](/resources/ocr-a-level-business-the-global-environment-of-business/) and [revision notes](/resources/ocr-a-level-business-the-global-environment-of-business-revision-notes/).
 - Visit the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [printable checklist](/checklists/ocr/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

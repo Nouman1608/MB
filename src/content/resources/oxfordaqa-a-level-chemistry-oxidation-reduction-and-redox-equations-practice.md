@@ -181,7 +181,7 @@ Mass = 0.0300 × 24.3 [1] = **0.729 g** [1]
 - [Amount of substance study guide](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable OxfordAQA A-Level Chemistry checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

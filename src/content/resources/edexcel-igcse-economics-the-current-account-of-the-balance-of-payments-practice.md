@@ -163,7 +163,7 @@ Frequent errors include giving a balance with no sign or label, mixing up export
 - Read the [revision notes](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments-revision-notes/).
 - Review the [study guide](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments/).
 - Return to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -150,7 +150,7 @@ These questions cover sections M1.3 and M1.4 of the OxfordAQA International AS a
 
 * Revise with the [revision notes](/resources/oxfordaqa-a-level-mathematics-forces-newtons-laws-connected-particles-momentum-and-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-forces-newtons-laws-connected-particles-momentum-and/).
 * See the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-* Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+* Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

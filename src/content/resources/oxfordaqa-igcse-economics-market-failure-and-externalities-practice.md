@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow specification references 3.1.6.1 and 3.1.6.2 in OxfordAQA International GCSE Economics (9214) specification, first teaching September 2023 and first examined May/June 2025. All places, firms and figures are invented and illustrative. Read the [study guide](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities/) first if a topic is new, and use the [revision notes](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-revision-notes/) to check recall. See also the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions follow specification references 3.1.6.1 and 3.1.6.2 in OxfordAQA International GCSE Economics (9214) specification, first teaching September 2023 and first examined May/June 2025. All places, firms and figures are invented and illustrative. Read the [study guide](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities/) first if a topic is new, and use the [revision notes](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-revision-notes/) to check recall. See also the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -153,7 +153,7 @@ These questions follow specification references 3.1.6.1 and 3.1.6.2 in OxfordAQA
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/economics/) and the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Try all the free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Try all the free short diagnostics at [diagnostics](/diagnostics/).
 - Book a free trial class at [trial](/trial/).
 
 ## Frequently asked questions

@@ -173,7 +173,7 @@ They cover AQA GCSE Economics 8136 sections 3.1.3.5 Price elasticity of demand a
 
 - Re-read the [revision notes](/resources/aqa-gcse-economics-price-elasticity-of-demand-and-supply-calculation-revision-notes/) or the [study guide](/resources/aqa-gcse-economics-price-elasticity-of-demand-and-supply-calculation/) for any question you missed.
 - Visit the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/) and the [checklist](/checklists/aqa/gcse/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - Next, [book a free trial class](/trial/).
 
 ## Official syllabus

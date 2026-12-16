@@ -34,7 +34,7 @@ The [revision notes](/resources/edexcel-ial-chemistry-introductory-organic-chemi
 and the [practice questions](/resources/edexcel-ial-chemistry-introductory-organic-chemistry-and-alkanes-practice/) let you test yourself.
 The course hub is [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/), the
 [printable checklist](/checklists/edexcel/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) point to your weak areas.
+[free short diagnostics](/diagnostics/) point to your weak areas.
 
 ## What this topic covers
 

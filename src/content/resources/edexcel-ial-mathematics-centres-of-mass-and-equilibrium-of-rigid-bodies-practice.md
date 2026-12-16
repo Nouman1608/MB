@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover sections 2 and 5 of unit M2 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics specification, Issue 3, April 2019: centres of mass, laminas in equilibrium, moments and statics of rigid bodies. The specification lists M2 as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. Take g = 9.8 m s⁻² and give answers to 3 significant figures unless exact.
 
-Revise first with the [study guide](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies/). Course hub: [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/). Checklist: [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/). Or try the [free 10-minute diagnostics](/diagnostics/).
+Revise first with the [study guide](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies/). Course hub: [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/). Checklist: [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/). Or try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -204,7 +204,7 @@ Centres of mass and rigid body equilibrium are sections 2 and 5 of unit M2 (Mech
 
 - [Revision notes](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies-revision-notes/) and [study guide](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies/).
 - Course hub: [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/). Checklist: [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

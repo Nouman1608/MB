@@ -163,7 +163,7 @@ These questions cover section 3.4.3.1 of the OxfordAQA International AS and A-le
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-economics-measuring-economic-growth-development-and-living-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-economics-measuring-economic-growth-development-and-living/).
 - Use the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

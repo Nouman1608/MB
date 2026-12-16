@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 
 This study guide teaches Topic 6, **Statistics** (specification references S1 to S6), of the AQA GCSE Mathematics (8300) specification, for teaching from September 2015 with exams from May/June 2017 (version 1.0). Statistics can be tested on any of the three papers at Foundation or Higher tier. Most of it is for both tiers. Histograms, cumulative frequency graphs (S3), box plots, quartiles and interquartile range (part of S4) are Higher tier only and are labelled below. Exams run every May/June and November.
 
-Use it with the [Statistics revision notes](/resources/aqa-gcse-maths-8300-statistics-revision-notes/) and the [Statistics practice questions](/resources/aqa-gcse-maths-8300-statistics-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free 10-minute diagnostics](/diagnostics/) show where to start.
+Use it with the [Statistics revision notes](/resources/aqa-gcse-maths-8300-statistics-revision-notes/) and the [Statistics practice questions](/resources/aqa-gcse-maths-8300-statistics-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free short diagnostics](/diagnostics/) show where to start.
 
 ## What this topic covers
 

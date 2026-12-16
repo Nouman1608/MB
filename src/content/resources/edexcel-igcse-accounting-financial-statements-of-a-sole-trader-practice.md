@@ -212,7 +212,7 @@ Correct title, name and date [1]. Net assets equal closing capital, which confir
 - Work through the [revision notes](/resources/edexcel-igcse-accounting-financial-statements-of-a-sole-trader-revision-notes/) and repeat the layouts from memory.
 - Re-read the [study guide](/resources/edexcel-igcse-accounting-financial-statements-of-a-sole-trader/) for the two full worked examples.
 - Check the [course hub](/boards/edexcel/igcse/accounting/) and the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

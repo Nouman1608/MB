@@ -314,7 +314,7 @@ mass of N = 2 × 14 = 28
 
 ## More on this topic
 
-Go to the [revision notes](/resources/aqa-gcse-chemistry-8462-using-resources-revision-notes/) for a condensed version and self-test, then try the [practice questions](/resources/aqa-gcse-chemistry-8462-using-resources-practice/). For a course-wide check, take a [free 10-minute diagnostic](/diagnostics/).
+Go to the [revision notes](/resources/aqa-gcse-chemistry-8462-using-resources-revision-notes/) for a condensed version and self-test, then try the [practice questions](/resources/aqa-gcse-chemistry-8462-using-resources-practice/). For a course-wide check, take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

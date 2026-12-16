@@ -145,7 +145,7 @@ Use the figures and facts in the stem, such as pay compared with the local avera
 - Review the [study guide](/resources/o-level-business-motivating-employees/) on any question you missed.
 - Recheck the formulas in the [revision notes](/resources/o-level-business-motivating-employees-revision-notes/).
 - Open the [O Level Business hub](/boards/cambridge/o-level/business/) and tick items on the [printable checklist](/checklists/cambridge/o-level/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with recommend-and-justify answers.
 
 ## Official syllabus

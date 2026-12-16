@@ -185,7 +185,7 @@ Only surds that are multiples of the same root can be added. Simplify each surd 
 - Revisit the [study guide](/resources/igcse-mathematics-0580-exponential-growth-decay-and-surds/) for any question you missed.
 - Use the [Number revision notes](/resources/igcse-mathematics-number-revision-notes/) for a quick recap.
 - Tick off progress on the [printable checklist](/checklists/cambridge/igcse/mathematics/) and see the [course hub](/boards/cambridge/igcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find the next topic to work on.
+- Take the [free short diagnostics](/diagnostics/) to find the next topic to work on.
 - If you would like help from a teacher, [book a free trial class](/trial/).
 
 ## Official syllabus

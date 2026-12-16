@@ -175,7 +175,7 @@ Links: the [study guide](/resources/oxfordaqa-a-level-biology-blood-glucose-cont
 
 - Condense with the [revision notes](/resources/oxfordaqa-a-level-biology-blood-glucose-control-hormones-and-diabetes-revision-notes/) and revisit the [study guide](/resources/oxfordaqa-a-level-biology-blood-glucose-control-hormones-and-diabetes/).
 - Tick off the topic on the [checklist](/checklists/oxfordaqa/a-level/biology/) and return to the [course hub](/boards/oxfordaqa/a-level/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

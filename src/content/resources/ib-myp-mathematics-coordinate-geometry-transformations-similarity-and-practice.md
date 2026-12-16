@@ -157,7 +157,7 @@ Forgetting to square both differences before adding them. The distance between t
 - Recap with the [revision notes](/resources/ib-myp-mathematics-coordinate-geometry-transformations-similarity-and-revision-notes/).
 - Re-read the [study guide](/resources/ib-myp-mathematics-coordinate-geometry-transformations-similarity-and/) for the topics you missed.
 - Tick off topics on the [printable checklist](/checklists/ib/ib-myp/mathematics/) and browse the [course hub](/boards/ib/ib-myp/mathematics/).
-- Try all free 10-minute diagnostics: [diagnostics](/diagnostics/).
+- Try all free short diagnostics: [diagnostics](/diagnostics/).
 - Book a free trial class: [trial class](/trial/).
 
 ## Official syllabus

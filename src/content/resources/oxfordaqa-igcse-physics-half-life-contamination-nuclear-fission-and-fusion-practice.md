@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, sections 3.7.2 h to j, 3.7.3 and 3.7.4. Links: [study guide](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion/), [revision notes](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/).
+These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, sections 3.7.2 h to j, 3.7.3 and 3.7.4. Links: [study guide](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion/), [revision notes](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -149,7 +149,7 @@ These questions follow the OxfordAQA International GCSE Physics (9203) specifica
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-physics-half-life-contamination-nuclear-fission-and-fusion/).
 - Tick off the topics on the [printable checklist](/checklists/oxfordaqa/igcse/physics/) and visit the [course hub](/boards/oxfordaqa/igcse/physics/).
-- Try the free [10-minute diagnostics](/diagnostics/).
+- Try the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

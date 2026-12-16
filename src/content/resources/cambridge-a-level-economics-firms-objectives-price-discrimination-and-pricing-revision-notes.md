@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 Condensed notes for syllabus section 7.8 (Differing objectives and policies of firms), outcomes 7.8.1 to 7.8.5, in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 7 is A Level content only and is not examined at AS.
 
-For full explanations and longer worked examples, read the [study guide](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing/). Then try the [practice set](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take a [free 10-minute diagnostic](/diagnostics/).
+For full explanations and longer worked examples, read the [study guide](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing/). Then try the [practice set](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take a [free short diagnostic](/diagnostics/).
 
 All figures in this page are invented for illustration.
 

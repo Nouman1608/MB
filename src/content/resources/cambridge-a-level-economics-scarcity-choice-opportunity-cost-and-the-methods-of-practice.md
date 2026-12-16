@@ -153,7 +153,7 @@ These questions cover sections 1.1 and 1.2 of the Cambridge International AS & A
 - Review the [revision notes](/resources/cambridge-a-level-economics-scarcity-choice-opportunity-cost-and-the-methods-of-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-scarcity-choice-opportunity-cost-and-the-methods-of/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Try the [basic ideas practice set](/resources/a-level-economics-basic-ideas-practice/) for the rest of topic 1.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

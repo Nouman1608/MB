@@ -168,7 +168,7 @@ These questions cover the second half of topic B.1 (Thermal energy transfers) in
 - Review the formulas in the [revision notes](/resources/ib-dp-physics-conduction-convection-and-thermal-radiation-stefan-revision-notes/).
 - Work back through the examples in the [study guide](/resources/ib-dp-physics-conduction-convection-and-thermal-radiation-stefan/).
 - Return to the [IB DP Physics course page](/boards/ib/ib-dp/physics/) and tick off the [checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

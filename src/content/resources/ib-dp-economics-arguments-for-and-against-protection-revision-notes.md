@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topic 4.3, Arguments for and against trade control/protection, which is SL and HL. The guide marks no 4.3 content as HL only.
 
-For full explanations, start with the [study guide](/resources/ib-dp-economics-arguments-for-and-against-protection/). Then test yourself with the [practice questions](/resources/ib-dp-economics-arguments-for-and-against-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks what you have covered. The [free 10-minute diagnostics](/diagnostics/) show where to focus. All figures here are invented.
+For full explanations, start with the [study guide](/resources/ib-dp-economics-arguments-for-and-against-protection/). Then test yourself with the [practice questions](/resources/ib-dp-economics-arguments-for-and-against-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks what you have covered. The [free short diagnostics](/diagnostics/) show where to focus. All figures here are invented.
 
 ## Arguments for protection: one line each
 

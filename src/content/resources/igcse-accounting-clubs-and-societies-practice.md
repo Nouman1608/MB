@@ -178,7 +178,7 @@ Other information:
 
 - Revisit the [study guide](/resources/igcse-accounting-clubs-and-societies/) and the [revision notes](/resources/igcse-accounting-clubs-and-societies-revision-notes/).
 - Return to the [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/) and tick off the [checklist](/checklists/cambridge/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find the next gap.
+- Take one of the [free short diagnostics](/diagnostics/) to find the next gap.
 - [Book a free trial class](/trial/) for help with the hardest questions.
 
 ## Frequently asked questions

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the second part of content area PP1.2 in the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2: the tangent identity, the Pythagorean identity sin²θ + cos²θ = 1, and solving simple trigonometric equations in a given interval in degrees or radians. The specification states this content is part of International AS, Unit PSM1 (section 3.2, PP1). Read the [study guide](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric-revision-notes/) first. The [course hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/) show the wider course, and the [free 10-minute diagnostics](/diagnostics/) help you pick what to practise next.
+These questions cover the second part of content area PP1.2 in the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2: the tangent identity, the Pythagorean identity sin²θ + cos²θ = 1, and solving simple trigonometric equations in a given interval in degrees or radians. The specification states this content is part of International AS, Unit PSM1 (section 3.2, PP1). Read the [study guide](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric-revision-notes/) first. The [course hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/) show the wider course, and the [free short diagnostics](/diagnostics/) help you pick what to practise next.
 
 Round angles in degrees to 1 decimal place and radians to 3 significant figures unless a question says otherwise. Show all working.
 
@@ -142,7 +142,7 @@ Round angles in degrees to 1 decimal place and radians to 3 significant figures 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric/) for any method you found slow.
 - Use the [revision notes](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric-revision-notes/) for a final recap.
 - Tick off the unit on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and browse the [course hub](/boards/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/) if you want to work through these with a teacher.
 
 ## Frequently asked questions

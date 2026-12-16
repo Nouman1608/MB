@@ -188,7 +188,7 @@ Link points together, such as receivable days explaining low cash, and make a cl
 - [Exam preparation guide](/resources/aqa-a-level-accounting-exam-preparation/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [7127 checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

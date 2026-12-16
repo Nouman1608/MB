@@ -162,7 +162,7 @@ These questions cover sections 4.5 and 4.6 of the Cambridge International AS & A
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-unemployment-and-price-stability-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-unemployment-and-price-stability/).
 - Check your coverage on the [printable checklist](/checklists/cambridge/a-level/economics/) and the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

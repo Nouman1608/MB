@@ -149,7 +149,7 @@ Money figures are in dollars ($). All businesses, people and countries are inven
 
 - Review the [study guide](/resources/igcse-business-0264-business-and-the-international-economy/) and use the [revision notes](/resources/igcse-business-0264-business-and-the-international-economy-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This practice set follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. It covers sub-topic 4.2, Types of trade protection. Tariffs, quotas, subsidies and administrative barriers are SL and HL. Questions marked HL only use the stakeholder calculations that the guide lists for HL. Every country, market and figure is fictional, and quantities are in thousands.
 
-Read the [study guide](/resources/ib-dp-economics-types-of-trade-protection/) first, or revise from the [revision notes](/resources/ib-dp-economics-types-of-trade-protection-revision-notes/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks each outcome. Try the [free 10-minute diagnostics](/diagnostics/) to find weak areas. Diagrams are described in words here, so draw your own on paper as you work.
+Read the [study guide](/resources/ib-dp-economics-types-of-trade-protection/) first, or revise from the [revision notes](/resources/ib-dp-economics-types-of-trade-protection-revision-notes/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) tracks each outcome. Try the [free short diagnostics](/diagnostics/) to find weak areas. Diagrams are described in words here, so draw your own on paper as you work.
 
 ## Questions
 
@@ -180,7 +180,7 @@ Common errors include shading tariff revenue as a triangle, putting quota rent w
 - Revise the key methods in the [revision notes](/resources/ib-dp-economics-types-of-trade-protection-revision-notes/).
 - Reread the diagrams in the [study guide](/resources/ib-dp-economics-types-of-trade-protection/).
 - Return to the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Take [all free 10-minute diagnostics](/diagnostics/) to find the next topic.
+- Take [all free short diagnostics](/diagnostics/) to find the next topic.
 - [Book a free trial class](/trial/) if you want to talk a diagram through.
 
 ## Official syllabus

@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-These notes condense OCR A Level Mathematics A (H240) specification section 3.03, items 3.03a to 3.03k (Version 3.1, August 2026, first assessment 2018), with 3.03e marked **A Level only**. For full explanations use the [study guide](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension/). Then test yourself with the [practice questions](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension-practice/). Course hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/). Printable [checklist](/checklists/ocr/a-level/mathematics/). Free [10-minute diagnostics](/diagnostics/). Connected particles, pulleys, two-dimensional equilibrium and friction are in separate units.
+These notes condense OCR A Level Mathematics A (H240) specification section 3.03, items 3.03a to 3.03k (Version 3.1, August 2026, first assessment 2018), with 3.03e marked **A Level only**. For full explanations use the [study guide](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension/). Then test yourself with the [practice questions](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension-practice/). Course hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/). Printable [checklist](/checklists/ocr/a-level/mathematics/). Free [short diagnostics](/diagnostics/). Connected particles, pulleys, two-dimensional equilibrium and friction are in separate units.
 
 ## Key facts
 

@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-These notes condense sub-topic B.5, Current and circuits, from the IB *Physics guide* (first assessment 2025), for SL and HL. The guide lists no additional higher level content here. For full explanations and worked examples read the [study guide](/resources/ib-dp-physics-electric-current-resistance-and-circuits/), and test yourself with the [practice questions](/resources/ib-dp-physics-electric-current-resistance-and-circuits-practice/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+These notes condense sub-topic B.5, Current and circuits, from the IB *Physics guide* (first assessment 2025), for SL and HL. The guide lists no additional higher level content here. For full explanations and worked examples read the [study guide](/resources/ib-dp-physics-electric-current-resistance-and-circuits/), and test yourself with the [practice questions](/resources/ib-dp-physics-electric-current-resistance-and-circuits-practice/). Not sure where to start? Try the [free short diagnostics](/diagnostics/).
 
 Related pages: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and [work, energy, power and efficiency](/resources/ib-dp-physics-work-energy-power-and-efficiency/).
 

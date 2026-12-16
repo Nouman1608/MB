@@ -33,7 +33,7 @@ specification notes that the A-level papers build on the knowledge and skills fr
 
 Course links: the [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/), the
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/) and the free
-[10-minute diagnostics](/diagnostics/). After this guide, use the
+[short diagnostics](/diagnostics/). After this guide, use the
 [revision notes](/resources/oxfordaqa-a-level-accounting-verification-of-accounting-records-revision-notes/)
 and the [practice questions](/resources/oxfordaqa-a-level-accounting-verification-of-accounting-records-practice/).
 For where this topic sits in the course, see [the role of the accountant](/resources/a-level-oxfordaqa-accounting-role-of-the-accountant/)

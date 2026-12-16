@@ -157,7 +157,7 @@ D: Produced with constant opportunity cost.
 
 - Revisit the [opportunity cost study guide](/resources/ocr-as-level-economics-h060-opportunity-cost/).
 - Recap with the [opportunity cost revision notes](/resources/ocr-as-level-economics-h060-opportunity-cost-revision-notes/).
-- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/).
+- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

@@ -162,7 +162,7 @@ Longer answers list creditworthy points with `[1]` each as a revision aid. Real 
 - [Global Politics course hub](/boards/ib/ib-dp/global-politics/)
 - [Printable checklist](/checklists/ib/ib-dp/global-politics/)
 - More practice: [Peace and conflict](/resources/ib-dp-global-politics-peace-conflict-practice/) and [Rights and justice](/resources/ib-dp-global-politics-rights-justice-practice/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

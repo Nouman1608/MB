@@ -110,7 +110,7 @@ These questions cover sections 3.2.2 (Ethical and environmental considerations) 
 - [Revision notes for this unit](/resources/aqa-gcse-business-ethical-and-environmental-considerations-and-the-economic-climate-revision-notes/)
 - [Study guide for this unit](/resources/aqa-gcse-business-ethical-and-environmental-considerations-and-the-economic-climate/)
 - [AQA GCSE Business hub](/boards/aqa/gcse/business/) and [checklist](/checklists/aqa/gcse/business/)
-- All free 10-minute diagnostics: [diagnostics](/diagnostics/)
+- All free short diagnostics: [diagnostics](/diagnostics/)
 - Book a free trial class: [trial](/trial/)
 
 ## Frequently asked questions

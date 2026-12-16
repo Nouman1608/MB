@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover sections M1.1 and M1.2 (straight-line motion with constant and variable acceleration) of OxfordAQA International AS and A-level Mathematics (9660), Version 5.2, which belong to International AS Unit PSM1. Take g = 9.8 m/s². Give non-exact answers to 3 significant figures.
 
-Learn the content first from the [study guide](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable-revision-notes/). Course hub: [/boards/oxfordaqa/a-level/mathematics/](/boards/oxfordaqa/a-level/mathematics/). Printable checklist: [/checklists/oxfordaqa/a-level/mathematics/](/checklists/oxfordaqa/a-level/mathematics/). Find weak spots with the [free 10-minute diagnostics](/diagnostics/).
+Learn the content first from the [study guide](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable-revision-notes/). Course hub: [/boards/oxfordaqa/a-level/mathematics/](/boards/oxfordaqa/a-level/mathematics/). Printable checklist: [/checklists/oxfordaqa/a-level/mathematics/](/checklists/oxfordaqa/a-level/mathematics/). Find weak spots with the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -122,7 +122,7 @@ Learn the content first from the [study guide](/resources/oxfordaqa-a-level-math
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable-revision-notes/).
 - Read the [study guide](/resources/oxfordaqa-a-level-mathematics-kinematics-in-a-straight-line-constant-and-variable/).
 - Go to the [course hub](/boards/oxfordaqa/a-level/mathematics/) or the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

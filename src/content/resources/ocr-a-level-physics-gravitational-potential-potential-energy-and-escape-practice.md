@@ -156,7 +156,7 @@ Subtract the planet's radius: h = r − R. Stopping at r, the distance from the 
 
 - Recap with the [revision notes](/resources/ocr-a-level-physics-gravitational-potential-potential-energy-and-escape-revision-notes/) or the [study guide](/resources/ocr-a-level-physics-gravitational-potential-potential-energy-and-escape/).
 - Visit the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick off statements on the [checklist](/checklists/ocr/a-level/physics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

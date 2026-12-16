@@ -242,7 +242,7 @@ produces three separate descriptions.
 - Re-read the worked examples in the [HL essay study guide](/resources/ib-dp-language-a-language-literature-hl-essay/).
 - Go to the [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/).
 - Tick off skills on the [printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -35,7 +35,7 @@ test any content. Atom economy is defined in 3.1.2.5.
 Test yourself with the [practice questions](/resources/aqa-a-level-chemistry-organic-synthesis-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show what to revise first.
+[free short diagnostics](/diagnostics/) show what to revise first.
 
 ## The three outcomes
 

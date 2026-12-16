@@ -158,7 +158,7 @@ These questions cover statements 6.16 to 6.20 of the Pearson Edexcel Internation
 * [Revision notes](/resources/edexcel-ial-biology-decomposition-pcr-electrophoresis-and-forensic-biology-revision-notes/)
 * [Study guide](/resources/edexcel-ial-biology-decomposition-pcr-electrophoresis-and-forensic-biology/)
 * [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/) and [checklist](/checklists/edexcel/a-level/biology/)
-* All [free 10-minute diagnostics](/diagnostics/)
+* All [free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -122,7 +122,7 @@ This set covers section 2.3 (Methods of communication) of the Cambridge IGCSE Bu
 
 - Review the [study guide](/resources/igcse-business-0264-methods-of-communication/) and use the [revision notes](/resources/igcse-business-0264-methods-of-communication-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

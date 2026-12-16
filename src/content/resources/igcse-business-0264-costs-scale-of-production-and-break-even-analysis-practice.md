@@ -183,7 +183,7 @@ It relies on forecasts of costs and sales [1]. For untested products these estim
 
 - Re-read the [study guide](/resources/igcse-business-0264-costs-scale-of-production-and-break-even-analysis/) or the [revision notes](/resources/igcse-business-0264-costs-scale-of-production-and-break-even-analysis-revision-notes/).
 - Use the [checklist](/checklists/cambridge/igcse/business/) and the [course page](/boards/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

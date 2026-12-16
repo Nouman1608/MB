@@ -136,7 +136,7 @@ They cover the dynamics of competition and contestable markets from AQA A-level 
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-dynamic-competition-creative-destruction-and-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-dynamic-competition-creative-destruction-and/).
 - Tick off progress on the [printable checklist](/checklists/aqa/a-level/economics/) and browse the [AQA A-level Economics hub](/boards/aqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find weak topics.
+- Try the [free short diagnostics](/diagnostics/) to find weak topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

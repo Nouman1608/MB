@@ -122,7 +122,7 @@ They cover AQA GCSE Economics 8136 sections 3.2.3.3 Supply-side policies and 3.2
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-supply-side-and-externality-policies-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-supply-side-and-externality-policies/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

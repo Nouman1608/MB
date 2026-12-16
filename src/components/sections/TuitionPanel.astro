@@ -144,7 +144,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
       <div>
         <h3 class={h3}>Free tools for this syllabus</h3>
         <ul class="m-0 grid list-none gap-2 p-0 text-small">
-          {diags.map((d) => <li class="m-0"><a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2">10-minute diagnostic: {d.scopeLabel}</a></li>)}
+          {diags.map((d) => <li class="m-0"><a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2">Diagnostic, about {d.minutes} minutes: {d.scopeLabel}</a></li>)}
           {practiceHref && <li class="m-0"><a href={practiceHref} class="underline decoration-teal-500 underline-offset-2">Self-check practice questions</a></li>}
           {checklistHref && <li class="m-0"><a href={checklistHref} class="underline decoration-teal-500 underline-offset-2">Printable syllabus checklist</a></li>}
           <li class="m-0"><a href={`/revision-planner/?course=${encodeURIComponent(courseId)}`} class="underline decoration-teal-500 underline-offset-2">Make a revision plan</a></li>

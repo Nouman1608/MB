@@ -141,7 +141,7 @@ These questions cover statements 6.10 to 6.15 (B and T cells, types of immunity,
 - [Study guide](/resources/edexcel-ial-biology-adaptive-immunity-immunisation-and-antibiotics/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

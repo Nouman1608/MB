@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers section C3.2 (Defence against disease) of the IB *Biology guide*, first assessment 2025, for DP Biology. Statements C3.2.1 to C3.2.18 are for both SL and HL, and the guide lists no additional higher level material for the section, so nothing here is HL only.
 
-Use it with the [revision notes](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-revision-notes/) and the [practice set](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/), the [syllabus guide](/resources/ib-dp-biology-syllabus-guide/) and the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-revision-notes/) and the [practice set](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/), the [syllabus guide](/resources/ib-dp-biology-syllabus-guide/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

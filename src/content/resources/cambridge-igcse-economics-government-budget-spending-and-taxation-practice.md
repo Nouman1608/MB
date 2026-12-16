@@ -154,7 +154,7 @@ This set covers sections 4.3.1 to 4.3.6 of the Cambridge IGCSE Economics 0455 sy
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-government-budget-spending-and-taxation-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-government-budget-spending-and-taxation/).
 - Visit the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off outcomes on the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

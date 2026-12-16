@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), content references 1.02j, 1.02k, 1.02y and 1.02z. Questions 1, 2, 3 and 5 use Stage 1 skills (common with AS). The remaining questions use A Level only content: division with a quotient and remainder, quartics, rational expressions, partial fractions and modelling. Read the [study guide](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions/) first and use the [revision notes](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-revision-notes/) for recall. See also the [course hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions follow the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), content references 1.02j, 1.02k, 1.02y and 1.02z. Questions 1, 2, 3 and 5 use Stage 1 skills (common with AS). The remaining questions use A Level only content: division with a quotient and remainder, quartics, rational expressions, partial fractions and modelling. Read the [study guide](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions/) first and use the [revision notes](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-revision-notes/) for recall. See also the [course hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -205,7 +205,7 @@ Use a stated criterion with figures, such as the total difference between each m
 - Recall the key results in the [revision notes](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions/).
 - Return to the [course hub](/boards/ocr/a-level/mathematics/) and tick off the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

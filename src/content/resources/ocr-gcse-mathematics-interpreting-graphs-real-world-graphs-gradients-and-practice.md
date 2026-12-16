@@ -198,7 +198,7 @@ Links: [study guide](/resources/ocr-gcse-mathematics-interpreting-graphs-real-wo
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-interpreting-graphs-real-world-graphs-gradients-and-revision-notes/) for any question you lost marks on.
 - Go back to the [study guide](/resources/ocr-gcse-mathematics-interpreting-graphs-real-world-graphs-gradients-and/) for full explanations.
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

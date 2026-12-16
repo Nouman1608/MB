@@ -139,7 +139,7 @@ These questions cover section 4.8 (4.8.1 to 4.8.5, inflation and deflation) of t
 
 - Re-read the [study guide](/resources/cambridge-o-level-economics-inflation-and-deflation/) or the [revision notes](/resources/cambridge-o-level-economics-inflation-and-deflation-revision-notes/).
 - Check the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

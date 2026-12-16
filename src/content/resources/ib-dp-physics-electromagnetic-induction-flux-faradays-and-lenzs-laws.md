@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide teaches **sub-topic D.4, Induction**, from Topic D of the IB Diploma Programme *Physics guide*, first assessment 2025. D.4 is **additional higher level (HL only)**: the guide lists no standard level content here, and the sub-topic is allotted 6 hours. If you take Physics at SL, you can skip it. Everything below is HL only.
 
-Use the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/) to track your progress. Two companion pages follow this one: the [revision notes](/resources/ib-dp-physics-electromagnetic-induction-flux-faradays-and-lenzs-laws-revision-notes/) and the [practice questions](/resources/ib-dp-physics-electromagnetic-induction-flux-faradays-and-lenzs-laws-practice/). To find out where you stand first, try the [free 10-minute diagnostics](/diagnostics/).
+Use the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/) to track your progress. Two companion pages follow this one: the [revision notes](/resources/ib-dp-physics-electromagnetic-induction-flux-faradays-and-lenzs-laws-revision-notes/) and the [practice questions](/resources/ib-dp-physics-electromagnetic-induction-flux-faradays-and-lenzs-laws-practice/). To find out where you stand first, try the [free short diagnostics](/diagnostics/).
 
 ## What D.4 covers
 

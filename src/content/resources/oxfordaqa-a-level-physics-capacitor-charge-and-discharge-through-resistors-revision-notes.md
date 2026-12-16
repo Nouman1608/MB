@@ -25,7 +25,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-Condensed notes for section 3.9.1 of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4. The specification marks section 3.9 as International A-level only. For full explanations, use the [study guide](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors/); for questions, use the [practice set](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). To find weak spots, try the [free 10-minute diagnostics](/diagnostics/).
+Condensed notes for section 3.9.1 of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4. The specification marks section 3.9 as International A-level only. For full explanations, use the [study guide](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors/); for questions, use the [practice set](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). To find weak spots, try the [free short diagnostics](/diagnostics/).
 
 ## Key ideas in one place
 

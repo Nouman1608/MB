@@ -171,7 +171,7 @@ They cover operational performance, section 3.2.1 of OxfordAQA International AS 
 - Re-learn weak areas in the [study guide](/resources/oxfordaqa-a-level-business-operational-performance/).
 - Course hub: [OxfordAQA A-Level Business](/boards/oxfordaqa/a-level/business/).
 - Tick off topics on the [printable checklist](/checklists/oxfordaqa/a-level/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

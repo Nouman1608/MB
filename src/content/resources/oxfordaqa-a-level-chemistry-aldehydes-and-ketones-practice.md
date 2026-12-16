@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 These questions cover section 3.3.8 (subsection 3.3.8.1), Aldehydes and ketones, of the OxfordAQA *International AS and A-level Chemistry (9620)* specification (Version 5.3; International AS and A-level exams May/June 2020 onwards). This content is **International A-level only**. Questions on it belong to Unit 4 (Organic 2 and Physical 2), with Unit 5 (practical and synoptic) also able to test it. Some questions also draw on 3.3.5.1 and 3.3.7.1.
 
-Revise first with the [study guide](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones/) and [revision notes](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones-revision-notes/). See also the [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free 10-minute diagnostics](/diagnostics/). Ar values: C 12.0, O 16.0, H 1.0, N 14.0, K 39.1, Cu 63.5, Ag 107.9.
+Revise first with the [study guide](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones/) and [revision notes](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones-revision-notes/). See also the [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free short diagnostics](/diagnostics/). Ar values: C 12.0, O 16.0, H 1.0, N 14.0, K 39.1, Cu 63.5, Ag 107.9.
 
 ## Questions
 
@@ -157,7 +157,7 @@ Revise first with the [study guide](/resources/oxfordaqa-a-level-chemistry-aldeh
 - [Optical isomerism practice questions](/resources/oxfordaqa-a-level-chemistry-optical-isomerism-practice/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

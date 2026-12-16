@@ -172,7 +172,7 @@ Questions 4 to 12 use one context: Pemberwick Dental Practice, a clinic with fou
 - [Study guide](/resources/oxfordaqa-a-level-computer-science-networking-and-cyber-security/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

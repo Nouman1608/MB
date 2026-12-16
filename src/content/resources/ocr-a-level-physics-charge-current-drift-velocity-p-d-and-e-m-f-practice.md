@@ -166,7 +166,7 @@ They cover sections 4.1.1, 4.1.2, 4.2.1 and 4.2.2 of the OCR A Level Physics A (
 
 - Re-read the [revision notes](/resources/ocr-a-level-physics-charge-current-drift-velocity-p-d-and-e-m-f-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-charge-current-drift-velocity-p-d-and-e-m-f/).
 - Go to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick off the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+- Take the [free short diagnostics](/diagnostics/) to find gaps.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

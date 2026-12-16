@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 This guide is aligned to the OxfordAQA International AS and A-level Economics (9640) specification, version 1.2, section 3.4.3.3 Policies to promote development. Section 3.4 is extra International A2 content, examined in the A2 unit on economic development and the global economy. The other 3.4.3 statements (measuring growth and development, and factors affecting development) have their own pages. All figures below are invented and illustrative. Currency is shown as "cu" (currency units).
 
-Related pages: [course hub](/boards/oxfordaqa/a-level/economics/), [printable checklist](/checklists/oxfordaqa/a-level/economics/), [revision notes](/resources/oxfordaqa-a-level-economics-policies-to-promote-development-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-economics-policies-to-promote-development-practice/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/oxfordaqa/a-level/economics/), [printable checklist](/checklists/oxfordaqa/a-level/economics/), [revision notes](/resources/oxfordaqa-a-level-economics-policies-to-promote-development-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-economics-policies-to-promote-development-practice/) and the free [short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

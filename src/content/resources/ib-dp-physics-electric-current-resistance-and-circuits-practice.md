@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover sub-topic B.5, Current and circuits, from the IB *Physics guide* (first assessment 2025). The content is the same for SL and HL. Meters are ideal unless a question says otherwise. Use e = 1.60 × 10⁻¹⁹ C where needed. Read the [study guide](/resources/ib-dp-physics-electric-current-resistance-and-circuits/) first if a topic is new, and use the [revision notes](/resources/ib-dp-physics-electric-current-resistance-and-circuits-revision-notes/) for recall. See the [course hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). To find weak areas first, take the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sub-topic B.5, Current and circuits, from the IB *Physics guide* (first assessment 2025). The content is the same for SL and HL. Meters are ideal unless a question says otherwise. Use e = 1.60 × 10⁻¹⁹ C where needed. Read the [study guide](/resources/ib-dp-physics-electric-current-resistance-and-circuits/) first if a topic is new, and use the [revision notes](/resources/ib-dp-physics-electric-current-resistance-and-circuits-revision-notes/) for recall. See the [course hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). To find weak areas first, take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -140,7 +140,7 @@ These questions cover sub-topic B.5, Current and circuits, from the IB *Physics 
 - Recap with the [revision notes](/resources/ib-dp-physics-electric-current-resistance-and-circuits-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-physics-electric-current-resistance-and-circuits/) for any topic that felt shaky.
 - Visit the [course hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Or [book a free trial class](/trial/).
 
 ## Frequently asked questions

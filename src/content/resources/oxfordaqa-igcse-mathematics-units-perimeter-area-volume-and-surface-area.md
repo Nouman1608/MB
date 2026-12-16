@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This study guide is for OxfordAQA International GCSE Mathematics (9260), written to the specification Version 5.1 (for exams May/June 2018 onwards). It covers section 3.3.2 Mensuration and calculation, references G14, G15 and G16. Core content is also assessable at Extension, so Core and Extension students both need everything except the statements marked **Extension only**.
 
-Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-practice/), the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-practice/), the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

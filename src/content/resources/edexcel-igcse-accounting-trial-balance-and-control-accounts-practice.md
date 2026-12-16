@@ -210,7 +210,7 @@ Credit side: opening balance [1], purchases [1]. Debit side: returns, payments a
 - Revise with the [condensed notes](/resources/edexcel-igcse-accounting-trial-balance-and-control-accounts-revision-notes/).
 - Re-read the [full study guide](/resources/edexcel-igcse-accounting-trial-balance-and-control-accounts/).
 - Open the [4AC1 course hub](/boards/edexcel/igcse/accounting/) and tick off the [checklist](/checklists/edexcel/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

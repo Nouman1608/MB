@@ -150,7 +150,7 @@ These questions cover section 4.4 (Economic growth), outcomes 4.4.1 to 4.4.5, of
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-economic-growth-measurement-causes-and-consequences-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-economic-growth-measurement-causes-and-consequences/).
 - Check your coverage on the [printable checklist](/checklists/cambridge/a-level/economics/) and the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

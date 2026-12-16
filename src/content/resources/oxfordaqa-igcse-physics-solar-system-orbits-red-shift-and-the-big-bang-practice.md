@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions are written for the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. They cover sections 3.8.2 (solar system and orbital motion) and 3.8.3 (red shift and the expanding universe). The qualification is untiered, and section 3.8.3 is for the full Physics award only.
 
-Read the [study guide](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang/) first if a topic is new, and use the [revision notes](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang-revision-notes/) afterwards. Use the [course hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to track progress, and the [10-minute diagnostics](/diagnostics/) to find weak spots.
+Read the [study guide](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang/) first if a topic is new, and use the [revision notes](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang-revision-notes/) afterwards. Use the [course hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to track progress, and the [short diagnostics](/diagnostics/) to find weak spots.
 
 Use: speed of sound in air 340 m/s; 1 day = 86 400 s.
 
@@ -157,7 +157,7 @@ Use: speed of sound in air 340 m/s; 1 day = 86 400 s.
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang-revision-notes/) for the points you missed.
 - Revisit the [study guide](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang/) for full explanations.
 - Tick off the [printable checklist](/checklists/oxfordaqa/igcse/physics/) at the [course hub](/boards/oxfordaqa/igcse/physics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

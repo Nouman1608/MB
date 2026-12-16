@@ -204,7 +204,7 @@ Key: Year 7: 4 | 1 means 4.1 minutes. Year 9: 4 | 2 means 4.2 minutes.
 
 - Re-read [the revision notes](/resources/cambridge-o-level-statistics-venn-box-and-whisker-and-stem-and-leaf-diagrams-revision-notes/) or [the study guide](/resources/cambridge-o-level-statistics-venn-box-and-whisker-and-stem-and-leaf-diagrams/).
 - Visit [the 4040 hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to choose your next unit.
+- Try the [free short diagnostics](/diagnostics/) to choose your next unit.
 - [Book a free trial class](/trial/) if you want help with a section.
 
 ## Frequently asked questions

@@ -37,7 +37,7 @@ Condense what you learn here with the [Group 2 revision notes](/resources/oxford
 then test yourself with the [Group 2 practice questions](/resources/oxfordaqa-a-level-chemistry-group-2-the-alkaline-earth-metals-practice/).
 The [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) lists every topic, and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) lets you tick off each outcome. To find your weakest
-outcomes first, try a [free 10-minute diagnostic](/diagnostics/).
+outcomes first, try a [free short diagnostic](/diagnostics/).
 
 Background: [atomic structure](/resources/oxfordaqa-a-level-chemistry-atomic-structure/) (shells and
 shielding), [bonding and structure](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/)

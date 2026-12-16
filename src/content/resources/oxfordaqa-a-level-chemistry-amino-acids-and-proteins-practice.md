@@ -188,7 +188,7 @@ H₂N–CH(CH(OH)CH₃)–CO–NH–CH(CH₂C₆H₅)–CO–NH–CH(CH₂CH(CH�
 - [Amino acids and proteins study guide](/resources/oxfordaqa-a-level-chemistry-amino-acids-and-proteins/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -165,7 +165,7 @@ Yes, an indefinite integral needs an arbitrary constant, and omitting + c is a c
 
 - Revise any weak method with the [revision notes](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and-revision-notes/) and the [study guide](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and/).
 - Return to the [Edexcel IAL Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want one-to-one help.
 
 ## Official syllabus

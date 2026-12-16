@@ -145,7 +145,7 @@ Eleven questions on 3.1.5.1, 3.1.5.2 and 3.1.5.3 of OxfordAQA's International AS
 
 - Next, the [revision notes](/resources/oxfordaqa-a-level-economics-market-failure-public-goods-and-externalities-revision-notes/), then the [study guide](/resources/oxfordaqa-a-level-economics-market-failure-public-goods-and-externalities/).
 - Course hub: [OxfordAQA A-level Economics](/boards/oxfordaqa/a-level/economics/), and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

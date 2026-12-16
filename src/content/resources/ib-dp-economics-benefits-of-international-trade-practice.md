@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This set follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. It covers sub-topic 4.1, Benefits of international trade. Questions not labelled HL are SL and HL. Questions labelled HL only cover absolute and comparative advantage, the HL calculations and the limitations of the theory. All countries, firms and figures are fictional.
 
-Related pages: the [study guide](/resources/ib-dp-economics-benefits-of-international-trade/), the [revision notes](/resources/ib-dp-economics-benefits-of-international-trade-revision-notes/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [study guide](/resources/ib-dp-economics-benefits-of-international-trade/), the [revision notes](/resources/ib-dp-economics-benefits-of-international-trade-revision-notes/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -153,7 +153,7 @@ Explain the mechanism behind each benefit, include the losers as well as the win
 - Re-read the [revision notes](/resources/ib-dp-economics-benefits-of-international-trade-revision-notes/) for any question you lost marks on.
 - Go back to the [study guide](/resources/ib-dp-economics-benefits-of-international-trade/) for the worked examples.
 - Tick off outcomes on the [printable checklist](/checklists/ib/ib-dp/economics/) and visit the [IB DP Economics hub](/boards/ib/ib-dp/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find other gaps.
+- Take the [free short diagnostics](/diagnostics/) to find other gaps.
 - [Book a free trial class](/trial/) if you want a teacher to go through your answers.
 
 ## Official syllabus

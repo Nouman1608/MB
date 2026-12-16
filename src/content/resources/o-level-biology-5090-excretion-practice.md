@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 13, Excretion, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every learning outcome in sections 13.1 Excretion (13.1.1 to 13.1.3) and 13.2 Urinary system (13.2.1 to 13.2.6). The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-excretion/) and the [revision notes](/resources/o-level-biology-5090-excretion-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free 10-minute diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5, 7, 8 and 11. All data in these questions are given values for the calculation, not reference figures to learn.
+Revise first with the [study guide](/resources/o-level-biology-5090-excretion/) and the [revision notes](/resources/o-level-biology-5090-excretion-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free short diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5, 7, 8 and 11. All data in these questions are given values for the calculation, not reference figures to learn.
 
 ## Questions
 
@@ -192,7 +192,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-excretion/) 
 - Reread any section you found hard in the [study guide](/resources/o-level-biology-5090-excretion/).
 - Link this topic back to [Human nutrition](/resources/o-level-biology-5090-human-nutrition-practice/) and [Human gas exchange](/resources/o-level-biology-5090-human-gas-exchange-practice/).
 - See every topic on the [course hub](/boards/cambridge/o-level/biology/) and tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

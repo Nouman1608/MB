@@ -147,7 +147,7 @@ These questions cover statements B5.1a to B5.1e of OCR GCSE (9-1) Gateway Scienc
 
 - Review the [revision notes](/resources/ocr-gcse-biology-genome-alleles-variants-and-mutations-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-genome-alleles-variants-and-mutations/).
 - See the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

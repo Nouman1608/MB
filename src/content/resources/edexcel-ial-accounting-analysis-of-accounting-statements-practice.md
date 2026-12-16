@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover topic 1.5, Analysis of accounting statements (outcomes 1.5.1 to 1.5.3), in Unit 1 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. This is Unit 1 (International AS) content, so it counts towards both the International AS and the full International A Level. All businesses and figures are invented; amounts are in dollars. Give percentages and ratios to two decimal places unless told otherwise.
 
-Learn the content first with the [study guide](/resources/edexcel-ial-accounting-analysis-of-accounting-statements/) and the [revision notes](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-revision-notes/). Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/) and the free [10-minute diagnostics](/diagnostics/).
+Learn the content first with the [study guide](/resources/edexcel-ial-accounting-analysis-of-accounting-statements/) and the [revision notes](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-revision-notes/). Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -168,7 +168,7 @@ A bank overdraft is a current liability, not a negative current asset. Putting i
 - [Edexcel IAL Accounting exam preparation](/resources/edexcel-ial-accounting-exam-preparation/)
 - [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/)
 - [Printable checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

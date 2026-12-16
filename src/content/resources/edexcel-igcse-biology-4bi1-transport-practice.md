@@ -169,7 +169,7 @@ Learn the content first in the [Transport study guide](/resources/edexcel-igcse-
 - Relearn anything you dropped marks on in the [Transport study guide](/resources/edexcel-igcse-biology-4bi1-transport/).
 - Course hub: [Edexcel IGCSE Biology](/boards/edexcel/igcse/biology/).
 - Tick off points on the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

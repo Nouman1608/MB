@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 This guide is aligned to the OCR GCSE (9-1) Economics (J205) specification, Version 2.0 (June 2026). It covers sections 3.5 (Fiscal policy) and 3.6 (Monetary policy) of "Economic objectives and the role of government", which is content for Component 02, National and International Economics. The qualification is not tiered, so everything here is common to all candidates.
 
-Links: [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) | [printable checklist](/checklists/ocr/gcse/economics/) | [revision notes](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-revision-notes/) | [practice questions](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-practice/) | [free 10-minute diagnostics](/diagnostics/) | [markets and money guide](/resources/ocr-gcse-economics-the-role-of-markets-and-money/) for interest rates and the financial sector.
+Links: [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) | [printable checklist](/checklists/ocr/gcse/economics/) | [revision notes](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-revision-notes/) | [practice questions](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-practice/) | [free short diagnostics](/diagnostics/) | [markets and money guide](/resources/ocr-gcse-economics-the-role-of-markets-and-money/) for interest rates and the financial sector.
 
 All figures below are invented for teaching. Country A, the bakery and the markets are fictional, and "cu" means currency units of a made-up currency.
 

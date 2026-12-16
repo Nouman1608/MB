@@ -153,7 +153,7 @@ A student is researching the reasons for migration from Varenia to Norland. Expl
 - Practise judging sources with [source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/).
 - Course hub: [MYP Individuals and Societies](/boards/ib/ib-myp/myp-individuals-and-societies/).
 - [Printable checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

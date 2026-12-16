@@ -328,7 +328,7 @@ Another case: revenue 80,000, margin 25%. Cost of sales is 75% x 80,000 = 60,000
 - [Topic 5 overview and 5.1 adjustments](/resources/igcse-accounting-preparation-of-financial-statements/)
 - [Topic 5 revision notes](/resources/igcse-accounting-financial-statements-revision-notes/) and [Topic 5 practice](/resources/igcse-accounting-financial-statements-practice/)
 - [Ratios in Topic 6](/resources/igcse-accounting-analysis-and-interpretation/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

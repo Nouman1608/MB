@@ -34,7 +34,7 @@ For quick recall, use the [Period 3 oxides revision notes](/resources/aqa-a-leve
 To test yourself, use the [Period 3 oxides practice questions](/resources/aqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. To find your weak
-spots first, try one of the [free 10-minute diagnostics](/diagnostics/).
+spots first, try one of the [free short diagnostics](/diagnostics/).
 
 Background: [periodicity](/resources/aqa-a-level-chemistry-periodicity/) (the elements Na to Ar),
 [bonding](/resources/aqa-a-level-chemistry-bonding/) and [acids and bases](/resources/aqa-a-level-chemistry-acids-and-bases/).

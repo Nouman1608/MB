@@ -33,7 +33,7 @@ Then test yourself with the
 [Statistical sampling practice questions](/resources/aqa-a-level-mathematics-statistical-sampling-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/), the
 [printable checklist](/checklists/aqa/a-level/mathematics/) and the free
-[10-minute diagnostics](/diagnostics/) help you plan what to revise next.
+[short diagnostics](/diagnostics/) help you plan what to revise next.
 
 ## K1 at a glance
 

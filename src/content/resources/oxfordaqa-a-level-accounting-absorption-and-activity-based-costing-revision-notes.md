@@ -28,7 +28,7 @@ This page condenses the [study guide](/resources/oxfordaqa-a-level-accounting-ab
 
 These notes cover **3.2.2 Absorption and activity based costing** of the OxfordAQA International AS and A-level Accounting (9615) specification, Version 1.2, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. The section is **International A-level only** and is assessed on Paper 4: Accounting for analysis and decision making. All amounts are dollars; all businesses are invented.
 
-Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing-practice/) · [free 10-minute diagnostics](/diagnostics/) · [marginal costing notes](/resources/oxfordaqa-a-level-accounting-marginal-costing-revision-notes/)
+Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing-practice/) · [free short diagnostics](/diagnostics/) · [marginal costing notes](/resources/oxfordaqa-a-level-accounting-marginal-costing-revision-notes/)
 
 ## The terms the specification lists
 

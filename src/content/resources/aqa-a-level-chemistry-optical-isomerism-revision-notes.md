@@ -33,7 +33,7 @@ any content. For full explanations and worked examples, read the
 Test yourself afterwards with the [practice questions](/resources/aqa-a-level-chemistry-optical-isomerism-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where to start.
+[free short diagnostics](/diagnostics/) show where to start.
 
 ## Key definitions
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 These notes boil down **C3.4 Electrolysis** from the J248 specification for OCR GCSE (9–1) Chemistry A (Gateway Science), Version 4.0 (August 2026): statements C3.4a–C3.4e, mathematical learning outcome CM3.4i and the PAG C2 practical suggestions. Both tiers are assessed on every C3.4 statement, except the half equations in C3.4d, which are Higher Tier only. For full explanations and five worked examples, use the [Electrolysis study guide](/resources/ocr-gcse-chemistry-electrolysis/).
 
-For exam-style problems with full answers, move on to the [Electrolysis practice questions](/resources/ocr-gcse-chemistry-electrolysis-practice/). Other J248 topics are on the [J248 course hub](/boards/ocr/gcse/chemistry/), and you can record progress on the [printable checklist](/checklists/ocr/gcse/chemistry/). Unsure where to focus? Take a free [10-minute diagnostic](/diagnostics/).
+For exam-style problems with full answers, move on to the [Electrolysis practice questions](/resources/ocr-gcse-chemistry-electrolysis-practice/). Other J248 topics are on the [J248 course hub](/boards/ocr/gcse/chemistry/), and you can record progress on the [printable checklist](/checklists/ocr/gcse/chemistry/). Unsure where to focus? Take a free [short diagnostic](/diagnostics/).
 
 ## Core definitions
 

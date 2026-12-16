@@ -174,7 +174,7 @@ Learn the methods first in the [further calculus study guide](/resources/ib-dp-m
 - Re-learn any weak topic in the [further calculus study guide](/resources/ib-dp-mathematics-aa-hl-further-calculus/).
 - See the rest of the course on the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
 - Plan your final weeks with the [AA exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

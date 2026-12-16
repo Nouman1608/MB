@@ -118,7 +118,7 @@ Study first with the [study guide](/resources/oxfordaqa-a-level-physics-projecti
 
 - Read the [revision notes](/resources/oxfordaqa-a-level-physics-projectile-motion-friction-drag-and-terminal-speed-revision-notes/) and revisit the [study guide](/resources/oxfordaqa-a-level-physics-projectile-motion-friction-drag-and-terminal-speed/).
 - Return to the [OxfordAQA A-level Physics course page](/boards/oxfordaqa/a-level/physics/) and tick off outcomes on the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - Want help with this topic? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

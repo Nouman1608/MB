@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover part of topic 11, "Elementary ideas of probability", in the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: independent events, the multiplication rule, and selections made with or without replacement. The course is not tiered. Learn the method first from the [study guide](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without/) or the [revision notes](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without-revision-notes/). The [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/) show the rest of the course, and the [free 10-minute diagnostics](/diagnostics/) help you choose what to revise next.
+These questions cover part of topic 11, "Elementary ideas of probability", in the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: independent events, the multiplication rule, and selections made with or without replacement. The course is not tiered. Learn the method first from the [study guide](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without/) or the [revision notes](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without-revision-notes/). The [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/) show the rest of the course, and the [free short diagnostics](/diagnostics/) help you choose what to revise next.
 
 Give answers as exact fractions or as decimals to 3 significant figures unless the question says otherwise.
 
@@ -145,7 +145,7 @@ Give answers as exact fractions or as decimals to 3 significant figures unless t
 - Go back to the [revision notes](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without-revision-notes/) for the rules in one place.
 - Read the [study guide](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without/) for the full worked examples.
 - Visit the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [checklist](/checklists/cambridge/o-level/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Try the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Frequently asked questions

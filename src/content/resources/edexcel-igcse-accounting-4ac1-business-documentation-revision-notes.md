@@ -25,7 +25,7 @@ featured: false
 
 These notes condense section 2.1, Business documentation, of Topic 2 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Worked examples are in the [business documentation study guide](/resources/edexcel-igcse-accounting-4ac1-business-documentation/); exam-style questions are in the [business documentation practice set](/resources/edexcel-igcse-accounting-4ac1-business-documentation-practice/). The combined unit with the day books is in the [documents and books of original entry revision notes](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry-revision-notes/). Amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## The specification list
 

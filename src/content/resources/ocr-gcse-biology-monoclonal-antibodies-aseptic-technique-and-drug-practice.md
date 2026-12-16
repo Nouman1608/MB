@@ -133,7 +133,7 @@ These questions cover OCR GCSE (9-1) Gateway Science Biology A (J247), Version 4
 
 - Re-read the [revision notes](/resources/ocr-gcse-biology-monoclonal-antibodies-aseptic-technique-and-drug-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-monoclonal-antibodies-aseptic-technique-and-drug/).
 - Open the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off statements on the [checklist](/checklists/ocr/gcse/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

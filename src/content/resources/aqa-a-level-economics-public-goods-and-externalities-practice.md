@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the AQA AS and A-level Economics specification (version 1.3, 29 June 2022), A-level sub-sections 3.1.8.3 Public goods, private goods and quasi-public goods and 3.1.8.4 Positive and negative externalities in consumption and production (4.1.8.3 and 4.1.8.4 in the combined PDF). Prepare with the [study guide](/resources/aqa-a-level-economics-public-goods-and-externalities/) and [revision notes](/resources/aqa-a-level-economics-public-goods-and-externalities-revision-notes/). The hub is [AQA A-level Economics](/boards/aqa/a-level/economics/), with a [printable checklist](/checklists/aqa/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/). All countries, firms and figures are invented.
+These questions follow the AQA AS and A-level Economics specification (version 1.3, 29 June 2022), A-level sub-sections 3.1.8.3 Public goods, private goods and quasi-public goods and 3.1.8.4 Positive and negative externalities in consumption and production (4.1.8.3 and 4.1.8.4 in the combined PDF). Prepare with the [study guide](/resources/aqa-a-level-economics-public-goods-and-externalities/) and [revision notes](/resources/aqa-a-level-economics-public-goods-and-externalities-revision-notes/). The hub is [AQA A-level Economics](/boards/aqa/a-level/economics/), with a [printable checklist](/checklists/aqa/a-level/economics/) and [free short diagnostics](/diagnostics/). All countries, firms and figures are invented.
 
 ## Questions
 
@@ -156,7 +156,7 @@ Link the absence of property rights to the misallocation, for example how no one
 
 - Recap with the [revision notes](/resources/aqa-a-level-economics-public-goods-and-externalities-revision-notes/) or the [study guide](/resources/aqa-a-level-economics-public-goods-and-externalities/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -134,7 +134,7 @@ Option B would end 3 of the 8 jobs and customers could no longer try a bike befo
 
 - Revise with the [revision notes](/resources/edexcel-gcse-business-stakeholders-and-technology-revision-notes/) and the [study guide](/resources/edexcel-gcse-business-stakeholders-and-technology/).
 - Go to the [Business hub](/boards/edexcel/gcse/business/) or the [printable checklist](/checklists/edexcel/gcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -159,7 +159,7 @@ Calculate ΔH for Cu₂O(s) + ½O₂(g) → 2CuO(s). **[3]**
 - Recap with the [short-form notes](/resources/ib-dp-chemistry-energy-cycles-in-reactions-revision-notes/).
 - For any question you missed, go back to the matching section of the [full study guide](/resources/ib-dp-chemistry-energy-cycles-in-reactions/).
 - See every DP Chemistry unit on the [course hub](/boards/ib/ib-dp/chemistry/).
-- Use the [DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/) and [all free 10-minute diagnostics](/diagnostics/).
+- Use the [DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/) and [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

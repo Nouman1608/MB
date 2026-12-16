@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide follows the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), and covers section 6.02, Algebraic formulae (6.02a to 6.02e). Most of it is for both tiers. Four formulae are marked **Higher tier only** where they appear. The specification says there is no formula sheet: every formula you must know is listed under 6.02d, and any other formula needed is given in the paper.
 
-Related pages: [revision notes](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-practice/), [exam preparation](/resources/ocr-gcse-mathematics-exam-preparation/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-practice/), [exam preparation](/resources/ocr-gcse-mathematics-exam-preparation/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

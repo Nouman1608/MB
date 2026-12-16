@@ -165,7 +165,7 @@ In the real exam, questions like 6, 9 and 10 are marked holistically against the
 - Re-read weak areas in the [sovereignty study guide](/resources/ib-dp-global-politics-core-sovereignty/).
 - See the [IB DP Global Politics course hub](/boards/ib/ib-dp/global-politics/) and [printable checklist](/checklists/ib/ib-dp/global-politics/).
 - More practice: [Rights and justice](/resources/ib-dp-global-politics-rights-justice-practice/) and [Peace and conflict](/resources/ib-dp-global-politics-peace-conflict-practice/).
-- Take one of our [all free 10-minute diagnostics](/diagnostics/).
+- Take one of our [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

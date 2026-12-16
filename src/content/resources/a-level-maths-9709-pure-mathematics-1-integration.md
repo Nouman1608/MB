@@ -28,7 +28,7 @@ featured: false
 
 This guide teaches section **1.8 Integration** of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). It is Pure Mathematics 1 content, examined on **Paper 1** (1 hour 50 minutes, 75 marks, 10 to 12 structured questions). Paper 1 is compulsory for both AS Level and A Level, and Papers 2 and 3 assume this content, so you will use it again there.
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Check your gaps first with the free [AS 10-minute diagnostic](/practice/9709/diagnostic/as/), and use the [9709 self-check bank](/practice/9709/) afterwards.
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Check your gaps first with the free [AS short diagnostic](/practice/9709/diagnostic/as/), and use the [9709 self-check bank](/practice/9709/) afterwards.
 
 ## What this unit covers
 

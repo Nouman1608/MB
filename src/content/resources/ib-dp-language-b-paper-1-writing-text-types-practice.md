@@ -253,7 +253,7 @@ benefits with no counterargument reads as description.
 - See the [exam preparation guide](/resources/ib-dp-language-b-exam-preparation/) for the whole exam.
 - Browse the [Language B course hub](/boards/ib/ib-dp/language-b/).
 - Tick off the [printable checklist](/checklists/ib/ib-dp/language-b/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

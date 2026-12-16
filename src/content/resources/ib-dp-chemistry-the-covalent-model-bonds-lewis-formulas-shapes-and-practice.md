@@ -182,7 +182,7 @@ Explain the order of boiling points in terms of intermolecular forces. **[5]**
 - Recap the key facts: [Structure 2.2 revision notes](/resources/ib-dp-chemistry-the-covalent-model-bonds-lewis-formulas-shapes-and-revision-notes/)
 - [Book a free trial class](/trial/)
 - Relearn a section: [Structure 2.2 study guide](/resources/ib-dp-chemistry-the-covalent-model-bonds-lewis-formulas-shapes-and/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - Tick off progress on the [checklist of Diploma Chemistry understandings](/checklists/ib/ib-dp/chemistry/)
 - See every unit on the [Diploma Chemistry overview](/boards/ib/ib-dp/chemistry/)
 

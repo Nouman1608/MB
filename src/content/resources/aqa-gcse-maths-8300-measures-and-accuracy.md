@@ -30,7 +30,7 @@ This study guide teaches section 3.1.3, **Measures and accuracy** (specification
 
 Paper 1 is non-calculator, so conversions, rounding and estimation must be done by hand there; Papers 2 and 3 allow a calculator.
 
-Use this guide with the [Measures and accuracy revision notes](/resources/aqa-gcse-maths-8300-measures-and-accuracy-revision-notes/) and the [Measures and accuracy practice questions](/resources/aqa-gcse-maths-8300-measures-and-accuracy-practice/). For the whole of Topic 1, see the [Number study guide](/resources/aqa-gcse-mathematics-number/), the [Number revision notes](/resources/aqa-gcse-mathematics-number-revision-notes/) and the [Number practice questions](/resources/aqa-gcse-mathematics-number-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free 10-minute diagnostics](/diagnostics/) show where to start.
+Use this guide with the [Measures and accuracy revision notes](/resources/aqa-gcse-maths-8300-measures-and-accuracy-revision-notes/) and the [Measures and accuracy practice questions](/resources/aqa-gcse-maths-8300-measures-and-accuracy-practice/). For the whole of Topic 1, see the [Number study guide](/resources/aqa-gcse-mathematics-number/), the [Number revision notes](/resources/aqa-gcse-mathematics-number-revision-notes/) and the [Number practice questions](/resources/aqa-gcse-mathematics-number-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free short diagnostics](/diagnostics/) show where to start.
 
 ## What this section covers
 

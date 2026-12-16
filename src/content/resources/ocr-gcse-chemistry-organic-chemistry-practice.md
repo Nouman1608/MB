@@ -196,7 +196,7 @@ Find other J248 topics through the [chemistry hub for OCR GCSE](/boards/ocr/gcse
 ## More on this topic
 
 - [C6.2 organic chemistry study guide](/resources/ocr-gcse-chemistry-organic-chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [C6.2 organic chemistry revision notes](/resources/ocr-gcse-chemistry-organic-chemistry-revision-notes/)
 - [Book a free trial class](/trial/)
 - [J248 checklist to print and tick](/checklists/ocr/gcse/chemistry/)

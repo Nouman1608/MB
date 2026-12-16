@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 These questions cover section **3.1.1.1 Fundamental particles** of the AQA AS and A-level Chemistry specification (7404/7405), for AS and A-level exams from June 2016 onwards. Everything here is AS content and sits in Paper 1. Where a calculation needs a relative mass for the electron, the question gives you 1/1840.
 
-Learn the content first in the [Fundamental particles study guide](/resources/aqa-a-level-chemistry-fundamental-particles/). For wider atomic structure recall, use the [Atomic Structure revision notes](/resources/aqa-a-level-chemistry-atomic-structure-revision-notes/) and the [Atomic Structure practice set](/resources/aqa-a-level-chemistry-atomic-structure-practice/). The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the printable list is the [AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/), and the [free 10-minute diagnostics](/diagnostics/) show where to start.
+Learn the content first in the [Fundamental particles study guide](/resources/aqa-a-level-chemistry-fundamental-particles/). For wider atomic structure recall, use the [Atomic Structure revision notes](/resources/aqa-a-level-chemistry-atomic-structure-revision-notes/) and the [Atomic Structure practice set](/resources/aqa-a-level-chemistry-atomic-structure-practice/). The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the printable list is the [AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/), and the [free short diagnostics](/diagnostics/) show where to start.
 
 ## Questions
 
@@ -182,7 +182,7 @@ Write "equal and opposite charges": the number of protons equals the number of e
 - [Atomic Structure study guide](/resources/a-level-aqa-chemistry-atomic-structure/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

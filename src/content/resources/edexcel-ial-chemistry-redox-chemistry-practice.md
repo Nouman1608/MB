@@ -193,7 +193,7 @@ P₄ + 3OH⁻ + 3H₂O → PH₃ + 3H₂PO₂⁻
 - [Redox study guide](/resources/edexcel-ial-chemistry-redox-chemistry/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable Edexcel Chemistry checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

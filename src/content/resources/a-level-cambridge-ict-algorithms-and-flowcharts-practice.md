@@ -271,7 +271,7 @@ Count and Passes set to 0 before the loop [1]; first INPUT before the loop and `
 - [Study guide for this topic](/resources/a-level-cambridge-ict-algorithms-and-flowcharts/)
 - [Cambridge A Level ICT hub](/boards/cambridge/a-level/ict/)
 - [Printable checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

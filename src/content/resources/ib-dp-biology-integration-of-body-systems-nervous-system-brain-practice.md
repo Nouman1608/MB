@@ -168,7 +168,7 @@ Urea from the liver to the kidneys; hormones from a gland to target cells; carbo
 - Read the [revision notes](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain/).
 - Return to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

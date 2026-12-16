@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover section D2.2, **Gene expression**, of the IB *Biology guide*, first assessment 2025. The whole section is **HL only**, so every question is HL only. Revise first with the [study guide](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl/) and the [revision notes](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-revision-notes/). The [course hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/) are linked for planning. Data in the questions are supplied for the exercise.
+These questions cover section D2.2, **Gene expression**, of the IB *Biology guide*, first assessment 2025. The whole section is **HL only**, so every question is HL only. Revise first with the [study guide](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl/) and the [revision notes](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-revision-notes/). The [course hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/) are linked for planning. Data in the questions are supplied for the exercise.
 
 ## Questions
 
@@ -149,7 +149,7 @@ These questions cover section D2.2, **Gene expression**, of the IB *Biology guid
 
 - Re-read the [revision notes](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-revision-notes/) and the [study guide](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl/).
 - Open the [course hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

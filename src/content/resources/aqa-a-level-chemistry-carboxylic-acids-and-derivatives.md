@@ -35,7 +35,7 @@ For quick recall, use the [revision notes](/resources/aqa-a-level-chemistry-carb
 To test yourself, use the [practice questions](/resources/aqa-a-level-chemistry-carboxylic-acids-and-derivatives-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. To find your weak
-spots across the course, try one of the [free 10-minute diagnostics](/diagnostics/).
+spots across the course, try one of the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

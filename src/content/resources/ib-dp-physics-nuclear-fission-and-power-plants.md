@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide teaches sub-topic E.4, Fission, from the IB *Physics guide* for first assessment 2025. The content is the same for SL and HL: the guide adds no extra HL material to E.4, and suggests about four hours of teaching. It follows on from binding energy and radioactive decay in E.3, so read the [nuclear structure and binding energy guide](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of/) first if mass defect is new to you.
 
-Track your progress on the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). The other two pages for this unit are the [revision notes](/resources/ib-dp-physics-nuclear-fission-and-power-plants-revision-notes/) and the [practice questions](/resources/ib-dp-physics-nuclear-fission-and-power-plants-practice/). If you are unsure where you stand, try the [free 10-minute diagnostics](/diagnostics/).
+Track your progress on the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). The other two pages for this unit are the [revision notes](/resources/ib-dp-physics-nuclear-fission-and-power-plants-revision-notes/) and the [practice questions](/resources/ib-dp-physics-nuclear-fission-and-power-plants-practice/). If you are unsure where you stand, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

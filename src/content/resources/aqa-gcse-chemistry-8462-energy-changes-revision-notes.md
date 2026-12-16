@@ -31,7 +31,7 @@ teaching from September 2016 onwards and exams in 2018 onwards (version 1.1). Th
 
 Test yourself afterwards with the [Energy changes practice questions](/resources/aqa-gcse-chemistry-8462-energy-changes-practice/).
 The course hub is [AQA GCSE Chemistry](/boards/aqa/gcse/chemistry/), the [printable checklist](/checklists/aqa/gcse/chemistry/)
-lists every spec point, and the [free 10-minute diagnostics](/diagnostics/) show where to focus.
+lists every spec point, and the [free short diagnostics](/diagnostics/) show where to focus.
 
 ## Key definitions
 

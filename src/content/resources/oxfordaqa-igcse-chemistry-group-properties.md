@@ -282,7 +282,7 @@ The same structural change (an extra energy level) causes opposite trends, becau
 
 ## Where next
 
-Condense what you have learned with the [group properties revision notes](/resources/oxfordaqa-igcse-chemistry-group-properties-revision-notes/), then test yourself with the [group properties practice questions](/resources/oxfordaqa-igcse-chemistry-group-properties-practice/). For other units, use the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/), the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/) and the [free 10-minute diagnostics](/diagnostics/).
+Condense what you have learned with the [group properties revision notes](/resources/oxfordaqa-igcse-chemistry-group-properties-revision-notes/), then test yourself with the [group properties practice questions](/resources/oxfordaqa-igcse-chemistry-group-properties-practice/). For other units, use the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/), the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/) and the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

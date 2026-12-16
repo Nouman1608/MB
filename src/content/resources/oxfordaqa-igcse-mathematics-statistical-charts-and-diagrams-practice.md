@@ -183,7 +183,7 @@ If you get stuck, go to the [study guide](/resources/oxfordaqa-igcse-mathematics
 - Recap formulas and methods in the [revision notes](/resources/oxfordaqa-igcse-mathematics-statistical-charts-and-diagrams-revision-notes/).
 - Return to the [study guide](/resources/oxfordaqa-igcse-mathematics-statistical-charts-and-diagrams/) for any chart you found hard.
 - Use the [checklist](/checklists/oxfordaqa/igcse/mathematics/) to record progress, and the [hub](/boards/oxfordaqa/igcse/mathematics/) for other units.
-- Check your level with a [free 10-minute diagnostic](/diagnostics/).
+- Check your level with a [free short diagnostic](/diagnostics/).
 - Want a tutor's help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

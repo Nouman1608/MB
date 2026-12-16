@@ -173,7 +173,7 @@ These questions cover section 3.2.4 (Digestion, parts a to c) of the OxfordAQA I
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-digestion-and-enzymes-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-biology-digestion-and-enzymes/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/biology/) and tick off the [checklist](/checklists/oxfordaqa/igcse/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

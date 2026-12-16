@@ -151,7 +151,7 @@ Order: **gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, r
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and/).
 - Course pages: [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) for help with anything you got wrong.
 
 ## Frequently asked questions

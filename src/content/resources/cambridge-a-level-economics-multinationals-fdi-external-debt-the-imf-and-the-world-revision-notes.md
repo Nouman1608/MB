@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 Condensed notes for syllabus outcomes 11.5.3 to 11.5.7 in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is A Level content (topic 11), not examined at AS. The syllabus says AS content is assumed knowledge for A Level Paper 3 and Paper 4.
 
-For full explanations read the [study guide](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world/). Then try the [practice set](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take a [free 10-minute diagnostic](/diagnostics/). All figures here are invented for illustration.
+For full explanations read the [study guide](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world/). Then try the [practice set](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take a [free short diagnostic](/diagnostics/). All figures here are invented for illustration.
 
 ## Definitions to learn word for word
 

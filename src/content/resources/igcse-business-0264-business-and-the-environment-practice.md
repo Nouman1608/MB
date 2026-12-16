@@ -128,7 +128,7 @@ This set covers section 6.3 (Business and the environment) of the Cambridge IGCS
 
 - Review the [study guide](/resources/igcse-business-0264-business-and-the-environment/) and the [revision notes](/resources/igcse-business-0264-business-and-the-environment-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and [checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

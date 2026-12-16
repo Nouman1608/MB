@@ -28,7 +28,7 @@ For full explanations and longer worked examples, read the [Monitoring chemical 
 
 These notes condense sub-topic **C5.1 Monitoring chemical reactions**, taken from OCR's J248 specification for Chemistry A (Gateway Science) at GCSE (9–1), Version 4.0, dated August 2026. They cover outcomes C5.1a–C5.1k, mathematical outcomes CM5.1i–CM5.1vi and the PAG C6 (titration) and PAG C8 (gas volume) practical suggestions. C5.1a, C5.1c, C5.1d, C5.1e, C5.1f, C5.1g and C5.1k are **Higher Tier only**; C5.1b, C5.1h, C5.1i and C5.1j are tested on both tiers. Foundation candidates meet Topic C5 in Paper 2; Higher candidates meet it in Paper 4.
 
-When you are ready, test yourself with the [Monitoring chemical reactions practice questions](/resources/ocr-gcse-chemistry-monitoring-chemical-reactions-practice/). The [course hub for OCR J248 chemistry](/boards/ocr/gcse/chemistry/) links every topic, the [printable J248 statement checklist](/checklists/ocr/gcse/chemistry/) lists each outcome, and our free [10-minute diagnostic](/diagnostics/) shows which chemistry topics need work.
+When you are ready, test yourself with the [Monitoring chemical reactions practice questions](/resources/ocr-gcse-chemistry-monitoring-chemical-reactions-practice/). The [course hub for OCR J248 chemistry](/boards/ocr/gcse/chemistry/) links every topic, the [printable J248 statement checklist](/checklists/ocr/gcse/chemistry/) lists each outcome, and our free [short diagnostic](/diagnostics/) shows which chemistry topics need work.
 
 ## Key definitions
 

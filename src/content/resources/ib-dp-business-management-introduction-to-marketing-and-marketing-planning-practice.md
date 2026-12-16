@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover sections 4.1 Introduction to marketing and 4.2 Marketing planning of the IB *Business management guide*, first assessment 2024, for SL and HL. Question 9 is HL only. Learn the content first in the [study guide](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning/) and the [revision notes](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning-revision-notes/). The wider unit also has a [Unit 4 practice set](/resources/ib-dp-business-management-marketing-practice/). Course hub: [IB DP Business Management](/boards/ib/ib-dp/business/). Tick-list: [printable checklist](/checklists/ib/ib-dp/business/). Spot weak areas with the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 4.1 Introduction to marketing and 4.2 Marketing planning of the IB *Business management guide*, first assessment 2024, for SL and HL. Question 9 is HL only. Learn the content first in the [study guide](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning/) and the [revision notes](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning-revision-notes/). The wider unit also has a [Unit 4 practice set](/resources/ib-dp-business-management-marketing-practice/). Course hub: [IB DP Business Management](/boards/ib/ib-dp/business/). Tick-list: [printable checklist](/checklists/ib/ib-dp/business/). Spot weak areas with the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -167,7 +167,7 @@ low     | V               |                | Z              |
 
 - Read the [study guide](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning/) and [revision notes](/resources/ib-dp-business-management-introduction-to-marketing-and-marketing-planning-revision-notes/) again for any question you missed.
 - Check coverage on the [printable checklist](/checklists/ib/ib-dp/business/) and the [course hub](/boards/ib/ib-dp/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

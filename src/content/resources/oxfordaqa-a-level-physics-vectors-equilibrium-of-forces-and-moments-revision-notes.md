@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 Condensed notes for OxfordAQA International AS and A-level Physics (9630), specification Version 4.4, sections 3.2.1 (Scalars and vectors) and 3.2.2 (Moments). This is shared International AS and A-level content. For full explanations and longer worked examples, use the [study guide](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments/). Then test yourself with the [practice questions](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments-practice/).
 
-Quick links: [Physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/), [free 10-minute diagnostics](/diagnostics/), [Motion and Newton's laws guide](/resources/a-level-oxfordaqa-physics-motion-and-newtons-laws/).
+Quick links: [Physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/), [free short diagnostics](/diagnostics/), [Motion and Newton's laws guide](/resources/a-level-oxfordaqa-physics-motion-and-newtons-laws/).
 
 Where g is needed, use g = 9.81 N kg⁻¹.
 

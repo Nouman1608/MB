@@ -176,7 +176,7 @@ Green plants take carbon dioxide from the air by **A**. Carbon compounds pass to
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-decay-the-carbon-cycle-and-human-effects-on-the-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-biology-decay-the-carbon-cycle-and-human-effects-on-the/).
 - Tick off the topics on the [printable checklist](/checklists/oxfordaqa/igcse/biology/) and return to the [Biology hub](/boards/oxfordaqa/igcse/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

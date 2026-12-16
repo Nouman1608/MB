@@ -221,7 +221,7 @@ list three themes that sit side by side.
 - [HL essay study guide](/resources/ib-dp-language-a-literature-hl-essay/)
 - [Language A: Literature hub](/boards/ib/ib-dp/language-a-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

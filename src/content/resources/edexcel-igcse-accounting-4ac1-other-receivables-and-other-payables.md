@@ -27,7 +27,7 @@ This guide goes deeper into section 2.7, Other receivables and other payables, o
 
 The [irrecoverable debts and other receivables and payables study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/) shows the four basic situations with one balance at a time. This page handles the harder accounts that exam questions favour: an expense that starts the year owed and ends it prepaid, income received in advance, and several adjustments applied to a draft profit at once. Condense it with the [other receivables and payables revision notes](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-revision-notes/) and test it with the [other receivables and payables practice questions](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.7 asks you to do
 

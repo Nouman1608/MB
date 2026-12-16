@@ -32,7 +32,7 @@ Condensed recall for the final weeks. For full explanations and worked examples,
 
 These notes cover sections 3.1.1.1 The nature and purpose of business and 3.1.1.2 Types of business ownership of the OxfordAQA International AS and A-level Business specifications 9625 (AS exams May/June 2019 onwards) and 9725 (AS exams May/June 2027 onwards). Both are Unit 1 content. Points are tagged **both**, **9625** or **9725**, because the wording of the two specifications differs. Revise the tagged points for the one you are following. Examples of motivations, challenges, why start-ups fail, and advantages and disadvantages are Marlbridge's own wording.
 
-Links: [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [practice questions](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business-practice/) · [free 10-minute diagnostics](/diagnostics/) · [earlier What is business? revision notes](/resources/a-business-what-is-business-revision-notes/)
+Links: [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [practice questions](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business-practice/) · [free short diagnostics](/diagnostics/) · [earlier What is business? revision notes](/resources/a-business-what-is-business-revision-notes/)
 
 ## Key terms (9625)
 

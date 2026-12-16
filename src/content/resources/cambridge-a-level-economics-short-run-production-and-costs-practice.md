@@ -156,7 +156,7 @@ These questions cover sections 7.5.1 and 7.5.2 of the Cambridge International AS
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-short-run-production-and-costs-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-short-run-production-and-costs/).
 - Check your coverage on the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

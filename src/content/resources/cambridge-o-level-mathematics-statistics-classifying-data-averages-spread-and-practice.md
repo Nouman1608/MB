@@ -237,7 +237,7 @@ It covers sections 9.1 to 9.4 of the Cambridge O Level Mathematics (Syllabus D) 
 * Re-read the explanations: [study guide](/resources/cambridge-o-level-mathematics-statistics-classifying-data-averages-spread-and/)
 * Course overview: [Cambridge O Level Mathematics hub](/boards/cambridge/o-level/mathematics/)
 * Track your progress: [printable checklist](/checklists/cambridge/o-level/mathematics/)
-* Find your weak spots: [all free 10-minute diagnostics](/diagnostics/)
+* Find your weak spots: [all free short diagnostics](/diagnostics/)
 * Book a free trial class: [trial class](/trial/)
 
 ## Official syllabus

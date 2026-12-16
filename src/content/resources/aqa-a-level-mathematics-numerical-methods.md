@@ -34,7 +34,7 @@ Use it with the [Numerical methods revision notes](/resources/aqa-a-level-mathem
 and the [Numerical methods practice questions](/resources/aqa-a-level-mathematics-numerical-methods-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start.
+free [short diagnostics](/diagnostics/) show where to start.
 
 ## What Section I covers
 

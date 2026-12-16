@@ -165,7 +165,7 @@ If lengths are multiplied by a scale factor k, area is multiplied by k² and vol
 
 - Re-read the [study guide](/resources/ib-myp-mathematics-key-concepts-in-myp-mathematics-form-logic-and/) and the [revision notes](/resources/ib-myp-mathematics-key-concepts-in-myp-mathematics-form-logic-and-revision-notes/).
 - Use the [MYP Mathematics hub](/boards/ib/ib-myp/mathematics/) and [printable checklist](/checklists/ib/ib-myp/mathematics/) to see what else to cover.
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

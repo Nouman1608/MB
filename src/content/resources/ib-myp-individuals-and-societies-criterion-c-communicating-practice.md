@@ -135,7 +135,7 @@ In practice you can, to rehearse the format. In real work every source must be r
 - [Criterion C study guide](/resources/ib-myp-individuals-and-societies-criterion-c-communicating/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

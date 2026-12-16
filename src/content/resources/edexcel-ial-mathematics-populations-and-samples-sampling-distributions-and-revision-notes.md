@@ -33,7 +33,7 @@ Mathematics specification (YMA01), Issue 3, April 2019**. The specification list
 Further Mathematics and for IAL Mathematics and Further Mathematics. The [study guide](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and/) explains each step
 in depth, and the [practice questions](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and-practice/) let you check what you recall.
 
-Course links: [hub](/boards/edexcel/a-level/mathematics/), [checklist](/checklists/edexcel/a-level/mathematics/), free [10-minute diagnostics](/diagnostics/).
+Course links: [hub](/boards/edexcel/a-level/mathematics/), [checklist](/checklists/edexcel/a-level/mathematics/), free [short diagnostics](/diagnostics/).
 
 ## Definitions to recall (4.1 to 4.3)
 

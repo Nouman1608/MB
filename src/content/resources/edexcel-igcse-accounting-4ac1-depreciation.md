@@ -27,7 +27,7 @@ This guide goes deeper into section 2.5, Depreciation, of Topic 2 (Introduction 
 
 The [capital and revenue expenditure and depreciation study guide](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation/) sets out both methods and two single-asset disposals. This page goes further: choosing a method, depreciation policies for part years, and a three-year record in which assets are bought and one is sold, so you can see all three ledger accounts working together. Condense it with the [depreciation revision notes](/resources/edexcel-igcse-accounting-4ac1-depreciation-revision-notes/) and test it with the [depreciation practice questions](/resources/edexcel-igcse-accounting-4ac1-depreciation-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.5 asks you to do
 

@@ -138,7 +138,7 @@ Justify whether the owners should go ahead with the move. Consider at least thre
 - Re-read the [study guide](/resources/igcse-business-0264-business-objectives-and-stakeholder-objectives/) for any question you missed.
 - Use the [revision notes](/resources/igcse-business-0264-business-objectives-and-stakeholder-objectives-revision-notes/) for a final recall check.
 - Go to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

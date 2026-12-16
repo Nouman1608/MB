@@ -162,7 +162,7 @@ Calculate the escape velocity and compare it with the speed of light. If the esc
 - [Study guide](/resources/ocr-a-level-physics-stars-stellar-evolution-and-the-hr-diagram/)
 - [OCR A Level Physics hub](/boards/ocr/a-level/physics/)
 - [Printable checklist](/checklists/ocr/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

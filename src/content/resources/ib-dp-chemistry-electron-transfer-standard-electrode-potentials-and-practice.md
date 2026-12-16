@@ -182,7 +182,7 @@ Before starting, read the [Reactivity 3.2.12-3.2.16 study guide](/resources/ib-d
 - [Full study guide: Reactivity 3.2.12 to 3.2.16](/resources/ib-dp-chemistry-electron-transfer-standard-electrode-potentials-and/)
 - [DP Chemistry course hub](/boards/ib/ib-dp/chemistry/)
 - [Printable DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

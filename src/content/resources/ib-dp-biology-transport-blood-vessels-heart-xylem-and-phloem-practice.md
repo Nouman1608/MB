@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover IB Diploma Programme Biology section B3.2 (Transport) from the IB *Biology guide*, first assessment 2025. Questions 10 to 12 and parts of question 7 are **HL only**, as marked. Read the [study guide](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem/) first and keep the [revision notes](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free 10-minute diagnostics](/diagnostics/).
+These questions cover IB Diploma Programme Biology section B3.2 (Transport) from the IB *Biology guide*, first assessment 2025. Questions 10 to 12 and parts of question 7 are **HL only**, as marked. Read the [study guide](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem/) first and keep the [revision notes](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -178,7 +178,7 @@ These questions cover IB Diploma Programme Biology section B3.2 (Transport) from
 - Review the [study guide](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem/).
 - Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/).
 - Tick off topics on the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.4.3 Probability, statements S17 and S18. Every question is **Extension only**. Start with the [study guide](/resources/oxfordaqa-igcse-mathematics-independent-events-tree-diagrams-and-conditional/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-independent-events-tree-diagrams-and-conditional-revision-notes/) if the method is unfamiliar. Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). You can gauge your level with the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.4.3 Probability, statements S17 and S18. Every question is **Extension only**. Start with the [study guide](/resources/oxfordaqa-igcse-mathematics-independent-events-tree-diagrams-and-conditional/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-independent-events-tree-diagrams-and-conditional-revision-notes/) if the method is unfamiliar. Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). You can gauge your level with the [free short diagnostics](/diagnostics/).
 
 Leave probabilities as fractions or exact decimals unless a question asks you to round. Show every step.
 
@@ -178,7 +178,7 @@ One member is picked at random.
 - Condense it with the [revision notes](/resources/oxfordaqa-igcse-mathematics-independent-events-tree-diagrams-and-conditional-revision-notes/).
 - Course hub: [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/).
 - Tick off statements on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

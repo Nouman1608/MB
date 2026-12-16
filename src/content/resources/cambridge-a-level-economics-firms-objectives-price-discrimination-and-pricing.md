@@ -29,7 +29,7 @@ This guide covers syllabus section 7.8 (Differing objectives and policies of fir
 
 Every firm, market and figure below is invented for illustration. None of it is real data.
 
-Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-practice/), the [price elasticity guide](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand/), the [oligopoly guide](/resources/cambridge-a-level-economics-oligopoly-contestable-markets-price-and-non-price/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-practice/), the [price elasticity guide](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand/), the [oligopoly guide](/resources/cambridge-a-level-economics-oligopoly-contestable-markets-price-and-non-price/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

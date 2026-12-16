@@ -178,7 +178,7 @@ Write the total charge on the left and on the right side by side, using quark ch
 
 - Re-read the [revision notes](/resources/ocr-a-level-physics-the-nuclear-atom-nuclear-size-and-fundamental-particles-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-the-nuclear-atom-nuclear-size-and-fundamental-particles/).
 - Return to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Want help with a weak spot? [Book a free trial class](/trial/).
 
 ## Official syllabus

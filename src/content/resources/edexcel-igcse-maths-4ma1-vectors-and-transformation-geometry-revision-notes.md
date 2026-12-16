@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 
 These revision notes cover topic 5, Vectors and transformation geometry, of the Pearson Edexcel International GCSE Mathematics A (4MA1) specification, Issue 2 (November 2017), first assessed in June 2018 with papers in January and June. They cover section 5.1 Vectors, which is **Higher tier only**, and section 5.2 Transformation geometry, which is Foundation content assumed at Higher tier, so both tiers need it. For full explanations and worked examples, read the [study guide](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry/) first.
 
-Other links: [practice questions with worked answers](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-practice/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free 10-minute diagnostics](/diagnostics/).
+Other links: [practice questions with worked answers](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-practice/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free short diagnostics](/diagnostics/).
 
 A calculator may be used on all four 4MA1 papers (1F, 2F, 1H, 2H). None of the rules below is printed on the formulae sheet, so learn them.
 

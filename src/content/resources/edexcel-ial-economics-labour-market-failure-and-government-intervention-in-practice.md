@@ -166,7 +166,7 @@ No. A pay gap can have other causes, so treating it as proof of discrimination w
 
 - Revisit the [revision notes](/resources/edexcel-ial-economics-labour-market-failure-and-government-intervention-in-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-labour-market-failure-and-government-intervention-in/).
 - Check the [Edexcel Economics hub](/boards/edexcel/a-level/economics/) and the [checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

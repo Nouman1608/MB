@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hassan (accountable teacher, D-379). 2026-1
 ---
 This guide teaches topic 6, Space physics, from the Cambridge O Level Physics (5054) syllabus for examination in 2026, 2027 and 2028. It covers sections 6.1 (Earth and the Solar System) and 6.2 (Stars and the Universe) in full. The syllabus does not split this topic into tiers.
 
-Use it with the [revision notes](/resources/o-level-physics-space-physics-revision-notes/) for the final weeks and the existing [practice questions](/resources/o-level-physics-space-physics-practice/) for exam-style questions. Your course page is at [Cambridge O Level Physics](/boards/cambridge/o-level/physics/), the printable list is the [Physics checklist](/checklists/cambridge/o-level/physics/), and the [free 10-minute diagnostics](/diagnostics/) show which topics need work first.
+Use it with the [revision notes](/resources/o-level-physics-space-physics-revision-notes/) for the final weeks and the existing [practice questions](/resources/o-level-physics-space-physics-practice/) for exam-style questions. Your course page is at [Cambridge O Level Physics](/boards/cambridge/o-level/physics/), the printable list is the [Physics checklist](/checklists/cambridge/o-level/physics/), and the [free short diagnostics](/diagnostics/) show which topics need work first.
 
 ## What the topic covers
 

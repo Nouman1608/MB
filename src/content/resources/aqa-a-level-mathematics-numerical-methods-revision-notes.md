@@ -33,7 +33,7 @@ first.
 Then test yourself with the [Numerical methods practice questions](/resources/aqa-a-level-mathematics-numerical-methods-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/), the
 [printable checklist](/checklists/aqa/a-level/mathematics/) and the free
-[10-minute diagnostics](/diagnostics/) help you plan what to revise next.
+[short diagnostics](/diagnostics/) help you plan what to revise next.
 
 ## The four outcomes at a glance
 

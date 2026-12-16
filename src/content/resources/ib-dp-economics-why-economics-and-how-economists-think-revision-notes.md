@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topics 1.1 (What is economics?) and 1.2 (How do economists approach the world?). All of it is SL and HL content, with no HL-only parts. For full explanations read the [study guide](/resources/ib-dp-economics-why-economics-and-how-economists-think/).
 
-Test yourself with the [practice questions](/resources/ib-dp-economics-why-economics-and-how-economists-think-practice/), tick off statements on the [printable checklist](/checklists/ib/ib-dp/economics/), and find the course on the [IB DP Economics hub](/boards/ib/ib-dp/economics/). The [free 10-minute diagnostics](/diagnostics/) show which unit to revise first. All figures are invented.
+Test yourself with the [practice questions](/resources/ib-dp-economics-why-economics-and-how-economists-think-practice/), tick off statements on the [printable checklist](/checklists/ib/ib-dp/economics/), and find the course on the [IB DP Economics hub](/boards/ib/ib-dp/economics/). The [free short diagnostics](/diagnostics/) show which unit to revise first. All figures are invented.
 
 ## Key definitions
 

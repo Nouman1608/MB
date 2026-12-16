@@ -138,7 +138,7 @@ These questions cover statements 4.8 to 4.13 of Topic 4 (International AS) in th
 * [Study guide](/resources/edexcel-ial-biology-plant-minerals-antimicrobial-plant-substances-and-drug/)
 * [Edexcel A Level Biology course page](/boards/edexcel/a-level/biology/)
 * [Printable checklist](/checklists/edexcel/a-level/biology/)
-* [All free 10-minute diagnostics](/diagnostics/)
+* [All free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

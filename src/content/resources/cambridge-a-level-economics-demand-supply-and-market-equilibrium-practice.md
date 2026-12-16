@@ -152,7 +152,7 @@ These questions cover sections 2.1 and 2.4 of the Cambridge International AS & A
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium/).
 - Visit the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and tick off the [checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Want a teacher to go through your answers? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

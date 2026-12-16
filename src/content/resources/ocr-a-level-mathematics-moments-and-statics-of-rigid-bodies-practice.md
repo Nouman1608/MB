@@ -180,7 +180,7 @@ A moment is measured in newton metres (N m), and a resultant moment needs its se
 
 - Recap with the [revision notes](/resources/ocr-a-level-mathematics-moments-and-statics-of-rigid-bodies-revision-notes/) or the [study guide](/resources/ocr-a-level-mathematics-moments-and-statics-of-rigid-bodies/).
 - Go to the [course hub](/boards/ocr/a-level/mathematics/) and the [checklist](/checklists/ocr/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

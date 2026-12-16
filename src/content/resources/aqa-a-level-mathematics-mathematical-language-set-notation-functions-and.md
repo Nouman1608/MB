@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide follows the AQA 7357 A-level Mathematics specification (version 1.3, dated 31 January 2018) and covers overarching theme OT1.1 to OT1.5. It teaches the language of mathematics, the set notation in Appendix A (applied to inequalities and probability), the definition of a function with its domain and range, and how to critique an argument. OT1 applies to the whole course, so expect these skills to appear inside questions on any topic. The shorter [overarching themes guide](/resources/aqa-a-level-mathematics-overarching-themes/) gives a broad overview; this page goes deeper on the parts it leaves out.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-practice/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-practice/) | [free short diagnostics](/diagnostics/)
 
 ## What this unit covers
 
@@ -255,7 +255,7 @@ On a graph, a rule defines y as a function of x only if no vertical line meets t
 
 ## Where next
 
-Work through the [practice questions](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-practice/), then use the [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) to consolidate. The [free 10-minute diagnostics](/diagnostics/) show where you stand.
+Work through the [practice questions](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-practice/), then use the [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) to consolidate. The [free short diagnostics](/diagnostics/) show where you stand.
 
 ## Official syllabus
 

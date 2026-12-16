@@ -169,7 +169,7 @@ These questions cover section 3.5.1 (Photosynthesis) of the AQA AS and A-level B
 
 - Review the [revision notes](/resources/aqa-a-level-biology-photosynthesis-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-photosynthesis/).
 - Visit the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Try all free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Try all free short diagnostics at [diagnostics](/diagnostics/).
 - Book a free trial class at [trial](/trial/).
 
 ## Frequently asked questions

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 3.4.2, Strategic positioning: Choosing how to compete, in the 9725 specification for OxfordAQA International AS and A-level Business, Version 1.1 (International AS exams May/June 2027 onwards, International A-level exams May/June 2028 onwards). All of it is **International A-level only** and belongs to Unit 4: Business strategy. They are set on 9725 content; if you are finishing the older 9625 course, check every topic against your own specification. Every business named below is invented.
 
-Before you start: [9725 checklist](/checklists/oxfordaqa/a-level/business/) · teaching in the [study guide](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete/) · condensed [revision notes](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-revision-notes/) · [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) · [Free 10-minute diagnostics](/diagnostics/)
+Before you start: [9725 checklist](/checklists/oxfordaqa/a-level/business/) · teaching in the [study guide](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete/) · condensed [revision notes](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-revision-notes/) · [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) · [Free short diagnostics](/diagnostics/)
 
 **Case A: Orvelle Sleep.** Orvelle makes mid-priced mattresses sold through furniture stores. Two large rivals run automated factories and sell at lower prices. Orvelle's managers are considering repositioning as a premium brand: hand-finished springs, natural fillings, a ten-year guarantee, and sales through its own showrooms and website. Incomes in its home market are rising slowly, and more buyers now research mattresses online before buying.
 
@@ -149,7 +149,7 @@ They cover section 3.4.2, Strategic positioning: Choosing how to compete, of Oxf
 - Linked topics: [Porter's five forces practice](/resources/oxfordaqa-a-level-business-analysing-the-industry-environment-practice/) and [SWOT practice](/resources/oxfordaqa-a-level-business-mission-objective-and-swot-analysis-practice/)
 - [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) and the [9725 checklist](/checklists/oxfordaqa/a-level/business/)
 - [Book a free trial class](/trial/)
-- Spot gaps in other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Spot gaps in other topics: [all free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

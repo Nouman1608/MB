@@ -36,7 +36,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 3.1.1.1 The nature and purpose of business and 3.1.1.2 Types of business ownership of the OxfordAQA International AS and A-level Business specifications 9625 (AS exams May/June 2019 onwards) and 9725 (AS exams May/June 2027 onwards). Questions 4 and 8 use 9625 content. Questions 5, 6 and 9 use 9725 content. All businesses are invented.
 
-Links: [study guide](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business/) · [revision notes](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [free 10-minute diagnostics](/diagnostics/) · [earlier practice paper](/resources/a-business-what-is-business-practice/)
+Links: [study guide](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business/) · [revision notes](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [free short diagnostics](/diagnostics/) · [earlier practice paper](/resources/a-business-what-is-business-practice/)
 
 ## Questions
 
@@ -158,7 +158,7 @@ They cover sections 3.1.1.1 The nature and purpose of business and 3.1.1.2 Types
 - Check formulas in the [revision notes](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-business-the-nature-and-purpose-of-business-and-types-of-business/).
 - Tick off points in the [printable checklist](/checklists/oxfordaqa/a-level/business/) and visit the [course hub](/boards/oxfordaqa/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

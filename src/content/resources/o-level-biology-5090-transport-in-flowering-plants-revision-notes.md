@@ -27,7 +27,7 @@ For full explanations and worked examples, use the [transport in flowering plant
 
 They cover Topic 7, Transport in flowering plants, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): section 7.1 Uptake and transport of water and ions and section 7.2 Transpiration and translocation. The syllabus is not tiered, so every outcome here applies to all candidates.
 
-Test yourself with the [practice questions](/resources/o-level-biology-5090-transport-in-flowering-plants-practice/). The course hub is [Cambridge O Level Biology](/boards/cambridge/o-level/biology/), the [printable checklist](/checklists/cambridge/o-level/biology/) lists every outcome, and a [free 10-minute diagnostic](/diagnostics/) will show you which topics need work.
+Test yourself with the [practice questions](/resources/o-level-biology-5090-transport-in-flowering-plants-practice/). The course hub is [Cambridge O Level Biology](/boards/cambridge/o-level/biology/), the [printable checklist](/checklists/cambridge/o-level/biology/) lists every outcome, and a [free short diagnostic](/diagnostics/) will show you which topics need work.
 
 ## Key definitions
 

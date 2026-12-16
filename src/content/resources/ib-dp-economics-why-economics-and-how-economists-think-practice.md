@@ -155,7 +155,7 @@ Common slips include listing everything given up as the opportunity cost, callin
 
 - Review with the [revision notes](/resources/ib-dp-economics-why-economics-and-how-economists-think-revision-notes/) and the [study guide](/resources/ib-dp-economics-why-economics-and-how-economists-think/).
 - Check coverage on the [printable checklist](/checklists/ib/ib-dp/economics/) and the [IB DP Economics hub](/boards/ib/ib-dp/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

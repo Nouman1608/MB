@@ -152,7 +152,7 @@ These questions practise quantitative skills QS6 and QS8 from section 3.5 of the
 
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-economics-cost-revenue-and-profit-calculations-and-elasticity-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-cost-revenue-and-profit-calculations-and-elasticity/).
 - Go to the [course hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -41,7 +41,7 @@ Osmosis and active transport are in the [Transport in cells revision notes](/res
 Photosynthesis in the leaf is in the [Bioenergetics revision notes](/resources/aqa-gcse-biology-8461-bioenergetics-revision-notes/).
 Levels of organisation are in the [Principles of organisation; the heart and blood vessels revision notes](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## 4.2.3.1 Plant tissues
 

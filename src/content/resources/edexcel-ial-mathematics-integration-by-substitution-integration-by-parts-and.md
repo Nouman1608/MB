@@ -322,7 +322,7 @@ For a definite integral you can either convert the limits to u-values and evalua
 
 ## More on this topic
 
-Condense this into the [revision notes](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and-revision-notes/), then test yourself with the [practice questions](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and-practice/). Tick off topics on the [checklist](/checklists/edexcel/a-level/mathematics/) and take a [free 10-minute diagnostic](/diagnostics/) when you want to see what is left.
+Condense this into the [revision notes](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and-revision-notes/), then test yourself with the [practice questions](/resources/edexcel-ial-mathematics-integration-by-substitution-integration-by-parts-and-practice/). Tick off topics on the [checklist](/checklists/edexcel/a-level/mathematics/) and take a [free short diagnostic](/diagnostics/) when you want to see what is left.
 
 ## Official syllabus
 

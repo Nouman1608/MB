@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 Aimed at the OxfordAQA International AS and A-level Economics specification (9640), version 1.2, these questions cover sections 3.1.3.3 to 3.1.3.5: costs of production, economies and diseconomies of scale, and average revenue, total revenue and profit. Section 3.1 is International AS content and forms part of the full International A-level. Firms and figures are made up. Part (d) of question 9 is an A2 skill (marginal values).
 
-Stuck? Go back to the [study guide](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and/) or the [revision notes](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and-revision-notes/). The [checklist](/checklists/oxfordaqa/a-level/economics/), the [course hub](/boards/oxfordaqa/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/) are also available.
+Stuck? Go back to the [study guide](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and/) or the [revision notes](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and-revision-notes/). The [checklist](/checklists/oxfordaqa/a-level/economics/), the [course hub](/boards/oxfordaqa/a-level/economics/) and the [free short diagnostics](/diagnostics/) are also available.
 
 ## Questions
 
@@ -146,7 +146,7 @@ Stuck? Go back to the [study guide](/resources/oxfordaqa-a-level-economics-costs
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and/), then the [revision notes](/resources/oxfordaqa-a-level-economics-costs-of-production-economies-of-scale-revenue-and-revision-notes/).
 - Tick off the [checklist](/checklists/oxfordaqa/a-level/economics/) and visit the [course hub](/boards/oxfordaqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Ready for more help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

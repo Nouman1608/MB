@@ -31,7 +31,7 @@ featured: false
 
 These questions cover section 2.7, Other receivables and other payables, of Topic 2 (Introduction to bookkeeping) in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Businesses are invented; amounts are in dollars. Year ends are 31 December unless stated.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Teaching is in the [other receivables and payables study guide](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables/) and the [other receivables and payables revision notes](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Teaching is in the [other receivables and payables study guide](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables/) and the [other receivables and payables revision notes](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-revision-notes/).
 
 ## Questions
 

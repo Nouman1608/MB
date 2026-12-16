@@ -222,7 +222,7 @@ without fossil fuels, because hydrogen is often made using fossil fuels [1].
 - [The rate and extent of chemical change practice questions](/resources/aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change-practice/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -259,7 +259,7 @@ Pressure must be converted from kPa to Pa before substituting into pV = nRT. Lea
 - [Energetics practice questions](/resources/aqa-a-level-chemistry-energetics-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

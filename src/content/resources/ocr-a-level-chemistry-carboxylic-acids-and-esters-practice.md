@@ -182,7 +182,7 @@ The student starts with 4.64 g of hexanoic acid. Step 1 has a yield of 80.0% and
 
 - Recap the tables and steps: [Carboxylic acids and esters revision notes](/resources/ocr-a-level-chemistry-carboxylic-acids-and-esters-revision-notes/)
 - Full explanations and worked examples: [Carboxylic acids and esters study guide](/resources/ocr-a-level-chemistry-carboxylic-acids-and-esters/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)
 - Book a free trial class: [/trial/](/trial/)

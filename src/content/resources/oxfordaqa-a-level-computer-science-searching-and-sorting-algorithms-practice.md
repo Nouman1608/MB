@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover section **3.4 Searching and sorting algorithms** (3.4.1 and 3.4.2) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. It is AS content, assessed in Unit 1: Programming; question 10(c) uses Big O from section 3.13.5 and is International A-level only. Code answers are in Python (the exam is available in C#, Python or VB.Net). Lists start at index 0, and `mid` uses integer division (rounding down).
 
-Links: [study guide](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms/) · [revision notes](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [study guide](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms/) · [revision notes](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -229,7 +229,7 @@ Iterations 1 and 2 correct [1]; iterations 3 and 4 correct [1]. From iteration 3
 - [Procedural programming practice](/resources/a-computer-science-procedural-practice/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

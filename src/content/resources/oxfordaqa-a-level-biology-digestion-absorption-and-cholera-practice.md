@@ -163,7 +163,7 @@ These questions cover sections 3.2.2 and 3.2.3 of Unit 2 in the OxfordAQA Intern
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-biology-digestion-absorption-and-cholera-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-biology-digestion-absorption-and-cholera/).
 - Tick off the [checklist](/checklists/oxfordaqa/a-level/biology/) and visit the [course hub](/boards/oxfordaqa/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Or [book a free trial class](/trial/).
 
 ## Frequently asked questions

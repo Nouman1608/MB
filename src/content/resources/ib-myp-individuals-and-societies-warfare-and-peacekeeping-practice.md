@@ -183,7 +183,7 @@ No. Real MYP work is judged against criterion level descriptors with achievement
 - [Source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

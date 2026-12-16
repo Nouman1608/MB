@@ -28,7 +28,7 @@ This guide covers specification point 2.1.2 a), fiscal policy, from the Pearson 
 
 All the figures in this guide are invented. The countries, firms and years are illustrative and do not describe any real economy.
 
-Related pages: [revision notes](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-practice/), [exam preparation](/resources/edexcel-igcse-economics-exam-preparation/), the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [printable checklist](/checklists/edexcel/igcse/economics/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-practice/), [exam preparation](/resources/edexcel-igcse-economics-exam-preparation/), the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [printable checklist](/checklists/edexcel/igcse/economics/) and the free [short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

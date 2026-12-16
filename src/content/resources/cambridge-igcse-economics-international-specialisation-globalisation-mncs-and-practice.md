@@ -165,7 +165,7 @@ Judgement: the balance depends on how much is bought locally, the pay and traini
 - Revisit the [revision notes](/resources/cambridge-igcse-economics-international-specialisation-globalisation-mncs-and-revision-notes/) for any weak areas.
 - Reread the [study guide](/resources/cambridge-igcse-economics-international-specialisation-globalisation-mncs-and/).
 - Return to the [course hub](/boards/cambridge/igcse/economics/) and tick off the [checklist](/checklists/cambridge/igcse/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

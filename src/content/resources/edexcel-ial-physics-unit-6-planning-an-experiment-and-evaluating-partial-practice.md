@@ -182,7 +182,7 @@ T½ = ln 2/λ = 0.693/0.01928 [1]
 
 - Review the [revision notes](/resources/edexcel-ial-physics-unit-6-planning-an-experiment-and-evaluating-partial-revision-notes/) and the [study guide](/resources/edexcel-ial-physics-unit-6-planning-an-experiment-and-evaluating-partial/).
 - Return to the [course hub](/boards/edexcel/a-level/physics/) and the [printable checklist](/checklists/edexcel/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Visit the trial page to [book a free trial class](/trial/).
 
 ## Frequently asked questions

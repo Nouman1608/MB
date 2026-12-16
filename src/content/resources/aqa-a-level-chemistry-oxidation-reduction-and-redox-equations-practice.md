@@ -195,7 +195,7 @@ When a question asks for a species, name the exact ion or molecule, such as H⁺
 - [Mole practice questions](/resources/aqa-a-level-chemistry-mole-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

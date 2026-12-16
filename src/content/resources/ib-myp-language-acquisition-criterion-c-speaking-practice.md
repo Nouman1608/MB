@@ -169,7 +169,7 @@ The brief calls the speaking task interactive, so it should be a two-way convers
 - [Study guide](/resources/ib-myp-language-acquisition-criterion-c-speaking/) for full explanations.
 - More practice: [criteria in practice questions](/resources/ib-myp-language-acquisition-criteria-in-practice-practice/), [proficiency phases questions](/resources/ib-myp-language-acquisition-proficiency-phases-practice/).
 - [IB MYP Language Acquisition hub](/boards/ib/ib-myp/myp-language-acquisition/) and [printable checklist](/checklists/ib/ib-myp/myp-language-acquisition/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

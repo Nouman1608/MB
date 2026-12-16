@@ -176,7 +176,7 @@ At equilibrium the total pressure is 60.0 kPa.
 - Recap with the [How far? revision notes](/resources/ocr-a-level-chemistry-how-far-revision-notes/).
 - Revisit worked examples in the [How far? study guide](/resources/ocr-a-level-chemistry-how-far/).
 - For a teacher's help with Kc and Kp, [book a free trial class](/trial/).
-- Spot gaps with the [free 10-minute diagnostics](/diagnostics/).
+- Spot gaps with the [free short diagnostics](/diagnostics/).
 - Find the next section on the [H432 course page](/boards/ocr/a-level/chemistry/) and record progress on the [outcome checklist](/checklists/ocr/a-level/chemistry/).
 
 ## Frequently asked questions

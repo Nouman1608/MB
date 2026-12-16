@@ -220,7 +220,7 @@ Over 150 games: 150 × (−0.60) = **−£90** [1]
 
 - Review the [revision notes](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation-revision-notes/) and the [study guide](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation/).
 - Visit the [course hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Try the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) if you want help with these topics.
 
 ## Frequently asked questions

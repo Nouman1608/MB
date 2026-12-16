@@ -235,7 +235,7 @@ Discrete random variables are section 5 of Unit S1 in Pearson Edexcel Internatio
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-discrete-random-variables-probability-functions/) for any topic you found hard.
 - Use the [revision notes](/resources/edexcel-ial-mathematics-discrete-random-variables-probability-functions-revision-notes/) as a last check.
 - Open the [Pearson Edexcel International A Level Mathematics course page](/boards/edexcel/a-level/mathematics/) and tick off topics 5.1 to 5.4 on the [checklist](/checklists/edexcel/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with these topics.
 
 ## Official syllabus

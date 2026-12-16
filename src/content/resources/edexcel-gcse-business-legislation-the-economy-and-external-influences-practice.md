@@ -168,7 +168,7 @@ Judgement: the weaker pound is most important this year as it adds the largest c
 
 - Read the [revision notes](/resources/edexcel-gcse-business-legislation-the-economy-and-external-influences-revision-notes/) and the [study guide](/resources/edexcel-gcse-business-legislation-the-economy-and-external-influences/).
 - Check coverage on the [printable checklist](/checklists/edexcel/gcse/business/) and the [Business hub](/boards/edexcel/gcse/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with extended answers.
 
 ## Frequently asked questions

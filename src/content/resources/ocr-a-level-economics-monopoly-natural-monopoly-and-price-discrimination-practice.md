@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the monopoly statements in the market structures topic of Component 01 (Microeconomics) in OCR A Level Economics, H460, Version 3.0 (June 2026), for first assessment in 2021. All firms and numbers are invented. Money is in currency units (cu). Start with the [study guide](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination/) or the [revision notes](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination-revision-notes/). See also the [OCR economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover the monopoly statements in the market structures topic of Component 01 (Microeconomics) in OCR A Level Economics, H460, Version 3.0 (June 2026), for first assessment in 2021. All firms and numbers are invented. Money is in currency units (cu). Start with the [study guide](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination/) or the [revision notes](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination-revision-notes/). See also the [OCR economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ Not necessarily. Monopoly can lead to higher prices and a deadweight loss, but w
 - Recap with the [revision notes](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-economics-monopoly-natural-monopoly-and-price-discrimination/).
 - Tick off topics on the [printable checklist](/checklists/ocr/a-level/economics/) and visit the [OCR economics hub](/boards/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

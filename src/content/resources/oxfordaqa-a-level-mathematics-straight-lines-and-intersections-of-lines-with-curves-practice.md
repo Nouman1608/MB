@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section P1.2 (Coordinate geometry) of the OxfordAQA International AS and A-level Mathematics specification (9660), Version 5.2, for International AS exams from May/June 2018 and A-level exams from May/June 2019. The content belongs to International AS Unit P1 (Pure Maths). If you get stuck, use the [study guide](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves-revision-notes/). The [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/) are also available. Give exact answers unless told otherwise.
+These questions cover section P1.2 (Coordinate geometry) of the OxfordAQA International AS and A-level Mathematics specification (9660), Version 5.2, for International AS exams from May/June 2018 and A-level exams from May/June 2019. The content belongs to International AS Unit P1 (Pure Maths). If you get stuck, use the [study guide](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves-revision-notes/). The [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/) are also available. Give exact answers unless told otherwise.
 
 ## Questions
 
@@ -172,7 +172,7 @@ The repeated root x = 1 means the line **touches** the curve at **(1, −2)** [1
 * Revisit the [revision notes](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves-revision-notes/) for formulas and method boxes.
 * Reread the [study guide](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves/) for worked examples.
 * Go to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) or tick topics off in the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-* Take one of the [free 10-minute diagnostics](/diagnostics/).
+* Take one of the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/) for help with any question you could not finish.
 
 ## Frequently asked questions

@@ -207,7 +207,7 @@ resistance is 2.0 kΩ. At 5 °C it is 8.0 kΩ.
 - Relearn weak areas in the [Electricity study guide](/resources/aqa-gcse-physics-8463-electricity/)
 - Course hub: [AQA GCSE Physics](/boards/aqa/gcse/physics/)
 - [Printable AQA GCSE Physics checklist](/checklists/aqa/gcse/physics/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

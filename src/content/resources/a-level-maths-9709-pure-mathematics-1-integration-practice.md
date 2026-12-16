@@ -154,7 +154,7 @@ Regions below the x-axis give negative values, so integrating straight across a 
 - [Integration revision notes](/resources/a-level-maths-9709-pure-mathematics-1-integration-revision-notes/) for the formula table and a quick self-test.
 - [Integration study guide](/resources/a-level-maths-9709-pure-mathematics-1-integration/) for full explanations and worked examples.
 - [Cambridge A Level Mathematics hub](/boards/cambridge/a-level/mathematics/) and the [printable 9709 checklist](/checklists/cambridge/a-level/mathematics/).
-- The [9709 AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free 10-minute diagnostics](/diagnostics/).
+- The [9709 AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

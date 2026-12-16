@@ -173,7 +173,7 @@ Give both sides, use the data in the question, and reach a verdict. Say what the
 
 - Review the [revision notes](/resources/edexcel-igcse-economics-monetary-policy-and-government-controls-revision-notes/) and re-read the [study guide](/resources/edexcel-igcse-economics-monetary-policy-and-government-controls/).
 - Check your coverage on the [printable checklist](/checklists/edexcel/igcse/economics/) and the [course hub](/boards/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Want live help? [Book a free trial class](/trial/).
 
 ## Official syllabus

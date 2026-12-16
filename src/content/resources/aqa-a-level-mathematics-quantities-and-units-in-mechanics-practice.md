@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover **Section P: Quantities and units in mechanics (P1)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification places Section P in **Paper 2**. A calculator is required in every 7357 paper, so every question here assumes you have one. Give answers to 3 significant figures where they are not exact, unless the question says otherwise.
 
-Revise first with the [Quantities and units study guide](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics/) and the [revision notes](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where you stand? Try the [free 10-minute diagnostics](/diagnostics/).
+Revise first with the [Quantities and units study guide](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics/) and the [revision notes](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where you stand? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -192,7 +192,7 @@ Common losses include leaving grams, centimetres, kN or km h⁻¹ unconverted, g
 - Full explanations: [Quantities and units study guide](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics/).
 - Forces as vectors: [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

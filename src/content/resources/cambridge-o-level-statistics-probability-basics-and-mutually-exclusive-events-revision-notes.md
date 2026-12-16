@@ -24,7 +24,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes condense topic 11, *Elementary ideas of probability*, from the Cambridge O Level Statistics 4040 syllabus for examination in 2025, 2026 and 2027. They focus on the basic ideas and mutually exclusive events. For fuller explanations, read the [study guide](/resources/cambridge-o-level-statistics-probability-basics-and-mutually-exclusive-events/). Then test yourself with the [practice questions](/resources/cambridge-o-level-statistics-probability-basics-and-mutually-exclusive-events-practice/).
 
-Course pages: [O Level Statistics hub](/boards/cambridge/o-level/statistics/), [printable checklist](/checklists/cambridge/o-level/statistics/) and [free 10-minute diagnostics](/diagnostics/). Related: [Venn diagrams for data](/resources/cambridge-o-level-statistics-venn-box-and-whisker-and-stem-and-leaf-diagrams/).
+Course pages: [O Level Statistics hub](/boards/cambridge/o-level/statistics/), [printable checklist](/checklists/cambridge/o-level/statistics/) and [free short diagnostics](/diagnostics/). Related: [Venn diagrams for data](/resources/cambridge-o-level-statistics-venn-box-and-whisker-and-stem-and-leaf-diagrams/).
 
 ## Key definitions
 

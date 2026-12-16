@@ -118,7 +118,7 @@ These questions cover **sections 3.2.3.1 Fiscal policy and 3.2.3.2 Monetary poli
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-fiscal-and-monetary-policy-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-fiscal-and-monetary-policy/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

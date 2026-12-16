@@ -118,7 +118,7 @@ These questions cover monetary policy (specification section 3.2.4.1) in OxfordA
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-economics-monetary-policy-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-economics-monetary-policy/).
 - Tick off outcomes on the [checklist](/checklists/oxfordaqa/a-level/economics/) and see the [course hub](/boards/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

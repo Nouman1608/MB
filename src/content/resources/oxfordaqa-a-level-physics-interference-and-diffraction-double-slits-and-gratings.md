@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide covers sections 3.5.6 (Interference) and 3.5.7 (Diffraction) of the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4, written for exams from May/June 2020 onwards. Both sections are shared content, so they apply at International AS and at International A-level. Sections 3.6 to 3.13 are International A-level only; these two are not.
 
-Work through the guide, then use the [revision notes](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-revision-notes/) and the [practice set](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [printable checklist](/checklists/oxfordaqa/a-level/physics/). Not sure where you stand? Try the free [10-minute diagnostics](/diagnostics/).
+Work through the guide, then use the [revision notes](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-revision-notes/) and the [practice set](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [printable checklist](/checklists/oxfordaqa/a-level/physics/). Not sure where you stand? Try the free [short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

@@ -164,7 +164,7 @@ Label the axes (price level and real output), each curve and each equilibrium po
 - Check your recall with the [revision notes](/resources/edexcel-ial-economics-aggregate-supply-the-circular-flow-and-equilibrium-revision-notes/).
 - Reread the [study guide](/resources/edexcel-ial-economics-aggregate-supply-the-circular-flow-and-equilibrium/) for the worked examples.
 - Go to the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) and the [printable checklist](/checklists/edexcel/a-level/economics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

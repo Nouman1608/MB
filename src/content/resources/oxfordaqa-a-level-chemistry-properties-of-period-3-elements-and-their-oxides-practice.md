@@ -43,7 +43,7 @@ Work through the
 [study guide](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides/)
 and [revision notes](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-revision-notes/)
 before trying these. Useful links: the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/), the
-[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the free [10-minute diagnostics](/diagnostics/).
+[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the free [short diagnostics](/diagnostics/).
 
 Use these relative atomic masses where needed: H = 1.0, O = 16.0, Mg = 24.3, Al = 27.0, Si = 28.1,
 P = 31.0, Cl = 35.5.
@@ -260,7 +260,7 @@ intermolecular forces, so P₄O₁₀ melts lower [1]
 - [Period 3 oxides and chlorides study guide](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

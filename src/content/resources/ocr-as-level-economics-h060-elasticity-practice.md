@@ -163,5 +163,5 @@ Two decimal places is a safe choice unless the question says otherwise. Show the
 
 - Re-read the [elasticity study guide](/resources/ocr-as-level-economics-h060-elasticity/) for any question you found hard.
 - Recap with the [elasticity revision notes](/resources/ocr-as-level-economics-h060-elasticity-revision-notes/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).

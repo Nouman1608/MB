@@ -132,7 +132,7 @@ These questions cover Unit 3, Business decisions and strategy (sections 3.3.1 to
 
 - Review the [revision notes](/resources/edexcel-ial-business-business-decisions-and-strategy-revision-notes/) and the [study guide](/resources/edexcel-ial-business-business-decisions-and-strategy/).
 - Check coverage on the [printable checklist](/checklists/edexcel/a-level/business/) and the [course hub](/boards/edexcel/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

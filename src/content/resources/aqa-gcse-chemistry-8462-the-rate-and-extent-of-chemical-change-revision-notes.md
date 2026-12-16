@@ -31,7 +31,7 @@ Higher Tier; **Higher tier only** content is labelled. For full explanations and
 
 Test yourself afterwards with the [practice questions](/resources/aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change-practice/).
 The course hub is [AQA GCSE Chemistry](/boards/aqa/gcse/chemistry/), the [printable checklist](/checklists/aqa/gcse/chemistry/)
-lists every spec point, and the [free 10-minute diagnostics](/diagnostics/) show where to focus. Activation
+lists every spec point, and the [free short diagnostics](/diagnostics/) show where to focus. Activation
 energy is also in the [Energy changes revision notes](/resources/aqa-gcse-chemistry-8462-energy-changes-revision-notes/).
 
 ## Key definitions

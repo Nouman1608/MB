@@ -167,7 +167,7 @@ These questions cover sections 3.1.7 Water and 3.1.8 Inorganic ions of the AQA A
 - Relearn: [Water and inorganic ions study guide](/resources/aqa-a-level-biology-water-and-inorganic-ions/)
 - Course hub: [AQA A-level Biology](/boards/aqa/a-level/biology/)
 - Printable checklist: [AQA A-level Biology checklist](/checklists/aqa/a-level/biology/)
-- Check your gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Check your gaps: [all free short diagnostics](/diagnostics/)
 - Book a free trial class: [/trial/](/trial/)
 
 ## Frequently asked questions

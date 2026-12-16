@@ -122,7 +122,7 @@ These questions are aligned to the OxfordAQA International GCSE Accounting (9215
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-accounting-incomplete-records-and-single-entry-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-accounting-incomplete-records-and-single-entry/).
 - Check the [course hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial class](/trial/).
 
 ## Frequently asked questions

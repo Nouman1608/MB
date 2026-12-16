@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 Condensed recall for the first part of content area P2.1 (Algebra and functions) in the OxfordAQA *International AS and A-level Mathematics* specification, Version 5.2. This content is in International A-level (A2) Unit P2 (Pure Maths) and is not examined at International AS. For full explanations, use the [study guide](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions/).
 
-Related pages: the [practice questions](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-practice/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [practice questions](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-practice/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

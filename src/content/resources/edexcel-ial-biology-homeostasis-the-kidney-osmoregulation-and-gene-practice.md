@@ -171,7 +171,7 @@ These questions cover statements 7.16 to 7.22 (feedback, homeostasis, the kidney
 - [Study guide](/resources/edexcel-ial-biology-homeostasis-the-kidney-osmoregulation-and-gene/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

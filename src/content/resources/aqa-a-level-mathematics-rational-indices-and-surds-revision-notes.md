@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes condense content references **B1** (laws of indices for all rational exponents) and **B2** (using and manipulating surds, including rationalising the denominator) from section 3.3 **B: Algebra and functions** of the AQA A-level Mathematics (7357) specification (version 1.3, dated 31 January 2018), which applies to A-level exams from June 2018. 7357 is a linear A-level with no AS/A split. Section B belongs to the Paper 1 content, and Papers 2 and 3 can assess any Paper 1 content.
 
-For full explanations and worked examples, read the [Rational indices and surds study guide](/resources/aqa-a-level-mathematics-rational-indices-and-surds/). When you are ready to test yourself, use the [practice questions](/resources/aqa-a-level-mathematics-rational-indices-and-surds-practice/). Course links: [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/), [printable checklist](/checklists/aqa/a-level/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+For full explanations and worked examples, read the [Rational indices and surds study guide](/resources/aqa-a-level-mathematics-rational-indices-and-surds/). When you are ready to test yourself, use the [practice questions](/resources/aqa-a-level-mathematics-rational-indices-and-surds-practice/). Course links: [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/), [printable checklist](/checklists/aqa/a-level/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## Coverage at a glance
 

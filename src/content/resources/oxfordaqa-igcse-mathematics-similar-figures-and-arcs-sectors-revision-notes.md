@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes condense statements G17 and G18 of section 3.3.2, Mensuration and calculation, in the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). Both statements are **Extension only**. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-igcse-mathematics-similar-figures-and-arcs-sectors/).
 
-When you have revised, test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-similar-figures-and-arcs-sectors-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). For a quick level check, use the [free 10-minute diagnostics](/diagnostics/).
+When you have revised, test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-similar-figures-and-arcs-sectors-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). For a quick level check, use the [free short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

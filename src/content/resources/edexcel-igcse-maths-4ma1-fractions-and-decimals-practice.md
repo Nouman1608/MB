@@ -186,7 +186,7 @@ Work out what remains after the first share, then take the fraction of that rema
 - The whole of Topic 1: [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/) and [revision notes](/resources/edexcel-igcse-mathematics-number-revision-notes/)
 - Course hub: [Edexcel IGCSE Mathematics](/boards/edexcel/igcse/mathematics/)
 - Track coverage: [printable checklist](/checklists/edexcel/igcse/mathematics/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Want help from a teacher? [Book a free trial class](/trial/)
 
 ## Official syllabus

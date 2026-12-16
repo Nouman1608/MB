@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This guide follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. It covers sub-topics 1.1 (What is economics?) and 1.2 (How do economists approach the world?), which make up Unit 1, Introduction to economics. Both sub-topics are SL and HL content, and the guide marks no HL-only material in either. The recommended teaching time is 10 hours for SL and for HL.
 
-Use it with the [revision notes](/resources/ib-dp-economics-why-economics-and-how-economists-think-revision-notes/) and the [practice set](/resources/ib-dp-economics-why-economics-and-how-economists-think-practice/). The course hub is at [IB DP Economics](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each statement. Try the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+Use it with the [revision notes](/resources/ib-dp-economics-why-economics-and-how-economists-think-revision-notes/) and the [practice set](/resources/ib-dp-economics-why-economics-and-how-economists-think-practice/). The course hub is at [IB DP Economics](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each statement. Try the [free short diagnostics](/diagnostics/) to find gaps.
 
 Every country, firm and number in the examples is made up.
 

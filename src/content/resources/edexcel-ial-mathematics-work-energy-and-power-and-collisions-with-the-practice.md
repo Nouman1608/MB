@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover Pearson Edexcel International Advanced Level Mathematics (YMA01), Specification Issue 3, April 2019, unit M2 sections 3.1, 4.1, 4.2 and 4.3. The specification states that M2 is an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the/) and [revision notes](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the-revision-notes/). See also the [hub](/boards/edexcel/a-level/mathematics/), the [checklist](/checklists/edexcel/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Use g = 9.8 m s⁻². State answers to three significant figures unless told otherwise.
+These questions cover Pearson Edexcel International Advanced Level Mathematics (YMA01), Specification Issue 3, April 2019, unit M2 sections 3.1, 4.1, 4.2 and 4.3. The specification states that M2 is an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the/) and [revision notes](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the-revision-notes/). See also the [hub](/boards/edexcel/a-level/mathematics/), the [checklist](/checklists/edexcel/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Use g = 9.8 m s⁻². State answers to three significant figures unless told otherwise.
 
 ## Questions
 
@@ -164,7 +164,7 @@ After each impact, write down every particle's velocity and direction. If a part
 
 - Re-read the [revision notes](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the-revision-notes/) and [study guide](/resources/edexcel-ial-mathematics-work-energy-and-power-and-collisions-with-the/).
 - Open the [course hub](/boards/edexcel/a-level/mathematics/) and [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

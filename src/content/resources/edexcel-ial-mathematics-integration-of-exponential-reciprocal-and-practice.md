@@ -135,7 +135,7 @@ No. Rewrite them first using the double angle identities, such as sin² x = ½(1
 - Read the [revision notes](/resources/edexcel-ial-mathematics-integration-of-exponential-reciprocal-and-revision-notes/) for quick recall.
 - Revisit the [study guide](/resources/edexcel-ial-mathematics-integration-of-exponential-reciprocal-and/) for worked explanations.
 - Go to the [Edexcel IAL Mathematics hub](/boards/edexcel/a-level/mathematics/) and tick items off the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

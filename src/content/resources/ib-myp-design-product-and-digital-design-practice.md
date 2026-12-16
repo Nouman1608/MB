@@ -162,7 +162,7 @@ Evaluate this evaluation. Use the data, and explain what a stronger Criterion D 
 - [Criteria in practice questions](/resources/ib-myp-design-criteria-in-practice-practice/)
 - [MYP Design hub](/boards/ib/ib-myp/myp-design/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

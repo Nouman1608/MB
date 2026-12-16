@@ -248,7 +248,7 @@ A meter reads 04817 kWh at the start of a quarter and 05103 kWh at the end. Elec
 
 ## Check yourself
 
-Try the [practice questions](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of-practice/), then the [revision notes](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of-revision-notes/). Take a [free 10-minute diagnostic](/diagnostics/) to find weak spots.
+Try the [practice questions](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of-practice/), then the [revision notes](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of-revision-notes/). Take a [free short diagnostic](/diagnostics/) to find weak spots.
 
 ## Frequently asked questions
 

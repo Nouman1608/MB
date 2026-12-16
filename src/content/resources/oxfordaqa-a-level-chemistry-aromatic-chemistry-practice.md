@@ -192,7 +192,7 @@ Learn the content first in the [study guide](/resources/oxfordaqa-a-level-chemis
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Halogenoalkanes practice questions](/resources/oxfordaqa-a-level-chemistry-halogenoalkanes-practice/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

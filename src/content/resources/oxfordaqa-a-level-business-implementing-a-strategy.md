@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This study guide is written to the OxfordAQA International AS and A-level Business (9725) specification, Version 1.1, for International AS exams May/June 2027 onwards and International A-level exams May/June 2028 onwards. It teaches section 3.4.5 Implementing a strategy, which sits inside 3.4 Business strategy and is **International A-level only** content. If you are completing the older 9625 specification, work from your own specification instead of this page. All businesses here are invented.
 
-Condensed version: [revision notes](/resources/oxfordaqa-a-level-business-implementing-a-strategy-revision-notes/) · Questions with answers: [practice set](/resources/oxfordaqa-a-level-business-implementing-a-strategy-practice/) · Other topics: [9725 Business hub](/boards/oxfordaqa/a-level/business/) · Track coverage: [9725 Business tick-list](/checklists/oxfordaqa/a-level/business/) · Check your gaps: [10-minute diagnostics](/diagnostics/)
+Condensed version: [revision notes](/resources/oxfordaqa-a-level-business-implementing-a-strategy-revision-notes/) · Questions with answers: [practice set](/resources/oxfordaqa-a-level-business-implementing-a-strategy-practice/) · Other topics: [9725 Business hub](/boards/oxfordaqa/a-level/business/) · Track coverage: [9725 Business tick-list](/checklists/oxfordaqa/a-level/business/) · Check your gaps: [short diagnostics](/diagnostics/)
 
 ## Coverage of 3.4.5 at a glance
 

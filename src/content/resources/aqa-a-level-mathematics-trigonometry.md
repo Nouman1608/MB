@@ -320,7 +320,7 @@ Divide the identity sin²θ + cos²θ ≡ 1 by cos²θ. Dividing by sin²θ inst
 
 ## More on this topic
 
-Condense these ideas with the [revision notes](/resources/aqa-a-level-mathematics-trigonometry-revision-notes/), then test yourself on the [practice questions](/resources/aqa-a-level-mathematics-trigonometry-practice/). Try the [free 10-minute diagnostics](/diagnostics/) to check other topics.
+Condense these ideas with the [revision notes](/resources/aqa-a-level-mathematics-trigonometry-revision-notes/), then test yourself on the [practice questions](/resources/aqa-a-level-mathematics-trigonometry-practice/). Try the [free short diagnostics](/diagnostics/) to check other topics.
 
 ## Official syllabus
 

@@ -159,7 +159,7 @@ Questions 2 to 4, 6 and 10 use Firm Beta, a made-up producer. Output (Q) is in t
 - Re-read the [study guide](/resources/ocr-a-level-economics-business-objectives-and-the-principal-agent-problem/) for any weak area.
 - Use the [revision notes](/resources/ocr-a-level-economics-business-objectives-and-the-principal-agent-problem-revision-notes/) for a final recap.
 - Review the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Check other topics with the [free 10-minute diagnostics](/diagnostics/).
+- Check other topics with the [free short diagnostics](/diagnostics/).
 - Want a teacher to go through these with you? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

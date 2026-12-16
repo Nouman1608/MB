@@ -26,7 +26,7 @@ publishedDate: 2026-10-11
 featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
-Quick recall for sections 12.01 and 12.02 of the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026). For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs/). Test yourself with the [practice questions](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-practice/), tick off topics on the [checklist](/checklists/ocr/gcse/mathematics/), see the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), or try the [free 10-minute diagnostics](/diagnostics/).
+Quick recall for sections 12.01 and 12.02 of the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026). For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs/). Test yourself with the [practice questions](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-practice/), tick off topics on the [checklist](/checklists/ocr/gcse/mathematics/), see the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), or try the [free short diagnostics](/diagnostics/).
 
 Sampling (12.01a), the charts and tables in 12.02a, and time series line graphs are listed for both tiers. Cumulative frequency graphs and histograms (12.02b) are **Higher tier only**.
 

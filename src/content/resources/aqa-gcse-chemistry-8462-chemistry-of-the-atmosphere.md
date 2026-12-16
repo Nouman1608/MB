@@ -309,7 +309,7 @@ Acid rain damages buildings and statues made of limestone, harms trees and plant
 
 ## More on this topic
 
-Go to the [revision notes](/resources/aqa-gcse-chemistry-8462-chemistry-of-the-atmosphere-revision-notes/) for a condensed version and a quick self-test, then try the [practice questions](/resources/aqa-gcse-chemistry-8462-chemistry-of-the-atmosphere-practice/) with full mark schemes. To find gaps across the whole course, take one of the [free 10-minute diagnostics](/diagnostics/).
+Go to the [revision notes](/resources/aqa-gcse-chemistry-8462-chemistry-of-the-atmosphere-revision-notes/) for a condensed version and a quick self-test, then try the [practice questions](/resources/aqa-gcse-chemistry-8462-chemistry-of-the-atmosphere-practice/) with full mark schemes. To find gaps across the whole course, take one of the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

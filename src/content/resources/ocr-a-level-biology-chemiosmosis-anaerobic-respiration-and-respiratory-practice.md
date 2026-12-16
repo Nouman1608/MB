@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR A Level Biology A (H420) section 5.2.2 Respiration, learning outcomes (h) to (l), from specification Version 4.1 (April 2026). Learn the content first from the [study guide](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory/) and the [revision notes](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-revision-notes/). Course pages: the [course hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OCR A Level Biology A (H420) section 5.2.2 Respiration, learning outcomes (h) to (l), from specification Version 4.1 (April 2026). Learn the content first from the [study guide](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory/) and the [revision notes](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-revision-notes/). Course pages: the [course hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -175,7 +175,7 @@ These questions cover OCR A Level Biology A (H420) section 5.2.2 Respiration, le
 
 - Re-read the [study guide](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory/) for any question that cost you marks.
 - Work through the [revision notes](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-revision-notes/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

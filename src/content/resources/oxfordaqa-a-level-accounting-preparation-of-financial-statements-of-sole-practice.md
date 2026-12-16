@@ -219,7 +219,7 @@ Non-current assets with cost, depreciation and carrying amount [1]; total 25,710
 - [Exam preparation guide](/resources/oxfordaqa-a-level-accounting-exam-preparation/)
 - [Course hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

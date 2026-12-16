@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes condense section 7.04 of the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026): 7.04a real-world graphs, 7.04b gradients and 7.04c areas. For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-mathematics-interpreting-graphs-real-world-graphs-gradients-and/). Content marked "Higher tier only" is listed for the Higher tier only in the specification.
 
-Links: [practice questions](/resources/ocr-gcse-mathematics-interpreting-graphs-real-world-graphs-gradients-and-practice/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [practice questions](/resources/ocr-gcse-mathematics-interpreting-graphs-real-world-graphs-gradients-and-practice/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## Key ideas at a glance
 

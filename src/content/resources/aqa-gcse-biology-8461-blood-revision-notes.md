@@ -35,7 +35,7 @@ suggests observing and drawing blood cells under a microscope.
 The heart and vessels that carry the blood are in the [Principles of organisation; the heart and blood vessels revision notes](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-revision-notes/).
 How white blood cells destroy pathogens is covered in more depth in the [Infection and response revision notes](/resources/aqa-gcse-biology-8461-infection-and-response-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## Blood is a tissue
 

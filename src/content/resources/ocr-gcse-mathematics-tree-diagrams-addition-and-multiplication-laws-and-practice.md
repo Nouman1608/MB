@@ -161,7 +161,7 @@ These questions cover OCR GCSE (9-1) Mathematics (J560), Version 2.1 (August 202
 - Revisit the [study guide](/resources/ocr-gcse-mathematics-tree-diagrams-addition-and-multiplication-laws-and/) for any question you missed.
 - Use the [revision notes](/resources/ocr-gcse-mathematics-tree-diagrams-addition-and-multiplication-laws-and-revision-notes/) to rehearse the laws.
 - Tick the unit off the [checklist](/checklists/ocr/gcse/mathematics/) and visit the [course hub](/boards/ocr/gcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

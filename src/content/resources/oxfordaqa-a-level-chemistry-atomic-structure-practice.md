@@ -46,7 +46,7 @@ Learn the content first from the [atomic structure study guide](/resources/oxfor
 and the [atomic structure revision notes](/resources/oxfordaqa-a-level-chemistry-atomic-structure-revision-notes/).
 See also the [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free
-[10-minute diagnostic](/diagnostics/). Where you meet the mole next, see
+[short diagnostic](/diagnostics/). Where you meet the mole next, see
 [amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/).
 
 ## Questions
@@ -164,7 +164,7 @@ Calculate the relative atomic mass to 4 significant figures. **[3]**
 - [Amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

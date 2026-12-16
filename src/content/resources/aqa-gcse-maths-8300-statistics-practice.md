@@ -220,7 +220,7 @@ Make one comparison of an average and one of spread, each written in the context
 - [Probability practice questions](/resources/aqa-gcse-maths-8300-probability-practice/)
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

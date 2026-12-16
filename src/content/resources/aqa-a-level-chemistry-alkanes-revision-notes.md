@@ -34,7 +34,7 @@ For full explanations and worked examples, read the [alkanes study guide](/resou
 first. Then test yourself with the [alkanes practice questions](/resources/aqa-a-level-chemistry-alkanes-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. The
-[free 10-minute diagnostics](/diagnostics/) help you find weak spots. Flue-gas calculations are in the
+[free short diagnostics](/diagnostics/) help you find weak spots. Flue-gas calculations are in the
 [Group 2 revision notes](/resources/aqa-a-level-chemistry-group-2-the-alkaline-earth-metals-revision-notes/),
 and van der Waals forces in [bonding](/resources/aqa-a-level-chemistry-bonding/).
 

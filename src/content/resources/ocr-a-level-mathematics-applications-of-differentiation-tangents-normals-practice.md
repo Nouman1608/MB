@@ -157,7 +157,7 @@ A local minimum or maximum is not always the least or greatest value over the al
 
 - Re-read the [revision notes](/resources/ocr-a-level-mathematics-applications-of-differentiation-tangents-normals-revision-notes/) and the [study guide](/resources/ocr-a-level-mathematics-applications-of-differentiation-tangents-normals/).
 - Go to the [course hub](/boards/ocr/a-level/mathematics/) and tick off the [checklist](/checklists/ocr/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to see which topic to revise next.
+- Try the [free short diagnostics](/diagnostics/) to see which topic to revise next.
 - [Book a free trial class](/trial/) for help with any question you got stuck on.
 
 ## Official syllabus

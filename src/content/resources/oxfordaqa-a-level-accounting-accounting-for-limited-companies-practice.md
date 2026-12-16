@@ -185,7 +185,7 @@ Judgement: the revaluation shows security but no cash; the bonus issue is cosmet
 - [Study guide](/resources/oxfordaqa-a-level-accounting-accounting-for-limited-companies/)
 - [Course hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

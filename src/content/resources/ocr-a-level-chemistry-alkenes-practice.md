@@ -164,7 +164,7 @@ Data for this set: C = 12.0, H = 1.0, O = 16.0, F = 19.0, Cl = 35.5, Ca = 40.1. 
 - Relearn a method: [study guide for 4.1.3](/resources/ocr-a-level-chemistry-alkenes/)
 - [OCR A Level chemistry hub](/boards/ocr/a-level/chemistry/)
 - [Printable OCR chemistry checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -214,7 +214,7 @@ function init(d: Data): void {
     const next = $('diag-next-session');
     if (weakest) {
       const recs = d.recs[weakest[0]] ?? [];
-      next.textContent = `Start with ${weakest[1].name}: read the ${recs.find((r) => r.k === 'learn') ? 'study guide' : 'notes'}, then try its practice questions. Plan about ${d.minutes * 3}–${d.minutes * 4} minutes.`;
+      next.textContent = `Start with ${weakest[1].name}: read the ${recs.find((r) => r.k === 'learn') ? 'study guide' : 'notes'}, then try its practice questions. Plan about 30–40 minutes.`;
     } else {
       next.textContent = 'Full marks on every question here. Try the other diagnostic for this syllabus, or practise mixed questions to test other topics.';
     }

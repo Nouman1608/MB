@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes cover Topic 19, Relationships of organisms with one another and with the environment, for Cambridge O Level Biology 5090. They follow the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every learning outcome in sections 19.1 to 19.5. The syllabus is not tiered, so all of it applies to every candidate.
 
-For full explanations and worked examples, use the [study guide](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env/). When you are ready, try the [practice questions](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env-practice/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list every topic, and the [free 10-minute diagnostics](/diagnostics/) show where to focus.
+For full explanations and worked examples, use the [study guide](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env/). When you are ready, try the [practice questions](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env-practice/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list every topic, and the [free short diagnostics](/diagnostics/) show where to focus.
 
 ## 19.1 Energy flow
 

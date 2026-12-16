@@ -201,7 +201,7 @@ These questions cover Topic 11, Bivariate distributions, of the Cambridge IGCSE 
 
 - Review the unit in the [revision notes](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and-revision-notes/) and the [study guide](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and/).
 - See the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Frequently asked questions

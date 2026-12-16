@@ -160,7 +160,7 @@ Learn the skills first with the [study guide](/resources/ib-myp-design-criterion
 - [Criteria in practice questions](/resources/ib-myp-design-criteria-in-practice-practice/) and [design cycle practice](/resources/ib-myp-design-design-cycle-practice/)
 - [IB MYP Design course hub](/boards/ib/ib-myp/myp-design/)
 - [Printable MYP Design checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes cover references G6, G7, G10 and G11 in section 3.3.1 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). The specification states that Extension papers can assess all content, so Core content is also Extension content. Two statements are Extension only: the conditions for congruent triangles (G7) and constructing plans and elevations (G11).
 
-Explanations and fuller worked examples are in the [study guide](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with/). Then test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with-practice/). The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/) and the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free 10-minute diagnostics](/diagnostics/) show which topics need work first.
+Explanations and fuller worked examples are in the [study guide](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with/). Then test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with-practice/). The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/) and the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free short diagnostics](/diagnostics/) show which topics need work first.
 
 ## Key definitions
 

@@ -163,7 +163,7 @@ They test section 3.4.1 Strategic options: choosing which markets to compete in 
 - All 9725 topics: [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/)
 - Mark off what you know: [9725 checklist](/checklists/oxfordaqa/a-level/business/)
 - How the papers work: [OxfordAQA A-level Business exam preparation](/resources/oxfordaqa-a-level-business-exam-preparation/)
-- Check your weak spots: [all free 10-minute diagnostics](/diagnostics/)
+- Check your weak spots: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

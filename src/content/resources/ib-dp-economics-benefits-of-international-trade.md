@@ -28,7 +28,7 @@ This study guide follows the IB Diploma Programme *Economics guide* (first asses
 
 The guide sets the benefits, diagrams and comparative advantage at analysis and skills depth (AO2, AO4) and the limitations at evaluation depth (AO3). Every figure below is invented: the countries, goods and prices are fictional.
 
-Use it with the [revision notes](/resources/ib-dp-economics-benefits-of-international-trade-revision-notes/) and the [practice questions](/resources/ib-dp-economics-benefits-of-international-trade-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-economics-benefits-of-international-trade-revision-notes/) and the [practice questions](/resources/ib-dp-economics-benefits-of-international-trade-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## The benefits of international trade
 

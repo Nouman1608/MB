@@ -158,7 +158,7 @@ Use: e = 1.60 × 10^-19 C, electron mass 9.11 × 10^-31 kg, proton mass 1.67 × 
 
 - The [study guide](/resources/ib-dp-physics-charged-particles-and-conductors-in-electric-and/) and the [revision notes](/resources/ib-dp-physics-charged-particles-and-conductors-in-electric-and-revision-notes/).
 - See the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

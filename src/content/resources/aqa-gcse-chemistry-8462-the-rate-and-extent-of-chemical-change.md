@@ -335,7 +335,7 @@ effect on the position of equilibrium.
 
 - Recall and self-test: [revision notes](/resources/aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change-revision-notes/)
 - Exam-style practice: [practice questions](/resources/aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change-practice/)
-- Find your weak spots: [free 10-minute diagnostics](/diagnostics/)
+- Find your weak spots: [free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

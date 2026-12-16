@@ -177,7 +177,7 @@ Explain why the equation is not balanced and write the correct version. **[3]**
 - Reread any weak section in the [study guide](/resources/edexcel-igcse-biology-4bi1-respiration/).
 - Browse other topics on the [Edexcel IGCSE Biology hub](/boards/edexcel/igcse/biology/).
 - Track coverage with the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

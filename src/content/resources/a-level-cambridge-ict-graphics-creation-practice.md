@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 19, Graphics creation**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), sections 19.1 to 19.5. Topic 19 is **A Level only**. Paper 3 (Advanced Theory) questions are based on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21. Every question here can be answered on paper. Calculators are not allowed in Paper 3, so the numbers work by hand.
 
-Learn the content first in the [Graphics creation study guide](/resources/a-level-cambridge-ict-graphics-creation/) and the [Graphics creation revision notes](/resources/a-level-cambridge-ict-graphics-creation-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [course checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [Graphics creation study guide](/resources/a-level-cambridge-ict-graphics-creation/) and the [Graphics creation revision notes](/resources/a-level-cambridge-ict-graphics-creation-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [course checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 Answers show one acceptable set of points, with a [1] per creditworthy point. This is indicative marking, not an official mark scheme; other valid points also earn credit.
 
@@ -170,7 +170,7 @@ Answers show one acceptable set of points, with a [1] per creditworthy point. Th
 - Go back to the [Graphics creation study guide](/resources/a-level-cambridge-ict-graphics-creation/) for full explanations.
 - Compare compression in [Video and audio editing](/resources/a-level-cambridge-ict-video-and-audio-editing/).
 - [Cambridge A Level ICT hub](/boards/cambridge/a-level/ict/) and [course checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense IB Diploma Programme Biology A1.1 (Water) and A1.2 (Nucleic acids) from the IB *Biology guide*, first assessment 2025. For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/). Test yourself with the [practice set](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-practice/). Statements marked "HL only" are additional higher level; everything else is SL and HL.
 
-Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free 10-minute diagnostics](/diagnostics/) and [Theme A revision notes](/resources/ib-dp-biology-theme-a-unity-diversity-revision-notes/).
+Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free short diagnostics](/diagnostics/) and [Theme A revision notes](/resources/ib-dp-biology-theme-a-unity-diversity-revision-notes/).
 
 ## Water at a glance (A1.1.1 to A1.1.6)
 

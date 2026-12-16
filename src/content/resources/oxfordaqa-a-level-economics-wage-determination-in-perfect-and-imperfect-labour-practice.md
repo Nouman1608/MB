@@ -147,7 +147,7 @@ These questions cover OxfordAQA International AS and A-level Economics (9640), s
 
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-economics-wage-determination-in-perfect-and-imperfect-labour-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-a-level-economics-wage-determination-in-perfect-and-imperfect-labour/).
 - Go to the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and tick off topics on the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

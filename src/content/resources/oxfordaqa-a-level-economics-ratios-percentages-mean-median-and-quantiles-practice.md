@@ -150,7 +150,7 @@ These questions practise quantitative skills QS1, QS2 and QS3 from section 3.5 o
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-ratios-percentages-mean-median-and-quantiles/) and the [revision notes](/resources/oxfordaqa-a-level-economics-ratios-percentages-mean-median-and-quantiles-revision-notes/).
 - Check the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -140,7 +140,7 @@ Opening inventory 7,200 transferred to the income statement on the credit side [
 
 - Recap with the [revision notes](/resources/oxfordaqa-igcse-accounting-irrecoverable-debts-provisions-for-doubtful-debts-and-i-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-accounting-irrecoverable-debts-provisions-for-doubtful-debts-and-i/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/accounting/) or the [printable checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

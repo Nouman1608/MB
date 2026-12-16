@@ -170,7 +170,7 @@ The questions below follow *OxfordAQA International AS and A-level Biology (9610
 - Re-read the [study guide](/resources/oxfordaqa-a-level-biology-plant-growth-substances-tropisms-ethene-and-aba/) for any question you lost marks on.
 - Condense with the [revision notes](/resources/oxfordaqa-a-level-biology-plant-growth-substances-tropisms-ethene-and-aba-revision-notes/).
 - Open the [OxfordAQA A-level Biology course page](/boards/oxfordaqa/a-level/biology/) and tick off the [checklist](/checklists/oxfordaqa/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

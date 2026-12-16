@@ -221,7 +221,7 @@ A pooled two-sample t-test is used, at the 5% level, to test whether the mean re
 - [Study guide](/resources/ib-dp-mathematics-ai-correlation-hypothesis-testing/) with full worked examples.
 - [Course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - [Printable checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

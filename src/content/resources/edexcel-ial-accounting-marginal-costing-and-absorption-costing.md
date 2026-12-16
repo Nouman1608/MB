@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches topic 2.8, Marginal costing and absorption costing, from the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. It covers outcomes 2.8.1 to 2.8.6. The topic belongs to Unit 2 (Corporate and Management Accounting) and is **Unit 2 (A2) only**. All businesses and numbers are invented; amounts are in dollars.
 
-Hub page: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). The [revision notes](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-revision-notes/) give fast recall; then try the [practice questions](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-practice/). Find your weak spots first with a free [10-minute diagnostic](/diagnostics/).
+Hub page: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). The [revision notes](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-revision-notes/) give fast recall; then try the [practice questions](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-practice/). Find your weak spots first with a free [short diagnostic](/diagnostics/).
 
 ## What topic 2.8 asks of you
 
@@ -309,7 +309,7 @@ Maximum profit = 95,000 − 50,000 = **45,000**. Ranking by contribution per tin
 
 - Condensed layouts and a self-test: [revision notes](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-revision-notes/).
 - Original questions with worked answers: [practice questions](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-practice/).
-- Check your gaps: free [10-minute diagnostics](/diagnostics/).
+- Check your gaps: free [short diagnostics](/diagnostics/).
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/aqa-a-level-accounting-absorption-and-activity-based-costing--02-break-even-chart.webp" width="900" height="1038" alt="A 110 pound bench splits into 66 pounds marginal cost and 44 pounds contribution. On the chart, revenue crosses total costs at 1,400 benches and 154,000 pounds; left is loss, right is profit. At budgeted sales of 2,000 benches profit is 26,400 pounds and the margin of safety is 600 benches." loading="lazy">

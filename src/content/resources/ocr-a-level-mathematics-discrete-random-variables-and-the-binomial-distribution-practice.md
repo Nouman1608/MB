@@ -175,7 +175,7 @@ No. npq is the variance; take its square root for the standard deviation. In OCR
 
 - Recap with the [revision notes](/resources/ocr-a-level-mathematics-discrete-random-variables-and-the-binomial-distribution-revision-notes/) or relearn from the [study guide](/resources/ocr-a-level-mathematics-discrete-random-variables-and-the-binomial-distribution/).
 - Tick off 2.04a to 2.04d on the [checklist](/checklists/ocr/a-level/mathematics/) and see the [course hub](/boards/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Wider practice: [Statistics practice](/resources/ocr-a-level-mathematics-statistics-practice/).
 - [Book a free trial class](/trial/).
 

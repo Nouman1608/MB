@@ -192,7 +192,7 @@ Dog only: 14 | Both: 8 | Cat only: 11 | Neither: 17   (total 50)
 
 - Re-read the [study guide](/resources/ocr-gcse-mathematics-sample-spaces-systematic-listing-product-rule-venn/) and [revision notes](/resources/ocr-gcse-mathematics-sample-spaces-systematic-listing-product-rule-venn-revision-notes/).
 - Visit the [hub](/boards/ocr/gcse/mathematics/) and [checklist](/checklists/ocr/gcse/mathematics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

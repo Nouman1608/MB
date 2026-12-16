@@ -145,7 +145,7 @@ They cover the labour market imperfections content of AQA 7136: monopsony, imper
 
 - Recap with the [revision notes](/resources/aqa-a-level-economics-monopsony-and-trade-unions-in-labour-markets-revision-notes/) or the [study guide](/resources/aqa-a-level-economics-monopsony-and-trade-unions-in-labour-markets/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

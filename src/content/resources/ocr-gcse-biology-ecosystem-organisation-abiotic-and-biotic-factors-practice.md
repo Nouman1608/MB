@@ -163,7 +163,7 @@ These questions cover statements B4.1e to B4.1j of OCR GCSE (9-1) Gateway Scienc
 
 - Review the [revision notes](/resources/ocr-gcse-biology-ecosystem-organisation-abiotic-and-biotic-factors-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-ecosystem-organisation-abiotic-and-biotic-factors/).
 - Visit the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

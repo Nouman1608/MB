@@ -184,7 +184,7 @@ Explain how a policy changes mobility or incentives rather than just naming it, 
 
 - Review the [revision notes](/resources/ocr-a-level-economics-labour-market-issues-inequality-and-government-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-labour-market-issues-inequality-and-government/).
 - Check progress against the [course hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weakest area.
+- Try the [free short diagnostics](/diagnostics/) to find your weakest area.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

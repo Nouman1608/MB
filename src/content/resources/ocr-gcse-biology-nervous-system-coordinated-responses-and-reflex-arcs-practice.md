@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions are aligned to the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. They cover B3.1a, B3.1b and B3.1c. None of these statements is Higher Tier only, so every question suits both tiers.
 
-Links: [study guide](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs/), [revision notes](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [10-minute diagnostics](/diagnostics/). For the g value, use 9.8 m/s² where needed.
+Links: [study guide](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs/), [revision notes](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [short diagnostics](/diagnostics/). For the g value, use 9.8 m/s² where needed.
 
 ## Questions
 
@@ -143,7 +143,7 @@ Other creditworthy pairs: cell body with dendrites that receives impulses from o
 * Go back to the [revision notes](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-revision-notes/) for any answer you lost marks on.
 * Reread the [study guide](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs/) for the structure of the reflex arc.
 * Tick off what you can do on the [printable checklist](/checklists/ocr/gcse/biology/) and see the [course hub](/boards/ocr/gcse/biology/).
-* Try all the free [10-minute diagnostics](/diagnostics/).
+* Try all the free [short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

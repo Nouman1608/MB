@@ -155,7 +155,7 @@ Name the source and explain why average cost falls, for example spreading a fixe
 - Check the formulas in the [revision notes](/resources/edexcel-ial-economics-economies-and-diseconomies-of-scale-profit-and-revision-notes/) and rework weak questions.
 - Reread the explanations in the [study guide](/resources/edexcel-ial-economics-economies-and-diseconomies-of-scale-profit-and/).
 - Tick off outcomes on the [checklist](/checklists/edexcel/a-level/economics/) and see the [course hub](/boards/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

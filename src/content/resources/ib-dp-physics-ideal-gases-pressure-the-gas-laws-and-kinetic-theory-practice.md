@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover topic B.3 (Gas laws) of the IB *Physics guide*, first assessment 2025, for Standard Level and Higher Level; none of B.3 is marked additional higher level. Constants are given in the questions where needed. Use R = 8.31 J K⁻¹ mol⁻¹, kB = 1.38 × 10⁻²³ J K⁻¹ and NA = 6.02 × 10²³ mol⁻¹, and convert temperatures with 273.
 
-Learn the ideas first in the [study guide](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory/) and use the [revision notes](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-revision-notes/) for formulas. Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). Weak spots? Try the [free 10-minute diagnostics](/diagnostics/).
+Learn the ideas first in the [study guide](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory/) and use the [revision notes](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-revision-notes/) for formulas. Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). Weak spots? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -154,7 +154,7 @@ A is 2.0 × 10⁵ Pa and 1.5 × 10⁻³ m³. A to B is a rise in pressure to 4.0
 - Review the formulas in the [revision notes](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-revision-notes/).
 - Re-read the derivations in the [study guide](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory/).
 - Course page: [IB DP Physics](/boards/ib/ib-dp/physics/) and the [checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find what to revise next.
+- Take the [free short diagnostics](/diagnostics/) to find what to revise next.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

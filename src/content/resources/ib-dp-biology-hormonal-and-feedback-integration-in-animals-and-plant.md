@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers statements C3.1.11 to C3.1.23 of the IB *Biology guide*, first assessment 2025, for DP Biology. C3.1.11 to C3.1.16 are for both SL and HL. C3.1.17 to C3.1.23 (plant growth regulation) are additional higher level, so they are **HL only** and are marked that way below. The nervous system, brain, spinal cord and reflex statements of C3.1 are taught on other pages.
 
-Use it with the [revision notes](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-revision-notes/) and the [practice set](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/). Not sure what to revise first? Try a [free 10-minute diagnostic](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-revision-notes/) and the [practice set](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/). Not sure what to revise first? Try a [free short diagnostic](/diagnostics/).
 
 ## What this unit covers
 | Statement | What you must be able to do | Level |

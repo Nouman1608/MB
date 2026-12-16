@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions are aligned to the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018, section 1.3.5 Market failure, items 1 to 3, in Unit 1: Markets in action (International AS content, also part of the full IAL). All countries, firms and figures are invented. Use the [study guide](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market/) if a topic is new. Useful links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions are aligned to the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018, section 1.3.5 Market failure, items 1 to 3, in Unit 1: Markets in action (International AS content, also part of the full IAL). All countries, firms and figures are invented. Use the [study guide](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market/) if a topic is new. Useful links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -174,7 +174,7 @@ Explain that people can use a non-excludable good without paying, so firms canno
 
 - Revise with the [revision notes](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-revision-notes/) and [study guide](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market/).
 - Use the [hub](/boards/edexcel/a-level/economics/) and [checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

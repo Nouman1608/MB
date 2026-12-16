@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 For full explanations and worked examples, read the [study guide](/resources/o-level-biology-5090-coordination-and-control/) first. These notes cover Topic 14, Coordination and control, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every learning outcome in sections 14.1 to 14.6. The syllabus is not tiered, so all of it applies to every candidate, and this topic lists no set practical.
 
-When you are ready, test yourself with the [practice questions](/resources/o-level-biology-5090-coordination-and-control-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, the [printable checklist](/checklists/cambridge/o-level/biology/) tracks outcomes, and the [free 10-minute diagnostics](/diagnostics/) show where to focus. Denaturation of enzymes, the reason body temperature must stay steady, is in the [Enzymes revision notes](/resources/enzymes-revision-notes/).
+When you are ready, test yourself with the [practice questions](/resources/o-level-biology-5090-coordination-and-control-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, the [printable checklist](/checklists/cambridge/o-level/biology/) tracks outcomes, and the [free short diagnostics](/diagnostics/) show where to focus. Denaturation of enzymes, the reason body temperature must stay steady, is in the [Enzymes revision notes](/resources/enzymes-revision-notes/).
 
 ## Key definitions
 

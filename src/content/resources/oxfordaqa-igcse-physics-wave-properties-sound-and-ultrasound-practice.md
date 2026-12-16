@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, sections 3.3.1 (general properties of waves) and 3.3.3 (sound and ultrasound). Parts of questions 5, 9, 11 and 12, and all of question 10, draw on ultrasound content that is marked "P" in the specification, for full Physics.
 
-Links: [study guide](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound/), [revision notes](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/). Take sound as travelling at 340 m/s in air unless the question says otherwise.
+Links: [study guide](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound/), [revision notes](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/). Take sound as travelling at 340 m/s in air unless the question says otherwise.
 
 ## Questions
 

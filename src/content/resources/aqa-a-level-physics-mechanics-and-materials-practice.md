@@ -165,7 +165,7 @@ See the [study guide](/resources/aqa-a-level-physics-mechanics-and-materials/), 
 - [Study guide](/resources/aqa-a-level-physics-mechanics-and-materials/)
 - [Course hub](/boards/aqa/a-level/physics/)
 - [Printable checklist](/checklists/aqa/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

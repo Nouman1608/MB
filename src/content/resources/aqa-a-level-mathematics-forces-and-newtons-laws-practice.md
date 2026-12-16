@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover **Section R: Forces and Newton's laws (R1 to R6)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification places Section R in **Paper 2**. A calculator is required in every 7357 paper, so every question here is calculator allowed. Take g = 9.8 m s⁻² unless a question says otherwise, and give non-exact answers to 3 significant figures.
 
-Revise first with the [Forces and Newton's laws study guide](/resources/aqa-a-level-mathematics-forces-and-newtons-laws/) and the [revision notes](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where you stand? Try the [free 10-minute diagnostics](/diagnostics/).
+Revise first with the [Forces and Newton's laws study guide](/resources/aqa-a-level-mathematics-forces-and-newtons-laws/) and the [revision notes](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where you stand? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -208,7 +208,7 @@ When both sections of string hang vertically, each pulls down with tension T, so
 - Force vectors: [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/).
 - Related practice: [Kinematics](/resources/aqa-a-level-mathematics-kinematics-practice/) and [Moments](/resources/aqa-a-level-mathematics-moments-practice/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -170,7 +170,7 @@ Give two separate points and develop each one. A single developed point when two
 
 - Review the [revision notes](/resources/o-level-business-production-of-goods-and-services-revision-notes/) and the [study guide](/resources/o-level-business-production-of-goods-and-services/).
 - Open the [course hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/).
-- Take the free [10-minute diagnostics](/diagnostics/) to find weak topics.
+- Take the free [short diagnostics](/diagnostics/) to find weak topics.
 - Try the [earlier operations management questions](/resources/o-level-business-operations-management-practice/) on location and break-even.
 - Book a free trial class at [/trial/](/trial/).
 

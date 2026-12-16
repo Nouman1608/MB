@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 5.2 (Circular motion) of the H556 Physics A specification from OCR (Version 3.0, March 2026): 5.2.1 Kinematics of circular motion and 5.2.2 Centripetal force. Take g = 9.81 m s⁻² where it is needed. Worked explanations sit in the [study guide](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force/) and the [revision notes](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force-revision-notes/). Also see the subject [hub](/boards/ocr/a-level/physics/) and the [checklist to print](/checklists/ocr/a-level/physics/). If several answers go wrong, take a [free 10-minute diagnostic](/diagnostics/).
+These questions cover section 5.2 (Circular motion) of the H556 Physics A specification from OCR (Version 3.0, March 2026): 5.2.1 Kinematics of circular motion and 5.2.2 Centripetal force. Take g = 9.81 m s⁻² where it is needed. Worked explanations sit in the [study guide](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force/) and the [revision notes](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force-revision-notes/). Also see the subject [hub](/boards/ocr/a-level/physics/) and the [checklist to print](/checklists/ocr/a-level/physics/). If several answers go wrong, take a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -186,7 +186,7 @@ Use a = v²/r when you know the speed and radius, and a = ω²r when you are giv
 
 - Revisit the [revision notes](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-circular-motion-and-centripetal-force/).
 - Tick off progress on the [checklist to print](/checklists/ocr/a-level/physics/) and see the [subject hub](/boards/ocr/a-level/physics/).
-- Find gaps with the [free 10-minute diagnostics](/diagnostics/).
+- Find gaps with the [free short diagnostics](/diagnostics/).
 - Want a tutor? [Book a free trial class](/trial/).
 
 ## Official syllabus

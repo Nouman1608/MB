@@ -182,7 +182,7 @@ The Geiger-Muller tube also records background radiation, so measure the backgro
 - Review with the [revision notes](/resources/ocr-a-level-physics-practical-endorsement-skills-apparatus-and-techniques-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-practical-endorsement-skills-apparatus-and-techniques/).
 - Practise planning and analysis in [Development of practical skills practice](/resources/ocr-a-level-physics-practical-skills-practice/).
 - Course hub: [OCR A Level Physics](/boards/ocr/a-level/physics/); [checklist](/checklists/ocr/a-level/physics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

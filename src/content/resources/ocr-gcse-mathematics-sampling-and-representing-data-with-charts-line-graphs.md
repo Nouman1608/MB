@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide follows the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026). It covers sections 12.01 and 12.02: sampling, then drawing and reading charts, line graphs, cumulative frequency graphs and histograms. Sampling and the chart work in 12.02a are listed for both tiers. Cumulative frequency graphs and histograms (12.02b) are Higher tier only.
 
-Links: [revision notes](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-practice/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [revision notes](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-revision-notes/), [practice questions](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-practice/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

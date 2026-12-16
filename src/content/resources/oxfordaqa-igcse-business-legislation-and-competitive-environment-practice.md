@@ -142,7 +142,7 @@ They cover sections 3.2.5 Legislation and 3.2.6 Competitive environment of Oxfor
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-business-legislation-and-competitive-environment-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-business-legislation-and-competitive-environment/).
 - Browse the [OxfordAQA IGCSE Business hub](/boards/oxfordaqa/igcse/business/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/business/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

@@ -144,7 +144,7 @@ Profit for the year = 68,700 - 48,860 = **19,840** [1]. **[10]**
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-accounting-manufacturing-accounts-revision-notes/) for the layouts.
 - Go back to the [study guide](/resources/oxfordaqa-igcse-accounting-manufacturing-accounts/) for the full worked example.
 - Open the [OxfordAQA IGCSE Accounting hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

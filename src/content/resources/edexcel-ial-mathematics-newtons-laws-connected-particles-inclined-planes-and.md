@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers topics 4.1, 4.2 and 4.4 of Unit M1 (Mechanics 1) in the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019. The specification states that M1 is an optional unit for IAS Mathematics and Further Mathematics and for IAL Mathematics and Further Mathematics. Momentum and impulse (4.3), equilibrium and moments are taught on separate pages, so they are left out here.
 
-Use the [Edexcel mathematics hub](/boards/edexcel/a-level/mathematics/) to find the rest of the course and the [printable checklist](/checklists/edexcel/a-level/mathematics/) to tick off what you can do. Once you have read this guide, move on to the [revision notes](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-revision-notes/) and then the [practice questions](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-practice/). The [all free 10-minute diagnostics](/diagnostics/) show you where to start.
+Use the [Edexcel mathematics hub](/boards/edexcel/a-level/mathematics/) to find the rest of the course and the [printable checklist](/checklists/edexcel/a-level/mathematics/) to tick off what you can do. Once you have read this guide, move on to the [revision notes](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-revision-notes/) and then the [practice questions](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-practice/). The [all free short diagnostics](/diagnostics/) show you where to start.
 
 ## What this unit covers
 

@@ -143,7 +143,7 @@ These questions cover sections 3.3.1.3 and 3.3.1.4 of the OxfordAQA Internationa
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-economics-objectives-and-growth-of-firms-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-objectives-and-growth-of-firms/).
 - Visit the [course hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Ready for help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

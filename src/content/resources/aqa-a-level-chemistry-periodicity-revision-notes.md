@@ -34,7 +34,7 @@ For full explanations and worked examples, read the [periodicity study guide](/r
 first. Then test yourself with the [periodicity practice questions](/resources/aqa-a-level-chemistry-periodicity-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. To check what you
-already know, try the [free 10-minute diagnostics](/diagnostics/).
+already know, try the [free short diagnostics](/diagnostics/).
 
 ## Key terms
 

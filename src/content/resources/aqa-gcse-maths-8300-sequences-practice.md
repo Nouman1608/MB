@@ -195,7 +195,7 @@ Section 3.2.4 Sequences covers A23 (generating terms), A24 (recognising special 
 - [Algebra study guide](/resources/aqa-gcse-mathematics-algebra/) for the rest of Topic 2
 - [AQA GCSE Mathematics hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

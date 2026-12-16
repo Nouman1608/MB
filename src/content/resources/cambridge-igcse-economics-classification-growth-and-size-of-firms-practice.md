@@ -143,7 +143,7 @@ These questions cover section 3.5 (Firms) of the Cambridge IGCSE Economics 0455 
 
 - Return to the [revision notes](/resources/cambridge-igcse-economics-classification-growth-and-size-of-firms-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-classification-growth-and-size-of-firms/).
 - Visit the [course hub](/boards/cambridge/igcse/economics/) and the [checklist](/checklists/cambridge/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -168,7 +168,7 @@ Data for every question: R = 8.31 J K⁻¹ mol⁻¹, and T/K = t/°C + 273. Stan
 - [Entropy and spontaneity study guide](/resources/ib-dp-chemistry-entropy-and-spontaneity/)
 - [All DP Chemistry units on the hub](/boards/ib/ib-dp/chemistry/)
 - [DP Chemistry topic checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

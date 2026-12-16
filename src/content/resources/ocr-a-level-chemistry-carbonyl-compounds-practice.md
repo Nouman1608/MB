@@ -165,7 +165,7 @@ Relative atomic masses for the calculations: Ag 107.9, H 1.0, O 16.0, C 12.0, N 
 - The full explanation of each outcome: [study guide](/resources/ocr-a-level-chemistry-carbonyl-compounds/)
 - More mole and yield questions: [amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - More half-equation work: [redox practice](/resources/ocr-a-level-chemistry-redox-practice/)
-- Find gaps across H432: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps across H432: [all free short diagnostics](/diagnostics/)
 - Every OCR chemistry section: [OCR A Level Chemistry hub](/boards/ocr/a-level/chemistry/)
 - Mark off what you have done: [H432 checklist](/checklists/ocr/a-level/chemistry/)
 - Want a teacher to go through it with you? [Book a free trial class](/trial/)

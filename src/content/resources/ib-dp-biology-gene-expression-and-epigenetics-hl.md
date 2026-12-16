@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers **gene expression and epigenetics**, section D2.2 (statements D2.2.1 to D2.2.11) of the IB *Biology guide*, first assessment 2025. The whole section is **additional higher level (HL only)**: the guide states that there is no SL content in it. It sits in Theme D, Continuity and change, and builds on what you already know about transcription and translation.
 
-Work through it with the [revision notes](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-revision-notes/) and the [practice questions](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-practice/). The [course hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/) track the rest of the course. If you are unsure where your gaps are, try the [free 10-minute diagnostics](/diagnostics/). For earlier ideas on cells and genes, see the [Theme A guide](/resources/ib-dp-biology-theme-a-unity-diversity/).
+Work through it with the [revision notes](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-revision-notes/) and the [practice questions](/resources/ib-dp-biology-gene-expression-and-epigenetics-hl-practice/). The [course hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/) track the rest of the course. If you are unsure where your gaps are, try the [free short diagnostics](/diagnostics/). For earlier ideas on cells and genes, see the [Theme A guide](/resources/ib-dp-biology-theme-a-unity-diversity/).
 
 ## What this unit covers
 

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow section 12.03 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): summary statistics (12.03a), misrepresenting data (12.03b), bivariate data (12.03c) and outliers (12.03d). Questions 10 and 11 are **(Higher tier only)**. All the others are Foundation and Higher content. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots/) and the [revision notes](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) are linked for planning.
+These questions follow section 12.03 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): summary statistics (12.03a), misrepresenting data (12.03b), bivariate data (12.03c) and outliers (12.03d). Questions 10 and 11 are **(Higher tier only)**. All the others are Foundation and Higher content. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots/) and the [revision notes](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) are linked for planning.
 
 ## Questions
 
@@ -173,7 +173,7 @@ An estimate of the mean distance is 18 km. Find x. **[5]**
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-analysing-data-averages-spread-box-plots/).
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

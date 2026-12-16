@@ -29,7 +29,7 @@ This study guide covers section 5.7, Crisis management and contingency planning,
 - Condensed version: [revision notes](/resources/ib-dp-business-management-crisis-management-and-contingency-planning-hl-only-revision-notes/).
 - Exam-style questions with worked answers: [practice questions](/resources/ib-dp-business-management-crisis-management-and-contingency-planning-hl-only-practice/).
 - Course pages: [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Check what you know with the [free 10-minute diagnostics](/diagnostics/).
+- Check what you know with the [free short diagnostics](/diagnostics/).
 
 ## What the section asks of you
 

@@ -27,7 +27,7 @@ This guide goes deeper into section 2.6, Irrecoverable debts, of Topic 2 (Introd
 
 The [irrecoverable debts and other receivables and payables study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/) shows a write-off and one change in the provision. This page follows a single business for three years, so you see a first provision, an increase and a decrease, with the ledger accounts and the extracts from the financial statements for each year. Condense it with the [irrecoverable debts revision notes](/resources/edexcel-igcse-accounting-4ac1-irrecoverable-debts-revision-notes/) and test it with the [irrecoverable debts practice questions](/resources/edexcel-igcse-accounting-4ac1-irrecoverable-debts-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.6 asks you to do
 

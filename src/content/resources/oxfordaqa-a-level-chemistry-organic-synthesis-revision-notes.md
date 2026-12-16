@@ -37,7 +37,7 @@ formula is from 3.1.2.5.
 Check yourself afterwards with the [practice questions](/resources/oxfordaqa-a-level-chemistry-organic-synthesis-practice/).
 Also see the [9620 chemistry course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable 9620 checklist](/checklists/oxfordaqa/a-level/chemistry/) and the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## What 3.3.14 asks of you
 

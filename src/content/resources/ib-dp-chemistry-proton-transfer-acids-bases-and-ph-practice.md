@@ -179,7 +179,7 @@ CH₃COOH(aq) + NO₂⁻(aq) ⇌ CH₃COO⁻(aq) + HNO₂(aq) **[3]**
 - [Study guide for this unit](/resources/ib-dp-chemistry-proton-transfer-acids-bases-and-ph/)
 - [IB DP Chemistry course hub](/boards/ib/ib-dp/chemistry/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -28,7 +28,7 @@ featured: false
 
 These notes condense **section 1.5 Trigonometry** of Pure Mathematics 1 in the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). The content is examined on **Paper 1** (1 hour 50 minutes, 75 marks), which every AS and A Level candidate takes. A scientific calculator is allowed, but exact values must be found by hand. For full explanations and worked examples, use the [study guide](/resources/a-level-maths-9709-pure-mathematics-1-trigonometry/).
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [AS 10-minute diagnostic](/practice/9709/diagnostic/as/) and the [9709 self-check bank](/practice/9709/). Exam-style questions: [trigonometry practice set](/resources/a-level-maths-9709-pure-mathematics-1-trigonometry-practice/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [AS short diagnostic](/practice/9709/diagnostic/as/) and the [9709 self-check bank](/practice/9709/). Exam-style questions: [trigonometry practice set](/resources/a-level-maths-9709-pure-mathematics-1-trigonometry-practice/).
 
 ## The five things 1.5 asks for
 

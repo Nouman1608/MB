@@ -131,7 +131,7 @@ The answers show one acceptable set of points with a [1] for each creditworthy p
 - Re-read weak sections in the [eSecurity study guide](/resources/a-level-cambridge-ict-esecurity/).
 - Related topic 1 practice on encryption: [Data Processing practice questions](/resources/a-ict-data-processing-practice/).
 - See the full course on the [course hub](/boards/cambridge/a-level/ict/) and tick off the [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

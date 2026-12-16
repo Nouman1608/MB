@@ -42,7 +42,7 @@ The energy-distribution ideas are in the
 [kinetics revision notes (3.1.6)](/resources/oxfordaqa-a-level-chemistry-kinetics-revision-notes/). The
 [course hub](/boards/oxfordaqa/a-level/chemistry/) links every topic, the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) lets you tick off each point, and the
-free [10-minute diagnostics](/diagnostics/) point you at weak areas.
+free [short diagnostics](/diagnostics/) point you at weak areas.
 
 ## Definitions
 

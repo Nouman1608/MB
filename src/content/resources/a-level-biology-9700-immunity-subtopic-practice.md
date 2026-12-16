@@ -180,7 +180,7 @@ Revise first with the [immunity study guide](/resources/a-level-biology-9700-imm
 - Try the [topic-level immunity practice questions](/resources/a-level-biology-immunity-practice/).
 - Revisit topic 10: [infectious diseases study guide](/resources/a-level-biology-9700-infectious-diseases/).
 - See the [9700 course hub](/boards/cambridge/a-level/biology/) and [printable checklist](/checklists/cambridge/a-level/biology/).
-- Take the [9700 AS diagnostic](/practice/9700/diagnostic/as/) or [all free 10-minute diagnostics](/diagnostics/).
+- Take the [9700 AS diagnostic](/practice/9700/diagnostic/as/) or [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

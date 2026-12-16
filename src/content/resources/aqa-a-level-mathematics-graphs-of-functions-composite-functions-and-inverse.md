@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide is aligned to AQA A-level Mathematics 7357, specification version 1.3 of 31 January 2018. It covers content B7 (graphs of functions) and B8 (composite and inverse functions), and builds each outcome from scratch with worked examples. The functions notation used is the specification's own: gf(x) means g(f(x)), and f⁻¹ is the inverse of f.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-practice/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-practice/) | [free short diagnostics](/diagnostics/)
 
 ## What this unit covers
 

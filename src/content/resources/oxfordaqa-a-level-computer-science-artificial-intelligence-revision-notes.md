@@ -28,7 +28,7 @@ For full explanations and longer worked examples, read the [AI study guide](/res
 
 These notes cover section **3.16 Artificial intelligence** (3.16.1 to 3.16.3) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). Everything on this page is **International A-level only**. It is assessed in Unit 4 (Advanced concepts and principles of computer science), a written paper.
 
-Links: [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [AI practice questions](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/) · [9645 exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [AI practice questions](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/) · [9645 exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/) · [free short diagnostics](/diagnostics/)
 
 ## 3.16.1 Applications of AI
 

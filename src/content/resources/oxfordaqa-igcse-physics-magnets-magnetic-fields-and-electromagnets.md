@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide follows the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.5.2 (Magnetism and electromagnetism), points a to g. The qualification is untiered. It also covers the required practical on the factors that determine the strength of an electromagnet.
 
-Related pages: [revision notes](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-practice/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [exam preparation](/resources/oxfordaqa-igcse-physics-exam-preparation/) and the [10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-practice/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [exam preparation](/resources/oxfordaqa-igcse-physics-exam-preparation/) and the [short diagnostics](/diagnostics/).
 
 ## What you need to know
 

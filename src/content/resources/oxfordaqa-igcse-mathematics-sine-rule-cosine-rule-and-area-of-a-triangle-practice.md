@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.3.2, statement G20. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.3.2, statement G20. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free short diagnostics](/diagnostics/).
 
 Give lengths and areas to 3 significant figures and angles to 1 decimal place unless a question says otherwise. Keep full calculator values until the final line.
 
@@ -160,7 +160,7 @@ Second triangle: C = 180° − 30° − 121.0° = 29.0°, c = 7 × sin 29.0° / 
 * Re-read the [revision notes](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle-revision-notes/) for the formulas and method boxes.
 * Go back to the [study guide](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle/) for any step that felt unfamiliar.
 * Visit the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and tick off statements on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+* Take the [free short diagnostics](/diagnostics/) to find your next weak spot.
 * [Book a free trial class](/trial/) if you would like a teacher to go through these questions with you.
 
 ## Frequently asked questions

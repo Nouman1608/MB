@@ -140,7 +140,7 @@ They cover sections 3.2.3 The economic climate on business and 3.2.4 Globalisati
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-business-the-economic-climate-on-business-and-globalisation-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-business-the-economic-climate-on-business-and-globalisation/).
 - Tick off the topics on the [printable checklist](/checklists/oxfordaqa/igcse/business/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

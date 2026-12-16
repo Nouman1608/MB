@@ -217,7 +217,7 @@ The estimated mean is Σfx ÷ Σf, the total of frequency × midpoint divided by
 - [Study guide for this topic](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability/)
 - [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/)
 - [Printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

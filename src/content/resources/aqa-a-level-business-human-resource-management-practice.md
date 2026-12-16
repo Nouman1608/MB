@@ -141,7 +141,7 @@ This set covers section 3.6 (Decision making to improve human resource performan
 - Revisit the [study guide](/resources/aqa-a-level-business-human-resource-management/) for worked examples.
 - Use the [revision notes](/resources/aqa-a-level-business-human-resource-management-revision-notes/) for a quick recall check.
 - Tick off the topic on the [checklist](/checklists/aqa/a-level/business/) and return to the [course hub](/boards/aqa/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/) if you want help with evaluation answers.
 
 ## Frequently asked questions

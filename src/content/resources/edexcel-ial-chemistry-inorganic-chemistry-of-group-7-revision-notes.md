@@ -34,7 +34,7 @@ explanations and worked examples, read the [Group 7 study guide](/resources/edex
 When you are ready to apply it, try the [Group 7 practice questions](/resources/edexcel-ial-chemistry-inorganic-chemistry-of-group-7-practice/).
 The [course hub](/boards/edexcel/a-level/chemistry/) links every Edexcel IAL Chemistry resource, the
 [printable checklist](/checklists/edexcel/a-level/chemistry/) has every outcome to tick, and the free
-[10-minute diagnostic](/diagnostics/) points you to gaps.
+[short diagnostic](/diagnostics/) points you to gaps.
 
 ## 8.24 Trends at a glance
 

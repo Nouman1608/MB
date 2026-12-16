@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover sections 12.01 and 12.02 of the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026): sampling, charts, time series, cumulative frequency graphs and histograms. Questions 1 to 7 are suitable for both tiers. Questions 8 to 12 are marked "(Higher tier only)" because the specification lists cumulative frequency graphs and histograms for the Higher tier only.
 
-Links: [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs/), [revision notes](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-revision-notes/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs/), [revision notes](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-revision-notes/), [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [checklist](/checklists/ocr/gcse/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -176,7 +176,7 @@ Links: [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-d
 
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-sampling-and-representing-data-with-charts-line-graphs/).
 - Tick off topics on the [checklist](/checklists/ocr/gcse/mathematics/) and visit the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

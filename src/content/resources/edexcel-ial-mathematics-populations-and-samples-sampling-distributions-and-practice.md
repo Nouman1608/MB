@@ -199,7 +199,7 @@ Scale the mean to the interval in the question first. For example, a rate of 3.2
 
 - [Revision notes](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and-revision-notes/) and [study guide](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and/)
 - [Course hub](/boards/edexcel/a-level/mathematics/) and [checklist](/checklists/edexcel/a-level/mathematics/)
-- All free [10-minute diagnostics](/diagnostics/)
+- All free [short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

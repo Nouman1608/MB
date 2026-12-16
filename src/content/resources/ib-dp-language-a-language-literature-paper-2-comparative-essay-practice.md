@@ -227,7 +227,7 @@ each work its own half of the essay is not.
 - [Paper 2 study guide](/resources/ib-dp-language-a-language-literature-paper-2-comparative-essay/)
 - [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

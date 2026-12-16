@@ -142,7 +142,7 @@ Analyse three threats that Gallowby faces in this plan. **[6]**
 
 - Review the [revision notes](/resources/ib-dp-business-management-international-marketing-hl-only-revision-notes/) and the [study guide](/resources/ib-dp-business-management-international-marketing-hl-only/).
 - Open the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Take all [free 10-minute diagnostics](/diagnostics/).
+- Take all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

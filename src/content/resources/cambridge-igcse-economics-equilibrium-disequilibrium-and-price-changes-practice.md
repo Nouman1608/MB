@@ -168,7 +168,7 @@ This set tests sections 2.5 and 2.6 of the Cambridge IGCSE Economics 0455 syllab
 - Revise from the [revision notes](/resources/cambridge-igcse-economics-equilibrium-disequilibrium-and-price-changes-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-igcse-economics-equilibrium-disequilibrium-and-price-changes/) for any weak point.
 - Check the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

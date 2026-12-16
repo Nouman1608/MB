@@ -28,7 +28,7 @@ For full explanations and longer worked examples, use the [Predicting chemical r
 
 These notes cover sub-topic **C4.1 Predicting chemical reactions** of the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification (Version 4.0, August 2026): learning outcomes C4.1a–C4.1f, mathematical learning outcome CM4.1i and the linked practical suggestions (PAG C1, C5, C7, C8). Every C4.1 statement is assessed at both tiers; none is Higher Tier only. C4.1c is marked in the specification as separate-chemistry content. Topic C4 is examined on Paper 2 (Foundation Tier) and Paper 4 (Higher Tier).
 
-When you are ready, try the [practice questions](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [J248 checklist](/checklists/ocr/gcse/chemistry/) show where C4.1 fits, and a free [10-minute diagnostic](/diagnostics/) helps you decide what to revise next.
+When you are ready, try the [practice questions](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [J248 checklist](/checklists/ocr/gcse/chemistry/) show where C4.1 fits, and a free [short diagnostic](/diagnostics/) helps you decide what to revise next.
 
 ## The one idea behind C4.1
 

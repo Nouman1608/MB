@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide is aligned to the OxfordAQA International GCSE Physics (9203) specification, version 5.2, for exams May/June 2018 onwards. It covers sections 3.1.1 (Forces and their interactions) and 3.1.2 (Motion). The qualification is untiered. After reading, use the [revision notes](/resources/oxfordaqa-igcse-physics-forces-hookes-law-vectors-and-distance-time-motion-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-physics-forces-hookes-law-vectors-and-distance-time-motion-practice/).
 
-Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [Forces and their effects overview](/resources/igcse-oxfordaqa-physics-forces-and-their-effects/), [forces revision notes](/resources/oxfordaqa-igcse-physics-forces-revision-notes/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [Forces and their effects overview](/resources/igcse-oxfordaqa-physics-forces-and-their-effects/), [forces revision notes](/resources/oxfordaqa-igcse-physics-forces-revision-notes/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

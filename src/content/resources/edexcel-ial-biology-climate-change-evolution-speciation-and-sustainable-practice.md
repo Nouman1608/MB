@@ -158,7 +158,7 @@ The values at 18 °C and 28 °C come from one experiment. The values at 14 °C a
 
 - Review the [revision notes](/resources/edexcel-ial-biology-climate-change-evolution-speciation-and-sustainable-revision-notes/) and the [study guide](/resources/edexcel-ial-biology-climate-change-evolution-speciation-and-sustainable/).
 - Visit the [course hub](/boards/edexcel/a-level/biology/) and the [checklist](/checklists/edexcel/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

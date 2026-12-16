@@ -34,7 +34,7 @@ Course links: [hub page](/boards/oxfordaqa/a-level/accounting/), plus the
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/). Follow-up pages for this topic: the
 [club accounts revision notes](/resources/oxfordaqa-a-level-accounting-clubs-and-non-profit-making-organisations-revision-notes/),
 the [club accounts practice set](/resources/oxfordaqa-a-level-accounting-clubs-and-non-profit-making-organisations-practice/)
-and, to find weak spots across the course, the free [10-minute diagnostics](/diagnostics/).
+and, to find weak spots across the course, the free [short diagnostics](/diagnostics/).
 You will reuse statement layouts from
 [the sole trader topic](/resources/oxfordaqa-a-level-accounting-preparation-of-financial-statements-of-sole/)
 plus the missing-figure technique from

@@ -263,7 +263,7 @@ Work out the height as a fraction of the total, such as 0.9 × n for the 90th pe
 
 ## More on this topic
 
-Try the [practice questions](/resources/cambridge-o-level-mathematics-scatter-diagrams-correlation-and-cumulative-frequency-practice/), then check your overall readiness with the [free 10-minute diagnostics](/diagnostics/). The [O Level Mathematics past papers page](/resources/cambridge-o-level-mathematics-4024-past-papers/) shows where to find official papers.
+Try the [practice questions](/resources/cambridge-o-level-mathematics-scatter-diagrams-correlation-and-cumulative-frequency-practice/), then check your overall readiness with the [free short diagnostics](/diagnostics/). The [O Level Mathematics past papers page](/resources/cambridge-o-level-mathematics-4024-past-papers/) shows where to find official papers.
 
 ## Official syllabus
 

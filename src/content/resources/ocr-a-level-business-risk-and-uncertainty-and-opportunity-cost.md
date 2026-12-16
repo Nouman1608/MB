@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide teaches the Risk and uncertainty and Opportunity cost content (numbered 1.7 and 1.8 on this site; the specification itself does not number them) of the OCR A Level Business specification (H431, Version 2.1, January 2026), both part of the Business objectives and strategic decisions area. It follows the wording of the learning outcomes in the specification. The qualification has three components, each a two-hour written paper. See the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the printable [checklist](/checklists/ocr/a-level/business/).
 
-Wider context is in the [area study guide](/resources/ocr-a-level-business-objectives-and-strategic-decisions/) and [area revision notes](/resources/a-business-strategy-revision-notes/). For this unit, use the [quick revision notes](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-revision-notes/) and the [practice questions](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-practice/). Not sure where you stand? Try a [free 10-minute diagnostic](/diagnostics/).
+Wider context is in the [area study guide](/resources/ocr-a-level-business-objectives-and-strategic-decisions/) and [area revision notes](/resources/a-business-strategy-revision-notes/). For this unit, use the [quick revision notes](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-revision-notes/) and the [practice questions](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-practice/). Not sure where you stand? Try a [free short diagnostic](/diagnostics/).
 
 ## What you must be able to do
 

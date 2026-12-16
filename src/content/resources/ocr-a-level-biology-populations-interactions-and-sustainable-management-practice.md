@@ -178,7 +178,7 @@ These questions cover outcomes 6.3.2(a) to 6.3.2(e), Populations and sustainabil
 
 - Review the [revision notes](/resources/ocr-a-level-biology-populations-interactions-and-sustainable-management-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-populations-interactions-and-sustainable-management/).
 - Go to the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

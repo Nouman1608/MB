@@ -267,7 +267,7 @@ Apply each point to the business in the question, such as its credit customers o
 - [Study guide](/resources/aqa-a-level-accounting-accounting-for-organisations-with-incomplete-records/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [7127 checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

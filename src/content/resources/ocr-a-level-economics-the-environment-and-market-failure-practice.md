@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the topic **Environment** in Component 1, Microeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. All data are invented and illustrative. Teaching is in the [study guide](/resources/ocr-a-level-economics-the-environment-and-market-failure/) and the [revision notes](/resources/ocr-a-level-economics-the-environment-and-market-failure-revision-notes/). See the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover the topic **Environment** in Component 1, Microeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. All data are invented and illustrative. Teaching is in the [study guide](/resources/ocr-a-level-economics-the-environment-and-market-failure/) and the [revision notes](/resources/ocr-a-level-economics-the-environment-and-market-failure-revision-notes/). See the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -178,7 +178,7 @@ Weigh both sides rather than saying growth must harm or must help. Growth harms 
 - Re-read the [study guide](/resources/ocr-a-level-economics-the-environment-and-market-failure/) on any weak area.
 - Use the [revision notes](/resources/ocr-a-level-economics-the-environment-and-market-failure-revision-notes/) for a final check.
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

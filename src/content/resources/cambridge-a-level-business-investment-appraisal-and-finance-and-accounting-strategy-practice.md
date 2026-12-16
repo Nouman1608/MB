@@ -141,7 +141,7 @@ Evaluate which project the vineyard should choose. **[10]**
 
 - Return to the [revision notes](/resources/cambridge-a-level-business-investment-appraisal-and-finance-and-accounting-strategy-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-investment-appraisal-and-finance-and-accounting-strategy/).
 - Check coverage on the [checklist](/checklists/cambridge/a-level/business/) and the [course hub](/boards/cambridge/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -31,7 +31,7 @@ here is A-level only, and the section lists no required practical. It is examine
 A-level, and A-level Paper 3 can test any content.
 
 Links to the revision notes, practice questions, course hub, checklist and
-[free 10-minute diagnostics](/diagnostics/) are at the end of this guide.
+[free short diagnostics](/diagnostics/) are at the end of this guide.
 
 ## What this section covers
 
@@ -363,7 +363,7 @@ If one carbon of the C=C double bond carries two identical groups, there are no 
 - [Introduction to organic chemistry revision notes](/resources/aqa-a-level-chemistry-introduction-to-organic-chemistry-revision-notes/)
 - [Introduction to organic chemistry practice questions](/resources/aqa-a-level-chemistry-introduction-to-organic-chemistry-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/) and [printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

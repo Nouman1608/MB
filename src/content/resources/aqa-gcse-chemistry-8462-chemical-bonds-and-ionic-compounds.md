@@ -328,7 +328,7 @@ A giant structure is a lattice that continues in all directions with no separate
 - [Chemical bonds and ionic compounds revision notes](/resources/aqa-gcse-chemistry-8462-chemical-bonds-and-ionic-compounds-revision-notes/)
 - [Chemical bonds and ionic compounds practice questions](/resources/aqa-gcse-chemistry-8462-chemical-bonds-and-ionic-compounds-practice/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/) and [printable checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

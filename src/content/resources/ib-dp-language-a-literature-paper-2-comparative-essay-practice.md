@@ -215,7 +215,7 @@ reader learns" [1].
 - Full method: [Paper 2 study guide](/resources/ib-dp-language-a-literature-paper-2-comparative-essay/)
 - Course hub: [IB DP Language A: Literature](/boards/ib/ib-dp/language-a-literature/)
 - Checklist: [printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

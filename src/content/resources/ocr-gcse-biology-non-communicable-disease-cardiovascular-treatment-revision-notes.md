@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-Quick recall for statements B6.3r to B6.3u of OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. None of these statements is in bold, so they apply to both tiers. For full explanations use the [study guide](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment/), then test yourself with the [practice questions](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment-practice/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [printable checklist](/checklists/ocr/gcse/biology/) | [free 10-minute diagnostics](/diagnostics/).
+Quick recall for statements B6.3r to B6.3u of OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. None of these statements is in bold, so they apply to both tiers. For full explanations use the [study guide](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment/), then test yourself with the [practice questions](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment-practice/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [printable checklist](/checklists/ocr/gcse/biology/) | [free short diagnostics](/diagnostics/).
 
 ## B6.3r: multifactorial non-communicable diseases
 

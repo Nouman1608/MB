@@ -176,7 +176,7 @@ As the wage rises, the substitution effect encourages more work, but the income 
 
 - Recall with the [revision notes](/resources/ocr-a-level-economics-supply-of-labour-economic-rent-and-wage-determination-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-economics-supply-of-labour-economic-rent-and-wage-determination/).
 - Course pages: the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

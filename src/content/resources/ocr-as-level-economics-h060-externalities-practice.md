@@ -141,4 +141,4 @@ Yes. The market ignores the external benefit, so it produces or consumes too lit
 
 - Re-read the [externalities study guide](/resources/ocr-as-level-economics-h060-externalities/).
 - Move on to [government intervention](/resources/ocr-as-level-economics-h060-alternative-methods-of-government-intervention/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

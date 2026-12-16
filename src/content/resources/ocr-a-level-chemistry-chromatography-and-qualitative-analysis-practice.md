@@ -170,7 +170,7 @@ The cleaning solution is diluted by a factor of 10 and injected under the same c
 - Relearn anything you missed: [study guide](/resources/ocr-a-level-chemistry-chromatography-and-qualitative-analysis/)
 - PAG skills in context: [Practical skills for the Practical Endorsement](/resources/ocr-a-level-chemistry-practical-skills-practical-endorsement/)
 - The rest of the course: [OCR chemistry hub](/boards/ocr/a-level/chemistry/) and [printable checklist](/checklists/ocr/a-level/chemistry/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Book a free trial class: [/trial/](/trial/)
 
 ## Frequently asked questions

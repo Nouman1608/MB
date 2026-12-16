@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers parametric equations of curves for OCR A Level Mathematics A (H240), using the OCR specification Version 3.1 (August 2026). It teaches content statements 1.03g and 1.03h in Pure Mathematics section 1.03, Coordinate Geometry in the x–y Plane. Both statements sit in the Stage 2 column, so they are **A Level only** and are not part of the common Stage 1 content shared with AS Level (H230).
 
-Differentiating parametric equations is a separate statement (1.07s) and is not taught here. Use the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) to find the rest of the course, and the [printable checklist](/checklists/ocr/a-level/mathematics/) to tick off what you can do. When you finish, try the [revision notes](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-revision-notes/) and the [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/), or take a [free 10-minute diagnostic](/diagnostics/) first.
+Differentiating parametric equations is a separate statement (1.07s) and is not taught here. Use the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) to find the rest of the course, and the [printable checklist](/checklists/ocr/a-level/mathematics/) to tick off what you can do. When you finish, try the [revision notes](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-revision-notes/) and the [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/), or take a [free short diagnostic](/diagnostics/) first.
 
 ## What you must be able to do
 
@@ -284,7 +284,7 @@ Treat y as a function of t, find the t-value of its maximum, for example by comp
 
 ## More on this topic
 
-Check you can do each skill without notes, then use the [revision notes](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-revision-notes/) to memorise the methods. The [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/) have full worked answers. For the wider Pure Mathematics course, see [OCR A Level Mathematics: Pure Mathematics](/resources/ocr-a-level-mathematics-pure-mathematics/) and the [pure practice set](/resources/ocr-a-level-mathematics-pure-practice/). A [free 10-minute diagnostic](/diagnostics/) shows which topic to revise next.
+Check you can do each skill without notes, then use the [revision notes](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-revision-notes/) to memorise the methods. The [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/) have full worked answers. For the wider Pure Mathematics course, see [OCR A Level Mathematics: Pure Mathematics](/resources/ocr-a-level-mathematics-pure-mathematics/) and the [pure practice set](/resources/ocr-a-level-mathematics-pure-practice/). A [free short diagnostic](/diagnostics/) shows which topic to revise next.
 
 ## Official syllabus
 

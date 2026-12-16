@@ -52,7 +52,7 @@ featured: false
 
 These notes condense **Pure Mathematics 3**, topic 3 of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4), sections 3.1 to 3.9. The content is examined only on **Paper 3** (1 hour 50 minutes, 75 marks), which is A Level only. Paper 1 knowledge is assumed. For full explanations and worked examples, read the [Pure Mathematics 3 study guide](/resources/a-level-maths-9709-pure-mathematics-3/) first.
 
-Practise with [Pure 3 algebra and calculus questions](/resources/a-level-mathematics-pure-3-algebra-calculus-practice/) and [Pure 3 trigonometry, vectors and complex numbers questions](/resources/a-level-mathematics-pure-3-trig-vectors-complex-practice/). Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Checklist: [9709 printable checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [A Level 10-minute diagnostic](/practice/9709/diagnostic/a-level/).
+Practise with [Pure 3 algebra and calculus questions](/resources/a-level-mathematics-pure-3-algebra-calculus-practice/) and [Pure 3 trigonometry, vectors and complex numbers questions](/resources/a-level-mathematics-pure-3-trig-vectors-complex-practice/). Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Checklist: [9709 printable checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [A Level short diagnostic](/practice/9709/diagnostic/a-level/).
 
 ## Formula table
 

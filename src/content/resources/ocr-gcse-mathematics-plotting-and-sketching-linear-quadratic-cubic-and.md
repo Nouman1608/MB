@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide is aligned to the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). It covers 7.01a (x- and y-coordinates), 7.01b (using a table of values to plot graphs) and 7.01c (recognising and sketching polynomial and reciprocal graphs). Most of it is assessed at both tiers. Solving quadratics with the quadratic formula or by completing the square, and sketching a quadratic with its turning point found by completing the square, are **Higher tier only**. Exponential graphs, straight-line gradient work and circles are covered in other units.
 
-Related pages: the [revision notes](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-revision-notes/), the [practice questions](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/).
+Related pages: the [revision notes](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-revision-notes/), the [practice questions](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -203,7 +203,7 @@ Contribution = 28,800 + 21,600 + 23,400 = 73,800 [1]; profit = 73,800 − 52,000
 - [Study guide](/resources/oxfordaqa-a-level-accounting-marginal-costing/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

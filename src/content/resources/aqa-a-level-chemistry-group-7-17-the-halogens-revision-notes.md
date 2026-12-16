@@ -34,7 +34,7 @@ For full explanations and worked examples, read the [halogens study guide](/reso
 first. Then test yourself with the [halogens practice questions](/resources/aqa-a-level-chemistry-group-7-17-the-halogens-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. The
-[free 10-minute diagnostics](/diagnostics/) help you find weak spots. For redox basics, see the
+[free short diagnostics](/diagnostics/) help you find weak spots. For redox basics, see the
 [redox revision notes](/resources/aqa-a-level-chemistry-oxidation-reduction-and-redox-equations-revision-notes/).
 
 ## Trends down Group 7 (3.2.3.1)

@@ -167,7 +167,7 @@ Use the figures, weigh both sides including drawbacks, and justify the decision.
 
 - Review the [revision notes](/resources/cambridge-a-level-accounting-computerised-accounting-systems-revision-notes/) and the [study guide](/resources/cambridge-a-level-accounting-computerised-accounting-systems/).
 - Use the [course hub](/boards/cambridge/a-level/accounting/) and the [checklist](/checklists/cambridge/a-level/accounting/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.5.2 (Magnetism and electromagnetism), including the required practical on electromagnets.
 
-Links: [study guide](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets/), [revision notes](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets/), [revision notes](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -139,7 +139,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-
 
 - Re-read the [study guide](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets/) and the [revision notes](/resources/oxfordaqa-igcse-physics-magnets-magnetic-fields-and-electromagnets-revision-notes/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/igcse/physics/) and return to the [course hub](/boards/oxfordaqa/igcse/physics/).
-- Take all free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Take all free short diagnostics at [diagnostics](/diagnostics/).
 - Book a free trial class at [trial](/trial/).
 
 ## Frequently asked questions

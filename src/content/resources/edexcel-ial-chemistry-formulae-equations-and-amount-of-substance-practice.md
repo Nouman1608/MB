@@ -39,7 +39,7 @@ Structure, Bonding and Introduction to Organic Chemistry (IAS). Learn the conten
 [revision notes](/resources/edexcel-ial-chemistry-formulae-equations-and-amount-of-substance-revision-notes/).
 The [course hub](/boards/edexcel/a-level/chemistry/) and the
 [printable checklist](/checklists/edexcel/a-level/chemistry/) list the rest of the course, and the free
-[10-minute diagnostics](/diagnostics/) help you find weak areas.
+[short diagnostics](/diagnostics/) help you find weak areas.
 
 **Use these values:** H 1.0, C 12.0, O 16.0, Na 23.0, Al 27.0, S 32.1, Cl 35.5, Ca 40.1, Fe 55.8, Zn 65.4,
 Ba 137.3. L = 6.02 × 10²³ mol⁻¹. R = 8.31 J mol⁻¹ K⁻¹. Molar volume at room temperature and pressure
@@ -207,7 +207,7 @@ metal is present than weighed and the start of the reaction is delayed [1].
 - [Atomic structure practice](/resources/edexcel-a-level-chemistry-atomic-structure-practice/)
 - [Edexcel IAL Chemistry course hub](/boards/edexcel/a-level/chemistry/)
 - [Printable checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

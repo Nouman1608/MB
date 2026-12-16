@@ -169,7 +169,7 @@ Say which curve moves and why, then give both the new price and the new quantity
 
 - Revisit the [study guide](/resources/ocr-gcse-economics-supply-price-elasticity-of-supply-and-price/) and [revision notes](/resources/ocr-gcse-economics-supply-price-elasticity-of-supply-and-price-revision-notes/).
 - Mark sections 2.3 and 2.4 on the [checklist](/checklists/ocr/gcse/economics/) and browse the wider [course hub](/boards/ocr/gcse/economics/).
-- Try a free [10-minute diagnostic](/diagnostics/) next.
+- Try a free [short diagnostic](/diagnostics/) next.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

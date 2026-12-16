@@ -162,7 +162,7 @@ Explain the chain: with many firms selling similar products, rivals undercut eac
 
 - Re-read the [revision notes](/resources/cambridge-o-level-economics-trade-unions-factor-demand-labour-and-capital-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-trade-unions-factor-demand-labour-and-capital/).
 - Return to the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and tick off the [checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

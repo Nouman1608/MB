@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This set covers Topic 4, section 4.5, Financial statements of a manufacturer, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016: the three kinds of inventory and the manufacturing account showing prime cost, total cost and production cost. All amounts are in dollars and all businesses are invented. Questions 9 to 11 build on the earlier skills.
 
-Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [study guide](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer/), [revision notes](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer-revision-notes/) and the free [10-minute diagnostics](/diagnostics/).
+Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [study guide](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer/), [revision notes](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer-revision-notes/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -201,7 +201,7 @@ Production cost brought from the manufacturing account with the finished goods a
 - Revise the formulas in the [revision notes](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/edexcel-igcse-accounting-financial-statements-of-a-manufacturer/).
 - Open the [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/) and tick off topics on the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

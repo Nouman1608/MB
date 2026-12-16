@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover topics 1.1 to 1.4 of Unit P3 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics specification, Issue 3 (April 2019). The specification lists P3 as compulsory for IAL Mathematics and IAL Pure Mathematics, with IAS weighting N/A. Read the [study guide](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph/) first, or use the [revision notes](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph-revision-notes/). Course pages: the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). Find weak topics with the [free 10-minute diagnostics](/diagnostics/).
+These questions cover topics 1.1 to 1.4 of Unit P3 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics specification, Issue 3 (April 2019). The specification lists P3 as compulsory for IAL Mathematics and IAL Pure Mathematics, with IAS weighting N/A. Read the [study guide](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph/) first, or use the [revision notes](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph-revision-notes/). Course pages: the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). Find weak topics with the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -168,7 +168,7 @@ Topics 1.1 to 1.4 of Unit P3 in Pearson Edexcel International A Level Mathematic
 - Revisit the [revision notes](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph-revision-notes/) for any question you lost marks on.
 - Go back to the relevant section of the [study guide](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph/).
 - Tick off topics on the [printable checklist](/checklists/edexcel/a-level/mathematics/) and see the [course hub](/boards/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to compare topics.
+- Take the [free short diagnostics](/diagnostics/) to compare topics.
 - Want a teacher to go through your working? [Book a free trial class](/trial/).
 
 ## Official syllabus

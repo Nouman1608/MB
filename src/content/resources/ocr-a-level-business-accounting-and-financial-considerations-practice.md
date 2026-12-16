@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover topic 6, Accounting and financial considerations, in OCR A Level Business H431 (Version 2.1, January 2026; final assessment summer 2027). Every business named here is invented. Begin with the [study guide](/resources/ocr-a-level-business-accounting-and-financial-considerations/) and [revision notes](/resources/ocr-a-level-business-accounting-and-financial-considerations-revision-notes/). Related: [measures of performance](/resources/ocr-a-level-business-measures-of-performance-financial-and-non-financial/), [course hub](/boards/ocr/a-level/business/), [checklist](/checklists/ocr/a-level/business/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover topic 6, Accounting and financial considerations, in OCR A Level Business H431 (Version 2.1, January 2026; final assessment summer 2027). Every business named here is invented. Begin with the [study guide](/resources/ocr-a-level-business-accounting-and-financial-considerations/) and [revision notes](/resources/ocr-a-level-business-accounting-and-financial-considerations-revision-notes/). Related: [measures of performance](/resources/ocr-a-level-business-measures-of-performance-financial-and-non-financial/), [course hub](/boards/ocr/a-level/business/), [checklist](/checklists/ocr/a-level/business/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -165,7 +165,7 @@ Make a reasoned choice that uses the case figures, such as interest cover and ge
 - [Revision notes](/resources/ocr-a-level-business-accounting-and-financial-considerations-revision-notes/)
 - [Study guide](/resources/ocr-a-level-business-accounting-and-financial-considerations/)
 - [OCR A Level Business hub](/boards/ocr/a-level/business/) and [checklist](/checklists/ocr/a-level/business/)
-- All free [10-minute diagnostics](/diagnostics/)
+- All free [short diagnostics](/diagnostics/)
 - Book a free trial class: [trial](/trial/)
 
 ## Official syllabus

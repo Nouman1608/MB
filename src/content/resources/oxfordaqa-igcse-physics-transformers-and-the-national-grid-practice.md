@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow section 3.6.2 (electricity transmission and distribution) of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. Treat every transformer as 100% efficient unless a question says otherwise.
 
-Links: [study guide](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid/), [revision notes](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid/), [revision notes](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -133,7 +133,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-physics-transformers-and-the-nat
 - Re-read the [study guide](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid/) for any question you missed.
 - Condense it with the [revision notes](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid-revision-notes/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/igcse/physics/) and browse the [course hub](/boards/oxfordaqa/igcse/physics/).
-- Take one of the [all free 10-minute diagnostics](/diagnostics/).
+- Take one of the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

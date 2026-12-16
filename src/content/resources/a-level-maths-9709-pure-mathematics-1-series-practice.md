@@ -182,7 +182,7 @@ Expand the harder bracket up to the power you need, then add every product of te
 - [Series study guide](/resources/a-level-maths-9709-pure-mathematics-1-series/)
 - [Pure Mathematics 1 mixed practice](/resources/a-level-mathematics-pure-1-mixed-practice/) for series alongside other Paper 1 topics
 - [9709 course hub](/boards/cambridge/a-level/mathematics/) and [printable checklist](/checklists/cambridge/a-level/mathematics/)
-- [9709 AS diagnostic](/practice/9709/diagnostic/as/) and [all free 10-minute diagnostics](/diagnostics/)
+- [9709 AS diagnostic](/practice/9709/diagnostic/as/) and [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

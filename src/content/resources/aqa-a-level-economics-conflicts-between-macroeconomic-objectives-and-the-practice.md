@@ -162,7 +162,7 @@ They practise the sub-section on possible conflicts between macroeconomic policy
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-conflicts-between-macroeconomic-objectives-and-the-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-conflicts-between-macroeconomic-objectives-and-the/).
 - Open the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

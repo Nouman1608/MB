@@ -157,7 +157,7 @@ They cover the human resources topic, sections 3.2.2.1 to 3.2.2.5, of OxfordAQA 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-business-human-resources/) for any section you found hard.
 - Try the [marketing practice questions](/resources/oxfordaqa-a-level-business-marketing-practice/) and the [exam preparation page](/resources/oxfordaqa-a-level-business-exam-preparation/).
 - Return to the [course hub](/boards/oxfordaqa/a-level/business/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/a-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

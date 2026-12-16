@@ -142,4 +142,4 @@ No. A recession needs real GDP itself to fall. If growth falls from 3% to 1%, ou
 
 - Re-read the [economic growth study guide](/resources/ocr-as-level-economics-h060-economic-growth/).
 - Move on to [employment and unemployment](/resources/ocr-as-level-economics-h060-employment-unemployment/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

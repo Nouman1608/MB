@@ -41,7 +41,7 @@ For a condensed version, open the [periodicity revision notes](/resources/oxford
 To test yourself, work through the [periodicity practice questions](/resources/oxfordaqa-a-level-chemistry-periodicity-practice/).
 Other 9620 topics sit on the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/),
 and you can track each point with the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/). Not sure
-where you stand? A free [10-minute diagnostic](/diagnostics/) will show you.
+where you stand? A free [short diagnostic](/diagnostics/) will show you.
 
 Background you need: sub-shells and ionisation energy from [atomic structure](/resources/oxfordaqa-a-level-chemistry-atomic-structure/),
 crystal structures from [bonding and structure](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/),

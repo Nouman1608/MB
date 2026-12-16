@@ -132,7 +132,7 @@ These questions cover section 2.5, Organizational (corporate) culture, of the IB
 
 - Review the [revision notes](/resources/ib-dp-business-management-organizational-corporate-culture-hl-only-revision-notes/) and the [study guide](/resources/ib-dp-business-management-organizational-corporate-culture-hl-only/).
 - Open the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Take all [free 10-minute diagnostics](/diagnostics/).
+- Take all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

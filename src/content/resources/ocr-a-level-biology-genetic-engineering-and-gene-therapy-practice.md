@@ -166,7 +166,7 @@ These questions cover OCR A Level Biology A (H420), Version 4.1 (April 2026), mo
 
 - Review the facts with the [revision notes](/resources/ocr-a-level-biology-genetic-engineering-and-gene-therapy-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-genetic-engineering-and-gene-therapy/).
 - Go to the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take [all free short diagnostics](/diagnostics/) to find your weakest topics.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -142,7 +142,7 @@ These questions cover sections 3.1.1, 3.1.2 and 3.2.1 of the Cambridge IGCSE Eco
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-money-banking-and-household-spending-saving-and-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-money-banking-and-household-spending-saving-and/).
 - Go to the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

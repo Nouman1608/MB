@@ -150,7 +150,7 @@ Setting for most questions: Country T uses the tarn and Country V uses the vesk.
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-foreign-exchange-rates-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-foreign-exchange-rates/).
 - Visit the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off outcomes on the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

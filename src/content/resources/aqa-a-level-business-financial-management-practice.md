@@ -156,7 +156,7 @@ These questions cover section 3.5, Decision making to improve financial performa
 - [Study guide](/resources/aqa-a-level-business-financial-management/)
 - [A-level business hub](/boards/aqa/a-level/business/)
 - [Printable checklist](/checklists/aqa/a-level/business/)
-- All free 10-minute diagnostics: [/diagnostics/](/diagnostics/)
+- All free short diagnostics: [/diagnostics/](/diagnostics/)
 - Book a free trial class: [/trial/](/trial/)
 
 ## Frequently asked questions

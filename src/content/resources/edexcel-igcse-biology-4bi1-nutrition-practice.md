@@ -214,7 +214,7 @@ Also accept, as an alternative to any one point: a lacteal absorbs fatty acids a
 - Rework anything you missed with the [nutrition study guide](/resources/edexcel-igcse-biology-4bi1-nutrition/).
 - Practise enzymes and food tests with the [cell structure practice](/resources/edexcel-igcse-biology-cell-structure-practice/).
 - Course hub: [4BI1 Biology](/boards/edexcel/igcse/biology/) and the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

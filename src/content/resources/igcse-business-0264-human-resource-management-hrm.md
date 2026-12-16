@@ -231,7 +231,7 @@ Sundell Cycles takes on six new assembly workers. Induction takes 4 hours each, 
 
 ## More on this topic
 
-Work through the [revision notes](/resources/igcse-business-0264-human-resource-management-hrm-revision-notes/), then try the [practice questions](/resources/igcse-business-0264-human-resource-management-hrm-practice/). Check your coverage on the [printable checklist](/checklists/cambridge/igcse/business/), and take a [free 10-minute diagnostic](/diagnostics/).
+Work through the [revision notes](/resources/igcse-business-0264-human-resource-management-hrm-revision-notes/), then try the [practice questions](/resources/igcse-business-0264-human-resource-management-hrm-practice/). Check your coverage on the [printable checklist](/checklists/cambridge/igcse/business/), and take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -53,7 +53,7 @@ Learn the content first from the [alkanes study guide](/resources/oxfordaqa-a-le
 and the [alkanes revision notes](/resources/oxfordaqa-a-level-chemistry-alkanes-revision-notes/). See also the
 [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free
-[10-minute diagnostic](/diagnostics/). Flue-gas masses are practised in the
+[short diagnostic](/diagnostics/). Flue-gas masses are practised in the
 [Group 2 practice questions](/resources/oxfordaqa-a-level-chemistry-group-2-the-alkaline-earth-metals-practice/).
 
 Data where needed: gas constant R = 8.31 J K⁻¹ mol⁻¹; relative atomic masses H 1.0, C 12.0, O 16.0,
@@ -237,7 +237,7 @@ end.
 - [Amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -220,7 +220,7 @@ Non-current assets, carrying value $104,400 [2]; net trade receivables $7,500 [1
 
 - Revise with the [revision notes](/resources/igcse-accounting-financial-statements-of-limited-companies-revision-notes/) and [study guide](/resources/igcse-accounting-financial-statements-of-limited-companies/).
 - Use the [course hub](/boards/cambridge/igcse/accounting/) and [checklist](/checklists/cambridge/igcse/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

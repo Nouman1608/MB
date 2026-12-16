@@ -159,7 +159,7 @@ All four sources describe **Norland**, a fictional country. All names and figure
 - [Peace and conflict practice](/resources/ib-dp-global-politics-peace-conflict-practice/) and [Rights and justice practice](/resources/ib-dp-global-politics-rights-justice-practice/)
 - [Global Politics course hub](/boards/ib/ib-dp/global-politics/)
 - [Printable checklist](/checklists/ib/ib-dp/global-politics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -173,7 +173,7 @@ MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O **[5]**
 - Relearn: [study guide](/resources/ocr-a-level-chemistry-redox-and-electrode-potentials/)
 - Course hub: [OCR A Level chemistry](/boards/ocr/a-level/chemistry/)
 - Track progress: [printable checklist](/checklists/ocr/a-level/chemistry/)
-- Test yourself: [all free 10-minute diagnostics](/diagnostics/)
+- Test yourself: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

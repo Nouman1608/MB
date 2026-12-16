@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 This study guide covers **topic 18, Mail merge** (section 18.1) of the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3). It is **A Level only** content. The syllabus bases Paper 3 (Advanced Theory) questions on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21, so you can meet mail merge in **both** the theory paper and the practical paper.
 
-The syllabus names no software, and the way fields are typed differs between word processors, so learn the purpose and logic of each feature. Use this guide with the [revision notes](/resources/a-level-cambridge-ict-mail-merge-revision-notes/) and the [practice questions](/resources/a-level-cambridge-ict-mail-merge-practice/). The course hub is [Cambridge A Level IT](/boards/cambridge/a-level/ict/), and the [printable 9626 checklist](/checklists/cambridge/a-level/ict/) lists every outcome. Find your gaps with a [free 10-minute diagnostic](/diagnostics/).
+The syllabus names no software, and the way fields are typed differs between word processors, so learn the purpose and logic of each feature. Use this guide with the [revision notes](/resources/a-level-cambridge-ict-mail-merge-revision-notes/) and the [practice questions](/resources/a-level-cambridge-ict-mail-merge-practice/). The course hub is [Cambridge A Level IT](/boards/cambridge/a-level/ict/), and the [printable 9626 checklist](/checklists/cambridge/a-level/ict/) lists every outcome. Find your gaps with a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

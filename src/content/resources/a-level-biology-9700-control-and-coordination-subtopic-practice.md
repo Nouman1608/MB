@@ -153,7 +153,7 @@ They differ from the topic-level practice set; related pages are under Next step
 - [Topic-level control and coordination practice set](/resources/a-level-biology-control-and-coordination-practice/)
 - [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - [Printable Biology checklist](/checklists/cambridge/a-level/biology/)
-- [A Level Biology 9700 diagnostic](/practice/9700/diagnostic/a-level/), or [all free 10-minute diagnostics](/diagnostics/)
+- [A Level Biology 9700 diagnostic](/practice/9700/diagnostic/a-level/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 2.1.2 c (Supply-side policy) and 2.1.3 a (trade-offs between macroeconomic objectives) of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026. The specification has a single tier of entry. All data are invented and the countries and firms are fictional.
 
-Links: [study guide](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives/), [revision notes](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-revision-notes/), [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives/), [revision notes](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-revision-notes/), [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -157,7 +157,7 @@ A chain from what the government does, to how firms or workers respond, to the e
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives/).
 - Visit the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and tick off the [checklist](/checklists/edexcel/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

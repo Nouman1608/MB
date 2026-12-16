@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 These notes condense section 3.6.2 (electricity transmission and distribution) of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. For full explanations read the [study guide](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid/), then test yourself with the [practice questions](/resources/oxfordaqa-igcse-physics-transformers-and-the-national-grid-practice/).
 
-Other useful pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [10-minute diagnostics](/diagnostics/) and the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
+Other useful pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [short diagnostics](/diagnostics/) and the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
 
 ## The system in one line
 

@@ -261,7 +261,7 @@ Substitutes are goods that can be used in place of each other, such as tea and c
 
 ## More on this topic
 
-Test yourself with the [practice questions](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-practice/), then use the [revision notes](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-revision-notes/) in the last weeks. The [free 10-minute diagnostics](/diagnostics/) show where to focus.
+Test yourself with the [practice questions](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-practice/), then use the [revision notes](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-revision-notes/) in the last weeks. The [free short diagnostics](/diagnostics/) show where to focus.
 
 ## Official syllabus
 

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the IB *Physics guide*, first assessment 2025, topic B.4 (first half: first law, work, internal energy and gas processes). All of B.4 is additional higher level, so every question is HL only. Entropy, the second law and heat engines are in a separate unit. Where needed use R = 8.31 J mol⁻¹ K⁻¹. All gases are monatomic ideal gases.
 
-Revise first with the [study guide](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work/) and the [revision notes](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work-revision-notes/). The course page is [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For a quick check of your level, try the [free 10-minute diagnostics](/diagnostics/).
+Revise first with the [study guide](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work/) and the [revision notes](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work-revision-notes/). The course page is [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For a quick check of your level, try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -165,7 +165,7 @@ Revise first with the [study guide](/resources/ib-dp-physics-first-law-of-thermo
 
 - Review the [revision notes](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work-revision-notes/) and the [study guide](/resources/ib-dp-physics-first-law-of-thermodynamics-gas-processes-and-work/).
 - Go to the [IB DP Physics course page](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - Book a [free trial class](/trial/) for help with thermodynamics.
 
 ## Frequently asked questions

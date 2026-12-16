@@ -158,7 +158,7 @@ Explain the trend in boiling point from HCl to HI, and why HF has the highest bo
 ## More on this topic
 
 - [Revision notes and quick self-test](/resources/ocr-a-level-chemistry-bonding-and-structure-revision-notes/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 - [Bonding and structure study guide](/resources/ocr-a-level-chemistry-bonding-and-structure/)
 - [Every OCR A Level Chemistry page, on the course hub](/boards/ocr/a-level/chemistry/)

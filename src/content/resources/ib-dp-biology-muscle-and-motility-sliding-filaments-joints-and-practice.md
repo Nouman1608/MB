@@ -184,7 +184,7 @@ These questions cover section B3.3 (Muscle and motility) of the IB *Biology guid
 - Review the [revision notes](/resources/ib-dp-biology-muscle-and-motility-sliding-filaments-joints-and-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-biology-muscle-and-motility-sliding-filaments-joints-and/).
 - Return to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick off the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

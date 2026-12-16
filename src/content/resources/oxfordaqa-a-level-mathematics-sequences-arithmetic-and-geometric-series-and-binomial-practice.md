@@ -127,7 +127,7 @@ Learn the content first from the [study guide](/resources/oxfordaqa-a-level-math
 - Review the formulae in the [revision notes](/resources/oxfordaqa-a-level-mathematics-sequences-arithmetic-and-geometric-series-and-binomial-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/oxfordaqa-a-level-mathematics-sequences-arithmetic-and-geometric-series-and-binomial/).
 - Check progress against the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find the next topic to work on.
+- Take the [free short diagnostics](/diagnostics/) to find the next topic to work on.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

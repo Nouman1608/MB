@@ -206,7 +206,7 @@ For √(a² − x²) try x = a sin θ, and use cos²θ = ½(1 + cos 2θ).
 - Giving the trapezium estimate without saying whether it is an over- or underestimate, or without a reason.
 - Giving an exact answer as a rounded decimal when the question asks for an exact value.
 
-Take a [free 10-minute diagnostic](/diagnostics/) to see which method needs more work.
+Take a [free short diagnostic](/diagnostics/) to see which method needs more work.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/mathematics-integration--07-substitution-limits.webp" width="900" height="940" alt="The area under y = x√(2x − 1) from x = 1 to 5 is 428/15. After u = 2x − 1 the integrand is ¼(u + 1)√u with limits 1 and 9, and the area is again 428/15. Converting the limits keeps the value unchanged." loading="lazy">

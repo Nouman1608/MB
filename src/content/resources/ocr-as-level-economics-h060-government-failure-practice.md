@@ -137,4 +137,4 @@ Price controls carry a high risk because they stop prices from rationing goods, 
 
 - Re-read the [government failure study guide](/resources/ocr-as-level-economics-h060-government-failure/).
 - Review [alternative methods of government intervention](/resources/ocr-as-level-economics-h060-alternative-methods-of-government-intervention/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

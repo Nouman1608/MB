@@ -141,7 +141,7 @@ Subtract the old value from the new value, divide by the old value and multiply 
 
 - Review the [revision notes](/resources/ocr-gcse-economics-why-countries-trade-free-trade-agreements-and-the-revision-notes/) and the [study guide](/resources/ocr-gcse-economics-why-countries-trade-free-trade-agreements-and-the/).
 - Go to the [OCR GCSE Economics course page](/boards/ocr/gcse/economics/) and tick off the [checklist](/checklists/ocr/gcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

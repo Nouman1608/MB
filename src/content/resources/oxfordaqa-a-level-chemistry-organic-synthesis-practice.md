@@ -39,7 +39,7 @@ Before starting, work through the [study guide](/resources/oxfordaqa-a-level-che
 and the [revision notes](/resources/oxfordaqa-a-level-chemistry-organic-synthesis-revision-notes/). Course
 links: the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable 9620 checklist](/checklists/oxfordaqa/a-level/chemistry/) and the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 **Data for this set.** Relative atomic masses: C = 12.0, H = 1.0, Br = 79.9, Cl = 35.5, K = 39.1,
 O = 16.0, N = 14.0.
@@ -209,7 +209,7 @@ safely than two versions of the same hazard.
 - See every 9620 topic on the [course hub](/boards/oxfordaqa/a-level/chemistry/)
 - Tick off points on the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
 - [Book a free trial class](/trial/) to work through routes with a teacher
-- Find weak areas with [all free 10-minute diagnostics](/diagnostics/)
+- Find weak areas with [all free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

@@ -199,7 +199,7 @@ Mass = 0.150 × 0.64 × 69.0 = **6.62 g** [1]
 
 - Review the [revision notes](/resources/edexcel-ial-chemistry-organic-principles-and-halogenoalkanes-revision-notes/) and the [study guide](/resources/edexcel-ial-chemistry-organic-principles-and-halogenoalkanes/) for questions you found hard.
 - Find more Edexcel resources on the [course hub](/boards/edexcel/a-level/chemistry/) and tick off outcomes on the [checklist](/checklists/edexcel/a-level/chemistry/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) for help with organic mechanisms.
 
 ## Frequently asked questions

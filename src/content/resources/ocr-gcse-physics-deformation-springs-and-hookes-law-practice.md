@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover statements P2.3a to P2.3f of the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026), for first assessment in 2018. All six statements are assessed in both tiers. Where a question needs the weight of a mass, the weight is given in the question.
 
-Links: [study guide](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law/), [revision notes](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-revision-notes/), [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law/), [revision notes](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-revision-notes/), [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -173,7 +173,7 @@ No. A spring with nothing holding its other end would simply move. Stretching ne
 - Re-read the [study guide](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law/) for any question you missed.
 - Condense the unit with the [revision notes](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-revision-notes/).
 - Tick off the unit on the [printable checklist](/checklists/ocr/gcse/physics/) and return to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

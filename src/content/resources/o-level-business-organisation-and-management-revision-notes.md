@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense section 2.2 Organisation and management of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. For full explanations and worked examples, read the [study guide](/resources/o-level-business-organisation-and-management/). Then test yourself with the [practice questions](/resources/o-level-business-organisation-and-management-practice/). The wider topic is summarised in the [People in business revision notes](/resources/business-people-in-business-revision-notes/). Course pages: the [Cambridge O Level Business hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/). To see where you stand first, take a [free 10-minute diagnostic](/diagnostics/).
+These notes condense section 2.2 Organisation and management of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. For full explanations and worked examples, read the [study guide](/resources/o-level-business-organisation-and-management/). Then test yourself with the [practice questions](/resources/o-level-business-organisation-and-management-practice/). The wider topic is summarised in the [People in business revision notes](/resources/business-people-in-business-revision-notes/). Course pages: the [Cambridge O Level Business hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/). To see where you stand first, take a [free short diagnostic](/diagnostics/).
 
 ## 2.2.1 Organisational charts
 

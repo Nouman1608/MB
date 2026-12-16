@@ -154,7 +154,7 @@ How to use the set: attempt each question on paper before you read the answer. M
 
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-percentages-and-ordering-fractions-decimals-and-revision-notes/) and then the [study guide](/resources/ocr-gcse-mathematics-percentages-and-ordering-fractions-decimals-and/).
 - Check the unit against the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and tick it off on the [checklist](/checklists/ocr/gcse/mathematics/).
-- Try [all free 10-minute diagnostics](/diagnostics/) to find what to revise next.
+- Try [all free short diagnostics](/diagnostics/) to find what to revise next.
 - [Book a free trial class](/trial/) if you want help with the topics that stayed difficult.
 
 ## Frequently asked questions

@@ -145,7 +145,7 @@ These questions cover section 6.1 External influences on business activity (6.1.
 
 - Review the [revision notes](/resources/cambridge-a-level-business-external-influences-on-business-activity-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-external-influences-on-business-activity/).
 - Check coverage on the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

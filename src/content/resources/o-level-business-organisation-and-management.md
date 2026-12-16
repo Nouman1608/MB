@@ -248,7 +248,7 @@ The business pays more, but may gain from lower turnover and fewer disputes. Whe
 
 ## Practise and check
 
-Work through the [practice questions](/resources/o-level-business-organisation-and-management-practice/), then test yourself on the [revision notes](/resources/o-level-business-organisation-and-management-revision-notes/). To find which Topic 2 areas need most work, try the [free 10-minute diagnostics](/diagnostics/).
+Work through the [practice questions](/resources/o-level-business-organisation-and-management-practice/), then test yourself on the [revision notes](/resources/o-level-business-organisation-and-management-revision-notes/). To find which Topic 2 areas need most work, try the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

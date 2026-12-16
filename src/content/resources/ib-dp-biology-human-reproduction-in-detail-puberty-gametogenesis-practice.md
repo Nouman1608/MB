@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions are aligned to the IB *Biology guide*, first assessment 2025, and cover statements D3.1.13 to D3.1.20 of sub-topic D3.1 (Reproduction). All of the content is Additional higher level, so every question is **HL only**. Data in the questions are invented for practice. Read the [study guide](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis/) first if needed, or use the [revision notes](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-revision-notes/). Other links: [course hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [all free 10-minute diagnostics](/diagnostics/).
+These questions are aligned to the IB *Biology guide*, first assessment 2025, and cover statements D3.1.13 to D3.1.20 of sub-topic D3.1 (Reproduction). All of the content is Additional higher level, so every question is **HL only**. Data in the questions are invented for practice. Read the [study guide](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis/) first if needed, or use the [revision notes](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-revision-notes/). Other links: [course hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -160,7 +160,7 @@ These questions are aligned to the IB *Biology guide*, first assessment 2025, an
 
 - Review the [revision notes](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-revision-notes/) and the [study guide](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

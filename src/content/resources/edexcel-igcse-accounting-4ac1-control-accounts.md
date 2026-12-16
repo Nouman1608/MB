@@ -27,7 +27,7 @@ This guide goes deeper into section 3.2, Control accounts, of Topic 3 (Introduct
 
 The [trial balance and control accounts study guide](/resources/edexcel-igcse-accounting-trial-balance-and-control-accounts/) lists the entries and prepares one control account of each type. This page goes further: sorting relevant from irrelevant information, handling credit balances in the receivables ledger, and using a control account to find and correct errors in a ledger. Condense it with the [control accounts revision notes](/resources/edexcel-igcse-accounting-4ac1-control-accounts-revision-notes/) and test it with the [control accounts practice questions](/resources/edexcel-igcse-accounting-4ac1-control-accounts-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 3.2 asks you to do
 

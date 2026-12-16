@@ -192,7 +192,7 @@ Typical errors include including cyclical unemployment in the natural rate, mixi
 
 - Re-read the [revision notes](/resources/ocr-a-level-economics-unemployment-and-employment-revision-notes/) and [study guide](/resources/ocr-a-level-economics-unemployment-and-employment/).
 - Browse the [OCR A Level Economics hub](/boards/ocr/a-level/economics/) and tick off the [printable checklist](/checklists/ocr/a-level/economics/).
-- Take the [all free 10-minute diagnostics](/diagnostics/).
+- Take the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

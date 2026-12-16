@@ -148,7 +148,7 @@ These questions cover learning outcomes 5.2.2(a) to 5.2.2(g) of the OCR A Level 
 
 - Go back to the [revision notes](/resources/ocr-a-level-biology-glycolysis-the-link-reaction-and-the-krebs-cycle-revision-notes/) or the [study guide](/resources/ocr-a-level-biology-glycolysis-the-link-reaction-and-the-krebs-cycle/).
 - Visit the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

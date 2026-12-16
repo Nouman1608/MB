@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide covers **topic 8, Spreadsheets**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), sections 8.1 to 8.4. Topic 8 is an **AS Level** topic, so it is part of both the AS Level and the full A Level. It is assessed mainly in **Paper 2 (Practical)**, which tests sections 8–11. **Paper 1 (Theory)** is based on sections 1–11, so written questions are possible too, and **Paper 4 (Advanced Practical)** may include tasks from sections 8–10.
 
-This guide teaches skills and formulas, not menus. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Validation check types are taught with topic 1 in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Find your gaps with a [free 10-minute diagnostic](/diagnostics/).
+This guide teaches skills and formulas, not menus. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Validation check types are taught with topic 1 in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Find your gaps with a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

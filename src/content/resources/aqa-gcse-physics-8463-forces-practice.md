@@ -206,7 +206,7 @@ Learn the content first in the [Forces study guide](/resources/aqa-gcse-physics-
 - [Forces study guide](/resources/aqa-gcse-physics-8463-forces/)
 - [AQA GCSE Physics course hub](/boards/aqa/gcse/physics/)
 - [Printable AQA GCSE Physics checklist](/checklists/aqa/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

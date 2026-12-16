@@ -142,7 +142,7 @@ These questions follow the Pearson Edexcel International Advanced Subsidiary/Adv
 
 - Review the [revision notes](/resources/edexcel-ial-biology-neurones-reflexes-action-potentials-and-synapses-revision-notes/) and re-read the [study guide](/resources/edexcel-ial-biology-neurones-reflexes-action-potentials-and-synapses/).
 - Plan from the [course hub](/boards/edexcel/a-level/biology/) and the [checklist](/checklists/edexcel/a-level/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

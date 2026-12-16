@@ -185,7 +185,7 @@ Work out a comparable unit cost for every option, such as the price per 100 ml, 
 - [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/)
 - [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/)
 - [Printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

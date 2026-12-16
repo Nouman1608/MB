@@ -283,7 +283,7 @@ Load x [1]; shift left by 3 for 8x [1]; shift left by 1 for 2x [1]; add and stor
 - [Topic 6 practice set](/resources/oxfordaqa-a-level-computer-science-computer-systems-practice/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

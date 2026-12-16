@@ -166,7 +166,7 @@ These questions follow the OxfordAQA International GCSE Mathematics (9260) speci
 
 - Return to the [revision notes](/resources/oxfordaqa-igcse-mathematics-matrices-and-matrix-transformations-revision-notes/) or the [study guide](/resources/oxfordaqa-igcse-mathematics-matrices-and-matrix-transformations/).
 - Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

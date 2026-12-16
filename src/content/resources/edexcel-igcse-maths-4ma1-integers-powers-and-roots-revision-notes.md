@@ -33,7 +33,7 @@ Condensed for the final weeks. For full explanations and longer worked examples,
 
 These notes cover sections 1.1 (Integers) and 1.4 (Powers and roots) of the Pearson Edexcel International GCSE Mathematics A (4MA1) specification, Issue 2 (November 2017), first assessed in June 2018 with papers in January and June. Section 1.1 and the Foundation part of 1.4 are needed on both tiers. Surds and fractional powers (Higher statements 1.4A–C) are **Higher tier only** and are marked (H) below. A calculator is allowed on every 4MA1 paper, but show the method on every question here.
 
-Links: [practice questions](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-practice/), [topic-level number revision notes](/resources/edexcel-igcse-mathematics-number-revision-notes/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free 10-minute diagnostics](/diagnostics/).
+Links: [practice questions](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-practice/), [topic-level number revision notes](/resources/edexcel-igcse-mathematics-number-revision-notes/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free short diagnostics](/diagnostics/).
 
 ## 1.1 Integers: definitions
 

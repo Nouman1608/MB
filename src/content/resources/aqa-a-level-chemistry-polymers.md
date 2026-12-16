@@ -34,7 +34,7 @@ For quick recall, use the [polymers revision notes](/resources/aqa-a-level-chemi
 To test yourself, try the [polymers practice questions](/resources/aqa-a-level-chemistry-polymers-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Addition polymers (3.3.4.3) are
+[free short diagnostics](/diagnostics/) show where your gaps are. Addition polymers (3.3.4.3) are
 taught in the [alkenes study guide](/resources/aqa-a-level-chemistry-alkenes/), and hydrogen bonding and
 dipole–dipole forces in [bonding](/resources/aqa-a-level-chemistry-bonding/).
 

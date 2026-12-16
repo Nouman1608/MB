@@ -115,7 +115,7 @@ These questions cover sections 10.1 (Financial statements) and 10.2 (Analysis of
 
 - Review the [revision notes](/resources/cambridge-a-level-business-financial-statements-and-analysis-of-published-accounts-revision-notes/) and [study guide](/resources/cambridge-a-level-business-financial-statements-and-analysis-of-published-accounts/).
 - Course hub: [Cambridge A Level Business](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Take all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Take all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

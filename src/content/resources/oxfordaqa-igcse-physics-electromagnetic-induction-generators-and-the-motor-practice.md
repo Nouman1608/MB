@@ -170,7 +170,7 @@ A straight wire of fixed length in a field is carrying different currents. The f
 - Review the [revision notes](/resources/oxfordaqa-igcse-physics-electromagnetic-induction-generators-and-the-motor-revision-notes/) for the condensed facts.
 - Re-read the [study guide](/resources/oxfordaqa-igcse-physics-electromagnetic-induction-generators-and-the-motor/) for the worked examples.
 - Return to the [course hub](/boards/oxfordaqa/igcse/physics/) and tick off your [checklist](/checklists/oxfordaqa/igcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -221,7 +221,7 @@ AB · AC = −2 + 4 − 2 = 0, so angle BAC = 90° [1]
 - Rework any weak section from the [study guide](/resources/ib-dp-mathematics-ai-hl-trigonometry-matrix-transformations-vectors/).
 - See the whole course on the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/) and tick off topics on the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Read the [AI exam preparation guide](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

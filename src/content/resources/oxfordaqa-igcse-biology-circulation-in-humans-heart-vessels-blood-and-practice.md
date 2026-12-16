@@ -183,7 +183,7 @@ vessel Z: thin wall with valves.
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-circulation-in-humans-heart-vessels-blood-and-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-biology-circulation-in-humans-heart-vessels-blood-and/).
 - Return to the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/) and the [printable checklist](/checklists/oxfordaqa/igcse/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

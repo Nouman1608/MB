@@ -27,7 +27,7 @@ This guide goes deeper into section 1.4, Professional ethics, of Topic 1 (The ac
 
 The [technology in accounting and professional ethics study guide](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics/) introduces the five principles and the public interest in a page shared with data security. This page concentrates on ethics alone: what each principle demands in daily accounting work, a method for "apply" questions, annotated answers and the ways candidates lose marks. Condense it with the [professional ethics revision notes](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-revision-notes/) and test it with the [professional ethics practice questions](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 1.4 asks you to do
 

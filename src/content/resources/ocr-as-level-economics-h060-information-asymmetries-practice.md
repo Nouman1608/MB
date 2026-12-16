@@ -140,4 +140,4 @@ No. It is cheap and preserves choice, but people may ignore it, so serious or lo
 
 - Re-read the [information asymmetries study guide](/resources/ocr-as-level-economics-h060-information-asymmetries/).
 - Move on to [alternative methods of government intervention](/resources/ocr-as-level-economics-h060-alternative-methods-of-government-intervention/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This study guide follows the IB *Physics guide*, first assessment 2025, and covers the first half of topic B.1 (Thermal energy transfers) in the theme on the particulate nature of matter. It applies to Standard Level and Higher Level alike; B.1 contains nothing marked as additional higher level. The second half of B.1 (conduction, convection and thermal radiation) is taught separately.
 
-Pair it with the [revision notes](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-revision-notes/) and the [practice set](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-practice/). The course page is at [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Pair it with the [revision notes](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-revision-notes/) and the [practice set](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-practice/). The course page is at [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

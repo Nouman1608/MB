@@ -210,7 +210,7 @@ y = f(x + a) is a translation of a units to the left, and only the x-coordinates
 - Re-learn anything you missed: [study guide](/resources/edexcel-igcse-maths-4ma1-sequences-functions-and-graphs/)
 - Course hub: [Edexcel IGCSE Mathematics](/boards/edexcel/igcse/mathematics/)
 - Track coverage: [printable checklist](/checklists/edexcel/igcse/mathematics/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Want help from a teacher? [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -35,7 +35,7 @@ For quick recall, use the [periodicity revision notes](/resources/aqa-a-level-ch
 To test yourself, use the [periodicity practice questions](/resources/aqa-a-level-chemistry-periodicity-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. If you want to
-find your weak spots first, try one of the [free 10-minute diagnostics](/diagnostics/).
+find your weak spots first, try one of the [free short diagnostics](/diagnostics/).
 
 This topic leans on two earlier ones. Electron configurations and the definition of first ionisation energy
 come from [atomic structure](/resources/a-level-aqa-chemistry-atomic-structure/), and the four types of

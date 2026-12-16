@@ -153,7 +153,7 @@ These questions cover AQA A-level Biology (7402) sections 3.7.2 and 3.7.3 (A-lev
 
 - Re-read the [revision notes](/resources/aqa-a-level-biology-populations-hardy-weinberg-selection-and-speciation-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-populations-hardy-weinberg-selection-and-speciation/).
 - Visit the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

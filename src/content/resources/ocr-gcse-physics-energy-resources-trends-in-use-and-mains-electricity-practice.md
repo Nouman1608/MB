@@ -150,7 +150,7 @@ These questions cover OCR GCSE (9-1) Physics A (Gateway Science), J249, Version 
 
 - Review the [revision notes](/resources/ocr-gcse-physics-energy-resources-trends-in-use-and-mains-electricity-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-energy-resources-trends-in-use-and-mains-electricity/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off topics on the [checklist](/checklists/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

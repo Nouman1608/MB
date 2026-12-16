@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover the working scientifically section (5e) of the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026): practical skills 2a to 2d and statements 1.2, 1.3 and 1.4. None of it is Higher Tier only.
 
-Links: [study guide](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting/), [revision notes](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting/), [revision notes](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ Links: [study guide](/resources/ocr-gcse-biology-working-scientifically-planning
 
 - Review the [revision notes](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting/).
 - Check your coverage on the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

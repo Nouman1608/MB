@@ -125,7 +125,7 @@ Depth matters more than number. Two developed implications are better than five 
 - [Criterion D study guide](/resources/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -35,7 +35,7 @@ and original questions with worked answers are in the
 [practice set](/resources/aqa-a-level-mathematics-exponentials-and-logarithms-practice/).
 Course hub: [AQA A-Level Mathematics](/boards/aqa/a-level/mathematics/). Printable
 checklist: [AQA A-Level Mathematics checklist](/checklists/aqa/a-level/mathematics/).
-To find your weak spots first, try a [free 10-minute diagnostic](/diagnostics/).
+To find your weak spots first, try a [free short diagnostic](/diagnostics/).
 
 ## What this section covers
 

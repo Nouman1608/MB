@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow section **1.10 Vectors (1.10a to 1.10h)** of the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026). Questions on three dimensions and on kinematics are labelled **A Level only**. Direction angles are measured from the positive x-axis, in the interval [0°, 360°). Do the working by hand first, then check it.
 
-If a topic is unfamiliar, begin with the [study guide](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions/); for a quick refresher use the [revision notes](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions-revision-notes/) for a quick refresh. Course hub: [/boards/ocr/a-level/mathematics/](/boards/ocr/a-level/mathematics/). Printable checklist: [/checklists/ocr/a-level/mathematics/](/checklists/ocr/a-level/mathematics/). Use the [free 10-minute diagnostics](/diagnostics/) to decide which topics to work on first.
+If a topic is unfamiliar, begin with the [study guide](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions/); for a quick refresher use the [revision notes](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions-revision-notes/) for a quick refresh. Course hub: [/boards/ocr/a-level/mathematics/](/boards/ocr/a-level/mathematics/). Printable checklist: [/checklists/ocr/a-level/mathematics/](/checklists/ocr/a-level/mathematics/). Use the [free short diagnostics](/diagnostics/) to decide which topics to work on first.
 
 ## Questions
 
@@ -160,7 +160,7 @@ Use r = r₀ + ut + ½at², adding the starting position r₀. Using s = ut + ½
 - Review the method in the [vectors revision notes](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions-revision-notes/).
 - Re-read the [vectors study guide](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions/) for the topics you got wrong.
 - Return to the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) or print the [checklist](/checklists/ocr/a-level/mathematics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/) to find the next weak spot.
+- Take all the [free short diagnostics](/diagnostics/) to find the next weak spot.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Official syllabus

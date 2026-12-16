@@ -164,7 +164,7 @@ Give it as a range for x, not as |u| < 1. For (a + bx)ⁿ with a rational power,
 
 - Recap with the [revision notes](/resources/ocr-a-level-mathematics-the-binomial-expansion-positive-integer-and-rational-revision-notes/) or relearn from the [study guide](/resources/ocr-a-level-mathematics-the-binomial-expansion-positive-integer-and-rational/).
 - Tick off 1.04a to 1.04d on the [checklist](/checklists/ocr/a-level/mathematics/) and see the [course hub](/boards/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Mixed practice: [Pure Mathematics practice](/resources/ocr-a-level-mathematics-pure-practice/).
 - [Book a free trial class](/trial/).
 

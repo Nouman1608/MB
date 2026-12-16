@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 Full explanations and worked examples are in the [study guide](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging/). These notes condense OCR GCSE (9-1) Mathematics J560, Version 2.1 (August 2026), section 6.02 (Algebraic formulae, 6.02a to 6.02e) for the final weeks. Four formulae are **Higher tier only** and are marked. The specification says no formula sheet is provided: all formulae you must know are listed under 6.02d.
 
-Use these notes with the [practice questions](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [exam preparation page](/resources/ocr-gcse-mathematics-exam-preparation/) and the [free 10-minute diagnostics](/diagnostics/).
+Use these notes with the [practice questions](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-practice/), the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [exam preparation page](/resources/ocr-gcse-mathematics-exam-preparation/) and the [free short diagnostics](/diagnostics/).
 
 ## Formulae you must know
 

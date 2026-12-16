@@ -194,7 +194,7 @@ These questions cover sections 3.2.2 and 3.2.3 of the OxfordAQA International GC
 - [Study guide](/resources/oxfordaqa-igcse-physics-energy-transfers-efficiency-sankey-diagrams-and-energy/)
 - [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/)
 - [Printable checklist](/checklists/oxfordaqa/igcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

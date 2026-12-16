@@ -186,7 +186,7 @@ Wherever a calculation needs them, take Aᵣ as H 1.0, C 12.0 and O 16.0.
 - Worked examples and explanations: [study guide](/resources/ocr-a-level-chemistry-alcohols/)
 - Calorimetry practice: [Enthalpy changes practice](/resources/ocr-a-level-chemistry-enthalpy-changes-practice/)
 - Yield and moles: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)
 - Book a free trial class: [/trial/](/trial/)

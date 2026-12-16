@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover IB Diploma Programme Biology topic C1.3 (Photosynthesis), from the IB *Biology guide*, first assessment 2025. Questions 1 to 8 are SL and HL. Questions 9 to 12 test additional higher level statements and are labelled "HL only". Marks are in bold brackets.
 
-Study first with the [study guide](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light/) and [revision notes](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Study first with the [study guide](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light/) and [revision notes](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -203,7 +203,7 @@ Study first with the [study guide](/resources/ib-dp-biology-photosynthesis-pigme
 
 - Revise with the [revision notes](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-revision-notes/) and re-read the [study guide](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light/).
 - Open the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

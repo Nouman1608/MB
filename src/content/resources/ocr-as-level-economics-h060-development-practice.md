@@ -158,7 +158,7 @@ No. Sustained growth continues over a long period. Sustainable growth does not r
 
 - Re-read the [development study guide](/resources/ocr-as-level-economics-h060-development/).
 - Go back to [economic growth](/resources/ocr-as-level-economics-h060-economic-growth/) or move on to [employment and unemployment](/resources/ocr-as-level-economics-h060-employment-unemployment/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

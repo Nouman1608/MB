@@ -225,7 +225,7 @@ Use the figures, include at least one non-financial factor, and end with a decis
   relevant-cost decisions
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [Printable checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

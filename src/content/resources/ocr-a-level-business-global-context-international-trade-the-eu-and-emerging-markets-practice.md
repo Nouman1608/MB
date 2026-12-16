@@ -140,7 +140,7 @@ A clear decision built on the calculated figures and a reason why the alternativ
 
 - Read the [study guide](/resources/ocr-a-level-business-global-context-international-trade-the-eu-and-emerging-markets/) and [revision notes](/resources/ocr-a-level-business-global-context-international-trade-the-eu-and-emerging-markets-revision-notes/).
 - Visit the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [printable checklist](/checklists/ocr/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

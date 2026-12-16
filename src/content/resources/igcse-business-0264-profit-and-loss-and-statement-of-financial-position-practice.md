@@ -178,7 +178,7 @@ A clear decision with a reason that uses evidence from both statements, saying w
 
 - Review the [revision notes](/resources/igcse-business-0264-profit-and-loss-and-statement-of-financial-position-revision-notes/) and the [study guide](/resources/igcse-business-0264-profit-and-loss-and-statement-of-financial-position/).
 - Go to the [course hub](/boards/cambridge/igcse/business/) and tick off topics on the [printable checklist](/checklists/cambridge/igcse/business/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/) to find the next topic to revise.
+- Take one of our [free short diagnostics](/diagnostics/) to find the next topic to revise.
 - [Book a free trial class](/trial/) if you want help with the calculations or case-study answers.
 
 ## Official syllabus

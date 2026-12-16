@@ -156,7 +156,7 @@ D: Firms supply nothing at any price.
 - Recheck the method in the [QS8 study guide](/resources/oxfordaqa-a-level-economics-9640-qs8-quantitative-skills/).
 - Recap with the [QS8 revision notes](/resources/oxfordaqa-a-level-economics-9640-qs8-quantitative-skills-revision-notes/).
 - Try the [demand and elasticities practice questions](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-practice/) for more practice.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

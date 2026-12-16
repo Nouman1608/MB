@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-These notes condense statements D3.1.1 to D3.1.12 of the IB *Biology guide*, first assessment 2025, for DP Biology (SL and HL). For full explanations read the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive/), then test yourself with the [practice questions](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive-practice/). Links: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free 10-minute diagnostics](/diagnostics/).
+These notes condense statements D3.1.1 to D3.1.12 of the IB *Biology guide*, first assessment 2025, for DP Biology (SL and HL). For full explanations read the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive/), then test yourself with the [practice questions](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive-practice/). Links: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free short diagnostics](/diagnostics/).
 
 ## Sexual v asexual (D3.1.1)
 

@@ -27,7 +27,7 @@ This guide goes deeper into section 2.2, Books of original entry, of Topic 2 (In
 
 The [business documentation and books of original entry study guide](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry/) shows one month of each book for a single business. This page adds the decisions that cost marks: choosing the right book for a transaction, how each book is posted to the ledger, a three-column cash book with both contra directions, and journal entries for opening a business and for goods taken by the owner. Condense it with the [books of original entry revision notes](/resources/edexcel-igcse-accounting-4ac1-books-of-original-entry-revision-notes/) and test it with the [books of original entry practice questions](/resources/edexcel-igcse-accounting-4ac1-books-of-original-entry-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.2 asks you to do
 

@@ -315,7 +315,7 @@ function init(): void {
       if (d === undefined) { d = await loadCourse(s.id); details.set(s.id, d); }
       const entry = catalogue.find((e) => e.id === s.id);
       const practiceLinks: Link[] = [];
-      for (const dg of entry?.diagnostics ?? []) practiceLinks.push({ t: `10-minute diagnostic: ${dg.label}`, u: dg.url });
+      for (const dg of entry?.diagnostics ?? []) practiceLinks.push({ t: `Diagnostic: ${dg.label}`, u: dg.url });
       if (entry?.practice) practiceLinks.push({ t: 'Self-check practice questions', u: entry.practice });
       (d?.general ?? []).filter((r) => r.k === 'practice').slice(0, 2).forEach((r) => practiceLinks.push({ t: r.t, u: r.u }));
       subjects.push({

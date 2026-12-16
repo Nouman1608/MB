@@ -165,7 +165,7 @@ These questions cover section 3.9.1, Capacitor charge and discharge, of the Oxfo
 
 - Recall the formulas in the [revision notes](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors-revision-notes/) or re-read the [study guide](/resources/oxfordaqa-a-level-physics-capacitor-charge-and-discharge-through-resistors/).
 - Go to the [OxfordAQA A-level Physics hub](/boards/oxfordaqa/a-level/physics/) or tick topics off on the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

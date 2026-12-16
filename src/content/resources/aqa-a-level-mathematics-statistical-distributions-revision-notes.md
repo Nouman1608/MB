@@ -34,7 +34,7 @@ Practise afterwards with the
 [Statistical distributions practice questions](/resources/aqa-a-level-mathematics-statistical-distributions-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) show where this topic sits, and the free
-[10-minute diagnostics](/diagnostics/) help you find gaps.
+[short diagnostics](/diagnostics/) help you find gaps.
 
 ## Key definitions
 

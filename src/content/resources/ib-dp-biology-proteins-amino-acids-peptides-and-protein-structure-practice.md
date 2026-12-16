@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover IB Diploma Programme Biology topic B1.2 (Proteins) from the IB *Biology guide*, first assessment 2025. Questions 1 to 7 cover B1.2.1 to B1.2.5 (SL and HL). Questions 8 to 12 cover B1.2.6 to B1.2.12 and are labelled "HL only".
 
-Study first with the [study guide](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure/) or the [revision notes](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Study first with the [study guide](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure/) or the [revision notes](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -172,7 +172,7 @@ Study first with the [study guide](/resources/ib-dp-biology-proteins-amino-acids
 
 - Re-read the [revision notes](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure-revision-notes/) and the [study guide](/resources/ib-dp-biology-proteins-amino-acids-peptides-and-protein-structure/).
 - Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/) and [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

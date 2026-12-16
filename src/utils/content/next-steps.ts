@@ -15,7 +15,7 @@
  *   - same-topic links come from the resource's own syllabusTopics mapping,
  *     preferring resources on the same subtopic(s) and falling back to the
  *     topic, and never the page itself;
- *   - then the course's 10-minute diagnostic (or, without one, the
+ *   - then the course's diagnostic (or, without one, the
  *     self-check practice bank), the checklist or hub, and the planner.
  */
 
@@ -56,7 +56,7 @@ export interface NextStepsInput {
   topics?: readonly { slug: string; name: string }[];
   /** Every resource of the course (the page itself may be included; it is excluded here). */
   courseResources: readonly CandidateResource[];
-  /** The course's first 10-minute diagnostic set, if any. */
+  /** The course's first diagnostic set, if any. */
   diagnostic?: { href: string; code: string; scopeLabel: string };
   /** True when the course code is a flagship code with self-check practice questions. */
   selfCheckPractice: boolean;

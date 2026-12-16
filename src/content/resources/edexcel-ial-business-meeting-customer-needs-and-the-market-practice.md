@@ -113,7 +113,7 @@ Links: [study guide](/resources/edexcel-ial-business-meeting-customer-needs-and-
 * Revise with the [revision notes](/resources/edexcel-ial-business-meeting-customer-needs-and-the-market-revision-notes/).
 * Reread the [study guide](/resources/edexcel-ial-business-meeting-customer-needs-and-the-market/).
 * Visit the [Edexcel A Level Business hub](/boards/edexcel/a-level/business/) and tick items off the [checklist](/checklists/edexcel/a-level/business/).
-* Take the [free 10-minute diagnostics](/diagnostics/).
+* Take the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

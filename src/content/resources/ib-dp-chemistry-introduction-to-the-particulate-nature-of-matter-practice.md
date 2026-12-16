@@ -165,7 +165,7 @@ Use the data given in each question. Give kelvin values using T/K = T/°C + 273.
 - Reread full explanations in the [Structure 1.1 study guide](/resources/ib-dp-chemistry-introduction-to-the-particulate-nature-of-matter/).
 - See every resource for the course on the [IB DP Chemistry hub](/boards/ib/ib-dp/chemistry/).
 - Tick off understandings on the [IB DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

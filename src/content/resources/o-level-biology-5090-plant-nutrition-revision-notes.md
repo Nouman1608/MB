@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 For full explanations and worked examples, use the [plant nutrition study guide](/resources/o-level-biology-5090-plant-nutrition/). These notes condense Topic 6, Plant nutrition, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4). They cover sections 6.1 Photosynthesis, 6.2 Leaf structure and 6.3 Mineral nutrition. The syllabus is not tiered, so all of this applies to every candidate.
 
-When you are ready, test yourself with the [plant nutrition practice questions](/resources/o-level-biology-5090-plant-nutrition-practice/). The full course list is on the [Cambridge O Level Biology hub](/boards/cambridge/o-level/biology/), and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you track every outcome. A [free 10-minute diagnostic](/diagnostics/) will show which topics need most work.
+When you are ready, test yourself with the [plant nutrition practice questions](/resources/o-level-biology-5090-plant-nutrition-practice/). The full course list is on the [Cambridge O Level Biology hub](/boards/cambridge/o-level/biology/), and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you track every outcome. A [free short diagnostic](/diagnostics/) will show which topics need most work.
 
 ## Key definitions (6.1.1–6.1.3)
 

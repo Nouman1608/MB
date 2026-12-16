@@ -169,7 +169,7 @@ Evaluate which method the gardener should use (i) to grow a large number of flow
 
 - Review with the [revision notes](/resources/ocr-gcse-biology-sexual-and-asexual-reproduction-haploid-and-diploid-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-sexual-and-asexual-reproduction-haploid-and-diploid/).
 - Open the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off statements on the [printable checklist](/checklists/ocr/gcse/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

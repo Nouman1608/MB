@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This set covers section **3.16 Artificial intelligence** (3.16.1 to 3.16.3) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). The content tested is all **International A-level only**, assessed in Unit 4 (Advanced concepts and principles of computer science), a written paper. Any rule a node applies to its weighted sum is given in the question.
 
-Start here: [AI study guide](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence/) · [AI revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/) · [9645 course page](/boards/oxfordaqa/a-level/computer-science/) · [topic checklist](/checklists/oxfordaqa/a-level/computer-science/) · [10-minute diagnostics, free](/diagnostics/)
+Start here: [AI study guide](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence/) · [AI revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/) · [9645 course page](/boards/oxfordaqa/a-level/computer-science/) · [topic checklist](/checklists/oxfordaqa/a-level/computer-science/) · [short diagnostics, free](/diagnostics/)
 
 ## Questions
 
@@ -206,7 +206,7 @@ Link the cause in the training data, such as one group being under-represented, 
 - Reread the [AI study guide](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence/) where you dropped marks.
 - Plan your Unit 4 revision with [9645 exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/).
 - Tick off section 3.16 on the [9645 checklist](/checklists/oxfordaqa/a-level/computer-science/) and browse the [course page](/boards/oxfordaqa/a-level/computer-science/).
-- Test other topics with [all free 10-minute diagnostics](/diagnostics/).
+- Test other topics with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -145,7 +145,7 @@ No. Writing about individual labour supply, monopsony or unions when the questio
 
 - Review the [revision notes](/resources/aqa-a-level-economics-demand-and-supply-of-labour-and-competitive-labour-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-demand-and-supply-of-labour-and-competitive-labour/).
 - Tick off this topic on the [printable checklist](/checklists/aqa/a-level/economics/) and see the [AQA A-level Economics hub](/boards/aqa/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

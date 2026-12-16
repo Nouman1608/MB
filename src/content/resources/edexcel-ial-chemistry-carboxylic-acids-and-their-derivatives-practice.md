@@ -176,7 +176,7 @@ Use these values throughout. Relative atomic masses: H = 1.0, C = 12.0, N = 14.0
 - [Carboxylic acids study guide](/resources/edexcel-ial-chemistry-carboxylic-acids-and-their-derivatives/)
 - [YCH11 course hub](/boards/edexcel/a-level/chemistry/)
 - [YCH11 printable checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

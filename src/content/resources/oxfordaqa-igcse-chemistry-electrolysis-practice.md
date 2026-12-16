@@ -190,7 +190,7 @@ Links: [electrolysis study guide](/resources/oxfordaqa-igcse-chemistry-electroly
 - Re-learn anything you missed in the [electrolysis study guide](/resources/oxfordaqa-igcse-chemistry-electrolysis/).
 - Practise more reacting-mass questions with the [quantitative chemistry practice set](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - See the whole course on the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

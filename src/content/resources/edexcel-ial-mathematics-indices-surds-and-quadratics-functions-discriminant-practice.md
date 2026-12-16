@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019, Unit P1 topics 1.1 to 1.5: indices, surds, quadratic functions and graphs, the discriminant and completing the square. P1 is a compulsory unit for IAS and IAL Mathematics and Pure Mathematics. Several questions are best done by hand, as the working is the point. Read the [study guide](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant/) first if you need the methods, and use the [revision notes](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant-revision-notes/) to recap. The [course hub](/boards/edexcel/a-level/mathematics/) and [printable checklist](/checklists/edexcel/a-level/mathematics/) show where this unit fits, and the [free 10-minute diagnostics](/diagnostics/) help you pick what to practise.
+These questions follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019, Unit P1 topics 1.1 to 1.5: indices, surds, quadratic functions and graphs, the discriminant and completing the square. P1 is a compulsory unit for IAS and IAL Mathematics and Pure Mathematics. Several questions are best done by hand, as the working is the point. Read the [study guide](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant/) first if you need the methods, and use the [revision notes](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant-revision-notes/) to recap. The [course hub](/boards/edexcel/a-level/mathematics/) and [printable checklist](/checklists/edexcel/a-level/mathematics/) show where this unit fits, and the [free short diagnostics](/diagnostics/) help you pick what to practise.
 
 ## Questions
 
@@ -191,7 +191,7 @@ When a question asks for an exact answer or a form such as a + b√c, a decimal 
 - Recap the methods with the [revision notes](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/edexcel-ial-mathematics-indices-surds-and-quadratics-functions-discriminant/).
 - Tick off the topic on the [printable checklist](/checklists/edexcel/a-level/mathematics/) and browse the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/).
-- Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the [free short diagnostics](/diagnostics/).
 - Want help from a tutor? [Book a free trial class](/trial/).
 
 ## Official syllabus

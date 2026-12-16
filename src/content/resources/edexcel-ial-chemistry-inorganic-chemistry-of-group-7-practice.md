@@ -37,7 +37,7 @@ Subsidiary/Advanced Level in Chemistry specification (YCH11), Issue 1, September
 Study the content first in the [Group 7 study guide](/resources/edexcel-ial-chemistry-inorganic-chemistry-of-group-7/)
 and the [Group 7 revision notes](/resources/edexcel-ial-chemistry-inorganic-chemistry-of-group-7-revision-notes/),
 and record progress on the [printable checklist](/checklists/edexcel/a-level/chemistry/). Other topics are on
-the [course hub](/boards/edexcel/a-level/chemistry/), and a free [10-minute diagnostic](/diagnostics/) shows your gaps.
+the [course hub](/boards/edexcel/a-level/chemistry/), and a free [short diagnostic](/diagnostics/) shows your gaps.
 
 Use these relative atomic masses: Ag 107.9, Ca 40.1, Cl 35.5, H 1.0, I 126.9, K 39.1, Mg 24.3, Na 23.0,
 O 16.0. Take the gas molar volume at room temperature and pressure as 24.0 dm³ mol⁻¹.

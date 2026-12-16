@@ -149,7 +149,7 @@ These questions follow the OxfordAQA International AS and A-level Economics (964
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-economics-international-trade-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-international-trade/).
 - Go to the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Try all free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Try all free short diagnostics at [diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

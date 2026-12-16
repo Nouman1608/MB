@@ -400,7 +400,7 @@ Divide the number of beats by the counting time in seconds and multiply by 60. F
 - [Revision notes for this unit](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-revision-notes/)
 - [Practice questions for this unit](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-practice/)
 - [Enzymes and the Digestive System revision notes](/resources/aqa-gcse-biology-enzymes-digestive-revision-notes/) for 4.2.2.1
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

@@ -154,7 +154,7 @@ These questions cover economic growth in section 2.1.1 a) of the Pearson Edexcel
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle/).
 - Check the [course hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

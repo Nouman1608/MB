@@ -163,7 +163,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-
 - Read the [revision notes](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal-revision-notes/) for a short recap.
 - Go back to the [study guide](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal/) for any worked example you found hard.
 - Check the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak point.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak point.
 - [Book a free trial class](/trial/) if you want to go through these with a teacher.
 
 ## Frequently asked questions

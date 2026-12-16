@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-These are condensed revision notes for sub-topic A.3, Work, energy and power, in the IB *Physics guide* (first assessment 2025). SL and HL study the same content here, because A.3 has no extra HL-only material in the guide. For full explanations and longer worked examples, read the [study guide](/resources/ib-dp-physics-work-energy-power-and-efficiency/). When you are ready, try the [practice questions](/resources/ib-dp-physics-work-energy-power-and-efficiency-practice/), or take a [free 10-minute diagnostic](/diagnostics/) to find weak spots.
+These are condensed revision notes for sub-topic A.3, Work, energy and power, in the IB *Physics guide* (first assessment 2025). SL and HL study the same content here, because A.3 has no extra HL-only material in the guide. For full explanations and longer worked examples, read the [study guide](/resources/ib-dp-physics-work-energy-power-and-efficiency/). When you are ready, try the [practice questions](/resources/ib-dp-physics-work-energy-power-and-efficiency-practice/), or take a [free short diagnostic](/diagnostics/) to find weak spots.
 
 Also useful: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/), [forces and momentum](/resources/ib-dp-physics-forces-and-momentum/) and [kinematics](/resources/ib-dp-physics-kinematics/).
 

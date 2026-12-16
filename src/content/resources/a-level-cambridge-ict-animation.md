@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 This study guide covers **topic 20, Animation** (section 20.1) of the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3). It is **A Level only** content. The syllabus bases **Paper 3 (Advanced Theory)** questions on sections 12–21 and **Paper 4 (Advanced Practical)** tasks on sections 17–21, so you can meet animation in both papers. Calculators are not allowed in Paper 3, so every calculation here works by hand.
 
-The syllabus names no software, so tools are described in general terms. Use this guide with the [Animation revision notes](/resources/a-level-cambridge-ict-animation-revision-notes/) and the [Animation practice questions](/resources/a-level-cambridge-ict-animation-practice/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your gaps first with a [free 10-minute diagnostic](/diagnostics/).
+The syllabus names no software, so tools are described in general terms. Use this guide with the [Animation revision notes](/resources/a-level-cambridge-ict-animation-revision-notes/) and the [Animation practice questions](/resources/a-level-cambridge-ict-animation-practice/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your gaps first with a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

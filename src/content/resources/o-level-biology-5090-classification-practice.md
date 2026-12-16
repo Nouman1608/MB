@@ -216,7 +216,7 @@ L **Prokaryote** [1]; no nucleus, with circular DNA free in the cytoplasm / plas
 - [Cell structure and organisation](/resources/cell-structure-and-organisation/), for the cell features behind the kingdoms
 - [Cambridge O Level Biology hub](/boards/cambridge/o-level/biology/)
 - [Printable topic checklist](/checklists/cambridge/o-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

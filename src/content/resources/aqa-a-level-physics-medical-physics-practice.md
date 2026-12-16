@@ -196,7 +196,7 @@ Use: e = 1.60 × 10⁻¹⁹ C, h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s
 - [Study guide](/resources/aqa-a-level-physics-medical-physics/)
 - [AQA A-level Physics hub](/boards/aqa/a-level/physics/)
 - [Printable checklist](/checklists/aqa/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

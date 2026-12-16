@@ -306,7 +306,7 @@ the feature does not protect against).
 - Exam-style questions: [Cell division practice questions](/resources/aqa-gcse-biology-8461-cell-division-practice/)
 - Whole-topic questions: [Cell biology practice questions](/resources/aqa-gcse-biology-cell-biology-practice/)
 - Whole-topic notes: [Cell biology revision notes](/resources/aqa-gcse-biology-cell-biology-revision-notes/)
-- Check what you know with a free [10-minute diagnostic](/diagnostics/)
+- Check what you know with a free [short diagnostic](/diagnostics/)
 
 ## Frequently asked questions
 

@@ -196,7 +196,7 @@ Plan a titration to find the mass of iron in one tablet. Include quantities, sho
 - [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - [OCR A Level Chemistry hub](/boards/ocr/a-level/chemistry/)
 - [H432 printable checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

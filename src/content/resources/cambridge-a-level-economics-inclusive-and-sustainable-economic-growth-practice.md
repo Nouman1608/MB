@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 9.2.5 and 9.2.6 (inclusive and sustainable economic growth) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content only, so AS candidates do not sit it. All countries, firms, households and figures are invented.
 
-Links: [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), [printable checklist](/checklists/cambridge/a-level/economics/), [study guide](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth/), [revision notes](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth-revision-notes/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), [printable checklist](/checklists/cambridge/a-level/economics/), [study guide](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth/), [revision notes](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth-revision-notes/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -162,7 +162,7 @@ Links: [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), 
 
 - Reread the [revision notes](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-inclusive-and-sustainable-economic-growth/).
 - Go back to the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/) to record progress.
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

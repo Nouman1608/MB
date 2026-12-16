@@ -141,7 +141,7 @@ These questions cover section 1.2.4 (Business competition) of the Pearson Edexce
 - Reread the [study guide](/resources/edexcel-igcse-economics-business-competition/).
 - See the wider section in the [competition, labour and government overview](/resources/igcse-edexcel-economics-competition-labour-government/).
 - Check progress on the [printable checklist](/checklists/edexcel/igcse/economics/) and the [course hub](/boards/edexcel/igcse/economics/).
-- Try the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -191,7 +191,7 @@ Recommend one main action and say why it beats the alternatives. Listing every p
 
 - Review the [revision notes](/resources/o-level-business-income-statements-and-statement-of-financial-position-revision-notes/) and the [study guide](/resources/o-level-business-income-statements-and-statement-of-financial-position/).
 - Visit the [course hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -151,7 +151,7 @@ These questions test the topic Inflation in Component 2, Macroeconomics, of the 
 
 - Revise with the [revision notes](/resources/ocr-a-level-economics-inflation-deflation-and-index-numbers-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-inflation-deflation-and-index-numbers/).
 - Tick off outcomes on the [checklist](/checklists/ocr/a-level/economics/) and see the [course hub](/boards/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -168,7 +168,7 @@ Cost on the debit side [1]. Provision of 19,520 on the credit side [1]. Bank 17,
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-accounting-capital-and-revenue-items-depreciation-and-disposal-of-revision-notes/) and [study guide](/resources/oxfordaqa-igcse-accounting-capital-and-revenue-items-depreciation-and-disposal-of/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/accounting/) and tick off the [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -367,4 +367,4 @@ Divide the volume in cm³ by 1000 to get dm³ before calculating a concentration
 
 AQA GCSE Chemistry (8462) specification, Version 1.1 (October 2019), for teaching from September 2016 and exams
 from June 2018 onwards (AQA), section 4.3 Quantitative chemistry. Check your recall with the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).

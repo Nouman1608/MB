@@ -61,7 +61,7 @@ export const footerNav = {
     // Revision Notes, Practice Questions) are gone: "Study resources" (left
     // column) starts the course-first journey. The /resources/#<type>
     // anchors still resolve, to the subject x type table.
-    { label: '10-Minute Diagnostics', href: '/diagnostics/' },
+    { label: 'Diagnostics', href: '/diagnostics/' },
     { label: 'Practice (Self-Check)', href: '/practice/' },
     { label: 'Flashcards', href: '/flashcards/' },
     { label: 'Syllabus Changes', href: '/syllabus-updates/' },

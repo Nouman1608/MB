@@ -242,7 +242,7 @@ Convert integration heights to the simplest whole-number ratio, then scale to th
 - [Study guide](/resources/aqa-a-level-chemistry-nuclear-magnetic-resonance-spectroscopy/)
 - [AQA A-Level Chemistry course hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -164,7 +164,7 @@ Support pages: the [study guide](/resources/ocr-gcse-mathematics-direct-and-inve
 - Recap quickly with the [revision notes](/resources/ocr-gcse-mathematics-direct-and-inverse-proportion-and-growth-and-decay-revision-notes/)
 - Re-read the worked examples in the [study guide](/resources/ocr-gcse-mathematics-direct-and-inverse-proportion-and-growth-and-decay/)
 - Tick off topics on the [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/) and visit the [course hub](/boards/ocr/gcse/mathematics/)
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/)
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

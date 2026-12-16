@@ -185,7 +185,7 @@ Compound A reacts with steam to give compound B. B is oxidised to compound C, wh
 - [Organic chemistry study guide](/resources/aqa-gcse-chemistry-8462-organic-chemistry/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable AQA GCSE Chemistry checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

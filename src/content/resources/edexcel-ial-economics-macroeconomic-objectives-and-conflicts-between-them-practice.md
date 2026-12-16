@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018, sub-topic 2.3.6 items 1 and 2: the macroeconomic objectives and the conflicts between them. The specification places this in Unit 2, an IAS compulsory unit that is also part of the full International Advanced Level. All countries and data are invented (Country T).
 
-Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [study guide](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them/), [revision notes](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-revision-notes/) and [10-minute diagnostics](/diagnostics/).
+Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [study guide](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them/), [revision notes](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-revision-notes/) and [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -155,7 +155,7 @@ Do not present it as certain. Explain the chain, then say how the size of the ch
 
 - Revisit the [revision notes](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them/).
 - Check coverage on the [course hub](/boards/edexcel/a-level/economics/) and the [checklist](/checklists/edexcel/a-level/economics/).
-- Take all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Take all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

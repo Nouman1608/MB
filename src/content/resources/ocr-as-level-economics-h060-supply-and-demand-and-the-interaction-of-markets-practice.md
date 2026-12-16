@@ -185,7 +185,7 @@ D: Wheat and barley.
 
 - Revisit the [supply and demand study guide](/resources/ocr-as-level-economics-h060-supply-and-demand-and-the-interaction-of-markets/).
 - Recap with the [supply and demand revision notes](/resources/ocr-as-level-economics-h060-supply-and-demand-and-the-interaction-of-markets-revision-notes/).
-- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/).
+- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

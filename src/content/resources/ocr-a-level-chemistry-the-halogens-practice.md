@@ -188,7 +188,7 @@ Evaluate the second proposal. Refer to the chemistry of chlorine in water, the b
 - [Redox practice questions](/resources/ocr-a-level-chemistry-redox-practice/)
 - [OCR A Level Chemistry hub](/boards/ocr/a-level/chemistry/)
 - [Printable OCR chemistry checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

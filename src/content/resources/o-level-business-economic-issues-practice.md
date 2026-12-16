@@ -155,7 +155,7 @@ Use the figures you have calculated, such as interest costs or falls in revenue,
 
 - Revisit the [revision notes](/resources/o-level-business-economic-issues-revision-notes/) and [study guide](/resources/o-level-business-economic-issues/).
 - Tick off the [checklist](/checklists/cambridge/o-level/business/) and open the [course hub](/boards/cambridge/o-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

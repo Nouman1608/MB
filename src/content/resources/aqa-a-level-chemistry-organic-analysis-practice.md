@@ -40,7 +40,7 @@ Learn the ideas first in the [organic analysis study guide](/resources/aqa-a-lev
 and the [revision notes](/resources/aqa-a-level-chemistry-organic-analysis-revision-notes/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you decide what to revise first.
+[free short diagnostics](/diagnostics/) help you decide what to revise first.
 
 **Data for this set.** Precise relative masses: ¹H = 1.0078, ¹²C = 12.0000, ¹⁴N = 14.0031, ¹⁶O = 15.9949.
 Infrared ranges (cm⁻¹): O–H (alcohols) 3230–3550; O–H (acids) 2500–3000; N–H (amines) 3300–3500;
@@ -208,7 +208,7 @@ Match each absorption to a named bond and its data range. "1710 shows an acid" s
 - [AQA A-Level Chemistry exam preparation](/resources/aqa-a-level-chemistry-exam-preparation/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

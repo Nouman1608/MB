@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 3.01 and 3.02 of the OCR GCSE (9-1) Mathematics specification, Version 2.1 (August 2026): powers, roots, the laws of indices and standard form. Questions on fractional indices, fractional powers and estimating powers and roots are labelled "(Higher tier only)". All other questions suit both tiers. Learn the method first from the [study guide](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form/) or the [revision notes](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form-revision-notes/). Course pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 3.01 and 3.02 of the OCR GCSE (9-1) Mathematics specification, Version 2.1 (August 2026): powers, roots, the laws of indices and standard form. Questions on fractional indices, fractional powers and estimating powers and roots are labelled "(Higher tier only)". All other questions suit both tiers. Learn the method first from the [study guide](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form/) or the [revision notes](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form-revision-notes/). Course pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -184,7 +184,7 @@ These questions cover sections 3.01 and 3.02 of the OCR GCSE (9-1) Mathematics s
 * Re-read the [revision notes](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form-revision-notes/) for any method you lost marks on.
 * Go back to the [study guide](/resources/ocr-gcse-mathematics-powers-roots-laws-of-indices-and-standard-form/) for the full worked examples.
 * Check coverage on the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+* Take the [free short diagnostics](/diagnostics/) to see what to revise next.
 * Book a [free trial class](/trial/) if you would like help with a topic.
 
 ## Frequently asked questions

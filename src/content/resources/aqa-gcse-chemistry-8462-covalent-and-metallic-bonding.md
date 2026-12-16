@@ -302,7 +302,7 @@ The links between metallic bonding and properties such as conductivity and malle
 
 1. Go through the [revision notes](/resources/aqa-gcse-chemistry-8462-covalent-and-metallic-bonding-revision-notes/) and do their quick self-test.
 2. Attempt the [practice questions](/resources/aqa-gcse-chemistry-8462-covalent-and-metallic-bonding-practice/), then mark them against the worked answers.
-3. Find wider gaps with the free [10-minute diagnostics](/diagnostics/).
+3. Find wider gaps with the free [short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

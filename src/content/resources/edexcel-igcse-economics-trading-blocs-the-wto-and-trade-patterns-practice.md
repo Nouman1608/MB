@@ -164,7 +164,7 @@ Common errors are describing the WTO as a trading bloc, saying it forces members
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-trading-blocs-the-wto-and-trade-patterns-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-trading-blocs-the-wto-and-trade-patterns/).
 - Go to the [course hub](/boards/edexcel/igcse/economics/) or the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Try the free [10-minute diagnostics](/diagnostics/).
+- Try the free [short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

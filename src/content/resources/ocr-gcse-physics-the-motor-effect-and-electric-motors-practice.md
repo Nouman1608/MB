@@ -137,7 +137,7 @@ These questions are aligned to the OCR GCSE (9-1) Gateway Science Physics A (J24
 
 - Revise with the [revision notes](/resources/ocr-gcse-physics-the-motor-effect-and-electric-motors-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-physics-the-motor-effect-and-electric-motors/).
 - Tick off the topic on the [checklist](/checklists/ocr/gcse/physics/) and browse the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

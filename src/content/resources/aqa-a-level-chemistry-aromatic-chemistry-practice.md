@@ -39,7 +39,7 @@ Learn the ideas first in the [aromatic chemistry study guide](/resources/aqa-a-l
 and the [aromatic chemistry revision notes](/resources/aqa-a-level-chemistry-aromatic-chemistry-revision-notes/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. For a mechanism to compare with,
+[free short diagnostics](/diagnostics/) show where your gaps are. For a mechanism to compare with,
 see the [alkenes practice questions](/resources/aqa-a-level-chemistry-alkenes-practice/). Questions 3, 8,
 9 and 11 need a calculator. Use Ar: H = 1.0, C = 12.0, N = 14.0, O = 16.0, Cl = 35.5.
 
@@ -234,7 +234,7 @@ They must balance for charge as well as atoms, and the catalyst must be shown be
 - [Mole practice questions](/resources/aqa-a-level-chemistry-mole-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

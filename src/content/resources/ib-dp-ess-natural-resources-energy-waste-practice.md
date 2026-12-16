@@ -188,7 +188,7 @@ against the IB's criteria, which your teacher will share.
 - Re-learn anything you missed from the [study guide](/resources/ib-dp-ess-natural-resources-energy-waste/).
 - Browse the [ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/).
 - Tick off topics on the [printable ESS checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

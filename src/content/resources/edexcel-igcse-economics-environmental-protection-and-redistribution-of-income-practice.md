@@ -160,7 +160,7 @@ These questions cover section 2.1.1 e) and f) of the Pearson Edexcel Internation
 
 - Review the [study guide](/resources/edexcel-igcse-economics-environmental-protection-and-redistribution-of-income/) and [revision notes](/resources/edexcel-igcse-economics-environmental-protection-and-redistribution-of-income-revision-notes/).
 - Return to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [checklist](/checklists/edexcel/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

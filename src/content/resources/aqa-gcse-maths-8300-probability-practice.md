@@ -204,7 +204,7 @@ Topic 5 Probability in AQA GCSE Mathematics 8300 covers P1 to P9, including rela
 - [Probability study guide](/resources/aqa-gcse-maths-8300-probability/)
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -164,7 +164,7 @@ Learn the content first with the [gas exchange study guide](/resources/edexcel-i
 - Recap with the [gas exchange revision notes](/resources/edexcel-igcse-biology-4bi1-gas-exchange-revision-notes/).
 - Re-learn anything you missed in the [gas exchange study guide](/resources/edexcel-igcse-biology-4bi1-gas-exchange/).
 - See the whole course on the [Edexcel IGCSE Biology hub](/boards/edexcel/igcse/biology/) and track progress on the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -191,7 +191,7 @@ Use these values at 298 K: ΔH = −7.0 kJ mol⁻¹, ΔSsystem = +88 J K⁻¹ mo
 - [Transition metals study guide](/resources/edexcel-ial-chemistry-transition-metals-redox-and-catalysis/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable Edexcel Chemistry checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

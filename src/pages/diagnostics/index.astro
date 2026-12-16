@@ -1,6 +1,6 @@
 ---
 /**
- * D-325 -- /diagnostics/: every free 10-minute diagnostic in one place,
+ * D-325 -- /diagnostics/: every free short diagnostic in one place,
  * grouped by qualification, then subject. Read entirely from
  * src/data/diagnostics.ts and the flagship specs, so the page can never
  * list a set that does not exist or miss one that does.
@@ -8,7 +8,7 @@
 import PageLayout from '../../layouts/PageLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
-import { DIAGNOSTIC_SETS, diagnosticPath, diagnosticsForCode, diagnosticTopicSlugs, diagnosticSizeLabel } from '../../data/diagnostics';
+import { DIAGNOSTIC_SETS, diagnosticPath, diagnosticsForCode, diagnosticTopicSlugs, diagnosticSizeLabel, diagnosticTimeRange } from '../../data/diagnostics';
 import { buildClientQuestions } from '../../utils/practice/client-questions';
 import { flagshipSpecs, academicHubPath } from '../../utils/academic';
 import { routes } from '../../utils/urls/routes';
@@ -76,7 +76,7 @@ const totalSubjects = subjects.length;
 const jsonLd = {
   '@type': 'ItemList',
   '@id': 'https://marlbridge.com/diagnostics/#list',
-  name: 'Free 10-minute diagnostics',
+  name: 'Free short diagnostics',
   numberOfItems: totalSets,
   itemListElement: DIAGNOSTIC_SETS.map((d, i) => {
     const s = subjects.find((x) => x.code === d.code)!;
@@ -90,12 +90,12 @@ const jsonLd = {
 };
 ---
 <PageLayout
-  title="Free 10-Minute Diagnostics for IGCSE, O Level and A Level"
-  description={`${totalSets} free 10-minute diagnostics across ${totalSubjects} Cambridge and Edexcel syllabuses. Answer a few exam-style questions, mark them against worked answers and see which topics to revise first. No sign-up.`}
+  title="Free Short Diagnostics for IGCSE, O Level and A Level"
+  description={`${totalSets} free short diagnostics (about ${diagnosticTimeRange()} each) across ${totalSubjects} Cambridge and Edexcel syllabuses. Answer a few exam-style questions, mark them against worked answers and see which topics to revise first. No sign-up.`}
   path={path}
   jsonLd={[jsonLd]}
   eyebrow="Free tool"
-  heading="10-minute diagnostics"
+  heading="Short diagnostics"
   lead="Answer a few short exam-style questions, mark them yourself against full worked answers, and see which topics to revise first. Free, no account, and it works on your phone."
   breadcrumbs={[
     { label: 'Home', href: routes.home },
@@ -107,7 +107,7 @@ const jsonLd = {
       <div class="mb-10 grid gap-4 sm:grid-cols-3">
         <div class="rounded-sm border border-rule bg-ivory p-5">
           <p class="m-0 font-semibold text-navy-800">1. Answer</p>
-          <p class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">Four to six questions from different topics. Work on paper; about 10 minutes.</p>
+          <p class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">Four to eight questions from different topics. Work on paper; about {diagnosticTimeRange()}, depending on the marks.</p>
         </div>
         <div class="rounded-sm border border-rule bg-ivory p-5">
           <p class="m-0 font-semibold text-navy-800">2. Mark</p>

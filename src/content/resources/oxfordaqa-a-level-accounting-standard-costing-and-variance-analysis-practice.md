@@ -41,7 +41,7 @@ Revise first from the
 [revision notes](/resources/oxfordaqa-a-level-accounting-standard-costing-and-variance-analysis-revision-notes/).
 Course links: [hub](/boards/oxfordaqa/a-level/accounting/) ·
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/) ·
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -225,7 +225,7 @@ net total of related variances or on overall profit, with quality checks and reg
 - [Study guide](/resources/oxfordaqa-a-level-accounting-standard-costing-and-variance-analysis/)
 - [OxfordAQA A-level Accounting exam preparation](/resources/oxfordaqa-a-level-accounting-exam-preparation/)
 - [Course hub](/boards/oxfordaqa/a-level/accounting/) and [printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

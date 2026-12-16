@@ -223,7 +223,7 @@ A **simple molecular lattice** is a regular arrangement of small covalent molecu
 
 ## More on this topic
 
-Revise with the [revision notes](/resources/ocr-a-level-chemistry-bonding-and-structure-revision-notes/), then test yourself on the [practice set](/resources/ocr-a-level-chemistry-bonding-and-structure-practice/), or take a [10-minute diagnostic](/diagnostics/).
+Revise with the [revision notes](/resources/ocr-a-level-chemistry-bonding-and-structure-revision-notes/), then test yourself on the [practice set](/resources/ocr-a-level-chemistry-bonding-and-structure-practice/), or take a [short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

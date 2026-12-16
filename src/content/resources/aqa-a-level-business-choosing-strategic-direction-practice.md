@@ -117,7 +117,7 @@ Evaluate which proposal the owner should choose. **[10]**
 
 - Review the [revision notes](/resources/aqa-a-level-business-choosing-strategic-direction-revision-notes/) and the [study guide](/resources/aqa-a-level-business-choosing-strategic-direction/).
 - Use the [checklist](/checklists/aqa/a-level/business/) and the [course hub](/boards/aqa/a-level/business/).
-- Take the free [10-minute diagnostics](/diagnostics/) to find weak topics.
+- Take the free [short diagnostics](/diagnostics/) to find weak topics.
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

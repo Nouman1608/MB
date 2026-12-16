@@ -168,7 +168,7 @@ Weigh the gains, such as sale proceeds and a profit motive that may cut costs, a
 - Reread the [study guide](/resources/edexcel-igcse-economics-the-mixed-economy-public-goods-privatisation-and/).
 - See the wider topic in the [Market System study guide](/resources/igcse-edexcel-economics-the-market-system/).
 - Check progress on the [printable checklist](/checklists/edexcel/igcse/economics/) and the [course hub](/boards/edexcel/igcse/economics/).
-- Try the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

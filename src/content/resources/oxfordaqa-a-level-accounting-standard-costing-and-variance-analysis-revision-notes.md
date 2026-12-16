@@ -36,7 +36,7 @@ Amounts are in dollars; all businesses are invented.
 Links: [course hub](/boards/oxfordaqa/a-level/accounting/) ·
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/) ·
 [practice questions](/resources/oxfordaqa-a-level-accounting-standard-costing-and-variance-analysis-practice/) ·
-[free 10-minute diagnostics](/diagnostics/). Contribution comes from
+[free short diagnostics](/diagnostics/). Contribution comes from
 [marginal costing](/resources/oxfordaqa-a-level-accounting-marginal-costing/); simple budget-versus-actual
 comparisons are in [budgeting](/resources/oxfordaqa-a-level-accounting-budgeting/).
 

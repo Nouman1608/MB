@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover specification section P2.2 of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2: the binomial series for any rational power and series of rational functions. The specification places this content in International A-level (A2) Unit P2 (Pure Maths); it is not examined at International AS. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of/) first, or use the [revision notes](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of-revision-notes/) to refresh the methods. The course hub is [OxfordAQA A-level Mathematics](/boards/oxfordaqa/a-level/mathematics/), the printable [checklist](/checklists/oxfordaqa/a-level/mathematics/) tracks each outcome, and the free [10-minute diagnostics](/diagnostics/) show where to focus.
+These questions cover specification section P2.2 of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2: the binomial series for any rational power and series of rational functions. The specification places this content in International A-level (A2) Unit P2 (Pure Maths); it is not examined at International AS. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of/) first, or use the [revision notes](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of-revision-notes/) to refresh the methods. The course hub is [OxfordAQA A-level Mathematics](/boards/oxfordaqa/a-level/mathematics/), the printable [checklist](/checklists/oxfordaqa/a-level/mathematics/) tracks each outcome, and the free [short diagnostics](/diagnostics/) show where to focus.
 
 ## Questions
 
@@ -165,7 +165,7 @@ Validity: |3x/4| < 1, so **|x| < 4/3** [1]. **[6]**
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of-revision-notes/).
 - Return to the [study guide](/resources/oxfordaqa-a-level-mathematics-binomial-series-for-rational-powers-and-series-of/).
 - Go to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

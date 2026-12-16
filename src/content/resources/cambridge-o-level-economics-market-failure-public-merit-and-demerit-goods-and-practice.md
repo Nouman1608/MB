@@ -161,7 +161,7 @@ These questions test section 2.10 (Market failure) of the 2026 examination sylla
 - [Book a free trial class](/trial/) if you want a teacher to go through your weak points.
 - Revisit the [study guide](/resources/cambridge-o-level-economics-market-failure-public-merit-and-demerit-goods-and/) for any question you missed, then the [revision notes](/resources/cambridge-o-level-economics-market-failure-public-merit-and-demerit-goods-and-revision-notes/).
 - Tick progress on the printable [checklist](/checklists/cambridge/o-level/economics/) and return to the [subject hub](/boards/cambridge/o-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

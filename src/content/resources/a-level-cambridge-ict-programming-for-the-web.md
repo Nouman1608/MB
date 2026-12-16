@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide covers **topic 21, Programming for the web**, of Cambridge International AS & A Level Information Technology (9626). It follows the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3), section 21.1. Topic 21 is **A Level only**. The syllabus bases **Paper 3 (Advanced Theory)** questions on sections 12–21 and **Paper 4 (Advanced Practical)** tasks on sections 17–21, so you can meet JavaScript in both papers. The syllabus recommends a working knowledge of HTML and CSS first, for example from website authoring in Cambridge IGCSE ICT.
 
-Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your gaps with a [free 10-minute diagnostic](/diagnostics/). The same selection and loop logic appears as pseudocode in [Algorithms and flowcharts](/resources/a-level-cambridge-ict-algorithms-and-flowcharts/).
+Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your gaps with a [free short diagnostic](/diagnostics/). The same selection and loop logic appears as pseudocode in [Algorithms and flowcharts](/resources/a-level-cambridge-ict-algorithms-and-flowcharts/).
 
 ## What this topic covers
 

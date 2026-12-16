@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches topic 2.7, Break-even analysis, from the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018, and works through learning outcomes 2.7.1 to 2.7.3. Because it is in Unit 2, Corporate and Management Accounting, it is **Unit 2 (A2) only**; it is not part of the International AS unit. Every firm and figure used here is fictional, and money is in dollars.
 
-Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). For quick recall use the [break-even revision notes](/resources/edexcel-ial-accounting-break-even-analysis-revision-notes/), then test yourself with the [break-even practice questions](/resources/edexcel-ial-accounting-break-even-analysis-practice/). Want to check your gaps before you start? Try a free [10-minute diagnostic](/diagnostics/).
+Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). For quick recall use the [break-even revision notes](/resources/edexcel-ial-accounting-break-even-analysis-revision-notes/), then test yourself with the [break-even practice questions](/resources/edexcel-ial-accounting-break-even-analysis-practice/). Want to check your gaps before you start? Try a free [short diagnostic](/diagnostics/).
 
 ## Outcomes in this topic
 
@@ -245,7 +245,7 @@ A semi-variable cost has a fixed element plus a variable element. A semi-fixed, 
 
 - Condensed formulas and a self-test: [break-even revision notes](/resources/edexcel-ial-accounting-break-even-analysis-revision-notes/).
 - Exam-style questions with worked answers: [break-even practice questions](/resources/edexcel-ial-accounting-break-even-analysis-practice/).
-- Not sure where your gaps are? Take a free [10-minute diagnostic](/diagnostics/).
+- Not sure where your gaps are? Take a free [short diagnostic](/diagnostics/).
 
 ## Official syllabus
 

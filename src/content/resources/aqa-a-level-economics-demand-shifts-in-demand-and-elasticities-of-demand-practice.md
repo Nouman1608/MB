@@ -167,7 +167,7 @@ No. Revenue leaves out costs, so a price rise that lifts revenue may not raise p
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-demand-shifts-in-demand-and-elasticities-of-demand-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-demand-shifts-in-demand-and-elasticities-of-demand/).
 - Visit the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off topics on the [checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

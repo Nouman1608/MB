@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide teaches **sections 3.1.3.1 (demand for goods and services) and 3.1.3.2 (supply for goods and services)** of the AQA specification for GCSE Economics (8136), first taught from September 2017. Both sit in 3.1.3, How prices are determined, which is part of Paper 1, How markets work. The specification states no tiers, so everything here applies to every candidate. Every firm, place and figure below is invented for illustration. Equilibrium, intermarket relationships and elasticity are separate sections of 3.1.3 and are not taught here.
 
-Related pages: [revision notes](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-revision-notes/), [practice questions](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-practice/), the course [hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-revision-notes/), [practice questions](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-practice/), the course [hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 2.11 (the mixed economic system and government intervention) of the Cambridge IGCSE Economics (0455) syllabus for examination in 2026. All countries, firms and figures are invented and illustrative. Learn the content first from the [study guide](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention/) or the [revision notes](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention-revision-notes/). Course pages: [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/), [printable checklist](/checklists/cambridge/igcse/economics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover section 2.11 (the mixed economic system and government intervention) of the Cambridge IGCSE Economics (0455) syllabus for examination in 2026. All countries, firms and figures are invented and illustrative. Learn the content first from the [study guide](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention/) or the [revision notes](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention-revision-notes/). Course pages: [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/), [printable checklist](/checklists/cambridge/igcse/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -162,7 +162,7 @@ These questions cover section 2.11 (the mixed economic system and government int
 
 - Revise with the [revision notes](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention-revision-notes/) and re-read the [study guide](/resources/cambridge-igcse-economics-the-mixed-economic-system-and-government-intervention/).
 - Tick off topics on the [printable checklist](/checklists/cambridge/igcse/economics/) and browse the [course hub](/boards/cambridge/igcse/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

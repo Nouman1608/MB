@@ -147,7 +147,7 @@ These questions cover learning outcomes 2.1.2(a) to 2.1.2(j) of the OCR A Level 
 
 - Go back to the [revision notes](/resources/ocr-a-level-biology-water-carbohydrates-and-lipids-revision-notes/) or the [study guide](/resources/ocr-a-level-biology-water-carbohydrates-and-lipids/).
 - Visit the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

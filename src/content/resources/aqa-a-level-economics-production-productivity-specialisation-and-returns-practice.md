@@ -163,7 +163,7 @@ Compare the percentage change in output with the equal percentage change in all 
 
 - Review the [revision notes](/resources/aqa-a-level-economics-production-productivity-specialisation-and-returns-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-production-productivity-specialisation-and-returns/).
 - Return to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak areas.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

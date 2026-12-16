@@ -169,7 +169,7 @@ These questions follow section 1.4 of the Cambridge O Level Statistics syllabus 
 - [Study guide for this unit](/resources/cambridge-o-level-statistics-surveys-and-questionnaire-design-open-and-closed/)
 - [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/)
 - [Printable checklist](/checklists/cambridge/o-level/statistics/)
-- All [free 10-minute diagnostics](/diagnostics/)
+- All [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

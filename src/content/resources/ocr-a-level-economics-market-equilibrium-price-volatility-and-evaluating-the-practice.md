@@ -172,7 +172,7 @@ Name the market, identify which of the model's assumptions fails most clearly th
 
 - Review the [revision notes](/resources/ocr-a-level-economics-market-equilibrium-price-volatility-and-evaluating-the-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-market-equilibrium-price-volatility-and-evaluating-the/).
 - Check progress against the [course hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weakest area.
+- Try the [free short diagnostics](/diagnostics/) to find your weakest area.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

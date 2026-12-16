@@ -161,7 +161,7 @@ Learn the ideas first in the [HL lenses study guide](/resources/ib-dp-ess-hl-len
 - [ESS exam preparation](/resources/ib-dp-environmental-systems-and-societies-exam-preparation/)
 - [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/)
 - [Printable ESS syllabus checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

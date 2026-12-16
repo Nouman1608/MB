@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 For full explanations and worked examples, use the [study guide for this topic](/resources/o-level-biology-5090-transport-in-humans/). These notes condense Topic 11, Transport in humans, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028: every learning outcome in sections 11.1 to 11.4, including the heart-rate investigation. The syllabus is not tiered, so all of it applies to every candidate.
 
-When you are ready, move on to the [practice questions](/resources/o-level-biology-5090-transport-in-humans-practice/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) cover the rest of the course, and the [free 10-minute diagnostics](/diagnostics/) show where to focus. Oxygen loading in the lungs is revised in [Human gas exchange](/resources/o-level-biology-5090-human-gas-exchange-revision-notes/).
+When you are ready, move on to the [practice questions](/resources/o-level-biology-5090-transport-in-humans-practice/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) cover the rest of the course, and the [free short diagnostics](/diagnostics/) show where to focus. Oxygen loading in the lungs is revised in [Human gas exchange](/resources/o-level-biology-5090-human-gas-exchange-revision-notes/).
 
 ## Key definitions
 

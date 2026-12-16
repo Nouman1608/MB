@@ -174,7 +174,7 @@ Subtract the object's coordinates from the image's coordinates (image − object
 - [Study guide for this topic](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry/)
 - [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/)
 - [Printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

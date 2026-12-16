@@ -201,7 +201,7 @@ Section E: Trigonometry (E1 to E9) of the AQA 7357 specification covers radians,
 - Practise differentiating trigonometric functions with the [Differentiation practice questions](/resources/aqa-a-level-mathematics-differentiation-practice/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/).
 - Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

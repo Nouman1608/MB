@@ -144,7 +144,7 @@ These questions cover statements B2.2a to B2.2e of OCR GCSE (9-1) Gateway Scienc
 - [Revision notes](/resources/ocr-gcse-biology-exchange-surfaces-and-the-human-circulatory-system-revision-notes/)
 - [Study guide](/resources/ocr-gcse-biology-exchange-surfaces-and-the-human-circulatory-system/)
 - [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [checklist](/checklists/ocr/gcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

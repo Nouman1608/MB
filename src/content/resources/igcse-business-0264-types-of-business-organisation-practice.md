@@ -185,7 +185,7 @@ Make a clear choice, give reasons tied to the case figures, such as the finance 
 
 - Review the [study guide](/resources/igcse-business-0264-types-of-business-organisation/) and use the [revision notes](/resources/igcse-business-0264-types-of-business-organisation-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

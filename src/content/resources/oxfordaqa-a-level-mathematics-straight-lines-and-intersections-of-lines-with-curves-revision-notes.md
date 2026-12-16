@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These are condensed notes for section P1.2 (Coordinate geometry) of the OxfordAQA International AS and A-level Mathematics specification (9660), Version 5.2, for International AS exams from May/June 2018 and A-level exams from May/June 2019. The content sits in International AS Unit P1 (Pure Maths) and is not split into core and extension parts. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves/).
 
-Then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves-practice/). Other useful pages are the [Unit P1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-straight-lines-and-intersections-of-lines-with-curves-practice/). Other useful pages are the [Unit P1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Formulas to know
 

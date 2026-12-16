@@ -179,7 +179,7 @@ These questions differ from the [cell membranes practice questions](/resources/a
 - [Cell membranes practice questions](/resources/a-level-biology-cell-membranes-practice/)
 - [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - [Printable 9700 checklist](/checklists/cambridge/a-level/biology/)
-- [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or [all free 10-minute diagnostics](/diagnostics/)
+- [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

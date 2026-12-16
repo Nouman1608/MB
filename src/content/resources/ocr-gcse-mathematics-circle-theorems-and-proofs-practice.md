@@ -147,7 +147,7 @@ Read the [study guide](/resources/ocr-gcse-mathematics-circle-theorems-and-proof
 
 - Go back to the [revision notes](/resources/ocr-gcse-mathematics-circle-theorems-and-proofs-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-circle-theorems-and-proofs/).
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and tick off topics on the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -166,7 +166,7 @@ These questions follow sections 3.2.6 and 3.2.7 of the OxfordAQA International A
 - [Study guide](/resources/oxfordaqa-a-level-biology-blood-vessels-the-heart-and-coronary-heart-disease/)
 - [OxfordAQA A-level Biology hub](/boards/oxfordaqa/a-level/biology/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/biology/)
-- All free [10-minute diagnostics](/diagnostics/)
+- All free [short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

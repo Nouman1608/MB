@@ -203,7 +203,7 @@ Disposals must reduce cost at the original cost and reduce depreciation at the a
 
 - Review with the [revision notes](/resources/edexcel-ial-accounting-capital-and-revenue-expenditure-and-non-current-asset-d-revision-notes/) and the [study guide](/resources/edexcel-ial-accounting-capital-and-revenue-expenditure-and-non-current-asset-d/).
 - Open the [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/) and the [checklist](/checklists/edexcel/a-level/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

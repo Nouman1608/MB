@@ -150,7 +150,7 @@ Not necessarily. If the price rises because demand has increased, consumer surpl
 - Review the [revision notes](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Try the [price system practice set](/resources/a-level-economics-price-system-practice/) for the rest of topic 2.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

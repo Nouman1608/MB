@@ -36,7 +36,7 @@ point, with worked examples, is in the [Group 2 study guide](/resources/oxfordaq
 Then test yourself with the [Group 2 practice questions](/resources/oxfordaqa-a-level-chemistry-group-2-the-alkaline-earth-metals-practice/).
 The [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) links every topic, the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) lists every outcome, and the
-[free 10-minute diagnostics](/diagnostics/) help you decide what to revise first. The full Required
+[free short diagnostics](/diagnostics/) help you decide what to revise first. The full Required
 practical 3 table, including halide tests, is in the [halogens revision notes](/resources/oxfordaqa-a-level-chemistry-group-7-17-the-halogens-revision-notes/).
 
 ## 1. Core facts

@@ -207,7 +207,7 @@ in an emergency the control rods drop fully into the core and stop the chain rea
 - [Nuclear physics study guide](/resources/aqa-a-level-physics-nuclear-physics/)
 - [AQA A-level Physics hub](/boards/aqa/a-level/physics/)
 - [Printable checklist](/checklists/aqa/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

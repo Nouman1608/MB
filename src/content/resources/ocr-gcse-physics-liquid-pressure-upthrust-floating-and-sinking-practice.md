@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements P1.3h, P1.3i and P1.3j of OCR GCSE (9-1) Physics A (Gateway Science), specification Version 5.0 (July 2026). All three statements are **Higher Tier only**, so every question is labelled (Higher Tier only). Use g = 10 N/kg and give pressures due to the liquid alone unless told otherwise. Learn the ideas first in the [study guide](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking/) or the [revision notes](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking-revision-notes/). Course pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). For a quick check of your level, try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover statements P1.3h, P1.3i and P1.3j of OCR GCSE (9-1) Physics A (Gateway Science), specification Version 5.0 (July 2026). All three statements are **Higher Tier only**, so every question is labelled (Higher Tier only). Use g = 10 N/kg and give pressures due to the liquid alone unless told otherwise. Learn the ideas first in the [study guide](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking/) or the [revision notes](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking-revision-notes/). Course pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). For a quick check of your level, try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -156,7 +156,7 @@ These questions cover statements P1.3h, P1.3i and P1.3j of OCR GCSE (9-1) Physic
 - Revise the key points in the [revision notes](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/ocr-gcse-physics-liquid-pressure-upthrust-floating-and-sinking/).
 - Course hub: [OCR GCSE Physics](/boards/ocr/gcse/physics/). Printable [checklist](/checklists/ocr/gcse/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -363,7 +363,7 @@ electrons, so it is oxidised.
 - Recall and self-test: [Energy changes revision notes](/resources/aqa-gcse-chemistry-8462-energy-changes-revision-notes/)
 - Exam-style practice: [Energy changes practice questions](/resources/aqa-gcse-chemistry-8462-energy-changes-practice/)
 - Next topic: [The rate and extent of chemical change](/resources/aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change/)
-- Find your weak spots: [free 10-minute diagnostics](/diagnostics/)
+- Find your weak spots: [free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

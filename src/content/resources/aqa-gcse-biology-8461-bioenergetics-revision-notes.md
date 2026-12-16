@@ -344,4 +344,4 @@ No. Respiration happens continuously in all living cells, including plant cells,
 ## Official syllabus
 
 AQA GCSE Biology (8461) specification, Version 1.0, for teaching from September 2016 and exams from 2018
-onwards (AQA), section 4.4 Bioenergetics. Check your recall with the [free 10-minute diagnostics](/diagnostics/).
+onwards (AQA), section 4.4 Bioenergetics. Check your recall with the [free short diagnostics](/diagnostics/).

@@ -29,7 +29,7 @@ This study guide follows the Pearson Edexcel International Advanced Subsidiary/A
 
 All figures are invented and illustrative. Firms and countries are made up, and currency units are "cu". Do not quote any number here as real data.
 
-Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-revision-notes/), the [practice set](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-practice/), the Unit 1 guide to [taxes, subsidies, price controls and government failure](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in/) and our [free 10-minute diagnostics](/diagnostics/). Wage controls and other labour-market tools belong to the separate labour-market unit, so they are not repeated here.
+Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-revision-notes/), the [practice set](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-practice/), the Unit 1 guide to [taxes, subsidies, price controls and government failure](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in/) and our [free short diagnostics](/diagnostics/). Wage controls and other labour-market tools belong to the separate labour-market unit, so they are not repeated here.
 
 ## What the specification asks for
 

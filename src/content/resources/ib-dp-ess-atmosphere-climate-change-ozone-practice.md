@@ -182,7 +182,7 @@ All data tables are fictional. Learn the content first in the [study guide](/res
 - [Printable syllabus checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/)
 - [ESS exam preparation guide](/resources/ib-dp-environmental-systems-and-societies-exam-preparation/)
 - [Topic 2 Ecology practice questions](/resources/ib-dp-ess-topic-2-ecology-practice/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -234,7 +234,7 @@ Vague control variables, such as "amount" instead of volume or concentration, lo
 - [AQA A-Level Chemistry exam preparation](/resources/aqa-a-level-chemistry-exam-preparation/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

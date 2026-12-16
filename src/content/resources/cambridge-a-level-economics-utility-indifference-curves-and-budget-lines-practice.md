@@ -157,7 +157,7 @@ These questions cover sections 7.1 and 7.2 (outcomes 7.1.1 to 7.2.4) of the Camb
 - Review the [revision notes](/resources/cambridge-a-level-economics-utility-indifference-curves-and-budget-lines-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-utility-indifference-curves-and-budget-lines/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Practise the earlier [price system questions](/resources/a-level-economics-price-system-a-level-practice/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

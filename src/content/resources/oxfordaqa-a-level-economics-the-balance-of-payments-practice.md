@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions follow section 3.4.2.1 (the balance of payments) of the OxfordAQA *International AS and A-level Economics (9640)* specification, version 1.2, for International AS exams from May/June 2021 and International A-level exams from May/June 2022. Section 3.4 is the extra International A2 content. Every country and figure is invented for practice.
 
-Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-the-balance-of-payments/) and the [revision notes](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-revision-notes/). Use the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/) to plan your work. For a quick check of weak areas, try the [free 10-minute diagnostics](/diagnostics/).
+Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-the-balance-of-payments/) and the [revision notes](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-revision-notes/). Use the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/) to plan your work. For a quick check of weak areas, try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 

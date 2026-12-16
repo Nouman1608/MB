@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This practice set follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. The subject is sub-topic 2.7, Role of government in microeconomics, at SL and HL. Question 4 part (b) and questions 8 to 11 are HL only. Every market and figure is fictional. The [1] points in the answers are a revision aid; the guide says real papers use an analytic markscheme with markbands.
 
-Teaching is in the [study guide](/resources/ib-dp-economics-role-of-government-in-microeconomics/) and the [revision notes](/resources/ib-dp-economics-role-of-government-in-microeconomics-revision-notes/). Beyond this sub-topic, the [course hub](/boards/ib/ib-dp/economics/) and the [checklist to print](/checklists/ib/ib-dp/economics/) list what else to cover. The [free 10-minute diagnostics](/diagnostics/) help you pick what to do next.
+Teaching is in the [study guide](/resources/ib-dp-economics-role-of-government-in-microeconomics/) and the [revision notes](/resources/ib-dp-economics-role-of-government-in-microeconomics-revision-notes/). Beyond this sub-topic, the [course hub](/boards/ib/ib-dp/economics/) and the [checklist to print](/checklists/ib/ib-dp/economics/) list what else to cover. The [free short diagnostics](/diagnostics/) help you pick what to do next.
 
 ## Questions
 
@@ -175,7 +175,7 @@ Calculating shortages, surpluses, tax revenue, subsidy costs and changes in spen
 - Run a final recall check with the [revision notes](/resources/ib-dp-economics-role-of-government-in-microeconomics-revision-notes/).
 - Move on through the [course hub](/boards/ib/ib-dp/economics/) using the [checklist](/checklists/ib/ib-dp/economics/).
 - [Book a free trial class](/trial/) and have a teacher mark your answers.
-- Choose what to tackle next with the [free 10-minute diagnostics](/diagnostics/).
+- Choose what to tackle next with the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

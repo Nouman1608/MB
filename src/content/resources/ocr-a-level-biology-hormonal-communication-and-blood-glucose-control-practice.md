@@ -156,7 +156,7 @@ At 12 mmol dm⁻³, adding diazoxide, a drug that holds potassium channels open,
 
 - Recap with the [revision notes](/resources/ocr-a-level-biology-hormonal-communication-and-blood-glucose-control-revision-notes/) or reread the [study guide](/resources/ocr-a-level-biology-hormonal-communication-and-blood-glucose-control/).
 - See the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

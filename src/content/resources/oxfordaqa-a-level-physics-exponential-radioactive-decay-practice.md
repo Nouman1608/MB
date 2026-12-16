@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover section 3.9.2 (Exponential changes in radioactivity) of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4, for exams from May/June 2020 onwards. Section 3.9 is International A-level only. Where needed, take 1 year = 3.156 × 10⁷ s and N_A = 6.02 × 10²³ mol⁻¹.
 
-Links: [study guide](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay/), [revision notes](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay-revision-notes/), the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay/), [revision notes](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay-revision-notes/), the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 

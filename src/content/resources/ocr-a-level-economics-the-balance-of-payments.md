@@ -251,7 +251,7 @@ A big deficit means a high supply of the domestic currency on foreign exchange m
 
 ## More on this topic
 
-Try the [practice set](/resources/ocr-a-level-economics-the-balance-of-payments-practice/), use the [revision notes](/resources/ocr-a-level-economics-the-balance-of-payments-revision-notes/) to consolidate, and take a [free 10-minute diagnostic](/diagnostics/).
+Try the [practice set](/resources/ocr-a-level-economics-the-balance-of-payments-practice/), use the [revision notes](/resources/ocr-a-level-economics-the-balance-of-payments-revision-notes/) to consolidate, and take a [free short diagnostic](/diagnostics/).
 
 ## Official syllabus
 

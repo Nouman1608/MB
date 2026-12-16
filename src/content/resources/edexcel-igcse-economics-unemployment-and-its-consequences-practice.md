@@ -156,7 +156,7 @@ Name both sides of the budget: the government pays more in benefits and collects
 
 - Review the [revision notes](/resources/edexcel-igcse-economics-unemployment-and-its-consequences-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-unemployment-and-its-consequences/).
 - Go to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

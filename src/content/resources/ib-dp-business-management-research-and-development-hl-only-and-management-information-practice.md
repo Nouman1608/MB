@@ -155,7 +155,7 @@ Project B (incremental upgrade): cost 1.8 million, probability of success 0.8, t
 
 - Review the [revision notes](/resources/ib-dp-business-management-research-and-development-hl-only-and-management-information-revision-notes/) and the [study guide](/resources/ib-dp-business-management-research-and-development-hl-only-and-management-information/).
 - Return to the [course hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

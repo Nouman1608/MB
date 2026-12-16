@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions are for OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.3.2 Mensuration and calculation, references G14 to G16. Questions 9 to 12 are **Extension only**. Learn the content first in the [study guide](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area/) and the [revision notes](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-revision-notes/). See also the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+These questions are for OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.3.2 Mensuration and calculation, references G14 to G16. Questions 9 to 12 are **Extension only**. Learn the content first in the [study guide](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area/) and the [revision notes](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-revision-notes/). See also the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -156,7 +156,7 @@ These questions are for OxfordAQA International GCSE Mathematics (9260), specifi
 - Revise from the [revision notes](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area-revision-notes/).
 - Read the full explanations in the [study guide](/resources/oxfordaqa-igcse-mathematics-units-perimeter-area-volume-and-surface-area/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and visit the [course hub](/boards/oxfordaqa/igcse/mathematics/).
-- Try all free [10-minute diagnostics](/diagnostics/).
+- Try all free [short diagnostics](/diagnostics/).
 - Talk it through with a tutor: [book a free trial class](/trial/).
 
 ## Frequently asked questions

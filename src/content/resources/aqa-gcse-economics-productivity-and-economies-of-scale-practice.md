@@ -164,7 +164,7 @@ Weigh the benefits, such as lower average costs, against the costs, such as the 
 
 - Review the [revision notes](/resources/aqa-gcse-economics-productivity-and-economies-of-scale-revision-notes/) and the [study guide](/resources/aqa-gcse-economics-productivity-and-economies-of-scale/).
 - See the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/) and the [checklist](/checklists/aqa/gcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

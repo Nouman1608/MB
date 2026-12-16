@@ -172,7 +172,7 @@ Common losses include adding indices when the bases differ, treating a negative 
 - Recap the methods with the [revision notes](/resources/aqa-a-level-mathematics-rational-indices-and-surds-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/aqa-a-level-mathematics-rational-indices-and-surds/).
 - Tick off the topic on the [printable checklist](/checklists/aqa/a-level/mathematics/) and browse the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/).
-- Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the [free short diagnostics](/diagnostics/).
 - Want help from a tutor? [Book a free trial class](/trial/).
 
 ## Official syllabus

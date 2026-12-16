@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 Condensed recall for the final weeks. For full explanations and longer examples, use the [study guide](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them/). These notes follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification, Issue 2, June 2018, sub-topic 2.3.6 items 1 and 2. The specification places this in Unit 2, an IAS compulsory unit that is also part of the full International Advanced Level (Units 3 and 4 are the extra IA2 content). All data below is invented, for Country S.
 
-Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [practice questions](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-practice/), [economic growth revision notes](/resources/edexcel-a-level-economics-economic-growth-revision-notes/) and [10-minute diagnostics](/diagnostics/).
+Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [practice questions](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-practice/), [economic growth revision notes](/resources/edexcel-a-level-economics-economic-growth-revision-notes/) and [short diagnostics](/diagnostics/).
 
 ## 1. The objectives (item 1, a to f)
 

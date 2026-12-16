@@ -41,7 +41,7 @@ Learn the methods first in the
 [Use of data revision notes](/resources/aqa-a-level-mathematics-use-of-data-in-statistics-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) show where this topic fits, and the
-free [10-minute diagnostics](/diagnostics/) help you find weak spots.
+free [short diagnostics](/diagnostics/) help you find weak spots.
 
 ## Questions
 

@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 1.3.1 Introductory concepts, items 1 to 6, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. It is Unit 1 content, which the specification labels IAS and which also counts towards the full IAL. The [study guide](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and/) has the full explanations and worked examples. Figures here are invented.
 
-Links: [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [practice set](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and-practice/), [Unit 1 revision notes](/resources/a-economics-markets-in-action-revision-notes/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [practice set](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and-practice/), [Unit 1 revision notes](/resources/a-economics-markets-in-action-revision-notes/) and [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

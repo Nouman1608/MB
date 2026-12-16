@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This study guide teaches Topic 17, Inheritance, for Cambridge O Level Biology 5090. It is aligned to the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4), and covers every learning outcome in sections 17.1 Variation, 17.2 DNA, 17.3 Inheritance and 17.4 Selection. The syllabus is not tiered, so everyone studies all of it. One practical outcome is listed: investigating continuous and discontinuous variation.
 
-Use it with the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. Chromosomes, haploid and diploid, and meiosis are taught in [Development of organisms and continuity of life](/resources/o-level-biology-5090-development-of-organisms-and-continuity-of-life/); DNA as a molecule made of nucleotides is in [Biological molecules](/resources/biological-molecules/). To find weak spots quickly, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. Chromosomes, haploid and diploid, and meiosis are taught in [Development of organisms and continuity of life](/resources/o-level-biology-5090-development-of-organisms-and-continuity-of-life/); DNA as a molecule made of nucleotides is in [Biological molecules](/resources/biological-molecules/). To find weak spots quickly, try the [free short diagnostics](/diagnostics/).
 
 ## What this topic covers
 
@@ -333,7 +333,7 @@ It is used to produce **economically important** plants and animals: crops with 
 
 ## More on this topic
 
-Condense this into the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/), then test yourself with the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). Track your progress on the [printable checklist](/checklists/cambridge/o-level/biology/), see other topics on the [course hub](/boards/cambridge/o-level/biology/), and check your gaps with the [free 10-minute diagnostics](/diagnostics/).
+Condense this into the [revision notes](/resources/o-level-biology-5090-inheritance-revision-notes/), then test yourself with the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). Track your progress on the [printable checklist](/checklists/cambridge/o-level/biology/), see other topics on the [course hub](/boards/cambridge/o-level/biology/), and check your gaps with the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -37,7 +37,7 @@ Condensed recall for the final weeks. For full explanations and worked examples,
 
 These notes follow section 3.2.3 Finance of the OxfordAQA International AS and A-level Business (9725) specification, Version 1.1: 3.2.3.1 Sources of finance, 3.2.3.2 Break-even analysis and 3.2.3.3 Profit and cash. All of it is International AS content (Unit 2), examined from May/June 2027; none is International A-level only. If you are finishing the older 9625 specification, use your own specification.
 
-Links: [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [practice questions](/resources/oxfordaqa-a-level-business-finance-practice/) · [free 10-minute diagnostics](/diagnostics/) · [What is business? revision notes](/resources/a-business-what-is-business-revision-notes/)
+Links: [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [practice questions](/resources/oxfordaqa-a-level-business-finance-practice/) · [free short diagnostics](/diagnostics/) · [What is business? revision notes](/resources/a-business-what-is-business-revision-notes/)
 
 ## 3.2.3.1 Sources of finance
 

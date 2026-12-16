@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide covers topic 2.3, Statement of cash flows, in Unit 2 (Corporate and Management Accounting) of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018 (first teaching September 2015). It teaches both outcomes, 2.3.1 and 2.3.2. This is **Unit 2 (A2) only** content: it counts towards the full International A Level, not the International AS. All businesses and figures are invented, and amounts are in dollars.
 
-Use it with the [revision notes](/resources/edexcel-ial-accounting-statement-of-cash-flows-revision-notes/) and the [practice questions](/resources/edexcel-ial-accounting-statement-of-cash-flows-practice/). The course hub is [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/), and the [printable checklist](/checklists/edexcel/a-level/accounting/) lists every outcome. Before you start, a free [10-minute diagnostic](/diagnostics/) shows which areas need most work.
+Use it with the [revision notes](/resources/edexcel-ial-accounting-statement-of-cash-flows-revision-notes/) and the [practice questions](/resources/edexcel-ial-accounting-statement-of-cash-flows-practice/). The course hub is [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/), and the [printable checklist](/checklists/edexcel/a-level/accounting/) lists every outcome. Before you start, a free [short diagnostic](/diagnostics/) shows which areas need most work.
 
 ## What topic 2.3 covers
 

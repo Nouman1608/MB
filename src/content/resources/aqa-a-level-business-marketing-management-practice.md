@@ -120,7 +120,7 @@ Calculate each relative share, classify each product on the Boston Matrix and re
 
 - Review the [revision notes](/resources/aqa-a-level-business-marketing-management-revision-notes/) and the [study guide](/resources/aqa-a-level-business-marketing-management/).
 - Check your coverage on the [AQA A-Level Business checklist](/checklists/aqa/a-level/business/) and the [course hub](/boards/aqa/a-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

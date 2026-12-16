@@ -169,7 +169,7 @@ These questions cover outcomes 7.1 to 7.4 of Topic 7 (Probability) in the Cambri
 
 - Revise with the [revision notes](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and-revision-notes/) and re-read the [study guide](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and/).
 - Open the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and tick off the outcomes on the [checklist](/checklists/cambridge/igcse/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

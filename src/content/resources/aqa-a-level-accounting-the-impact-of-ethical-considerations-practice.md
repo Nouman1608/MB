@@ -139,7 +139,7 @@ No. Recommending external reporting with no internal step first is a common erro
 - [Exam preparation guide](/resources/aqa-a-level-accounting-exam-preparation/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [7127 checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

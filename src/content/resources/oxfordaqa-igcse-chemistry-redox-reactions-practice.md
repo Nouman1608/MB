@@ -209,7 +209,7 @@ Mass of Cu = 0.200 × 63.5 = **12.7 g** [1]
 - [Revise the definitions again: redox revision notes](/resources/oxfordaqa-igcse-chemistry-redox-reactions-revision-notes/)
 - [Electrolysis practice questions](/resources/oxfordaqa-igcse-chemistry-electrolysis-practice/) for more electrode half equations
 - [Mole calculations: quantitative chemistry practice](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Every OxfordAQA International GCSE Chemistry topic](/boards/oxfordaqa/igcse/chemistry/)
 - [Book a free trial class](/trial/)
 - [Statement-by-statement checklist to print](/checklists/oxfordaqa/igcse/chemistry/)
