@@ -92,13 +92,13 @@ Related: [13.2 study guide](/resources/ib-dp-geography-13-2/) and [13.2 revision
 **10.** Indicative content; award one mark per valid, developed point up to 10:
 
 - Defines environmental risk as arising from physical processes, human activity or both [1].
-- Physical processes generate hazards such as earthquakes, storms and droughts [1].
-- Human activity creates exposure and vulnerability, as the pressure and release model shows [1].
+- Physical processes, such as winds, rivers and ocean currents, carry pollution and organisms across borders, as with the haze and Chernobyl fallout [1].
+- Human activity creates many of these risks in the first place, through plantation clearance, shipping, fertiliser use and fossil-fuel burning [1].
 - Human activity drives some risks directly, such as pollution, biodiversity loss and climate change [1].
 - Human activity increases physical hazards, for example urbanisation raising flood peaks [1].
 - Global interactions spread risks, such as invasive species and disease [1].
 - Some risks are mainly physical in origin, but their impact depends on human factors [1].
-- Uses accurate located examples, such as Haiti and Chile in 2010 or acid rain in Scandinavia [1].
+- Uses accurate located examples, such as the 2015 haze, zebra mussels in the Great Lakes or acid rain in Scandinavia [1].
 - Distinguishes the cause of the hazard from the cause of the harm [1].
 - Conclusion: a supported judgement on the extent of human causation [1]. **[10]**
 
