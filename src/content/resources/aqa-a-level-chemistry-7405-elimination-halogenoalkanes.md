@@ -120,12 +120,13 @@ Neither has E/Z isomers (3-methylbut-1-ene has two hydrogens on one carbon of th
 
 ## Worked example 3: a competing-reaction calculation
 
-12.29 g of 2-bromopropane (Mᵣ = 122.9) reacts with potassium hydroxide so that 60 % of the molecules undergo elimination and 40 % substitution. Calculate the volume of propene formed at room temperature and pressure (24.0 dm³ mol⁻¹) and the mass of propan-2-ol (Mᵣ = 60.0) formed.
+12.29 g of 2-bromopropane (Mᵣ = 122.9) reacts with potassium hydroxide so that 60 % of the molecules undergo elimination and 40 % substitution. Calculate the volume of propene formed at 298 K and 100 kPa (use pV = nRT with R = 8.31 J K⁻¹ mol⁻¹) and the mass of propan-2-ol (Mᵣ = 60.0) formed.
 
 ```
 n(2-bromopropane) = 12.29 ÷ 122.9 = 0.1000 mol
 n(propene)        = 0.60 × 0.1000 = 0.0600 mol
-V(propene)        = 0.0600 × 24.0 = 1.44 dm³
+V(propene)        = nRT ÷ p = 0.0600 × 8.31 × 298 ÷ 1.00 × 10⁵
+                  = 1.49 × 10⁻³ m³ = 1.49 dm³
 n(propan-2-ol)    = 0.40 × 0.1000 = 0.0400 mol
 mass              = 0.0400 × 60.0 = 2.40 g
 ```

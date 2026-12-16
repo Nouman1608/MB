@@ -30,7 +30,7 @@ featured: false
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section **3.3.2.2 Modification of alkanes by cracking** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Modification of alkanes by cracking study guide](/resources/aqa-a-level-chemistry-7405-modification-of-alkanes-by-cracking/) and the [Modification of alkanes by cracking revision notes](/resources/aqa-a-level-chemistry-7405-modification-of-alkanes-by-cracking-revision-notes/). Use Aᵣ values C = 12.0 and H = 1.0, and a molar gas volume of 24.0 dm³ mol⁻¹.
+These questions cover section **3.3.2.2 Modification of alkanes by cracking** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Modification of alkanes by cracking study guide](/resources/aqa-a-level-chemistry-7405-modification-of-alkanes-by-cracking/) and the [Modification of alkanes by cracking revision notes](/resources/aqa-a-level-chemistry-7405-modification-of-alkanes-by-cracking-revision-notes/). Use Aᵣ values C = 12.0 and H = 1.0, and, for gas volumes, the ideal gas equation pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ## Questions
 
@@ -52,7 +52,7 @@ These questions cover section **3.3.2.2 Modification of alkanes by cracking** of
 
 **9.** Compare thermal cracking and catalytic cracking in terms of energy costs. **[2]**
 
-**10.** 22.6 g of hexadecane (Mᵣ = 226.0) is cracked completely: C₁₆H₃₄ → C₈H₁₈ + 2C₄H₈. Calculate the mass and the volume of butene produced. **[4]**
+**10.** 22.6 g of hexadecane (Mᵣ = 226.0) is cracked completely: C₁₆H₃₄ → C₈H₁₈ + 2C₄H₈. Calculate the mass of butene produced and its volume at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[4]**
 
 **11.** Tetradecane is cracked: C₁₄H₃₀ → C₁₀H₂₂ + 2C₂H₄. Calculate the atom economy for the production of ethene. **[2]**
 
@@ -82,7 +82,7 @@ These questions cover section **3.3.2.2 Modification of alkanes by cracking** of
 
 **9.** Catalytic cracking uses a lower temperature and a much lower pressure than thermal cracking [1]; so it needs less energy and has lower energy costs (thermal cracking is more expensive to run) [1]. **[2]**
 
-**10.** n(C₁₆H₃₄) = 22.6 ÷ 226.0 = 0.100 mol [1]; n(C₄H₈) = 2 × 0.100 = 0.200 mol [1]; mass = 0.200 × 56.0 = **11.2 g** [1]; volume = 0.200 × 24.0 = **4.80 dm³** [1]. **[4]**
+**10.** n(C₁₆H₃₄) = 22.6 ÷ 226.0 = 0.100 mol [1]; n(C₄H₈) = 2 × 0.100 = 0.200 mol [1]; mass = 0.200 × 56.0 = **11.2 g** [1]; V = nRT ÷ p = 0.200 × 8.31 × 298 ÷ 1.00 × 10⁵ = 4.95 × 10⁻³ m³ = **4.95 dm³** [1]. **[4]**
 
 **11.** Mᵣ of C₁₀H₂₂ = 142.0 and Mᵣ of 2C₂H₄ = 56.0, so the total = 198.0 [1]; atom economy = 56.0 ÷ 198.0 × 100 = **28.3%** [1]. **[2]**
 

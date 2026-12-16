@@ -107,10 +107,10 @@ Check each carbon next to the C–X carbon. It must have at least one H. Then ch
 ## Quick calculations
 
 - The amounts of substitution and elimination products add up to the amount of halogenoalkane reacted.
-- Moles of gas × 24.0 dm³ mol⁻¹ gives volume at room temperature and pressure.
+- Gas volume comes from pV = nRT: V = nRT ÷ p, with p in Pa, T in K and V in m³ (R = 8.31 J K⁻¹ mol⁻¹).
 - Percentage yield = actual ÷ theoretical × 100.
 
-Example: 0.200 mol of 2-bromopropane, of which 70 % eliminates, gives 0.140 mol propene, which is 0.140 × 24.0 = 3.36 dm³ at room temperature and pressure.
+Example: 0.200 mol of 2-bromopropane, of which 70 % eliminates, gives 0.140 mol propene. At 298 K and 100 kPa, V = 0.140 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.47 × 10⁻³ m³ = 3.47 dm³.
 
 ## Detecting the products
 

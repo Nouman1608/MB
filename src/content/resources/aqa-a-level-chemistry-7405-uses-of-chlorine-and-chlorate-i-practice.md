@@ -30,7 +30,7 @@ featured: false
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section **3.2.3.2 Uses of chlorine and chlorate(I)** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 1. Learn the ideas first in the [Uses of chlorine and chlorate(I) study guide](/resources/aqa-a-level-chemistry-7405-uses-of-chlorine-and-chlorate-i/) and the [Uses of chlorine and chlorate(I) revision notes](/resources/aqa-a-level-chemistry-7405-uses-of-chlorine-and-chlorate-i-revision-notes/). Use Mᵣ values Cl₂ = 71.0 and NaClO = 74.5, and a molar gas volume of 24.0 dm³ mol⁻¹.
+These questions cover section **3.2.3.2 Uses of chlorine and chlorate(I)** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 1. Learn the ideas first in the [Uses of chlorine and chlorate(I) study guide](/resources/aqa-a-level-chemistry-7405-uses-of-chlorine-and-chlorate-i/) and the [Uses of chlorine and chlorate(I) revision notes](/resources/aqa-a-level-chemistry-7405-uses-of-chlorine-and-chlorate-i-revision-notes/). Use Mᵣ values Cl₂ = 71.0 and NaClO = 74.5, and, for gas volumes, the ideal gas equation pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ## Questions
 
@@ -68,7 +68,7 @@ These questions cover section **3.2.3.2 Uses of chlorine and chlorate(I)** of th
 
 **8.** Calculate the mass of sodium chlorate(I) formed when 7.10 g of chlorine reacts completely with cold dilute sodium hydroxide, and the percentage yield if 6.20 g is obtained. **[4]**
 
-**9.** What volume of 0.200 mol dm⁻³ sodium hydroxide solution reacts completely with 0.0100 mol of chlorine? Calculate also the volume of chlorine at the stated molar volume. **[4]**
+**9.** What volume of 0.200 mol dm⁻³ sodium hydroxide solution reacts completely with 0.0100 mol of chlorine? Calculate also the volume of the chlorine at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[4]**
 
 **10.** A water company adds chlorine at 0.50 mg per dm³. Calculate the mass of chlorine, in grams, required to treat 5.00 × 10⁴ dm³. **[2]**
 
@@ -104,7 +104,7 @@ These questions cover section **3.2.3.2 Uses of chlorine and chlorate(I)** of th
 
 **8.** n(Cl₂) = 7.10 ÷ 71.0 = 0.100 mol [1]; n(NaClO) = 0.100 mol, so mass = 0.100 × 74.5 = **7.45 g** [1]; percentage yield = 6.20 ÷ 7.45 × 100 [1] = **83.2%** [1]. **[4]**
 
-**9.** The equation is Cl₂ + 2NaOH → NaCl + NaClO + H₂O, so n(NaOH) = 2 × 0.0100 = 0.0200 mol [1]; volume = 0.0200 ÷ 0.200 = 0.100 dm³ = **100 cm³** [1]; volume of chlorine = 0.0100 × 24.0 = **0.240 dm³** (240 cm³) [2]. **[4]**
+**9.** The equation is Cl₂ + 2NaOH → NaCl + NaClO + H₂O, so n(NaOH) = 2 × 0.0100 = 0.0200 mol [1]; volume = 0.0200 ÷ 0.200 = 0.100 dm³ = **100 cm³** [1]; volume of chlorine: V = nRT ÷ p = 0.0100 × 8.31 × 298 ÷ 1.00 × 10⁵ [1] = 2.48 × 10⁻⁴ m³ = **248 cm³** [1]. **[4]**
 
 *Examiner insight:* Use the mole ratio from the balanced equation before you do any volume calculation.
 

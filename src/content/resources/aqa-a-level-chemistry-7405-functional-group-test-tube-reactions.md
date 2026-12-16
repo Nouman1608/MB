@@ -157,13 +157,14 @@ A silver mirror shows an aldehyde, so the compound is **propanal**, CH₃CH₂CH
 
 ## Worked example 3: amounts in the carbonate test
 
-0.600 g of ethanoic acid (Mᵣ = 60.0) is added to excess sodium carbonate. Calculate the volume of carbon dioxide at room temperature and pressure (24.0 dm³ mol⁻¹).
+0.600 g of ethanoic acid (Mᵣ = 60.0) is added to excess sodium carbonate. Calculate the volume of carbon dioxide at 298 K and 100 kPa. Use pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ```
 n(CH₃COOH) = 0.600 ÷ 60.0 = 0.0100 mol
 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂
 n(CO₂)     = 0.0100 ÷ 2 = 0.00500 mol
-V(CO₂)     = 0.00500 × 24.0 = 0.120 dm³ = 120 cm³
+V(CO₂)     = nRT ÷ p = 0.00500 × 8.31 × 298 ÷ 1.00 × 10⁵
+           = 1.24 × 10⁻⁴ m³ = 124 cm³
 ```
 
 The stoichiometry is 2 : 1, so half as many moles of gas form as moles of acid.
