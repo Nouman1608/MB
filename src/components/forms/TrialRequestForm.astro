@@ -220,7 +220,7 @@ const labelCls = 'text-small font-medium text-ink';
           {DIAL_CODES.map((d) => <option value={d.id} selected={d.id === 'PK'}>{`${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>Other (type the code)</option>
         </select>
-        <input id="trial-phone" name="phone" type="tel" required autocomplete="tel-national" inputmode="tel" maxlength="30" class={field} placeholder="e.g. 300 1234567" aria-describedby="trial-phone-hint trial-phone-err" />
+        <input id="trial-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel-national" inputmode="tel" maxlength="30" class={`${field} rtl:text-right`} placeholder="e.g. 300 1234567" aria-describedby="trial-phone-hint trial-phone-err" />
       </div>
       <p id="trial-phone-hint" class="m-0 text-label text-ink-mute">Choose your country code, then type your number.</p>
       <p id="trial-phone-err" data-error-for="phone" hidden class="m-0 text-label text-error"></p>
