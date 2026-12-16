@@ -5,6 +5,7 @@ import { rtlBlocksPlugin } from './src/utils/markdown/hast-rtl-blocks.mjs';
 import { partBreaksPlugin } from './src/utils/markdown/hast-part-breaks.mjs';
 import { alignedBlocksPlugin } from './src/utils/markdown/hast-aligned-blocks.mjs';
 import { tableScrollPlugin } from './src/utils/markdown/hast-table-scroll.mjs';
+import { responsivePhotosPlugin } from './src/utils/markdown/hast-responsive-photos.mjs';
 import tailwindcss from '@tailwindcss/vite';
 import typographicDashes from './src/integrations/typographic-dashes.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -357,6 +358,8 @@ export default defineConfig({
    * src/utils/markdown/hast-rtl-blocks.mjs. (D-257.) Two more wrap what would
    * otherwise run off a phone screen or run together: question parts
    * (hast-part-breaks.mjs, D-500) and tables (hast-table-scroll.mjs, D-518).
+   * hast-responsive-photos.mjs gives study photographs a srcset, so phones
+   * download a smaller copy.
    */
   markdown: {
     // Resource pages use fenced blocks for formulas and worked calculations
@@ -364,7 +367,7 @@ export default defineConfig({
     // steps look like terminal output, so use a light reading surface.
     syntaxHighlight: { type: 'shiki' },
     shikiConfig: { theme: 'github-light' },
-    processor: satteri({ hastPlugins: [rtlBlocksPlugin, partBreaksPlugin, tableScrollPlugin, alignedBlocksPlugin] }),
+    processor: satteri({ hastPlugins: [rtlBlocksPlugin, partBreaksPlugin, tableScrollPlugin, alignedBlocksPlugin, responsivePhotosPlugin] }),
   },
   integrations: [
     typographicDashes(),
