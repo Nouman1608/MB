@@ -64,7 +64,8 @@
   --color-error-200: #E3BDBD;  /* D-556: error alert border */
   --color-error-100: #FBE9E7;  /* D-556: "needs practice" chip */
   --color-error-50: #FBF2F2;   /* D-556: error alert background */
-  --color-whatsapp: #25D366;   /* D-556: WhatsApp's own brand green, for its button and links */
+  --color-whatsapp: #25D366;   /* D-556: WhatsApp's own brand green, for underlines on WhatsApp links */
+  --color-whatsapp-dark: #167C3F; /* the floating WhatsApp button: white icon 5.3:1 (on #25D366 it was 2.0:1) */
 
   /* Two families: Bricolage Grotesque for headings and display, Public Sans
      for reading and UI. --font-mono now points at Public Sans with tabular

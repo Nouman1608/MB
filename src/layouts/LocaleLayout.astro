@@ -23,6 +23,7 @@ import '../styles/fonts.css';
 // D-558 -- Nastaliq face and Urdu line heights, scoped to html[lang="ur"].
 import '../styles/urdu.css';
 import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
+import WhatsAppButton from '../components/ui/WhatsAppButton.astro';
 import { site } from '../data/site';
 import { NAV_COPY, type LocaleCode } from '../i18n/nav';
 import { EN_PATH, localePath, TRANSLATED_LOCALES, isIndexedTranslation, type TranslationKey } from '../i18n/routes';
@@ -85,6 +86,9 @@ const desktopNav = locale === 'ur'
   : { show: 'lg:flex', hide: 'lg:hidden', fromPx: 1024 };
 
 const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
+
+/** The floating WhatsApp button's name: each language's own spelling, as on the contact page. */
+const WHATSAPP_LABEL: Record<LocaleCode, string> = { ar: 'واتساب', ur: 'واٹس ایپ', bn: 'WhatsApp' };
 ---
 <!doctype html>
 <html lang={nav.htmlLang} dir={nav.dir}>
@@ -261,6 +265,10 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     </footer>
     {/* Audit 3 item 17/19 -- banner text and cookie-policy link in this page's language. */}
     <ConsentAnalytics locale={locale} />
+    {/* The English pages' floating WhatsApp button, on the translated pages too:
+        a plain chat link (no English pre-filled message), at the end edge,
+        which is the left on Arabic and Urdu pages. */}
+    <WhatsAppButton label={WHATSAPP_LABEL[locale]} plain />
     {/* D-558 -- same behaviour as the English menu (MobileMenu.astro): Escape closes and
         returns focus to the button, Tab from the last link comes back to the button, and
         the menu closes when the window widens to the desktop nav. Labels come from
