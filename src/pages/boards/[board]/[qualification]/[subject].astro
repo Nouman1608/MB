@@ -61,6 +61,7 @@ import { teachersForSubjectTitle } from '../../../../utils/content/subject-teach
 import { ONE_TO_ONE_ONLY_PRICING, isOneToOneOnlyCourse, formatFee } from '../../../../data/pricing';
 import { hubLibraryLink } from '../../../../utils/past-papers/library';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
+import { programLinkFor } from '../../../../utils/content/program-link';
 
 export async function getStaticPaths() {
   return activeOnly().map((c) => ({
@@ -575,6 +576,9 @@ const sampleResources = tuitionPage
   : [];
 
 const classesOffered = offersClasses(c);
+// December 2026: the tuition programme this course belongs to (/programs/<id>/), linked
+// from "About this course" when classes are offered; the programme page links back.
+const hubProgram = classesOffered ? programLinkFor(c.qualificationSlug) : undefined;
 // D-334 -- teachers of this subject who teach this board (owner answers, D-333). Shown in
 // the at-a-glance box on course hubs without a full tuition section (TuitionPanel has its own).
 const hubTeachers = classesOffered && !tuitionPage ? await teachersForSubjectTitle(subjectEntry?.data.title, 4, [c.boardSlug]) : [];
@@ -726,6 +730,9 @@ const jsonLd = [
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Qualification</dt><dd class="m-0 mt-1 text-ink">{boardQualPhrase} {c.subject}</dd></div>
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Spec code</dt><dd class="m-0 mt-1 text-ink">{syllabus?.code ?? 'Being verified'}</dd></div>
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Does Marlbridge teach it?</dt><dd class="m-0 mt-1 text-ink">{classesOffered ? (tuitionPage ? <>Yes — <a href="#tuition" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">teachers, fees and a free trial</a></> : <>Yes{oneToOneOnly && <>, one-to-one only ({ONE_TO_ONE_ONLY_PRICING.symbol} {formatFee(ONE_TO_ONE_ONLY_PRICING.perClass, ONE_TO_ONE_ONLY_PRICING.currency)} per class; <a href={`${routes.pricing}#one-to-one-only`} class="underline decoration-rule underline-offset-2">other currencies</a>)</>} — <a href={hubTrialHref} data-cta="hub-trial-glance" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">request a free trial class</a></>) : 'Not at the moment — free study resources only'}</dd></div>
+        {hubProgram && (
+          <div class="m-0" data-hub-program><dt class="m-0 mb-label text-teal-700">Tuition programme</dt><dd class="m-0 mt-1 text-ink"><a href={hubProgram.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {hubProgram.name} tutoring: how classes run</a></dd></div>
+        )}
         {hubTeachers.length > 0 && (
           <div class="m-0" data-testid="hub-teachers"><dt class="m-0 mb-label text-teal-700">Who teaches it?</dt><dd class="m-0 mt-1 text-ink">{hubTeachers.map((t, i) => <>{i > 0 && ' · '}<a href={routes.author(t.id)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{t.data.name}</a></>)}</dd></div>
         )}

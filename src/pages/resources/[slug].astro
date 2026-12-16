@@ -39,6 +39,7 @@ import { faqNode } from '../../utils/schema/faq';
 import { extractFaq } from '../../utils/content/faq-extract';
 import EditionNotice from '../../components/academic/EditionNotice.astro';
 import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
+import { programLinkFor } from '../../utils/content/program-link';
 import DedupeLinks from '../../components/content/DedupeLinks.astro';
 import { normaliseHref } from '../../utils/content/dedupe-links';
 import { isIbPage } from '../../components/ib/trademark';
@@ -546,6 +547,7 @@ const headerTrialHref = classesAvailable ? studyHeader(courseTrialHref) : undefi
           subjectName={alignedSubjectName}
           whatsappInterest={whatsappInterest}
           pageTitle={d.title}
+          program={programLinkFor(taughtCourse?.qualificationSlug ?? programSlug)}
         >
             {subjectTeachers.length > 0 && (
               <div data-testid="subject-teachers" class="mt-6">

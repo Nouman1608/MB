@@ -25,6 +25,7 @@ import { PRICING_TERMS, isOneToOneOnlyCourse } from '../../../../data/pricing';
 import ResourceTutoringPrompt from '../../../../components/tools/ResourceTutoringPrompt.astro';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
 import { CHECKLIST_INVITES, checklistTrialHref } from '../../../../data/checklist-invites';
+import { programLinkFor } from '../../../../utils/content/program-link';
 
 export async function getStaticPaths() {
   const activeKeys = new Set(activeOnly().map((c) => `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`));
@@ -165,6 +166,7 @@ if (invite && !invite.intro.includes(` ${version.topics.length} topics`)) {
             onlineOnly={ONLINE_ONLY_SUBJECTS.includes(subject)}
             whatsappInterest={qualificationName.startsWith('IB ') ? `${qualificationName} ${subjectName}` : `${boardName} ${qualificationName} ${subjectName}`}
             pageTitle={`${titleCourse} printable checklist`}
+            program={programLinkFor(qualification)}
           />
         </div>
       )}
