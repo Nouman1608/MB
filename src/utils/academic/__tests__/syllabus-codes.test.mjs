@@ -36,3 +36,43 @@ test('stored course values are validated before use', () => {
   assert.ok(!isValidCourse(null));
   assert.ok(!isValidCourse('cambridge/igcse/chemistry'));
 });
+
+// December 2026 -- /syllabus/<CODE>/ pages (syllabus-code-pages.ts).
+const codePages = await import('../syllabus-code-pages.ts');
+
+test('a code page exists only for a course with a syllabus record, once per course', () => {
+  const pages = codePages.syllabusCodePages();
+  assert.ok(pages.length > 100, `expected over 100 code pages, got ${pages.length}`);
+  const courses = pages.map((p) => `${p.combination.boardSlug}/${p.combination.qualificationSlug}/${p.combination.subjectSlug}`);
+  assert.equal(new Set(courses).size, courses.length, 'one code page per course');
+  for (const p of pages) {
+    assert.equal(p.path, `/syllabus/${p.code}/`);
+    assert.equal(p.code, p.code.toUpperCase());
+    assert.ok(codePages.recordCodes(p.syllabus).includes(p.code), `${p.code}: the Syllabus record names the code`);
+  }
+  const codes = new Set(codePages.syllabusCodePageCodes());
+  assert.ok(codes.has('9701') && codes.has('9708') && codes.has('0620'));
+  // IGCSE Business: the current topic record is 0264, so 0264 has the page and the outgoing 0450 keeps its redirect.
+  assert.ok(codes.has('0264') && !codes.has('0450'));
+  assert.ok(codes.has('7137') && !codes.has('7131'), 'the withdrawn AQA AS Business 7131 has no page');
+});
+
+test('code page titles and the ended-edition rule', () => {
+  const pages = codePages.syllabusCodePages();
+  const at = (code) => pages.find((p) => p.code === code);
+  const before = new Date('2026-06-01T00:00:00Z');
+  const december = new Date('2026-12-16T00:00:00Z');
+  const chem = at('9701');
+  const e = codePages.editionInfo(chem, december);
+  assert.equal(e.ended, false);
+  assert.match(codePages.syllabusCodeTitle(chem, e), /^9701 Syllabus 2025–2027: /);
+  // A course listed in COURSE_EXEMPTIONS is reported as ended, and its title names no edition years.
+  const cs = at('9618');
+  assert.equal(codePages.editionInfo(cs, december).ended, true);
+  assert.doesNotMatch(codePages.syllabusCodeTitle(cs, codePages.editionInfo(cs, december)), /20\d\d/);
+  // An edition ending in 2026 is current until December 2026 (D-569 rule).
+  const ending2026 = pages.find((p) => codePages.editionInfo(p, before).lastExamYear === 2026);
+  if (ending2026) assert.equal(codePages.editionInfo(ending2026, december).ended, true);
+  assert.equal(codePages.documentWord('aqa'), 'Specification');
+  assert.equal(codePages.documentWord('cambridge'), 'Syllabus');
+});

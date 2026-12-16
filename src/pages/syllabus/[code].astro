@@ -1,0 +1,147 @@
+---
+/**
+ * December 2026 -- /syllabus/<CODE>/: a short page for one syllabus or
+ * specification code (9701, 0620, H432, 4MA1 ...). See
+ * src/utils/academic/syllabus-code-pages.ts for which codes get a page and
+ * why; every other /syllabus/<CODE>/ address still redirects to its course
+ * page (scripts/generate-redirects.mjs).
+ *
+ * Only facts already in the repository: the board's own title, summary and
+ * link (syllabuses.ts), the edition and topics Marlbridge records
+ * (syllabus-topics.ts) and the assessment record (assessments.ts). A course
+ * whose recorded edition has ended says so and points to the board's page
+ * instead of describing the newer edition.
+ */
+import PageLayout from '../../layouts/PageLayout.astro';
+import Section from '../../components/layout/Section.astro';
+import Container from '../../components/layout/Container.astro';
+import { routes } from '../../utils/urls/routes';
+import { levelPath, isFlagshipCode } from '../../utils/academic';
+import { syllabusCodePages, editionInfo, documentWord, courseNameFor, syllabusCodeTitle, type SyllabusCodePage } from '../../utils/academic/syllabus-code-pages';
+import { assessmentsFor } from '../../data/academic/assessments';
+import { assessmentAnswer, firstAssessmentText } from '../../utils/academic/assessment-faq';
+import { normaliseCode } from '../../utils/academic/syllabus-codes';
+import { deckFor, flashcardsPath } from '../../data/flashcards';
+import { practiceQuestionsForCode } from '../../utils/practice/bank';
+import { hubLibraryLink } from '../../utils/past-papers/library';
+import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
+
+export function getStaticPaths() {
+  return syllabusCodePages().map((p) => ({ params: { code: p.code }, props: { page: p } }));
+}
+
+const { page } = Astro.props as { page: SyllabusCodePage };
+const { code, combination: c, syllabus, hubPath, path } = page;
+const docWord = documentWord(c.boardSlug);
+const doc = docWord.toLowerCase();
+// The build date decides whether the recorded edition has ended (same rule as validate-syllabus-currency.mjs).
+const edition = editionInfo(page, new Date());
+const version = edition.version;
+const courseName = courseNameFor(page);
+const title = syllabusCodeTitle(page, edition);
+const topics = version?.topics ?? [];
+const assessments = assessmentsFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
+// Only the assessment record of this very code: another code's papers are never shown here.
+const primary = assessments.find((a) => normaliseCode(a.code) === code);
+const statusCaveat = !primary ? ''
+  : primary.specStatus === 'legacy-teach-out' ? ` ${primary.code} is being withdrawn${primary.relatedCode ? ` in favour of ${primary.relatedCode}` : ''}.`
+  : primary.specStatus === 'withdrawn' ? ` ${primary.code} has been withdrawn and is no longer assessable.`
+  : primary.specStatus === 'future' ? ` ${primary.code} is an upcoming ${doc}: its first exams (${firstAssessmentText(primary)}) have not been sat yet.`
+  : '';
+const assessmentText = primary
+  ? assessmentAnswer(primary, { courseLabel: courseName, boardName: c.board, statusCaveat, omitVerifiedDate: true })
+  : undefined;
+const deck = deckFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
+const practiceHref = isFlagshipCode(code) && practiceQuestionsForCode(code).length > 0 ? `/practice/${code}/` : undefined;
+const checklistHref = version ? `/checklists/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` : undefined;
+const pastPapers = hubLibraryLink(c);
+const links = [
+  { href: hubPath, label: `${code} course page: topics, notes and practice`, primary: true },
+  ...(checklistHref ? [{ href: checklistHref, label: `Printable ${code} topic checklist` }] : []),
+  ...(deck ? [{ href: flashcardsPath(deck), label: `${code} flashcards by topic` }] : []),
+  ...(practiceHref ? [{ href: practiceHref, label: `${code} practice questions` }] : []),
+  ...(pastPapers ? [{ href: pastPapers.href, label: `${code} past papers (${pastPapers.detail})` }] : []),
+];
+const description = edition.ended
+  ? `${code} ${doc} for ${courseName}: the board's summary and official link, the edition this site records${topics.length > 0 ? ` and its ${topics.length} topics` : ''}, and where to check the current edition.`
+  : `${code} ${doc}${edition.series ? ` ${edition.series}` : ''} for ${courseName}: the board's summary, ${topics.length > 0 ? `all ${topics.length} topics, ` : ''}how it is assessed and the official ${c.board} link.`;
+const h2 = 'm-0 mb-3 text-[length:var(--text-h3)] font-semibold leading-snug text-navy-800';
+---
+<PageLayout
+  title={title}
+  description={description}
+  path={path}
+  eyebrow={`${c.board} · ${c.qualification} · ${docWord}`}
+  heading={`${code} ${doc}: ${courseName}`}
+  lead={`What the ${code} ${doc} is, the edition Marlbridge's ${c.subject} pages follow, and where to find the official document.`}
+  breadcrumbs={[
+    { label: 'Home', href: routes.home },
+    { label: c.qualification, href: levelPath(c.qualificationSlug) },
+    { label: `${c.board} ${c.subject}`, href: hubPath },
+    { label: `${code} ${doc}`, href: path },
+  ]}
+>
+  <Section surface="white" spacing="md">
+    <Container>
+      <div class="grid max-w-[72ch] gap-10">
+        <section aria-labelledby="code-summary">
+          <h2 id="code-summary" class={h2}>{syllabus.officialTitle}</h2>
+          <blockquote class="m-0 border-s-2 border-gold-500 ps-4 text-body leading-[1.65] text-ink-mute">
+            <p class="m-0">{syllabus.boardSummary}</p>
+          </blockquote>
+          <p class="m-0 mt-3 text-small text-ink-mute">The {c.board} summary of the course. The official {doc} is on <a href={syllabus.officialUrl} rel="nofollow noopener" data-cta="code-page-official" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{c.board}'s page for {code}</a>.</p>
+        </section>
+
+        <section aria-labelledby="code-edition">
+          <h2 id="code-edition" class={h2}>Which edition</h2>
+          {edition.ended ? (
+            <p class="m-0 text-body leading-[1.65] text-ink" data-edition-ended>
+              The edition recorded on this site{version ? ` (${version.syllabusSeries})` : ''} was for exams up to {edition.lastExamYear ?? 'a year that has passed'}.
+              Marlbridge has not yet updated its {code} topic list and notes to the {doc} for later exams, so for
+              {edition.lastExamYear ? ` ${edition.lastExamYear + 1} exams and after` : ' current exams'}, read the
+              {' '}<a href={syllabus.officialUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">official {c.board} {doc}</a> and check the topics with your teacher.
+            </p>
+          ) : version ? (
+            <p class="m-0 text-body leading-[1.65] text-ink">
+              Marlbridge's {c.subject} pages follow this edition: {version.syllabusSeries}{/^\d{4}$/.test(version.effectiveTo) ? `, for exams up to ${version.effectiveTo}` : ''}.
+              {syllabus.laterEditionNote && <> {syllabus.laterEditionNote.text} <a href={syllabus.laterEditionNote.url} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">Official {syllabus.laterEditionNote.series} {doc} (PDF)</a>.</>}
+            </p>
+          ) : (
+            <p class="m-0 text-body leading-[1.65] text-ink">The topic list for this {doc} is not recorded on this site yet; the official {c.board} page has the current edition.</p>
+          )}
+          {syllabus.revisedEdition && !edition.ended && (
+            <p class="m-0 mt-3 text-small leading-[1.6] text-ink-mute">What changed in this edition: {syllabus.revisedEdition.summary}</p>
+          )}
+        </section>
+
+        {topics.length > 0 && (
+          <section aria-labelledby="code-topics">
+            <h2 id="code-topics" class={h2}>{edition.ended ? `Topics in the edition recorded here (${topics.length})` : `${topics.length} topics`}</h2>
+            <ol class="m-0 grid list-none gap-x-6 gap-y-1.5 p-0 text-small leading-[1.5] text-ink sm:grid-cols-2">
+              {topics.map((t) => (
+                <li class="m-0"><span class="text-ink-mute">{t.stage ? `${t.stage === 'A' ? 'A Level' : 'AS'} ` : ''}{t.number}.</span> {t.name}</li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        {assessmentText && (
+          <section aria-labelledby="code-assessment">
+            <h2 id="code-assessment" class={h2}>How it is assessed{edition.ended ? ' (edition recorded here)' : ''}</h2>
+            <p class="m-0 text-body leading-[1.65] text-ink">{assessmentText}</p>
+          </section>
+        )}
+
+        <section aria-labelledby="code-links">
+          <h2 id="code-links" class={h2}>Study {code} on Marlbridge</h2>
+          <ul class="m-0 grid list-none gap-2 p-0 text-body">
+            {links.map((l) => (
+              <li class="m-0"><a href={l.href} class={`underline decoration-teal-500 underline-offset-2 hover:text-teal-700 ${l.primary ? 'font-semibold text-navy-800' : ''}`}>{l.label}</a></li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </Container>
+  </Section>
+  {c.boardSlug === 'ib' && <IbTrademarkNote />}
+</PageLayout>

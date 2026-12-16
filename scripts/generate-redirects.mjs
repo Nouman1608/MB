@@ -241,6 +241,16 @@ const codeEntriesRaw = execSync(
   { encoding: 'utf8', cwd: process.cwd() },
 );
 const codeEntries = JSON.parse(codeEntriesRaw);
+// December 2026 -- codes with their own /syllabus/<CODE>/ page
+// (src/utils/academic/syllabus-code-pages.ts) get no redirect at that exact
+// address. Their lower-case spelling keeps its redirect to the course hub, as
+// before: pointing it at the page would loop if rule matching ever ignored case.
+const codePageCodes = new Set(JSON.parse(execSync(
+  'node --experimental-strip-types --no-warnings -e "' +
+  'import(\'./src/utils/academic/syllabus-code-pages.ts\').then(m => { ' +
+  'process.stdout.write(JSON.stringify(m.syllabusCodePageCodes())); });"',
+  { encoding: 'utf8', cwd: process.cwd() },
+)));
 
 // D-298 -- three external URLs that Google Search Console reported as
 // "Not found (404)" on 2026-09-23 (Pages report). They were never
@@ -330,9 +340,10 @@ for (const [course, oldTopics] of [
     lines.push(`${pad(`${from}/`)}${to}  301`, `${pad(from)}${to}  301`);
   }
 }
-lines.push('', '# Syllabus/specification-code discovery: /syllabus/<CODE>/ -> canonical hub (WS1)');
+lines.push('', '# Syllabus/specification-code discovery: /syllabus/<CODE>/ -> canonical hub (WS1),');
+lines.push('# except the exact address of a code with its own /syllabus/<CODE>/ page');
 for (const { code, hubPath } of codeEntries) {
-  lines.push(`${pad(`/syllabus/${code}/`)}${hubPath}  301`);
+  if (!codePageCodes.has(code)) lines.push(`${pad(`/syllabus/${code}/`)}${hubPath}  301`);
   if (/[A-Z]/.test(code)) {
     lines.push(`${pad(`/syllabus/${code.toLowerCase()}/`)}${hubPath}  301`);
   }
@@ -364,4 +375,4 @@ lines.push(`${pad('/learning/*')}/articles/:splat  301`);
 
 const out = lines.join('\n') + '\n';
 await writeFile(join('public', '_redirects'), out, 'utf8');
-console.log(`_redirects written — flattened resource URLs now live in Cloudflare Bulk Redirects (D-148), ${RESOURCE_TYPES.length} type-index rules, ${articles.length + 1} article rules, ${codeEntries.length} syllabus-code rules, ${lines.length} lines total.`);
+console.log(`_redirects written — flattened resource URLs now live in Cloudflare Bulk Redirects (D-148), ${RESOURCE_TYPES.length} type-index rules, ${articles.length + 1} article rules, ${codeEntries.length} syllabus codes (${codePageCodes.size} with their own page), ${lines.length} lines total.`);

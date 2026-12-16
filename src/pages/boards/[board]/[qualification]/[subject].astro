@@ -62,6 +62,7 @@ import { ONE_TO_ONE_ONLY_PRICING, isOneToOneOnlyCourse, formatFee } from '../../
 import { hubLibraryLink } from '../../../../utils/past-papers/library';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
 import { programLinkFor } from '../../../../utils/content/program-link';
+import { syllabusCodePageFor } from '../../../../utils/academic/syllabus-code-pages';
 
 export async function getStaticPaths() {
   return activeOnly().map((c) => ({
@@ -579,6 +580,8 @@ const classesOffered = offersClasses(c);
 // December 2026: the tuition programme this course belongs to (/programs/<id>/), linked
 // from "About this course" when classes are offered; the programme page links back.
 const hubProgram = classesOffered ? programLinkFor(c.qualificationSlug) : undefined;
+// December 2026: the short /syllabus/<CODE>/ page for this course's code, when it has one.
+const codePage = syllabusCodePageFor(c);
 // D-334 -- teachers of this subject who teach this board (owner answers, D-333). Shown in
 // the at-a-glance box on course hubs without a full tuition section (TuitionPanel has its own).
 const hubTeachers = classesOffered && !tuitionPage ? await teachersForSubjectTitle(subjectEntry?.data.title, 4, [c.boardSlug]) : [];
@@ -651,7 +654,9 @@ const jsonLd = [
       moves nothing; it only makes the touch height about 44px (it was 16px). */}
   <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-small">
     {syllabus && (
-      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Syllabus </dt><dd class="m-0 inline text-ink-mute">{syllabus.code}</dd></div>
+      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Syllabus </dt><dd class="m-0 inline text-ink-mute">{codePage
+        ? <a href={codePage.path} data-code-page class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{syllabus.code}</a>
+        : syllabus.code}</dd></div>
     )}
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Board </dt><dd class="m-0 inline text-ink-mute"><a href={boardPath(c.boardSlug)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{c.board}</a></dd></div>
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Qualification </dt><dd class="m-0 inline text-ink-mute"><a href={levelPath(c.qualificationSlug)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{c.qualification}</a></dd></div>
