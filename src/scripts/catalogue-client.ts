@@ -29,7 +29,11 @@ export function loadCourse(id: string): Promise<CourseDetail | null> {
   if (!p) {
     p = fetch(`/tools-data/${id}.json`)
       .then((r) => (r.ok ? r.json() : null))
-      .catch(() => null);
+      .catch(() => null)
+      .then((d: CourseDetail | null) => {
+        if (!d) detailPromises.delete(id); // a failed load is tried again on the next call
+        return d;
+      });
     detailPromises.set(id, p);
   }
   return p;

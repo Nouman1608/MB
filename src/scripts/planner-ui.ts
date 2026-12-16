@@ -12,10 +12,19 @@
  *   ?course=cambridge/igcse/chemistry   add this course
  *   &from=diagnostic                    pre-fill topic ratings from this
  *                                        browser's saved diagnostic results
+ *
+ * Without ?course=, the course the visitor chose in the study resources
+ * (`mb-course`, course-context.ts) is preselected in the course picker.
+ *
+ * AS Level lists the stand-alone AS courses and, as in the study resources'
+ * course finder, every A Level course the board does not also run as a
+ * separate AS: at those boards the AS is the first half of the A Level. Where
+ * the topic list marks its AS topics (9701), only those are planned.
  */
 import { loadCatalogue, loadCourse, courseLabel, track, type CatalogueEntry, type CourseDetail } from './catalogue-client';
 import { scrollBehavior } from './motion';
-import { generatePlan, kindLabel, fmt, type Plan, type PlanInput, type SubjectInput, type Session, type Link } from './planner-engine';
+import { generatePlan, carryOver, kindLabel, fmt, type Plan, type PlanInput, type SubjectInput, type Session, type Link } from './planner-engine';
+import { getCourse } from './course-context';
 
 const STORE_KEY = 'mb-revision-planner-v1';
 const MAX_SUBJECTS = 6;
@@ -28,6 +37,8 @@ interface SubjectState {
   examDate: string | null;
   unknownDate: boolean;
   topics: TopicState[];
+  /** Added under AS Level from an A Level course: only its AS topics, where they are marked. */
+  asOnly?: boolean;
 }
 interface Stored {
   v: 1;
@@ -102,12 +113,17 @@ function diagnosticRatings(code: string | undefined): Map<string, number> {
   return out;
 }
 
+/** An entry in the course picker; asVia = an A Level course listed under AS Level. */
+type PickEntry = CatalogueEntry & { asVia?: boolean };
+const AS_VIA = '|as';
+
 function init(): void {
   const qSel = $<HTMLSelectElement>('pl-q');
   const bSel = $<HTMLSelectElement>('pl-b');
   const sSel = $<HTMLSelectElement>('pl-s');
   const addBtn = $<HTMLButtonElement>('pl-add');
   const addStatus = $('pl-add-status');
+  const retryBtn = $<HTMLButtonElement>('pl-add-retry');
   const list = $<HTMLOListElement>('pl-subjects');
   const empty = $('pl-empty');
   const errors = $('pl-errors');
@@ -165,51 +181,97 @@ function init(): void {
     addStatus.textContent = catalogue.length ? '' : 'Courses could not be loaded. Check your connection and try again.';
     return catalogue.length > 0;
   };
-  qSel.addEventListener('change', async () => {
+  /** Courses listed under a qualification (AS Level adds the A Level courses whose AS has no separate entry). */
+  const entriesFor = (qs: string): PickEntry[] => {
+    const own = catalogue.filter((e) => e.qs === qs);
+    if (qs !== 'as-level') return own;
+    const have = new Set(own.map((e) => `${e.bs}/${e.ss}`));
+    return [...own, ...catalogue.filter((e) => e.qs === 'a-level' && !have.has(`${e.bs}/${e.ss}`)).map((e) => ({ ...e, asVia: true }))];
+  };
+  const pickValue = (e: PickEntry) => (e.asVia ? `${e.id}${AS_VIA}` : e.id);
+  const chooseQualification = async (): Promise<void> => {
     addBtn.disabled = true;
     fill(sSel, 'Choose a board first', []);
     if (!qSel.value || !(await ensureCatalogue())) { fill(bSel, 'Choose a qualification first', []); return; }
-    const boards = [...new Map(catalogue.filter((e) => e.qs === qSel.value).map((e) => [e.bs, e.b])).entries()];
+    const boards = [...new Map(entriesFor(qSel.value).map((e) => [e.bs, e.b])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
     fill(bSel, 'Choose…', boards.map(([value, label]) => ({ value, label })));
-    if (boards.length === 1) { bSel.value = boards[0][0]; bSel.dispatchEvent(new Event('change')); }
-  });
-  bSel.addEventListener('change', () => {
+    if (boards.length === 1) { bSel.value = boards[0][0]; chooseBoard(); }
+  };
+  const chooseBoard = (): void => {
     addBtn.disabled = true;
-    const subs = catalogue.filter((e) => e.qs === qSel.value && e.bs === bSel.value);
-    fill(sSel, bSel.value ? 'Choose…' : 'Choose a board first', subs.map((e) => ({ value: e.id, label: e.code ? `${e.s} (${e.code})` : e.s })));
-  });
+    const subs = entriesFor(qSel.value).filter((e) => e.bs === bSel.value).sort((a, b) => a.s.localeCompare(b.s));
+    fill(sSel, bSel.value ? 'Choose…' : 'Choose a board first', subs.map((e) => ({
+      value: pickValue(e),
+      label: `${e.asVia ? `AS & A Level ${e.s}` : e.s}${e.code ? ` (${e.code})` : ''}`,
+    })));
+  };
+  qSel.addEventListener('change', () => { void chooseQualification(); });
+  bSel.addEventListener('change', chooseBoard);
   sSel.addEventListener('change', () => { addBtn.disabled = !sSel.value; });
 
-  const addCourse = async (id: string, fromDiagnostic = false) => {
-    if (!(await ensureCatalogue())) return;
+  const topicsFrom = (d: CourseDetail, asOnly: boolean, ratings: Map<string, number>): TopicState[] =>
+    (asOnly && d.topics.some((t) => t.stage) ? d.topics.filter((t) => t.stage !== 'A') : d.topics).map((t) => ({
+      slug: t.slug,
+      name: `${t.number}. ${t.name}`,
+      confidence: ratings.get(t.slug) ?? null,
+      difficult: (ratings.get(t.slug) ?? 5) <= 1,
+    }));
+  const labelFor = (e: CatalogueEntry, asOnly: boolean, d: CourseDetail) =>
+    (asOnly ? courseLabel({ ...e, q: d.topics.some((t) => t.stage) ? 'AS Level' : 'AS & A Level' }) : courseLabel(e));
+
+  // "Try again" after a failed load. It stays where it is while the next
+  // attempt runs, so keyboard focus is not lost, and hides once one succeeds.
+  let retry: (() => Promise<void>) | null = null;
+  let adding = false;
+  const offerRetry = (fn: (() => Promise<void>) | null) => { retry = fn; retryBtn.hidden = !fn; };
+  retryBtn.addEventListener('click', () => { if (retry && !adding) void retry(); });
+
+  const addCourse = async (id: string, fromDiagnostic = false, asOnly = false): Promise<void> => {
+    if (adding) return;
+    adding = true;
+    try {
+      await addCourseNow(id, fromDiagnostic, asOnly);
+    } finally {
+      adding = false;
+    }
+  };
+  const addCourseNow = async (id: string, fromDiagnostic: boolean, asOnly: boolean): Promise<void> => {
+    const again = () => addCourse(id, fromDiagnostic, asOnly);
+    if (!(await ensureCatalogue())) { offerRetry(again); return; }
+    offerRetry(null);
     const entry = catalogue.find((e) => e.id === id);
     if (!entry) return;
     if (state.subjects.some((s) => s.id === id)) { addStatus.textContent = `${courseLabel(entry)} is already in your plan.`; return; }
     if (state.subjects.length >= MAX_SUBJECTS) { addStatus.textContent = `You can plan up to ${MAX_SUBJECTS} subjects at once.`; return; }
     addStatus.textContent = 'Loading topics…';
     const detail = await loadCourse(id);
+    if (!detail) {
+      // Not saved: a subject added now would keep an empty topic list.
+      addStatus.textContent = `The topics for ${asOnly ? courseLabel({ ...entry, q: 'AS & A Level' }) : courseLabel(entry)} could not be loaded, so it has not been added. Check your connection and try again.`;
+      offerRetry(again);
+      return;
+    }
     details.set(id, detail);
     const ratings = fromDiagnostic ? diagnosticRatings(entry.code) : new Map<string, number>();
+    const label = labelFor(entry, asOnly, detail);
     state.subjects.push({
       id,
-      label: courseLabel(entry),
+      label,
       code: entry.code,
       examDate: null,
       unknownDate: false,
-      topics: (detail?.topics ?? []).map((t) => ({
-        slug: t.slug,
-        name: `${t.number}. ${t.name}`,
-        confidence: ratings.get(t.slug) ?? null,
-        difficult: (ratings.get(t.slug) ?? 5) <= 1,
-      })),
+      topics: topicsFrom(detail, asOnly, ratings),
+      ...(asOnly ? { asOnly: true } : {}),
     });
-    addStatus.textContent = detail
-      ? `${courseLabel(entry)} added${ratings.size ? `, with ratings from your diagnostic for ${ratings.size} ${ratings.size === 1 ? 'topic' : 'topics'}` : ''}.`
-      : `${courseLabel(entry)} added. Its topic list could not be loaded, so the plan will use whole-course sessions.`;
+    addStatus.textContent = `${label} added${ratings.size ? `, with ratings from your diagnostic for ${ratings.size} ${ratings.size === 1 ? 'topic' : 'topics'}` : ''}.`;
     renderSubjects();
     persist();
   };
-  addBtn.addEventListener('click', () => { if (sSel.value) void addCourse(sSel.value); });
+  addBtn.addEventListener('click', () => {
+    if (!sSel.value) return;
+    const asOnly = sSel.value.endsWith(AS_VIA);
+    void addCourse(asOnly ? sSel.value.slice(0, -AS_VIA.length) : sSel.value, false, asOnly);
+  });
 
   /* ---------- subject cards ---------- */
 
@@ -256,6 +318,9 @@ function init(): void {
       if (s.topics.length === 0) {
         li.append(el('p', 'm-0 mt-3 text-small text-ink-mute', 'Marlbridge does not hold a topic list for this course yet, so the plan uses whole-course sessions linked to its free material.'));
       } else {
+        if (s.asOnly && s.label.includes('AS & A Level')) {
+          li.append(el('p', 'm-0 mt-3 text-small text-ink-mute', 'One topic list covers the AS and the A Level for this course, so it includes the A Level topics too.'));
+        }
         const det = el('details', 'mt-4');
         det.open = s.topics.length <= 12;
         const sum = el('summary', 'min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800', `Rate your ${s.topics.length} topics`);
@@ -312,7 +377,7 @@ function init(): void {
     const subjects: SubjectInput[] = [];
     for (const s of state.subjects) {
       let d = details.get(s.id);
-      if (d === undefined) { d = await loadCourse(s.id); details.set(s.id, d); }
+      if (!d) { d = await loadCourse(s.id); if (d) details.set(s.id, d); }
       const entry = catalogue.find((e) => e.id === s.id);
       const practiceLinks: Link[] = [];
       for (const dg of entry?.diagnostics ?? []) practiceLinks.push({ t: `10-minute diagnostic: ${dg.label}`, u: dg.url });
@@ -482,17 +547,32 @@ function init(): void {
     btn.textContent = 'Making your plan…';
     try {
       const input = await buildInput();
-      state.plan = generatePlan(input);
+      const plan = generatePlan(input);
       // D-332 -- belt and braces: never save a plan that planned no subject.
-      if (state.plan.subjects.length === 0) {
-        errors.replaceChildren(el('p', 'm-0', state.plan.warnings[0] ?? 'No subject could be planned. Check the exam dates.'));
+      // The plan already saved, if any, is kept.
+      if (plan.subjects.length === 0) {
+        errors.replaceChildren(el('p', 'm-0', plan.warnings[0] ?? 'No subject could be planned. Check the exam dates.'));
         errors.classList.remove('hidden');
         errors.focus?.();
-        state.plan = null;
-        renderPlan();
         return;
       }
-      persist('Plan made and saved on this device.');
+      // Ticks and edits carry over to the sessions that are in both plans;
+      // ask before dropping any that are not.
+      const carried = carryOver(state.plan, plan);
+      const lost = carried.lostTicks + carried.lostEdits;
+      if (lost > 0) {
+        const what = [
+          carried.lostTicks ? `${carried.lostTicks} ticked ${carried.lostTicks === 1 ? 'session' : 'sessions'}` : '',
+          carried.lostEdits ? `${carried.lostEdits} edited ${carried.lostEdits === 1 ? 'session' : 'sessions'}` : '',
+        ].filter(Boolean).join(' and ');
+        const ok = window.confirm(`Your current plan has ${what} that ${lost === 1 ? 'is' : 'are'} not in the new plan (for example, before its start date, or changed by your new inputs). Making the new plan removes ${lost === 1 ? 'it' : 'them'}. Sessions that are in both plans keep their ticks.\n\nMake the new plan?`);
+        if (!ok) {
+          savedMsg.textContent = 'Your current plan was kept.';
+          return;
+        }
+      }
+      state.plan = plan;
+      persist(`Plan made and saved on this device.${carried.kept ? ` ${carried.kept} ticked ${carried.kept === 1 ? 'session keeps its tick' : 'sessions keep their ticks'}.` : ''}`);
       renderPlan();
       track('revision_plan_generated', {
         subjects_count: state.subjects.length,
@@ -529,5 +609,52 @@ function init(): void {
   const course = params.get('course');
   if (course && /^[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+$/.test(course)) {
     void addCourse(course, params.get('from') === 'diagnostic');
+  } else {
+    void preselectChosenCourse();
+  }
+  void repairEmptySubjects();
+
+  /** The course chosen in the study resources, ready to add with one press. */
+  async function preselectChosenCourse(): Promise<void> {
+    const chosen = getCourse();
+    if (!chosen || state.subjects.some((s) => s.id === chosen.id) || state.subjects.length >= MAX_SUBJECTS) return;
+    if (!catalogue.length) catalogue = await loadCatalogue();
+    const entry = catalogue.find((e) => e.id === chosen.id);
+    // The user may have started choosing while the catalogue loaded.
+    if (!entry || qSel.value) return;
+    // "AS & A Level ..." in the course finder: the A Level course, picked as AS.
+    const asVia = /\bAS & A Level\b/.test(chosen.label)
+      && entriesFor('as-level').some((e) => e.asVia && e.id === entry.id);
+    qSel.value = asVia ? 'as-level' : entry.qs;
+    if (qSel.value !== (asVia ? 'as-level' : entry.qs)) return; // qualification not offered here
+    await chooseQualification();
+    bSel.value = entry.bs;
+    chooseBoard();
+    sSel.value = asVia ? `${entry.id}${AS_VIA}` : entry.id;
+    addBtn.disabled = !sSel.value;
+    if (sSel.value) addStatus.textContent = `Your course from the study resources is selected: ${chosen.label}. Press “Add subject” to add it.`;
+  }
+
+  /**
+   * Until December 2026 a subject whose topics failed to load was saved with
+   * no topics. Fill in the topic list for any such subject whose course has one.
+   */
+  async function repairEmptySubjects(): Promise<void> {
+    const empty = state.subjects.filter((s) => s.topics.length === 0);
+    if (!empty.length) return;
+    if (!catalogue.length) catalogue = await loadCatalogue();
+    let fixed = 0;
+    for (const s of empty) {
+      if (!catalogue.find((e) => e.id === s.id)?.topics) continue;
+      const d = await loadCourse(s.id);
+      if (!d?.topics.length) continue;
+      details.set(s.id, d);
+      s.topics = topicsFrom(d, !!s.asOnly, new Map());
+      fixed++;
+    }
+    if (fixed) {
+      renderSubjects();
+      persist(`Topic lists added for ${fixed} saved ${fixed === 1 ? 'subject' : 'subjects'}. Rate the topics, then make your plan again.`);
+    }
   }
 }
