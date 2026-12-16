@@ -169,11 +169,11 @@ The first character may be at position 0 or 1, so state which you use. These not
 
 | Type | Operators |
 |---|---|
-| Arithmetic | `+ - * / ^` and `MOD` (remainder), `DIV` (whole-number quotient) |
+| Arithmetic | `+ - * / ^` |
 | Relational | `= < <= > >= <>` |
 | Logical | `AND OR NOT` |
 
-`DIV(47, 10)` is 4 and `MOD(47, 10)` is 7. To change 135 minutes into hours and minutes: `Hours ← DIV(135, 60)` gives 2 and `Minutes ← MOD(135, 60)` gives 15. Multiplication and division are done before addition and subtraction, so `2 + 3 * 4 ^ 2` is 2 + 3 × 16 = 50, whereas `(2 + 3) * 4` is 20. Use brackets to make the order clear.
+`MOD` (remainder) and `DIV` (whole-number quotient) are library routines, so write them as functions with two parameters, not between the numbers: `DIV(47, 10)` is 4 and `MOD(47, 10)` is 7. To change 135 minutes into hours and minutes: `Hours ← DIV(135, 60)` gives 2 and `Minutes ← MOD(135, 60)` gives 15. Multiplication and division are done before addition and subtraction, so `2 + 3 * 4 ^ 2` is 2 + 3 × 16 = 50, whereas `(2 + 3) * 4` is 20. Use brackets to make the order clear.
 
 A relational or logical operator gives a BOOLEAN result: `Age >= 13 AND Age <= 19` is TRUE only when both parts are true.
 
@@ -184,7 +184,7 @@ A statement inside another is **nested**. You will not be asked for more than th
 ```
 Evens ← 0
 FOR Number ← 1 TO 10
-    IF Number MOD 2 = 0
+    IF MOD(Number, 2) = 0
        THEN
          Evens ← Evens + 1
     ENDIF
