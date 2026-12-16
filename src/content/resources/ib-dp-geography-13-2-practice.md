@@ -16,9 +16,9 @@ syllabusTopics:
 description: "Original practice questions with full answers on return periods, tipping points, transboundary pollution and risks spread by trade for IB DP Geography 13.2."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-18
-reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check the questions against the guide's wording for sub-topic 13.2."
+reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check the questions against the guide's wording for sub-topic 13.2. 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 publishedDate: 2026-11-18
 featured: false
 ---

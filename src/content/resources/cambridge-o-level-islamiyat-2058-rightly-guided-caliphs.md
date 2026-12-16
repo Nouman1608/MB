@@ -15,9 +15,9 @@ syllabusTopics:
 description: "Study guide to the rules of Abu Bakr, Umar, Uthman and Ali, their difficulties and their lessons for government, for Cambridge O Level Islamiyat 2058 Paper 2."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the events, dates, names and leadership lessons for each of the four caliphs. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the events, dates, names and leadership lessons for each of the four caliphs. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-12-16: attributed Shi'a view of the succession added (audit 4.8); please re-review."
 publishedDate: 2026-11-17
 featured: false
 ---

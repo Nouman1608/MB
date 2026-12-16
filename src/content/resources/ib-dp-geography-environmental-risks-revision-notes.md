@@ -16,9 +16,9 @@ syllabusTopics:
 description: "Condensed IB DP Geography notes on 13.2 Environmental risks: transboundary pollution, shipping lanes, carbon footprints and agribusiness, with case studies and a self-test."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-16
-reviewNote: "2026-11-16: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17)."
+reviewNote: "2026-11-16: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17). 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 publishedDate: 2026-11-16
 updatedDate: 2026-12-16
 featured: false

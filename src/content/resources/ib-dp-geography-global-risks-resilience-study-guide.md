@@ -25,11 +25,11 @@ syllabusTopics:
 description: "Geopolitical, economic and environmental risks, and local and global resilience, as studied in the Higher Level extension of IB Diploma Programme Geography."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-15
 publishedDate: 2026-11-08
 featured: false
-reviewNote: "2026-11-15: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-15: credited to azam-siddique (accountable teacher, D-379). 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 ---
 
 This guide covers Unit 6, Global risks and resilience, the final unit of the Higher Level extension of IB Diploma Programme Geography (first assessments 2019). The more tightly places are connected, the more easily a shock in one place can travel to others. This unit asks what the main categories of global risk are, why some people and places are more exposed than others, and how communities and international bodies build the capacity to cope, adapt and recover.
