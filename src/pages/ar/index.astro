@@ -2,17 +2,26 @@
 import LocaleLayout from '../../layouts/LocaleLayout.astro';
 import { LOCALE_COPY, pricingRows, hasIndicativeRows, regionName } from '../../i18n/copy';
 import { localePath } from '../../i18n/routes';
+import { NAV_COPY } from '../../i18n/nav';
+import Button from '../../components/ui/Button.astro';
 
 const copy = LOCALE_COPY['ar'];
 const contactHref = localePath('ar', 'contact');
+// As on the English home page, the main action is the free trial (gold), with
+// the header's own translated label; contact stays beside it as the teal outline.
+const trialHref = localePath('ar', 'trial');
+const trialLabel = NAV_COPY['ar'].ctaTrial;
 ---
 <LocaleLayout locale="ar" translationKey="home" title={copy.title} description={copy.description}>
   <section class="px-[var(--spacing-gutter)] py-16">
     <div class="mx-auto max-w-[var(--container-site)] text-center">
-      <p class="m-0 mb-3 mb-label text-teal-700">{copy.eyebrow}</p>
-      <h1 class="m-0 mb-5 text-[clamp(28px,4vw,44px)] font-semibold leading-[1.15] text-navy-900">{copy.h1}</h1>
+      <p class="m-0 mb-3 mb-eyebrow text-teal-700">{copy.eyebrow}</p>
+      <h1 class="m-0 mx-auto mb-5 max-w-[24ch] font-display text-[length:var(--text-h1)] font-bold leading-[1.2] text-navy-800">{copy.h1}</h1>
       <p class="mx-auto m-0 mb-8 max-w-measure text-body leading-relaxed text-ink-mute">{copy.subhead}</p>
-      <a href={contactHref} class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory hover:bg-navy-700">{copy.ctaContact}</a>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <Button href={trialHref} variant="highlight" size="lg">{trialLabel}</Button>
+        <Button href={contactHref} variant="secondary" size="lg">{copy.ctaContact}</Button>
+      </div>
     </div>
   </section>
 
@@ -67,7 +76,10 @@ const contactHref = localePath('ar', 'contact');
     <div class="mx-auto max-w-[60ch]">
       <h2 class="m-0 mb-3 text-title font-semibold text-navy-900">{copy.contactHeading}</h2>
       <p class="m-0 mb-6 text-small leading-relaxed text-ink-mute">{copy.contactBody}</p>
-      <a href={contactHref} class="inline-flex min-h-11 items-center justify-center rounded-sm bg-gold-500 px-7 py-3.5 text-small font-medium text-navy-900 hover:opacity-90">{copy.contactButton}</a>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <Button href={trialHref} variant="highlight">{trialLabel}</Button>
+        <Button href={contactHref} variant="secondary">{copy.contactButton}</Button>
+      </div>
     </div>
   </section>
 </LocaleLayout>

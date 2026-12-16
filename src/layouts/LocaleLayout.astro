@@ -24,6 +24,7 @@ import '../styles/fonts.css';
 import '../styles/urdu.css';
 import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
 import WhatsAppButton from '../components/ui/WhatsAppButton.astro';
+import Logo from '../components/brand/Logo.astro';
 import { site } from '../data/site';
 import { NAV_COPY, type LocaleCode } from '../i18n/nav';
 import { EN_PATH, localePath, TRANSLATED_LOCALES, isIndexedTranslation, type TranslationKey } from '../i18n/routes';
@@ -146,15 +147,21 @@ const WHATSAPP_LABEL: Record<LocaleCode, string> = { ar: 'واتساب', ur: 'و
         wrapping links under the header. The sticky row stays one 64px line. */}
     <header class="sticky top-0 z-50 border-b border-navy-rule bg-navy-800">
       <div class="mx-auto flex h-16 items-center justify-between gap-3 px-[var(--spacing-gutter)] max-w-[var(--container-site)] sm:gap-4 lg:h-20">
-        {/* D-461: 44px touch height for the home link (it was 28px); the 64px row is unchanged. */}
-        <a href={path} class="inline-flex min-h-11 shrink-0 items-center text-body font-semibold text-ivory">Marlbridge</a>
+        {/* D-461: 44px touch height for the home link (it was 28px); the 64px row is unchanged.
+            The same logo as the English header (Header.astro); its alt text, "Marlbridge",
+            is the link's name, as the plain word was before. */}
+        <a href={localePath(locale, 'home')} class="inline-flex min-h-11 shrink-0 items-center">
+          <Logo height={28} />
+        </a>
         <nav aria-label={nav.primaryNavLabel} class={`hidden flex-wrap items-center gap-x-5 gap-y-1 text-small ${desktopNav.show}`}>
           {nav.primaryNav.map((item) => (
             <a href={localePath(locale, item.key)} class="border-b border-transparent py-1 text-ivory hover:border-teal-500 hover:text-white">{item.label}</a>
           ))}
         </nav>
         <div class="flex shrink-0 items-center gap-3">
-          <a href={localePath(locale, 'trial')} class="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3 text-label font-semibold text-navy-800 hover:bg-gold-600 sm:min-h-0 sm:px-4 sm:py-2.5">{nav.ctaTrial}</a>
+          {/* Same trial button as the English header: gold, lighter gold on hover (it went to
+              dark gold-600 under navy text, 2.3:1), 44px tall at every width. */}
+          <a href={localePath(locale, 'trial')} class="inline-flex h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3.5 text-small font-bold text-navy-800 hover:bg-gold-400 hover:text-navy-800 active:brightness-90 max-[359px]:px-2.5 xl:px-5">{nav.ctaTrial}</a>
           {/* D-349 (audit R-09) -- each link at least 24x24 px (WCAG 2.5.8). From 640px up the
               switcher stays in the header; on phones it moves to the row below. */}
           <nav aria-label={nav.languageLabel} class="hidden gap-2 text-label sm:flex">
@@ -202,12 +209,15 @@ const WHATSAPP_LABEL: Record<LocaleCode, string> = { ar: 'واتساب', ur: 'و
       {nav.reviewBanner}
     </div>
 
+    {/* Same eyebrow, heading and lead sizes as the English page heading (PageLayout.astro).
+        Line height 1.2 rather than 1.04: Arabic and Bengali letters reach further above and
+        below the line (urdu.css sets its own for Nastaliq). */}
     {(heading || lead) && (
-      <section class="border-b border-navy-rule bg-white px-[var(--spacing-gutter)] py-10">
+      <section class="border-b border-navy-rule bg-white px-[var(--spacing-gutter)] pb-[clamp(40px,5vw,64px)] pt-[clamp(28px,3.5vw,44px)]">
         <div class="mx-auto max-w-[var(--container-site)]">
-          {eyebrow && <p class="m-0 mb-3 mb-label text-teal-700">{eyebrow}</p>}
-          {heading && <h1 class="m-0 mb-4 max-w-[26ch] text-[clamp(26px,3.6vw,40px)] font-semibold leading-[1.16] text-navy-900">{heading}</h1>}
-          {lead && <p class="m-0 max-w-measure text-body leading-[1.65] text-ink-mute">{lead}</p>}
+          {eyebrow && <p class="m-0 mb-4 mb-eyebrow text-teal-700">{eyebrow}</p>}
+          {heading && <h1 class="m-0 max-w-[24ch] font-display text-[length:var(--text-h1)] font-bold leading-[1.2] text-navy-800">{heading}</h1>}
+          {lead && <p class="m-0 mt-6 max-w-measure text-[length:var(--text-lead)] leading-[1.55] text-ink-mute">{lead}</p>}
         </div>
       </section>
     )}

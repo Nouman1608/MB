@@ -2,6 +2,7 @@
 import LocaleLayout from '../../../layouts/LocaleLayout.astro';
 import TranslatedProse from '../../../components/i18n/TranslatedProse.astro';
 import EnquiryForm from '../../../components/forms/EnquiryForm.astro';
+import Button from '../../../components/ui/Button.astro';
 import { MARKETING_COPY } from '../../../i18n/pages/marketing';
 import { NAV_COPY, type LocaleCode } from '../../../i18n/nav';
 import { TRANSLATED_LOCALES, localePath } from '../../../i18n/routes';
@@ -16,10 +17,10 @@ const nav = NAV_COPY[locale];
 ---
 <LocaleLayout locale={locale} translationKey="tutoring" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <TranslatedProse sections={copy.sections} dir={nav.dir} />
-  <div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] pb-6">
-    <a href={localePath(locale, 'pricing')} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-navy-800 hover:text-ivory">
-      {nav.primaryNav.find((i) => i.key === 'pricing')?.label}
-    </a>
+  {/* As on the English tuition page: the free trial (gold) first, then fees (teal outline). */}
+  <div class="mx-auto flex max-w-[72ch] flex-wrap items-center gap-3 px-[var(--spacing-gutter)] pb-6">
+    <Button href={localePath(locale, 'trial')} variant="highlight">{nav.ctaTrial}</Button>
+    <Button href={localePath(locale, 'pricing')} variant="secondary">{nav.primaryNav.find((i) => i.key === 'pricing')?.label}</Button>
   </div>
   <div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] pb-[clamp(40px,5vw,72px)]">
     <EnquiryForm kind="tutoring" labels={nav.form} />
