@@ -104,6 +104,7 @@ const href = plain ? `https://wa.me/${phone}` : whatsappHref(phone, { interest, 
   rel="noopener noreferrer"
   aria-label={label}
   data-whatsapp-button
+  data-whatsapp-fab
   data-link-location="floating_button"
   data-page-context={plain ? 'general' : (context.trim() || 'general')}
   class="fixed bottom-5 end-5 z-[90] flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp-dark text-white shadow-lg transition-[opacity,translate,scale,visibility] duration-200 ease-out hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-whatsapp-dark sm:bottom-[calc(1.25rem+var(--mb-fab-lift,0px))] data-[fab-hidden]:invisible data-[fab-hidden]:translate-y-3 data-[fab-hidden]:opacity-0"
@@ -116,7 +117,7 @@ const href = plain ? `https://wa.me/${phone}` : whatsappHref(phone, { interest, 
   /* D-559: on a page with a hero that opts out, start hidden so the button does
      not flash over the hero before the script below has measured it. The script
      sets data-fab-ready once it has decided. */
-  body:has([data-whatsapp-fab-hide]) [data-whatsapp-button]:not([data-fab-ready]) {
+  body:has([data-whatsapp-fab-hide]) [data-whatsapp-fab]:not([data-fab-ready]) {
     visibility: hidden;
     opacity: 0;
   }
@@ -143,7 +144,10 @@ const href = plain ? `https://wa.me/${phone}` : whatsappHref(phone, { interest, 
    *    640px the buttons sit on the right, under this button, until the
    *    container is wide enough to clear it.
    */
-  const fab = document.querySelector<HTMLAnchorElement>('[data-whatsapp-button]');
+  // data-whatsapp-fab, not data-whatsapp-button: the tuition and checklist
+  // boxes carry WhatsApp links with data-whatsapp-button too (for the click
+  // event below), and they come earlier in the page.
+  const fab = document.querySelector<HTMLAnchorElement>('[data-whatsapp-fab]');
   if (fab) {
     const BUTTON_ZONE = 96; // 56px button + 20px offset + 20px breathing room
     const covers = document.querySelectorAll('[data-whatsapp-fab-hide]');
