@@ -37,6 +37,8 @@ const doc = docWord.toLowerCase();
 // The build date decides whether the recorded edition has ended (same rule as validate-syllabus-currency.mjs).
 const edition = editionInfo(page, new Date());
 const version = edition.version;
+// Kept out of the markup below: a pattern with braces inside {...} breaks the page's parser.
+const examsUpTo = version && /^\d{4}$/.test(version.effectiveTo) ? `, for exams up to ${version.effectiveTo}` : '';
 const courseName = courseNameFor(page);
 const title = syllabusCodeTitle(page, edition);
 const topics = version?.topics ?? [];
@@ -103,7 +105,7 @@ const h2 = 'm-0 mb-3 text-[length:var(--text-h3)] font-semibold leading-snug tex
             </p>
           ) : version ? (
             <p class="m-0 text-body leading-[1.65] text-ink">
-              Marlbridge's {c.subject} pages follow this edition: {version.syllabusSeries}{/^\d{4}$/.test(version.effectiveTo) ? `, for exams up to ${version.effectiveTo}` : ''}.
+              Marlbridge's {c.subject} pages follow this edition: {version.syllabusSeries}{examsUpTo}.
               {syllabus.laterEditionNote && <> {syllabus.laterEditionNote.text} <a href={syllabus.laterEditionNote.url} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">Official {syllabus.laterEditionNote.series} {doc} (PDF)</a>.</>}
             </p>
           ) : (
