@@ -285,3 +285,29 @@
 .topic-figure img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 8px; }
 .topic-figure figcaption { margin-top: 0.5rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-ink-mute); }
 .topic-figure .figure-draft-note { display: block; margin-top: 0.25rem; font-style: italic; }
+
+/* ---- Print ----
+ * Revision notes, checklists and other study pages print as the page's own
+ * content: no site header, menus, footer, buttons, forms, cookie banner,
+ * WhatsApp button, tuition boxes, related links or videos. Headings stay with
+ * the text that follows them, and figures, tables and worked blocks are not
+ * split across pages where they fit on one. The first line of the printout
+ * names the site and the page address (BaseLayout.astro, [data-print-source]).
+ * Unlayered and !important so they win over the display utilities on these
+ * elements. A page can leave anything else off paper with data-print-hide.
+ */
+@media print {
+  @page { margin: 15mm 14mm; }
+  html { scroll-behavior: auto; }
+  body { background: #fff !important; color: #000; font-size: 11pt; line-height: 1.5; }
+  body > header, body > footer, a[href="#main"], nav, button, form,
+  [data-consent-banner], [data-whatsapp-button], [data-tutoring-prompt], [data-subscribe-box],
+  [data-print-hide], video, audio, iframe { display: none !important; }
+  [data-print-source] { display: block !important; }
+  .sticky, .fixed { position: static !important; }
+  a { color: inherit !important; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid-page; break-inside: avoid; }
+  figure, img, svg, pre, blockquote, table, tr, .lesson-diagram, .topic-figure { break-inside: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .table-scroll, .resource-content .table-scroll { overflow: visible !important; }
+}
