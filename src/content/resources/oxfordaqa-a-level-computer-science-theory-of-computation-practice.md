@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This set covers section **3.13 Theory of computation** (3.13.1 to 3.13.5) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). Every question is on **International A-level only** content, examined in Unit 4: Advanced concepts and principles of computer science, a written exam. Pseudo-code is language-neutral, as the specification sets no conventions here. A missing FSM transition means the string is rejected.
 
-Before you start: [theory of computation study guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/) · [matching revision notes](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-revision-notes/) · [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [checklist to print](/checklists/oxfordaqa/a-level/computer-science/) · [free 10-minute diagnostics](/diagnostics/)
+Before you start: [theory of computation study guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/) · [matching revision notes](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-revision-notes/) · [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [checklist to print](/checklists/oxfordaqa/a-level/computer-science/) · [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -219,7 +219,7 @@ Some problems cannot be solved by a computer at all, however much time or power 
 - Go over the key facts in the [revision notes](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-revision-notes/).
 - Return to the [study guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/) for anything you got wrong.
 - See the [course hub](/boards/oxfordaqa/a-level/computer-science/) and the [printable checklist](/checklists/oxfordaqa/a-level/computer-science/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

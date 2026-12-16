@@ -159,7 +159,7 @@ f₁ = v/2l = 219 / 0.96 = **228 Hz** [1]
 - Condense the topic with the [revision notes](/resources/oxfordaqa-a-level-physics-superposition-and-stationary-waves-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/oxfordaqa-a-level-physics-superposition-and-stationary-waves/).
 - Use the [course hub](/boards/oxfordaqa/a-level/physics/) and the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

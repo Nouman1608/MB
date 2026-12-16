@@ -162,7 +162,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-work-power-efficienc
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-work-power-efficiency-and-conservation-of-energy-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-physics-work-power-efficiency-and-conservation-of-energy/).
 - Open the [course page](/boards/oxfordaqa/a-level/physics/) and the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

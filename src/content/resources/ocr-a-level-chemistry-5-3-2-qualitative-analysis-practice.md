@@ -179,7 +179,7 @@ Judgement: her chloride result is invalid; her copper result is supported but no
 - [Redox](/resources/ocr-a-level-chemistry-redox/) for oxidation numbers and half-equations
 - [OCR A Level chemistry hub](/boards/ocr/a-level/chemistry/)
 - [Printable OCR chemistry checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

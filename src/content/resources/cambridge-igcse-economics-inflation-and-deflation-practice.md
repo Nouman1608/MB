@@ -136,7 +136,7 @@ These questions cover section 4.8, Inflation and deflation, of the Cambridge IGC
 
 - Return to the [revision notes](/resources/cambridge-igcse-economics-inflation-and-deflation-revision-notes/) or the [study guide](/resources/cambridge-igcse-economics-inflation-and-deflation/).
 - Check your coverage on the [Cambridge IGCSE Economics checklist](/checklists/cambridge/igcse/economics/) or visit the [course hub](/boards/cambridge/igcse/economics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - Want live help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -456,9 +456,9 @@ F('06-intervention-debates', 'Interpretations of intervention', null, [
 F('07-memoir-opvl', 'Question 2: value and limitation', 'A UN force commander\'s memoir, published nine years after the genocide', [
   (y) => {
     const groups = [
-      ['ORIGIN', 'Commander of the UN force', [['VALUE', 'Took part in the decisions and saw their effects directly', true]]],
+      ['ORIGIN', 'Commander of the UN force, writing nine years later', [['VALUE', 'Took part in the decisions; could use documents released since', true], ['LIMITATION', 'Memory may have been reshaped by later debate', false]]],
       ['PURPOSE', 'To explain and perhaps justify his conduct; to indict those who refused support', [['LIMITATION', "May stress his warnings and others' faults more than his own choices", false]]],
-      ['DATE', 'Nine years later', [['VALUE', 'Benefits from documents released since', true], ['LIMITATION', 'Memory may have been reshaped by later debate', false]]],
+      ['CONTENT', 'His January 1994 warning and the order not to raid arms caches', [['VALUE', 'Specific evidence of what the UN knew and when', true], ['LIMITATION', 'The view from Kigali, not from New York or Western capitals', false]]],
     ];
     let s = '', cy = y;
     groups.forEach(([k, a, outs]) => {
@@ -478,7 +478,7 @@ F('07-memoir-opvl', 'Question 2: value and limitation', 'A UN force commander\'s
   },
   (y) => note(y, 'Tie every point to the stated topic', ['Here, the failure of intervention.'], { size: 17, align: 'middle' }),
 ],
-'Origin, purpose and date of a UN force commander\'s memoir each lead to value or limitation. Origin: he took part in the decisions, a value. Purpose: to explain and justify himself and indict others, a limitation because he may stress others\' faults. Date: nine years later, a value because of documents released since, and a limitation because memory may have been reshaped.',
-'Origin, purpose and date each point to value, limitation or both.', H2.we);
+'Origin, purpose and content of a UN force commander\'s memoir each lead to value or limitation. Origin: he took part in the decisions and wrote nine years later, a value because of documents released since, and a limitation because memory may have been reshaped. Purpose: to explain and justify himself and indict others, a limitation because he may stress others\' faults. Content: his January 1994 warning and the order not to raid arms caches, a value as specific evidence of what the UN knew, and a limitation because it shows the view from Kigali rather than from New York or Western capitals.',
+'Origin, purpose and content each point to value, limitation or both; the date is part of the origin.', H2.we);
 
 if (WARN.length) console.error('LAYOUT WARNINGS:\n' + WARN.join('\n'));

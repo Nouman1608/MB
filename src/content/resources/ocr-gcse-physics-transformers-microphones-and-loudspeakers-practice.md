@@ -157,7 +157,7 @@ These questions cover statements P4.2g to P4.2j (transformers, microphones, loud
 - [Study guide](/resources/ocr-gcse-physics-transformers-microphones-and-loudspeakers/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

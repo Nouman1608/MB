@@ -155,7 +155,7 @@ No. Treating immobility as a labour-only issue, with no stated consequence, is a
 
 - Review the [revision notes](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections-revision-notes/) and [study guide](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections/).
 - Tick off progress on the [printable checklist](/checklists/aqa/a-level/economics/) and see the [AQA A-level Economics hub](/boards/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

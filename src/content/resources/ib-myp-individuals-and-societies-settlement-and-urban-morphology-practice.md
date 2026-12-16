@@ -147,7 +147,7 @@ To what extent has Riverton become a more sustainable city? Use both sources and
 - [Criteria in practice questions](/resources/ib-myp-individuals-and-societies-criteria-in-practice-practice/)
 - Visit the [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/).
 - Print the [IB MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -169,7 +169,7 @@ so use both. The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), an
 - [Cell biology revision notes](/resources/aqa-gcse-biology-cell-biology-revision-notes/)
 - [AQA GCSE Biology hub](/boards/aqa/gcse/biology/)
 - [Printable checklist for AQA GCSE Biology](/checklists/aqa/gcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -204,7 +204,7 @@ The **cerebellum** lies at the back of the brain, below the cerebral hemispheres
 
 ## More on this topic
 
-Test yourself with the [practice questions](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain-practice/), then condense with the [revision notes](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain-revision-notes/). To find weak spots, take a [free 10-minute diagnostic](/diagnostics/).
+Test yourself with the [practice questions](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain-practice/), then condense with the [revision notes](/resources/ib-dp-biology-integration-of-body-systems-nervous-system-brain-revision-notes/). To find weak spots, take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

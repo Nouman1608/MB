@@ -52,7 +52,7 @@ featured: false
 
 This guide teaches **Pure Mathematics 3**, topic 3 of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). It covers syllabus sections 3.1 to 3.9. It is examined only on **Paper 3** (1 hour 50 minutes, 75 marks, 9 to 11 structured questions, 30% of the A Level), which is A Level only and on every A Level route. Paper 1 content is assumed and can be tested.
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). To find your gaps first, take the [A Level 10-minute diagnostic](/practice/9709/diagnostic/a-level/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). To find your gaps first, take the [A Level short diagnostic](/practice/9709/diagnostic/a-level/).
 
 ## What this topic covers
 

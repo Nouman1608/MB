@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 This set gives you practice on section 6.2.4, Carbon–carbon bond formation, of the OCR A Level Chemistry A (H432) specification, Version 3.1 (May 2026), for first assessment in 2017. Between them, the questions reach all four outcomes, 6.2.4(a) to (d), in Module 6 (Organic chemistry and analysis); none of it is labelled AS, since H432 is the full A level. Expect longer, mixed-outcome problems with yield work in the final three questions.
 
-If a reaction is unfamiliar, reread the [full 6.2.4 guide](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation/) or the [condensed 6.2.4 notes](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation-revision-notes/) before you start. Every other H432 section is reached from the [H432 hub page](/boards/ocr/a-level/chemistry/), and you can record secure outcomes on the [course checklist](/checklists/ocr/a-level/chemistry/). For the wider course, use the [10-minute diagnostics](/diagnostics/).
+If a reaction is unfamiliar, reread the [full 6.2.4 guide](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation/) or the [condensed 6.2.4 notes](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation-revision-notes/) before you start. Every other H432 section is reached from the [H432 hub page](/boards/ocr/a-level/chemistry/), and you can record secure outcomes on the [course checklist](/checklists/ocr/a-level/chemistry/). For the wider course, use the [short diagnostics](/diagnostics/).
 
 All data you need for calculations appears in the questions. Use 24.0 dm³ for one mole of any gas at room temperature and pressure.
 
@@ -183,7 +183,7 @@ Give the letters of the three reactions that form a new carbon–carbon bond. **
 - Recap reagents and mechanisms: [Carbon–carbon bond formation revision notes](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation-revision-notes/)
 - Full explanations and worked examples: [Carbon–carbon bond formation study guide](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation/)
 - Yield and atom economy practice: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)
 - Book a free trial class: [/trial/](/trial/)

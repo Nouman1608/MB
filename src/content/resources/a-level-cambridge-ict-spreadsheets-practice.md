@@ -167,7 +167,7 @@ The answers show one acceptable response with a [1] for each creditworthy point.
 - Re-read weak sections in the [Spreadsheets study guide](/resources/a-level-cambridge-ict-spreadsheets/).
 - Validation and verification practice: [Data Processing practice questions](/resources/a-ict-data-processing-practice/).
 - See the full course on the [course hub](/boards/cambridge/a-level/ict/) and tick off the [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

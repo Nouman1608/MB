@@ -26,7 +26,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-These revision notes condense OCR Level 3 Advanced GCE in Biology A (H420), specification Version 4.1 (April 2026), section 5.2.2 Respiration, learning outcomes (h) to (l). For full explanations, start with the [study guide](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory/). Then test yourself with the [practice questions](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-practice/), the [free 10-minute diagnostics](/diagnostics/), the [course hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
+These revision notes condense OCR Level 3 Advanced GCE in Biology A (H420), specification Version 4.1 (April 2026), section 5.2.2 Respiration, learning outcomes (h) to (l). For full explanations, start with the [study guide](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory/). Then test yourself with the [practice questions](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-practice/), the [free short diagnostics](/diagnostics/), the [course hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
 
 ## Key terms
 

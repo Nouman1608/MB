@@ -194,7 +194,7 @@ These questions are for OxfordAQA International GCSE Mathematics (9260), specifi
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-mathematics-sample-spaces-mutually-exclusive-events-and-venn-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-mathematics-sample-spaces-mutually-exclusive-events-and-venn/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

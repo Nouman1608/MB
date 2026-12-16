@@ -171,7 +171,7 @@ These questions cover statements 5.9 to 5.15 (productivity, populations, niche, 
 - [Study guide](/resources/edexcel-ial-biology-productivity-populations-niche-and-succession/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

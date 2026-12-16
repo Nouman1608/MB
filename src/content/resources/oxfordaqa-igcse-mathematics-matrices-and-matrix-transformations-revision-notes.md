@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes are for the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards), section 3.3.3, statements G23 to G26. All four statements are **Extension only**. For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-igcse-mathematics-matrices-and-matrix-transformations/) first. Then try the [practice questions](/resources/oxfordaqa-igcse-mathematics-matrices-and-matrix-transformations-practice/).
 
-Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). If you are not sure where to start, take the [free 10-minute diagnostics](/diagnostics/).
+Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). If you are not sure where to start, take the [free short diagnostics](/diagnostics/).
 
 In text and tables, a slash separates rows: (0 −1 / 1 0) has top row 0, −1 and bottom row 1, 0.
 

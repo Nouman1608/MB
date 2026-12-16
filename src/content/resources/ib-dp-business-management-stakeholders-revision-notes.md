@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 1.4 (Stakeholders) of Unit 1 in the IB *Business management guide*, first assessment 2024, for SL and HL. The section lists two points, each at AO2 depth: internal and external stakeholders, and conflict between stakeholders. For full explanations and two worked cases, use the [study guide](/resources/ib-dp-business-management-stakeholders/). Questions to try afterwards are in the [practice set](/resources/ib-dp-business-management-stakeholders-practice/).
 
-Related pages: the [course hub](/boards/ib/ib-dp/business/), the [printable checklist](/checklists/ib/ib-dp/business/), the [free 10-minute diagnostics](/diagnostics/) and the [exam preparation guide](/resources/ib-dp-business-management-exam-preparation/).
+Related pages: the [course hub](/boards/ib/ib-dp/business/), the [printable checklist](/checklists/ib/ib-dp/business/), the [free short diagnostics](/diagnostics/) and the [exam preparation guide](/resources/ib-dp-business-management-exam-preparation/).
 
 ## Key definitions
 

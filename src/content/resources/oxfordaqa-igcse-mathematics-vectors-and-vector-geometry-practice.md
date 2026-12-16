@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), statement G22 in section 3.3.3. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), statement G22 in section 3.3.3. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free short diagnostics](/diagnostics/).
 
 Column vectors are typed as (x, y), with x on top. Write them as true columns in your answers. Bold letters are vectors.
 
@@ -170,7 +170,7 @@ Both midpoints are at the same vector ½(**a** + **c**) from P, so they are the 
 * Re-read the [revision notes](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-revision-notes/) for the key facts and the proof table.
 * Go back to the [study guide](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry/) for any step that felt unfamiliar.
 * Visit the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and tick off statements on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+* Take the [free short diagnostics](/diagnostics/) to find your next weak spot.
 * [Book a free trial class](/trial/) if you would like a teacher to go through these questions with you.
 
 ## Frequently asked questions

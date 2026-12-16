@@ -160,7 +160,7 @@ Read the [study guide](/resources/ib-dp-chemistry-the-covalent-model-formal-char
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Revision notes](/resources/ib-dp-chemistry-the-covalent-model-formal-charge-sigma-and-pi-bonds-revision-notes/) for a quick recap
 - [Study guide](/resources/ib-dp-chemistry-the-covalent-model-formal-charge-sigma-and-pi-bonds/) for full explanations
 - [Hub page for the whole course](/boards/ib/ib-dp/chemistry/)

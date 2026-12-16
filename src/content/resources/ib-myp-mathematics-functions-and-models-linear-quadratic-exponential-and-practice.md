@@ -192,7 +192,7 @@ Forgetting the minus sign. The perpendicular gradient to m is −1/m, so the two
 
 - Review the [revision notes](/resources/ib-myp-mathematics-functions-and-models-linear-quadratic-exponential-and-revision-notes/) and the [study guide](/resources/ib-myp-mathematics-functions-and-models-linear-quadratic-exponential-and/).
 - Go to the [MYP Mathematics course page](/boards/ib/ib-myp/mathematics/) and tick items off on the [checklist](/checklists/ib/ib-myp/mathematics/).
-- Try [all free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Try [all free short diagnostics](/diagnostics/) to find your next weak area.
 - Next, [book a free trial class](/trial/).
 
 ## Official syllabus

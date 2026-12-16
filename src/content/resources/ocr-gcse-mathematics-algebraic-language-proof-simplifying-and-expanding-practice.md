@@ -158,7 +158,7 @@ Revise first with the [study guide](/resources/ocr-gcse-mathematics-algebraic-la
 
 * Review the [revision notes](/resources/ocr-gcse-mathematics-algebraic-language-proof-simplifying-and-expanding-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-algebraic-language-proof-simplifying-and-expanding/)
 * Visit the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/)
-* Take one of the [free 10-minute diagnostics](/diagnostics/)
+* Take one of the [free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

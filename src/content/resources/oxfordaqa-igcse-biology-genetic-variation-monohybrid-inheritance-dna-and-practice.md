@@ -188,7 +188,7 @@ The table gives illustrative figures for cases per 10 000 births at different ma
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-genetic-variation-monohybrid-inheritance-dna-and-revision-notes/) or the [study guide](/resources/oxfordaqa-igcse-biology-genetic-variation-monohybrid-inheritance-dna-and/).
 - Course pages: the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/) and the [checklist](/checklists/oxfordaqa/igcse/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Want teacher support? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

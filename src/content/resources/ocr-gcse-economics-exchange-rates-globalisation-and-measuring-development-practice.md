@@ -166,7 +166,7 @@ Apply sustainability to each point you make rather than adding it at the end, an
 
 - Recap with the [revision notes](/resources/ocr-gcse-economics-exchange-rates-globalisation-and-measuring-development-revision-notes/) and the [study guide](/resources/ocr-gcse-economics-exchange-rates-globalisation-and-measuring-development/).
 - Tick off coverage on the [checklist](/checklists/ocr/gcse/economics/) and see the [hub](/boards/ocr/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

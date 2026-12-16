@@ -136,7 +136,7 @@ Recommend a source of finance for the remaining £30,000 and justify your choice
 
 - Recap with the [revision notes](/resources/igcse-business-0264-business-finance-revision-notes/) and the [study guide](/resources/igcse-business-0264-business-finance/).
 - Open the [Cambridge IGCSE Business course page](/boards/cambridge/igcse/business/) and tick off your [checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

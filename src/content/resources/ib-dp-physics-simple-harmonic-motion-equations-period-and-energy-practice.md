@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover sub-topic C.1, Simple harmonic motion, in the IB *Physics guide* (first assessment 2025). Questions and parts marked "HL only" use additional higher level content; everything else is for SL and HL. Take g = 9.81 m s⁻² where it is needed. Learn the content in the [study guide](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy/) and the [revision notes](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy-revision-notes/). Other links: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sub-topic C.1, Simple harmonic motion, in the IB *Physics guide* (first assessment 2025). Questions and parts marked "HL only" use additional higher level content; everything else is for SL and HL. Take g = 9.81 m s⁻² where it is needed. Learn the content in the [study guide](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy/) and the [revision notes](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy-revision-notes/). Other links: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -160,7 +160,7 @@ These questions cover sub-topic C.1, Simple harmonic motion, in the IB *Physics 
 
 - Read the [revision notes](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy-revision-notes/) and the [study guide](/resources/ib-dp-physics-simple-harmonic-motion-equations-period-and-energy/).
 - Go to the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

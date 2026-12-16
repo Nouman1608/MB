@@ -203,7 +203,7 @@ Judgement: Sallow has a strong case, as the terms leave most risk with the large
 - [Study guide for this topic](/resources/oxfordaqa-a-level-accounting-partnership-accounts/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

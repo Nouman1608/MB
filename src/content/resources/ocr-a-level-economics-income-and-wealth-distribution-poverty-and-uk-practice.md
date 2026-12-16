@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover "Income distribution and welfare" and "Trends in macroeconomic indicators" from Component 2, Macroeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. All of it is A Level. All countries, firms and figures are invented and illustrative unless a question states a real-world fact.
 
-Read the [study guide](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk/) or the [revision notes](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-revision-notes/) first. Course pages: the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk/) or the [revision notes](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-revision-notes/) first. Course pages: the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -145,7 +145,7 @@ Read the [study guide](/resources/ocr-a-level-economics-income-and-wealth-distri
 - Check your recall with the [revision notes](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk-revision-notes/).
 - Study the topic in the [study guide](/resources/ocr-a-level-economics-income-and-wealth-distribution-poverty-and-uk/).
 - Tick off the [OCR Economics checklist](/checklists/ocr/a-level/economics/) and see the [course hub](/boards/ocr/a-level/economics/).
-- Find weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find weak spots with the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

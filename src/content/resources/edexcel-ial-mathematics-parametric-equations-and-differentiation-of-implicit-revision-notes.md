@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense Pearson Edexcel International Advanced Level Mathematics (Specification Issue 3, April 2019), unit P4 sections 3.1, 5.1 and 5.2. P4 is compulsory for IAL Mathematics and Pure Mathematics and carries no IAS weighting. For full explanations and longer worked examples, read the [study guide](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit/), then test yourself with the [practice questions](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit-practice/).
 
-Related pages: the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Solving differential equations (6.4) and volume or area from parametric equations (6.1, 6.5) are separate topics.
+Related pages: the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Solving differential equations (6.4) and volume or area from parametric equations (6.1, 6.5) are separate topics.
 
 ## Key results
 

@@ -208,7 +208,7 @@ An extended Criterion D response should weigh benefits against costs or drawback
 - [Investigation skills eAssessment preparation](/resources/ib-myp-sciences-investigation-skills-exam-preparation/) and [criteria in practice questions](/resources/ib-myp-sciences-criteria-in-practice-practice/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

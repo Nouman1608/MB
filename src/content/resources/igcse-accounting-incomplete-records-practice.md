@@ -202,7 +202,7 @@ Non-current assets 12,000 [1]; trade receivables net of allowance 5,035 [1]; cur
 
 - [Revision notes](/resources/igcse-accounting-incomplete-records-revision-notes/) and [study guide](/resources/igcse-accounting-incomplete-records/)
 - [Topic 5 practice questions](/resources/igcse-accounting-financial-statements-practice/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

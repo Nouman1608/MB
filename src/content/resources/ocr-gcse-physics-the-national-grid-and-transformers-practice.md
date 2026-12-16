@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements P8.2c to P8.2f of topic P8.2, Powering Earth, in the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026). P8.2f is in bold in the specification, so it is Higher Tier only, and questions on it are labelled (Higher Tier only). Unlabelled questions can be met in both tiers. Use the [study guide](/resources/ocr-gcse-physics-the-national-grid-and-transformers/) and the [revision notes](/resources/ocr-gcse-physics-the-national-grid-and-transformers-revision-notes/). Course pages: the [hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/). Try the [free 10-minute diagnostics](/diagnostics/) for a quick check.
+These questions cover statements P8.2c to P8.2f of topic P8.2, Powering Earth, in the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026). P8.2f is in bold in the specification, so it is Higher Tier only, and questions on it are labelled (Higher Tier only). Unlabelled questions can be met in both tiers. Use the [study guide](/resources/ocr-gcse-physics-the-national-grid-and-transformers/) and the [revision notes](/resources/ocr-gcse-physics-the-national-grid-and-transformers-revision-notes/). Course pages: the [hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/). Try the [free short diagnostics](/diagnostics/) for a quick check.
 
 ## Questions
 
@@ -165,7 +165,7 @@ These questions cover statements P8.2c to P8.2f of topic P8.2, Powering Earth, i
 - [Study guide](/resources/ocr-gcse-physics-the-national-grid-and-transformers/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

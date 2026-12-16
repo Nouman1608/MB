@@ -152,7 +152,7 @@ They cover section 3.6 Finance of OxfordAQA International GCSE Business (9225): 
 - Re-read the [study guide](/resources/oxfordaqa-igcse-business-finance/) on any part you missed.
 - Revise from the [revision notes](/resources/oxfordaqa-igcse-business-finance-revision-notes/).
 - Tick off the [checklist](/checklists/oxfordaqa/igcse/business/) and visit the [course hub](/boards/oxfordaqa/igcse/business/).
-- Try all free [10-minute diagnostics](/diagnostics/).
+- Try all free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

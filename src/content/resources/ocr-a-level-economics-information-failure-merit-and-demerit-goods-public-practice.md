@@ -156,7 +156,7 @@ These questions cover Market power/Information asymmetries, Public goods and Ine
 
 - Review the [revision notes](/resources/ocr-a-level-economics-information-failure-merit-and-demerit-goods-public-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-economics-information-failure-merit-and-demerit-goods-public/).
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and tick off the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) for help with any question you got wrong.
 
 ## Frequently asked questions

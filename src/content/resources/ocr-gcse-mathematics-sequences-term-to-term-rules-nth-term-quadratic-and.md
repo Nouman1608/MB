@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This study guide teaches sections 6.06a (generate terms of a sequence) and 6.06b (special sequences) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), first assessed in 2017. Most of the content is on both tiers. Anything the specification puts in its Higher tier column is labelled **Higher tier only**: subscript notation, the nth term of a quadratic sequence, and generating or finding nth terms of other sequences.
 
-Quick recall is in the [revision notes](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-revision-notes/) and exam-style work is in the [practice questions](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-practice/). Every topic sits on the [course hub](/boards/ocr/gcse/mathematics/), you can tick off statements on the [printable checklist](/checklists/ocr/gcse/mathematics/), and [free 10-minute diagnostics](/diagnostics/) point you to weak spots.
+Quick recall is in the [revision notes](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-revision-notes/) and exam-style work is in the [practice questions](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-practice/). Every topic sits on the [course hub](/boards/ocr/gcse/mathematics/), you can tick off statements on the [printable checklist](/checklists/ocr/gcse/mathematics/), and [free short diagnostics](/diagnostics/) point you to weak spots.
 
 ## Scope of 6.06
 

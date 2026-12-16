@@ -33,7 +33,7 @@ Use it with the [Data presentation revision notes](/resources/aqa-a-level-mathem
 and the [Data presentation practice questions](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start.
+free [short diagnostics](/diagnostics/) show where to start.
 
 ## What Section L covers
 

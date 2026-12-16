@@ -242,7 +242,7 @@ Why separate tubes? If silver nitrate were added to the solution from tube 2, th
 
 ## Where to go next
 
-Condense this unit with the [identification of ions revision notes](/resources/oxfordaqa-igcse-chemistry-identification-of-ions-revision-notes/), then try the [practice questions](/resources/oxfordaqa-igcse-chemistry-identification-of-ions-practice/). For calculations on precipitate masses, the [quantitative chemistry guide](/resources/oxfordaqa-igcse-chemistry-quantitative-chemistry/) covers moles and relative formula mass. Track the whole course on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/) or start with one of the [free 10-minute diagnostics](/diagnostics/).
+Condense this unit with the [identification of ions revision notes](/resources/oxfordaqa-igcse-chemistry-identification-of-ions-revision-notes/), then try the [practice questions](/resources/oxfordaqa-igcse-chemistry-identification-of-ions-practice/). For calculations on precipitate masses, the [quantitative chemistry guide](/resources/oxfordaqa-igcse-chemistry-quantitative-chemistry/) covers moles and relative formula mass. Track the whole course on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/) or start with one of the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches sections 2.1 Business documentation and 2.2 Books of original entry of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Paper 1 draws on topics 1 to 3, so this content sits in that paper. All businesses and figures are invented, and all amounts are in dollars ($). For condensed recall use the [revision notes](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry-revision-notes/), and for exam-style questions use the [practice set](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry-practice/).
 
-Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

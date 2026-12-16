@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 4.2 (costs, scale of production and break-even analysis) of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. All money is in dollars and every business is invented. Work through the [study guide](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis/) first, or use the [revision notes](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis-revision-notes/) to refresh the formulas. For the rest of the topic see the [operations management practice set](/resources/o-level-business-operations-management-practice/). Course pages: [Cambridge O Level Business hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/). To find weak areas, take a free [10-minute diagnostic](/diagnostics/).
+These questions cover section 4.2 (costs, scale of production and break-even analysis) of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. All money is in dollars and every business is invented. Work through the [study guide](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis/) first, or use the [revision notes](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis-revision-notes/) to refresh the formulas. For the rest of the topic see the [operations management practice set](/resources/o-level-business-operations-management-practice/). Course pages: [Cambridge O Level Business hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/). To find weak areas, take a free [short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -161,7 +161,7 @@ A clear decision backed by figures from the case, with at least one point agains
 - Recap the formulas in the [revision notes](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/o-level-business-costs-scale-of-production-and-break-even-analysis/).
 - Check coverage on the [printable checklist](/checklists/cambridge/o-level/business/) and the [course hub](/boards/cambridge/o-level/business/).
-- Find weak spots with the free [10-minute diagnostics](/diagnostics/).
+- Find weak spots with the free [short diagnostics](/diagnostics/).
 - Want help from a teacher? [Book a free trial class](/trial/).
 
 ## Official syllabus

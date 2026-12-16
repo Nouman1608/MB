@@ -159,7 +159,7 @@ These questions follow sections 3.5.1 and 3.5.2 of the OxfordAQA International A
 - [Revision notes](/resources/oxfordaqa-a-level-physics-oscillating-systems-damping-free-and-forced-vibrations-revision-notes/)
 - [Study guide](/resources/oxfordaqa-a-level-physics-oscillating-systems-damping-free-and-forced-vibrations/)
 - [OxfordAQA Physics course hub](/boards/oxfordaqa/a-level/physics/) and [printable checklist](/checklists/oxfordaqa/a-level/physics/)
-- Find weak spots with all free 10-minute diagnostics: [diagnostics](/diagnostics/)
+- Find weak spots with all free short diagnostics: [diagnostics](/diagnostics/)
 - Book a free trial class: [trial class](/trial/)
 
 ## Frequently asked questions

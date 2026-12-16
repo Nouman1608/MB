@@ -35,7 +35,7 @@ Use it with the [Use of data revision notes](/resources/aqa-a-level-mathematics-
 and the [Use of data practice questions](/resources/aqa-a-level-mathematics-use-of-data-in-statistics-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start.
+free [short diagnostics](/diagnostics/) show where to start.
 
 ## What section 3.21 covers
 

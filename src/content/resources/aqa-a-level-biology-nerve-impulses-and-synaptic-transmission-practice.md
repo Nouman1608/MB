@@ -162,7 +162,7 @@ These questions cover sections 3.6.2.1 (Nerve impulses) and 3.6.2.2 (Synaptic tr
 
 - Review the [revision notes](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission/).
 - Visit the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

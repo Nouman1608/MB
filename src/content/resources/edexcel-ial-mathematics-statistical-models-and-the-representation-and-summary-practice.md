@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover Unit S1: Statistics 1, sections 1.1 and 2.1 to 2.4, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics specification (Issue 3, April 2019). The specification states that S1 is an optional unit for IAS and IAL Mathematics and Further Mathematics. For ungrouped quartiles, round a non-whole position (n/4, n/2, 3n/4) up, and take the mean of two values when it is whole. For grouped data, interpolate. Give answers to 3 significant figures unless told otherwise.
 
-Study first with the [study guide](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary/) and the [revision notes](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-revision-notes/). Also see the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Study first with the [study guide](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary/) and the [revision notes](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-revision-notes/). Also see the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -198,7 +198,7 @@ Make one comment on location, such as the median or mean, and one on spread, suc
 
 - Re-read the [revision notes](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary-revision-notes/) and [study guide](/resources/edexcel-ial-mathematics-statistical-models-and-the-representation-and-summary/).
 - Tick off topics on the [printable checklist](/checklists/edexcel/a-level/mathematics/) and visit the [course hub](/boards/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/) for live help.
 
 ## Official syllabus

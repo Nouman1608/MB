@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This study guide teaches section 3.2.2, **Graphs** (specification references A8 to A16), of the AQA GCSE Mathematics (8300) specification, for teaching from September 2015 with exams from May/June 2017 (version 1.0). Graphs can be tested on any of the three papers: Paper 1 is non-calculator, and Papers 2 and 3 allow a calculator. Basic and additional foundation content is for both tiers. Content in the specification's "Higher content only" column is labelled **Higher tier only** below.
 
-Use it with the [Graphs revision notes](/resources/aqa-gcse-maths-8300-graphs-revision-notes/) and the [Graphs practice questions](/resources/aqa-gcse-maths-8300-graphs-practice/). For the whole of Topic 2, see the [Algebra study guide](/resources/aqa-gcse-mathematics-algebra/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free 10-minute diagnostics](/diagnostics/) show where to start.
+Use it with the [Graphs revision notes](/resources/aqa-gcse-maths-8300-graphs-revision-notes/) and the [Graphs practice questions](/resources/aqa-gcse-maths-8300-graphs-practice/). For the whole of Topic 2, see the [Algebra study guide](/resources/aqa-gcse-mathematics-algebra/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free short diagnostics](/diagnostics/) show where to start.
 
 ## What this section covers
 

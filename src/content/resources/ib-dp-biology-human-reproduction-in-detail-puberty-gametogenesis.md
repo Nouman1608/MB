@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide is aligned to the IB *Biology guide*, first assessment 2025, and covers the second part of sub-topic D3.1 (Reproduction): statements D3.1.13 to D3.1.20. All of it is Additional higher level, so it is **HL only**. If you take SL, you do not need it. The first part of D3.1 (sexual and asexual reproduction, the male and female systems, the ovarian and uterine cycles, fertilization, IVF and flowering plants) is taught elsewhere and is not repeated here.
 
-Related pages: [revision notes](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-revision-notes/), [practice questions](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-practice/), the [IB DP Biology syllabus guide](/resources/ib-dp-biology-syllabus-guide/), the [course hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and [all free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-revision-notes/), [practice questions](/resources/ib-dp-biology-human-reproduction-in-detail-puberty-gametogenesis-practice/), the [IB DP Biology syllabus guide](/resources/ib-dp-biology-syllabus-guide/), the [course hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and [all free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

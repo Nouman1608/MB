@@ -132,7 +132,7 @@ Judgement: going ahead looks sensible, as a modest rise raises revenue and contr
 
 - Read the [revision notes](/resources/cambridge-a-level-business-marketing-analysis-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-marketing-analysis/).
 - Go to the [course hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

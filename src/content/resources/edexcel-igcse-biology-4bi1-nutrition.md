@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This guide teaches sub-topic 2(e) Nutrition of the Pearson Edexcel International GCSE Biology (4BI1) specification, Issue 3 (September 2024): statements 2.18 to 2.33B. The qualification is untiered. Only 2.33B (the food energy practical) is in bold with a B reference, so it is **Paper 2 only**. Everything else can be examined on Paper 1 (2 hours, 110 marks) or Paper 2 (1 hour 15 minutes, 70 marks). A calculator may be used in both.
 
-Course links: [4BI1 Biology hub](/boards/edexcel/igcse/biology/), [printable checklist](/checklists/edexcel/igcse/biology/) and [all free 10-minute diagnostics](/diagnostics/). Enzymes as catalysts, and how temperature and pH change the active site (2.10 to 2.14B), are taught in the [cell structure and biological molecules study guide](/resources/igcse-edexcel-biology-cell-structure-and-biological-molecules/).
+Course links: [4BI1 Biology hub](/boards/edexcel/igcse/biology/), [printable checklist](/checklists/edexcel/igcse/biology/) and [all free short diagnostics](/diagnostics/). Enzymes as catalysts, and how temperature and pH change the active site (2.10 to 2.14B), are taught in the [cell structure and biological molecules study guide](/resources/igcse-edexcel-biology-cell-structure-and-biological-molecules/).
 
 ## What this sub-topic covers
 

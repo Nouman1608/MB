@@ -35,7 +35,7 @@ For quick recall, use the [Group 2 revision notes](/resources/aqa-a-level-chemis
 To test yourself, use the [Group 2 practice questions](/resources/aqa-a-level-chemistry-group-2-the-alkaline-earth-metals-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. To find your weak
-spots first, try one of the [free 10-minute diagnostics](/diagnostics/).
+spots first, try one of the [free short diagnostics](/diagnostics/).
 
 This topic builds on three earlier ones. The trend explanations use the same nuclear charge, shielding and
 distance ideas as [periodicity](/resources/aqa-a-level-chemistry-periodicity/). How successive ionisation

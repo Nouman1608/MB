@@ -150,7 +150,7 @@ D: Consumers can choose between competing sellers.
 
 - Revisit the [market economy study guide](/resources/ocr-as-level-economics-h060-the-market-economy/) for any weak area.
 - Recap with the [market economy revision notes](/resources/ocr-as-level-economics-h060-the-market-economy-revision-notes/).
-- Move on to the [basic economic problem practice questions](/resources/ocr-as-level-economics-h060-the-basic-economic-problem-practice/) or take the [free 10-minute diagnostics](/diagnostics/).
+- Move on to the [basic economic problem practice questions](/resources/ocr-as-level-economics-h060-the-basic-economic-problem-practice/) or take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

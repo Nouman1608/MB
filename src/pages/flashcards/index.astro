@@ -11,12 +11,12 @@ import { activeOnly } from '../../utils/academic';
 import { routes } from '../../utils/urls/routes';
 import { apFlashcardCourses, apFlashcardsPath, apCardsForCourse, apUnitsWithCards } from '../../data/ap-flashcards';
 import { apLibraryBuilt } from '../../data/ap/config';
-import { deckExamInfo } from '../../data/flashcards/exam-years';
+import { deckExamInfo, outgoingCoursesNotCovered } from '../../data/flashcards/exam-years';
 
 const path = '/flashcards/';
 const decks = FLASHCARD_DECKS.flatMap((deck) => {
   const c = activeOnly().find((x) => x.boardSlug === deck.boardSlug && x.qualificationSlug === deck.qualificationSlug && x.subjectSlug === deck.subjectSlug);
-  return c ? [{ deck, c, topics: Object.keys(topicCardCounts(deck)).length, exams: deckExamInfo(deck) }] : [];
+  return c ? [{ deck, c, topics: Object.keys(topicCardCounts(deck)).length, exams: deckExamInfo(deck), notFor: outgoingCoursesNotCovered(deck) }] : [];
 });
 const total = decks.reduce((n, d) => n + d.deck.cards.length, 0);
 
@@ -73,13 +73,14 @@ const grand = total + apCards;
             <div class="mt-5">
               <h3 class="m-0 mb-3 text-body font-semibold text-ink">{q.label}</h3>
               <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
-                {q.items.map(({ deck, c, topics, exams }) => (
+                {q.items.map(({ deck, c, topics, exams, notFor }) => (
                   <li class="m-0">
                     <a href={flashcardsPath(deck)} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500">
                       <span class="mb-label text-teal-700">{c.board}{codeSuffix(deck) && ` · ${deck.syllabusCode}`}</span>
                       <span class="mt-1 block text-body font-semibold text-navy-800">{c.qualification} {c.subject}</span>
                       <span class="mt-1 block text-small text-ink-mute">{deck.cards.length} cards · {topics} topic{topics === 1 ? '' : 's'} · {deck.syllabusSeries}</span>
                       {exams.length > 0 && <span class={`mt-1 block text-label ${exams.some((e) => e.outgoing) ? "text-ink font-medium" : "text-ink-mute"}`}>{exams.map((e) => e.label).join("; ")}</span>}
+                      {notFor.length > 0 && <span class="mt-1 block text-label font-medium text-ink">{notFor.map((o) => `Not for the outgoing ${o.code} syllabus (last exams ${o.lastExam})`).join("; ")}</span>}
                     </a>
                   </li>
                 ))}

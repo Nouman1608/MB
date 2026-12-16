@@ -176,7 +176,7 @@ Conclusion: for teams in two countries the shared live plan outweighs the costs,
 - [Project management revision notes](/resources/a-level-cambridge-ict-project-management-revision-notes/)
 - [Project management study guide](/resources/a-level-cambridge-ict-project-management/)
 - [Cambridge A Level IT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

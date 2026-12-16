@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 6.4.3 (Radioactivity), statements (a) to (h), of the OCR Advanced GCE in Physics A (H556) specification, Version 3.0 (March 2026), for first assessment in 2017. Use Avogadro constant = 6.02 × 10²³ mol⁻¹ and 1 year = 3.16 × 10⁷ s. Start with the [study guide](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating/) or the [revision notes](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating-revision-notes/). The course hub is [OCR A Level Physics](/boards/ocr/a-level/physics/), the printable list is the [checklist](/checklists/ocr/a-level/physics/), and the [free 10-minute diagnostics](/diagnostics/) show where to focus.
+These questions cover section 6.4.3 (Radioactivity), statements (a) to (h), of the OCR Advanced GCE in Physics A (H556) specification, Version 3.0 (March 2026), for first assessment in 2017. Use Avogadro constant = 6.02 × 10²³ mol⁻¹ and 1 year = 3.16 × 10⁷ s. Start with the [study guide](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating/) or the [revision notes](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating-revision-notes/). The course hub is [OCR A Level Physics](/boards/ocr/a-level/physics/), the printable list is the [checklist](/checklists/ocr/a-level/physics/), and the [free short diagnostics](/diagnostics/) show where to focus.
 
 ## Questions
 
@@ -172,7 +172,7 @@ Say what is varied and counted: throw all the dice, remove those showing a six, 
 
 - Read the [revision notes](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-radioactive-decay-activity-half-life-and-dating/).
 - Open the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

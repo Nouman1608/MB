@@ -28,7 +28,7 @@ featured: false
 
 For full explanations and longer worked examples, use the [Paper 1 differentiation study guide](/resources/a-level-maths-9709-pure-mathematics-1-differentiation/). These notes condense section **1.7 Differentiation** of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). It sits in topic 1, Pure Mathematics 1, and is examined on **Paper 1**, which is compulsory for AS and A Level. Papers 2 and 3 assume it.
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Check your gaps with the free [AS Level 10-minute diagnostic](/practice/9709/diagnostic/as/) or the [9709 self-check bank](/practice/9709/). Then test yourself with the [Paper 1 differentiation practice questions](/resources/a-level-maths-9709-pure-mathematics-1-differentiation-practice/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Check your gaps with the free [AS Level short diagnostic](/practice/9709/diagnostic/as/) or the [9709 self-check bank](/practice/9709/). Then test yourself with the [Paper 1 differentiation practice questions](/resources/a-level-maths-9709-pure-mathematics-1-differentiation-practice/).
 
 ## 1.7 at a glance
 

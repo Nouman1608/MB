@@ -58,7 +58,7 @@ export const TUITION_PAGES: readonly TuitionPage[] = [
     audience:
       'Students taking Cambridge IGCSE Chemistry (0620), at Core or Extended tier, who want live lessons from a named Chemistry teacher, online from anywhere or in person at the academy in Lahore.',
     approach:
-      'Classes are taught against the 0620 syllabus. Between classes, students can use the free 0620 self-check questions, the 10-minute diagnostic and the printable syllabus checklist on this site.',
+      'Classes are taught against the 0620 syllabus. Between classes, students can use the free 0620 self-check questions, the short diagnostic and the printable syllabus checklist on this site.',
     showLearnersAcademyEvidence: false,
     faqs: [
       {
@@ -94,7 +94,7 @@ export const TUITION_PAGES: readonly TuitionPage[] = [
     audience:
       'Students taking Cambridge International AS & A Level Chemistry (9701), in the AS year or the full A Level, who want live lessons from a named Chemistry teacher, online from anywhere or in person at the academy in Lahore.',
     approach:
-      'Classes are taught against the 9701 syllabus: AS content (Topics 1–22) and A Level content (Topics 23–37). Between classes, students can use the free 9701 self-check questions, the two 10-minute diagnostics and the printable syllabus checklist.',
+      'Classes are taught against the 9701 syllabus: AS content (Topics 1–22) and A Level content (Topics 23–37). Between classes, students can use the free 9701 self-check questions, the two short diagnostics and the printable syllabus checklist.',
     showLearnersAcademyEvidence: false,
     faqs: [
       {
@@ -112,7 +112,7 @@ export const TUITION_PAGES: readonly TuitionPage[] = [
     audience:
       'Students taking Cambridge International AS & A Level Physics (9702), in the AS year or the full A Level, who want live lessons from a named Physics teacher, online from anywhere or in person at the academy in Lahore.',
     approach:
-      'Classes are taught against the 9702 syllabus: AS content (Topics 1–11) and A Level content (Topics 12–25). Between classes, students can use the free 9702 self-check questions, the two 10-minute diagnostics and the printable syllabus checklist.',
+      'Classes are taught against the 9702 syllabus: AS content (Topics 1–11) and A Level content (Topics 12–25). Between classes, students can use the free 9702 self-check questions, the two short diagnostics and the printable syllabus checklist.',
     showLearnersAcademyEvidence: false,
     faqs: [
       {

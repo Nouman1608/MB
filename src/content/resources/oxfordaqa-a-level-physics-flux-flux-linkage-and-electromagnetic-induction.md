@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide is written for OxfordAQA International AS and A-level Physics (9630), using Version 4.4 of the specification (exams from May/June 2020). It covers sections 3.10.3 (Magnetic flux and flux linkage) and 3.10.4 (Electromagnetic induction). The specification marks section 3.10 as International A-level only, so none of this is part of International AS. Use it with the [course hub](/boards/oxfordaqa/a-level/physics/) and tick points off on the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
 
-Other pages for this topic: [revision notes](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction-revision-notes/) and [practice questions](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction-practice/). You need the force on a wire and on a moving charge from section 3.10.1 and 3.10.2 first. Not sure where you stand? Try a [free 10-minute diagnostic](/diagnostics/).
+Other pages for this topic: [revision notes](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction-revision-notes/) and [practice questions](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction-practice/). You need the force on a wire and on a moving charge from section 3.10.1 and 3.10.2 first. Not sure where you stand? Try a [free short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

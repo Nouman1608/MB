@@ -180,7 +180,7 @@ Section 3.1.2 covers N10 (fraction and decimal conversions, including recurring 
 - [Number revision notes](/resources/aqa-gcse-mathematics-number-revision-notes/)
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -170,7 +170,7 @@ A negative answer means the current flows in the opposite direction to the one y
 
 - Recap with the [revision notes](/resources/ocr-a-level-physics-series-and-parallel-circuits-internal-resistance-and-revision-notes/) or the [study guide](/resources/ocr-a-level-physics-series-and-parallel-circuits-internal-resistance-and/).
 - Course pages: [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [printable checklist](/checklists/ocr/a-level/physics/).
-- Find your gaps with the free [10-minute diagnostics](/diagnostics/).
+- Find your gaps with the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

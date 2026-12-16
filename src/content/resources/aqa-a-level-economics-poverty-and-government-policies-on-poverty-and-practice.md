@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover The problem of poverty (3.1.7.2) and Government policies to alleviate poverty and to influence the distribution of income and wealth (3.1.7.3) in the AQA AS and A-level Economics specification (version 1.3), first taught from September 2015. The combined PDF prints them as 4.1.7.2 and 4.1.7.3. All countries, regions and figures are invented.
 
-Links: the [study guide](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and/), the [revision notes](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and-revision-notes/), the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: the [study guide](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and/), the [revision notes](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and-revision-notes/), the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -154,7 +154,7 @@ Give a chain of reasoning to income, and for each policy a cost, a time lag or a
 - Revisit the [study guide](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and/) for any question you lost marks on.
 - Condense with the [revision notes](/resources/aqa-a-level-economics-poverty-and-government-policies-on-poverty-and-revision-notes/).
 - Check coverage on the [printable checklist](/checklists/aqa/a-level/economics/) and the [AQA A-level Economics hub](/boards/aqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

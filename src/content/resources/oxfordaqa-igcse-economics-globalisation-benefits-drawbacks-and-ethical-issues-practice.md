@@ -147,7 +147,7 @@ Judgement [1 for a reasoned conclusion]: for example, less developed countries c
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-economics-globalisation-benefits-drawbacks-and-ethical-issues-revision-notes/) for any weak point.
 - Review the [study guide](/resources/oxfordaqa-igcse-economics-globalisation-benefits-drawbacks-and-ethical-issues/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/economics/) and the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

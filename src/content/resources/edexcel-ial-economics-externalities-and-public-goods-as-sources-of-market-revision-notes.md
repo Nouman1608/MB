@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes are aligned to the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018, section 1.3.5 Market failure, items 1 to 3. They sit in Unit 1: Markets in action, which the specification labels as International AS (IAS) content, also part of the full IAL. For full explanations, read the [study guide](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market/). Then test yourself with the [practice set](/resources/edexcel-ial-economics-externalities-and-public-goods-as-sources-of-market-practice/).
 
-All data are invented. Useful links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [Unit 1 revision notes](/resources/a-economics-markets-in-action-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+All data are invented. Useful links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [Unit 1 revision notes](/resources/a-economics-markets-in-action-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Item 1: sources of market failure
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These are condensed notes for the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2, content area PP1.2 (second part): the tangent identity and sin²θ + cos²θ = 1, and solving simple trigonometric equations in a given interval in degrees or radians. The specification states this content is part of International AS, Unit PSM1 (section 3.2, PP1). Read the [study guide](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric/) first, then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-trigonometric-identities-and-solving-trigonometric-practice/).
 
-Useful links: the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), and the [free 10-minute diagnostics](/diagnostics/).
+Useful links: the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), and the [free short diagnostics](/diagnostics/).
 
 ## Formulas to know
 

@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes cover Topic 17, Inheritance, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): sections 17.1 Variation, 17.2 DNA, 17.3 Inheritance and 17.4 Selection. The syllabus is not tiered, so all of it applies to every candidate. For full explanations and worked examples, use the [study guide](/resources/o-level-biology-5090-inheritance/).
 
-When you are ready, test yourself with the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, the [printable checklist](/checklists/cambridge/o-level/biology/) lists every outcome, and the [free 10-minute diagnostics](/diagnostics/) show where to focus. Meiosis and chromosome numbers are in [Development of organisms and continuity of life](/resources/o-level-biology-5090-development-of-organisms-and-continuity-of-life-revision-notes/).
+When you are ready, test yourself with the [practice questions](/resources/o-level-biology-5090-inheritance-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, the [printable checklist](/checklists/cambridge/o-level/biology/) lists every outcome, and the [free short diagnostics](/diagnostics/) show where to focus. Meiosis and chromosome numbers are in [Development of organisms and continuity of life](/resources/o-level-biology-5090-development-of-organisms-and-continuity-of-life-revision-notes/).
 
 ## 17.1 Variation
 

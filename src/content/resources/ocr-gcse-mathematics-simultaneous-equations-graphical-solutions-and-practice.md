@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow sections 6.03c, 6.03d and 6.03e of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Questions 1 to 7 are open to both tiers, apart from part (c) of question 7. Questions 8 to 12 are **Higher tier only**. Show all working, because the working shows how you reached each value.
 
-Links: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [printable checklist](/checklists/ocr/gcse/mathematics/), [study guide](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and/), [revision notes](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and-revision-notes/), [10-minute diagnostics](/diagnostics/).
+Links: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [printable checklist](/checklists/ocr/gcse/mathematics/), [study guide](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and/), [revision notes](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and-revision-notes/), [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ First two midpoints correct [1]. Third midpoint and interval [1]. Fourth midpoin
 - Revisit the [revision notes](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and-revision-notes/) for the methods in brief.
 - Read the [study guide](/resources/ocr-gcse-mathematics-simultaneous-equations-graphical-solutions-and/) for full explanations.
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Try all the free [10-minute diagnostics](/diagnostics/).
+- Try all the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

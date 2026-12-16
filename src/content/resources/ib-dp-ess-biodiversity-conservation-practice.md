@@ -185,7 +185,7 @@ Simpson's reciprocal index: D = N(N − 1) / Σn(n − 1)
 - Re-learn weak areas in the [biodiversity and conservation study guide](/resources/ib-dp-ess-biodiversity-conservation/).
 - See the whole course on the [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/).
 - Tick off topics on the [printable ESS syllabus checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

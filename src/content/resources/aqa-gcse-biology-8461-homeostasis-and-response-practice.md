@@ -185,7 +185,7 @@ Learn the content first in the [study guide](/resources/aqa-gcse-biology-8461-ho
 - Reread any weak section in the [study guide](/resources/aqa-gcse-biology-8461-homeostasis-and-response/).
 - Browse other topics on the [AQA GCSE Biology hub](/boards/aqa/gcse/biology/).
 - Track coverage with the [printable checklist](/checklists/aqa/gcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

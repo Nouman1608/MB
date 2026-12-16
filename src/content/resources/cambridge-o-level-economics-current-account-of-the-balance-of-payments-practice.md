@@ -146,7 +146,7 @@ These questions cover all four outcomes of section 6.4 of the Cambridge O Level 
 - Re-read the [revision notes](/resources/cambridge-o-level-economics-current-account-of-the-balance-of-payments-revision-notes/) and [study guide](/resources/cambridge-o-level-economics-current-account-of-the-balance-of-payments/).
 - Try wider [international trade practice](/resources/o-level-economics-international-trade-practice/).
 - Visit the [hub](/boards/cambridge/o-level/economics/) and the [checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 These notes condense section 3.3.12, Polymers, of OxfordAQA's International AS and A-level Chemistry specification (9620), Version 5.3, for International AS and A-level exams from May/June 2020. They cover 3.3.12.1 Condensation polymers and 3.3.12.2 Biodegradability and disposal of polymers. The whole section is **International A-level only**: it sits in the International A2 organic content, which Unit 4 assesses, and Unit 5 may test anything in the course.
 
-Worked examples and fuller explanations are in the [polymers study guide](/resources/oxfordaqa-a-level-chemistry-polymers/), and the [polymers practice questions](/resources/oxfordaqa-a-level-chemistry-polymers-practice/) let you check yourself. Addition polymers are in the [alkenes revision notes](/resources/oxfordaqa-a-level-chemistry-alkenes-revision-notes/). Use the [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free 10-minute diagnostics](/diagnostics/) to plan the rest of your revision.
+Worked examples and fuller explanations are in the [polymers study guide](/resources/oxfordaqa-a-level-chemistry-polymers/), and the [polymers practice questions](/resources/oxfordaqa-a-level-chemistry-polymers-practice/) let you check yourself. Addition polymers are in the [alkenes revision notes](/resources/oxfordaqa-a-level-chemistry-alkenes-revision-notes/). Use the [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free short diagnostics](/diagnostics/) to plan the rest of your revision.
 
 ## Key words
 

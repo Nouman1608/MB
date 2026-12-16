@@ -242,7 +242,7 @@ To make 5.00 g of the acid (Mᵣ 132.0): 5.00 ÷ 132.0 = 0.03788 mol, so 0.03788
 - Condense this page: [Carbon–carbon bond formation revision notes](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation-revision-notes/)
 - Test yourself: [Carbon–carbon bond formation practice questions](/resources/ocr-a-level-chemistry-carbon-carbon-bond-formation-practice/)
 - Related: [OCR carbonyl compounds study guide](/resources/ocr-a-level-chemistry-carbonyl-compounds/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

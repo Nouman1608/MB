@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover the second part of sub-topic E.3, Radioactive decay, in the IB *Physics guide* (first assessment 2025): activity, half-life, background, real-life uses and, for HL only, the decay law. Questions 1 to 8 apply to SL and HL. Questions 9 to 12 are HL only. Learn the content in the [study guide](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law/) and the [revision notes](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law-revision-notes/). Also: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover the second part of sub-topic E.3, Radioactive decay, in the IB *Physics guide* (first assessment 2025): activity, half-life, background, real-life uses and, for HL only, the decay law. Questions 1 to 8 apply to SL and HL. Questions 9 to 12 are HL only. Learn the content in the [study guide](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law/) and the [revision notes](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law-revision-notes/). Also: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free short diagnostics](/diagnostics/).
 
 Data where needed: half-life of carbon-14 is 5730 years; half-life of sodium-24 is 15 h; the activity per gram of carbon in living material is taken as constant over time.
 
@@ -158,7 +158,7 @@ Determine the half-life of the source, using at least two different intervals, a
 
 - Review the [revision notes](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law-revision-notes/) and the [study guide](/resources/ib-dp-physics-activity-half-life-and-the-radioactive-decay-law/).
 - Return to the [course hub](/boards/ib/ib-dp/physics/) and [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/), or [book a free trial class](/trial/).
+- Take the [free short diagnostics](/diagnostics/), or [book a free trial class](/trial/).
 
 ## Frequently asked questions
 

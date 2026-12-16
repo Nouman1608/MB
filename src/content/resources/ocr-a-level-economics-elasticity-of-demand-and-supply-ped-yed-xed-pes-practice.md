@@ -155,7 +155,7 @@ These questions test the topic Elasticity in Component 1, Microeconomics, of the
 - Re-read the [study guide](/resources/ocr-a-level-economics-elasticity-of-demand-and-supply-ped-yed-xed-pes/) on any weak area.
 - Use the [revision notes](/resources/ocr-a-level-economics-elasticity-of-demand-and-supply-ped-yed-xed-pes-revision-notes/) for a final check.
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

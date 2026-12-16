@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions are for OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026), statements P3.2c to P3.2h, on resistance, V = IR and I-V characteristics. All are suitable for Foundation and Higher Tier candidates. Read the [study guide](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics/) first if you need to, and use the [revision notes](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics-revision-notes/) to check your recall. See also the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the printable [checklist](/checklists/ocr/gcse/physics/). Unsure where to begin? Take the [free 10-minute diagnostics](/diagnostics/).
+These questions are for OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026), statements P3.2c to P3.2h, on resistance, V = IR and I-V characteristics. All are suitable for Foundation and Higher Tier candidates. Read the [study guide](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics/) first if you need to, and use the [revision notes](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics-revision-notes/) to check your recall. See also the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the printable [checklist](/checklists/ocr/gcse/physics/). Unsure where to begin? Take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -156,7 +156,7 @@ These questions are for OCR GCSE (9-1) Gateway Science Physics A (J249), Version
 
 - Review the [revision notes](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-resistance-ohms-law-and-i-v-characteristics/).
 - Visit the course [hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

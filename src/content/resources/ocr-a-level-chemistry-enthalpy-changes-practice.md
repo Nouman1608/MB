@@ -166,7 +166,7 @@ ZnO(s) + 2HCl(aq) → ZnCl₂(aq) + H₂O(l) ∆H₂
 
 - Recap: [Enthalpy changes revision notes](/resources/ocr-a-level-chemistry-enthalpy-changes-revision-notes/)
 - Full explanations: [Enthalpy changes study guide](/resources/ocr-a-level-chemistry-enthalpy-changes/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - Mole calculations: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)

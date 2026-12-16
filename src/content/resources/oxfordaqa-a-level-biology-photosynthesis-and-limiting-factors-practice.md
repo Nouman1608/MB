@@ -174,7 +174,7 @@ These questions cover *OxfordAQA International AS and A-level Biology (9610)*, V
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-biology-photosynthesis-and-limiting-factors-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-biology-photosynthesis-and-limiting-factors/).
 - Go to the [OxfordAQA A-level Biology course page](/boards/oxfordaqa/a-level/biology/) and the [checklist](/checklists/oxfordaqa/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

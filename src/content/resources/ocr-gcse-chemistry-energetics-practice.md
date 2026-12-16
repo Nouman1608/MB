@@ -174,7 +174,7 @@ Use these bond energies (kJ/mol) for questions 7 to 11:
 - Recap with the [Energetics revision notes](/resources/ocr-gcse-chemistry-energetics-revision-notes/).
 - Re-read the [Energetics study guide](/resources/ocr-gcse-chemistry-energetics/) for any outcome you found difficult.
 - Browse the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and tick off C3.2 on the [J248 checklist](/checklists/ocr/gcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

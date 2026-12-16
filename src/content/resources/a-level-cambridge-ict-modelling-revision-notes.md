@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 For full explanations and worked examples, use the [Modelling study guide](/resources/a-level-cambridge-ict-modelling/). These notes condense **topic 9, Modelling**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), section 9.1 Modelling and simulations. It is an **AS Level** topic. Paper 1 (Theory) questions are based on sections 1–11 and Paper 2 (Practical) tasks on sections 8–11, so revise both the theory and the spreadsheet skills.
 
-Links: [course hub](/boards/cambridge/a-level/ict/), [9626 checklist](/checklists/cambridge/a-level/ict/), [Modelling practice questions](/resources/a-level-cambridge-ict-modelling-practice/), [free 10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/cambridge/a-level/ict/), [9626 checklist](/checklists/cambridge/a-level/ict/), [Modelling practice questions](/resources/a-level-cambridge-ict-modelling-practice/), [free short diagnostics](/diagnostics/).
 
 ## 9.1 at a glance
 

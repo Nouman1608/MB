@@ -227,7 +227,7 @@ The number of people with the skills, pay and conditions in other jobs, the qual
 
 ## More on this topic
 
-Condense this page with the [revision notes](/resources/aqa-gcse-economics-the-labour-market-wage-determination-differentials-and-revision-notes/), practise with the [practice questions](/resources/aqa-gcse-economics-the-labour-market-wage-determination-differentials-and-practice/), and take a [free 10-minute diagnostic](/diagnostics/).
+Condense this page with the [revision notes](/resources/aqa-gcse-economics-the-labour-market-wage-determination-differentials-and-revision-notes/), practise with the [practice questions](/resources/aqa-gcse-economics-the-labour-market-wage-determination-differentials-and-practice/), and take a [free short diagnostic](/diagnostics/).
 
 ## Official syllabus
 

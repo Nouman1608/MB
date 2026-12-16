@@ -177,7 +177,7 @@ Identify the type of structure in each material: ionic, simple molecular, giant 
 
 - Return to the [study guide](/resources/ocr-gcse-chemistry-properties-of-materials/) for any statement where you dropped marks.
 - Use the [revision notes](/resources/ocr-gcse-chemistry-properties-of-materials-revision-notes/) for a final recap.
-- Take one of [all free 10-minute diagnostics](/diagnostics/) to spot gaps in other topics.
+- Take one of [all free short diagnostics](/diagnostics/) to spot gaps in other topics.
 - [Book a free trial class](/trial/) if you want a teacher to go through this with you.
 - Track the rest of the course with the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [printable checklist](/checklists/ocr/gcse/chemistry/).
 

@@ -149,7 +149,7 @@ It covers AQA GCSE Economics 8136 sections 3.1.3.3 Equilibrium price and 3.1.3.4
 
 - Read the [revision notes](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-revision-notes/) and the [study guide](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket/).
 - Visit the [course hub](/boards/aqa/gcse/economics/) and print the [checklist](/checklists/aqa/gcse/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

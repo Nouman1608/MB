@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover statement A21 in section 3.2.3 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). Questions 1 to 6 are Core content, which is also assessable at Extension. Questions 7 to 11 are marked (Extension only) because they involve a linear and a quadratic equation together.
 
-Read the [study guide](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic/) first, or use the [revision notes](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-revision-notes/) for a quick recap. The [course hub](/boards/oxfordaqa/igcse/mathematics/) and [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) list the rest of the course, and [all free 10-minute diagnostics](/diagnostics/) help you decide what to practise next.
+Read the [study guide](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic/) first, or use the [revision notes](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-revision-notes/) for a quick recap. The [course hub](/boards/oxfordaqa/igcse/mathematics/) and [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) list the rest of the course, and [all free short diagnostics](/diagnostics/) help you decide what to practise next.
 
 ## Questions
 
@@ -181,7 +181,7 @@ y = x + 1
 * Full explanations: [study guide](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic/)
 * Course hub: [OxfordAQA International GCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/)
 * Tick off what you can do: [printable checklist](/checklists/oxfordaqa/igcse/mathematics/)
-* Find your weak spots with [all free 10-minute diagnostics](/diagnostics/)
+* Find your weak spots with [all free short diagnostics](/diagnostics/)
 * Book a free trial class: [/trial/](/trial/)
 
 ## Frequently asked questions

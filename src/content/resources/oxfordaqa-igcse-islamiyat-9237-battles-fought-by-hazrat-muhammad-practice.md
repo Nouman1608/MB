@@ -162,4 +162,4 @@ Applications (AO2), for example:
 - "Then fear Allah; perhaps you will be grateful" links success to taqwa and gratitude.
 - "Victory is not except from Allah, the Exalted in Might, the Wise" states where the final result lies.
 
-Level 4 answers use the passage directly, give at least two points on each side with examples from different events, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with examples from different events.

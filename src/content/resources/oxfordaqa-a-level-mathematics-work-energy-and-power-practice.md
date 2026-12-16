@@ -140,7 +140,7 @@ Links: [study guide](/resources/oxfordaqa-a-level-mathematics-work-energy-and-po
 
 - Reread the [study guide](/resources/oxfordaqa-a-level-mathematics-work-energy-and-power/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-work-energy-and-power-revision-notes/).
 - Return to the [OxfordAQA A-level Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and tick off outcomes on the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -132,7 +132,7 @@ Name who loses as well as who gains, and justify the choice against the organisa
 
 - Review the [revision notes](/resources/ocr-a-level-business-different-stakeholder-and-business-objectives-and-stakeholders-revision-notes/) and the [study guide](/resources/ocr-a-level-business-different-stakeholder-and-business-objectives-and-stakeholders/).
 - Visit the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [checklist](/checklists/ocr/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

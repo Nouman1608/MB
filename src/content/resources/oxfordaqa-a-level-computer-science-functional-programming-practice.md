@@ -227,7 +227,7 @@ First call splits the head 'c' from the tail; [1] the third call matches the bas
 - Go back over the key facts in the [revision notes](/resources/oxfordaqa-a-level-computer-science-functional-programming-revision-notes/).
 - Revisit the matching part of the [study guide](/resources/oxfordaqa-a-level-computer-science-functional-programming/).
 - Plan the rest of the course from the [course hub](/boards/oxfordaqa/a-level/computer-science/) and the [printable checklist](/checklists/oxfordaqa/a-level/computer-science/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

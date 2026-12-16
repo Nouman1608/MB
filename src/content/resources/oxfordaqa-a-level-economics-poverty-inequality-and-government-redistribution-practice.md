@@ -124,7 +124,7 @@ These questions cover sections 3.3.5.1 and 3.3.5.2 of the OxfordAQA Internationa
 - [Revision notes](/resources/oxfordaqa-a-level-economics-poverty-inequality-and-government-redistribution-revision-notes/)
 - [Study guide](/resources/oxfordaqa-a-level-economics-poverty-inequality-and-government-redistribution/)
 - [Course hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

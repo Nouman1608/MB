@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section 4 (topics 4.1 to 4.5) of Unit P2 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019. The specification states that P2 is compulsory for IAS Mathematics and IAL Mathematics (and Pure Mathematics). For full explanations and proofs read the [study guide](/resources/edexcel-ial-mathematics-sequences-and-series-arithmetic-geometric-and-the/), then test yourself on the [practice questions](/resources/edexcel-ial-mathematics-sequences-and-series-arithmetic-geometric-and-the-practice/).
 
-Related pages: [Unit P2 revision notes](/resources/edexcel-a-level-mathematics-pure2-revision-notes/), the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and [all free 10-minute diagnostics](/diagnostics/).
+Related pages: [Unit P2 revision notes](/resources/edexcel-a-level-mathematics-pure2-revision-notes/), the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and [all free short diagnostics](/diagnostics/).
 
 ## Key vocabulary
 

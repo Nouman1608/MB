@@ -131,7 +131,7 @@ Attempt Questions 1 to 4 from memory first, then check them against the lists in
 - Revisit the [study guide](/resources/oxfordaqa-igcse-accounting-internal-and-external-stakeholders/) for the full explanations
 - Use the [revision notes](/resources/oxfordaqa-igcse-accounting-internal-and-external-stakeholders-revision-notes/) for a quick recap
 - Open the [OxfordAQA IGCSE Accounting hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/)
-- Take the [free 10-minute diagnostics](/diagnostics/)
+- Take the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

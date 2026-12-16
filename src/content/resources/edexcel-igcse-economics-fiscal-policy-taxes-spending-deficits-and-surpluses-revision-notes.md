@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense specification point 2.1.2 a), fiscal policy, from the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026 (Paper 2: Macroeconomics and the Global Economy). For the full explanations and longer worked examples, read the [study guide](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses/). Then test yourself with the [practice questions](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-practice/).
 
-Other links: [exam preparation](/resources/edexcel-igcse-economics-exam-preparation/), the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [printable checklist](/checklists/edexcel/igcse/economics/) and the free [10-minute diagnostics](/diagnostics/).
+Other links: [exam preparation](/resources/edexcel-igcse-economics-exam-preparation/), the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [printable checklist](/checklists/edexcel/igcse/economics/) and the free [short diagnostics](/diagnostics/).
 
 All figures below are invented and illustrative.
 

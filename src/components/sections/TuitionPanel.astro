@@ -14,6 +14,7 @@
  * published one exists for this course.
  */
 import type { Combination } from '../../utils/academic';
+import Button from '../ui/Button.astro';
 import type { TuitionPage } from '../../data/tuition-pages';
 import VideoSection from '../media/VideoSection.astro';
 import FAQ from '../ui/FAQ.astro';
@@ -61,7 +62,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
     <h2 id="tuition-heading" class="m-0 max-w-[30ch] font-display text-[clamp(1.75rem,1.35rem+1.5vw,2.5rem)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">Online tuition for {courseLabel}</h2>
     <p class="m-0 mt-4 max-w-measure text-body leading-[1.65] text-ink-mute">{page.audience}</p>
     <div class="mt-6 flex flex-wrap items-center gap-4">
-      <a href={trialHref} data-cta="tuition-page-trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
+      <Button href={trialHref} variant="highlight" data-cta="tuition-page-trial">Request a free trial class</Button>
       <span class="text-small text-ink-mute">{PRICING_TERMS.enquiryResponse.short}</span>
     </div>
 
@@ -144,7 +145,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
       <div>
         <h3 class={h3}>Free tools for this syllabus</h3>
         <ul class="m-0 grid list-none gap-2 p-0 text-small">
-          {diags.map((d) => <li class="m-0"><a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2">10-minute diagnostic: {d.scopeLabel}</a></li>)}
+          {diags.map((d) => <li class="m-0"><a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2">Diagnostic, about {d.minutes} minutes: {d.scopeLabel}</a></li>)}
           {practiceHref && <li class="m-0"><a href={practiceHref} class="underline decoration-teal-500 underline-offset-2">Self-check practice questions</a></li>}
           {checklistHref && <li class="m-0"><a href={checklistHref} class="underline decoration-teal-500 underline-offset-2">Printable syllabus checklist</a></li>}
           <li class="m-0"><a href={`/revision-planner/?course=${encodeURIComponent(courseId)}`} class="underline decoration-teal-500 underline-offset-2">Make a revision plan</a></li>
@@ -178,7 +179,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
     </div>
 
     <div class="mt-10 flex flex-wrap items-center gap-4 border-t border-rule pt-8">
-      <a href={trialHref} data-cta="tuition-page-trial-bottom" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
+      <Button href={trialHref} variant="highlight" data-cta="tuition-page-trial-bottom">Request a free trial class</Button>
       <a href={routes.pricing} class="text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-4">All fees and terms</a>
     </div>
   </div>

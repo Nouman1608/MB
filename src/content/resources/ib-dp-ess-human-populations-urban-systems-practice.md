@@ -193,7 +193,7 @@ Learn the content first in the [study guide](/resources/ib-dp-ess-human-populati
 - Re-learn any weak area in the [study guide](/resources/ib-dp-ess-human-populations-urban-systems/).
 - See the rest of the course on the [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/).
 - Plan your revision with the [ESS exam preparation guide](/resources/ib-dp-environmental-systems-and-societies-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

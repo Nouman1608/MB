@@ -189,7 +189,7 @@ Data for all questions:
 - Recap with the [Amino acids, amides and chirality revision notes](/resources/ocr-a-level-chemistry-amino-acids-amides-and-chirality-revision-notes/)
 - Full explanations: [Amino acids, amides and chirality study guide](/resources/ocr-a-level-chemistry-amino-acids-amides-and-chirality/)
 - Related practice: [Amines practice](/resources/ocr-a-level-chemistry-amines-practice/) and [Carboxylic acids and esters practice](/resources/ocr-a-level-chemistry-carboxylic-acids-and-esters-practice/)
-- Find gaps across H432 with [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps across H432 with [all free short diagnostics](/diagnostics/)
 - Learn with a tutor: [Book a free trial class](/trial/)
 - Every OCR chemistry topic: [the H432 topic hub](/boards/ocr/a-level/chemistry/)
 - Tick off outcomes: [H432 printable checklist](/checklists/ocr/a-level/chemistry/)

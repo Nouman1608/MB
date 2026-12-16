@@ -242,7 +242,7 @@ Dropping the divide-by-100 step or rounding before the final line are common err
 - Reread any weak area in the [study guide](/resources/aqa-gcse-chemistry-8462-atomic-structure/).
 - Practise the rest of topic 4.1 with the [topic 4.1 practice questions](/resources/aqa-gcse-chemistry-8462-atomic-structure-practice/).
 - Go back to the [AQA GCSE Chemistry hub](/boards/aqa/gcse/chemistry/) or the [printable checklist](/checklists/aqa/gcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

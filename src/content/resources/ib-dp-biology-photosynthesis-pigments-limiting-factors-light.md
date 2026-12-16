@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide teaches IB Diploma Programme Biology topic C1.3 (Photosynthesis) from the start. It follows the IB *Biology guide*, first assessment 2025. Statements C1.3.1 to C1.3.8 are SL and HL. Statements C1.3.9 to C1.3.19 are additional higher level and are marked "HL only".
 
-Use it with the [revision notes](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-revision-notes/) and the [practice set](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-revision-notes/) and the [practice set](/resources/ib-dp-biology-photosynthesis-pigments-limiting-factors-light-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

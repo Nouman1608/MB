@@ -194,7 +194,7 @@ Stuck? Use the [How fast? study guide](/resources/ocr-a-level-chemistry-how-fast
 - Recap the methods in the [How fast? revision notes](/resources/ocr-a-level-chemistry-how-fast-revision-notes/).
 - Reread the worked examples in the [How fast? study guide](/resources/ocr-a-level-chemistry-how-fast/).
 - Find related topics on the [OCR A Level chemistry course page](/boards/ocr/a-level/chemistry/) and track progress with the [printable outcome list](/checklists/ocr/a-level/chemistry/).
-- Try one of our [free 10-minute diagnostics](/diagnostics/).
+- Try one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

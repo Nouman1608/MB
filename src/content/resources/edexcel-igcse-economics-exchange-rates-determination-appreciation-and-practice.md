@@ -182,7 +182,7 @@ A judgement that says what the outcome depends on, such as elasticity, the size 
 - Read the [revision notes](/resources/edexcel-igcse-economics-exchange-rates-determination-appreciation-and-revision-notes/).
 - Review the [study guide](/resources/edexcel-igcse-economics-exchange-rates-determination-appreciation-and/).
 - Return to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense sections 2.01a to 2.01d and 2.02a, 2.02b and 2.02f to 2.02j of the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026). All of it is Stage 1 content, shared with AS Level. The [study guide](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data/) explains each idea in full. When you are ready, try the [practice questions](/resources/ocr-a-level-mathematics-sampling-and-interpreting-single-variable-data-practice/).
 
-Related links: the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/), the [Statistics overview](/resources/ocr-a-level-mathematics-statistics/) and the free [10-minute diagnostics](/diagnostics/). Scatter diagrams and correlation (2.02c to 2.02e) are covered in a separate unit.
+Related links: the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/), the [Statistics overview](/resources/ocr-a-level-mathematics-statistics/) and the free [short diagnostics](/diagnostics/). Scatter diagrams and correlation (2.02c to 2.02e) are covered in a separate unit.
 
 ## Definitions (2.01a, 2.01b)
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This study guide is aligned to the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. It covers statements B6.2d, B6.2e, B6.2f and B6.2g in topic B6.2, Feeding the human race. Statement B6.2e is in bold in the specification, so it is **Higher Tier only**; the other three are assessed in both tiers. Food security, agricultural solutions and selective breeding (B6.2a to B6.2c) have their own pages and are not repeated here.
 
-Links: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/), [revision notes](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-revision-notes/), [practice questions](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-practice/) and the free [10-minute diagnostics](/diagnostics/).
+Links: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/), [revision notes](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-revision-notes/), [practice questions](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-practice/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

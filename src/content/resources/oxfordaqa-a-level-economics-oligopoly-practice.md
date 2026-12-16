@@ -157,7 +157,7 @@ These questions cover section 3.3.3.4 (Oligopoly) of the OxfordAQA International
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-economics-oligopoly-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-oligopoly/).
 - Tick off topics on the [printable checklist](/checklists/oxfordaqa/a-level/economics/) and use the [course hub](/boards/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

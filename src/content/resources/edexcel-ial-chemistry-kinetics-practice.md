@@ -211,7 +211,7 @@ Use R = 8.31 J mol⁻¹ K⁻¹ wherever needed. The Arrhenius equation is k = Ae
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 - [Course hub with every unit](/boards/edexcel/a-level/chemistry/)
 - [Checklist for this course](/checklists/edexcel/a-level/chemistry/)

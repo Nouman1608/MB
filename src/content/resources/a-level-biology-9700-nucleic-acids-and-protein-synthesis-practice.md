@@ -152,7 +152,7 @@ Codon table for Questions 8 and 9 (mRNA codons): AUG = Met (start), GCU = Ala, A
 - Relearn a weak area: [nucleic acids and protein synthesis study guide](/resources/a-level-biology-9700-nucleic-acids-and-protein-synthesis/)
 - Course overview: [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - Track every outcome: [printable 9700 checklist](/checklists/cambridge/a-level/biology/)
-- Test the whole AS course: [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or see [all free 10-minute diagnostics](/diagnostics/)
+- Test the whole AS course: [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or see [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

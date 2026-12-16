@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow section 4.01 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): rounding (4.01a), estimation (4.01b) and error intervals and bounds (4.01c). Questions 1 to 6 and 12 are Foundation and Higher content. Questions 7 to 11 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds/) and the [revision notes](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) are linked for planning.
+These questions follow section 4.01 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): rounding (4.01a), estimation (4.01b) and error intervals and bounds (4.01c). Questions 1 to 6 and 12 are Foundation and Higher content. Questions 7 to 11 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds/) and the [revision notes](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) are linked for planning.
 
 ## Questions
 
@@ -160,7 +160,7 @@ These questions follow section 4.01 of the OCR GCSE (9-1) Mathematics J560 speci
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-rounding-estimation-error-intervals-and-bounds/).
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

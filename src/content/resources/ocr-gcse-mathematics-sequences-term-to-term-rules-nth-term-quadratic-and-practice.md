@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 6.06a and 6.06b (sequences) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), first assessed in 2017. Questions 8 to 11 carry the label **(Higher tier only)**, since the specification lists their content in the Higher tier column. Question 12 uses Foundation and Higher content only. Learn the methods first in the [study guide](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and/) or the [revision notes](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-revision-notes/). For planning, use the [course hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 6.06a and 6.06b (sequences) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), first assessed in 2017. Questions 8 to 11 carry the label **(Higher tier only)**, since the specification lists their content in the Higher tier column. Question 12 uses Foundation and Higher content only. Learn the methods first in the [study guide](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and/) or the [revision notes](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-revision-notes/). For planning, use the [course hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -155,7 +155,7 @@ These questions cover sections 6.06a and 6.06b (sequences) of the OCR GCSE (9-1)
 - Review the methods in the [revision notes](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and-revision-notes/).
 - Read the full explanations in the [study guide](/resources/ocr-gcse-mathematics-sequences-term-to-term-rules-nth-term-quadratic-and/).
 - Browse other topics on the [course hub](/boards/ocr/gcse/mathematics/) and record progress on the [checklist](/checklists/ocr/gcse/mathematics/).
-- A [free 10-minute diagnostic](/diagnostics/) will show your weakest topics.
+- A [free short diagnostic](/diagnostics/) will show your weakest topics.
 - [Book a free trial class](/trial/) if you want a teacher to go through your answers.
 
 ## Frequently asked questions

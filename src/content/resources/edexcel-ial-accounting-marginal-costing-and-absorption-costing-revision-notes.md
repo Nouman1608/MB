@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense topic 2.8, Marginal costing and absorption costing, from the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. They cover outcomes 2.8.1 to 2.8.6, which are **Unit 2 (A2) only**. The [study guide](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing/) explains each idea in full with longer examples; for timed practice, try the [practice questions](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing-practice/). All businesses and figures are invented; money is in dollars.
 
-Links: [course hub](/boards/edexcel/a-level/accounting/), [YAC11 checklist](/checklists/edexcel/a-level/accounting/), [Unit 1 costing guide](/resources/edexcel-ial-accounting-introduction-to-costing/) for absorption rates, [break-even guide](/resources/edexcel-ial-accounting-break-even-analysis/) for contribution, and free [10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/edexcel/a-level/accounting/), [YAC11 checklist](/checklists/edexcel/a-level/accounting/), [Unit 1 costing guide](/resources/edexcel-ial-accounting-introduction-to-costing/) for absorption rates, [break-even guide](/resources/edexcel-ial-accounting-break-even-analysis/) for contribution, and free [short diagnostics](/diagnostics/).
 
 ## 2.8.1 The two concepts in one table
 

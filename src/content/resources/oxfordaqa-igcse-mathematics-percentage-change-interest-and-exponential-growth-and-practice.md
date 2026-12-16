@@ -183,7 +183,7 @@ So **5 further years** [1] **[8]**
 - Re-read the [study guide](/resources/oxfordaqa-igcse-mathematics-percentage-change-interest-and-exponential-growth-and/) for any topic that cost you marks.
 - Condense it with the [revision notes](/resources/oxfordaqa-igcse-mathematics-percentage-change-interest-and-exponential-growth-and-revision-notes/).
 - Return to the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [course checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) for help with anything that still feels uncertain.
 
 ## Frequently asked questions

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These are condensed notes for the final weeks on sections 3.3.1 and 3.3.2 of the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4. Both sections are shared International AS and A-level content. For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-a-level-physics-atomic-structure-and-elementary-particles/), then test yourself with the [practice set](/resources/oxfordaqa-a-level-physics-atomic-structure-and-elementary-particles-practice/).
 
-Related pages: [physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the free [10-minute diagnostics](/diagnostics/). The atomic mass unit is not required at International AS (it is in section 3.12.2, International A-level), so keep masses in kg or in relative units.
+Related pages: [physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the free [short diagnostics](/diagnostics/). The atomic mass unit is not required at International AS (it is in section 3.12.2, International A-level), so keep masses in kg or in relative units.
 
 ## 3.3.1 Constituents of the atom
 

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover scale drawings, bearings, constructions and loci from the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards), references G12 and G13 in section 3.3.1. Both references are Core content, which is also assessable on the Extension papers, so no question here is Extension only. Have a ruler, protractor and compasses ready. Learn the methods in the [study guide](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci/) and the [revision notes](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci-revision-notes/). See the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free 10-minute diagnostics](/diagnostics/) show where to focus.
+These questions cover scale drawings, bearings, constructions and loci from the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards), references G12 and G13 in section 3.3.1. Both references are Core content, which is also assessable on the Extension papers, so no question here is Extension only. Have a ruler, protractor and compasses ready. Learn the methods in the [study guide](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci/) and the [revision notes](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci-revision-notes/). See the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free short diagnostics](/diagnostics/) show where to focus.
 
 ## Questions
 
@@ -142,7 +142,7 @@ These questions cover scale drawings, bearings, constructions and loci from the 
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-scale-drawings-bearings-constructions-and-loci/).
 - Track coverage on the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to see what to revise next.
 - [Book a free trial class](/trial/) for one-to-one help with constructions.
 
 ## Frequently asked questions

@@ -27,7 +27,7 @@ This guide goes deeper into section 2.4, Capital expenditure and revenue expendi
 
 The [capital and revenue expenditure and depreciation study guide](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation/) gives the definitions and corrects a one-year error. This page concentrates on section 2.4 alone: deciding borderline cases, following an error through every year of an asset's life, and writing the "importance" explanation the specification asks for. Condense it with the [capital and revenue expenditure revision notes](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure-revision-notes/) and test it with the [capital and revenue expenditure practice questions](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.4 asks you to do
 

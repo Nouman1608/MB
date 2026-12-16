@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide covers topic P1.2 (Changes of state), statements P1.2a to P1.2f, of the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026). None of these statements is printed in bold, so all of them are for both Foundation and Higher Tier. It teaches the ideas from scratch and works through the two calculations the specification names under PM1.2i and PM1.2ii.
 
-Related pages: [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/), [practice questions](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-practice/), the wider [Matter study guide](/resources/ocr-gcse-physics-matter/), the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), the [printable checklist](/checklists/ocr/gcse/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/), [practice questions](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-practice/), the wider [Matter study guide](/resources/ocr-gcse-physics-matter/), the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), the [printable checklist](/checklists/ocr/gcse/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## What you need to be able to do
 
@@ -258,7 +258,7 @@ Specific latent heat of fusion is used for melting and freezing, and specific la
 
 ## More on this topic
 
-Work through the [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/), then try the [practice questions](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-practice/). Tick off what you can do on the [OCR Physics checklist](/checklists/ocr/gcse/physics/), and use the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+Work through the [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/), then try the [practice questions](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-practice/). Tick off what you can do on the [OCR Physics checklist](/checklists/ocr/gcse/physics/), and use the [free short diagnostics](/diagnostics/) to find weak spots.
 
 ## Official syllabus
 

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 This study guide teaches sections 3.2.3 (Structure and bonding of carbon) and 3.2.4 (Nanoparticles) of the OxfordAQA International GCSE Chemistry (9202) specification, Version 6.2, for exams May/June 2018 onwards. There are no tiers in this qualification: everyone sits the same papers and learns all of this content. No required practical belongs to these two sections.
 
-Once you have read it, use the [revision notes](/resources/oxfordaqa-igcse-chemistry-structure-and-bonding-of-carbon-and-nanoparticles-revision-notes/) to condense it, and check your understanding with the [practice questions](/resources/oxfordaqa-igcse-chemistry-structure-and-bonding-of-carbon-and-nanoparticles-practice/). The full course is on the [OxfordAQA International GCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/), and you can tick off each statement on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/). A [free 10-minute diagnostic](/diagnostics/) will show you which ideas need the most time.
+Once you have read it, use the [revision notes](/resources/oxfordaqa-igcse-chemistry-structure-and-bonding-of-carbon-and-nanoparticles-revision-notes/) to condense it, and check your understanding with the [practice questions](/resources/oxfordaqa-igcse-chemistry-structure-and-bonding-of-carbon-and-nanoparticles-practice/). The full course is on the [OxfordAQA International GCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/), and you can tick off each statement on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/). A [free short diagnostic](/diagnostics/) will show you which ideas need the most time.
 
 ## What this unit covers
 

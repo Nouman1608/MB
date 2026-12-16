@@ -172,7 +172,7 @@ Route C: Fe₂O₃(s) + 3H₂(g) → 2Fe(s) + 3H₂O(g)
 - [Reactivity 2.1 revision notes](/resources/ib-dp-chemistry-how-much-the-amount-of-chemical-change-revision-notes/)
 - [Reactivity 2.1 study guide](/resources/ib-dp-chemistry-how-much-the-amount-of-chemical-change/)
 - [Every DP Chemistry topic](/boards/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Syllabus tick-list to print](/checklists/ib/ib-dp/chemistry/)
 - [Book a free trial class](/trial/)
 

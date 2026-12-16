@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers OCR GCSE (9-1) Biology A, Gateway Science (J247), Topic B1.4 Photosynthesis, statements B1.4a to B1.4f. It follows the OCR specification, Version 4.0 (August 2026), for first assessment in 2018. Statement B1.4f, the interaction of limiting factors, is printed in bold in the specification and is tested only in the Higher Tier papers. Everything else here is for both tiers.
 
-Related pages: the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/), the [revision notes](/resources/ocr-gcse-biology-photosynthesis-process-investigation-and-limiting-revision-notes/), the [practice questions](/resources/ocr-gcse-biology-photosynthesis-process-investigation-and-limiting-practice/), the wider [Cell level systems guide](/resources/ocr-gcse-biology-cell-level-systems/) and the [exam preparation page](/resources/ocr-gcse-biology-exam-preparation/). Not sure where you stand? Try a free [10-minute diagnostic](/diagnostics/).
+Related pages: the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/), the [revision notes](/resources/ocr-gcse-biology-photosynthesis-process-investigation-and-limiting-revision-notes/), the [practice questions](/resources/ocr-gcse-biology-photosynthesis-process-investigation-and-limiting-practice/), the wider [Cell level systems guide](/resources/ocr-gcse-biology-cell-level-systems/) and the [exam preparation page](/resources/ocr-gcse-biology-exam-preparation/). Not sure where you stand? Try a free [short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

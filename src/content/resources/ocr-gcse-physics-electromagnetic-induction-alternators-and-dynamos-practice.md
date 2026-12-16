@@ -173,7 +173,7 @@ No. Statements P4.2e and P4.2f of OCR GCSE (9-1) Gateway Science Physics A (J249
 - [Study guide](/resources/ocr-gcse-physics-electromagnetic-induction-alternators-and-dynamos/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

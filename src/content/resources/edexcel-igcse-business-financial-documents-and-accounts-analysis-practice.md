@@ -192,7 +192,7 @@ Judgement: the owner should delay the loan until expenses are under control and 
 
 - Revisit the [revision notes](/resources/edexcel-igcse-business-financial-documents-and-accounts-analysis-revision-notes/) and the [study guide](/resources/edexcel-igcse-business-financial-documents-and-accounts-analysis/).
 - Go to the [Edexcel IGCSE Business hub](/boards/edexcel/igcse/business/) and the [printable checklist](/checklists/edexcel/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

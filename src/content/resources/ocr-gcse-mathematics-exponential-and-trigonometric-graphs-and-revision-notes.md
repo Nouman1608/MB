@@ -26,7 +26,7 @@ publishedDate: 2026-10-11
 featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
-These notes condense OCR GCSE (9-1) Mathematics J560 statements 7.01b, 7.01d, 7.01e and 7.03a (specification Version 2.1, August 2026). Everything here is **Higher tier only**; Foundation tier candidates are not assessed on it. For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and/). Then try the [practice questions](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-practice/), see the [course hub](/boards/ocr/gcse/mathematics/) and tick items off the [checklist](/checklists/ocr/gcse/mathematics/). If you are unsure where to start, take a [free 10-minute diagnostic](/diagnostics/).
+These notes condense OCR GCSE (9-1) Mathematics J560 statements 7.01b, 7.01d, 7.01e and 7.03a (specification Version 2.1, August 2026). Everything here is **Higher tier only**; Foundation tier candidates are not assessed on it. For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and/). Then try the [practice questions](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-practice/), see the [course hub](/boards/ocr/gcse/mathematics/) and tick items off the [checklist](/checklists/ocr/gcse/mathematics/). If you are unsure where to start, take a [free short diagnostic](/diagnostics/).
 
 ## 1. Exponential graphs (7.01b, 7.01d) -- Higher tier only
 

@@ -161,7 +161,7 @@ Final step: propylamine reacts with butanoyl chloride to give N-propylbutanamide
 - Module 4 questions on liquids and two-stage routes: [4.2.3 practice set](/resources/ocr-a-level-chemistry-organic-synthesis-practice/)
 - Every H432 topic: [chemistry hub](/boards/ocr/a-level/chemistry/)
 - Track your outcomes: [printable outcome list](/checklists/ocr/a-level/chemistry/)
-- Find weak areas: [all free 10-minute diagnostics](/diagnostics/)
+- Find weak areas: [all free short diagnostics](/diagnostics/)
 - Prefer live help? [Book a free trial class](/trial/) and work through routes with a tutor.
 
 ## Frequently asked questions

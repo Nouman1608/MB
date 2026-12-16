@@ -149,4 +149,4 @@ Structural unemployment is usually the hardest, because workers need new skills 
 
 - Re-read the [employment and unemployment study guide](/resources/ocr-as-level-economics-h060-employment-unemployment/).
 - Review [economic growth](/resources/ocr-as-level-economics-h060-economic-growth/) and [trends in macroeconomic indicators](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

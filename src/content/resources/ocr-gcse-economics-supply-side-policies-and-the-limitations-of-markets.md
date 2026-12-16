@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 This guide is written for OCR GCSE (9-1) Economics (J205), aligned to the OCR specification, Version 2.0 (June 2026). It covers specification sections 3.7 (supply side policies) and 3.8 (limitations of markets), which sit in the "Economic objectives and the role of government" content of component 02. The specification is untiered, so everything here is common to all candidates. All figures in the examples are invented and illustrative.
 
-Related pages: [revision notes](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-revision-notes/), [practice questions](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-practice/), [demand and supply background](/resources/ocr-gcse-economics-the-role-of-markets-and-money/), the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/), the [printable checklist](/checklists/ocr/gcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-revision-notes/), [practice questions](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-practice/), [demand and supply background](/resources/ocr-gcse-economics-the-role-of-markets-and-money/), the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/), the [printable checklist](/checklists/ocr/gcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

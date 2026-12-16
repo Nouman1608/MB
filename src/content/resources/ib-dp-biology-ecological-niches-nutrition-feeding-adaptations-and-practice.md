@@ -202,7 +202,7 @@ These questions cover sub-topic B4.2, Ecological niches (statements B4.2.1 to B4
 - Re-read the [study guide](/resources/ib-dp-biology-ecological-niches-nutrition-feeding-adaptations-and/) for any gaps.
 - Condense with the [revision notes](/resources/ib-dp-biology-ecological-niches-nutrition-feeding-adaptations-and-revision-notes/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) or the [checklist](/checklists/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

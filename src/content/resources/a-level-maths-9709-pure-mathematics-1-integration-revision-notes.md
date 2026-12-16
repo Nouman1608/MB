@@ -28,7 +28,7 @@ featured: false
 
 These notes cover section **1.8 Integration** of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). The content is Pure Mathematics 1 and is examined on **Paper 1**, which every AS and A Level candidate sits; Papers 2 and 3 assume it. For full explanations and worked examples, use the [Integration study guide](/resources/a-level-maths-9709-pure-mathematics-1-integration/).
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Free check-up: [AS 10-minute diagnostic](/practice/9709/diagnostic/as/). When you are ready, try the [practice questions](/resources/a-level-maths-9709-pure-mathematics-1-integration-practice/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Free check-up: [AS short diagnostic](/practice/9709/diagnostic/as/). When you are ready, try the [practice questions](/resources/a-level-maths-9709-pure-mathematics-1-integration-practice/).
 
 ## What 1.8 asks of you
 

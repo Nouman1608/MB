@@ -203,7 +203,7 @@ Corrected profit 58,200 + 720 + 1,050 - 650 - 420 - 310 = **58,590**. [1]
 
 - Re-read the [study guide](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit/), then the [revision notes](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit-revision-notes/).
 - Tick off the [checklist](/checklists/cambridge/igcse/accounting/) and return to the [course hub](/boards/cambridge/igcse/accounting/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

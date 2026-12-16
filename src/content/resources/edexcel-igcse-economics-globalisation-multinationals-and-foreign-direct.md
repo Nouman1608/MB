@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, and covers section 2.2.1 (globalisation, multinational corporations and foreign direct investment), parts a) to d). The specification sets a single tier of entry, so there is no Higher or Foundation content to separate. The topic sits in Paper 2: Macroeconomics and the Global Economy, which the specification describes as four compulsory questions of 20 marks in 1 hour 30 minutes.
 
-Related pages: [revision notes](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-practice/), [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/). All countries, firms and figures below are invented for teaching.
+Related pages: [revision notes](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-practice/), [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free short diagnostics](/diagnostics/). All countries, firms and figures below are invented for teaching.
 
 ## What this unit covers
 

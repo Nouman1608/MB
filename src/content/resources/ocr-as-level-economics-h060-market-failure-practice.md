@@ -152,4 +152,4 @@ It is the triangle between MSC and MSB, between the socially optimal output and 
 
 - Re-read the [market failure study guide](/resources/ocr-as-level-economics-h060-market-failure/).
 - Move on to [externalities](/resources/ocr-as-level-economics-h060-externalities/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

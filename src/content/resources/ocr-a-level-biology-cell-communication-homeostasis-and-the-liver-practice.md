@@ -148,7 +148,7 @@ These questions cover learning outcomes 5.1.1(a) to 5.1.1(d) and 5.1.2(a) to 5.1
 
 - Revise with the [revision notes](/resources/ocr-a-level-biology-cell-communication-homeostasis-and-the-liver-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-biology-cell-communication-homeostasis-and-the-liver/).
 - Check the wider course on the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

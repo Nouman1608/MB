@@ -156,7 +156,7 @@ Give a final judgement based on clear criteria, such as the time period, the num
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-oligopoly-contestable-markets-price-and-non-price-revision-notes/) and [study guide](/resources/cambridge-a-level-economics-oligopoly-contestable-markets-price-and-non-price/).
 - Go to the [Cambridge Economics hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

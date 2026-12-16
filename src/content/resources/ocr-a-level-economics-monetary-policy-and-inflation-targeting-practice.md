@@ -178,7 +178,7 @@ Weigh which limitation matters most in the context given, such as cost-push infl
 
 - Re-read the [revision notes](/resources/ocr-a-level-economics-monetary-policy-and-inflation-targeting-revision-notes/) and [study guide](/resources/ocr-a-level-economics-monetary-policy-and-inflation-targeting/).
 - Open the [OCR Economics hub](/boards/ocr/a-level/economics/) and tick off the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

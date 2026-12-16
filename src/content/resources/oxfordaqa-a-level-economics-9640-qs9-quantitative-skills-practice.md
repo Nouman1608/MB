@@ -134,7 +134,7 @@ Explain whether the data show that tourism causes higher rents. **[4]**
 - Re-read the routine in the [QS9 study guide](/resources/oxfordaqa-a-level-economics-9640-qs9-quantitative-skills/).
 - Recap with the [QS9 revision notes](/resources/oxfordaqa-a-level-economics-9640-qs9-quantitative-skills-revision-notes/).
 - Practise graph skills with the [graphs and interpreting information practice questions](/resources/oxfordaqa-a-level-economics-graphs-and-interpreting-written-graphical-and-practice/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

@@ -151,7 +151,7 @@ These questions cover sections 3.1.3.4 to 3.1.3.6 of the OxfordAQA International
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-economics-related-markets-and-price-elasticity-of-demand-and-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-economics-related-markets-and-price-elasticity-of-demand-and/).
 - Check coverage on the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and visit the [course hub](/boards/oxfordaqa/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

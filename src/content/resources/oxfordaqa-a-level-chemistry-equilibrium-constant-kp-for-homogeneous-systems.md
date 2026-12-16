@@ -38,7 +38,7 @@ Use it with the [Kp revision notes](/resources/oxfordaqa-a-level-chemistry-equil
 and the [Kp practice questions](/resources/oxfordaqa-a-level-chemistry-equilibrium-constant-kp-for-homogeneous-systems-practice/).
 The rest of the course is on the [9620 chemistry hub](/boards/oxfordaqa/a-level/chemistry/);
 to tick off outcomes, print the [course checklist](/checklists/oxfordaqa/a-level/chemistry/); and for
-a quick gap check, use the free [10-minute diagnostics](/diagnostics/).
+a quick gap check, use the free [short diagnostics](/diagnostics/).
 
 Kp extends the International AS work on Kc and Le Chatelier's principle (section 3.1.7). Revise that
 first on the [Kc and Le Chatelier page](/resources/oxfordaqa-a-level-chemistry-equilibria-le-chateliers-principle/).

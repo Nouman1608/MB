@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topic 3.6, Demand management -- fiscal policy. Questions marked "HL only" cover the multiplier, crowding out and automatic stabilisers. The rest suit SL and HL. All countries and figures are invented. The [1] points in the answers are a revision aid, not IB marks.
 
-Start with the [study guide](/resources/ib-dp-economics-fiscal-policy/) or the [revision notes](/resources/ib-dp-economics-fiscal-policy-revision-notes/). Other useful pages are the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Start with the [study guide](/resources/ib-dp-economics-fiscal-policy/) or the [revision notes](/resources/ib-dp-economics-fiscal-policy-revision-notes/). Other useful pages are the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -145,7 +145,7 @@ Real papers are marked against IB markbands, not point by point. Credit goes to 
 - Review the [revision notes](/resources/ib-dp-economics-fiscal-policy-revision-notes/) and the [study guide](/resources/ib-dp-economics-fiscal-policy/).
 - Go to the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and tick off the [printable checklist](/checklists/ib/ib-dp/economics/).
 - Compare with [monetary policy](/resources/ib-dp-economics-monetary-policy/) and [supply-side policies](/resources/ib-dp-economics-supply-side-policies/) in the same course.
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

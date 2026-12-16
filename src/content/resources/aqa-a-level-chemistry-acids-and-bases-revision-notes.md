@@ -43,7 +43,7 @@ For full explanations and worked examples, read the
 [acids and bases practice questions](/resources/aqa-a-level-chemistry-acids-and-bases-practice/). The course
 hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you find weak spots.
+[free short diagnostics](/diagnostics/) help you find weak spots.
 
 ## Definitions to learn (3.1.12.1 to 3.1.12.4)
 
@@ -286,7 +286,7 @@ Ka for a weak monoprotic acid has units of mol dm⁻³, while Kw has units of mo
 - [Acids and bases practice questions](/resources/aqa-a-level-chemistry-acids-and-bases-practice/)
 - [Equilibria and Kc study guide](/resources/aqa-a-level-chemistry-chemical-equilibria-le-chateliers-principle-and-kc/)
 - [Mole revision notes](/resources/aqa-a-level-chemistry-mole-revision-notes/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

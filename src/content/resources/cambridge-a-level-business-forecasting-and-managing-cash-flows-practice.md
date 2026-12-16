@@ -155,7 +155,7 @@ The owner is considering three options: a bank overdraft of up to £10,000 at 14
 
 - Review the [revision notes](/resources/cambridge-a-level-business-forecasting-and-managing-cash-flows-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-forecasting-and-managing-cash-flows/).
 - Visit the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

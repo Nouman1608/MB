@@ -33,7 +33,7 @@ explanations and worked examples, read the [organic analysis study guide](/resou
 Then test yourself with the [practice questions](/resources/aqa-a-level-chemistry-organic-analysis-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you find weak spots.
+[free short diagnostics](/diagnostics/) help you find weak spots.
 
 ## 3.3.6.1 Test-tube reactions (Required practical 6)
 

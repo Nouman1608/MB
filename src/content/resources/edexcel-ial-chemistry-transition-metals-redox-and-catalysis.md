@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 This guide teaches learning outcomes 17.18 to 17.33, with Core Practical 14, which make up the second half of Topic 17, Transition Metals and their Chemistry. The source is the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Chemistry (XCH11/YCH11) specification, Issue 1, September 2017. The topic sits in the IA2 (International A2) paper Unit 5: Transition Metals and Organic Nitrogen Chemistry. The specification states that Unit 6: Practical Skills in Chemistry II will predominantly assess knowledge and understanding related to Units 4 and 5. It builds on Topic 16 (electrode potentials) and Topic 12 (entropy).
 
-Condensed recall is in the [revision notes](/resources/edexcel-ial-chemistry-transition-metals-redox-and-catalysis-revision-notes/), and original exam-style questions are in the [practice set](/resources/edexcel-ial-chemistry-transition-metals-redox-and-catalysis-practice/). To plan, use the [Edexcel chemistry hub](/boards/edexcel/a-level/chemistry/), tick outcomes off on the [checklist](/checklists/edexcel/a-level/chemistry/), and find weak spots with a [10-minute diagnostic](/diagnostics/).
+Condensed recall is in the [revision notes](/resources/edexcel-ial-chemistry-transition-metals-redox-and-catalysis-revision-notes/), and original exam-style questions are in the [practice set](/resources/edexcel-ial-chemistry-transition-metals-redox-and-catalysis-practice/). To plan, use the [Edexcel chemistry hub](/boards/edexcel/a-level/chemistry/), tick outcomes off on the [checklist](/checklists/edexcel/a-level/chemistry/), and find weak spots with a [short diagnostic](/diagnostics/).
 
 ## Outcomes in this guide
 

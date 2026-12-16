@@ -389,4 +389,4 @@ With inert electrodes, the metal forms at the cathode and the non-metal at the a
 
 AQA GCSE Chemistry (8462) specification, Version 1.1 (October 2019), for teaching from September 2016 and exams
 from June 2018 onwards (AQA), section 4.4 Chemical changes. Check your recall with the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).

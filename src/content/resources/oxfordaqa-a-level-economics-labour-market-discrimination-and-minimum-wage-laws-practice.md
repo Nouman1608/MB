@@ -143,7 +143,7 @@ These questions test sections 3.3.4.5 (discrimination in the labour market) and 
 
 * Revise with the [revision notes](/resources/oxfordaqa-a-level-economics-labour-market-discrimination-and-minimum-wage-laws-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-labour-market-discrimination-and-minimum-wage-laws/).
 * Check the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-* Take the [free 10-minute diagnostics](/diagnostics/).
+* Take the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

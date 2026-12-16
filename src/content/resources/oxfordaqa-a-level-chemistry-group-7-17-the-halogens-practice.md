@@ -47,7 +47,7 @@ Work through the [study guide](/resources/oxfordaqa-a-level-chemistry-group-7-17
 [revision notes](/resources/oxfordaqa-a-level-chemistry-group-7-17-the-halogens-revision-notes/) first.
 To plan your revision, use the [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) or a free
-[10-minute diagnostic](/diagnostics/). Relative atomic masses to use: Ag = 107.9,
+[short diagnostic](/diagnostics/). Relative atomic masses to use: Ag = 107.9,
 Br = 79.9, Cl = 35.5, H = 1.0, Mg = 24.3, Na = 23.0, O = 16.0.
 
 ## Questions
@@ -229,7 +229,7 @@ credit, because the question asks you to rule out the other halides.
 - [Oxidation, reduction and redox equations practice](/resources/oxfordaqa-a-level-chemistry-oxidation-reduction-and-redox-equations-practice/)
 - [Course hub: OxfordAQA A-Level Chemistry](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

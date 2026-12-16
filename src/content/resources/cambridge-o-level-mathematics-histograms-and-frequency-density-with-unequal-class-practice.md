@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 9.7, Histograms, of the Cambridge O Level Mathematics (Syllabus D) 4024 syllabus for 2025, 2026 and 2027. The content is the same for every candidate. Read the [study guide](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class/) first for the methods, and keep the [revision notes](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-revision-notes/) open for the formulas. Other topics are on the [course hub](/boards/cambridge/o-level/mathematics/), progress can be tracked on the [printable checklist](/checklists/cambridge/o-level/mathematics/), and the [free 10-minute diagnostics](/diagnostics/) show where to start. Show your working on every question.
+These questions cover section 9.7, Histograms, of the Cambridge O Level Mathematics (Syllabus D) 4024 syllabus for 2025, 2026 and 2027. The content is the same for every candidate. Read the [study guide](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class/) first for the methods, and keep the [revision notes](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-revision-notes/) open for the formulas. Other topics are on the [course hub](/boards/cambridge/o-level/mathematics/), progress can be tracked on the [printable checklist](/checklists/cambridge/o-level/mathematics/), and the [free short diagnostics](/diagnostics/) show where to start. Show your working on every question.
 
 ## Questions
 
@@ -191,7 +191,7 @@ Common losses include plotting frequency instead of frequency density, using the
 - Review the formulas in the [revision notes](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-revision-notes/).
 - Re-read the methods in the [study guide](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class/).
 - Go to the [Cambridge O Level Mathematics hub](/boards/cambridge/o-level/mathematics/) and the [printable checklist](/checklists/cambridge/o-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Try the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Official syllabus

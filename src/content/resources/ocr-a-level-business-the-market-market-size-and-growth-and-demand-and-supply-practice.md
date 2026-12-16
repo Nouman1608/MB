@@ -152,7 +152,7 @@ Set quantity demanded equal to quantity supplied, solve for price, then substitu
 - Review the [revision notes](/resources/ocr-a-level-business-the-market-market-size-and-growth-and-demand-and-supply-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-business-the-market-market-size-and-growth-and-demand-and-supply/).
 - Check the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [checklist](/checklists/ocr/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

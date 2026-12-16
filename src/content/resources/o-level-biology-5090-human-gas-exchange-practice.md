@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 9, Human gas exchange, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028: every learning outcome in section 9.1 (9.1.1 to 9.1.9), including the inspired-air and physical-activity investigations. The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-human-gas-exchange/) and the [revision notes](/resources/o-level-biology-5090-human-gas-exchange-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free 10-minute diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 4, 5, 8, 9 and 11.
+Revise first with the [study guide](/resources/o-level-biology-5090-human-gas-exchange/) and the [revision notes](/resources/o-level-biology-5090-human-gas-exchange-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free short diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 4, 5, 8, 9 and 11.
 
 ## Questions
 
@@ -162,7 +162,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-human-gas-ex
 - [Movement into and out of cells practice](/resources/o-level-biology-5090-movement-into-and-out-of-cells-practice/)
 - [Cambridge O Level Biology course hub](/boards/cambridge/o-level/biology/)
 - [Printable checklist](/checklists/cambridge/o-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

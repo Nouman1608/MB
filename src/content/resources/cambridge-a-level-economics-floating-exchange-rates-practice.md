@@ -133,7 +133,7 @@ Calculate the price of the frame in miras and the price of the export in pells. 
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-floating-exchange-rates-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-floating-exchange-rates/).
 - Tick off the [checklist](/checklists/cambridge/a-level/economics/) and visit the [course hub](/boards/cambridge/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

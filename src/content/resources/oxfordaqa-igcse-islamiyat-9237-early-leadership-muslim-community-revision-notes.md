@@ -140,7 +140,7 @@ Abu Bakr (RA) is important because he held the community together after the Prop
 
 - **2 marks "Give two ways Abu Bakr (RA) helped the community":** He fought the Ridda wars; he had the Qur'an collected.
 - **4 marks "Explain why Umar (RA) is important":** He organised provinces, judges and a treasury [1 and 1], and he was just and accountable, checking on the poor at night [1 and 1].
-- **12 marks:** weigh whether obedience to leaders (the Hadith) or the quality of the leader matters more; use "taqwa", "listen and obey" and "great controversy"; give a judgement.
+- **12 marks:** examine why the statement is significant for Muslims, for example obedience to leaders (the Hadith), the quality of the leader and unity at times of dispute; use "taqwa", "listen and obey" and "great controversy" for these points.
 
 ## Self-test
 

@@ -25,7 +25,7 @@ featured: false
 
 These notes condense section 3.4, Bank reconciliation statements, of Topic 3 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Worked examples are in the [bank reconciliation study guide](/resources/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements/); exam-style questions are in the [bank reconciliation practice set](/resources/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements-practice/). The combined unit is in the [correction of errors and bank reconciliation revision notes](/resources/edexcel-igcse-accounting-correction-of-errors-and-bank-reconciliation-statements-revision-notes/). Amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

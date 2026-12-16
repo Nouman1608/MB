@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is written for the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). It covers statement G22 in section 3.3.3, Transformations, Matrices and Vectors. The specification gives G22 only in the Extension content column, so everything here is **Extension only**. It also says all content can be assessed on the Extension papers. Transformations (G21) and matrices (G23) have their own pages and are not repeated here.
 
-Work through the guide in order, then use the [revision notes](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To see where you stand first, try the [free 10-minute diagnostics](/diagnostics/).
+Work through the guide in order, then use the [revision notes](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To see where you stand first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

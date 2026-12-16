@@ -179,7 +179,7 @@ Test its assumptions that velocity is stable and transactions are fixed, rather 
 
 - Review the [revision notes](/resources/ocr-a-level-economics-money-banks-and-the-determination-of-interest-rates-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-money-banks-and-the-determination-of-interest-rates/).
 - Return to the [OCR Economics hub](/boards/ocr/a-level/economics/) and tick off topics on the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find the next topic to revise.
+- Take the [free short diagnostics](/diagnostics/) to find the next topic to revise.
 - [Book a free trial class](/trial/) if you want help with any of this.
 
 ## Official syllabus

@@ -265,7 +265,7 @@ All three rely on forecast cash flows, which grow less reliable further ahead.
 
 - Quick recall: [deciding on a strategic investment revision notes](/resources/oxfordaqa-a-level-business-deciding-on-a-strategic-investment-revision-notes/)
 - Test yourself: [deciding on a strategic investment practice questions](/resources/oxfordaqa-a-level-business-deciding-on-a-strategic-investment-practice/)
-- Find weak areas: [all free 10-minute diagnostics](/diagnostics/)
+- Find weak areas: [all free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

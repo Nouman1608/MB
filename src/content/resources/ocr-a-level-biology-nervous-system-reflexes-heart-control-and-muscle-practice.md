@@ -157,7 +157,7 @@ These questions cover section 5.1.5(g) to (l) of the OCR A Level Biology A (H420
 
 - Review the [revision notes](/resources/ocr-a-level-biology-nervous-system-reflexes-heart-control-and-muscle-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-nervous-system-reflexes-heart-control-and-muscle/).
 - Visit the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

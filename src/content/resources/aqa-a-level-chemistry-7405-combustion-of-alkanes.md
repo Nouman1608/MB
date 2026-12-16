@@ -149,14 +149,19 @@ The calcium sulfite can be oxidised by air to calcium sulfate (gypsum), which is
 
 ### Worked example 3: volume of gases
 
-20.0 g of propane (Mᵣ = 44.0) burns completely. Calculate the volume of carbon dioxide formed and the volume of oxygen needed at room temperature and pressure (molar volume 24.0 dm³ mol⁻¹).
+20.0 g of propane (Mᵣ = 44.0) burns completely. Calculate the volume of carbon dioxide formed and the volume of oxygen needed at 298 K and 100 kPa. Use pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ```
 n(C₃H₈) = 20.0 ÷ 44.0 = 0.4545 mol
 C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
-V(CO₂) = 3 × 0.4545 × 24.0 = 32.7 dm³
-V(O₂) = 5 × 0.4545 × 24.0 = 54.5 dm³
+n(CO₂) = 3 × 0.4545 = 1.364 mol
+n(O₂)  = 5 × 0.4545 = 2.273 mol
+p = 100 kPa = 1.00 × 10⁵ Pa      T = 298 K
+V(CO₂) = nRT ÷ p = 1.364 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.38 × 10⁻² m³ = 33.8 dm³
+V(O₂)  = nRT ÷ p = 2.273 × 8.31 × 298 ÷ 1.00 × 10⁵ = 5.63 × 10⁻² m³ = 56.3 dm³
 ```
+
+AQA gas calculations use pV = nRT, so give the volume in m³ first and then convert (m³ × 10³ = dm³).
 
 ### Worked example 4: mass of carbon dioxide
 

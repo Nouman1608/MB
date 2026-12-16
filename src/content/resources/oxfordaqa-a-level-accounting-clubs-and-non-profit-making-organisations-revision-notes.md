@@ -34,7 +34,7 @@ you finish, try the
 [club accounts practice set](/resources/oxfordaqa-a-level-accounting-clubs-and-non-profit-making-organisations-practice/).
 
 More: the course [hub page](/boards/oxfordaqa/a-level/accounting/), free
-[10-minute diagnostics](/diagnostics/), a
+[short diagnostics](/diagnostics/), a
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/) and the notes on
 [the incomplete records topic](/resources/oxfordaqa-a-level-accounting-accounting-for-organisations-with-incomplete-revision-notes/),
 which use the same "find the missing figure" technique. All clubs and figures below are invented; amounts are in US dollars.

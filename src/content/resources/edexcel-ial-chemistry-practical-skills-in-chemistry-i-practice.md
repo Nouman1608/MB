@@ -187,7 +187,7 @@ Data for this set: H = 1.0, C = 12.0, O = 16.0, Na = 23.0, S = 32.1, Cl = 35.5, 
 - [Course hub for Edexcel IAL Chemistry](/boards/edexcel/a-level/chemistry/)
 - [Unit-by-unit checklist to print](/checklists/edexcel/a-level/chemistry/)
 - [Book a free trial class](/trial/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

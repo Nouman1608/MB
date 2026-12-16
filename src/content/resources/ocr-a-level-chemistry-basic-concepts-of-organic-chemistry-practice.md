@@ -188,7 +188,7 @@ Relative atomic masses for the calculations: C = 12.0, H = 1.0, O = 16.0, Cl = 3
 - Worked examples and explanations: [study guide](/resources/ocr-a-level-chemistry-basic-concepts-of-organic-chemistry/)
 - Empirical formula practice: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - Bond polarity: [Bonding and structure practice](/resources/ocr-a-level-chemistry-bonding-and-structure-practice/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)
 - Book a free trial class: [/trial/](/trial/)

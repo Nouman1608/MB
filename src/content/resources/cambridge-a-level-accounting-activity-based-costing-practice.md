@@ -164,7 +164,7 @@ Develop each use or limitation and link it to the business in the question. Sing
 
 - Review the [revision notes](/resources/cambridge-a-level-accounting-activity-based-costing-revision-notes/) and [study guide](/resources/cambridge-a-level-accounting-activity-based-costing/).
 - Visit the [course hub](/boards/cambridge/a-level/accounting/) and tick off the [checklist](/checklists/cambridge/a-level/accounting/).
-- Find weak topics with the free [10-minute diagnostics](/diagnostics/).
+- Find weak topics with the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

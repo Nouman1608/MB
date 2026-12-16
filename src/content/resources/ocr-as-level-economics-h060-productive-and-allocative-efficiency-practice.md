@@ -144,4 +144,4 @@ Only when there are no externalities and buyers and sellers are well informed. O
 
 - Re-read the [efficiency study guide](/resources/ocr-as-level-economics-h060-productive-and-allocative-efficiency/).
 - Recap with the [efficiency revision notes](/resources/ocr-as-level-economics-h060-productive-and-allocative-efficiency-revision-notes/).
-- Take the [free 10-minute diagnostics](/diagnostics/) or [book a free trial class](/trial/).
+- Take the [free short diagnostics](/diagnostics/) or [book a free trial class](/trial/).

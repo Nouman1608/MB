@@ -386,7 +386,7 @@ glycerol build triglycerides. Phospholipids and steroids are other types of lipi
 
 Condense this guide with the [Bioenergetics revision notes](/resources/aqa-gcse-biology-8461-bioenergetics-revision-notes/),
 then try the [Bioenergetics practice questions](/resources/aqa-gcse-biology-8461-bioenergetics-practice/). Check your
-wider Paper 1 knowledge with the [free 10-minute diagnostics](/diagnostics/).
+wider Paper 1 knowledge with the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

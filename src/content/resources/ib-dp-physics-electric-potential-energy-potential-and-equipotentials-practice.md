@@ -157,7 +157,7 @@ These questions cover the additional higher level part of sub-topic D.2, Electri
 
 - Review the [revision notes](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-revision-notes/) and the [study guide](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials/).
 - Return to the [IB DP Physics course hub](/boards/ib/ib-dp/physics/) and tick off the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

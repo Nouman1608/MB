@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR A Level Physics A (H556), sections 3.5.1 and 3.5.2 (specification Version 3.0, March 2026). Use g = 9.81 m s⁻². Questions 10 and 11 are two-dimensional, which is assessed at A level only. Read the [study guide](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions/) and [revision notes](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions-revision-notes/) first. See the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OCR A Level Physics A (H556), sections 3.5.1 and 3.5.2 (specification Version 3.0, March 2026). Use g = 9.81 m s⁻². Questions 10 and 11 are two-dimensional, which is assessed at A level only. Read the [study guide](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions/) and [revision notes](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions-revision-notes/) first. See the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -183,7 +183,7 @@ Give the direction relative to a stated reference line or axis, for example an a
 
 - Revise with the [revision notes](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-newtons-laws-momentum-impulse-and-collisions/).
 - Check the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [printable checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

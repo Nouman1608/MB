@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide covers **topic 10, Database and file concepts**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), sections 10.1 to 10.4. Topic 10 is an **AS Level** topic, so it is in both the AS and the full A Level. **Paper 1 (Theory)** is based on sections 1–11 and **Paper 2 (Practical)** on sections 8–11, so you can meet this topic in both. **Paper 4 (Advanced Practical)** may also include tasks from sections 8–10.
 
-This guide teaches ideas and skills, not menus. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Validation check types are taught with topic 1 in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Find your gaps with a [free 10-minute diagnostic](/diagnostics/).
+This guide teaches ideas and skills, not menus. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Validation check types are taught with topic 1 in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Find your gaps with a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

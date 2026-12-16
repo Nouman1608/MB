@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 3.3.3 (Market structures and contestability), items 1 to 3, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics (YEC11) specification, Issue 2, June 2018. Unit 3, Business behaviour, is labelled IA2 and is compulsory for the full International Advanced Level only. Units 1 and 2 are the International Advanced Subsidiary units.
 
-For full explanations read the [study guide](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition/). Test yourself with the [practice questions](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition-practice/), find all topics on the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), and tick off outcomes on the [printable checklist](/checklists/edexcel/a-level/economics/). The [free 10-minute diagnostics](/diagnostics/) show which topics need work first.
+For full explanations read the [study guide](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition/). Test yourself with the [practice questions](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition-practice/), find all topics on the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), and tick off outcomes on the [printable checklist](/checklists/edexcel/a-level/economics/). The [free short diagnostics](/diagnostics/) show which topics need work first.
 
 The figures here are made up for revision.
 

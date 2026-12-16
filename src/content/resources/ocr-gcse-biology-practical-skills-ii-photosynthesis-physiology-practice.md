@@ -153,7 +153,7 @@ These questions cover Practical Activity Groups 5 to 8 of Topic B7 (Practical sk
 
 - Review the [revision notes](/resources/ocr-gcse-biology-practical-skills-ii-photosynthesis-physiology-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-practical-skills-ii-photosynthesis-physiology/).
 - Visit the [OCR GCSE Biology course page](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

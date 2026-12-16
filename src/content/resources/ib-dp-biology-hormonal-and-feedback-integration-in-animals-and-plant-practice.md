@@ -159,7 +159,7 @@ These questions cover statements C3.1.11 to C3.1.23 of the IB *Biology guide*, f
 ## More on this topic
 - Review the [revision notes](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-revision-notes/) and the [study guide](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant/).
 - Return to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick off the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

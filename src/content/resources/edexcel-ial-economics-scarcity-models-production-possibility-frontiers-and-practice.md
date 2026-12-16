@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 1.3.1 Introductory concepts, items 1 to 6, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. This is Unit 1 content, labelled IAS and also part of the full IAL. All figures are invented.
 
-Links: [study guide](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and/), [revision notes](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and/), [revision notes](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -168,7 +168,7 @@ Links: [study guide](/resources/edexcel-ial-economics-scarcity-models-production
 
 - Re-read the [study guide](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and/) and use the [revision notes](/resources/edexcel-ial-economics-scarcity-models-production-possibility-frontiers-and-revision-notes/).
 - Tick off coverage on the [printable checklist](/checklists/edexcel/a-level/economics/) or the [hub](/boards/edexcel/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

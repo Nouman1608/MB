@@ -162,7 +162,7 @@ Round in the direction the context needs, usually up, and check the whole values
 - Revise with the [revision notes](/resources/ib-myp-mathematics-criteria-a-and-b-by-year-knowing-understanding-and-revision-notes/).
 - Re-read the [study guide](/resources/ib-myp-mathematics-criteria-a-and-b-by-year-knowing-understanding-and/).
 - Visit the [MYP Mathematics hub](/boards/ib/ib-myp/mathematics/) and the [printable checklist](/checklists/ib/ib-myp/mathematics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

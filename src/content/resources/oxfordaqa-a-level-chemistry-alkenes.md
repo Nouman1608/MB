@@ -47,7 +47,7 @@ Afterwards, condense it with the
 [alkenes revision notes](/resources/oxfordaqa-a-level-chemistry-alkenes-revision-notes/) and try the [alkenes practice questions](/resources/oxfordaqa-a-level-chemistry-alkenes-practice/). The
 [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) lists every topic, the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) tracks each specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show your gaps. Polarity and intermolecular forces are
+[free short diagnostics](/diagnostics/) show your gaps. Polarity and intermolecular forces are
 taught in [shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/),
 and mole and atom economy calculations in [amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/).
 

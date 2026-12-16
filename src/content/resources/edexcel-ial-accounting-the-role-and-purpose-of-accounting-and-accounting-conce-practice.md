@@ -36,7 +36,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover outcomes 1.1.1 to 1.1.2 and 1.1.8 to 1.1.10 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. This is Unit 1 content, so it is International AS material that also counts towards the full International A Level. All money amounts are in dollars.
 
-Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Free [10-minute diagnostics](/diagnostics/). Learn first from the [study guide](/resources/edexcel-ial-accounting-the-role-and-purpose-of-accounting-and-accounting-conce/) or the [revision notes](/resources/edexcel-ial-accounting-the-role-and-purpose-of-accounting-and-accounting-conce-revision-notes/). For wider practice use the [principles practice set](/resources/edexcel-a-level-accounting-principles-practice/).
+Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Free [short diagnostics](/diagnostics/). Learn first from the [study guide](/resources/edexcel-ial-accounting-the-role-and-purpose-of-accounting-and-accounting-conce/) or the [revision notes](/resources/edexcel-ial-accounting-the-role-and-purpose-of-accounting-and-accounting-conce-revision-notes/). For wider practice use the [principles practice set](/resources/edexcel-a-level-accounting-principles-practice/).
 
 ## Questions
 
@@ -190,7 +190,7 @@ Costs and prices are per unit.
 - [Study guide](/resources/edexcel-ial-accounting-the-role-and-purpose-of-accounting-and-accounting-conce/)
 - [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/)
 - [Checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -168,7 +168,7 @@ If the model contains π, for example πt/15, work in radians. Mixing degrees an
 - Revisit the [revision notes](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-revision-notes/) for the method boxes.
 - Reread the [study guide](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in/) for the full worked examples.
 - Check progress on the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) for wider Pure Mathematics.
+- Take the [free short diagnostics](/diagnostics/) for wider Pure Mathematics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

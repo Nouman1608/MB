@@ -132,7 +132,7 @@ These questions cover section 6.2.1(a) to (d) of the OCR A Level Biology A (H420
 
 - Revise with the [revision notes](/resources/ocr-a-level-biology-natural-and-artificial-cloning-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-natural-and-artificial-cloning/).
 - Open the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -216,4 +216,4 @@ An answer that explains a range of points, reasons about their implications and 
 - Treating amanah as only money.
 - Confusing hasad with ghibtah.
 - Giving the rule without its social impact.
-- In the 12-mark questions, not using the prescribed Hadith or giving only one side.
+- In the 12-mark questions, not using the prescribed Hadith or making only one point of significance.

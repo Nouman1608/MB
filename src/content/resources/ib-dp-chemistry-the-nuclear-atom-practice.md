@@ -189,7 +189,7 @@ x = 0.040, so ¹¹³In = **4.0%** [1]
 - [Structure 1 practice questions](/resources/ib-dp-chemistry-structure-1-practice/), for mixed questions across the whole of Structure 1
 - [IB DP Chemistry hub](/boards/ib/ib-dp/chemistry/)
 - [Printable IB DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -165,7 +165,7 @@ Use t = (x̄₁ − x̄₂) / √(s₁²/n₁ + s₂²/n₂) to decide whether t
 - [Selection and evolution study guide](/resources/a-level-biology-9700-selection-and-evolution/)
 - [Cambridge A Level Biology course hub](/boards/cambridge/a-level/biology/)
 - [Printable 9700 checklist](/checklists/cambridge/a-level/biology/)
-- [9700 A Level diagnostic](/practice/9700/diagnostic/a-level/) and [all free 10-minute diagnostics](/diagnostics/)
+- [9700 A Level diagnostic](/practice/9700/diagnostic/a-level/) and [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

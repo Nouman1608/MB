@@ -171,7 +171,7 @@ Judgement: worthwhile if the cost estimates hold; retraining some painters as te
 - [Study guide](/resources/oxfordaqa-a-level-accounting-interpretation-analysis-and-communication-of/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [9615 checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

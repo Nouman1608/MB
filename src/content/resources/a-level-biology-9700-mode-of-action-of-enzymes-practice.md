@@ -161,7 +161,7 @@ Plot volume against time and find the **initial rate** from a tangent at t = 0 [
 - [Enzymes practice questions](/resources/a-level-biology-enzymes-practice/) for the whole topic
 - [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - [Printable Biology checklist](/checklists/cambridge/a-level/biology/)
-- [AS Level Biology 9700 diagnostic](/practice/9700/diagnostic/as/), or [all free 10-minute diagnostics](/diagnostics/)
+- [AS Level Biology 9700 diagnostic](/practice/9700/diagnostic/as/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

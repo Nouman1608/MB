@@ -162,7 +162,7 @@ Related pages: [study guide](/resources/oxfordaqa-a-level-economics-diminishing-
 
 - Read the [revision notes](/resources/oxfordaqa-a-level-economics-diminishing-returns-returns-to-scale-short-run-and-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-diminishing-returns-returns-to-scale-short-run-and/).
 - Visit the [course hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -156,7 +156,7 @@ The opening balance in July is 9,000 dollars.
 - Re-read the [study guide](/resources/igcse-business-0264-cash-flow-forecast/) for any question you missed.
 - Use the [revision notes](/resources/igcse-business-0264-cash-flow-forecast-revision-notes/) for the formulas and the four remedies.
 - Check progress on the [printable checklist](/checklists/cambridge/igcse/business/) and the [course hub](/boards/cambridge/igcse/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

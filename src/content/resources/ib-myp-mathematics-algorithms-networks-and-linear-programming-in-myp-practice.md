@@ -153,7 +153,7 @@ Give the best value of the objective function together with the point where it h
 - [Study guide](/resources/ib-myp-mathematics-algorithms-networks-and-linear-programming-in-myp/)
 - [MYP Mathematics hub](/boards/ib/ib-myp/mathematics/)
 - [Printable checklist](/checklists/ib/ib-myp/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

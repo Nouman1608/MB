@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to muhammad-ghazali-siddiqui (accountable teac
 
 These revision notes condense **index numbers**: Topic 8 of the Cambridge O Level Statistics 4040 syllabus for examination in 2025, 2026 and 2027, and the matching content in Topic 10 of Cambridge IGCSE Statistics 0479. The 4040 text lists price relatives, weighted aggregate index numbers, and their use and limitations. The 0479 learning outcomes spell the same content out in more detail, so these notes follow them. For full explanations, start with the [index numbers study guide](/resources/o-level-statistics-4040-index-numbers/). When you are ready to test yourself, use the [index numbers practice questions](/resources/o-level-statistics-4040-index-numbers-practice/).
 
-Useful links: the [O Level Statistics 4040 hub](/boards/cambridge/o-level/statistics/), the [IGCSE Statistics 0479 hub](/boards/cambridge/igcse/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the free [10-minute diagnostics](/diagnostics/).
+Useful links: the [O Level Statistics 4040 hub](/boards/cambridge/o-level/statistics/), the [IGCSE Statistics 0479 hub](/boards/cambridge/igcse/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the free [short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 
@@ -207,7 +207,7 @@ A good limitation answer names a specific item. Compare "the weights may be out 
 - Test yourself with the [index numbers practice questions](/resources/o-level-statistics-4040-index-numbers-practice/).
 - Another weighted average to compare: [crude and standardised rates](/resources/o-level-statistics-4040-crude-and-standardised-rates/).
 - Later in the syllabus: [time series and moving averages](/resources/o-level-statistics-4040-time-series-moving-averages/).
-- Check your readiness with the free [10-minute diagnostics](/diagnostics/).
+- Check your readiness with the free [short diagnostics](/diagnostics/).
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/o-level-statistics-4040-index-numbers--11-index-cost-check.webp" width="900" height="830" alt="Two stacked columns show the cost of the 2023 quantities. At 2023 prices: flour 2 400, cooking oil 3 000, milk 6 000, electricity 6 000, total 17 400. At 2025 prices: 3 000, 3 360, 6 900 and 7 800, total 21 060. 21 060 ÷ 17 400 × 100 = 121.0, matching the weighted index." loading="lazy">

@@ -198,7 +198,7 @@ Drawn with the correct heights [1].
 
 - Revise with the [revision notes](/resources/ocr-gcse-mathematics-geometry-notation-and-terms-instruments-3d-solids-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-mathematics-geometry-notation-and-terms-instruments-3d-solids/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

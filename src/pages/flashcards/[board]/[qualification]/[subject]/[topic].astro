@@ -13,14 +13,16 @@ import FlashcardStudy from '../../../../../components/tools/FlashcardStudy.astro
 import { FLASHCARD_DECKS, flashcardsPath, deckStorageId, codeSuffix, cardsForTopic, type FlashcardDeck } from '../../../../../data/flashcards';
 import { versionForSeries, type SyllabusTopic } from '../../../../../data/academic/syllabus-topics';
 import EditionNotice from '../../../../../components/academic/EditionNotice.astro';
+import DeckCourseNotice from '../../../../../components/academic/DeckCourseNotice.astro';
 import { syllabusFor } from '../../../../../data/academic/syllabuses';
 import { activeOnly, academicHubPath, type Combination } from '../../../../../utils/academic';
 import { topicAnchor } from '../../../../../utils/academic/course-topics';
 import { getResources } from '../../../../../utils/content/collections';
 import { resourcesForCombination, STUDY_KIND } from '../../../../../utils/academic/combination-resources';
 import { routes } from '../../../../../utils/urls/routes';
-import { flashcardSearchTitle } from '../../../../../utils/flashcards/search-title';
+import { flashcardSearchTitle, boardQualificationPhrase } from '../../../../../utils/flashcards/search-title';
 import IbTrademarkNote from '../../../../../components/ib/IbTrademarkNote.astro';
+import SubscribeBox from '../../../../../components/tools/SubscribeBox.astro';
 
 export function getStaticPaths() {
   return FLASHCARD_DECKS.flatMap((deck) => {
@@ -64,7 +66,12 @@ const study = (['learn', 'review', 'practice'] as const).flatMap((k) => {
   return r ? [{ kind: KIND_LABEL[k], title: r.data.title, href: routes.resource(r.id) }] : [];
 });
 // D-482 -- shortened <title>; the heading keeps the full topic name.
-const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, subject: c.subject, code: cs ? deck.syllabusCode : '', codeWord });
+// December 2026: both name the board and the syllabus code, so the same topic
+// on two boards' decks no longer has the same heading.
+const boardQual = boardQualificationPhrase(c.board, c.qualification);
+const titleBoard = c.boardSlug === 'ib' ? 'IB' : c.board;
+const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, subject: c.subject, code: cs ? deck.syllabusCode : '', codeWord, board: titleBoard, boardQualification: boardQual });
+const courseName = `${boardQual} ${c.subject}${cs ? ` ${deck.syllabusCode}` : ''}`;
 ---
 <PageLayout
   headerTrialHref={studyHeader(studyLink)}
@@ -72,7 +79,7 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
   description={`${topicCards.length} free flashcards on ${topic.name} for ${c.board} ${c.qualification} ${c.subject}${cs ? ` ${deck.syllabusCode}` : ''} (${deck.syllabusSeries})${subNumbers.length ? `, covering ${subNumbers.join(', ')}` : ''}.`}
   path={path}
   eyebrow={`Flashcards · ${codeWord} · ${topicWord}`}
-  heading={`${topic.name}${stageLabel ? ` (${stageLabel})` : ''} flashcards`}
+  heading={`${topic.name}${stageLabel ? ` (${stageLabel})` : ''} flashcards — ${courseName}`}
   lead={`${topicCards.length} cards on ${topicWord}${subNumbers.length > 1 ? `, subtopics ${subNumbers[0]} to ${subNumbers[subNumbers.length - 1]}` : ''}. Pick a subtopic or study them all.`}
   breadcrumbs={[
     { label: 'Home', href: routes.home },
@@ -84,6 +91,7 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
   <Section surface="white" spacing="md">
     <Container>
       <EditionNotice syllabuses={[syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)]} series={deck.syllabusSeries} what="flashcard deck" class="mb-6" />
+      <DeckCourseNotice deck={deck} hubHref={hub} class="mb-6" />
       <FlashcardStudy code={deckStorageId(deck)} scope="topic" tierScheme={deck.tierScheme} idMigration={deck.idMigration} groupNoun="subtopic" groups={groups} cards={cards} />
       <StudyTrial href={studyLink} course={`${c.qualification} ${c.subject}`} topic={trialTopic} placement="flashcards" />
     </Container>
@@ -107,6 +115,12 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
         <a href={coursePath} class="underline decoration-teal-500 underline-offset-2">All {codeWord} flashcards</a>
         <a href={`${hub}#${topicAnchor(topic.slug)}`} class="underline decoration-teal-500 underline-offset-2">{topic.name} on the {codeWord} course page</a>
       </nav>
+    </Container>
+  </Section>
+  {/* The optional revision-email box, last on the page as on study notes and diagnostics. */}
+  <Section surface="white" spacing="md" searchIgnore class="print:hidden">
+    <Container>
+      <SubscribeBox source="flashcards" preset={{ qualification: c.qualificationSlug, courseId: `${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}` }} />
     </Container>
   </Section>
   {c.boardSlug === 'ib' && <IbTrademarkNote />}

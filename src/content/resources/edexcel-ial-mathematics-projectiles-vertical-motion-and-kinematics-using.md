@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide is for Pearson Edexcel International Advanced Level Mathematics (YMA01), aligned to the *Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics* specification, Issue 3, April 2019. It covers Unit M2 section 1, topics 1.1 to 1.4. The specification lists M2 as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics, so it is available at IAS only within Further Mathematics.
 
-The specification assumes you already know P1 to P4 and M1, so constant-acceleration (suvat) work and basic vectors are taken as known. If your calculus is rusty, start with [differentiating and integrating powers of x](/resources/edexcel-ial-mathematics-differentiating-and-integrating-powers-of-x-gradients/). See also the [course hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). Not sure where you stand? Take a free [10-minute diagnostic](/diagnostics/).
+The specification assumes you already know P1 to P4 and M1, so constant-acceleration (suvat) work and basic vectors are taken as known. If your calculus is rusty, start with [differentiating and integrating powers of x](/resources/edexcel-ial-mathematics-differentiating-and-integrating-powers-of-x-gradients/). See also the [course hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). Not sure where you stand? Take a free [short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

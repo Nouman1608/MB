@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 2.2 (outcomes 2.2.1 to 2.2.8) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 2 is AS Level content and is assumed knowledge for A Level Papers 3 and 4. For full explanations read the [study guide](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand/), then test yourself with the [practice questions](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand-practice/). The [price system revision notes](/resources/a-level-economics-price-system-revision-notes/) cover the rest of topic 2. All figures here are invented and illustrative.
 
-Hub: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/). Checklist: [printable checklist](/checklists/cambridge/a-level/economics/). Not sure where to start? Try a [free 10-minute diagnostic](/diagnostics/).
+Hub: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/). Checklist: [printable checklist](/checklists/cambridge/a-level/economics/). Not sure where to start? Try a [free short diagnostic](/diagnostics/).
 
 ## 2.2.1 and 2.2.2: definitions and formulae
 

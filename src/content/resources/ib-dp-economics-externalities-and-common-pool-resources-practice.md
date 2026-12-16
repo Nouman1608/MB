@@ -164,7 +164,7 @@ Say which curve the policy moves and in which direction, show the effect on pric
 - Re-read the [study guide](/resources/ib-dp-economics-externalities-and-common-pool-resources/) for any weak part.
 - Condense it with the [revision notes](/resources/ib-dp-economics-externalities-and-common-pool-resources-revision-notes/).
 - Tick off the [printable checklist](/checklists/ib/ib-dp/economics/) and visit the [course hub](/boards/ib/ib-dp/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak topics.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak topics.
 - [Book a free trial class](/trial/) if you want a teacher to go through your answers.
 
 ## Official syllabus

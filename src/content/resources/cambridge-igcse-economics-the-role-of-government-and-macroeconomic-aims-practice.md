@@ -161,7 +161,7 @@ These questions cover sections 4.1 and 4.2 (the role of government, the macroeco
 
 - Re-read the [study guide](/resources/cambridge-igcse-economics-the-role-of-government-and-macroeconomic-aims/) and the [revision notes](/resources/cambridge-igcse-economics-the-role-of-government-and-macroeconomic-aims-revision-notes/).
 - Check progress on the [Cambridge IGCSE Economics course page](/boards/cambridge/igcse/economics/) and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Try the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

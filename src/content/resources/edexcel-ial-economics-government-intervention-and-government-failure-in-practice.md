@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 1.3.6 Government intervention in markets, items 1 and 2, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. This is Unit 1 content, labelled IAS and also part of the full IAL. All figures are invented; currency units are "cu".
 
-Links: [study guide](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in/), [revision notes](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in/), [revision notes](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ Show how the cause, such as an information gap or unintended consequences, leads
 
 - Review the [revision notes](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in/).
 - Check your coverage on the [printable checklist](/checklists/edexcel/a-level/economics/) and the [Edexcel economics hub](/boards/edexcel/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Ready for a class? [Book a free trial class](/trial/).
 
 ## Official syllabus

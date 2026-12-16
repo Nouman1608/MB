@@ -134,7 +134,7 @@ Yes. The command term "calculate" asks for the relevant stages of the working, a
 - [Criterion A study guide](/resources/ib-myp-sciences-criterion-a-knowing-and-understanding/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

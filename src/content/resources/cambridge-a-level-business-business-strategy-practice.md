@@ -151,7 +151,7 @@ Bargaining power of suppliers: one wholesaler supplies 80% of the stock [1], so 
 ## More on this topic
 
 - Recap with the [revision notes](/resources/cambridge-a-level-business-business-strategy-revision-notes/) and [study guide](/resources/cambridge-a-level-business-business-strategy/).
-- Use the [hub](/boards/cambridge/a-level/business/), [checklist](/checklists/cambridge/a-level/business/) and [free 10-minute diagnostics](/diagnostics/).
+- Use the [hub](/boards/cambridge/a-level/business/), [checklist](/checklists/cambridge/a-level/business/) and [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

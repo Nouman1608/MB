@@ -146,7 +146,7 @@ Section 3.4.6 of OxfordAQA International AS and A-level Business (9725) is exami
 - Recap the lists with the [change, risk and uncertainty revision notes](/resources/oxfordaqa-a-level-business-change-risk-and-uncertainty-revision-notes/)
 - Rework the examples in the [change, risk and uncertainty study guide](/resources/oxfordaqa-a-level-business-change-risk-and-uncertainty/)
 - Revisit strategic drift in [implementing a strategy](/resources/oxfordaqa-a-level-business-implementing-a-strategy/)
-- Spot weak areas with [all free 10-minute diagnostics](/diagnostics/)
+- Spot weak areas with [all free short diagnostics](/diagnostics/)
 - Choose another topic from the [Business (9725) course hub](/boards/oxfordaqa/a-level/business/)
 - Tick off 3.4.6 on the [printable checklist](/checklists/oxfordaqa/a-level/business/)
 - [Book a free trial class](/trial/)

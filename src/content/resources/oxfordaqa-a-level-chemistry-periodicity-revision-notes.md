@@ -41,7 +41,7 @@ which explains every idea with worked examples. When these notes feel secure, mo
 [periodicity practice questions](/resources/oxfordaqa-a-level-chemistry-periodicity-practice/). The
 [course hub](/boards/oxfordaqa/a-level/chemistry/) links every other 9620 topic, and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) is there for marking off points as you go. A free
-[10-minute diagnostic](/diagnostics/) is a quick way to find gaps.
+[short diagnostic](/diagnostics/) is a quick way to find gaps.
 
 ## Words you must use precisely
 

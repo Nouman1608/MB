@@ -145,7 +145,7 @@ Give a balanced answer and end with a judgement. One-sided answers, or answers w
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-central-banks-and-monetary-policy-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-central-banks-and-monetary-policy/).
 - Tick off the topic on the [checklist](/checklists/aqa/a-level/economics/) and see the [course hub](/boards/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to check other topics.
+- Take the [free short diagnostics](/diagnostics/) to check other topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -217,7 +217,7 @@ start.
 - [Time and space study guide](/resources/ib-dp-language-a-literature-time-and-space/)
 - [Language A: Literature course hub](/boards/ib/ib-dp/language-a-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

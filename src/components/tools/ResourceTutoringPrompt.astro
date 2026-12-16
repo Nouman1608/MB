@@ -41,6 +41,7 @@
  * Atlantic/ (Cyprus, the Canaries, Madeira, the Azores, Iceland, the Faroes).
  */
 import { PRICING_TERMS, REGION_PRICING, formatFee } from '../../data/pricing';
+import Button from '../ui/Button.astro';
 import { site } from '../../data/site';
 import { whatsappHref as waLink } from '../../utils/contact/whatsapp';
 
@@ -78,6 +79,11 @@ interface Props {
    * the actions. The visitor's time zone still picks the local line, but
    * never reorders the two actions.
    */
+  /**
+   * December 2026: the tuition programme page for the course's qualification
+   * (utils/content/program-link.ts), linked in the box when given.
+   */
+  program?: { name: string; href: string };
   invite?: {
     heading: string;
     body: string;
@@ -88,7 +94,7 @@ interface Props {
     placement: 'bottom';
   };
 }
-const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle, invite } = Astro.props;
+const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle, invite, program } = Astro.props;
 
 // D-405 -- the UK line names GCSE/A Level, evening UK times and the set GBP group fee.
 const ukRow = REGION_PRICING.find((r) => r.region === 'United Kingdom');
@@ -122,9 +128,10 @@ const MARKET_LINKS = [
     Classes run live {formatPhrase}.{note}
   </p>
   <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
+    <Button href={trialHref} variant="highlight" data-cta="resource-trial-mid" data-prompt-action="trial">Book a free trial class</Button>
     <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-small text-ink-mute underline decoration-whatsapp underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
   </div>
+  {program && <p data-tutoring-program class="m-0 mt-3 text-small text-ink-mute">How {program.name} classes run: <a href={program.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {program.name} tutoring</a>.</p>}
   <slot />
 </aside>
 ) : invite ? (
@@ -132,7 +139,7 @@ const MARKET_LINKS = [
   <h2 id="tutoring-prompt-heading" class="m-0 text-title font-semibold leading-snug text-navy-800">{invite.heading}</h2>
   <p class="m-0 mt-3 max-w-[60ch] text-body leading-[1.6] text-ink-mute">{invite.body}</p>
   <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-    <a href={trialHref} data-cta={`checklist-trial-${invite.placement}`} data-resource-id={invite.resourceId} data-placement={invite.placement} class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">{invite.button}</a>
+    <Button href={trialHref} variant="highlight" data-cta={`checklist-trial-${invite.placement}`} data-resource-id={invite.resourceId} data-placement={invite.placement}>{invite.button}</Button>
     <a href={waLink(site.whatsapp.number, { text: invite.whatsappText })} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location={`checklist_whatsapp_${invite.placement}`} data-page-context={invite.resourceId} class="inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-whatsapp underline-offset-4 hover:text-teal-700">{invite.whatsappLabel}</a>
   </div>
   {MARKET_LINKS.filter((m) => m.local).map((m) => (
@@ -159,9 +166,10 @@ const MARKET_LINKS = [
     </p>
   ))}
   <div data-prompt-actions class="mt-5 flex flex-wrap items-center gap-3">
-    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
-    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-white">Ask on WhatsApp</a>
+    <Button href={trialHref} variant="highlight" data-cta="resource-trial-mid" data-prompt-action="trial">Book a free trial class</Button>
+    <Button href={whatsappHref} variant="secondary" target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp">Ask on WhatsApp</Button>
   </div>
+  {program && <p data-tutoring-program class="m-0 mt-3 text-small text-ink-mute">How {program.name} classes run: <a href={program.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {program.name} tutoring</a>.</p>}
   <slot />
   <p data-market-list class="m-0 mt-4 text-small leading-[1.6] text-ink-mute">
     Local fees and class times:{' '}
@@ -189,8 +197,9 @@ const MARKET_LINKS = [
   const marketForZone = (z: string): string | undefined =>
     ZONE_MARKET[z] ?? ((z.startsWith('Europe/') && !POUND_ZONES.has(z)) || EUROPE_EXTRA.has(z) ? 'europe' : undefined);
   const WHATSAPP_FIRST = new Set(['pakistan', 'uae', 'qatar', 'gulf', 'oman']);
-  const PRIMARY = 'bg-navy-800 text-ivory hover:bg-navy-700'.split(' ');
-  const SECONDARY = 'border border-navy-800 text-navy-800 hover:bg-white'.split(' ');
+  // The teal primary and secondary styles of the Button component (src/components/ui/Button.astro).
+  const PRIMARY = 'bg-teal-700 text-white hover:bg-teal-800 hover:text-white active:bg-navy-800'.split(' ');
+  const SECONDARY = 'border-2 border-teal-700 text-teal-700 hover:bg-teal-50 hover:text-teal-800 active:bg-teal-100'.split(' ');
 
   let zone = '';
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? ''; } catch { /* keep the static layout */ }
@@ -206,10 +215,9 @@ const MARKET_LINKS = [
     const trial = actions?.querySelector<HTMLElement>('[data-prompt-action="trial"]');
     const whatsapp = actions?.querySelector<HTMLElement>('[data-prompt-action="whatsapp"]');
     if (!actions || !trial || !whatsapp) return;
+    // WhatsApp goes first and becomes a solid teal button; the trial button stays gold.
     actions.prepend(whatsapp);
     whatsapp.classList.remove(...SECONDARY);
     whatsapp.classList.add(...PRIMARY);
-    trial.classList.remove(...PRIMARY);
-    trial.classList.add(...SECONDARY);
   });
 </script>

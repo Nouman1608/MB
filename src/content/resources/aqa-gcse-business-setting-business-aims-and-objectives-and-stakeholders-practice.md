@@ -136,7 +136,7 @@ Evaluate which plan Bramleigh Audio should follow. **[9]**
 - Re-read the [revision notes](/resources/aqa-gcse-business-setting-business-aims-and-objectives-and-stakeholders-revision-notes/) for anything you missed.
 - Review the explanations in the [study guide](/resources/aqa-gcse-business-setting-business-aims-and-objectives-and-stakeholders/).
 - Visit the [AQA GCSE Business hub](/boards/aqa/gcse/business/) and tick off sections in the [checklist](/checklists/aqa/gcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

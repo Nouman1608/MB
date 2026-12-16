@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 3.3.3 (Market structures and contestability), items 1 to 3, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics (YEC11) specification, Issue 2, June 2018. Unit 3, Business behaviour, is labelled IA2 and is compulsory for the full International Advanced Level only. The firms, markets and figures are made up for practice.
 
-Read the [study guide](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition/) first and keep the [revision notes](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition-revision-notes/) beside you. Hub: [Edexcel A Level Economics](/boards/edexcel/a-level/economics/). Checklist: [printable checklist](/checklists/edexcel/a-level/economics/). Diagnostics: [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition/) first and keep the [revision notes](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition-revision-notes/) beside you. Hub: [Edexcel A Level Economics](/boards/edexcel/a-level/economics/). Checklist: [printable checklist](/checklists/edexcel/a-level/economics/). Diagnostics: [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -161,7 +161,7 @@ They earn normal profit, with no supernormal profit. Describing long-run profit 
 
 - Condense the topic with the [revision notes](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition-revision-notes/) or reread the [study guide](/resources/edexcel-ial-economics-efficiency-concentration-ratios-and-perfect-competition/).
 - Open the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) and the [printable checklist](/checklists/edexcel/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

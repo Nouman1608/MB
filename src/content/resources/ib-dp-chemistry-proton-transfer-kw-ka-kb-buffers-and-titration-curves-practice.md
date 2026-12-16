@@ -154,7 +154,7 @@ Data for every question: all solutions are at 298 K, where Kw = 1.00 × 10⁻¹�
 - [Proton transfer study guide](/resources/ib-dp-chemistry-proton-transfer-kw-ka-kb-buffers-and-titration-curves/)
 - [All DP Chemistry units on the hub](/boards/ib/ib-dp/chemistry/)
 - [DP Chemistry topic checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

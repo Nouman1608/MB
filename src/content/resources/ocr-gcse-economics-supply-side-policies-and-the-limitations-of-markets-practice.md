@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 3.7 and 3.8 of the OCR GCSE (9-1) Economics (J205) specification, Version 2.0 (June 2026): supply side policies, externalities and government correction. The specification is untiered. All countries, firms and figures are invented and illustrative.
 
-Related pages: [study guide](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets/), [revision notes](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-revision-notes/), the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/), the [printable checklist](/checklists/ocr/gcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [study guide](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets/), [revision notes](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-revision-notes/), the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/), the [printable checklist](/checklists/ocr/gcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -161,7 +161,7 @@ Explain how the policy raises productive capacity, then show which objective it 
 
 - Read the [revision notes](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets-revision-notes/) and the [study guide](/resources/ocr-gcse-economics-supply-side-policies-and-the-limitations-of-markets/).
 - Visit the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) and the [printable checklist](/checklists/ocr/gcse/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Ready for lessons? [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide teaches the structure of the nucleus, isotopes and decay equations for OCR GCSE Physics A (Gateway Science, J249), using the specification Version 5.0 (July 2026). It covers learning outcomes P6.1a to P6.1g of topic P6.1 Radioactive emissions. No statement in this group is printed in bold in the specification, so each is open to both Foundation and Higher Tier candidates. The other outcomes in P6.1 (ionisation and changes in electron energy levels, half-life and the penetrating power of each emission) are taught on separate pages and are not repeated here.
 
-Related pages: [revision notes](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-revision-notes/) and [practice questions](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-practice/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/). For the atom itself, see [atomic model, atomic size and density](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density/).
+Related pages: [revision notes](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-revision-notes/) and [practice questions](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-practice/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/). For the atom itself, see [atomic model, atomic size and density](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density/).
 
 ## What this unit covers
 

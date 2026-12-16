@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes condense sections 10.05d (sine rule) and 10.05e (cosine rule) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), together with the area formula ½ab sin C from 10.03a. All of it is **Higher tier only**: it appears only in the Higher tier column of the specification. For full explanations and longer worked examples, read the [study guide](/resources/ocr-gcse-mathematics-sine-rule-and-cosine-rule/).
 
-Related links: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [practice set](/resources/ocr-gcse-mathematics-sine-rule-and-cosine-rule-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Related links: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [practice set](/resources/ocr-gcse-mathematics-sine-rule-and-cosine-rule-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## Labels
 

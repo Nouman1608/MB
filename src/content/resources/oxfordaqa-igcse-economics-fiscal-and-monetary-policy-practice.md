@@ -138,7 +138,7 @@ Evaluate which policy the government should choose. **[8]**
 - Check recall with the [revision notes](/resources/oxfordaqa-igcse-economics-fiscal-and-monetary-policy-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-economics-fiscal-and-monetary-policy/).
 - Go to the [course hub](/boards/oxfordaqa/igcse/economics/) and the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

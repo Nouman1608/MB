@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows the OCR A Level Economics (H460) specification, Version 3.0 (June 2026), for first assessment in 2021. It covers two topics in Component 1 (Microeconomics) under the area of study "Market failure and government intervention": "Alternative methods of government intervention" and "Government failure". All figures are invented; the countries are fictional.
 
-Links: [revision notes](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-revision-notes/), [practice questions](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-practice/), [OCR economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/), [free 10-minute diagnostics](/diagnostics/). For the market failures themselves, see [information failure, merit and demerit goods, public goods and inequity](/resources/ocr-a-level-economics-information-failure-merit-and-demerit-goods-public/).
+Links: [revision notes](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-revision-notes/), [practice questions](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-practice/), [OCR economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/), [free short diagnostics](/diagnostics/). For the market failures themselves, see [information failure, merit and demerit goods, public goods and inequity](/resources/ocr-a-level-economics-information-failure-merit-and-demerit-goods-public/).
 
 ## What you must be able to do
 

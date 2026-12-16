@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions are aligned to the OCR GCSE (9-1) Gateway Science Physics A specification (J249), Version 5.0, July 2026, first assessment in 2018. They cover statements P8.1a to P8.1e, none of which is Higher Tier only. Where a question needs g, use 9.8 m/s².
 
-Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [study guide](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances/), [revision notes](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [study guide](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances/), [revision notes](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -131,7 +131,7 @@ Links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](
 - Revise with the [revision notes](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-revision-notes/).
 - Re-read the [study guide](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

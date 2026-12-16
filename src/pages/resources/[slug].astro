@@ -39,6 +39,7 @@ import { faqNode } from '../../utils/schema/faq';
 import { extractFaq } from '../../utils/content/faq-extract';
 import EditionNotice from '../../components/academic/EditionNotice.astro';
 import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
+import { programLinkFor } from '../../utils/content/program-link';
 import DedupeLinks from '../../components/content/DedupeLinks.astro';
 import { normaliseHref } from '../../utils/content/dedupe-links';
 import { isIbPage } from '../../components/ib/trademark';
@@ -524,7 +525,7 @@ const headerTrialHref = classesAvailable ? studyHeader(courseTrialHref) : undefi
   <Section surface="white">
     <Container>
       <EditionNotice syllabuses={officialSyllabuses} series={d.syllabusSeries} class="mb-8" />
-      <div class="resource-content max-w-[68ch] text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
+      <div data-whatsapp-fab-hide class="resource-content max-w-measure text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
         <DedupeLinks covered={chromeHrefs}><Content /></DedupeLinks>
       </div>
 
@@ -536,7 +537,7 @@ const headerTrialHref = classesAvailable ? studyHeader(courseTrialHref) : undefi
       {classesAvailable && (
         <ResourceTutoringPrompt
           compact
-          class="mt-12 max-w-[68ch]"
+          class="mt-12 max-w-measure"
           label={taughtCourseLabel ?? (studyLabel || subject?.data.title || 'this subject')}
           trialHref={courseTrialHref}
           formatPhrase={formatPhrase}
@@ -546,6 +547,7 @@ const headerTrialHref = classesAvailable ? studyHeader(courseTrialHref) : undefi
           subjectName={alignedSubjectName}
           whatsappInterest={whatsappInterest}
           pageTitle={d.title}
+          program={programLinkFor(taughtCourse?.qualificationSlug ?? programSlug)}
         >
             {subjectTeachers.length > 0 && (
               <div data-testid="subject-teachers" class="mt-6">

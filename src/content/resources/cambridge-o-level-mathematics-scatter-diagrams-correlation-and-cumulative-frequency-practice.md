@@ -188,7 +188,7 @@ Using a line of best fit far outside the range of the data is unreliable, so eit
 
 - Revise with the [revision notes](/resources/cambridge-o-level-mathematics-scatter-diagrams-correlation-and-cumulative-frequency-revision-notes/) and the [study guide](/resources/cambridge-o-level-mathematics-scatter-diagrams-correlation-and-cumulative-frequency/).
 - Return to the [O Level Mathematics hub](/boards/cambridge/o-level/mathematics/) and tick off the [printable checklist](/checklists/cambridge/o-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) if you want help with any of this.
 
 ## Official syllabus

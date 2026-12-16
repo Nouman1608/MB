@@ -249,7 +249,7 @@ Give the relevant factors and then a clear final recommendation supported by the
 - [Study guide](/resources/aqa-a-level-accounting-marginal-costing/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [Printable checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

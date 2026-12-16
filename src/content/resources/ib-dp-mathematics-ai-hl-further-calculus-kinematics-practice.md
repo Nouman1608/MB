@@ -184,7 +184,7 @@ Learn the methods first in the [study guide](/resources/ib-dp-mathematics-ai-hl-
 - Plan revision with [AI exam preparation](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/)
 - See the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/)
 - Tick off topics on the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

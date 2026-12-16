@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense topic B.3 (Gas laws) of the IB *Physics guide*, first assessment 2025, for Standard Level and Higher Level. The guide adds nothing extra for Higher Level in this topic. For full explanations and the derivations, use the [study guide](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory/).
 
-Then test yourself with the [practice questions](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-practice/). Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For the molecular model and temperature scales, see [the B.1 guide](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and/). If you are not sure where you stand, take the [free 10-minute diagnostics](/diagnostics/).
+Then test yourself with the [practice questions](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-practice/). Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For the molecular model and temperature scales, see [the B.1 guide](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and/). If you are not sure where you stand, take the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

@@ -147,7 +147,7 @@ These questions cover section 3.1.4 (Production, costs, revenue and profit) of T
 
 - Revise from the [revision notes](/resources/oxfordaqa-igcse-economics-costs-revenue-profit-productivity-and-economies-of-revision-notes/) and read the [study guide](/resources/oxfordaqa-igcse-economics-costs-revenue-profit-productivity-and-economies-of/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/economics/) and the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

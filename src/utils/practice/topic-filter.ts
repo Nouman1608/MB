@@ -6,7 +6,7 @@
  *   - a subtopic key exactly as the question bank carries it
  *     (`{topicSlug}/{subtopicSlug}`, ClientQuestion.topics[].key), or
  *   - a topic slug (`{topicSlug}`), matching every subtopic of that topic --
- *     the level the 10-minute diagnostics report results at.
+ *     the level the diagnostics report results at.
  * Only keys that occur in the code's own bank are valid; anything else is
  * ignored and the page shows the whole bank.
  *
@@ -123,7 +123,7 @@ export function retestPath(code: string, key: string, opts: { coreOnly?: boolean
 export const RETEST_MIN_QUESTIONS = 2;
 
 /**
- * M9 (27 Sep 2026) -- the topic a 10-minute diagnostic reports a question
+ * M9 (27 Sep 2026) -- the topic a diagnostic reports a question
  * under (its result line, recommendations and "Retest this topic" link).
  *
  * A question's topic tags are its practice FILE's syllabusTopics, so a file

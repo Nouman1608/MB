@@ -238,7 +238,7 @@ A visible working lets a profit figure carried forward from an earlier part be f
 - Re-read the [study guide](/resources/aqa-a-level-accounting-limited-company-accounts/) for any area you found weak.
 - Revisit [sole trader adjustments](/resources/aqa-a-level-accounting-preparation-of-financial-statements-of-sole-traders/) if adjustments cost you marks.
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/) and [7127 checklist](/checklists/aqa/a-level/accounting/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

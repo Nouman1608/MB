@@ -123,7 +123,7 @@ Recommend whether Mossgrave Dairy should accept the farmers' request and raise i
 
 - Review the [revision notes](/resources/ib-dp-business-management-stakeholders-revision-notes/) and the [study guide](/resources/ib-dp-business-management-stakeholders/).
 - Go to the [course hub](/boards/ib/ib-dp/business/) and the [checklist](/checklists/ib/ib-dp/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

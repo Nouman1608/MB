@@ -133,7 +133,7 @@ Evaluate which option Quarrington Lodges should choose to improve motivation. **
 
 - Revisit the [revision notes](/resources/ib-dp-business-management-motivation-and-demotivation-revision-notes/) and the [study guide](/resources/ib-dp-business-management-motivation-and-demotivation/).
 - Open the [Business Management hub](/boards/ib/ib-dp/business/) and tick off topics on the [printable checklist](/checklists/ib/ib-dp/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

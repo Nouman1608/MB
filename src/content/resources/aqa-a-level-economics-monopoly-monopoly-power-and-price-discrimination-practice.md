@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the Monopoly and monopoly power and Price discrimination sub-sections of the AQA A-level Economics specification (7136, version 1.3, 29 June 2022), numbered 3.1.5 on the AQA website. All firms, markets and figures are invented. Learn the content from the [study guide](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination/) and the [revision notes](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination-revision-notes/). Course pages: [AQA A-level Economics hub](/boards/aqa/a-level/economics/), [printable checklist](/checklists/aqa/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions follow the Monopoly and monopoly power and Price discrimination sub-sections of the AQA A-level Economics specification (7136, version 1.3, 29 June 2022), numbered 3.1.5 on the AQA website. All firms, markets and figures are invented. Learn the content from the [study guide](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination/) and the [revision notes](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination-revision-notes/). Course pages: [AQA A-level Economics hub](/boards/aqa/a-level/economics/), [printable checklist](/checklists/aqa/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -158,7 +158,7 @@ Not always for every group. Weigh the effects on each group of customers, since 
 
 - Revise with the [revision notes](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination-revision-notes/) and re-read the [study guide](/resources/aqa-a-level-economics-monopoly-monopoly-power-and-price-discrimination/).
 - Tick off the topic on the [printable checklist](/checklists/aqa/a-level/economics/) and see the [AQA A-level Economics hub](/boards/aqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

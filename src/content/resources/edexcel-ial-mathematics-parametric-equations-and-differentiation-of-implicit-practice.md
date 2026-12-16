@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover Pearson Edexcel International Advanced Level Mathematics (Specification Issue 3, April 2019), unit P4 sections 3.1, 5.1 and 5.2. P4 is compulsory for IAL Mathematics and Pure Mathematics and has no IAS weighting. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit/) and the [revision notes](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit-revision-notes/). See also the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover Pearson Edexcel International Advanced Level Mathematics (Specification Issue 3, April 2019), unit P4 sections 3.1, 5.1 and 5.2. P4 is compulsory for IAL Mathematics and Pure Mathematics and has no IAS weighting. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit/) and the [revision notes](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit-revision-notes/). See also the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -157,7 +157,7 @@ Write the rate as a negative multiple, for example dM/dt = −kM with k > 0 for 
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit/) for any question you found hard.
 - Use the [revision notes](/resources/edexcel-ial-mathematics-parametric-equations-and-differentiation-of-implicit-revision-notes/) for the self-test.
 - Tick progress on the [printable checklist](/checklists/edexcel/a-level/mathematics/) and see the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) for help with this unit.
 
 ## Official syllabus

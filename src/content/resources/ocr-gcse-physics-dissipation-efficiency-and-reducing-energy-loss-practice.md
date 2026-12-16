@@ -147,7 +147,7 @@ No. Insulation slows down energy transfer; it does not stop it. Writing that ins
 - Revise with the [revision notes](/resources/ocr-gcse-physics-dissipation-efficiency-and-reducing-energy-loss-revision-notes/).
 - Re-read the [study guide](/resources/ocr-gcse-physics-dissipation-efficiency-and-reducing-energy-loss/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off the [checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Ready for more help? [Book a free trial class](/trial/).
 
 ## Official syllabus

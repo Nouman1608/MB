@@ -158,7 +158,7 @@ These questions cover statements 7.1 to 7.8 (aerobic and anaerobic respiration, 
 - [Study guide](/resources/edexcel-ial-biology-aerobic-and-anaerobic-respiration/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

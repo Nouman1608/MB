@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They condense sub-topic 2.9, public goods (SL and HL), and sub-topic 2.10, asymmetric information (**HL only**). For full explanations, read the [study guide](/resources/ib-dp-economics-public-goods-and-asymmetric-information/), then test yourself with the [practice set](/resources/ib-dp-economics-public-goods-and-asymmetric-information-practice/).
 
-Course links: the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [10-minute diagnostics](/diagnostics/). Related units: [the role of government](/resources/ib-dp-economics-role-of-government-in-microeconomics/) and [externalities](/resources/ib-dp-economics-externalities-and-common-pool-resources/). Every name and figure in the examples is made up.
+Course links: the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [short diagnostics](/diagnostics/). Related units: [the role of government](/resources/ib-dp-economics-role-of-government-in-microeconomics/) and [externalities](/resources/ib-dp-economics-externalities-and-common-pool-resources/). Every name and figure in the examples is made up.
 
 ## Definitions to know cold
 

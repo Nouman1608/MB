@@ -276,7 +276,7 @@ Higher tier reminder: a 6% rise then a 6% fall gives 1.06 × 0.94 = 0.9964, an o
 - Leaving a map distance in cm when the question asks for km.
 - (Higher tier only) Adding successive percentage changes instead of multiplying the multipliers.
 
-When you are ready, work through the [practice questions](/resources/edexcel-igcse-maths-4ma1-percentages-ratio-and-proportion-practice/), which have full mark schemes, and the [topic 1 practice questions](/resources/edexcel-igcse-mathematics-number-practice/) for wider number work. The free [10-minute diagnostics](/diagnostics/) help you find other weak spots.
+When you are ready, work through the [practice questions](/resources/edexcel-igcse-maths-4ma1-percentages-ratio-and-proportion-practice/), which have full mark schemes, and the [topic 1 practice questions](/resources/edexcel-igcse-mathematics-number-practice/) for wider number work. The free [short diagnostics](/diagnostics/) help you find other weak spots.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/edexcel-igcse-maths-4ma1-percentages-ratio-and-proportion--06-compound-interest-years.webp" width="900" height="870" alt="Bars show the interest earned each year on £5000 at 4%: £200, £208 and £216.32. The extra over £200 is interest on earlier interest. The total is £5624.32, an interest of £624.32, compared with £600 simple." loading="lazy">

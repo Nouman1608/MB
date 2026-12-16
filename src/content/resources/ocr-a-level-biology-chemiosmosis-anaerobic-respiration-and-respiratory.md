@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide is aligned to the OCR Level 3 Advanced GCE in Biology A (H420) specification, Version 4.1 (April 2026), for first assessment in 2025. It covers section 5.2.2 Respiration, learning outcomes (h) to (l): the chemiosmotic theory, anaerobic respiration in eukaryotes, the energy values of respiratory substrates, the respiratory quotient and respirometer practicals.
 
-Links: [course hub](/boards/ocr/a-level/biology/), [printable checklist](/checklists/ocr/a-level/biology/). Next, use the [revision notes](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-revision-notes/), the [practice questions](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/ocr/a-level/biology/), [printable checklist](/checklists/ocr/a-level/biology/). Next, use the [revision notes](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-revision-notes/), the [practice questions](/resources/ocr-a-level-biology-chemiosmosis-anaerobic-respiration-and-respiratory-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

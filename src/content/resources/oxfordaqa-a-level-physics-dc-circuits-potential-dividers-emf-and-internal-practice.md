@@ -162,7 +162,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-dc-circuits-potentia
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-dc-circuits-potential-dividers-emf-and-internal-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-dc-circuits-potential-dividers-emf-and-internal/).
 - Open the [course page](/boards/oxfordaqa/a-level/physics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

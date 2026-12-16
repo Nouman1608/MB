@@ -167,7 +167,7 @@ These questions cover IB Diploma Programme Biology D4.2 Stability and change (D4
 - [Study guide](/resources/ib-dp-biology-stability-and-change-in-ecosystems-keystone-species/)
 - [IB DP Biology hub](/boards/ib/ib-dp/biology/)
 - [Printable checklist](/checklists/ib/ib-dp/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

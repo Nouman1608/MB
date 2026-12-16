@@ -167,7 +167,7 @@ Study first with the [study guide](/resources/ib-myp-design-sustainable-and-ethi
 - [Study guide](/resources/ib-myp-design-sustainable-and-ethical-design/)
 - [IB MYP Design course hub](/boards/ib/ib-myp/myp-design/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

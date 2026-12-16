@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 19, Relationships of organisms with one another and with the environment, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every learning outcome in sections 19.1 to 19.5. The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env/) and the [revision notes](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics; the [free 10-minute diagnostics](/diagnostics/) show what to revise next.
+Revise first with the [study guide](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env/) and the [revision notes](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics; the [free short diagnostics](/diagnostics/) show what to revise next.
 
 ## Questions
 
@@ -194,7 +194,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-relationship
 - [Study guide for this topic](/resources/o-level-biology-5090-relationships-of-organisms-with-one-another-and-with-the-env/)
 - [Cambridge O Level Biology course hub](/boards/cambridge/o-level/biology/)
 - [Printable checklist](/checklists/cambridge/o-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

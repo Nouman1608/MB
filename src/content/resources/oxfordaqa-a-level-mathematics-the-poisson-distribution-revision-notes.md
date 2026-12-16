@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes condense section S2.1 (Poisson distribution) of the OxfordAQA International AS and A-level Mathematics specification (9660), Version 5.2. Per the specification this belongs to International A-level (A2) Unit S2 (Statistics) and is not examined at International AS. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-poisson-distribution/).
 
-Related pages: the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [practice questions](/resources/oxfordaqa-a-level-mathematics-the-poisson-distribution-practice/), the [Bernoulli and binomial revision notes](/resources/oxfordaqa-a-level-mathematics-bernoulli-binomial-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [practice questions](/resources/oxfordaqa-a-level-mathematics-the-poisson-distribution-practice/), the [Bernoulli and binomial revision notes](/resources/oxfordaqa-a-level-mathematics-bernoulli-binomial-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

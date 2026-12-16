@@ -137,7 +137,7 @@ These questions cover **operations management** for AQA AS-Level Business (7137)
 
 - Revise with the [operations management revision notes](/resources/aqa-as-level-business-operations-management-revision-notes/) and the [study guide](/resources/aqa-as-level-business-operations-management/).
 - See the [AQA AS Business hub](/boards/aqa/as-level/business/) and the [printable checklist](/checklists/aqa/as-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

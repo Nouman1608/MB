@@ -302,7 +302,7 @@ Base case `n == 1` returns the first value [1]; recursive call on `n - 1` [1]; c
 - [Study guide](/resources/oxfordaqa-a-level-computer-science-object-oriented-and-additional-programming/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

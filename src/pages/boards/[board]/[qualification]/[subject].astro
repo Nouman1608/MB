@@ -61,6 +61,8 @@ import { teachersForSubjectTitle } from '../../../../utils/content/subject-teach
 import { ONE_TO_ONE_ONLY_PRICING, isOneToOneOnlyCourse, formatFee } from '../../../../data/pricing';
 import { hubLibraryLink } from '../../../../utils/past-papers/library';
 import IbTrademarkNote from '../../../../components/ib/IbTrademarkNote.astro';
+import { programLinkFor } from '../../../../utils/content/program-link';
+import { syllabusCodePageFor } from '../../../../utils/academic/syllabus-code-pages';
 
 export async function getStaticPaths() {
   return activeOnly().map((c) => ({
@@ -94,7 +96,7 @@ const checklistHref = checklistVersion && checklistVersion.status === 'current'
 // otherwise produce a real count here with no page to link to, a
 // broken link caught by audit-internal-links.mjs during verification.
 const practiceCount = syllabus && isFlagshipCode(syllabus.code) ? practiceQuestionsForCode(syllabus.code).length : 0;
-// D-319: link the free 10-minute diagnostic(s) for this syllabus, when any exist.
+// D-319: link the free diagnostic(s) for this syllabus, when any exist.
 const hubDiagnostics = syllabus && practiceCount > 0 ? diagnosticsForCode(syllabus.code) : [];
 // D-444: the course's flashcard deck, when one exists, and per-topic links into it.
 const hubDeck = deckFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
@@ -575,6 +577,11 @@ const sampleResources = tuitionPage
   : [];
 
 const classesOffered = offersClasses(c);
+// December 2026: the tuition programme this course belongs to (/programs/<id>/), linked
+// from "About this course" when classes are offered; the programme page links back.
+const hubProgram = classesOffered ? programLinkFor(c.qualificationSlug) : undefined;
+// December 2026: the short /syllabus/<CODE>/ page for this course's code, when it has one.
+const codePage = syllabusCodePageFor(c);
 // D-334 -- teachers of this subject who teach this board (owner answers, D-333). Shown in
 // the at-a-glance box on course hubs without a full tuition section (TuitionPanel has its own).
 const hubTeachers = classesOffered && !tuitionPage ? await teachersForSubjectTitle(subjectEntry?.data.title, 4, [c.boardSlug]) : [];
@@ -647,7 +654,9 @@ const jsonLd = [
       moves nothing; it only makes the touch height about 44px (it was 16px). */}
   <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-small">
     {syllabus && (
-      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Syllabus </dt><dd class="m-0 inline text-ink-mute">{syllabus.code}</dd></div>
+      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Syllabus </dt><dd class="m-0 inline text-ink-mute">{codePage
+        ? <a href={codePage.path} data-code-page class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{syllabus.code}</a>
+        : syllabus.code}</dd></div>
     )}
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Board </dt><dd class="m-0 inline text-ink-mute"><a href={boardPath(c.boardSlug)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{c.board}</a></dd></div>
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Qualification </dt><dd class="m-0 inline text-ink-mute"><a href={levelPath(c.qualificationSlug)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700 max-sm:py-3.5">{c.qualification}</a></dd></div>
@@ -726,6 +735,9 @@ const jsonLd = [
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Qualification</dt><dd class="m-0 mt-1 text-ink">{boardQualPhrase} {c.subject}</dd></div>
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Spec code</dt><dd class="m-0 mt-1 text-ink">{syllabus?.code ?? 'Being verified'}</dd></div>
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Does Marlbridge teach it?</dt><dd class="m-0 mt-1 text-ink">{classesOffered ? (tuitionPage ? <>Yes — <a href="#tuition" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">teachers, fees and a free trial</a></> : <>Yes{oneToOneOnly && <>, one-to-one only ({ONE_TO_ONE_ONLY_PRICING.symbol} {formatFee(ONE_TO_ONE_ONLY_PRICING.perClass, ONE_TO_ONE_ONLY_PRICING.currency)} per class; <a href={`${routes.pricing}#one-to-one-only`} class="underline decoration-rule underline-offset-2">other currencies</a>)</>} — <a href={hubTrialHref} data-cta="hub-trial-glance" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">request a free trial class</a></>) : 'Not at the moment — free study resources only'}</dd></div>
+        {hubProgram && (
+          <div class="m-0" data-hub-program><dt class="m-0 mb-label text-teal-700">Tuition programme</dt><dd class="m-0 mt-1 text-ink"><a href={hubProgram.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Marlbridge {hubProgram.name} tutoring: how classes run</a></dd></div>
+        )}
         {hubTeachers.length > 0 && (
           <div class="m-0" data-testid="hub-teachers"><dt class="m-0 mb-label text-teal-700">Who teaches it?</dt><dd class="m-0 mt-1 text-ink">{hubTeachers.map((t, i) => <>{i > 0 && ' · '}<a href={routes.author(t.id)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{t.data.name}</a></>)}</dd></div>
         )}
@@ -751,7 +763,7 @@ const jsonLd = [
           <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free practice questions?</dt><dd class="m-0 mt-1 text-ink">Yes — <a href={`/practice/${syllabus!.code}/`} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{practiceCount} self-check questions</a></dd></div>
         )}
         {hubDiagnostics.length > 0 && (
-          <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free 10-minute diagnostic?</dt><dd class="m-0 mt-1 text-ink">Yes — {hubDiagnostics.map((d, i) => <>{i > 0 && ' · '}<a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.scopeLabel}</a></>)}</dd></div>
+          <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free diagnostic?</dt><dd class="m-0 mt-1 text-ink">Yes — {hubDiagnostics.map((d, i) => <>{i > 0 && ' · '}<a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.scopeLabel}</a> (about {d.minutes} minutes)</>)}</dd></div>
         )}
       </dl>
       <p class="m-0 mt-6 text-label text-ink-mute">

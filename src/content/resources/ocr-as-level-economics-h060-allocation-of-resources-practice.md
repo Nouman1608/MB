@@ -159,7 +159,7 @@ D: The rationing function of price.
 
 - Revisit the [allocation of resources study guide](/resources/ocr-as-level-economics-h060-allocation-of-resources/).
 - Recap with the [allocation of resources revision notes](/resources/ocr-as-level-economics-h060-allocation-of-resources-revision-notes/).
-- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/).
+- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

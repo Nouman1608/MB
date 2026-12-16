@@ -189,7 +189,7 @@ Nuclei in 1.0 kg = 6.02 × 10²³/0.235 = 2.56 × 10²⁴ [1]
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-physics-nuclear-radius-mass-energy-and-binding-energy/) and the [revision notes](/resources/oxfordaqa-a-level-physics-nuclear-radius-mass-energy-and-binding-energy-revision-notes/).
 - Use the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

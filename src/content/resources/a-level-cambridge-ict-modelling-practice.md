@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 9, Modelling**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), section 9.1 Modelling and simulations. Topic 9 is an **AS Level** topic. Paper 1 (Theory) questions are based on sections 1–11 and Paper 2 (Practical) tasks on sections 8–11. Every question here can be answered on paper; the spreadsheet questions practise the thinking behind the practical skills.
 
-Learn the content first in the [Modelling study guide](/resources/a-level-cambridge-ict-modelling/) and the [Modelling revision notes](/resources/a-level-cambridge-ict-modelling-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [Modelling study guide](/resources/a-level-cambridge-ict-modelling/) and the [Modelling revision notes](/resources/a-level-cambridge-ict-modelling-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 The answers show one acceptable set of points with a [1] for each creditworthy point. They are indicative marking written for this practice set, not official mark schemes; other valid points would also earn credit.
 
@@ -162,7 +162,7 @@ Conclusion, e.g. valuable for practice but real flying hours are still needed [1
 - [Monitoring and Control practice questions](/resources/a-level-ict-monitoring-control-practice/)
 - [Cambridge A Level ICT course hub](/boards/cambridge/a-level/ict/)
 - [9626 printable checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

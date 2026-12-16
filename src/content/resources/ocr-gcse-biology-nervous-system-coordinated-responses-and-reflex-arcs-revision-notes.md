@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes are aligned to the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. They cover B3.1a, B3.1b and B3.1c. No statement here is marked Higher Tier only. For full explanations, read the [study guide](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs/), then test yourself with the [practice questions](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-practice/).
 
-Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [10-minute diagnostics](/diagnostics/) to find weak spots.
+Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [short diagnostics](/diagnostics/) to find weak spots.
 
 ## Key terms
 

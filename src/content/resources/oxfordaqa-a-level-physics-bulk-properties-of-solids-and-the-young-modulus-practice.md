@@ -160,7 +160,7 @@ These questions follow sections 3.2.9 and 3.2.10 of the OxfordAQA International 
 
 - Revise from the [revision notes](/resources/oxfordaqa-a-level-physics-bulk-properties-of-solids-and-the-young-modulus-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-bulk-properties-of-solids-and-the-young-modulus/).
 - Tick off topics on the [checklist](/checklists/oxfordaqa/a-level/physics/) and visit the [course hub](/boards/oxfordaqa/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

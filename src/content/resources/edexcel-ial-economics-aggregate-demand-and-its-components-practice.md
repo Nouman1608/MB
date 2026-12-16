@@ -143,7 +143,7 @@ Name the factor the outcome depends on, such as spare capacity, confidence or th
 
 - Review the [revision notes](/resources/edexcel-ial-economics-aggregate-demand-and-its-components-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-aggregate-demand-and-its-components/).
 - Return to the [course hub](/boards/edexcel/a-level/economics/) and the [checklist](/checklists/edexcel/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

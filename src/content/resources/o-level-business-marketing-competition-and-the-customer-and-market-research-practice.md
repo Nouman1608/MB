@@ -156,7 +156,7 @@ Make sure the two points are genuinely different ideas. Two versions of the same
 - Revisit the [revision notes](/resources/o-level-business-marketing-competition-and-the-customer-and-market-research-revision-notes/) for any question you lost marks on.
 - Re-read the [study guide](/resources/o-level-business-marketing-competition-and-the-customer-and-market-research/) for the worked examples.
 - Tick off sections on the [printable checklist](/checklists/cambridge/o-level/business/) and return to the [course hub](/boards/cambridge/o-level/business/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

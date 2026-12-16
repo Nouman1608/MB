@@ -171,7 +171,7 @@ If the sine rule gives B, the other possibility is 180° − B. Keep it only if 
 - Go back over the [revision notes](/resources/ocr-a-level-mathematics-trigonometric-ratios-triangle-rules-small-angles-revision-notes/) for any weak topics.
 - Reread the [study guide](/resources/ocr-a-level-mathematics-trigonometric-ratios-triangle-rules-small-angles/) where an answer surprised you.
 - Hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/), plus the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

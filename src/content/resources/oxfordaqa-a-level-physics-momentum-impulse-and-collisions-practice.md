@@ -148,7 +148,7 @@ These questions follow section 3.2.6 (Momentum) of the OxfordAQA International A
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-momentum-impulse-and-collisions-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-physics-momentum-impulse-and-collisions/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and visit the [course hub](/boards/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to check what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to check what to revise next.
 - [Book a free trial class](/trial/) if you want help with any of these questions.
 
 ## Frequently asked questions

@@ -183,7 +183,7 @@ victory" (Sura 48) [2].
 
 ## How is this topic examined?
 
-The life and teachings of Hazrat Muhammad (pbuh) is examined in OxfordAQA 9237 Paper 2, Section A (25 marks). Each section has short questions worth 1, 2, 4 and 6 marks, building to an extended response worth 12 marks that is linked to a set passage. Learn the Arabic terms and their meanings for the short items, and for the 12-mark answer plan two or three developed points that quote or refer to the passage and reach a judgement.
+The life and teachings of Hazrat Muhammad (pbuh) is examined in OxfordAQA 9237 Paper 2, Section A (25 marks). Each section has short questions worth 1, 2, 4 and 6 marks, building to an extended response worth 12 marks that is linked to a set passage. Learn the Arabic terms and their meanings for the short items, and for the 12-mark answer, which asks you to examine why a statement is significant for Muslims, plan two or three developed points of significance that quote or refer to the passage.
 
 ## Frequently asked questions
 

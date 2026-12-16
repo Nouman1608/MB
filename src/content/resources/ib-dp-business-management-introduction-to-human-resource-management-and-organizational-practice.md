@@ -125,7 +125,7 @@ Evaluate the appropriateness of this proposal. **[10]**
 - Revise terms in the [revision notes](/resources/ib-dp-business-management-introduction-to-human-resource-management-and-organizational-revision-notes/).
 - Re-read explanations in the [study guide](/resources/ib-dp-business-management-introduction-to-human-resource-management-and-organizational/).
 - Return to the [course page](/boards/ib/ib-dp/business/) and tick the [checklist](/checklists/ib/ib-dp/business/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

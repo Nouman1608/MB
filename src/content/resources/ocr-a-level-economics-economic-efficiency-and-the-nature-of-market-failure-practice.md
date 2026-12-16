@@ -152,7 +152,7 @@ These questions cover Productive and allocative efficiency, Market failure and E
 
 - Review the [revision notes](/resources/ocr-a-level-economics-economic-efficiency-and-the-nature-of-market-failure-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-economic-efficiency-and-the-nature-of-market-failure/)
 - Course hub: [OCR A Level Economics](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/)
-- Take [all free 10-minute diagnostics](/diagnostics/)
+- Take [all free short diagnostics](/diagnostics/)
 - Ready for a lesson? [Book a free trial class](/trial/)
 
 ## Frequently asked questions

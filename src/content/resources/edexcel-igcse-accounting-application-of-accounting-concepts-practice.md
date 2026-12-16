@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover section 5.1, Application of accounting concepts, in Topic 5 of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The six concepts are consistency, prudence, accruals, materiality, money measurement and business entity. Amounts are in dollars, written without a currency sign. 
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Teaching is in the [study guide](/resources/edexcel-igcse-accounting-application-of-accounting-concepts/) and the [revision notes](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Teaching is in the [study guide](/resources/edexcel-igcse-accounting-application-of-accounting-concepts/) and the [revision notes](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-revision-notes/).
 
 ## Questions
 
@@ -166,7 +166,7 @@ For each item, name the concept and state the effect on profit. Then calculate a
 - Revisit the [study guide](/resources/edexcel-igcse-accounting-application-of-accounting-concepts/) for any concept you missed.
 - Condense your learning with the [revision notes](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-revision-notes/).
 - Browse the [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/) and the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

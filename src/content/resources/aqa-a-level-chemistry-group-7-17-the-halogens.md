@@ -35,7 +35,7 @@ For quick recall, use the [halogens revision notes](/resources/aqa-a-level-chemi
 To test yourself, try the [halogens practice questions](/resources/aqa-a-level-chemistry-group-7-17-the-halogens-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Oxidation states and half-equations
+[free short diagnostics](/diagnostics/) show where your gaps are. Oxidation states and half-equations
 are taught in [oxidation, reduction and redox equations](/resources/aqa-a-level-chemistry-oxidation-reduction-and-redox-equations/),
 and van der Waals forces in [bonding](/resources/aqa-a-level-chemistry-bonding/).
 

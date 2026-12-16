@@ -28,7 +28,7 @@ featured: false
 
 These notes condense section **2.1 Algebra** of topic 2, Pure Mathematics 2, in the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). The content is examined on **Paper 2** (1 hour 15 minutes, 50 marks), which is offered only as part of AS Level on the Pure Mathematics only route. Paper 1 knowledge is assumed. For full explanations and worked examples, read the [Pure Mathematics 2 Algebra study guide](/resources/a-level-maths-9709-pure-mathematics-2-algebra/) first.
 
-Practise with the [2.1 Algebra practice questions](/resources/a-level-maths-9709-pure-mathematics-2-algebra-practice/). Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Checklist: [9709 printable checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [AS Level 10-minute diagnostic](/practice/9709/diagnostic/as/) and the [9709 self-check bank](/practice/9709/).
+Practise with the [2.1 Algebra practice questions](/resources/a-level-maths-9709-pure-mathematics-2-algebra-practice/). Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Checklist: [9709 printable checklist](/checklists/cambridge/a-level/mathematics/). Quick check: [AS Level short diagnostic](/practice/9709/diagnostic/as/) and the [9709 self-check bank](/practice/9709/).
 
 ## What 2.1 asks for
 

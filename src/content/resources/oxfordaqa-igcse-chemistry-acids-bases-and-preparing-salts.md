@@ -304,7 +304,7 @@ Precipitation takes ions out of solution, so it is used to clean water.
 
 - Recap the whole unit quickly with the [acids, bases and salts revision notes](/resources/oxfordaqa-igcse-chemistry-acids-bases-and-preparing-salts-revision-notes/).
 - Test yourself with the [acids, bases and salts practice questions](/resources/oxfordaqa-igcse-chemistry-acids-bases-and-preparing-salts-practice/).
-- Track progress on the [course hub](/boards/oxfordaqa/igcse/chemistry/) and the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), or take a [free 10-minute diagnostic](/diagnostics/).
+- Track progress on the [course hub](/boards/oxfordaqa/igcse/chemistry/) and the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), or take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

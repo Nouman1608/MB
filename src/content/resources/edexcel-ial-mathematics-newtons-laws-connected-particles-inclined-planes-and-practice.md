@@ -171,7 +171,7 @@ Write one F = ma equation for each particle, because the forces on them differ. 
 
 - Revisit the [revision notes](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-revision-notes/) and the [study guide](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and/).
 - Check the [Edexcel mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Take one of the [all free 10-minute diagnostics](/diagnostics/).
+- Take one of the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with mechanics.
 
 ## Official syllabus

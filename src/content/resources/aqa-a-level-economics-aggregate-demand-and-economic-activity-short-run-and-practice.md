@@ -165,7 +165,7 @@ Reach a stated judgement about the economy in the question using its numbers. Li
 - Re-read the [revision notes](/resources/aqa-a-level-economics-aggregate-demand-and-economic-activity-short-run-and-revision-notes/) for any answer you lost marks on.
 - Read the [AQA study guide on how the macroeconomy works](/resources/aqa-a-level-economics-aggregate-demand-supply/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

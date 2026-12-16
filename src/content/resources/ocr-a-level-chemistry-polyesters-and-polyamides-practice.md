@@ -170,7 +170,7 @@ A 2.75 g sample was heated under reflux with 40.0 cm³ of 1.00 mol dm⁻³ NaOH(
 
 - Recap the tables and method steps: [Polyesters and polyamides revision notes](/resources/ocr-a-level-chemistry-polyesters-and-polyamides-revision-notes/)
 - Full explanations and worked examples: [Polyesters and polyamides study guide](/resources/ocr-a-level-chemistry-polyesters-and-polyamides/)
-- Find gaps anywhere in H432: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps anywhere in H432: [all free short diagnostics](/diagnostics/)
 - Ester and acyl chloride reactions: [Carboxylic acids and esters practice](/resources/ocr-a-level-chemistry-carboxylic-acids-and-esters-practice/)
 - Addition polymers: [Alkenes practice](/resources/ocr-a-level-chemistry-alkenes-practice/)
 - Every H432 topic in one place: [course hub](/boards/ocr/a-level/chemistry/)

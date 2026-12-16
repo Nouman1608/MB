@@ -191,7 +191,7 @@ State that the data appear to come from distinct sections of the population, so 
 
 - Review the [revision notes](/resources/ocr-a-level-mathematics-bivariate-data-scatter-diagrams-correlation-and-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-mathematics-bivariate-data-scatter-diagrams-correlation-and/).
 - Tick off the topic on the [printable checklist](/checklists/ocr/a-level/mathematics/) and see the [course hub](/boards/ocr/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

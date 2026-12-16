@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These revision notes condense section S2.4 (Normal distribution) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International A-level (A2) Unit S2 (Statistics); it is not examined at International AS. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables/) first.
 
-When you have revised, try the [practice questions](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables-practice/). Tick off the topics on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), see the [course hub](/boards/oxfordaqa/a-level/mathematics/), and use the [free 10-minute diagnostics](/diagnostics/) to check what you remember.
+When you have revised, try the [practice questions](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables-practice/). Tick off the topics on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), see the [course hub](/boards/oxfordaqa/a-level/mathematics/), and use the [free short diagnostics](/diagnostics/) to check what you remember.
 
 ## Key facts
 

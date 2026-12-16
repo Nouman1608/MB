@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover statements S9 to S13 in section 3.4.3 Probability of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1. All of this content is Core, so it can appear on both the Core and the Extension papers, and no question here is Extension only.
 
-If you need to learn the ideas first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected-revision-notes/). The course hub is [/boards/oxfordaqa/igcse/mathematics/](/boards/oxfordaqa/igcse/mathematics/) and the printable list of statements is at [/checklists/oxfordaqa/igcse/mathematics/](/checklists/oxfordaqa/igcse/mathematics/). The [free 10-minute diagnostics](/diagnostics/) show where you stand.
+If you need to learn the ideas first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected-revision-notes/). The course hub is [/boards/oxfordaqa/igcse/mathematics/](/boards/oxfordaqa/igcse/mathematics/) and the printable list of statements is at [/checklists/oxfordaqa/igcse/mathematics/](/checklists/oxfordaqa/igcse/mathematics/). The [free short diagnostics](/diagnostics/) show where you stand.
 
 ## Questions
 
@@ -182,7 +182,7 @@ Decimal **0.4** and percentage **40%** [1]
 
 - Read the [revision notes](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected/) again for any weak spots.
 - Return to the [course hub](/boards/oxfordaqa/igcse/mathematics/) and tick off S9 to S13 on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find the next topic to revise.
+- Try the [free short diagnostics](/diagnostics/) to find the next topic to revise.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

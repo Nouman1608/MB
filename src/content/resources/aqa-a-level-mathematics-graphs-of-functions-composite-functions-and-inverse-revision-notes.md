@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense AQA A-level Mathematics 7357 content B7 (graphs of functions) and B8 (composite and inverse functions), from the specification version 1.3 dated 31 January 2018. Longer explanations are in the [study guide](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse/) first.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [practice questions](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-practice/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [practice questions](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-practice/) | [free short diagnostics](/diagnostics/)
 
 ## Key definitions
 

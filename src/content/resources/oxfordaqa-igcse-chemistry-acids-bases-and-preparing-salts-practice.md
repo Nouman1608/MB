@@ -198,7 +198,7 @@ Links: [acids, bases and salts study guide](/resources/oxfordaqa-igcse-chemistry
 - Recap fast with the [acids, bases and salts revision notes](/resources/oxfordaqa-igcse-chemistry-acids-bases-and-preparing-salts-revision-notes/).
 - Go back over weak spots in the [acids, bases and salts study guide](/resources/oxfordaqa-igcse-chemistry-acids-bases-and-preparing-salts/).
 - Browse every unit from the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and record progress on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Spot weak topics quickly using our [free 10-minute diagnostics](/diagnostics/).
+- Spot weak topics quickly using our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

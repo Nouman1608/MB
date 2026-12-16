@@ -38,7 +38,7 @@ Paper 2, and Paper 3 can test any content.
 Test yourself with the [practice questions](/resources/aqa-a-level-chemistry-amino-acids-proteins-and-dna-practice/).
 The [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/chemistry/) tracks each specification point, and the
-[free 10-minute diagnostics](/diagnostics/) find your weak spots. For hydrogen bonding, see
+[free short diagnostics](/diagnostics/) find your weak spots. For hydrogen bonding, see
 [Bonding](/resources/aqa-a-level-chemistry-bonding/); for the shape of cisplatin, see
 [Transition metals](/resources/aqa-a-level-chemistry-transition-metals/).
 

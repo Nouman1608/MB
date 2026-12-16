@@ -165,7 +165,7 @@ They test section 3.4.5 Implementing a strategy of OxfordAQA International AS an
 
 - Recap the rules with the [implementing a strategy revision notes](/resources/oxfordaqa-a-level-business-implementing-a-strategy-revision-notes/)
 - Rework the examples in the [implementing a strategy study guide](/resources/oxfordaqa-a-level-business-implementing-a-strategy/)
-- Find gaps quickly: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps quickly: [all free short diagnostics](/diagnostics/)
 - Move on to another topic from the [9725 Business topic list](/boards/oxfordaqa/a-level/business/)
 - Tick off 3.4.5 on the [9725 Business progress checklist](/checklists/oxfordaqa/a-level/business/)
 - [Book a free trial class](/trial/)

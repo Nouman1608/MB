@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 5.3 and 5.4 of the Cambridge O Level Statistics 4040 syllabus for examination in 2025, 2026 and 2027, which is not tiered. Learn the methods in the [study guide](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets/) and the [revision notes](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets-revision-notes/). Check your place on the [4040 course hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/). Unsure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 5.3 and 5.4 of the Cambridge O Level Statistics 4040 syllabus for examination in 2025, 2026 and 2027, which is not tiered. Learn the methods in the [study guide](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets/) and the [revision notes](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets-revision-notes/). Check your place on the [4040 course hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/). Unsure where to start? Try the [free short diagnostics](/diagnostics/).
 
 Use n for a total frequency and take the target positions as n/4, n/2, 3n/4 and (P/100) × n. Give estimates to 3 significant figures unless told otherwise.
 
@@ -158,7 +158,7 @@ Use n for a total frequency and take the target positions as n/4, n/2, 3n/4 and 
 - Re-read the [revision notes](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets-revision-notes/) for the formulas and distinctions.
 - Go back to the [study guide](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets/) for any method you missed.
 - Visit the [4040 course hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

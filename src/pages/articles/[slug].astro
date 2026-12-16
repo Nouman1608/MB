@@ -81,7 +81,7 @@ const jsonLd = [articleNode({
     <Container width="prose">
       <ArticleMeta authorName={author?.data.name ?? 'Marlbridge Academic Team'} published={d.publishedDate} updated={d.updatedDate} minutes={minutes} />
       <div class="mt-8"><TableOfContents headings={headings} /></div>
-      <div class="text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-headline [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&>ol>li]:mt-2 [&>ul>li]:mt-2 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
+      <div data-whatsapp-fab-hide class="text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-headline [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&>ol>li]:mt-2 [&>ul>li]:mt-2 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
         <Content />
       </div>
       <ShareLinks path={path} title={d.title} />

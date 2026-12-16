@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover outcomes 9.2.1 to 9.2.4 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content. All countries and figures are invented. Read the [study guide](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business/) and [revision notes](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business-revision-notes/) first. Course links: [hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover outcomes 9.2.1 to 9.2.4 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content. All countries and figures are invented. Read the [study guide](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business/) and [revision notes](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business-revision-notes/) first. Course links: [hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -149,7 +149,7 @@ With a negative gap, stimulus can raise output using spare capacity; with a posi
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business-revision-notes/) and [study guide](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business/).
 - Use the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

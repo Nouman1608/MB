@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense statements C3.1.11 to C3.1.23 of the IB *Biology guide*, first assessment 2025, for DP Biology. C3.1.11 to C3.1.16 are SL and HL. C3.1.17 to C3.1.23 are additional higher level, so they are **HL only**. For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant/), then test yourself with the [practice set](/resources/ib-dp-biology-hormonal-and-feedback-integration-in-animals-and-plant-practice/).
 
-Related pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Feedback loop skeleton
 Stimulus, receptor, control centre, effector, response.

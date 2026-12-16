@@ -39,7 +39,7 @@ to Organic Chemistry, an International AS (IAS) unit.
 Learn the content first with the [study guide](/resources/edexcel-ial-chemistry-introductory-organic-chemistry-and-alkanes/)
 or the [revision notes](/resources/edexcel-ial-chemistry-introductory-organic-chemistry-and-alkanes-revision-notes/).
 The [course hub](/boards/edexcel/a-level/chemistry/) and [printable checklist](/checklists/edexcel/a-level/chemistry/)
-set out the whole course; the [free 10-minute diagnostics](/diagnostics/) point you to weak areas.
+set out the whole course; the [free short diagnostics](/diagnostics/) point you to weak areas.
 
 Use C = 12.0, H = 1.0, O = 16.0 and Cl = 35.5 wherever you need relative atomic masses.
 
@@ -200,7 +200,7 @@ Use C = 12.0, H = 1.0, O = 16.0 and Cl = 35.5 wherever you need relative atomic 
 - [Study guide for this topic](/resources/edexcel-ial-chemistry-introductory-organic-chemistry-and-alkanes/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

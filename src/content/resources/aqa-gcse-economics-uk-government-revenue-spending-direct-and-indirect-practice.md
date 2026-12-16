@@ -164,7 +164,7 @@ Name a specific one, such as VAT or health, rather than a general answer such as
 
 - Re-read the [study guide](/resources/aqa-gcse-economics-uk-government-revenue-spending-direct-and-indirect/) and the [revision notes](/resources/aqa-gcse-economics-uk-government-revenue-spending-direct-and-indirect-revision-notes/).
 - Go to the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/) and tick off topics on the [checklist](/checklists/aqa/gcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

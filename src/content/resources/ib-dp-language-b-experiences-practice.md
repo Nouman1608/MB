@@ -246,7 +246,7 @@ photograph is description, not discussion.
 - [Experiences study guide](/resources/ib-dp-language-b-experiences/)
 - [Language B course hub](/boards/ib/ib-dp/language-b/)
 - [Printable Language B checklist](/checklists/ib/ib-dp/language-b/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

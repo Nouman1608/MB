@@ -189,7 +189,7 @@ Both conditions: −3/2 < x ≤ 5, so the integers are **−1, 0, 1, 2, 3, 4, 5*
 
 - Review the method in the [revision notes](/resources/oxfordaqa-igcse-mathematics-inequalities-on-number-lines-and-graphs-revision-notes/) or the [study guide](/resources/oxfordaqa-igcse-mathematics-inequalities-on-number-lines-and-graphs/).
 - Visit the [OxfordAQA International GCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Frequently asked questions

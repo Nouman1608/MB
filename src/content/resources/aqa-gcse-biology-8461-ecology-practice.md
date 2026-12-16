@@ -189,7 +189,7 @@ Learn the content first in the [study guide](/resources/aqa-gcse-biology-8461-ec
 - [Key ideas practice questions](/resources/aqa-gcse-biology-8461-key-ideas-practice/)
 - [AQA GCSE Biology course hub](/boards/aqa/gcse/biology/)
 - [Printable checklist](/checklists/aqa/gcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

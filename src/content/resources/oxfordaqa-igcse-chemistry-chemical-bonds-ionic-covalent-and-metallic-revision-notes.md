@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 These notes condense section 3.2.1, Chemical bonds: ionic, covalent and metallic, of the OxfordAQA International GCSE Chemistry (9202) specification, Version 6.2, for exams May/June 2018 onwards. Statements a to j are all here, and with no tiers in this qualification every line is examinable. The full teaching, with seven worked examples, is in the [chemical bonds study guide](/resources/oxfordaqa-igcse-chemistry-chemical-bonds-ionic-covalent-and-metallic/).
 
-When you have finished, test yourself with the [chemical bonds practice questions](/resources/oxfordaqa-igcse-chemistry-chemical-bonds-ionic-covalent-and-metallic-practice/). Course hub: [OxfordAQA International GCSE Chemistry](/boards/oxfordaqa/igcse/chemistry/). Track progress on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), and try a free [10-minute diagnostic](/diagnostics/) to see which topics need work.
+When you have finished, test yourself with the [chemical bonds practice questions](/resources/oxfordaqa-igcse-chemistry-chemical-bonds-ionic-covalent-and-metallic-practice/). Course hub: [OxfordAQA International GCSE Chemistry](/boards/oxfordaqa/igcse/chemistry/). Track progress on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), and try a free [short diagnostic](/diagnostics/) to see which topics need work.
 
 ## Key definitions (3.2.1 a to c)
 

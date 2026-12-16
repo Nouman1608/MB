@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes cover sections 5.3 and 5.4 of the Cambridge O Level Statistics 4040 syllabus for examination in 2025, 2026 and 2027, which is not tiered. For full explanations and longer worked examples, read the [study guide](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets/) first. Then test yourself with the [practice questions](/resources/cambridge-o-level-statistics-quartiles-percentiles-and-combining-data-sets-practice/).
 
-Use the [4040 course hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/) to tick off the outcomes. Not sure where you stand? Take the [free 10-minute diagnostics](/diagnostics/). Cumulative frequency tables and graphs are revised in the [cumulative frequency guide](/resources/cambridge-o-level-statistics-cumulative-frequency-tables-curves-and-polygons/).
+Use the [4040 course hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/) to tick off the outcomes. Not sure where you stand? Take the [free short diagnostics](/diagnostics/). Cumulative frequency tables and graphs are revised in the [cumulative frequency guide](/resources/cambridge-o-level-statistics-cumulative-frequency-tables-curves-and-polygons/).
 
 ## Section 5.3: definitions
 

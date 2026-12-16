@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes are aligned to the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. They cover statements B6.3j, B6.3k, B6.3l and B6.3o of module B6.3. None of these statements is in bold, so all are assessed in both Foundation and Higher Tier papers.
 
-For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination/). Then test yourself with the [practice questions](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination-practice/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [printable checklist](/checklists/ocr/gcse/biology/). Not sure where to start? Take a free [10-minute diagnostic](/diagnostics/).
+For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination/). Then test yourself with the [practice questions](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination-practice/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [printable checklist](/checklists/ocr/gcse/biology/). Not sure where to start? Take a free [short diagnostic](/diagnostics/).
 
 ## Key terms
 

@@ -152,7 +152,7 @@ Tie each point to the figures given and finish with a justified recommendation. 
 
 - Revise with the [revision notes](/resources/cambridge-a-level-accounting-business-acquisition-and-merger-revision-notes/) and the [study guide](/resources/cambridge-a-level-accounting-business-acquisition-and-merger/).
 - Check your progress against the [course hub](/boards/cambridge/a-level/accounting/) and [checklist](/checklists/cambridge/a-level/accounting/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

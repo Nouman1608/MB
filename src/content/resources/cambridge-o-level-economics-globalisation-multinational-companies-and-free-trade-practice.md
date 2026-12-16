@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 6.2.1 to 6.2.3 of the Cambridge O Level Economics 2281 syllabus for examination in 2026: globalisation, multinational companies (MNCs) and the benefits of free trade. All figures are invented and illustrative. Stuck? Read the [study guide](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade/) or the [revision notes](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-revision-notes/). Course links: [hub](/boards/cambridge/o-level/economics/), [checklist](/checklists/cambridge/o-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 6.2.1 to 6.2.3 of the Cambridge O Level Economics 2281 syllabus for examination in 2026: globalisation, multinational companies (MNCs) and the benefits of free trade. All figures are invented and illustrative. Stuck? Read the [study guide](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade/) or the [revision notes](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-revision-notes/). Course links: [hub](/boards/cambridge/o-level/economics/), [checklist](/checklists/cambridge/o-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -140,7 +140,7 @@ These questions cover sections 6.2.1 to 6.2.3 of the Cambridge O Level Economics
 - Revise with the [revision notes](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade/).
 - Go to the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

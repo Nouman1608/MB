@@ -158,7 +158,7 @@ These questions cover sections 3.1 (Marketing and the market) and 3.2 (Market re
 
 - Condense the content with the [revision notes](/resources/igcse-business-0264-marketing-and-the-market-and-market-research-revision-notes/).
 - Go to the [Cambridge IGCSE Business hub](/boards/cambridge/igcse/business/) and tick topics off the [printable checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

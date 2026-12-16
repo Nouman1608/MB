@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4, sections 3.2.1 (Scalars and vectors) and 3.2.2 (Moments). This is shared International AS and A-level content. Take g = 9.81 N kg⁻¹ where needed. Learn the ideas first from the [study guide](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments/) or the [revision notes](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments-revision-notes/). Other links: [Physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/), [free 10-minute diagnostics](/diagnostics/).
+These questions cover the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4, sections 3.2.1 (Scalars and vectors) and 3.2.2 (Moments). This is shared International AS and A-level content. Take g = 9.81 N kg⁻¹ where needed. Learn the ideas first from the [study guide](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments/) or the [revision notes](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments-revision-notes/). Other links: [Physics hub](/boards/oxfordaqa/a-level/physics/), [printable checklist](/checklists/oxfordaqa/a-level/physics/), [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -152,7 +152,7 @@ These questions cover the OxfordAQA International AS and A-level Physics (9630) 
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-vectors-equilibrium-of-forces-and-moments/).
 - Visit the [Physics hub](/boards/oxfordaqa/a-level/physics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

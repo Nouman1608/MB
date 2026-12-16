@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes condense syllabus sections 5.3 (Income statements) and 5.4 (Statement of financial position) of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. For full explanations and worked examples, read the [study guide](/resources/o-level-business-income-statements-and-statement-of-financial-position/). The syllabus says constructing these statements will not be assessed, so the notes focus on reading them and using them.
 
-Other pages: [course hub](/boards/cambridge/o-level/business/), [printable checklist](/checklists/cambridge/o-level/business/), [practice set](/resources/o-level-business-income-statements-and-statement-of-financial-position-practice/), the earlier [financial information and decisions practice set](/resources/o-level-business-financial-information-and-decisions-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Other pages: [course hub](/boards/cambridge/o-level/business/), [printable checklist](/checklists/cambridge/o-level/business/), [practice set](/resources/o-level-business-income-statements-and-statement-of-financial-position-practice/), the earlier [financial information and decisions practice set](/resources/o-level-business-financial-information-and-decisions-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## 5.3.1 Profit
 

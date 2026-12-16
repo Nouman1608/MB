@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is aligned to the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2, and covers section S1.1 (Further probability). The specification states that this content is part of International AS, Unit PSM1, and it gives no further tier labels. The spec says only simple problems will be set, solved by direct use of the laws, by counting equally likely outcomes, or by frequency tables. Tree and Venn diagrams are permitted but not required.
 
-Related pages: [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-practice/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). A related statistics topic is [Bernoulli and binomial distributions](/resources/a-level-oxfordaqa-mathematics-bernoulli-and-binomial-distributions/).
+Related pages: [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-practice/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). A related statistics topic is [Bernoulli and binomial distributions](/resources/a-level-oxfordaqa-mathematics-bernoulli-and-binomial-distributions/).
 
 ## What S1.1 asks you to do
 

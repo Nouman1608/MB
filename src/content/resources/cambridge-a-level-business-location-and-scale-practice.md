@@ -117,7 +117,7 @@ This set covers section 9.1 Location and scale (9.1.1 and 9.1.2) of the Cambridg
 
 - Review the [revision notes](/resources/cambridge-a-level-business-location-and-scale-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-location-and-scale/).
 - Go to the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

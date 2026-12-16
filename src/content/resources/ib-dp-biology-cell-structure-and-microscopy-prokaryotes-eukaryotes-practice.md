@@ -196,7 +196,7 @@ Explain what the table shows about differentiation, and suggest what gene 3 migh
 - [Study guide for this unit](/resources/ib-dp-biology-cell-structure-and-microscopy-prokaryotes-eukaryotes/)
 - [IB DP Biology hub](/boards/ib/ib-dp/biology/)
 - [Printable checklist](/checklists/ib/ib-dp/biology/)
-- All free 10-minute diagnostics: [diagnostics](/diagnostics/)
+- All free short diagnostics: [diagnostics](/diagnostics/)
 - Book a free trial class: [trial](/trial/)
 
 ## Frequently asked questions

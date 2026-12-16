@@ -171,7 +171,7 @@ Work out the lower and upper bounds, then quote only the figures on which both b
 
 - Go back over the [revision notes](/resources/aqa-a-level-mathematics-problem-solving-cycle-numerical-accuracy-and-revision-notes/) and the [study guide](/resources/aqa-a-level-mathematics-problem-solving-cycle-numerical-accuracy-and/).
 - Use the [course hub](/boards/aqa/a-level/mathematics/) and [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

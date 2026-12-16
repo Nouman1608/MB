@@ -156,7 +156,7 @@ D the depreciation charge for the year
 
 - Re-read the [study guide](/resources/oxfordaqa-igcse-accounting-limitations-of-financial-statements-and-the-use-of-comp/) and the [revision notes](/resources/oxfordaqa-igcse-accounting-limitations-of-financial-statements-and-the-use-of-comp-revision-notes/).
 - Use the [hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/) to plan what to revise next.
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

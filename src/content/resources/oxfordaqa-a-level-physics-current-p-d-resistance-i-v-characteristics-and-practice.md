@@ -178,7 +178,7 @@ These questions follow sections 3.4.1 to 3.4.3 of the OxfordAQA International AS
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-current-p-d-resistance-i-v-characteristics-and-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-physics-current-p-d-resistance-i-v-characteristics-and/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and visit the [course hub](/boards/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to check what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to check what to revise next.
 - [Book a free trial class](/trial/) if you want help with any of these questions.
 
 ## Frequently asked questions

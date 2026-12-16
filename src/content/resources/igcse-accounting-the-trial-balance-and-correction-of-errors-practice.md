@@ -56,7 +56,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 3.1 (The trial balance) and 3.2 (Corrections of errors) of the Cambridge IGCSE Accounting syllabus for exams in 2027, 2028 and 2029 (version 1). All candidates sit the same papers, so every question applies to everyone. Amounts are in dollars ($); the questions use bare figures. Calculators may be used. Revise first with the [study guide](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors/) and [revision notes](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors-revision-notes/). Course pages: [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/), [printable checklist](/checklists/cambridge/igcse/accounting/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 3.1 (The trial balance) and 3.2 (Corrections of errors) of the Cambridge IGCSE Accounting syllabus for exams in 2027, 2028 and 2029 (version 1). All candidates sit the same papers, so every question applies to everyone. Amounts are in dollars ($); the questions use bare figures. Calculators may be used. Revise first with the [study guide](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors/) and [revision notes](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors-revision-notes/). Course pages: [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/), [printable checklist](/checklists/cambridge/igcse/accounting/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -189,7 +189,7 @@ Credit balances: sales 68,400; purchases returns 760; trade payables 4,350; loan
 - Revise with the [revision notes](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors-revision-notes/) and the [study guide](/resources/igcse-accounting-the-trial-balance-and-correction-of-errors/).
 - Practise the rest of the topic in the [earlier verification practice set](/resources/igcse-accounting-verification-practice/).
 - Track coverage with the [printable checklist](/checklists/cambridge/igcse/accounting/) and the [course hub](/boards/cambridge/igcse/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

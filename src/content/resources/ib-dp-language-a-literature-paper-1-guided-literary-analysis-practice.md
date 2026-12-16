@@ -257,7 +257,7 @@ The real exam is marked holistically against the IB criteria, not point by point
 - [Paper 1 study guide](/resources/ib-dp-language-a-literature-paper-1-guided-literary-analysis/)
 - [IB DP Language A: Literature course hub](/boards/ib/ib-dp/language-a-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

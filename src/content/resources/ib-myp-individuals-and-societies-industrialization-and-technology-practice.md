@@ -157,7 +157,7 @@ Treat Source A as if it were a genuine letter. Explain one value and one limitat
 - [MYP Individuals and Societies hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
 - [Source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

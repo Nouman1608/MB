@@ -32,7 +32,7 @@ Useful links: [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/),
 [printable checklist](/checklists/aqa/a-level/accounting/),
 [revision notes for this topic](/resources/aqa-a-level-accounting-absorption-and-activity-based-costing-revision-notes/),
 [practice questions](/resources/aqa-a-level-accounting-absorption-and-activity-based-costing-practice/),
-the [free 10-minute diagnostics](/diagnostics/) and
+the [free short diagnostics](/diagnostics/) and
 [exam preparation](/resources/aqa-a-level-accounting-exam-preparation/). Cost behaviour and contribution
 are in [Marginal costing](/resources/aqa-a-level-accounting-marginal-costing/).
 

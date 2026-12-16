@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense section B2.1 (Membranes and membrane transport) of the IB *Biology guide*, first assessment 2025, for DP Biology. B2.1.1 to B2.1.10 are SL and HL. B2.1.11 to B2.1.17 are additional higher level, so they are HL only. For full explanations, start with the [study guide](/resources/ib-dp-biology-membranes-and-membrane-transport/), then test yourself with the [practice set](/resources/ib-dp-biology-membranes-and-membrane-transport-practice/).
 
-Related pages: the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/), a [free 10-minute diagnostic](/diagnostics/) and [Theme B: Form and Function revision notes](/resources/ib-dp-biology-theme-b-form-function-revision-notes/).
+Related pages: the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/), a [free short diagnostic](/diagnostics/) and [Theme B: Form and Function revision notes](/resources/ib-dp-biology-theme-b-form-function-revision-notes/).
 
 ## Key terms
 | Term | Meaning |

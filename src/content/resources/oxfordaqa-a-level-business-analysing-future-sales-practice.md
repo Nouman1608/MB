@@ -129,7 +129,7 @@ They test section 3.3.5 Analysing future sales of OxfordAQA International AS and
 - Reread the worked examples in the [analysing future sales study guide](/resources/oxfordaqa-a-level-business-analysing-future-sales/)
 - Browse every 9725 page from the [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/)
 - Tick off what you have covered on the [printable 9725 checklist](/checklists/oxfordaqa/a-level/business/)
-- Spot weak topics: [all free 10-minute diagnostics](/diagnostics/)
+- Spot weak topics: [all free short diagnostics](/diagnostics/)
 - How to answer case-study questions: [9725 exam preparation guide](/resources/oxfordaqa-a-level-business-exam-preparation/)
 - [Book a free trial class](/trial/)
 

@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide is written for the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. It covers sections 3.3.1 (general properties of waves) and 3.3.3 (sound and ultrasound). The qualification is untiered. Parts 3.3.3 d to h are for the full Physics award only and are marked "P" in the specification.
 
-Use the [course hub](/boards/oxfordaqa/igcse/physics/) to see the other topics and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to tick off each outcome. When you want to test yourself, use the [revision notes](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-practice/) and the [10-minute diagnostics](/diagnostics/). The [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/) covers general technique.
+Use the [course hub](/boards/oxfordaqa/igcse/physics/) to see the other topics and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to tick off each outcome. When you want to test yourself, use the [revision notes](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-wave-properties-sound-and-ultrasound-practice/) and the [short diagnostics](/diagnostics/). The [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/) covers general technique.
 
 ## What this unit covers
 

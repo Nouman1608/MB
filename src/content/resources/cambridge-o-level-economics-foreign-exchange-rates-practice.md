@@ -159,7 +159,7 @@ These questions cover section 6.3 (6.3.1 to 6.3.5, foreign exchange rates) of th
 - Re-read the [study guide](/resources/cambridge-o-level-economics-foreign-exchange-rates/) for any question you missed.
 - Use the [revision notes](/resources/cambridge-o-level-economics-foreign-exchange-rates-revision-notes/) for quick recall.
 - Check the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to see where you are weakest.
+- Take the [free short diagnostics](/diagnostics/) to see where you are weakest.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

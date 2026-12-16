@@ -41,7 +41,7 @@ examples, read the [alcohols study guide](/resources/aqa-a-level-chemistry-alcoh
 the [alcohols practice questions](/resources/aqa-a-level-chemistry-alcohols-practice/).
 
 Course hub: [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/). Tick off each point on the
-[printable checklist](/checklists/aqa/a-level/chemistry/), and use the [free 10-minute diagnostics](/diagnostics/)
+[printable checklist](/checklists/aqa/a-level/chemistry/), and use the [free short diagnostics](/diagnostics/)
 to see where to focus.
 
 ## Key definitions

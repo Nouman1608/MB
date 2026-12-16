@@ -158,7 +158,7 @@ State the time period and what firms can or cannot change in it. In the long run
 
 - Return to the [revision notes](/resources/cambridge-o-level-economics-price-elasticity-of-supply-calculation-determinants-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-price-elasticity-of-supply-calculation-determinants/).
 - Check your coverage on the [printable checklist](/checklists/cambridge/o-level/economics/) and the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/).
-- Try a [free 10-minute diagnostic](/diagnostics/) to find weak spots.
+- Try a [free short diagnostic](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

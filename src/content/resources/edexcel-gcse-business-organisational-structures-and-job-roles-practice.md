@@ -141,7 +141,7 @@ Justify which option the owner should choose. **[9]**
 
 - Re-read the [revision notes](/resources/edexcel-gcse-business-organisational-structures-and-job-roles-revision-notes/) and the [study guide](/resources/edexcel-gcse-business-organisational-structures-and-job-roles/).
 - Visit the [Business hub](/boards/edexcel/gcse/business/) and the [printable checklist](/checklists/edexcel/gcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to see which topics to revisit.
+- Take the [free short diagnostics](/diagnostics/) to see which topics to revisit.
 - [Book a free trial class](/trial/) if you would like live help.
 
 ## Frequently asked questions

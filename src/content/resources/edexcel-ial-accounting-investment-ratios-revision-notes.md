@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense topic 2.2, Investment ratios, from Unit 2 of Pearson's specification for the Edexcel International Advanced Subsidiary and Advanced Level in Accounting (XAC11/YAC11), Issue 2, September 2018. Outcome 2.2.1 and its note on the Unit 1 ratios are both included. The topic is **Unit 2 (A2) only**, so it is assessed for the full International A Level and not for the International AS. Companies and figures are invented; amounts are in dollars and share prices in cents.
 
-The [study guide](/resources/edexcel-ial-accounting-investment-ratios/) explains every idea here at length, with bigger examples. When these notes feel secure, try the [practice questions](/resources/edexcel-ial-accounting-investment-ratios-practice/). Elsewhere on the site: the [course hub](/boards/edexcel/a-level/accounting/) for Edexcel A-Level Accounting, a [checklist you can print](/checklists/edexcel/a-level/accounting/), and free [10-minute diagnostics](/diagnostics/).
+The [study guide](/resources/edexcel-ial-accounting-investment-ratios/) explains every idea here at length, with bigger examples. When these notes feel secure, try the [practice questions](/resources/edexcel-ial-accounting-investment-ratios-practice/). Elsewhere on the site: the [course hub](/boards/edexcel/a-level/accounting/) for Edexcel A-Level Accounting, a [checklist you can print](/checklists/edexcel/a-level/accounting/), and free [short diagnostics](/diagnostics/).
 
 ## The six ratios in 2.2.1
 

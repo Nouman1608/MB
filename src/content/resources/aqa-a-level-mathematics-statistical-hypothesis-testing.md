@@ -34,7 +34,7 @@ Use it with the [hypothesis testing revision notes](/resources/aqa-a-level-mathe
 and the [hypothesis testing practice questions](/resources/aqa-a-level-mathematics-statistical-hypothesis-testing-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start. Testing builds on sampling, so read
+free [short diagnostics](/diagnostics/) show where to start. Testing builds on sampling, so read
 the [statistical sampling guide](/resources/aqa-a-level-mathematics-statistical-sampling/) first if
 "population" and "sample" are not secure. Scatter diagrams and describing correlation informally are
 in the [data presentation and interpretation guide](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation/).

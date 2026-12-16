@@ -162,7 +162,7 @@ Load x from 150 [1]; subtract the immediate value 7 using #7 [1]; store the resu
 - [Exam preparation for this course](/resources/oxfordaqa-a-level-computer-science-exam-preparation/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

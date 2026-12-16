@@ -33,7 +33,7 @@ Organic Chemistry, an International AS (IAS) unit. For full explanations and wor
 
 Test yourself afterwards with the [practice questions](/resources/edexcel-ial-chemistry-introductory-organic-chemistry-and-alkanes-practice/).
 The [course hub](/boards/edexcel/a-level/chemistry/) and [printable checklist](/checklists/edexcel/a-level/chemistry/)
-place this topic in the course; use the [free 10-minute diagnostics](/diagnostics/) to spot weak areas.
+place this topic in the course; use the [free short diagnostics](/diagnostics/) to spot weak areas.
 
 ## Definitions to learn word for word (4.1, 4.4, 4.7–4.10)
 

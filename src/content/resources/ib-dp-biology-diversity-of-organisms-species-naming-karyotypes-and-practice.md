@@ -194,7 +194,7 @@ Marks: each step is a pair of contrasting statements [1]; features are observabl
 - [Study guide](/resources/ib-dp-biology-diversity-of-organisms-species-naming-karyotypes-and/)
 - [IB DP Biology course hub](/boards/ib/ib-dp/biology/)
 - [IB DP Biology checklist](/checklists/ib/ib-dp/biology/)
-- All free 10-minute diagnostics: [diagnostics](/diagnostics/)
+- All free short diagnostics: [diagnostics](/diagnostics/)
 - Book a free trial class: [trial class](/trial/)
 
 ## Frequently asked questions

@@ -169,7 +169,7 @@ The moderator, such as water or graphite, slows fast neutrons to thermal speeds.
 - [Study guide](/resources/ocr-a-level-physics-mass-energy-binding-energy-fission-and-fusion/)
 - [OCR A Level Physics hub](/boards/ocr/a-level/physics/)
 - [Printable checklist](/checklists/ocr/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

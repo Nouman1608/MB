@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense topics 4.1, 4.2 and 4.4 of Unit M1 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019. The specification states that M1 is an optional unit for IAS Mathematics and Further Mathematics and for IAL Mathematics and Further Mathematics. For full explanations and longer worked examples, read the [study guide](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and/) first.
 
-Related pages: the [practice questions](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-practice/), the [Edexcel mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [all free 10-minute diagnostics](/diagnostics/). Take g = 9.8 m s⁻² unless a question says otherwise.
+Related pages: the [practice questions](/resources/edexcel-ial-mathematics-newtons-laws-connected-particles-inclined-planes-and-practice/), the [Edexcel mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [all free short diagnostics](/diagnostics/). Take g = 9.8 m s⁻² unless a question says otherwise.
 
 ## Key results
 

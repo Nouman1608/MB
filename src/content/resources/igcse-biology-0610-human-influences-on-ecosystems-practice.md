@@ -174,7 +174,7 @@ Terrestrial: plastic is not broken down by decomposers, so it builds up in landf
 - Recap with the [Human influences on ecosystems revision notes](/resources/igcse-biology-0610-human-influences-on-ecosystems-revision-notes/).
 - Reread weak sections in the [study guide](/resources/igcse-biology-0610-human-influences-on-ecosystems/).
 - Browse the [Cambridge IGCSE Biology hub](/boards/cambridge/igcse/biology/) and tick off the [0610 checklist](/checklists/cambridge/igcse/biology/).
-- Take the [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or try [all free 10-minute diagnostics](/diagnostics/).
+- Take the [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

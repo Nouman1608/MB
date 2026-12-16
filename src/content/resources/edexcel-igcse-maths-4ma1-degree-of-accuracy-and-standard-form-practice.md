@@ -200,7 +200,7 @@ Solving problems with bounds (for example finding the bounds of a speed or choos
 - Reread the worked examples in the [study guide](/resources/edexcel-igcse-maths-4ma1-degree-of-accuracy-and-standard-form/).
 - Try more Topic 1 questions in the [Numbers and the number system practice](/resources/edexcel-igcse-mathematics-number-practice/).
 - Visit the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/) and the [printable checklist](/checklists/edexcel/igcse/mathematics/).
-- Try one of our [free 10-minute diagnostics](/diagnostics/).
+- Try one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

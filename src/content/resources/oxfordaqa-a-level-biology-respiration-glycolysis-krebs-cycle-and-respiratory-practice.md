@@ -142,7 +142,7 @@ These questions cover section 3.3.3, Respiration, of the OxfordAQA *Internationa
 
 - Revise from the [revision notes](/resources/oxfordaqa-a-level-biology-respiration-glycolysis-krebs-cycle-and-respiratory-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-a-level-biology-respiration-glycolysis-krebs-cycle-and-respiratory/).
 - Tick off what you know on the [OxfordAQA A-level Biology checklist](/checklists/oxfordaqa/a-level/biology/) and visit the [course hub](/boards/oxfordaqa/a-level/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

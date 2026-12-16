@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This guide covers the first four practical activity groups (PAGs) in Topic B7, Practical skills, of the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026): microscopy, testing for biological molecules, sampling techniques and rates of enzyme-controlled reactions. It also covers the working scientifically practical skills 2a to 2d. None of these statements carries the Higher Tier only marking. OCR states that 15% of the written-paper questions test practical skills.
 
-Related pages: the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/), the [revision notes for this unit](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-revision-notes/), the [practice questions](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/), the [revision notes for this unit](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-revision-notes/), the [practice questions](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

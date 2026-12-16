@@ -148,7 +148,7 @@ These questions follow AQA A-level Biology (7402) section 3.7.1, *Inheritance*, 
 - [Inheritance and chi-squared revision notes](/resources/aqa-a-level-biology-inheritance-and-chi-squared-revision-notes/)
 - [AQA A-level Biology hub](/boards/aqa/a-level/biology/)
 - [Printable checklist](/checklists/aqa/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

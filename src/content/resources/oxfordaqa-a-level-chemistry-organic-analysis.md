@@ -44,7 +44,7 @@ Afterwards, use the [revision notes](/resources/oxfordaqa-a-level-chemistry-orga
 and the [practice questions](/resources/oxfordaqa-a-level-chemistry-organic-analysis-practice/). Course links:
 the [9620 chemistry hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## Topic coverage at a glance
 

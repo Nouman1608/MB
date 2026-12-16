@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow content B5 of the AQA A-level Mathematics 7357 specification (version 1.3, 31 January 2018): linear and quadratic inequalities, inequalities with brackets and fractions, answers in "and"/"or" or set notation, and regions. Work through the [study guide](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational/) first if any topic is new. Do every question by hand and show all working.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational-revision-notes/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational-revision-notes/) | [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -160,7 +160,7 @@ When the coefficient of x² is positive and the discriminant is negative, so the
 - Re-read the [revision notes](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational-revision-notes/) for the method boxes.
 - Revisit the [study guide](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational/) for any question you could not start.
 - See the [course hub](/boards/aqa/a-level/mathematics/) and the [checklist](/checklists/aqa/a-level/mathematics/) for the rest of Section B.
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - Want one-to-one help? [Book a free trial class](/trial/).
 
 ## Official syllabus

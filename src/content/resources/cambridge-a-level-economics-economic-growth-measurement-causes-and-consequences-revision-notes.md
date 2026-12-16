@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 4.4 (Economic growth), outcomes 4.4.1 to 4.4.5, of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 4 is AS Level content, and AS content is assumed knowledge for A Level Papers 3 and 4. For full explanations read the [study guide](/resources/cambridge-a-level-economics-economic-growth-measurement-causes-and-consequences/). Test yourself with the [practice questions](/resources/cambridge-a-level-economics-economic-growth-measurement-causes-and-consequences-practice/).
 
-Track progress on the [printable checklist](/checklists/cambridge/a-level/economics/) and use the [course hub](/boards/cambridge/a-level/economics/) to find other topics. More macroeconomic questions are in the [macroeconomy practice set](/resources/a-level-economics-macroeconomy-practice/). The [free 10-minute diagnostics](/diagnostics/) show where to start. All countries and figures below are invented.
+Track progress on the [printable checklist](/checklists/cambridge/a-level/economics/) and use the [course hub](/boards/cambridge/a-level/economics/) to find other topics. More macroeconomic questions are in the [macroeconomy practice set](/resources/a-level-economics-macroeconomy-practice/). The [free short diagnostics](/diagnostics/) show where to start. All countries and figures below are invented.
 
 ## Definitions to know (4.4.1 to 4.4.3)
 

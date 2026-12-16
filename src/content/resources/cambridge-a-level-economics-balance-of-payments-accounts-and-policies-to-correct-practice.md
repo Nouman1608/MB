@@ -155,7 +155,7 @@ No. A tariff is expenditure-switching, because it makes imports dearer and moves
 
 - Review with the [revision notes](/resources/cambridge-a-level-economics-balance-of-payments-accounts-and-policies-to-correct-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-balance-of-payments-accounts-and-policies-to-correct/).
 - Use the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

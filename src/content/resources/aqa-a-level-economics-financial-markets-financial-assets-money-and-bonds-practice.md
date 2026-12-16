@@ -158,7 +158,7 @@ No. The coupon is fixed when the bond is issued; only the price and therefore th
 
 - Return to the [revision notes](/resources/aqa-a-level-economics-financial-markets-financial-assets-money-and-bonds-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-financial-markets-financial-assets-money-and-bonds/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off the [printable checklist](/checklists/aqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) for other topics, then read the [exam preparation guide](/resources/aqa-a-level-economics-exam-preparation/).
+- Try the [free short diagnostics](/diagnostics/) for other topics, then read the [exam preparation guide](/resources/aqa-a-level-economics-exam-preparation/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

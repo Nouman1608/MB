@@ -185,7 +185,7 @@ Learn the content first in the [study guide](/resources/edexcel-igcse-biology-4b
 - Try the topic-level [cell structure practice set](/resources/edexcel-igcse-biology-cell-structure-practice/).
 - Browse other topics on the [Edexcel IGCSE Biology hub](/boards/edexcel/igcse/biology/).
 - Track coverage with the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

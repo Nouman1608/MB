@@ -28,7 +28,7 @@ This study guide follows the IB Diploma Programme *Economics guide* (first asses
 
 The guide sets tariffs, quotas and subsidies at an evaluation and skills depth (AO3 and AO4), and administrative barriers at an evaluation depth (AO3). Every figure below is invented: the countries, goods and prices are fictional.
 
-Use this page with the [revision notes](/resources/ib-dp-economics-types-of-trade-protection-revision-notes/) and the [practice questions](/resources/ib-dp-economics-types-of-trade-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/). The free-trade diagrams you build on are in [benefits of international trade](/resources/ib-dp-economics-benefits-of-international-trade/).
+Use this page with the [revision notes](/resources/ib-dp-economics-types-of-trade-protection-revision-notes/) and the [practice questions](/resources/ib-dp-economics-types-of-trade-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free short diagnostics](/diagnostics/). The free-trade diagrams you build on are in [benefits of international trade](/resources/ib-dp-economics-benefits-of-international-trade/).
 
 ## What 4.2 asks of you
 

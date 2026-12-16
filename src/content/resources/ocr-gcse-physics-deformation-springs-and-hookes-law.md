@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide covers statements P2.3a to P2.3f of the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026), for first assessment in 2018. They sit in topic P2 Forces, section P2.3 Forces in action. None of these six statements is printed in bold, so they are assessed in both the Foundation Tier and the Higher Tier. Topic P2 is assessed on Paper 1 (Foundation Tier) and Paper 3 (Higher Tier).
 
-Related pages: [revision notes](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-revision-notes/), [practice questions](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-practice/), the wider [OCR GCSE Physics Forces guide](/resources/ocr-gcse-physics-forces/), the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). When you want to see where you stand, take a [free 10-minute diagnostic](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-revision-notes/), [practice questions](/resources/ocr-gcse-physics-deformation-springs-and-hookes-law-practice/), the wider [OCR GCSE Physics Forces guide](/resources/ocr-gcse-physics-forces/), the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). When you want to see where you stand, take a [free short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

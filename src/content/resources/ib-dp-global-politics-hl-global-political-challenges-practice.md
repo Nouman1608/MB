@@ -126,7 +126,7 @@ Using Source B, explain how the situation links the HL topic areas of technology
 - [Study guide for this unit](/resources/ib-dp-global-politics-hl-global-political-challenges/)
 - [IB DP Global Politics hub](/boards/ib/ib-dp/global-politics/)
 - [Printable checklist](/checklists/ib/ib-dp/global-politics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

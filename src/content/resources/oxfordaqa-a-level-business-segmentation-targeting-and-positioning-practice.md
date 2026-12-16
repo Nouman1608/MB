@@ -143,7 +143,7 @@ A larger segment may bring more revenue but also higher costs per unit or of rea
 
 - Recap the content in the [revision notes](/resources/oxfordaqa-a-level-business-segmentation-targeting-and-positioning-revision-notes/).
 - Return to the [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) and tick off topics on the [checklist](/checklists/oxfordaqa/a-level/business/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Take any of the [free short diagnostics](/diagnostics/) to find weak areas.
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Official syllabus

@@ -145,7 +145,7 @@ They cover section 3.3.1 Mission, objective and SWOT analysis of OxfordAQA Inter
 - Course hub: [OxfordAQA A-level Business](/boards/oxfordaqa/a-level/business/)
 - Track coverage: [9725 checklist](/checklists/oxfordaqa/a-level/business/)
 - Exam technique: [OxfordAQA A-level Business exam preparation](/resources/oxfordaqa-a-level-business-exam-preparation/)
-- Find your gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Find your gaps: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

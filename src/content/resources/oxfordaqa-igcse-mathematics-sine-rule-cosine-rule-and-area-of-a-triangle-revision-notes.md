@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These revision notes are for the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). They cover statement G20 in section 3.3.2, Mensuration and calculation. G20 appears only in the Extension content column, so everything here is **Extension only**. For full explanations and longer worked examples, use the [study guide](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle/).
 
-Test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). Not sure what to revise first? Take the [free 10-minute diagnostics](/diagnostics/).
+Test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-sine-rule-cosine-rule-and-area-of-a-triangle-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). Not sure what to revise first? Take the [free short diagnostics](/diagnostics/).
 
 ## The set-up
 

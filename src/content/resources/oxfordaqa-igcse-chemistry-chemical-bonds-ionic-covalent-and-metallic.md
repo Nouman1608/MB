@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 This guide teaches section 3.2.1, Chemical bonds: ionic, covalent and metallic, of the OxfordAQA International GCSE Chemistry (9202) specification, Version 6.2, for exams May/June 2018 onwards. All ten lettered statements, a to j, are taught here. There are no tiers in this qualification, so none of the content is optional. No required practical is attached to this section.
 
-Electron arrangements come from the [earlier unit on atoms and shells](/resources/igcse-oxfordaqa-chemistry-atomic-structure-and-periodic-table/), so revise that first if shells feel shaky. Course hub: [OxfordAQA International GCSE Chemistry](/boards/oxfordaqa/igcse/chemistry/). Tick topics off on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), and spot weak areas with a free [10-minute diagnostic](/diagnostics/).
+Electron arrangements come from the [earlier unit on atoms and shells](/resources/igcse-oxfordaqa-chemistry-atomic-structure-and-periodic-table/), so revise that first if shells feel shaky. Course hub: [OxfordAQA International GCSE Chemistry](/boards/oxfordaqa/igcse/chemistry/). Tick topics off on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/), and spot weak areas with a free [short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

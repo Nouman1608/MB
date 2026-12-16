@@ -23,7 +23,7 @@ import { practiceQuestionsForCode } from '../../utils/practice/bank.ts';
 import { syllabusFor } from '../../data/academic/syllabuses.ts';
 import { routes } from '../../utils/urls/routes';
 import CTA from '../../components/ui/CTA.astro';
-import { DIAGNOSTIC_SETS, diagnosticPath } from '../../data/diagnostics.ts';
+import { DIAGNOSTIC_SETS, diagnosticPath, diagnosticTimeRange } from '../../data/diagnostics.ts';
 
 const path = '/practice/';
 const specs = flagshipSpecs().map((f) => {
@@ -42,12 +42,12 @@ const notYetAvailable = specs.filter((s) => s.questionCount === 0);
 const listPhrase = (xs: string[]) => xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
 const availableBoards = [...new Set(available.map((s) => s.combination.board))];
 const availableLevels = [...new Set(available.map((s) => s.combination.qualification))];
-// D-286: the 10-minute diagnostics, listed first -- the quickest way in.
+// D-286: the short diagnostics, listed first -- the quickest way in.
 const diagnostics = DIAGNOSTIC_SETS.map((d) => ({ ...d, spec: specs.find((s) => s.code === d.code)! }));
 ---
 <PageLayout
-  title="Free Practice Questions & 10-Minute Diagnostics"
-  description={`Free 10-minute diagnostics and self-check practice questions for ${listPhrase(availableBoards)} ${listPhrase(availableLevels)} subjects: worked answers, weak-topic tracking, no account.`}
+  title="Free Practice Questions & Short Diagnostics"
+  description={`Free short diagnostics (about ${diagnosticTimeRange()} each) and self-check practice questions for ${listPhrase(availableBoards)} ${listPhrase(availableLevels)} subjects: worked answers, weak-topic tracking, no account.`}
   path={path}
   eyebrow="Free tool"
   heading="Practice"
@@ -59,7 +59,7 @@ const diagnostics = DIAGNOSTIC_SETS.map((d) => ({ ...d, spec: specs.find((s) => 
 >
   <Section surface="white">
     <Container>
-      <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Test my knowledge: 10-minute diagnostics</h2>
+      <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Test my knowledge: short diagnostics</h2>
       <p class="m-0 mb-5 max-w-measure text-small text-ink-mute">Four to six short questions across a syllabus, then worked answers and a list of topics to practise. You mark yourself; it is a study check, not a predicted grade. <a href="/diagnostics/" class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">See all diagnostics by qualification →</a></p>
       <ul class="m-0 mb-12 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {diagnostics.map((d) => (

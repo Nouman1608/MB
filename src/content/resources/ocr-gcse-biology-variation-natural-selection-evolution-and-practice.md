@@ -150,7 +150,7 @@ These questions cover topic B5.2 Natural selection and evolution in OCR *GCSE (9
 
 - Review the [revision notes](/resources/ocr-gcse-biology-variation-natural-selection-evolution-and-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-variation-natural-selection-evolution-and/).
 - Return to the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off topics on the [checklist](/checklists/ocr/gcse/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

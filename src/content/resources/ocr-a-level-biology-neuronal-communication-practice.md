@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR A Level Biology A (H420) section 5.1.3, Neuronal communication, learning outcomes (a) to (d), from specification Version 4.1 (April 2026). Learn the content first from the [study guide](/resources/ocr-a-level-biology-neuronal-communication/) and the [revision notes](/resources/ocr-a-level-biology-neuronal-communication-revision-notes/). Course pages: the [course hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OCR A Level Biology A (H420) section 5.1.3, Neuronal communication, learning outcomes (a) to (d), from specification Version 4.1 (April 2026). Learn the content first from the [study guide](/resources/ocr-a-level-biology-neuronal-communication/) and the [revision notes](/resources/ocr-a-level-biology-neuronal-communication-revision-notes/). Course pages: the [course hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the [free short diagnostics](/diagnostics/).
 
 Unless told otherwise, take rest as −70 mV and threshold as −55 mV.
 
@@ -180,7 +180,7 @@ At a different synapse onto the same neurone, an inhibitory neurotransmitter ope
 
 - Re-read the [study guide](/resources/ocr-a-level-biology-neuronal-communication/) for any question that cost you marks.
 - Work through the [revision notes](/resources/ocr-a-level-biology-neuronal-communication-revision-notes/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

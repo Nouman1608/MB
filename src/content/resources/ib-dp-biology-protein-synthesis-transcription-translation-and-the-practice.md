@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions practise IB Diploma Programme Biology section D1.2 (Protein synthesis) from the IB *Biology guide*, first assessment 2025. Questions 1 to 9 are SL and HL. Questions 10 to 12 are **HL only**. Use the codon table in the [study guide](/resources/ib-dp-biology-protein-synthesis-transcription-translation-and-the/) where a question needs it.
 
-Revise first with the [revision notes](/resources/ib-dp-biology-protein-synthesis-transcription-translation-and-the-revision-notes/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). Diagnostics: [all free 10-minute diagnostics](/diagnostics/).
+Revise first with the [revision notes](/resources/ib-dp-biology-protein-synthesis-transcription-translation-and-the-revision-notes/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). Diagnostics: [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -162,7 +162,7 @@ Revise first with the [revision notes](/resources/ib-dp-biology-protein-synthesi
 
 - Review the [revision notes](/resources/ib-dp-biology-protein-synthesis-transcription-translation-and-the-revision-notes/) and the [study guide](/resources/ib-dp-biology-protein-synthesis-transcription-translation-and-the/).
 - Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

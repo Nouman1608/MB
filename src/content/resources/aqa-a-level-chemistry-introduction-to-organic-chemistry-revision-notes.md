@@ -37,7 +37,7 @@ For full explanations and worked examples, use the
 [introduction to organic chemistry study guide](/resources/aqa-a-level-chemistry-introduction-to-organic-chemistry/).
 Then try the [practice questions](/resources/aqa-a-level-chemistry-introduction-to-organic-chemistry-practice/).
 The [course hub](/boards/aqa/a-level/chemistry/) and [printable checklist](/checklists/aqa/a-level/chemistry/)
-cover the whole specification, and the [free 10-minute diagnostics](/diagnostics/) show where your gaps are.
+cover the whole specification, and the [free short diagnostics](/diagnostics/) show where your gaps are.
 
 ## Key definitions
 

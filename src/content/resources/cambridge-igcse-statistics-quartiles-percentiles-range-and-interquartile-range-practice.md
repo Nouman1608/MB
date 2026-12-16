@@ -203,7 +203,7 @@ The lowest 25% of candidates fail. The top 15% earn a distinction.
 - Review the methods in the [revision notes](/resources/cambridge-igcse-statistics-quartiles-percentiles-range-and-interquartile-range-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/cambridge-igcse-statistics-quartiles-percentiles-range-and-interquartile-range/).
 - Check the [course hub](/boards/cambridge/igcse/statistics/) and the [checklist](/checklists/cambridge/igcse/statistics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

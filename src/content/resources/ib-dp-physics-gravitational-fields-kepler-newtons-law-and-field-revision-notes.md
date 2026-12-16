@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense the standard level and higher level part of **sub-topic D.1, Gravitational fields**, from the IB Diploma Programme *Physics guide*, first assessment 2025. The [study guide](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field/) has the full explanations and longer examples. Try the [practice questions](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field-practice/). The potential-based, HL only content of D.1 is not in these notes.
 
-Find all sub-topics on the [IB Physics hub](/boards/ib/ib-dp/physics/) and tick them off on the [printable checklist](/checklists/ib/ib-dp/physics/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+Find all sub-topics on the [IB Physics hub](/boards/ib/ib-dp/physics/) and tick them off on the [printable checklist](/checklists/ib/ib-dp/physics/). Not sure where to start? Try the [free short diagnostics](/diagnostics/).
 
 Use G = 6.67 × 10⁻¹¹ N m² kg⁻².
 

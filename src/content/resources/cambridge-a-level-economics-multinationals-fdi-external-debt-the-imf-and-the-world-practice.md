@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover syllabus outcomes 11.5.3 to 11.5.7 in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 11 is A Level content only. All firms, countries and figures are invented for illustration. Answers show each creditworthy step with a mark in square brackets, and the bold figure at the end is the question total.
 
-Links: [study guide](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world/), [revision notes](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world/), [revision notes](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -137,7 +137,7 @@ Estimate the short-run effect, such as lower output and jobs from cutting a budg
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-multinationals-fdi-external-debt-the-imf-and-the-world/).
 - See the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

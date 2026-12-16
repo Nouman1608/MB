@@ -236,7 +236,7 @@ exaggeration, and explain what each exaggeration criticises.
   and [Readers, writers and texts practice](/resources/ib-dp-language-a-language-literature-readers-writers-texts-practice/)
 - [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

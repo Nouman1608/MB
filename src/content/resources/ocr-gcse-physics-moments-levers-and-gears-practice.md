@@ -159,7 +159,7 @@ These questions cover statements P2.3k, P2.3l and P2.3m of OCR GCSE (9-1) Gatewa
 
 - Go back over the [study guide](/resources/ocr-gcse-physics-moments-levers-and-gears/) or the [revision notes](/resources/ocr-gcse-physics-moments-levers-and-gears-revision-notes/) for anything you missed.
 - Visit the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off the [checklist](/checklists/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) next.
+- Try the [free short diagnostics](/diagnostics/) next.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

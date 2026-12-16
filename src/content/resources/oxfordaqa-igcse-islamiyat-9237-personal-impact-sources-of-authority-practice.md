@@ -162,4 +162,4 @@ Applications (AO2), for example:
 - "He looks to your heart" supports the priority of sincerity and taqwa.
 - "And to your deeds" shows that actions also count.
 
-Level 4 answers use the passage directly, give reasoning on both sides, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, each supported by evidence and reasoning.

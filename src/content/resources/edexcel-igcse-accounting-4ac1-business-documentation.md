@@ -27,7 +27,7 @@ This guide goes deeper into section 2.1, Business documentation, of Topic 2 (Int
 
 The [business documentation and books of original entry study guide](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry/) follows one order from purchase order to remittance advice and then moves on to the day books. This page stays with the documents: what each one must contain, how to calculate the figures on it, how documents are checked against each other and which book each one feeds. Condense it with the [business documentation revision notes](/resources/edexcel-igcse-accounting-4ac1-business-documentation-revision-notes/) and test it with the [business documentation practice questions](/resources/edexcel-igcse-accounting-4ac1-business-documentation-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 2.1 asks you to do
 

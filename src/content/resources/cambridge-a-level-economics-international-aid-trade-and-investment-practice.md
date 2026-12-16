@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow sections 11.5.1 and 11.5.2 of the Cambridge International AS & A Level Economics 9708 syllabus (examination in 2026, 2027 and 2028). This is A Level content, topic 11. Every country and figure is invented. Read the [study guide](/resources/cambridge-a-level-economics-international-aid-trade-and-investment/) or the [revision notes](/resources/cambridge-a-level-economics-international-aid-trade-and-investment-revision-notes/) first. Course home: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/). Checklist: [Cambridge A Level Economics](/checklists/cambridge/a-level/economics/). Diagnostics: [all free 10-minute diagnostics](/diagnostics/).
+These questions follow sections 11.5.1 and 11.5.2 of the Cambridge International AS & A Level Economics 9708 syllabus (examination in 2026, 2027 and 2028). This is A Level content, topic 11. Every country and figure is invented. Read the [study guide](/resources/cambridge-a-level-economics-international-aid-trade-and-investment/) or the [revision notes](/resources/cambridge-a-level-economics-international-aid-trade-and-investment-revision-notes/) first. Course home: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/). Checklist: [Cambridge A Level Economics](/checklists/cambridge/a-level/economics/). Diagnostics: [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -166,7 +166,7 @@ These questions follow sections 11.5.1 and 11.5.2 of the Cambridge International
 - [Revision notes](/resources/cambridge-a-level-economics-international-aid-trade-and-investment-revision-notes/)
 - [Study guide](/resources/cambridge-a-level-economics-international-aid-trade-and-investment/)
 - [Course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

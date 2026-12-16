@@ -115,7 +115,7 @@ Tradition connects the verse with Arafat during the Farewell Pilgrimage, which i
 
 ## Using Qur'an 5:3 in a 12-mark answer
 
-A statement such as "The most important part of the Prophet's (pbuh) legacy is that the religion was completed" can be examined with the passage. Agree by quoting "I have perfected for you your religion" and showing that the Qur'an and Sunnah guide every area of life. Challenge by showing that behaviour, such as justice, honesty and kindness to parents, is also a legacy and that guidance means little if it is not lived. Then reach a judgement: the completed message and the lived example belong together.
+A statement such as "The most important part of the Prophet's (pbuh) legacy is that the religion was completed" can be examined with the passage by explaining why it is significant for Muslims. Quote "I have perfected for you your religion" to show that the Qur'an and Sunnah guide every area of life. Then show that the completed message is meant to be lived, through behaviour such as justice, honesty and kindness to parents, so the Prophet's (pbuh) example is part of the same legacy. Tie each point to a phrase of the passage.
 
 ## Common mistakes
 

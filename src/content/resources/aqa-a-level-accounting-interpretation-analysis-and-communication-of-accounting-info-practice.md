@@ -174,7 +174,7 @@ Use your calculated figures, cover every area the question names, such as stakeh
 - [Exam preparation guide](/resources/aqa-a-level-accounting-exam-preparation/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [7127 checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -35,7 +35,7 @@ at A-level"; those notes are marked **Assessed at A-level**.
 Links: [course hub](/boards/oxfordaqa/a-level/accounting/),
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/),
 [practice questions](/resources/oxfordaqa-a-level-accounting-budgeting-practice/),
-[free 10-minute diagnostics](/diagnostics/), and the
+[free short diagnostics](/diagnostics/), and the
 [sole trader statements guide](/resources/oxfordaqa-a-level-accounting-preparation-of-financial-statements-of-sole/)
 for statement layouts. Every figure here is invented.
 

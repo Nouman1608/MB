@@ -142,7 +142,7 @@ These questions are matched to OxfordAQA International AS and A-level Economics 
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-economics-merit-and-demerit-goods-market-imperfections-and-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-merit-and-demerit-goods-market-imperfections-and/).
 - Tick off outcomes on the [printable checklist](/checklists/oxfordaqa/a-level/economics/) and visit the [course hub](/boards/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class on the [trial page](/trial/).
 
 ## Frequently asked questions

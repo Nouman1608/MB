@@ -215,7 +215,7 @@ Subsection 3.2.3 Solving equations and inequalities covers A17 to A22: linear an
 - [Algebra practice questions](/resources/aqa-gcse-mathematics-algebra-practice/) for the rest of Topic 2
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

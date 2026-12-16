@@ -160,7 +160,7 @@ Sciences contributes the key concepts change, relationships and systems, though 
 - [Global contexts study guide](/resources/ib-myp-sciences-global-contexts/)
 - [MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

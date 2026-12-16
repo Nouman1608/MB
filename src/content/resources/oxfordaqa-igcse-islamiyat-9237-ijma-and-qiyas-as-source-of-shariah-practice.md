@@ -163,4 +163,4 @@ Applications (AO2), for example:
 - "Evil it is as a destination" shows how serious it is to leave the community's path.
 - Credit candidates who note that the verse is a warning and that the case for Ijma comes from scholars' reading of it.
 
-Level 4 answers use the passage directly, argue both sides with examples, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with examples.

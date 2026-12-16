@@ -34,7 +34,7 @@ Test yourself afterwards with the
 [aldehydes and ketones practice questions](/resources/aqa-a-level-chemistry-aldehydes-and-ketones-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/) and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. For a quick check
-across the course, use the [free 10-minute diagnostics](/diagnostics/).
+across the course, use the [free short diagnostics](/diagnostics/).
 
 ## Checklist for 3.3.8 (all A-level only)
 

@@ -194,7 +194,7 @@ Adding or subtracting surds before simplifying them to the same surd. Simplify e
 - [Study guide for this unit](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots/)
 - [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/)
 - [Printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

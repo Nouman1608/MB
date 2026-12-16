@@ -179,7 +179,7 @@ Yes, a recommendation that depends on a condition, such as a contract being sign
 - Revise with the [revision notes](/resources/igcse-business-0264-production-of-goods-and-services-revision-notes/).
 - Re-read the [study guide](/resources/igcse-business-0264-production-of-goods-and-services/).
 - Go to the [course page](/boards/cambridge/igcse/business/) or print the [checklist](/checklists/cambridge/igcse/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -121,8 +121,9 @@ export interface ExamSeriesKeyDates {
  * A series with only a timetable so far may use partialNote,
  * sourceDocument, officialSourceLabel and extraSources; delete them once
  * the key-dates PDF is in. Do not fill any field before Cambridge
- * publishes it. Update the page's title and description in
- * src/pages/exam-calendar/index.astro if they name the series.
+ * publishes it. The page's title and description are generated from
+ * these records by examCalendarSeo() below (the next series on the day of
+ * the build), so they need no edit.
  * Then run: node --experimental-strip-types scripts/test-exam-calendar-status.mjs
  */
 export const EXAM_SERIES_KEY_DATES: readonly ExamSeriesKeyDates[] = [
@@ -247,6 +248,8 @@ export const EXAM_SERIES_KEY_DATES: readonly ExamSeriesKeyDates[] = [
   },
 ] as const;
 
+import { seriesPhase } from './exam-calendar-status.mjs';
+
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 /** "16 August 2026" -> "2026-08-16"; undefined for text that is not one whole date ("Late September 2026"). */
@@ -304,4 +307,157 @@ export function examSeriesProblems(list: readonly ExamSeriesKeyDates[] = EXAM_SE
     if (i > 0 && s.examStartIso < list[i - 1].examStartIso) out.push(`${id}: records must be in exam order (starts before ${list[i - 1].seriesSlug})`);
   });
   return out;
+}
+
+// ---------------------------------------------------------------------------
+// Search title and description, generated from the records above.
+// ---------------------------------------------------------------------------
+
+const SEO_TITLE_MAX = 60;
+const SEO_DESCRIPTION_MAX = 155;
+
+/** Cambridge's own short name for a series: 'june-2027' -> "June 2027". */
+export function seriesShortName(s: Pick<ExamSeriesKeyDates, 'seriesSlug'>): string {
+  const [month, year] = s.seriesSlug.split('-');
+  return `${month.charAt(0).toUpperCase()}${month.slice(1)} ${year}`;
+}
+
+/** "March 2027" + "June 2027" -> "March & June 2027"; different years keep both. */
+function joinSeriesNames(list: readonly ExamSeriesKeyDates[]): string {
+  const names = list.map(seriesShortName);
+  if (names.length === 2) {
+    const [a, b] = names.map((n) => n.split(' '));
+    if (a[1] === b[1]) return `${a[0]} & ${b[0]} ${a[1]}`;
+  }
+  return names.join(' & ');
+}
+
+/** "Late September 2027" -> "late September 2027"; whole dates unchanged. */
+function inSentence(text: string): string {
+  return /^(Early|Mid|Late)\b/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text;
+}
+
+/** "3 February 2027" to "4 March 2027" -> "3 February to 4 March 2027". */
+function examWindow(s: ExamSeriesKeyDates): string {
+  const start = inSentence(s.examPeriodStart);
+  const end = inSentence(s.examPeriodEnd.replace(/\s*\(.*\)$/, ''));
+  const year = /\b(\d{4})$/.exec(end)?.[1];
+  const trimmedStart = year && start.endsWith(` ${year}`) ? start.slice(0, -year.length - 1) : start;
+  return `${trimmedStart} to ${end}`;
+}
+
+function shortGroup(group: string): string {
+  return group.replace(/^Cambridge International /, '').replace(/Cambridge /g, '').replace(/ \(.*\)$/, '');
+}
+
+function resultsText(s: ExamSeriesKeyDates): string {
+  if (s.resultsReleased.length === 1) return inSentence(s.resultsReleased[0].date);
+  return s.resultsReleased.map((r) => `${inSentence(r.date)} (${shortGroup(r.qualificationGroup)})`).join(', ');
+}
+
+/** The entry deadline still ahead of `todayIso`, if any. */
+function openEntryDeadline(todayIso: string, s: ExamSeriesKeyDates): string | undefined {
+  if (s.finalEntriesDeadlineIso && s.finalEntriesDeadline && s.finalEntriesDeadlineIso >= todayIso) {
+    return `final entries close ${s.finalEntriesDeadline}`;
+  }
+  if (s.lateEntriesDeadlineIso && s.lateEntriesDeadline && s.lateEntriesDeadlineIso >= todayIso) {
+    return `late entries close ${s.lateEntriesDeadline}`;
+  }
+  return undefined;
+}
+
+/** The first results date of a series, as written ("13 May 2027"). */
+function firstResultsDate(s: ExamSeriesKeyDates): string {
+  const exact = s.resultsReleased.find((r) => isoFromDateText(r.date) === s.resultsIso);
+  return inSentence((exact ?? s.resultsReleased[0]).date);
+}
+
+/** Sentences about one series, longest first; the caller keeps the longest that fits. */
+function seriesSentences(todayIso: string, s: ExamSeriesKeyDates): string[] {
+  const name = `${seriesShortName(s)} series`;
+  const exams = `exams ${examWindow(s)}`;
+  const entries = openEntryDeadline(todayIso, s);
+  const hasResults = s.resultsReleased.length > 0;
+  const variants: string[][] = [];
+  if (entries && hasResults) variants.push([entries, exams, `results ${resultsText(s)}`]);
+  if (entries && hasResults && s.resultsReleased.length > 1) variants.push([entries, exams, `results from ${firstResultsDate(s)}`]);
+  if (hasResults) variants.push([exams, `results ${resultsText(s)}`]);
+  if (hasResults && s.resultsReleased.length > 1) variants.push([exams, `results from ${firstResultsDate(s)}`]);
+  if (entries) variants.push([entries, exams]);
+  variants.push([exams]);
+  return variants.map((parts) => `${name}: ${parts.join('; ')}.`);
+}
+
+function resultsSentences(s: ExamSeriesKeyDates): string[] {
+  const name = `${seriesShortName(s)} results`;
+  if (s.resultsReleased.length === 0) return [`${seriesShortName(s)} series: exams ${examWindow(s)}.`];
+  const out = [`${name}: ${resultsText(s)}.`];
+  if (s.resultsReleased.length > 1) out.push(`${name} from ${firstResultsDate(s)}.`);
+  return out;
+}
+
+export interface ExamCalendarSeo {
+  readonly title: string;
+  readonly description: string;
+  /** The series the title is about (first upcoming one). */
+  readonly featured: readonly ExamSeriesKeyDates[];
+}
+
+/**
+ * Title and description for /exam-calendar/, built from the records on the
+ * day of the build (`todayIso`), so a new build moves them on to the next
+ * series without anyone editing the page. The title names the next one or
+ * two series that have not started; the description gives that series'
+ * dates, the results dates of a series that has finished but whose results
+ * are not out yet, and the following series, as many as fit in 155
+ * characters. Every date is copied from a record, never worked out.
+ */
+export function examCalendarSeo(todayIso: string, list: readonly ExamSeriesKeyDates[] = EXAM_SERIES_KEY_DATES): ExamCalendarSeo {
+  const upcoming = list.filter((s) => seriesPhase(todayIso, s) === 'upcoming');
+  const current = list.filter((s) => {
+    const phase = seriesPhase(todayIso, s);
+    return phase === 'in-progress' || phase === 'awaiting-results';
+  });
+  const featured = upcoming.length > 0 ? upcoming.slice(0, 2) : list.slice(-1);
+
+  const names = joinSeriesNames(featured);
+  const first = seriesShortName(featured[0]);
+  const titles = [
+    `Cambridge ${names} Exam Dates, Entries & Results`,
+    `Cambridge ${names} Exam Dates & Results`,
+    `Cambridge ${names} Exam Dates`,
+    `Cambridge ${first} Exam Dates & Results`,
+    `Cambridge ${first} Exam Dates`,
+  ];
+  const title = titles.find((t) => t.length <= SEO_TITLE_MAX) ?? titles[titles.length - 1];
+
+  // In order of priority; each item lists its sentences longest first.
+  const items: string[][] = [];
+  if (upcoming[0]) items.push(seriesSentences(todayIso, upcoming[0]));
+  for (const s of current) items.push(resultsSentences(s));
+  for (const s of upcoming.slice(1)) items.push(seriesSentences(todayIso, s));
+  items.push(["From Cambridge's own key-dates documents."]);
+
+  if (items.length === 1) items.unshift(resultsSentences(featured[0]));
+
+  // First pass: the shortest sentence of each item, in priority order, while
+  // it fits. Second pass: lengthen each kept item, in the same order, to its
+  // longest sentence that still fits.
+  const chosen: (number | undefined)[] = items.map(() => undefined);
+  const join = (): string => items.flatMap((v, i) => (chosen[i] === undefined ? [] : [v[chosen[i] as number]])).join(' ');
+  items.forEach((variants, i) => {
+    chosen[i] = variants.length - 1;
+    if (join().length > SEO_DESCRIPTION_MAX) chosen[i] = undefined;
+  });
+  items.forEach((variants, i) => {
+    if (chosen[i] === undefined) return;
+    for (let v = 0; v < (chosen[i] as number); v++) {
+      const kept: number | undefined = chosen[i];
+      chosen[i] = v;
+      if (join().length <= SEO_DESCRIPTION_MAX) return;
+      chosen[i] = kept;
+    }
+  });
+  const description = join() || items[0][items[0].length - 1];
+  return { title, description, featured };
 }

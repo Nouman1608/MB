@@ -35,7 +35,7 @@ For fast recall, use the [Group 7 revision notes](/resources/edexcel-ial-chemist
 then test yourself with the [Group 7 practice questions](/resources/edexcel-ial-chemistry-inorganic-chemistry-of-group-7-practice/).
 Every Edexcel IAL Chemistry page is listed on the [course hub](/boards/edexcel/a-level/chemistry/). Mark off
 each outcome on the [printable checklist](/checklists/edexcel/a-level/chemistry/). Our free
-[10-minute diagnostic](/diagnostics/) can point out weak spots. Oxidation numbers and half-equations come from
+[short diagnostic](/diagnostics/) can point out weak spots. Oxidation numbers and half-equations come from
 Topic 8A, [Redox chemistry](/resources/edexcel-ial-chemistry-redox-chemistry/).
 
 **Data used on this page (use these values):** H 1.0, N 14.0, K 39.1, Ca 40.1, Br 79.9, Ag 107.9, I 126.9.

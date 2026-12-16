@@ -160,7 +160,7 @@ No. Returns to scale describe how output responds when all inputs rise by the sa
 
 - Review with the [revision notes](/resources/aqa-a-level-economics-costs-of-production-and-economies-and-diseconomies-of-revision-notes/) and re-read the [study guide](/resources/aqa-a-level-economics-costs-of-production-and-economies-and-diseconomies-of/).
 - Check the [course hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

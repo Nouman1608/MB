@@ -52,8 +52,11 @@ test('group: 3-decimal currencies keep 3 decimals', () => {
   const r = calculateFee({ region: 'Kuwait', format: 'group', igcseSubjects: 3 });
   assert.equal(r.total, roundFor('KWD', 3 * 22.5 * 0.8));
   assert.equal(r.total, 54);
+  // Audit 4.2.8: Gulf per-class fees are in quarters (5.000 OMR), so totals are tidy.
   const o = calculateFee({ region: 'Oman', format: 'one-to-one', tier: 'igcse', classes: 3 });
-  assert.equal(o.total, 14.952);
+  assert.equal(o.total, 15);
+  const b = calculateFee({ region: 'Bahrain', format: 'one-to-one', tier: 'aLevel', classes: 3 });
+  assert.equal(b.total, 16.5);
 });
 
 test('one-to-one: per class by default, never discounted, totals only when classes are given', () => {
@@ -110,7 +113,7 @@ test('one-to-one-only courses (D-335): Rs 6,000 per class, conversions elsewhere
   // D-517: the US dollar fee is set by Marlbridge.
   assert.equal(us.indicative, false);
   const kw = calculateFee({ region: 'Kuwait', format: 'one-to-one-only', classes: 3 });
-  assert.equal(kw.total, 19.98);
+  assert.equal(kw.total, 20.25);
   assert.equal(kw.discountPercent, 0);
 });
 

@@ -22,6 +22,7 @@
  * title now names the qualifications and the description the real count.
  */
 import PageLayout from '../../layouts/PageLayout.astro';
+import Button from '../../components/ui/Button.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import CourseFinder from '../../components/tools/CourseFinder.astro';
@@ -74,13 +75,13 @@ const rows = subjects
             <label for="library-search" class="mb-1.5 block text-small font-semibold text-navy-800">Search the whole library</label>
             <p id="library-search-hint" class="m-0 mb-2.5 text-small text-ink-mute">Searches every course. To search one course only, choose it above and use the search box on its page.</p>
             <div class="flex gap-2">
-              <input id="library-search" name="q" type="search" autocomplete="off" aria-describedby="library-search-hint" placeholder="e.g. electrolysis, 9709, supply and demand" class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink placeholder:text-ink-mute" />
-              <button type="submit" class="min-h-11 shrink-0 rounded-sm bg-navy-800 px-5 text-small font-semibold text-white hover:bg-navy-700">Search</button>
+              <input id="library-search" name="q" type="search" autocomplete="off" aria-describedby="library-search-hint" placeholder="e.g. electrolysis, 9709, supply and demand" class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink placeholder:text-ink-mute" />
+              <Button type="submit" variant="primary" class="shrink-0">Search</Button>
             </div>
           </form>
         </div>
         <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
-          <li class="m-0"><a href="/diagnostics/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">10-minute diagnostics</span>{' '}<span class="text-label text-ink-mute">Find your weakest topics first</span></a></li>
+          <li class="m-0"><a href="/diagnostics/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Short diagnostics</span>{' '}<span class="text-label text-ink-mute">Find your weakest topics first</span></a></li>
           <li class="m-0"><a href="/practice/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Self-check practice</span>{' '}<span class="text-label text-ink-mute">Questions with worked answers</span></a></li>
           <li class="m-0"><a href="/flashcards/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Flashcards</span>{' '}<span class="text-label text-ink-mute">Cards for every topic and subtopic</span></a></li>
           <li class="m-0"><a href="/revision-planner/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Revision planner</span>{' '}<span class="text-label text-ink-mute">A weekly plan that fits your time</span></a></li>

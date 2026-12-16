@@ -153,7 +153,7 @@ None of these touches the fundamentals. Every school prays five times, fasts in 
 
 ## Exam technique
 
-**Name** or **give** questions want a founder, a city, a book or a method. **Explain** questions want a feature plus why it matters, as above. In a 6-mark answer, Qur'an 4:59 or the Hadith of Mu'adh ibn Jabal (RA) are the clearest sources to apply. A 12-mark statement such as "Having different schools of law weakens the Ummah" needs both sides: diversity as mercy and flexibility, against the risk of division, using the passage's "if you disagree over anything, refer it to Allah and the Messenger".
+**Name** or **give** questions want a founder, a city, a book or a method. **Explain** questions want a feature plus why it matters, as above. In a 6-mark answer, Qur'an 4:59 or the Hadith of Mu'adh ibn Jabal (RA) are the clearest sources to apply. For a 12-mark statement such as "Having different schools of law weakens the Ummah", examine why it is significant for Muslims: what the schools mean for unity, the flexibility and mercy that diversity brings, and how the risk of division is handled, using the passage's "if you disagree over anything, refer it to Allah and the Messenger".
 
 ## Common mistakes
 

@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This set covers sections 9.1 and 9.2 of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: correlation, semi-average lines of best fit, y = mx + c, and prediction. For an odd number of pairs, leave out the middle pair and say so.
 
-Useful links: the [study guide](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit/), the [revision notes](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit-revision-notes/), the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the [free 10-minute diagnostics](/diagnostics/).
+Useful links: the [study guide](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit/), the [revision notes](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit-revision-notes/), the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -178,7 +178,7 @@ Find the equation of the line of best fit by the method of semi-averages. **[6]*
 
 * Re-read the [revision notes](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit-revision-notes/) or the [study guide](/resources/cambridge-o-level-statistics-scatter-diagrams-correlation-and-lines-of-best-fit/).
 * Open the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and tick off the [checklist](/checklists/cambridge/o-level/statistics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+* Take the [free short diagnostics](/diagnostics/) to find weak spots.
 * [Book a free trial class](/trial/) for help with this topic.
 
 ## Frequently asked questions

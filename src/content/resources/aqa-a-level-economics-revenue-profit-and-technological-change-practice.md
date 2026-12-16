@@ -123,7 +123,7 @@ Abnormal profit is what remains after also deducting the owner's opportunity cos
 
 - Review the [revision notes](/resources/aqa-a-level-economics-revenue-profit-and-technological-change-revision-notes/) and re-read the [study guide](/resources/aqa-a-level-economics-revenue-profit-and-technological-change/).
 - Check progress on the [printable checklist](/checklists/aqa/a-level/economics/) and the [course hub](/boards/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

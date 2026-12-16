@@ -172,7 +172,7 @@ Use the form the question asks for. If it asks for ax + by + c = 0 with integer 
 - Review the methods in the [revision notes](/resources/ocr-a-level-mathematics-straight-lines-and-circles-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-mathematics-straight-lines-and-circles/) for any topic that cost you marks.
 - See the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take one of our [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

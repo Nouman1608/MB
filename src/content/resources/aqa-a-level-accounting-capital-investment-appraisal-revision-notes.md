@@ -31,7 +31,7 @@ untiered; section 3.13 is assessed on Paper 2. For full explanations and longer 
 Links: [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/),
 [printable checklist](/checklists/aqa/a-level/accounting/),
 [practice questions](/resources/aqa-a-level-accounting-capital-investment-appraisal-practice/) and the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## 3.13 at a glance
 

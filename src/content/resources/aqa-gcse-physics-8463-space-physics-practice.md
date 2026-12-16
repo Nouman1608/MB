@@ -191,7 +191,7 @@ Explain why the satellite is accelerating. **[3]**
 - [AQA GCSE Physics exam preparation](/resources/aqa-gcse-physics-exam-preparation/)
 - [AQA GCSE Physics course hub](/boards/aqa/gcse/physics/)
 - [Printable checklist](/checklists/aqa/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

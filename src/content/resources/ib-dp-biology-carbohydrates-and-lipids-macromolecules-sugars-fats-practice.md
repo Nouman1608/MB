@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions practise IB Diploma Programme Biology topic B1.1 (Carbohydrates and lipids), statements B1.1.1 to B1.1.13, from the IB *Biology guide*, first assessment 2025. There is no higher level only content in B1.1, so every question suits SL and HL. Data values are supplied in the questions.
 
-Learn the content first in the [study guide](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats/) and the [revision notes](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Learn the content first in the [study guide](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats/) and the [revision notes](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -170,7 +170,7 @@ Explain the differences in rate. **[3]**
 
 - Revisit the [revision notes](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-revision-notes/) and the [study guide](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats/).
 - Tick off the topic on the [printable checklist](/checklists/ib/ib-dp/biology/) and return to the [IB DP Biology hub](/boards/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

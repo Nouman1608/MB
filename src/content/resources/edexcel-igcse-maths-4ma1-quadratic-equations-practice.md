@@ -225,7 +225,7 @@ Reject it with a reason if the quantity cannot be negative, such as a length, wi
 - Revise factorising expressions with the [use of symbols and algebraic manipulation study guide](/resources/igcse-edexcel-mathematics-use-of-symbols-and-algebraic-manipulation/).
 - See every topic on the [Edexcel IGCSE Mathematics course hub](/boards/edexcel/igcse/mathematics/).
 - Tick off what you know on the [printable checklist](/checklists/edexcel/igcse/mathematics/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

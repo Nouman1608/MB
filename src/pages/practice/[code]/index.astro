@@ -20,6 +20,7 @@
  * gets the real content, just not the interactive self-check flow.
  */
 import PageLayout from '../../../layouts/PageLayout.astro';
+import Button from '../../../components/ui/Button.astro';
 import Section from '../../../components/layout/Section.astro';
 import Container from '../../../components/layout/Container.astro';
 import { flagshipSpecs, academicHubPath } from '../../../utils/academic/index.ts';
@@ -95,7 +96,7 @@ const tierNames = tierScheme ? TIER_NAMES[tierScheme] : null;
 // D-286: the trial form now takes the exact course (validated there against
 // the taught-course allow-list), replacing the D-149 programme-only link.
 const trialHref = studyTrial(path, { course: spec.combination })?.replace('source=resource', 'source=practice');
-// D-286: where a 10-minute diagnostic exists for this code, it replaces the
+// D-286: where a short diagnostic exists for this code, it replaces the
 // older in-page "Diagnostic check" mode (25 questions, answers shown as you
 // go) so there are not two competing diagnostics for the same syllabus.
 const diagnosticSets = diagnosticsForCode(spec.code);
@@ -108,6 +109,24 @@ const diagnosticSets = diagnosticsForCode(spec.code);
  */
 const topicNames = Object.fromEntries((topicsFor(spec.boardSlug, spec.qualificationSlug, spec.subjectSlug)?.topics ?? []).map((t) => [t.slug, t.name]));
 const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQuestions, topicNames)).map(([k, v]) => [k, [v.label, tiered && coreFilterApplies(v) ? 1 : 0]]));
+
+/**
+ * December 2026 -- the page itself (before any script runs) lists the
+ * syllabus topics this bank covers, with how many questions each has, and
+ * shows a few sample questions with their worked answers. Before, the
+ * questions arrived only from /practice-data/ once the script ran, so the
+ * page's own text was a heading and one sentence. Everything here is read
+ * from the same question bank the session uses (buildClientQuestions).
+ * Samples: the first question of each of the first SAMPLE_COUNT topics, in
+ * syllabus order, so they spread across the course.
+ */
+const SAMPLE_COUNT = 4;
+const syllabusTopicList = topicsFor(spec.boardSlug, spec.qualificationSlug, spec.subjectSlug)?.topics ?? [];
+const inTopic = (slug: string) => clientQuestions.filter((q) => q.topics.some((t) => t.key.startsWith(`${slug}/`)));
+const bankTopics = syllabusTopicList
+  .map((t) => ({ slug: t.slug, number: t.number, stage: t.stage, name: t.name, questions: inTopic(t.slug) }))
+  .filter((t) => t.questions.length > 0);
+const sampleQuestions = bankTopics.slice(0, SAMPLE_COUNT).map((t) => ({ topic: t, q: t.questions[0] }));
 ---
 <PageLayout
   headerTrialHref={trialHref?.replace('source=practice', 'source=header')}
@@ -141,10 +160,10 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
 
       {diagnosticSets.length > 0 && (
         <div class="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-gold-500 bg-ivory p-4">
-          <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a 10-minute diagnostic first. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
+          <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a short diagnostic first{diagnosticSets.length === 1 ? ` (about ${diagnosticSets[0].minutes} minutes)` : ''}. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
           <div class="flex flex-wrap gap-2">
             {diagnosticSets.map((d) => (
-              <a href={diagnosticPath(d)} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-4 text-small font-medium text-ivory hover:bg-navy-700">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</a>
+              <Button href={diagnosticPath(d)} variant="primary">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : `Start the ${diagnosticSets[0].minutes}-minute diagnostic`}</Button>
             ))}
           </div>
         </div>
@@ -155,7 +174,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <span id="mb-practice-score" class="text-ink-mute"></span>
           <label class="ml-auto flex items-center gap-2 text-ink-mute">
             <span>Show:</span>
-            <select id="mb-practice-filter" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
+            <select id="mb-practice-filter" class="rounded-sm border border-field bg-white px-2 py-1 text-label">
               <option value="all">All questions</option>
               <option value="unattempted">Unattempted only</option>
               <option value="wrong">Previously wrong only</option>
@@ -163,7 +182,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           </label>
           <label class="flex items-center gap-2 text-ink-mute">
             <span>Mode:</span>
-            <select id="mb-practice-mode" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
+            <select id="mb-practice-mode" class="rounded-sm border border-field bg-white px-2 py-1 text-label">
               <option value="standard">Standard practice</option>
               <option value="mixed">Mixed revision (20, balanced by topic)</option>
               {diagnosticSets.length === 0 && <option value="diagnostic">Diagnostic check (one-time, broad coverage)</option>}
@@ -188,9 +207,9 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Which tier are you preparing for?</h2>
             <p class="m-0 mb-5 text-small text-ink-mute">{subjectTitle} is tiered: {tierNames?.upper} candidates cover {tierNames?.lower} content plus more. This decides which questions you'll be asked.</p>
             <div class="flex flex-wrap gap-3">
-              <button type="button" data-tier-choice="core" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.lower}</button>
-              <button type="button" data-tier-choice="extended" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.upper}</button>
-              <button type="button" data-tier-choice="unsure" class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Not sure</button>
+              <Button data-tier-choice="core" variant="primary">{tierNames?.lower}</Button>
+              <Button data-tier-choice="extended" variant="primary">{tierNames?.upper}</Button>
+              <Button data-tier-choice="unsure" variant="secondary">Not sure</Button>
             </div>
             <p class="m-0 mt-4 text-label text-ink-mute">Not sure includes some {tierNames?.upper}-only content — skip anything your course doesn't cover.</p>
           </div>
@@ -209,7 +228,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             {trialHref && <a id="practice-topic-trial" href={trialHref} data-cta="practice-answer-trial" class="mt-4 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-4">Need help with this question? Request a free trial class.</a>}
           </div>
           <div class="mt-6 flex flex-wrap items-center gap-3">
-            <button id="mb-practice-reveal" type="button" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Reveal answer</button>
+            <Button id="mb-practice-reveal" variant="primary">Reveal answer</Button>
             <button id="mb-practice-right" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this right</button>
             <button id="mb-practice-wrong" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this wrong</button>
             <button id="mb-practice-next" type="button" hidden class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Next question →</button>
@@ -233,7 +252,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <p class="m-0 mt-6 text-label text-ink-mute">A simple, deterministic check based on the questions you were just given, spread across the syllabus topics this bank covers — not a validated diagnostic assessment, and not a prediction of exam performance.</p>
           <div class="mt-5 flex flex-wrap items-center gap-3">
             <a href={hubPath} class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Review the syllabus hub</a>
-            {trialHref && <a href={trialHref} data-cta="practice-summary-trial" id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Request a free trial class</a>}
+            {trialHref && <Button href={trialHref} variant="highlight" data-cta="practice-summary-trial" id="mb-practice-teacher-support">Request a free trial class</Button>}
             <button type="button" id="mb-practice-diag-restart" class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Back to standard practice</button>
           </div>
         </div>
@@ -282,6 +301,48 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
       </div>
     </Container>
   </Section>
+
+  {bankTopics.length > 0 && (
+    <Section surface="ivory" border labelledby="practice-topics-heading">
+      <Container>
+        <h2 id="practice-topics-heading" class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Topics in this question bank</h2>
+        <p class="m-0 mb-6 max-w-measure text-small text-ink-mute">{clientQuestions.length} questions on {bankTopics.length} of the {syllabusTopicList.length} {spec.code} syllabus topics. Choose a topic to practise only its questions.</p>
+        <ol class="m-0 grid list-none gap-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+          {bankTopics.map((t) => (
+            <li class="m-0">
+              <a href={`${path}?topic=${encodeURIComponent(t.slug)}`} class="flex h-full items-baseline justify-between gap-3 rounded-sm border border-rule bg-white px-4 py-3 text-small no-underline hover:border-teal-500">
+                <span class="text-navy-800"><span class="text-ink-mute">{t.stage ? `${t.stage === 'A' ? 'A Level' : 'AS'} ` : ''}{t.number}.</span> {t.name}</span>
+                <span class="shrink-0 text-label text-ink-mute">{t.questions.length} question{t.questions.length === 1 ? '' : 's'}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+
+        {sampleQuestions.length > 0 && (
+          <section aria-labelledby="practice-samples-heading" class="mt-[clamp(40px,5vw,64px)]">
+            <h2 id="practice-samples-heading" class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Sample questions</h2>
+            <p class="m-0 mb-6 max-w-measure text-small text-ink-mute">{sampleQuestions.length} of the {clientQuestions.length} questions, from different topics. Try each one before you open the worked answer.</p>
+            <ol class="m-0 grid list-none gap-5 p-0">
+              {sampleQuestions.map(({ topic, q }) => (
+                <li class="m-0 rounded-sm border border-rule bg-white p-[clamp(20px,2.6vw,30px)]">
+                  <div class="mb-3 flex flex-wrap items-center justify-between gap-2 mb-label text-teal-700">
+                    <span>{topic.name}</span>
+                    {q.marks > 0 && <span>{q.marks} mark{q.marks === 1 ? '' : 's'}</span>}
+                  </div>
+                  <div class="practice-sample text-body leading-[1.65] text-ink" set:html={q.qHtml} />
+                  <details class="mt-4">
+                    <summary class="cursor-pointer text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">Worked answer</summary>
+                    <div class="practice-sample mt-3 text-body leading-[1.65] text-ink" set:html={q.aHtml} />
+                  </details>
+                  <p class="m-0 mt-4 text-label text-ink-mute">From <a href={`/resources/${q.resourceSlug}/`} class="underline decoration-teal-500 underline-offset-2">{q.resourceTitle}</a> · <a href={`${path}?topic=${encodeURIComponent(topic.slug)}`} class="underline decoration-teal-500 underline-offset-2">more {topic.name} questions</a></p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+      </Container>
+    </Section>
+  )}
 
   <script is:inline define:vars={{ storageKey, hubPath: hubPath, dataUrl, analyticsContext, tiered, tierNames, topicFilters, practicePath: path }}>
     (function () {
@@ -1125,14 +1186,17 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
 </PageLayout>
 
 <style>
+  .practice-sample :global(p),
   #mb-practice-question :global(p),
   #mb-practice-answer :global(p) {
     margin: 0 0 0.9em 0;
   }
+  .practice-sample :global(p:last-child),
   #mb-practice-question :global(p:last-child),
   #mb-practice-answer :global(p:last-child) {
     margin-bottom: 0;
   }
+  .practice-sample :global(code),
   #mb-practice-question :global(code),
   #mb-practice-answer :global(code) {
     background: var(--color-ivory);

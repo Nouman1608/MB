@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers the second half of the Fiscal policy topic in the OCR A Level Economics (H460) specification, version 3.0 (June 2026), for first assessment in 2021. It sits under Macroeconomics, in the application of policy instruments. The first half (the budget, taxation and budget position) is not repeated here. The specification labels no content as AS or A level only. All figures below are invented and illustrative.
 
-Links: [OCR Economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/), [revision notes](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-revision-notes/), [practice questions](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-practice/), [the multiplier and output gaps](/resources/ocr-a-level-economics-the-multiplier-the-economic-cycle-and-output-gaps/), [the macroeconomics guide](/resources/ocr-a-level-economics-macroeconomics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [OCR Economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/), [revision notes](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-revision-notes/), [practice questions](/resources/ocr-a-level-economics-fiscal-policy-2-deficits-debt-stabilisers-and-fiscal-practice/), [the multiplier and output gaps](/resources/ocr-a-level-economics-the-multiplier-the-economic-cycle-and-output-gaps/), [the macroeconomics guide](/resources/ocr-a-level-economics-macroeconomics/) and [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

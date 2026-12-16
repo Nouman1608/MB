@@ -28,7 +28,7 @@ For full explanations and longer worked examples, read the [marginal costing stu
 
 These notes cover **3.1.10 Marginal costing** of the OxfordAQA International AS and A-level Accounting (9615) specification, Version 1.2, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. The specification places 3.1.10 in the International AS content and assesses it on Paper 2. Comparing marginal costing with absorption and activity based costing is 3.2.2, International A-level only. Amounts are in dollars; all businesses are invented.
 
-Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/) · [exam preparation](/resources/oxfordaqa-a-level-accounting-exam-preparation/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [practice questions](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/) · [exam preparation](/resources/oxfordaqa-a-level-accounting-exam-preparation/) · [free short diagnostics](/diagnostics/)
 
 ## The nine terms in the specification
 

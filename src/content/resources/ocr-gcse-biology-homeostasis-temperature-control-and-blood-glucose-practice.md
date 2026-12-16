@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements B3.3a to B3.3e of module B3.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions 8 and 9 draw on B3.3d (glucagon), which is in bold in the specification and so Higher Tier only; they are labelled. All other questions suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose/) or the [revision notes](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [free 10-minute diagnostics](/diagnostics/).
+These questions cover statements B3.3a to B3.3e of module B3.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions 8 and 9 draw on B3.3d (glucagon), which is in bold in the specification and so Higher Tier only; they are labelled. All other questions suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose/) or the [revision notes](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -167,7 +167,7 @@ These questions cover statements B3.3a to B3.3e of module B3.3 in OCR GCSE (9-1)
 
 - Re-read the [revision notes](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose/).
 - Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [checklist](/checklists/ocr/gcse/biology/).
-- Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the [free short diagnostics](/diagnostics/).
 - Want a teacher to go through your answers? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

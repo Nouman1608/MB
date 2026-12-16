@@ -156,7 +156,7 @@ Both sides, such as the extra cost against possible gains in morale and lower tu
 
 - Revise with the [revision notes](/resources/o-level-business-organisation-and-management-revision-notes/) and re-read the [study guide](/resources/o-level-business-organisation-and-management/).
 - Check your coverage with the [printable checklist](/checklists/cambridge/o-level/business/) and the [course hub](/boards/cambridge/o-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest area.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest area.
 - [Book a free trial class](/trial/) if you want a teacher to go through your answers.
 
 ## Official syllabus

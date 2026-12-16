@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense IB Diploma Programme Biology sections A2.1 (Origins of cells) and A2.3 (Viruses) from the IB *Biology guide*, first assessment 2025. Both sections are **HL only**. For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl/), then test yourself with the [practice questions](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-practice/).
 
-Related pages: [Theme A: Unity and diversity revision notes](/resources/ib-dp-biology-theme-a-unity-diversity-revision-notes/), the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [Theme A: Unity and diversity revision notes](/resources/ib-dp-biology-theme-a-unity-diversity-revision-notes/), the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## A2.1 Origins of cells: the chain of ideas
 

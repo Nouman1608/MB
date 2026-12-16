@@ -129,7 +129,7 @@ These questions cover section 1.3, Business objectives, of the IB *Business mana
 - Revise the key points with the [revision notes](/resources/ib-dp-business-management-business-objectives-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-business-management-business-objectives/) for any weak area.
 - Browse the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and tick off points on the [checklist](/checklists/ib/ib-dp/business/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

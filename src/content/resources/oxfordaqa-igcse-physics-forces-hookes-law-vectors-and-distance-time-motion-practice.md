@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions are aligned to the OxfordAQA International GCSE Physics (9203) specification, version 5.2, for exams May/June 2018 onwards, sections 3.1.1 and 3.1.2. Where a question needs a value of g it is given in the question.
 
-Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [forces practice questions](/resources/oxfordaqa-igcse-physics-forces-practice/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [forces practice questions](/resources/oxfordaqa-igcse-physics-forces-practice/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 

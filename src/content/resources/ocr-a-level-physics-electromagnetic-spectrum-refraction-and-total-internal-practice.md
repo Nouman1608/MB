@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the OCR Advanced GCE in Physics A (H556) specification, Version 3.0 (March 2026), section 4.4.2 Electromagnetic waves, statements (a) to (e). Where a value of c is needed, use 3.00 × 10⁸ m s⁻¹ and treat the refractive index of air as 1.00. Explanations are in the [study guide](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal/) and [revision notes](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-revision-notes/). See also the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and [all free 10-minute diagnostics](/diagnostics/).
+These questions cover the OCR Advanced GCE in Physics A (H556) specification, Version 3.0 (March 2026), section 4.4.2 Electromagnetic waves, statements (a) to (e). Where a value of c is needed, use 3.00 × 10⁸ m s⁻¹ and treat the refractive index of air as 1.00. Explanations are in the [study guide](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal/) and [revision notes](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-revision-notes/). See also the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -177,7 +177,7 @@ Say that light slows down because the second medium has a higher refractive inde
 
 - Revise with the [revision notes](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal/).
 - Open the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

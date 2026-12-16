@@ -172,7 +172,7 @@ Course pages: the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/i
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-physics-reflection-refraction-refractive-index-and-total-revision-notes/) for any answers you missed.
 - Go back to the [study guide](/resources/oxfordaqa-igcse-physics-reflection-refraction-refractive-index-and-total/) for full explanations.
 - Open the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your weakest topic.
+- Take one of the [free short diagnostics](/diagnostics/) to find your weakest topic.
 - [Book a free trial class](/trial/) if you want help with the unit.
 
 ## Frequently asked questions

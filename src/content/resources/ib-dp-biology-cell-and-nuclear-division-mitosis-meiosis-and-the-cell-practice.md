@@ -173,7 +173,7 @@ These questions practise sub-topic D2.1, Cell and nuclear division, from the IB 
 
 - Review the [revision notes](/resources/ib-dp-biology-cell-and-nuclear-division-mitosis-meiosis-and-the-cell-revision-notes/) and the [study guide](/resources/ib-dp-biology-cell-and-nuclear-division-mitosis-meiosis-and-the-cell/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [checklist](/checklists/ib/ib-dp/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

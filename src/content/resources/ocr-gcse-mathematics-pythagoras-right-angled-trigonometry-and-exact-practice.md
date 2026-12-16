@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow OCR GCSE (9-1) Mathematics J560, specification Version 2.1 (August 2026), statements 10.05a, 10.05b and 10.05c. Questions 1 to 8 are in the Foundation tier and Higher tier content. Questions 9 to 11 are **Higher tier only**. Read the [study guide](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact/) first and keep the [revision notes](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact-revision-notes/) to hand. See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Unless told otherwise, round lengths to 3 significant figures and angles to 1 decimal place. Diagrams are not drawn: sketch each one yourself.
+These questions follow OCR GCSE (9-1) Mathematics J560, specification Version 2.1 (August 2026), statements 10.05a, 10.05b and 10.05c. Questions 1 to 8 are in the Foundation tier and Higher tier content. Questions 9 to 11 are **Higher tier only**. Read the [study guide](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact/) first and keep the [revision notes](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact-revision-notes/) to hand. See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/). Unless told otherwise, round lengths to 3 significant figures and angles to 1 decimal place. Diagrams are not drawn: sketch each one yourself.
 
 ## Questions
 
@@ -148,7 +148,7 @@ These questions follow OCR GCSE (9-1) Mathematics J560, specification Version 2.
 ## More on this topic
 
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-pythagoras-right-angled-trigonometry-and-exact/).
-- Find your weak topics with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak topics with the [free short diagnostics](/diagnostics/).
 - Tick off the unit on the [printable checklist](/checklists/ocr/gcse/mathematics/) and return to the [course hub](/boards/ocr/gcse/mathematics/).
 - [Book a free trial class](/trial/).
 

@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover sub-topics C.2 (Wave model) and C.5 (Doppler effect) from the IB *Physics guide* (first assessment 2025). Questions 1 to 9 are SL and HL. Questions 10 and 11 use the formulas for sound that are additional higher level, so they are marked HL only. Where a value is needed it is given in the question. Teaching is in the [study guide](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect/) and the [revision notes](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect-revision-notes/). The [course hub](/boards/ib/ib-dp/physics/) and [printable checklist](/checklists/ib/ib-dp/physics/) show where this unit sits. Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sub-topics C.2 (Wave model) and C.5 (Doppler effect) from the IB *Physics guide* (first assessment 2025). Questions 1 to 9 are SL and HL. Questions 10 and 11 use the formulas for sound that are additional higher level, so they are marked HL only. Where a value is needed it is given in the question. Teaching is in the [study guide](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect/) and the [revision notes](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect-revision-notes/). The [course hub](/boards/ib/ib-dp/physics/) and [printable checklist](/checklists/ib/ib-dp/physics/) show where this unit sits. Not sure where to start? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ These questions cover sub-topics C.2 (Wave model) and C.5 (Doppler effect) from 
 - Recall the formulas in the [revision notes](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/ib-dp-physics-travelling-waves-and-the-doppler-effect/).
 - Open the [IB DP Physics course hub](/boards/ib/ib-dp/physics/) and tick off the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+- Take the [free short diagnostics](/diagnostics/) to find gaps.
 - Or [book a free trial class](/trial/).
 
 ## Frequently asked questions

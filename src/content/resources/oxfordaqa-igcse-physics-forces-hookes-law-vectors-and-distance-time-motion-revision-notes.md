@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These revision notes are aligned to the OxfordAQA International GCSE Physics (9203) specification, version 5.2, for exams May/June 2018 onwards, sections 3.1.1 and 3.1.2. They condense the [full study guide](/resources/oxfordaqa-igcse-physics-forces-hookes-law-vectors-and-distance-time-motion/), which has the explanations and longer worked examples. Test yourself afterwards with the [practice questions](/resources/oxfordaqa-igcse-physics-forces-hookes-law-vectors-and-distance-time-motion-practice/).
 
-Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [forces revision notes](/resources/oxfordaqa-igcse-physics-forces-revision-notes/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), [forces revision notes](/resources/oxfordaqa-igcse-physics-forces-revision-notes/) and the free [short diagnostics](/diagnostics/).
 
 ## Key terms
 

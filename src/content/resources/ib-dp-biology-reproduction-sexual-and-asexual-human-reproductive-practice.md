@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover statements D3.1.1 to D3.1.12 of the IB *Biology guide*, first assessment 2025, for DP Biology. All questions are SL and HL. Data is supplied for practice only.
 
-Use the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive/) and [revision notes](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive-revision-notes/) first if needed. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Use the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive/) and [revision notes](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive-revision-notes/) first if needed. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -165,7 +165,7 @@ Use the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-h
 
 - Re-read the [revision notes](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive-revision-notes/) and the [study guide](/resources/ib-dp-biology-reproduction-sexual-and-asexual-human-reproductive/).
 - Tick off statements on the [printable checklist](/checklists/ib/ib-dp/biology/) and open the [IB DP Biology hub](/boards/ib/ib-dp/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

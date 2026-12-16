@@ -183,7 +183,7 @@ Use 24.0 dm³ mol⁻¹ for the molar gas volume at RTP.
 
 ## More on this topic
 
-- Find weak spots across the course: [all free 10-minute diagnostics](/diagnostics/)
+- Find weak spots across the course: [all free short diagnostics](/diagnostics/)
 - Recap the tables and methods: [Group 2 revision notes](/resources/ocr-a-level-chemistry-group-2-revision-notes/)
 - Full explanations and worked examples: [Group 2 study guide](/resources/ocr-a-level-chemistry-group-2/)
 - Moles, masses and gas volumes: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)

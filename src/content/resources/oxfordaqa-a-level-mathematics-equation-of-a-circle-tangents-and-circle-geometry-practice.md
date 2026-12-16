@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover content area PP1.1 (Circle) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International AS, Unit PSM1. For explanations, use the [study guide](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). Not sure what to practise? Take a [free 10-minute diagnostic](/diagnostics/). Show full working throughout.
+These questions cover content area PP1.1 (Circle) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International AS, Unit PSM1. For explanations, use the [study guide](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). Not sure what to practise? Take a [free short diagnostic](/diagnostics/). Show full working throughout.
 
 ## Questions
 
@@ -152,7 +152,7 @@ These questions cover content area PP1.1 (Circle) of the OxfordAQA International
 - Review the [revision notes](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry/) for any method that went wrong.
 - Return to the [OxfordAQA A-level Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) or print the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

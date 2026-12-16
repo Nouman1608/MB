@@ -151,7 +151,7 @@ These questions cover section 3.4, **Legal controls**, of the Cambridge IGCSE Bu
 - Review the [revision notes](/resources/igcse-business-0264-legal-controls-revision-notes/) for the quick-recall tables.
 - Reread the [study guide](/resources/igcse-business-0264-legal-controls/) for the worked examples.
 - Open the [course page](/boards/cambridge/igcse/business/) and tick off the [checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) if you want help with evaluation answers.
 
 ## Frequently asked questions

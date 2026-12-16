@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover topic 1.4, Introduction to costing, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018: outcomes 1.4.1 to 1.4.13. This is Unit 1 (The Accounting System and Costing) content, part of the International AS. All money amounts are in dollars.
 
-Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Free [10-minute diagnostics](/diagnostics/).
+Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Free [short diagnostics](/diagnostics/).
 
 ## Questions
 

@@ -144,7 +144,7 @@ Give both benefits and costs of growth rather than only one side, explain how ea
 
 - Review the [revision notes](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment/).
 - Tick off topics on the [printable checklist](/checklists/ocr/gcse/economics/) and see the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/).
-- Use the [10-minute diagnostics](/diagnostics/) to check your weaker areas.
+- Use the [short diagnostics](/diagnostics/) to check your weaker areas.
 - [Book a free trial class](/trial/) to practise evaluation answers with a teacher.
 
 ## Official syllabus

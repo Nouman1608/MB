@@ -171,7 +171,7 @@ Learn the content first with the [Bonding study guide](/resources/ocr-gcse-chemi
 - Recap with the [Bonding revision notes](/resources/ocr-gcse-chemistry-bonding-revision-notes/).
 - Return to the [Bonding study guide](/resources/ocr-gcse-chemistry-bonding/) for any question you found hard.
 - See the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [J248 checklist](/checklists/ocr/gcse/chemistry/).
-- Take one of the [all free 10-minute diagnostics](/diagnostics/).
+- Take one of the [all free short diagnostics](/diagnostics/).
 - Try the [C2.1 purity and separating mixtures practice](/resources/ocr-gcse-chemistry-purity-separating-practice/).
 - [Book a free trial class](/trial/) with a Marlbridge teacher.
 

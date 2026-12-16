@@ -175,7 +175,7 @@ C2 drawn as a tetrahedral centre: two in-plane bonds, a solid wedge and a hashed
 - [Chirality study guide](/resources/edexcel-ial-chemistry-chirality/)
 - [Course hub](/boards/edexcel/a-level/chemistry/)
 - [Printable checklist](/checklists/edexcel/a-level/chemistry/)
-- Try one of our [all free 10-minute diagnostics](/diagnostics/).
+- Try one of our [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

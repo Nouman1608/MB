@@ -143,7 +143,7 @@ Recommendation: the loan, because it costs less over the period and ownership st
 - Go back to the [study guide](/resources/ib-dp-business-management-introduction-to-finance-and-sources-of-finance/).
 - Course hub: [IB DP Business Management](/boards/ib/ib-dp/business/)
 - Tick off the [printable checklist](/checklists/ib/ib-dp/business/)
-- Try all the [free 10-minute diagnostics](/diagnostics/)
+- Try all the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

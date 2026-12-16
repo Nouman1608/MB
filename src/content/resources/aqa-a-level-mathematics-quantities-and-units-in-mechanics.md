@@ -27,7 +27,7 @@ This guide teaches **Section P: Quantities and units in mechanics (P1)** of the 
 
 Section P is short, but every mechanics answer depends on it. A correct method with the wrong units, or with grams left as grams, gives a wrong number.
 
-Use this guide with the [Quantities and units revision notes](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-revision-notes/) and the [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free 10-minute diagnostics](/diagnostics/).
+Use this guide with the [Quantities and units revision notes](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-revision-notes/) and the [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free short diagnostics](/diagnostics/).
 
 ## What Section P covers
 
@@ -266,7 +266,7 @@ Your answer can only be as precise as your data. If g is given to two significan
 - Test yourself: [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/).
 - Forces as vectors and F = ma in component form: [Vectors study guide](/resources/aqa-a-level-mathematics-vectors/).
 - Modelling assumptions and checking answers: [Overarching themes](/resources/aqa-a-level-mathematics-overarching-themes/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
 
 ## Official syllabus

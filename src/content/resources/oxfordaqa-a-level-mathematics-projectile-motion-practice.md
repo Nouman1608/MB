@@ -146,7 +146,7 @@ These questions cover section M2.5 (Projectiles) of the OxfordAQA International 
 * Recap with the [revision notes](/resources/oxfordaqa-a-level-mathematics-projectile-motion-revision-notes/).
 * Revisit explanations in the [study guide](/resources/oxfordaqa-a-level-mathematics-projectile-motion/).
 * Use the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) to plan other topics.
-* Try [all free 10-minute diagnostics](/diagnostics/).
+* Try [all free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

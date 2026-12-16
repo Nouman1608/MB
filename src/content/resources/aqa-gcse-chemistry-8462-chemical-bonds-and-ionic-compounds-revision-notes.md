@@ -283,7 +283,7 @@ You need to know the structure of sodium chloride, where Na⁺ and Cl⁻ ions al
 - [Chemical bonds and ionic compounds study guide](/resources/aqa-gcse-chemistry-8462-chemical-bonds-and-ionic-compounds/)
 - [Chemical bonds and ionic compounds practice questions](/resources/aqa-gcse-chemistry-8462-chemical-bonds-and-ionic-compounds-practice/)
 - [Chemical bonds and ionic bonding practice questions](/resources/aqa-gcse-chemistry-ionic-bonding-practice/) (electron transfer and dot and cross)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

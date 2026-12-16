@@ -145,7 +145,7 @@ Before you start, work through the [Lattice enthalpy study guide](/resources/ocr
 
 - Definitions, tables and a self-test: [Lattice enthalpy revision notes](/resources/ocr-a-level-chemistry-lattice-enthalpy-revision-notes/)
 - Teaching from scratch, with worked cycles: [Lattice enthalpy study guide](/resources/ocr-a-level-chemistry-lattice-enthalpy/)
-- Find weak spots in other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Find weak spots in other topics: [all free short diagnostics](/diagnostics/)
 - Ionic lattices first met in Module 2: [Bonding and structure](/resources/ocr-a-level-chemistry-bonding-and-structure/)
 - Hess' law and measuring enthalpy changes: [Enthalpy changes](/resources/ocr-a-level-chemistry-enthalpy-changes/)
 - Entropy and feasibility, the next section: [Enthalpy and entropy](/resources/ocr-a-level-chemistry-enthalpy-and-entropy/)

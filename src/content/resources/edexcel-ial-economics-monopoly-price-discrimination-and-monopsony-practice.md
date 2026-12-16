@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 3.3.3 Market structures and contestability, item 6 (Monopoly) and item 7 (Monopsony), of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. The specification labels Unit 3 as an IAL compulsory unit, so this is IA2 content. All firms and figures are invented. Teaching is in the [study guide](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony/) and the [revision notes](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony-revision-notes/). See also the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [checklist](/checklists/edexcel/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover section 3.3.3 Market structures and contestability, item 6 (Monopoly) and item 7 (Monopsony), of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. The specification labels Unit 3 as an IAL compulsory unit, so this is IA2 content. All firms and figures are invented. Teaching is in the [study guide](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony/) and the [revision notes](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony-revision-notes/). See also the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [checklist](/checklists/edexcel/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -136,7 +136,7 @@ These questions cover section 3.3.3 Market structures and contestability, item 6
 - Re-read the [study guide](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony/) for any question you missed.
 - Revise with the [revision notes](/resources/edexcel-ial-economics-monopoly-price-discrimination-and-monopsony-revision-notes/).
 - Check the [Edexcel economics hub](/boards/edexcel/a-level/economics/) and the [printable checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

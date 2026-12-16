@@ -172,7 +172,7 @@ Use the value given in the question, normally g = 9.8 m s⁻². Rounding g to 10
 
 - Review the [revision notes](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension-revision-notes/) and the [study guide](/resources/ocr-a-level-mathematics-newtons-laws-weight-and-equilibrium-in-one-dimension/).
 - Course hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/) and the printable [checklist](/checklists/ocr/a-level/mathematics/).
-- Try all free [10-minute diagnostics](/diagnostics/).
+- Try all free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

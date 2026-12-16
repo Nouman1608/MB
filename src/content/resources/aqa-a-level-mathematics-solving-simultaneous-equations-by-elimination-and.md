@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers statement B4 of Section B (Algebra and functions) in the AQA A-level Mathematics specification, first teaching 2017. B4 asks you to use both elimination and substitution on pairs of equations in two unknowns, including one linear and one quadratic equation. Use this page with the [revision notes](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and-revision-notes/) and the [practice set](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and-practice/), then see the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and the [printable checklist](/checklists/aqa/a-level/mathematics/).
 
-Quadratic functions and the discriminant (B3) have their own pages: see [Quadratics, Simultaneous Equations and Inequalities](/resources/a-level-aqa-mathematics-quadratics-and-inequalities/). This guide goes deeper on B4 only. To find out where you stand first, try the [free 10-minute diagnostics](/diagnostics/).
+Quadratic functions and the discriminant (B3) have their own pages: see [Quadratics, Simultaneous Equations and Inequalities](/resources/a-level-aqa-mathematics-quadratics-and-inequalities/). This guide goes deeper on B4 only. To find out where you stand first, try the [free short diagnostics](/diagnostics/).
 
 ## What B4 asks you to do
 

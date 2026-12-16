@@ -203,7 +203,7 @@ Revise first from the [study guide](/resources/ib-dp-mathematics-ai-hl-further-f
 - [Study guide](/resources/ib-dp-mathematics-ai-hl-further-functions-modelling/).
 - [Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - [Printable checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

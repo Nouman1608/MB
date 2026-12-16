@@ -174,7 +174,7 @@ Use these relative atomic masses where needed: C 12.0, H 1.0, O 16.0, Ag 107.9, 
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/), to see which topics need work
+- [All free short diagnostics](/diagnostics/), to see which topics need work
 - [Carbonyl compounds revision notes](/resources/edexcel-ial-chemistry-carbonyl-compounds-revision-notes/) for a final recap
 - [Printable chemistry checklist](/checklists/edexcel/a-level/chemistry/) to tick off 15.6 to 15.8
 - [Carbonyl compounds study guide](/resources/edexcel-ial-chemistry-carbonyl-compounds/) to relearn anything you missed

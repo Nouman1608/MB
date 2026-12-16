@@ -161,7 +161,7 @@ Mutant 3: an addition of one base (A). [1] This is a frame shift: from the fifth
 
 - Go back over weak areas in the [study guide](/resources/aqa-a-level-biology-gene-mutations-and-stem-cells/) and the [revision notes](/resources/aqa-a-level-biology-gene-mutations-and-stem-cells-revision-notes/).
 - Track progress with the [printable checklist](/checklists/aqa/a-level/biology/) and browse the [AQA A-level Biology hub](/boards/aqa/a-level/biology/).
-- Find your next weak topic with the [free 10-minute diagnostics](/diagnostics/).
+- Find your next weak topic with the [free short diagnostics](/diagnostics/).
 - Want to talk these topics through? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

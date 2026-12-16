@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section **3.2.1 Notation, vocabulary and manipulation** (A1 to A7) of the AQA GCSE Mathematics (8300) specification, for teaching from September 2015 with exams from May/June 2017 (version 1.0). Content from the specification's "Higher content only" column is marked **Higher tier only**; everything else can appear on Foundation and Higher papers. For full explanations and worked examples, use the [study guide for this section](/resources/aqa-gcse-maths-8300-notation-vocabulary-and-manipulation/).
 
-Test yourself afterwards with the [practice questions for this section](/resources/aqa-gcse-maths-8300-notation-vocabulary-and-manipulation-practice/). The topic-level [Algebra revision notes](/resources/aqa-gcse-mathematics-algebra-revision-notes/) cover graphs, equations and sequences. The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free 10-minute diagnostics](/diagnostics/) help you find gaps.
+Test yourself afterwards with the [practice questions for this section](/resources/aqa-gcse-maths-8300-notation-vocabulary-and-manipulation-practice/). The topic-level [Algebra revision notes](/resources/aqa-gcse-mathematics-algebra-revision-notes/) cover graphs, equations and sequences. The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free short diagnostics](/diagnostics/) help you find gaps.
 
 ## Tier map for 3.2.1
 

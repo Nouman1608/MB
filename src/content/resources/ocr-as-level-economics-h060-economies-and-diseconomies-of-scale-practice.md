@@ -135,4 +135,4 @@ They are mainly managerial: as firms grow, communication, co-ordination and moti
 
 - Re-read the [economies of scale study guide](/resources/ocr-as-level-economics-h060-economies-and-diseconomies-of-scale/).
 - Recap with the [economies of scale revision notes](/resources/ocr-as-level-economics-h060-economies-and-diseconomies-of-scale-revision-notes/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense sections 2.6 (Irrecoverable debts) and 2.7 (Other receivables and other payables) of Topic 2 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Full explanations and worked ledgers, read the [study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/) first. The specification describes two papers and does not divide them into tiers.
 
-Links: [4AC1 course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [practice questions](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-practice/) and the [free 10-minute diagnostics](/diagnostics/). The figures are made up and in dollars, with no dollar sign in the working.
+Links: [4AC1 course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [practice questions](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-practice/) and the [free short diagnostics](/diagnostics/). The figures are made up and in dollars, with no dollar sign in the working.
 
 ## Section map
 

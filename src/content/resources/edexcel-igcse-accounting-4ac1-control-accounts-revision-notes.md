@@ -25,7 +25,7 @@ featured: false
 
 These notes condense section 3.2, Control accounts, of Topic 3 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Worked examples are in the [control accounts study guide](/resources/edexcel-igcse-accounting-4ac1-control-accounts/); exam-style questions are in the [control accounts practice set](/resources/edexcel-igcse-accounting-4ac1-control-accounts-practice/). The combined unit is in the [trial balance and control accounts revision notes](/resources/edexcel-igcse-accounting-trial-balance-and-control-accounts-revision-notes/). Amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

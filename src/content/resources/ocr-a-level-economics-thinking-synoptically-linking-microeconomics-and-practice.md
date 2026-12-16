@@ -160,7 +160,7 @@ Trace a chain from a change in one market, such as a cost or price change, throu
 
 - Revisit the [revision notes](/resources/ocr-a-level-economics-thinking-synoptically-linking-microeconomics-and-revision-notes/) and [study guide](/resources/ocr-a-level-economics-thinking-synoptically-linking-microeconomics-and/).
 - Return to the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [printable checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-This guide covers the standard level and higher level understandings of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). The higher level potential content in D.2 is taught in a separate unit and is not repeated here. Use the [revision notes](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic-revision-notes/) for recall and the [practice questions](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic-practice/) to test yourself. Find weak spots first with the [free 10-minute diagnostics](/diagnostics/).
+This guide covers the standard level and higher level understandings of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). The higher level potential content in D.2 is taught in a separate unit and is not repeated here. Use the [revision notes](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic-revision-notes/) for recall and the [practice questions](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic-practice/) to test yourself. Find weak spots first with the [free short diagnostics](/diagnostics/).
 
 Related pages: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and [electric current, resistance and circuits](/resources/ib-dp-physics-electric-current-resistance-and-circuits/).
 

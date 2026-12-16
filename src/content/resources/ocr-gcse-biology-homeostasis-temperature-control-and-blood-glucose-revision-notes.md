@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes follow the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. They cover statements B3.3a to B3.3e of module B3.3. Only B3.3d (glucagon) is in bold in the specification, so it is Higher Tier only; everything else applies to both tiers. For full explanations and worked examples, use the [study guide](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose/). When you can recall the notes, try the [practice questions](/resources/ocr-gcse-biology-homeostasis-temperature-control-and-blood-glucose-practice/).
 
-Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [printable checklist](/checklists/ocr/gcse/biology/). Not sure where to start? Take a free [10-minute diagnostic](/diagnostics/). Related topics: [endocrine system](/resources/ocr-gcse-biology-the-endocrine-system-thyroxine-adrenaline-and-the-revision-notes/) and [nervous system](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-revision-notes/).
+Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [printable checklist](/checklists/ocr/gcse/biology/). Not sure where to start? Take a free [short diagnostic](/diagnostics/). Related topics: [endocrine system](/resources/ocr-gcse-biology-the-endocrine-system-thyroxine-adrenaline-and-the-revision-notes/) and [nervous system](/resources/ocr-gcse-biology-nervous-system-coordinated-responses-and-reflex-arcs-revision-notes/).
 
 ## B3.3a: Why homeostasis matters
 

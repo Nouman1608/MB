@@ -225,7 +225,7 @@ buy or do-not-buy judgement; in (b), name the factor row you used.
 - [Study guide for project appraisal](/resources/edexcel-ial-accounting-project-appraisal/)
 - [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/)
 - [Printable checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

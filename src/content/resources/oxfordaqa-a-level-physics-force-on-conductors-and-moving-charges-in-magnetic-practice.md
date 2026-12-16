@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 3.10.1 (Magnetic flux density) and 3.10.2 (Moving charges in a magnetic field) of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4. Section 3.10 is International A-level only. Data: electron and proton charge magnitude 1.60 × 10⁻¹⁹ C; masses of electron 9.11 × 10⁻³¹ kg, proton 1.67 × 10⁻²⁷ kg and deuteron 3.34 × 10⁻²⁷ kg; 1 u = 1.66 × 10⁻²⁷ kg; g = 9.81 m s⁻². See the [study guide](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic/), [revision notes](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic-revision-notes/), the [subject hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 3.10.1 (Magnetic flux density) and 3.10.2 (Moving charges in a magnetic field) of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4. Section 3.10 is International A-level only. Data: electron and proton charge magnitude 1.60 × 10⁻¹⁹ C; masses of electron 9.11 × 10⁻³¹ kg, proton 1.67 × 10⁻²⁷ kg and deuteron 3.34 × 10⁻²⁷ kg; 1 u = 1.66 × 10⁻²⁷ kg; g = 9.81 m s⁻². See the [study guide](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic/), [revision notes](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic-revision-notes/), the [subject hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -151,7 +151,7 @@ These questions cover sections 3.10.1 (Magnetic flux density) and 3.10.2 (Moving
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic-revision-notes/)
 - Read the [study guide](/resources/oxfordaqa-a-level-physics-force-on-conductors-and-moving-charges-in-magnetic/)
 - See the [subject hub](/boards/oxfordaqa/a-level/physics/) and [printable checklist](/checklists/oxfordaqa/a-level/physics/)
-- Find weak areas: [all free 10-minute diagnostics](/diagnostics/)
+- Find weak areas: [all free short diagnostics](/diagnostics/)
 - Ready for help? [Book a free trial class](/trial/)
 
 ## Frequently asked questions

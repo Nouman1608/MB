@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 1.4 (Types of business organisation) and 1.5 (Business objectives and stakeholder objectives) of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. The command words follow the syllabus list, such as define, state, identify, outline, explain, calculate and justify. All businesses are invented and money is in dollars.
 
-Learn the content first in the [study guide](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder/) and the [revision notes](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder-revision-notes/). See also the [course hub](/boards/cambridge/o-level/business/), the [checklist](/checklists/cambridge/o-level/business/) and the [free 10-minute diagnostics](/diagnostics/).
+Learn the content first in the [study guide](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder/) and the [revision notes](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder-revision-notes/). See also the [course hub](/boards/cambridge/o-level/business/), the [checklist](/checklists/cambridge/o-level/business/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -170,7 +170,7 @@ Pick a form, link it to several facts in the stem, such as the finance needed, t
 
 - Review the [revision notes](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder-revision-notes/) and the [study guide](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder/).
 - Tick off the [checklist](/checklists/cambridge/o-level/business/) and visit the [course hub](/boards/cambridge/o-level/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

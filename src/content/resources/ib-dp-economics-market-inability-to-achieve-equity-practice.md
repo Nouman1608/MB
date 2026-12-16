@@ -164,7 +164,7 @@ Show the working for each year, carrying the new wealth figure into the next yea
 - Re-read the [study guide](/resources/ib-dp-economics-market-inability-to-achieve-equity/) for any question that cost you marks.
 - Use the [revision notes](/resources/ib-dp-economics-market-inability-to-achieve-equity-revision-notes/) for a final summary and self-test.
 - Check your coverage on the [IB DP Economics checklist](/checklists/ib/ib-dp/economics/) and see the [course hub](/boards/ib/ib-dp/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find other weak topics.
+- Try the [free short diagnostics](/diagnostics/) to find other weak topics.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Official syllabus

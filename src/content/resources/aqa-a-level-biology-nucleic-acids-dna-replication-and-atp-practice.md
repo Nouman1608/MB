@@ -36,7 +36,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions follow the AQA *AS and A-level Biology* specification (7401 and 7402, first teaching 2015), sections 3.1.5.1, 3.1.5.2 and 3.1.6. The content is part of both the AS and the A-level. Data values in the questions are supplied for the question and are not figures to memorise.
 
-Read the [study guide](/resources/aqa-a-level-biology-nucleic-acids-dna-replication-and-atp/) first if the content is new, or use the [revision notes](/resources/aqa-a-level-biology-nucleic-acids-dna-replication-and-atp-revision-notes/). Course page: [AQA A-level Biology](/boards/aqa/a-level/biology/). Checklist: [AQA A-level Biology checklist](/checklists/aqa/a-level/biology/). Free [10-minute diagnostics](/diagnostics/) show which topics need more work.
+Read the [study guide](/resources/aqa-a-level-biology-nucleic-acids-dna-replication-and-atp/) first if the content is new, or use the [revision notes](/resources/aqa-a-level-biology-nucleic-acids-dna-replication-and-atp-revision-notes/). Course page: [AQA A-level Biology](/boards/aqa/a-level/biology/). Checklist: [AQA A-level Biology checklist](/checklists/aqa/a-level/biology/). Free [short diagnostics](/diagnostics/) show which topics need more work.
 
 ## Questions
 

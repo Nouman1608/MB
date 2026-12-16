@@ -26,7 +26,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense section 3.6 Finance of the OxfordAQA International GCSE Business (9225) specification, version 3.1 (exams from May/June 2022 onwards). For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-igcse-business-finance/). Then test yourself with the [practice questions](/resources/oxfordaqa-igcse-business-finance-practice/), tick off the [printable checklist](/checklists/oxfordaqa/igcse/business/), and see the [course hub](/boards/oxfordaqa/igcse/business/) or the free [10-minute diagnostics](/diagnostics/).
+These notes condense section 3.6 Finance of the OxfordAQA International GCSE Business (9225) specification, version 3.1 (exams from May/June 2022 onwards). For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-igcse-business-finance/). Then test yourself with the [practice questions](/resources/oxfordaqa-igcse-business-finance-practice/), tick off the [printable checklist](/checklists/oxfordaqa/igcse/business/), and see the [course hub](/boards/oxfordaqa/igcse/business/) or the free [short diagnostics](/diagnostics/).
 
 ## Map of the topic
 

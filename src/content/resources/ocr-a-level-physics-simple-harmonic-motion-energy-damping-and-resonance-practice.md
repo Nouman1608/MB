@@ -157,7 +157,7 @@ Say that resonance happens when the driving frequency equals the natural frequen
 
 - Read the [revision notes](/resources/ocr-a-level-physics-simple-harmonic-motion-energy-damping-and-resonance-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-simple-harmonic-motion-energy-damping-and-resonance/).
 - Return to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick off the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

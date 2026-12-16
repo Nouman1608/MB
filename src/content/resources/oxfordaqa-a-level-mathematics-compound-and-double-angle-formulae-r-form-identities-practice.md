@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow the second part of content area P2.4 (Trigonometry) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International A-level Unit P2, so it is A2 content and not examined at International AS. Angles are in degrees unless a question uses π.
 
-Links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [checklist](/checklists/oxfordaqa/a-level/mathematics/), [study guide](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities/), [revision notes](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [checklist](/checklists/oxfordaqa/a-level/mathematics/), [study guide](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities/), [revision notes](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -136,7 +136,7 @@ Links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [checklist](/checkl
 - Condense the topic with the [revision notes](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities-revision-notes/).
 - Read the full explanations in the [study guide](/resources/oxfordaqa-a-level-mathematics-compound-and-double-angle-formulae-r-form-identities/).
 - Return to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find what to revise next.
+- Take the [free short diagnostics](/diagnostics/) to find what to revise next.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

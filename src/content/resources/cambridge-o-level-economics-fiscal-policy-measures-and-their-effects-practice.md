@@ -150,7 +150,7 @@ These questions are for Cambridge O Level Economics 2281, syllabus for examinati
 
 - Re-read the [revision notes](/resources/cambridge-o-level-economics-fiscal-policy-measures-and-their-effects-revision-notes/) and then the [study guide](/resources/cambridge-o-level-economics-fiscal-policy-measures-and-their-effects/).
 - Check what is covered on the [course hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide covers section 5.1, Application of accounting concepts, in Topic 5 (Accounting for end of period adjustments) of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The qualification is not tiered. The specification asks you to apply six concepts: consistency, prudence, accruals, materiality, money measurement and business entity. Paper 2 covers Topics 4 and 5 and also builds on what you learned in Topics 1 to 3, so these ideas can appear whenever you prepare or adjust financial statements. All money amounts on this page are in dollars, written without a currency sign.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Next in this unit: the [revision notes](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-practice/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Next in this unit: the [revision notes](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-practice/).
 
 ## What this section asks you to do
 

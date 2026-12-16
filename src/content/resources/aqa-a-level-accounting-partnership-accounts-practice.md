@@ -257,7 +257,7 @@ Use the figures in the question and finish with a supported conclusion when aske
 - [Study guide for this topic](/resources/aqa-a-level-accounting-partnership-accounts/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [7127 checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

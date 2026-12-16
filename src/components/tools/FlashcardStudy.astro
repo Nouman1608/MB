@@ -4,8 +4,14 @@
  * pages. Server-renders every card as a plain list (works without JavaScript,
  * prints, and is what search engines read); src/scripts/flashcard-ui.ts adds
  * the one-card-at-a-time study mode on top.
+ *
+ * December 2026: with `cardsUrl` (a course's flashcard hub) the cards are
+ * neither listed nor embedded: the script loads them from that file, and the
+ * page lists the topics instead, each linking to its own page of cards.
  */
 import { TIER_LABELS, type Flashcard, type FlashcardDeck, type TierScheme } from '../../data/flashcards/types';
+import Button from '../ui/Button.astro';
+import { clientCards } from '../../utils/flashcards/client-cards';
 
 interface Group { key: string; label: string }
 interface Props {
@@ -21,29 +27,30 @@ interface Props {
   cards: (Pick<Flashcard, 'id' | 'front' | 'back' | 'tier'> & { group: string })[];
   /** The deck's card-id migration (D-505), applied to saved progress once per browser. */
   idMigration?: FlashcardDeck['idMigration'];
+  /** Load the cards from this file instead of embedding and listing them (course hub). */
+  cardsUrl?: string;
 }
-const { code, scope, tierScheme, groupNoun, groups, cards, idMigration } = Astro.props;
+const { code, scope, tierScheme, groupNoun, groups, cards, idMigration, cardsUrl } = Astro.props;
 const tl = tierScheme ? TIER_LABELS[tierScheme] : undefined;
 const hasUpper = !!tl && cards.some((c) => c.tier === 'upper');
 const payload = JSON.stringify({
   code, scope, groupNoun, groups, badge: tl?.badge ?? '',
-  cards: cards.map((c) => ({ id: c.id, f: c.front, b: c.back, g: c.group, sup: !!tl && c.tier === 'upper' })),
+  ...(cardsUrl ? { cards: [], cardsUrl } : { cards: clientCards(cards, tl ? tierScheme : undefined) }),
   ...(idMigration ? { idMigration } : {}),
 }).replace(/</g, '\\u003c');
-const btn = 'inline-flex min-h-11 items-center justify-center rounded-sm px-5 text-small font-medium transition-colors';
-const primary = `${btn} bg-navy-800 text-ivory hover:bg-navy-700 disabled:cursor-not-allowed disabled:opacity-50`;
-const secondary = `${btn} border border-rule bg-white hover:border-teal-500`;
 const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group === g.key) })).filter((g) => g.cards.length > 0);
 ---
 <script type="application/json" id="fc-data" set:html={payload} />
 
-<p id="fc-nojs" class="m-0 mb-6 text-small text-ink-mute">Study mode needs JavaScript. Every card is listed below, so you can still cover the answers and test yourself.</p>
+<p id="fc-nojs" class="m-0 mb-6 text-small text-ink-mute">{cardsUrl
+  ? 'Study mode needs JavaScript. Each topic page lists its own cards, so you can still cover the answers and test yourself there.'
+  : 'Study mode needs JavaScript. Every card is listed below, so you can still cover the answers and test yourself.'}</p>
 
 <div id="fc-setup" hidden class="grid gap-8 lg:grid-cols-[1.3fr_1fr]">
   <div class="rounded-sm border border-rule bg-ivory p-[clamp(18px,2.4vw,28px)]">
     <h2 class="m-0 mb-4 text-body font-semibold text-navy-800">Choose your cards</h2>
     <label for="fc-group" class="block text-small font-medium">{groupNoun === 'subtopic' ? 'Subtopic' : 'Topic'}</label>
-    <select id="fc-group" class="mt-1.5 w-full rounded-sm border border-rule bg-white px-3 py-2.5 text-small">
+    <select id="fc-group" class="mt-1.5 w-full rounded-sm border border-field bg-white px-3 py-2.5 text-small">
       <option value="">All {groupNoun}s</option>
       {groups.map((g) => <option value={g.key}>{g.label}</option>)}
     </select>
@@ -57,7 +64,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     {cards.length > 10 && (
       <div class="mt-4">
         <label for="fc-limit" class="block text-small font-medium">Session length</label>
-        <select id="fc-limit" class="mt-1.5 w-full rounded-sm border border-rule bg-white px-3 py-2.5 text-small">
+        <select id="fc-limit" class="mt-1.5 w-full rounded-sm border border-field bg-white px-3 py-2.5 text-small">
           <option value="">All the selected cards</option>
           <option value="10">10 cards at a time</option>
           <option value="20">20 cards at a time</option>
@@ -67,7 +74,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     <p id="fc-count" class="m-0 mt-4 text-small font-medium text-navy-800" role="status" aria-live="polite"></p>
     <p id="fc-known" class="m-0 mt-1 text-small text-ink-mute"></p>
     <div class="mt-5 flex flex-wrap items-center gap-3">
-      <button type="button" id="fc-start" class={primary}>Start studying</button>
+      <Button id="fc-start" variant="primary" class="disabled:cursor-not-allowed disabled:opacity-50">Start studying</Button>
       <button type="button" id="fc-reset" hidden class="min-h-11 px-2 text-small text-ink-mute underline decoration-rule underline-offset-2 hover:text-ink">Reset my progress</button>
     </div>
   </div>
@@ -96,10 +103,10 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
       <p id="fc-back" class="fc-text m-0 text-body leading-[1.6] text-ink" aria-live="polite"></p>
     </div>
     <div class="mt-6 flex flex-wrap gap-3">
-      <button type="button" id="fc-reveal" class={primary}>Show answer</button>
+      <Button id="fc-reveal" variant="primary">Show answer</Button>
       <div id="fc-grade" hidden class="flex flex-wrap gap-3">
-        <button type="button" id="fc-again" class={secondary}>Again <span class="ms-2 text-label text-ink-mute">1</span></button>
-        <button type="button" id="fc-got" class={primary}>Got it <span class="ms-2 text-label opacity-70">2</span></button>
+        <Button id="fc-again" variant="secondary">Again <span class="ms-2 text-label text-ink-mute">1</span></Button>
+        <Button id="fc-got" variant="primary">Got it <span class="ms-2 text-label opacity-70">2</span></Button>
       </div>
     </div>
   </article>
@@ -114,12 +121,13 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     <ul id="fc-done-missed" class="m-0 mt-2 grid gap-1 pl-5 text-small text-ink-mute"></ul>
   </div>
   <div class="mt-5 flex flex-wrap gap-3">
-    <button type="button" id="fc-again-missed" class={primary}>Study those again</button>
-    <button type="button" id="fc-restart" class={secondary}>Choose other cards</button>
+    <Button id="fc-again-missed" variant="primary">Study those again</Button>
+    <Button id="fc-continue" variant="secondary" hidden>Go through the cards not answered</Button>
+    <Button id="fc-restart" variant="secondary">Choose other cards</Button>
   </div>
 </div>
 
-<section class="mt-12" aria-labelledby="fc-all-heading">
+{!cardsUrl && <section class="mt-12" aria-labelledby="fc-all-heading">
   <h2 id="fc-all-heading" class="m-0 text-[length:var(--text-h3)] font-semibold text-navy-800">All {cards.length} cards</h2>
   <p class="m-0 mt-1 text-small text-ink-mute">For a quick read-through or printing. Cover the right-hand side to test yourself.{hasUpper && ` Cards marked ${tl!.badge} are ${tl!.upper} content only.`}</p>
   {listed.map((g) => (
@@ -135,7 +143,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
       </dl>
     </div>
   ))}
-</section>
+</section>}
 
 <script>
   import '../../scripts/flashcard-ui';

@@ -189,7 +189,7 @@ Revise first with the [study guide](/resources/ocr-gcse-chemistry-predicting-che
 - Recap with the [revision notes](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-revision-notes/).
 - Re-read the [study guide](/resources/ocr-gcse-chemistry-predicting-chemical-reactions/) for anything you found hard.
 - Browse the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and tick off C4.1 on the [J248 checklist](/checklists/ocr/gcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

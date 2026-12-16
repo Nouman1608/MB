@@ -171,7 +171,7 @@ Before you start, you may want the [excretion study guide](/resources/igcse-biol
 - Move on to the [coordination and response study guide](/resources/igcse-biology-0610-coordination-and-response/).
 - See every topic on the [Cambridge IGCSE Biology hub](/boards/cambridge/igcse/biology/).
 - Tick off outcomes on the [printable 0610 checklist](/checklists/cambridge/igcse/biology/).
-- Try the free [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or browse [all free 10-minute diagnostics](/diagnostics/).
+- Try the free [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or browse [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

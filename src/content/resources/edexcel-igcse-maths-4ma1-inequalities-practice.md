@@ -192,7 +192,7 @@ Check each end: a value is included only with ≤ or ≥. For −3 ≤ n < 2 the
 - Rest of Topic 2: [use of symbols and algebraic manipulation](/resources/igcse-edexcel-mathematics-use-of-symbols-and-algebraic-manipulation/)
 - Course hub: [Edexcel IGCSE Mathematics](/boards/edexcel/igcse/mathematics/)
 - Track coverage: [printable checklist](/checklists/edexcel/igcse/mathematics/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Want help from a teacher? [Book a free trial class](/trial/)
 
 ## Official syllabus

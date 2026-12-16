@@ -38,7 +38,7 @@ For full explanations and worked examples, use the [study guide for this unit](/
 Then test yourself with the [practice questions for this unit](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-practice/).
 For 4.2.2.1 digestion, see the [Enzymes and the Digestive System revision notes](/resources/aqa-gcse-biology-enzymes-digestive-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## 4.2.1 Levels of organisation
 

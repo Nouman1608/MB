@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.2.2, statements A13 to A15. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OxfordAQA International GCSE Mathematics (9260), specification Version 5.1 (for exams May/June 2018 onwards), section 3.2.2, statements A13 to A15. Every question is **Extension only**. If you need the method first, read the [study guide](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-revision-notes/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [checklist](/checklists/oxfordaqa/igcse/mathematics/). Want a quick check of your level? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -151,7 +151,7 @@ At x = −2 the gradient goes − then +: **minimum** [1]. At x = 0 it goes + th
 - Revise the key results in the [revision notes](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-revision-notes/).
 - Re-read the methods in the [study guide](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points/).
 - Go to the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest areas.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest areas.
 - Get help from a teacher: [book a free trial class](/trial/).
 
 ## Frequently asked questions

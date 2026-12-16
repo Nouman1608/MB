@@ -29,7 +29,7 @@ This study guide is aligned to the Pearson Edexcel International Advanced Subsid
 
 Every figure below is invented. Countries, towns and firms are illustrative. Currency units are written "cu". Do not quote any number as real data.
 
-Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-revision-notes/), the [practice set](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-revision-notes/), the [practice set](/resources/edexcel-ial-economics-government-intervention-and-government-failure-in-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

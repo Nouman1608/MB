@@ -165,7 +165,7 @@ Data: G = 6.67 × 10⁻¹¹ N m² kg⁻²; g = 9.81 m s⁻²; ε₀ = 8.85 × 10
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-physics-coulombs-law-and-electric-field-strength-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-physics-coulombs-law-and-electric-field-strength/).
 - Check the [course hub](/boards/oxfordaqa/a-level/physics/) and tick off the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to see what to revise next.
 - [Book a free trial class](/trial/) if you want help with any of these questions.
 
 ## Frequently asked questions

@@ -176,7 +176,7 @@ Aluminium: 2.70 × 50.0 = **135 g** [1]
 
 ## More on this topic
 
-- Find your weak spots first with [all free 10-minute diagnostics](/diagnostics/)
+- Find your weak spots first with [all free short diagnostics](/diagnostics/)
 - Recap the key points: [metallic model revision notes](/resources/ib-dp-chemistry-the-metallic-model-revision-notes/)
 - Relearn a weak area: [metallic model study guide](/resources/ib-dp-chemistry-the-metallic-model/)
 - Browse other units: [the chemistry course page](/boards/ib/ib-dp/chemistry/)

@@ -28,13 +28,27 @@
  */
 import { track } from './catalogue-client';
 import { migrateStore, type IdMigration, type Store } from './flashcard-migrate';
+import { tallySession, sessionSummary } from './flashcard-session';
 
 interface Card { id: string; f: string; b: string; g: string; sup: boolean }
 interface Group { key: string; label: string }
-interface Data { code: string; scope: 'course' | 'topic' | 'unit'; badge: string; groupNoun: string; groups: Group[]; cards: Card[]; idMigration?: IdMigration }
+interface Data { code: string; scope: 'course' | 'topic' | 'unit'; badge: string; groupNoun: string; groups: Group[]; cards: Card[]; idMigration?: IdMigration; cardsUrl?: string }
 
 const dataEl = document.getElementById('fc-data');
-if (dataEl) init(JSON.parse(dataEl.textContent ?? '{}') as Data);
+if (dataEl) {
+  const d = JSON.parse(dataEl.textContent ?? '{}') as Data;
+  // A course's flashcard hub does not embed its cards: they are loaded from
+  // the deck file. If that fails, the no-JavaScript note stays and points to
+  // the topic pages, which list their cards.
+  if (d.cardsUrl) {
+    fetch(d.cardsUrl)
+      .then((r) => (r.ok ? (r.json() as Promise<Card[]>) : Promise.reject(new Error(`HTTP ${r.status}`))))
+      .then((cards) => init({ ...d, cards }))
+      .catch(() => { /* study mode unavailable; topic pages still work */ });
+  } else {
+    init(d);
+  }
+}
 
 /**
  * Where does a card the student marked "Again" go back into the queue?
@@ -123,6 +137,9 @@ function init(d: Data): void {
   let sessionIds: string[] = [];
   let gotCount = 0;
   const misses = new Map<string, number>();
+  // The first mark each card got in this session (true = "Got it"). A card
+  // with no entry was never answered (the session was ended first).
+  const firstMark = new Map<string, boolean>();
 
   function selection(): Card[] {
     return d.cards.filter((c) =>
@@ -173,6 +190,7 @@ function init(d: Data): void {
     const today = new Date().toISOString().slice(0, 10);
     store.cards[id] = { k: got ? 1 : 0, t: today };
     saveStore(storeKey, store);
+    if (!firstMark.has(id)) firstMark.set(id, got);
     if (got) gotCount++;
     else {
       const m = (misses.get(id) ?? 0) + 1;
@@ -186,7 +204,7 @@ function init(d: Data): void {
   function next(): void {
     const id = queue.shift();
     if (id) show(id);
-    else finish();
+    else { current = null; finish(); }
   }
 
   function start(ids: string[]): void {
@@ -194,6 +212,7 @@ function init(d: Data): void {
     sessionIds = ids;
     queue = ids.slice();
     misses.clear();
+    firstMark.clear();
     gotCount = 0;
     setup.hidden = true;
     done.hidden = true;
@@ -203,12 +222,17 @@ function init(d: Data): void {
   }
 
   function finish(): void {
+    // Ended early: the card on screen and every card still queued is unanswered
+    // unless it was marked earlier in this session.
+    const endedEarly = current !== null || queue.length > 0;
     current = null;
+    queue = [];
     session.hidden = true;
     done.hidden = false;
-    const missed = sessionIds.filter((id) => misses.has(id));
-    const first = sessionIds.length - missed.length;
-    $('fc-done-summary').textContent = `${sessionIds.length} card${sessionIds.length === 1 ? '' : 's'}: ${first} got first time${missed.length ? `, ${missed.length} needed another go` : ''}.`;
+    const tally = tallySession(sessionIds, firstMark);
+    const missed = tally.missed;
+    $('fc-done-heading').textContent = endedEarly ? 'Session ended' : 'Session complete';
+    $('fc-done-summary').textContent = sessionSummary(tally);
     const list = $('fc-done-missed');
     list.replaceChildren(...missed.map((id) => {
       const li = document.createElement('li');
@@ -217,13 +241,18 @@ function init(d: Data): void {
     }));
     $('fc-done-missed-wrap').hidden = missed.length === 0;
     $<HTMLButtonElement>('fc-again-missed').hidden = missed.length === 0;
+    const rest = $<HTMLButtonElement>('fc-continue');
+    rest.hidden = tally.notAnswered.length === 0;
+    rest.textContent = `Go through the ${tally.notAnswered.length} not answered`;
     track('flashcards_complete', { course_code: d.code, scope: d.scope, card_count: sessionIds.length });
     const h = $('fc-done-heading');
     h.focus();
     lastMissed = missed;
+    lastNotAnswered = tally.notAnswered;
   }
 
   let lastMissed: string[] = [];
+  let lastNotAnswered: string[] = [];
 
   function begin(): void {
     const cards = selection();
@@ -250,11 +279,19 @@ function init(d: Data): void {
   endBtn.addEventListener('click', finish);
   $<HTMLButtonElement>('fc-restart').addEventListener('click', () => { done.hidden = true; setup.hidden = false; refreshSetup(); startBtn.focus(); });
   $<HTMLButtonElement>('fc-again-missed').addEventListener('click', () => start(shuffle.checked ? shuffled(lastMissed) : lastMissed));
+  // Unanswered cards keep the order they were dealt in.
+  $<HTMLButtonElement>('fc-continue').addEventListener('click', () => start(lastNotAnswered));
 
+  // Shortcuts never take a key from a form field, and Space and Enter keep
+  // their own meaning on buttons and links ("End session", "Show answer", the
+  // cookie banner, the site menu): those activate the control as usual.
+  const FIELD = 'input, select, textarea, [contenteditable]:not([contenteditable="false"])';
+  const CONTROL = 'a[href], button, summary, [role="button"], [role="link"], [role="checkbox"], [role="menuitem"], [role="tab"]';
   document.addEventListener('keydown', (e) => {
-    if (session.hidden || e.altKey || e.ctrlKey || e.metaKey) return;
-    const t = e.target as HTMLElement | null;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA')) return;
+    if (session.hidden || e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+    const t = e.target instanceof Element ? e.target : null;
+    if (t?.closest(FIELD)) return;
+    if ((e.key === ' ' || e.key === 'Enter') && t?.closest(CONTROL)) return;
     if (!revealed && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); reveal(); }
     else if (revealed && e.key === '1') { e.preventDefault(); grade(false); }
     else if (revealed && e.key === '2') { e.preventDefault(); grade(true); }

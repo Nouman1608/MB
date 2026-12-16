@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 The questions below practise topic 2.2, Investment ratios (outcome 2.2.1 and its note), from Unit 2 of Pearson's specification for the Edexcel International Advanced Subsidiary and Advanced Level in Accounting (XAC11/YAC11), Issue 2, September 2018. The topic is **Unit 2 (A2) only**: it belongs to the full International A Level, not the International AS. Companies and figures are invented; amounts are in dollars, share prices in cents. Give answers to two decimal places unless told otherwise.
 
-Learn the method first in the [study guide](/resources/edexcel-ial-accounting-investment-ratios/) and the [revision notes](/resources/edexcel-ial-accounting-investment-ratios-revision-notes/). Elsewhere: the [course hub](/boards/edexcel/a-level/accounting/), the [course checklist](/checklists/edexcel/a-level/accounting/) and free [10-minute diagnostics](/diagnostics/).
+Learn the method first in the [study guide](/resources/edexcel-ial-accounting-investment-ratios/) and the [revision notes](/resources/edexcel-ial-accounting-investment-ratios-revision-notes/). Elsewhere: the [course hub](/boards/edexcel/a-level/accounting/), the [course checklist](/checklists/edexcel/a-level/accounting/) and free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -170,7 +170,7 @@ Pennick EPS = 27.00 cents, P/E = 459 / 27.00 = **17.00 times** [1]; DPS = 7.20 c
 - [Investment ratios revision notes](/resources/edexcel-ial-accounting-investment-ratios-revision-notes/)
 - [Investment ratios study guide](/resources/edexcel-ial-accounting-investment-ratios/)
 - Drill the Unit 1 ratios: [topic 1.5 practice](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-practice/)
-- Find your gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Find your gaps: [all free short diagnostics](/diagnostics/)
 - [Exam preparation guide](/resources/edexcel-ial-accounting-exam-preparation/)
 - Course overview: [course hub](/boards/edexcel/a-level/accounting/) and [course checklist](/checklists/edexcel/a-level/accounting/)
 - Work with a teacher: [book a free trial class](/trial/)

@@ -156,7 +156,7 @@ These questions cover financial markets for OxfordAQA International AS and A-lev
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-financial-markets/) and [revision notes](/resources/oxfordaqa-a-level-economics-financial-markets-revision-notes/).
 - See the [course hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take all free 10-minute diagnostics: [diagnostics](/diagnostics/).
+- Take all free short diagnostics: [diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

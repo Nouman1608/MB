@@ -130,7 +130,7 @@ Conclusion: they offer more insight into **why** legitimacy is contested, less i
 - [Assessment revision notes](/resources/ib-dp-global-politics-assessment-revision-notes/) and [exam preparation guide](/resources/ib-dp-global-politics-exam-preparation/)
 - More essay practice: [peace and conflict practice](/resources/ib-dp-global-politics-peace-conflict-practice/) and [rights and justice practice](/resources/ib-dp-global-politics-rights-justice-practice/)
 - [IB DP Global Politics hub](/boards/ib/ib-dp/global-politics/) and [printable checklist](/checklists/ib/ib-dp/global-politics/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

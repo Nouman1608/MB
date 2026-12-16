@@ -190,7 +190,7 @@ Learn the methods first in the [study guide](/resources/ib-dp-mathematics-aa-seq
 - Course overview: [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/)
 - Track your coverage: [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/)
 - Plan your final weeks: [IB DP Maths AA exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/)
-- Check other subjects with [all free 10-minute diagnostics](/diagnostics/)
+- Check other subjects with [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

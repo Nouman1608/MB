@@ -170,7 +170,7 @@ D: 8 thousand units.
 
 - Revisit the [objectives of economic agents study guide](/resources/ocr-as-level-economics-h060-the-objectives-of-economic-agents/).
 - Recap with the [objectives of economic agents revision notes](/resources/ocr-as-level-economics-h060-the-objectives-of-economic-agents-revision-notes/).
-- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/).
+- Check the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and take the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

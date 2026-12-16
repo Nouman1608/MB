@@ -163,7 +163,7 @@ HIV binds by glycoproteins to CD4 receptors on helper T-cells [1]; plant virus i
 
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-biology-hiv-and-plant-virus-transmission-by-aphids-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-a-level-biology-hiv-and-plant-virus-transmission-by-aphids/).
 - Course hub: [OxfordAQA A-level Biology](/boards/oxfordaqa/a-level/biology/) and [printable checklist](/checklists/oxfordaqa/a-level/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

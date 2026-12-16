@@ -176,7 +176,7 @@ These questions are aligned to the OxfordAQA International GCSE Mathematics (926
 - Revisit the [study guide](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets/) for any question you missed.
 - Use the [revision notes](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets-revision-notes/) for a quick recap.
 - Tick off progress on the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and see the [course hub](/boards/oxfordaqa/igcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find the next topic to work on.
+- Take the [free short diagnostics](/diagnostics/) to find the next topic to work on.
 - If you would like help from a teacher, [book a free trial class](/trial/).
 
 ## Frequently asked questions

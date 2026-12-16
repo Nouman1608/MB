@@ -191,7 +191,7 @@ Give the reason, not just the fact: while marginal cost is below average cost it
 - Re-read the [study guide](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves/) on weak areas.
 - Use the [revision notes](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves-revision-notes/) for a final check.
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

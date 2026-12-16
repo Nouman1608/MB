@@ -154,7 +154,7 @@ Describe how biodiversity can be considered from a small local habitat up to the
 
 - Revisit the [study guide](/resources/aqa-a-level-biology-biodiversity-index-of-diversity-and-farming/) and the [revision notes](/resources/aqa-a-level-biology-biodiversity-index-of-diversity-and-farming-revision-notes/).
 - See the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/) to find what to revise next.
+- Take [all free short diagnostics](/diagnostics/) to find what to revise next.
 - [Book a free trial class](/trial/) for help with this topic.
 
 ## Frequently asked questions

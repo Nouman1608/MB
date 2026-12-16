@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the Risk and uncertainty and Opportunity cost content (numbered 1.7 and 1.8 on this site; the specification itself does not number them) of the OCR A Level Business specification (H431, Version 2.1, January 2026). All businesses and figures are invented. Teaching is in the [study guide](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost/) and the [revision notes](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-revision-notes/). Course pages: the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [checklist](/checklists/ocr/a-level/business/). The wider area has its own [practice questions](/resources/a-business-strategy-practice/). Want a quick baseline first? Try a [free 10-minute diagnostic](/diagnostics/).
+These questions cover the Risk and uncertainty and Opportunity cost content (numbered 1.7 and 1.8 on this site; the specification itself does not number them) of the OCR A Level Business specification (H431, Version 2.1, January 2026). All businesses and figures are invented. Teaching is in the [study guide](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost/) and the [revision notes](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-revision-notes/). Course pages: the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [checklist](/checklists/ocr/a-level/business/). The wider area has its own [practice questions](/resources/a-business-strategy-practice/). Want a quick baseline first? Try a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -123,7 +123,7 @@ An entrepreneur risks losing the savings put into the business, has no guarantee
 - Review the [revision notes](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-business-risk-and-uncertainty-and-opportunity-cost/).
 - Tick off the topic on the [checklist](/checklists/ocr/a-level/business/) and visit the [course hub](/boards/ocr/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

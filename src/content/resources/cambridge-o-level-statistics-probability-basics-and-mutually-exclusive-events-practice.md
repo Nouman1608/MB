@@ -200,7 +200,7 @@ A resident is chosen at random.
 
 - Recap with the [revision notes](/resources/cambridge-o-level-statistics-probability-basics-and-mutually-exclusive-events-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-probability-basics-and-mutually-exclusive-events/).
 - Back to the [O Level Statistics hub](/boards/cambridge/o-level/statistics/) and the [printable checklist](/checklists/cambridge/o-level/statistics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/) for help with anything you got wrong.
 
 ## Frequently asked questions

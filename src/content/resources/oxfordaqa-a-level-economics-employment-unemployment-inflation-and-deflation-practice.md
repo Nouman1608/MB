@@ -137,7 +137,7 @@ Try each question without the notes first. Show every step of a calculation and 
 * [Study guide](/resources/oxfordaqa-a-level-economics-employment-unemployment-inflation-and-deflation/)
 * [OxfordAQA A-level Economics course page](/boards/oxfordaqa/a-level/economics/)
 * [Printable checklist](/checklists/oxfordaqa/a-level/economics/)
-* [All free 10-minute diagnostics](/diagnostics/)
+* [All free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

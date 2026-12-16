@@ -58,7 +58,7 @@ topics that carry the most marks.
 ## Whenever you start: the first two weeks
 
 1. **Find the gaps.** Use the course's [printable topic checklist](/checklists/) to mark each
-   topic secure, shaky or not started. A 10-minute [diagnostic](/practice/) shows the same
+   topic secure, shaky or not started. A short [diagnostic](/practice/) shows the same
    for the subjects that have one.
 2. **Plan the weeks left.** The free [revision planner](/revision-planner/) builds a weekly
    plan from your exam dates and the topics you marked.

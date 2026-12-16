@@ -164,4 +164,4 @@ Applications (AO2), for example:
 - "If you disagree over anything" accepts diversity.
 - "Refer it to Allah and the Messenger" is the method that all schools share.
 
-Level 4 answers use the passage directly, give reasoning on both sides, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, each supported by evidence and reasoning.

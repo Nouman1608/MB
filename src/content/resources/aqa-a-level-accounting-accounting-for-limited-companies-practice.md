@@ -213,7 +213,7 @@ Link each point to the concern of the stakeholder named in the question, such as
 - Recap with the [revision notes](/resources/aqa-a-level-accounting-accounting-for-limited-companies-revision-notes/).
 - Re-read the [study guide](/resources/aqa-a-level-accounting-accounting-for-limited-companies/) for any weak area.
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/) and [7127 checklist](/checklists/aqa/a-level/accounting/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

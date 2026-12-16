@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This study guide is aligned to the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). It covers statements N11 (section 3.1.1) and N12 to N14 (section 3.1.2). The specification says all content can be assessed on the Extension Tier question papers, so Core content is also Extension content. Statements that appear only in the Extension column are marked "Extension only" below.
 
-Use it with the [revision notes](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal-practice/). The [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) show where this unit sits. To find out which parts you need most, take a [free 10-minute diagnostic](/diagnostics/) first.
+Use it with the [revision notes](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-rounding-estimation-bounds-and-fraction-decimal-practice/). The [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) show where this unit sits. To find out which parts you need most, take a [free short diagnostic](/diagnostics/) first.
 
 ## What this unit covers
 

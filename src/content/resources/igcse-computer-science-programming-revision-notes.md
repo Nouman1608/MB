@@ -89,13 +89,14 @@ ENDCASE
 
 | Type | Operators |
 |---|---|
-| Arithmetic | `+  -  /  *  ^` (power), `MOD`, `DIV` |
+| Arithmetic | `+  -  /  *  ^` (power) |
+| Library routines | `MOD(a, b)`, `DIV(a, b)` (written as functions) |
 | Relational | `=  <  <=  >  >=  <>` (not equal) |
 | Logical | `AND  OR  NOT` |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-programming-study-guide--01-prog-div-mod.webp" width="900" height="660" alt="Seventeen dots are shared into groups of five. There are three full groups of five dots and two dots left over. So 17 DIV 5 is 3 and 17 MOD 5 is 2, while 17 / 5 gives 3.4." loading="lazy">
-  <figcaption>DIV counts the full groups and MOD is what is left over: 17 DIV 5 = 3 and 17 MOD 5 = 2, whereas 17 / 5 = 3.4.</figcaption>
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-programming-study-guide--01-prog-div-mod.webp" width="900" height="660" alt="Seventeen dots are shared into groups of five. There are three full groups of five dots and two dots left over. So DIV(17, 5) is 3 and MOD(17, 5) is 2, while 17 / 5 gives 3.4." loading="lazy">
+  <figcaption>DIV counts the full groups and MOD is what is left over: DIV(17, 5) = 3 and MOD(17, 5) = 2, whereas 17 / 5 = 3.4. In the exam, write DIV and MOD as functions.</figcaption>
 </figure>
 
 <figure class="topic-figure">
@@ -220,7 +221,7 @@ DIV(135, 60) = 2 and MOD(135, 60) = 15, so the output is "2 min 15 s". `Mins` an
 ## Common mistakes / exam traps
 
 - Using a FOR loop when the number of repeats is not known in advance.
-- Confusing DIV (quotient) with MOD (remainder).
+- Confusing DIV (quotient) with MOD (remainder), or writing them between the numbers: use `DIV(a, b)` and `MOD(a, b)`.
 - Writing `=` for assignment; Cambridge pseudocode uses `←` for assignment and `=` for comparison.
 - Choosing INTEGER for money or measurements that need decimals; choose REAL.
 - Storing a phone number as INTEGER — it should be STRING (leading zeros, no arithmetic).

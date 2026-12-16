@@ -217,7 +217,7 @@ where 21 ≤ k ≤ 25. The mean mark is 22.
 - Recap with the [statistics revision notes](/resources/ib-dp-mathematics-aa-statistics-correlation-regression-revision-notes/).
 - Rework weak areas with the [statistics study guide](/resources/ib-dp-mathematics-aa-statistics-correlation-regression/).
 - See every unit in the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/) and tick off topics on the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -167,7 +167,7 @@ Recommend a course of action to address the political issue in Stimulus D, justi
 - [Development and sustainability revision notes](/resources/ib-dp-global-politics-development-sustainability-revision-notes/)
 - [Development and sustainability study guide](/resources/ib-dp-global-politics-development-sustainability/)
 - [Course hub](/boards/ib/ib-dp/global-politics/) and [printable checklist](/checklists/ib/ib-dp/global-politics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

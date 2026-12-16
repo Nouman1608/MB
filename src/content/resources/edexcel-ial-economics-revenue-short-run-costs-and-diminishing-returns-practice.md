@@ -141,7 +141,7 @@ Links: [study guide](/resources/edexcel-ial-economics-revenue-short-run-costs-an
 
 - Revisit the [revision notes](/resources/edexcel-ial-economics-revenue-short-run-costs-and-diminishing-returns-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-revenue-short-run-costs-and-diminishing-returns/).
 - Check the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) and the [checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) for all topics.
+- Take the [free short diagnostics](/diagnostics/) for all topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

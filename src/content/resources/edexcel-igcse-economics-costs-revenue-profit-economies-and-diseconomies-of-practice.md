@@ -182,7 +182,7 @@ Cost per unit
 
 - Review the [revision notes](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of/).
 - Visit the [course hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

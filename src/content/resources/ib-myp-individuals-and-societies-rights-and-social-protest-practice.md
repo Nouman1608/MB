@@ -169,7 +169,7 @@ Using your knowledge of the UDHR, identify two rights the marchers could claim, 
 - [Source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

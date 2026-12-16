@@ -33,7 +33,7 @@ examples, are in the [study guide](/resources/edexcel-ial-chemistry-the-elements
 
 Once these notes feel familiar, move on to the [practice questions](/resources/edexcel-ial-chemistry-the-elements-of-groups-1-and-2-practice/).
 Other Edexcel IAL Chemistry topics are listed on the [course hub](/boards/edexcel/a-level/chemistry/) and
-[printable checklist](/checklists/edexcel/a-level/chemistry/), and a free [10-minute diagnostic](/diagnostics/) points you to weak spots.
+[printable checklist](/checklists/edexcel/a-level/chemistry/), and a free [short diagnostic](/diagnostics/) points you to weak spots.
 For mole basics, see the [amount of substance revision notes](/resources/edexcel-ial-chemistry-formulae-equations-and-amount-of-substance-revision-notes/).
 
 ## Trends down the groups (8.11, 8.12)

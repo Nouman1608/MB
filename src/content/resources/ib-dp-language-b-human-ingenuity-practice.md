@@ -169,7 +169,7 @@ A close with a call to action [1]. **[8]**
 - Reread the [Human ingenuity study guide](/resources/ib-dp-language-b-human-ingenuity/), with its worked examples.
 - Browse the [Language B course hub](/boards/ib/ib-dp/language-b/).
 - Tick off the [printable checklist](/checklists/ib/ib-dp/language-b/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

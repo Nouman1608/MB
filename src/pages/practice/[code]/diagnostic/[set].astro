@@ -1,6 +1,6 @@
 ---
 /**
- * D-286 -- /practice/{code}/diagnostic/{set}/: a 10-minute study diagnostic.
+ * D-286 -- /practice/{code}/diagnostic/{set}/: a short study diagnostic (its time comes from its marks).
  *
  * Built on the existing self-check engine rather than beside it:
  *   - the questions are a fixed selection (src/data/diagnostics.ts) from the
@@ -13,12 +13,16 @@
  *     in that page's weak-topic list and error notebook.
  *
  * The result is described as a limited study diagnostic, never a predicted
- * grade. Nothing the student types is saved or sent: typed answers live
- * only in the page until it is closed. Analytics receives a completion
+ * grade. Nothing the student types is sent anywhere. The attempt in
+ * progress, typed answers included, is kept in this browser so a reload, Back
+ * or a closed tab does not lose it, and is deleted when the student finishes
+ * marking or starts again; the last result (marks only) can be opened again
+ * (src/scripts/diagnostic-ui.ts). Analytics receives a completion
  * event with the course code, set, question count and a duration bucket --
  * no marks, answers or topics (see docs/growth/measurement-guide.md).
  */
 import PageLayout from '../../../../layouts/PageLayout.astro';
+import Button from '../../../../components/ui/Button.astro';
 import Section from '../../../../components/layout/Section.astro';
 import Container from '../../../../components/layout/Container.astro';
 import SubscribeBox from '../../../../components/tools/SubscribeBox.astro';
@@ -116,11 +120,11 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
 ---
 <PageLayout
   headerTrialHref={trialHref?.replace('source=diagnostic', 'source=header')}
-  title={`${c.qualification} ${c.subject} (${set.code}) 10-Minute Diagnostic${({ core: diagnosticsForCode(set.code).length > 1 ? ' — Core' : '', extended: ' — Extended', as: ' — AS Topics', 'a-level': ' — A Level Topics', 'paper-2': ' — Paper 2 Topics' } as Record<string, string>)[set.slug] ?? ''}`}
-  description={`Free 10-minute study check for ${courseTitle}, ${set.scopeLabel.replace(/ \(.*\)$/, '')}: ${questions.length} questions, worked answers and topics to practise next. Not a predicted grade.`}
+  title={`${c.qualification} ${c.subject} (${set.code}) ${set.minutes}-Minute Diagnostic${({ core: diagnosticsForCode(set.code).length > 1 ? ' — Core' : '', extended: ' — Extended', as: ' — AS Topics', 'a-level': ' — A Level Topics', 'paper-2': ' — Paper 2 Topics' } as Record<string, string>)[set.slug] ?? ''}`}
+  description={`Free ${set.minutes}-minute study check for ${courseTitle}, ${set.scopeLabel.replace(/ \(.*\)$/, '')}: ${questions.length} questions, worked answers and topics to practise next. Not a predicted grade.`}
   path={path}
   eyebrow={`Free diagnostic · ${c.board} ${c.qualification} · ${set.code}`}
-  heading={`${c.subject}: 10-minute diagnostic`}
+  heading={`${c.subject}: ${set.minutes}-minute diagnostic`}
   lead={`${set.scopeLabel}. ${questions.length} short questions, about ${set.minutes} minutes. Answer them first, then mark yourself against the worked answers and see which topics to practise next.`}
   breadcrumbs={[
     { label: 'Home', href: routes.home },
@@ -142,7 +146,14 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
             <div><dt class="mb-label text-teal-700">Length</dt><dd class="m-0 mt-1">{diagnosticSizeLabel(questions.map((q) => q.topicSlug))}, {totalMarks} marks, about {set.minutes} minutes</dd></div>
             <div class="sm:col-span-2"><dt class="mb-label text-teal-700">Who it is for</dt><dd class="m-0 mt-1">{set.audience}</dd></div>
           </dl>
-          <button type="button" id="diag-start" class="mt-6 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700">Start the diagnostic</button>
+          <div id="diag-saved" hidden class="mt-6 rounded-sm border border-gold-500 bg-white p-4 text-small">
+            <p id="diag-saved-text" class="m-0 text-ink"></p>
+            <div class="mt-3 flex flex-wrap gap-3">
+              <Button id="diag-resume" variant="primary" hidden>Resume</Button>
+              <Button id="diag-last" variant="secondary" hidden>See your last result</Button>
+            </div>
+          </div>
+          <Button id="diag-start" variant="primary" class="mt-6">Start the diagnostic</Button>
           <noscript><p class="m-0 mt-4 text-small text-ink-mute">This diagnostic needs JavaScript. The same questions are in the <a href={`/practice/${set.code}/`} class="underline decoration-teal-500 underline-offset-2">practice questions for {set.code}</a>.</p></noscript>
           {otherSets.length > 0 && (
             <p class="m-0 mt-4 text-small text-ink-mute">Also available: {otherSets.map((o, i) => <>{i > 0 && ', '}<a href={diagnosticPath(o)} class="underline decoration-teal-500 underline-offset-2">{o.scopeLabel}</a></>)}.</p>
@@ -151,14 +162,14 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <aside class="text-small leading-[1.6] text-ink-mute">
           <h2 class="m-0 mb-2 text-body font-semibold text-navy-800">How this works</h2>
           <ol class="m-0 grid gap-2 pl-5">
-            <li>Answer each question on paper or in the box. Your typed answers stay on this page only: they are not saved and not sent anywhere.</li>
+            <li>Answer each question on paper or in the box. What you type is never sent anywhere. It is kept in this browser until you finish marking, so you can come back to the diagnostic if the page closes.</li>
             <li>Then see the worked answers and <strong class="text-ink">mark yourself</strong>. These questions are self-assessed: nothing is marked automatically.</li>
             <li>Get a list of topics to practise, with links to the notes and questions for each one.</li>
           </ol>
           {set.modelledOn && (
             <p class="m-0 mt-4">The questions are original, written to test the skills and the mistakes examiners reported in {set.modelledOn}. No exam-board questions are reproduced. {everyAnswerHasPointer ? 'Each worked answer names the real past-paper question to try next.' : 'Most worked answers name the real past-paper question to try next.'}</p>
           )}
-          <p class="m-0 mt-4"><strong class="text-ink">Your answers are not sent or saved.</strong> The marks you award yourself are kept only in this browser, so the practice page and revision planner can use them, and are never sent to Marlbridge. Our analytics records only that a diagnostic was started or finished (course, set, number of questions and a rough time band), never your marks, answers or topics.</p>
+          <p class="m-0 mt-4"><strong class="text-ink">Your answers are never sent anywhere.</strong> While you work, the diagnostic keeps your place, your time and what you type in this browser only, and deletes what you typed when you finish marking. The marks you award yourself are kept only in this browser, so you can see your last result again and the practice page and revision planner can use them, and are never sent to Marlbridge. Our analytics records only that a diagnostic was started or finished (course, set, number of questions and a rough time band), never your marks, answers or topics.</p>
           <p class="m-0 mt-4"><strong class="text-ink">This is a short study check, not a predicted grade.</strong> One or two questions per topic show where to look first. It cannot measure a whole topic or forecast an exam result.</p>
           <p class="m-0 mt-4">The questions come from Marlbridge's published <a href={`/practice/${set.code}/`} class="underline decoration-teal-500 underline-offset-2">{set.code} practice questions</a>, written by {authors.map((a, i) => <>{i > 0 && (i === authors.length - 1 ? ' and ' : ', ')}<a href={routes.author(a!.id)} class="underline decoration-teal-500 underline-offset-2">{a!.data.name}</a></>)}.
             {reviewer
@@ -176,11 +187,11 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <article class="rounded-sm border border-rule bg-white p-[clamp(20px,3vw,34px)]" aria-labelledby="diag-qlabel">
           <p id="diag-qlabel" class="m-0 mb-3 mb-label text-teal-700"></p>
           <div id="diag-question" class="diag-prose text-body leading-[1.65] text-ink"></div>
-          <label for="diag-answer" class="mt-5 block text-small font-medium">Your answer <span class="font-normal text-ink-mute">(optional — or write on paper; not saved)</span></label>
-          <textarea id="diag-answer" rows="4" class="mt-1.5 w-full rounded-sm border border-rule px-3 py-2 text-small"></textarea>
+          <label for="diag-answer" class="mt-5 block text-small font-medium">Your answer <span class="font-normal text-ink-mute">(optional — or write on paper; never sent anywhere)</span></label>
+          <textarea id="diag-answer" rows="4" class="mt-1.5 w-full rounded-sm border border-field px-3 py-2 text-small"></textarea>
           <div class="mt-5 flex flex-wrap gap-3">
             <button type="button" id="diag-prev" class="min-h-11 rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">← Previous</button>
-            <button type="button" id="diag-next" class="min-h-11 rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700">Next question →</button>
+            <Button id="diag-next" variant="primary">Next question →</Button>
           </div>
         </article>
       </div>
@@ -190,7 +201,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <p class="m-0 mb-6 max-w-measure text-small text-ink-mute">Compare each answer with the worked answer and choose the marks you would honestly award. <strong class="text-ink">These marks are self-assessed.</strong> Each mark point is shown in square brackets, like [1].</p>
         <ol id="diag-mark-list" class="m-0 grid list-none gap-5 p-0"></ol>
         <div id="diag-mark-error" role="alert" class="mt-4 hidden rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error"></div>
-        <button type="button" id="diag-finish" class="mt-6 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory hover:bg-navy-700">See my results</button>
+        <Button id="diag-finish" variant="primary" class="mt-6">See my results</Button>
       </div>
 
       <div id="diag-results" hidden>
@@ -207,7 +218,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
               <h3 class="m-0 mb-2 text-body font-semibold text-navy-800">Your next study session</h3>
               <p id="diag-next-session" class="m-0 text-small text-ink"></p>
               <div class="mt-4 flex flex-wrap gap-2.5">
-                <a id="diag-plan-link" href={`/revision-planner/?course=${encodeURIComponent(courseId)}&from=diagnostic`} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700">Make my revision plan</a>
+                <Button id="diag-plan-link" href={`/revision-planner/?course=${encodeURIComponent(courseId)}&from=diagnostic`} variant="primary">Make my revision plan</Button>
                 <a href={`/practice/${set.code}/`} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">Practise more {set.code} questions</a>
               </div>
             </div>

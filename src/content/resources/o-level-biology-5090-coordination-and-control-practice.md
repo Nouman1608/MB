@@ -222,7 +222,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-coordination
 - Reread hard sections in the [study guide](/resources/o-level-biology-5090-coordination-and-control/).
 - Link this topic to [Excretion](/resources/o-level-biology-5090-excretion-practice/) and [Enzymes](/resources/enzymes-practice/).
 - See every topic on the [course hub](/boards/cambridge/o-level/biology/) and tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

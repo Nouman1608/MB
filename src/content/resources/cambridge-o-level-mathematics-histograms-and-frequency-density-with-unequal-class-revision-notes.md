@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-These are quick-recall notes for section 9.7, Histograms, of the Cambridge O Level Mathematics (Syllabus D) 4024 syllabus for 2025, 2026 and 2027. The content is the same for every candidate. If a point here is unclear, go back to the [study guide](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class/). To test yourself, use the [practice questions](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-practice/). The [course hub](/boards/cambridge/o-level/mathematics/) lists the other topics, the [printable checklist](/checklists/cambridge/o-level/mathematics/) tracks your progress, and the [free 10-minute diagnostics](/diagnostics/) show where to focus.
+These are quick-recall notes for section 9.7, Histograms, of the Cambridge O Level Mathematics (Syllabus D) 4024 syllabus for 2025, 2026 and 2027. The content is the same for every candidate. If a point here is unclear, go back to the [study guide](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class/). To test yourself, use the [practice questions](/resources/cambridge-o-level-mathematics-histograms-and-frequency-density-with-unequal-class-practice/). The [course hub](/boards/cambridge/o-level/mathematics/) lists the other topics, the [printable checklist](/checklists/cambridge/o-level/mathematics/) tracks your progress, and the [free short diagnostics](/diagnostics/) show where to focus.
 
 ## The two outcomes
 

@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense section 3.9.2 (Exponential changes in radioactivity) of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4, for exams from May/June 2020 onwards. Section 3.9 is International A-level only, and section 3.3.3 says the exponential decay equations are required at International A2 only. For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay/).
 
-Use the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/) and the [printable checklist](/checklists/oxfordaqa/a-level/physics/) to track your revision. Test yourself with the [practice set](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay-practice/) and the [free 10-minute diagnostics](/diagnostics/). Earlier decay ideas (modes, half-life by whole numbers) are in the [decay modes and half-life guide](/resources/oxfordaqa-a-level-physics-radioactive-decay-modes-half-life-radiation-properties/).
+Use the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/) and the [printable checklist](/checklists/oxfordaqa/a-level/physics/) to track your revision. Test yourself with the [practice set](/resources/oxfordaqa-a-level-physics-exponential-radioactive-decay-practice/) and the [free short diagnostics](/diagnostics/). Earlier decay ideas (modes, half-life by whole numbers) are in the [decay modes and half-life guide](/resources/oxfordaqa-a-level-physics-radioactive-decay-modes-half-life-radiation-properties/).
 
 ## Key ideas
 

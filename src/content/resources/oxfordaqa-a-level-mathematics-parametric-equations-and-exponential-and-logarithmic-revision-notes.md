@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense the [study guide](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic/) for the *OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2*, sections P2.3 (Cartesian and parametric equations) and P2.5 (eˣ, ln x, growth and decay). This content sits in Unit P2 (Pure Maths), part of the International A-level only. It applies to International AS exams from May/June 2018 and International A-level exams from May/June 2019.
 
-Other pages: the [practice questions](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic-practice/), the [course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the International AS page on [logarithm laws and a^x = b](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b-revision-notes/). To find weak spots first, try a [free 10-minute diagnostic](/diagnostics/).
+Other pages: the [practice questions](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic-practice/), the [course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the International AS page on [logarithm laws and a^x = b](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b-revision-notes/). To find weak spots first, try a [free short diagnostic](/diagnostics/).
 
 ## Key definitions
 

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover section **3.10 Advanced data structures** (3.10.1 to 3.10.5) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. All of it is International A-level only (Unit 3: Advanced Programming). Code is in Python, one of the three exam languages. Priority 1 is the highest. Hash collisions go to the next available position, wrapping from the last position to 0.
 
-Links: [study guide](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures/) · [revision notes](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [study guide](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures/) · [revision notes](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -261,7 +261,7 @@ Copying each edge into both cells, as for an undirected graph. In a directed gra
 - [Study guide](/resources/oxfordaqa-a-level-computer-science-advanced-data-structures/)
 - [Course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

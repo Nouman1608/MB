@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is written for the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). It covers the calculus statements A13, A14 and A15 in section 3.2.2, Functions, graphs and calculus. Every statement in this unit is **Extension only**: the specification lists no Core content for A13 to A15. The specification also says all content can be assessed on the Extension papers.
 
-Work through the guide in order, then use the [revision notes](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To find out where you stand first, try the [free 10-minute diagnostics](/diagnostics/).
+Work through the guide in order, then use the [revision notes](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-mathematics-differentiation-tangents-and-stationary-points-practice/). Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To find out where you stand first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers sections 1.1.5 (The mixed economy) and 1.1.6 (Externalities) of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026. Both sit in Topic 1, The market system, which is examined in Paper 1. The specification has a single tier of entry, so everything here is for all candidates. All figures in the worked examples are invented and the countries and firms are fictional.
 
-Use it with the [revision notes](/resources/edexcel-igcse-economics-the-mixed-economy-public-goods-privatisation-and-revision-notes/) and the [practice questions](/resources/edexcel-igcse-economics-the-mixed-economy-public-goods-privatisation-and-practice/). The wider topic is in the [Market System study guide](/resources/igcse-edexcel-economics-the-market-system/). Course pages: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/edexcel-igcse-economics-the-mixed-economy-public-goods-privatisation-and-revision-notes/) and the [practice questions](/resources/edexcel-igcse-economics-the-mixed-economy-public-goods-privatisation-and-practice/). The wider topic is in the [Market System study guide](/resources/igcse-edexcel-economics-the-market-system/). Course pages: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

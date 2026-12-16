@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 The material here is aligned to the AQA AS and A-level Economics specification, version 1.3 dated 29 June 2022, for teaching from September 2015. It covers two parts of the sub-section called Perfect competition, imperfectly competitive markets and monopoly: 3.1.5.1 Market structures and 3.1.5.2 The objectives of firms. The combined PDF prints the A-level versions as 4.1.5.1 and 4.1.5.2. All firms, markets and figures are made up and illustrative.
 
-Pair it with the [revision notes](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms-revision-notes/) and the [practice set](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms-practice/). Wider links: the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), a [checklist you can print](/checklists/aqa/a-level/economics/), the [10-minute diagnostics](/diagnostics/) and an [overview of the whole individuals, firms and markets block](/resources/aqa-a-level-economics-individuals-firms-markets-and-market-failure/).
+Pair it with the [revision notes](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms-revision-notes/) and the [practice set](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms-practice/). Wider links: the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), a [checklist you can print](/checklists/aqa/a-level/economics/), the [short diagnostics](/diagnostics/) and an [overview of the whole individuals, firms and markets block](/resources/aqa-a-level-economics-individuals-firms-markets-and-market-failure/).
 
 ## Outcomes at a glance
 

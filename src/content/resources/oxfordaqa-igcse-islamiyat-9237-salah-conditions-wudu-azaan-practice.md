@@ -224,4 +224,4 @@ An answer that explains a range of points, reasons about their implications and 
 - Listing Wudu actions when the question asks why Wudu matters.
 - Confusing the Azaan with the Iqamah.
 - Giving the Jummah passage as evidence for daily prayer times without saying how it applies.
-- In the 12-mark questions, giving only one side or not quoting the passage.
+- In the 12-mark questions, making only one point of significance (maximum Level 2) or not quoting the passage (maximum Level 1).

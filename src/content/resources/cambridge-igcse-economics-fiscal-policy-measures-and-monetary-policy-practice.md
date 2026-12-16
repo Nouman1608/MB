@@ -147,7 +147,7 @@ This set tests sections 4.3.7 to 4.3.9 and 4.4.1 to 4.4.3 of the Cambridge IGCSE
 - Re-read the [study guide](/resources/cambridge-igcse-economics-fiscal-policy-measures-and-monetary-policy/) for any part that cost you marks.
 - Revise from the [revision notes](/resources/cambridge-igcse-economics-fiscal-policy-measures-and-monetary-policy-revision-notes/).
 - Check the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

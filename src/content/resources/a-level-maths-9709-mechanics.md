@@ -40,7 +40,7 @@ featured: false
 
 This guide teaches **Mechanics**, topic 4 of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). It covers syllabus sections 4.1 to 4.5. The topic is examined only on **Paper 4**: 1 hour 15 minutes, 50 marks, 6 to 8 structured questions. Paper 4 is worth 40% of the AS Level on the Paper 1 and Paper 4 route, and 20% of the A Level on the Papers 1, 3, 4 and 5 route. It cannot be combined with Paper 6. The syllabus assumes the algebra from Paper 1.
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Both 10-minute diagnostics include a Mechanics question: the [AS diagnostic](/practice/9709/diagnostic/as/) and the [A Level diagnostic](/practice/9709/diagnostic/a-level/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). Both short diagnostics include a Mechanics question: the [AS diagnostic](/practice/9709/diagnostic/as/) and the [A Level diagnostic](/practice/9709/diagnostic/a-level/).
 
 ## What this topic covers
 

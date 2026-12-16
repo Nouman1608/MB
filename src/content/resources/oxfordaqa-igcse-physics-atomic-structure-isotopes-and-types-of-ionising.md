@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide is written for the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. It covers sections 3.7.1 a to f (atomic structure) and 3.7.2 a to g (ionizing radiation from the nucleus). The qualification is untiered. Half-life, contamination and irradiation, fission and fusion are separate parts of the specification and are not taught here.
 
-Use the [course hub](/boards/oxfordaqa/igcse/physics/) to see the other topics and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to tick off each outcome. To test yourself, use the [revision notes](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-practice/) and the [10-minute diagnostics](/diagnostics/). General technique is on the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
+Use the [course hub](/boards/oxfordaqa/igcse/physics/) to see the other topics and the [printable checklist](/checklists/oxfordaqa/igcse/physics/) to tick off each outcome. To test yourself, use the [revision notes](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-practice/) and the [short diagnostics](/diagnostics/). General technique is on the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
 
 ## What this unit covers
 

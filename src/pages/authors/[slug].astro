@@ -125,7 +125,7 @@ const jsonLd = [
   breadcrumbs={isTeacher
     ? [
         { label: 'Home', href: routes.home },
-        { label: 'Tutoring', href: routes.tutoring },
+        { label: 'Tuition', href: routes.tutoring },
         { label: d.name, href: path },
       ]
     : [
@@ -222,7 +222,7 @@ const jsonLd = [
           )}
           <p class="m-0 mt-3 text-small text-ink-mute">A Level, IB and other regions are priced differently: <a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2">Fees in your currency</a>. {/* D7 (owner, audit 3): no 24/7 claim */}{PRICING_TERMS.groupClassTimes}</p>
           <div class="mt-6 flex flex-wrap items-center gap-4">
-            <Button href={`${routes.trial}?teacher=${author.id}&source=teacher`} variant="primary" data-cta="teacher-trial">Request a free trial with {d.name.split(' ')[0]}</Button>
+            <Button href={`${routes.trial}?teacher=${author.id}&source=teacher`} variant="highlight" data-cta="teacher-trial">Request a free trial with {d.name.split(' ')[0]}</Button>
             <Button href={routes.tutoring} variant="quiet">See all teachers</Button>
           </div>
         </section>

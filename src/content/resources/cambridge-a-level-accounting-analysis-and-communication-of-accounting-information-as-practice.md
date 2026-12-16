@@ -150,7 +150,7 @@ Say which figure changed, what drives it and what the named stakeholder should d
 
 - Review with the [revision notes](/resources/cambridge-a-level-accounting-analysis-and-communication-of-accounting-information-as-revision-notes/) and the [study guide](/resources/cambridge-a-level-accounting-analysis-and-communication-of-accounting-information-as/).
 - Open the [Cambridge A Level Accounting hub](/boards/cambridge/a-level/accounting/) and tick off the [checklist](/checklists/cambridge/a-level/accounting/).
-- Find gaps with the free [10-minute diagnostics](/diagnostics/).
+- Find gaps with the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

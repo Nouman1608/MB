@@ -159,7 +159,7 @@ Explain how each cause reduces competition, consider both sides, and finish with
 
 - Read the [revision notes](/resources/aqa-gcse-economics-market-structures-competitive-and-non-competitive-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-market-structures-competitive-and-non-competitive/) for any question you missed.
 - Visit the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/) and tick off topics on the [checklist](/checklists/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

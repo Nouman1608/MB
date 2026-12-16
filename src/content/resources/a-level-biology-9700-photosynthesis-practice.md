@@ -166,7 +166,7 @@ Before you start, read the [photosynthesis study guide](/resources/a-level-biolo
 - [Photosynthesis study guide](/resources/a-level-biology-9700-photosynthesis/)
 - [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - [Printable Biology checklist](/checklists/cambridge/a-level/biology/)
-- [A Level Biology 9700 diagnostic](/practice/9700/diagnostic/a-level/), or [all free 10-minute diagnostics](/diagnostics/)
+- [A Level Biology 9700 diagnostic](/practice/9700/diagnostic/a-level/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

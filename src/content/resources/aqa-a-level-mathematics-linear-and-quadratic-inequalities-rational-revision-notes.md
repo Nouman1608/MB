@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense content B5 of the AQA A-level Mathematics 7357 specification (version 1.3, 31 January 2018): solving inequalities, writing solutions, and showing regions on a graph. For full explanations and longer worked examples, read the [study guide](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational/) first.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [practice questions](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational-practice/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [practice questions](/resources/aqa-a-level-mathematics-linear-and-quadratic-inequalities-rational-practice/) | [free short diagnostics](/diagnostics/)
 
 ## Key rules
 

@@ -193,7 +193,8 @@ export interface IbConversion {
  * D-311 -- the owner asked (24 Sep 2026) for the Pakistan IB fee to be
  * converted for other regions. Each indicative row is a conversion of
  * IB_PRICING.perClass at the FX_RATES snapshot (src/data/fx-policy.ts),
- * rounded like formatFee (whole units; 3 decimals for KWD/BHD/OMR).
+ * rounded like formatFee (whole units; KWD/BHD/OMR to the nearest quarter,
+ * 0.250, shown with 3 decimals).
  * validate-fx-policy.mjs [2f] fails the build if any indicative row drifts
  * from what FX_RATES implies. D-550a (owner, 29 Nov 2026): the Europe,
  * Malaysia and Singapore rows are owner-set ('confirmed'), not conversions.
@@ -202,9 +203,9 @@ export const IB_CONVERSIONS: readonly IbConversion[] = [
   { region: 'Saudi Arabia', currency: 'SAR', symbol: 'SAR', perClass: 81, status: 'indicative' },
   { region: 'United Arab Emirates', currency: 'AED', symbol: 'AED', perClass: 79, status: 'indicative' },
   { region: 'Qatar', currency: 'QAR', symbol: 'QAR', perClass: 79, status: 'indicative' },
-  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', perClass: 6.660, status: 'indicative' },
-  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.124, status: 'indicative' },
-  { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.310, status: 'indicative' },
+  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', perClass: 6.750, status: 'indicative' },
+  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.000, status: 'indicative' },
+  { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.250, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', perClass: 16, status: 'indicative' },
   // Owner-set D-550a (29 Nov 2026).
   { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 20, status: 'confirmed' },
@@ -260,9 +261,9 @@ export const ONE_TO_ONE_ONLY_CONVERSIONS: readonly IbConversion[] = [
   { region: 'Saudi Arabia', currency: 'SAR', symbol: 'SAR', perClass: 81, status: 'indicative' },
   { region: 'United Arab Emirates', currency: 'AED', symbol: 'AED', perClass: 79, status: 'indicative' },
   { region: 'Qatar', currency: 'QAR', symbol: 'QAR', perClass: 79, status: 'indicative' },
-  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', perClass: 6.660, status: 'indicative' },
-  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.124, status: 'indicative' },
-  { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.310, status: 'indicative' },
+  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', perClass: 6.750, status: 'indicative' },
+  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.000, status: 'indicative' },
+  { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.250, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', perClass: 16, status: 'indicative' },
   // Owner-set D-550a (29 Nov 2026).
   { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 20, status: 'confirmed' },
@@ -296,9 +297,11 @@ export { individualCourse as isOneToOneOnlyCourse } from '../../functions/_lib/t
  * that same Pakistan rate, computed from live PKR exchange rates fetched
  * from open.er-api.com (exchangerate-api.com), rate date 2026-08-22, applied
  * 2026-08-23. SAR/AED/QAR/GBP/EUR are rounded to the nearest whole unit;
- * KWD/BHD/OMR keep 3-decimal precision (see THREE_DECIMAL_CURRENCIES below),
- * consistent with how those three currencies are already handled elsewhere
- * in this file. These converted rows are NOT independently-set regional
+ * KWD/BHD/OMR are shown with 3 decimals (see THREE_DECIMAL_CURRENCIES below)
+ * and rounded to the nearest quarter (0.250): audit 4.2.8 (Dec 2026) found
+ * figures such as 3.773 KWD a class, and 30.184 KWD for 8 classes, read as
+ * calculator output, not prices. Quarters keep every 8- and 12-class example
+ * a whole number. validate-fx-policy.mjs [2h] checks this. These converted rows are NOT independently-set regional
  * rates the way REGION_PRICING's rows are -- see ONE_TO_ONE_TERMS.conversionNote.
  * D-550a (owner, 29 Nov 2026): the Europe, Malaysia and Singapore rows are
  * now owner-set rates ('confirmed'), not conversions.
@@ -308,9 +311,9 @@ export const ONE_TO_ONE_PRICING: readonly RegionPricing[] = [
   { region: 'Saudi Arabia', currency: 'SAR', symbol: 'SAR', igcse: 49, aLevel: 56, status: 'indicative' },
   { region: 'United Arab Emirates', currency: 'AED', symbol: 'AED', igcse: 48, aLevel: 54, status: 'indicative' },
   { region: 'Qatar', currency: 'QAR', symbol: 'QAR', igcse: 47, aLevel: 54, status: 'indicative' },
-  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', igcse: 3.773, aLevel: 4.312, status: 'indicative' },
-  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', igcse: 4.872, aLevel: 5.568, status: 'indicative' },
-  { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 4.984, aLevel: 5.696, status: 'indicative' },
+  { region: 'Kuwait', currency: 'KWD', symbol: 'KWD', igcse: 3.750, aLevel: 4.250, status: 'indicative' },
+  { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', igcse: 4.750, aLevel: 5.500, status: 'indicative' },
+  { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 5.000, aLevel: 5.750, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 10, aLevel: 11, status: 'indicative' },
   // Owner-set D-550a (29 Nov 2026).
   { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 11, aLevel: 12, status: 'confirmed' },

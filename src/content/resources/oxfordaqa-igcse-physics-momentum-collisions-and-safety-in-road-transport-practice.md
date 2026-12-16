@@ -151,7 +151,7 @@ These questions cover sections 3.1.4 (Momentum) and 3.1.5 (Safety in public tran
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-physics-momentum-collisions-and-safety-in-road-transport-revision-notes/) and [study guide](/resources/oxfordaqa-igcse-physics-momentum-collisions-and-safety-in-road-transport/).
 - Go to the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [checklist](/checklists/oxfordaqa/igcse/physics/).
-- Find your weak spots with [all free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

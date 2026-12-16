@@ -186,7 +186,7 @@ State the colour change and the change in oxidation number of chromium, then con
 - Half-equations and oxidation numbers: [Redox](/resources/ocr-a-level-chemistry-redox/)
 - Every H432 section: [chemistry hub](/boards/ocr/a-level/chemistry/)
 - Track progress: [printable checklist](/checklists/ocr/a-level/chemistry/)
-- Find gaps quickly: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps quickly: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

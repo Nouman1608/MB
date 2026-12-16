@@ -125,7 +125,7 @@ These questions cover section 8.2 (Marketing strategy) of the Cambridge Internat
 
 - Review the [revision notes](/resources/cambridge-a-level-business-marketing-strategy-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-marketing-strategy/).
 - Check coverage on the [course hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

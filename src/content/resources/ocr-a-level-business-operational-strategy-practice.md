@@ -154,7 +154,7 @@ Quality control inspects output to find defects after production. Quality assura
 
 - Revisit the [revision notes](/resources/ocr-a-level-business-operational-strategy-revision-notes/) and the [study guide](/resources/ocr-a-level-business-operational-strategy/).
 - Check the [course hub](/boards/ocr/a-level/business/) and the [checklist](/checklists/ocr/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

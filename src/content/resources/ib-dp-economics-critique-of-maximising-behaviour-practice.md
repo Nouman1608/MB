@@ -144,7 +144,7 @@ Link each bias or bounded behaviour to the assumption of rational choice it brea
 
 - Review the [revision notes](/resources/ib-dp-economics-critique-of-maximising-behaviour-revision-notes/) and the [study guide](/resources/ib-dp-economics-critique-of-maximising-behaviour/).
 - Open the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and tick off the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Try the [free short diagnostics](/diagnostics/) to find weak areas.
 - [Book a free trial class](/trial/) for help with written evaluation.
 
 ## Official syllabus

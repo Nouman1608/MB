@@ -15,9 +15,9 @@ syllabusTopics:
 description: "Study guide to the rules of Abu Bakr, Umar, Uthman and Ali, their difficulties and their lessons for government, for Cambridge O Level Islamiyat 2058 Paper 2."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-17
-reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the events, dates, names and leadership lessons for each of the four caliphs. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1)."
+reviewNote: "2026-11-17: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-17: New page: please ask an Islamiyat teacher to check the events, dates, names and leadership lessons for each of the four caliphs. 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-12-16: attributed Shi'a view of the succession added (audit 4.8); please re-review."
 publishedDate: 2026-11-17
 featured: false
 ---
@@ -49,6 +49,10 @@ Their lives during the Prophet's (pbuh) lifetime belong to Paper 1; this topic b
 **Becoming caliph.** When the Prophet (pbuh) died, the Ansar gathered at the Saqifa of Banu Sa'ida to
 choose a leader. Abu Bakr (RA), Umar (RA) and Abu Ubayda (RA) went to them; after discussion, Umar (RA) pledged allegiance
 to Abu Bakr (RA) and the others followed, and the next day the people pledged in the mosque.
+
+This is the Sunni account of the succession. Shi'a Muslims believe that the Prophet (pbuh) had already
+named Ali (RA) as his successor, citing the occasion at Ghadir Khumm, and so regard Ali (RA) as the
+first rightful Imam.
 
 **His first address.** He said he had been given authority though he was not the best of them, asked
 them to help him if he did well and correct him if he did wrong, said that the weak among them would be

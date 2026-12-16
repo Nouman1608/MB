@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers references G8 and G9 in section 3.3.1 (Properties and constructions) of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1, for exams from May/June 2018 onwards. The circle vocabulary and properties in G8 are Core content. The circle theorems in G8 and the geometrical reasoning and proof in G9 are listed in the Extension column, so they are **Extension only**. All content can be assessed on the Extension papers (1E and 2E).
 
-Use the [hub for this course](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) to track your progress. When you have read this guide, move on to the [revision notes](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof-revision-notes/) and the [practice set](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof-practice/). Not sure where your geometry stands? Try a free [10-minute diagnostic](/diagnostics/) first.
+Use the [hub for this course](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) to track your progress. When you have read this guide, move on to the [revision notes](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof-revision-notes/) and the [practice set](/resources/oxfordaqa-igcse-mathematics-circle-properties-circle-theorems-and-geometrical-proof-practice/). Not sure where your geometry stands? Try a free [short diagnostic](/diagnostics/) first.
 
 ## What you need to be able to do
 

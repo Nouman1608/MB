@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover references A24, A25 and A26 in section 3.2.4 (Sequences) of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). Questions 9 to 12 are Extension only because they use quadratic sequences. Questions 1 to 8 are Core content, which can also be assessed on the Extension tier question papers.
 
-Read the [study guide](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences-revision-notes/) first if you need to. The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/), the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/), and you can also take a [free 10-minute diagnostic](/diagnostics/).
+Read the [study guide](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences/) or the [revision notes](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences-revision-notes/) first if you need to. The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/), the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/), and you can also take a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -163,7 +163,7 @@ Read the [study guide](/resources/oxfordaqa-igcse-mathematics-sequences-nth-term
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-sequences-nth-terms-and-quadratic-sequences/).
 - Return to the [OxfordAQA IGCSE Mathematics course page](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

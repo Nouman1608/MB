@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This guide teaches section 3.4.2, Strategic positioning: Choosing how to compete, in the 9725 specification for OxfordAQA International AS and A-level Business, Version 1.1 (International AS exams May/June 2027 onwards, International A-level exams May/June 2028 onwards). It follows the revised 9725 content only; if you are finishing the older 9625 course, work from your own 9625 specification instead. Everything here sits in 3.4 Business strategy, so it is **International A-level only**.
 
-Shorter recap: [revision notes](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-revision-notes/) · [Practice set](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-practice/) of original questions, fully answered · [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) · [9725 checklist](/checklists/oxfordaqa/a-level/business/) · [Free 10-minute diagnostics](/diagnostics/)
+Shorter recap: [revision notes](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-revision-notes/) · [Practice set](/resources/oxfordaqa-a-level-business-strategic-positioning-choosing-how-to-compete-practice/) of original questions, fully answered · [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) · [9725 checklist](/checklists/oxfordaqa/a-level/business/) · [Free short diagnostics](/diagnostics/)
 
 ## What this section covers
 

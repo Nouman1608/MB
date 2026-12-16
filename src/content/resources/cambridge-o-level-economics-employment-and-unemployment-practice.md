@@ -154,7 +154,7 @@ These questions cover section 4.7 (4.7.1 to 4.7.6) of the Cambridge O Level Econ
 
 - Re-read the [revision notes](/resources/cambridge-o-level-economics-employment-and-unemployment-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-employment-and-unemployment/).
 - Visit the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and tick off topics on the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

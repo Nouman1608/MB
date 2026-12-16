@@ -206,7 +206,7 @@ Section 3.1.1 covers N1 to N9: ordering, the four operations, inverse operations
 - [Number practice questions](/resources/aqa-gcse-mathematics-number-practice/)
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

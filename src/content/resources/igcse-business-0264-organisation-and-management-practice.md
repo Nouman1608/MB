@@ -195,7 +195,7 @@ Compare all the people in the data using several criteria, such as skills, atten
 
 - Review the [study guide](/resources/igcse-business-0264-organisation-and-management/) and use the [revision notes](/resources/igcse-business-0264-organisation-and-management-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

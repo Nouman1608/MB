@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow sections 10.01 and 10.02 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Both tiers are examined on this content, and the specification marks none of it as Higher tier only. The specification says any content can appear on calculator or non-calculator papers, so practise each method by hand as well. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter/) and the [revision notes](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) are linked for planning. For bearings and scale questions you need a ruler and a protractor.
+These questions follow sections 10.01 and 10.02 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Both tiers are examined on this content, and the specification marks none of it as Higher tier only. The specification says any content can appear on calculator or non-calculator papers, so practise each method by hand as well. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter/) and the [revision notes](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) are linked for planning. For bearings and scale questions you need a ruler and a protractor.
 
 ## Questions
 
@@ -145,7 +145,7 @@ These questions follow sections 10.01 and 10.02 of the OCR GCSE (9-1) Mathematic
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-units-compound-measures-maps-bearings-perimeter/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

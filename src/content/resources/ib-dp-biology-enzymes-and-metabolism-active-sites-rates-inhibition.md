@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers IB Diploma Programme Biology section C1.1 (Enzymes and metabolism), as set out in the IB *Biology guide*, first assessment 2025. Statements C1.1.1 to C1.1.10 are for standard level and higher level. Statements C1.1.11 to C1.1.17 are additional higher level, so every part marked **HL only** below is not needed at SL.
 
-Use it with the [revision notes](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-revision-notes/) and the [practice questions](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-practice/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-revision-notes/) and the [practice questions](/resources/ib-dp-biology-enzymes-and-metabolism-active-sites-rates-inhibition-practice/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

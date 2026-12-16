@@ -142,7 +142,7 @@ Substitution between goods explains a single market's demand curve. The AD curve
 - Revise with the [revision notes](/resources/cambridge-a-level-economics-aggregate-demand-and-aggregate-supply-analysis-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-a-level-economics-aggregate-demand-and-aggregate-supply-analysis/).
 - Open the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Take a [free 10-minute diagnostic](/diagnostics/).
+- Take a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

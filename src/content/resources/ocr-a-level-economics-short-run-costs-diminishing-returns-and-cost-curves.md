@@ -241,7 +241,7 @@ It is highly significant for firms with large fixed capacity that is slow to exp
 
 ## More on this topic
 
-Work through the [revision notes](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves-revision-notes/) for recall and then the [practice questions](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves-practice/). Use the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+Work through the [revision notes](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves-revision-notes/) for recall and then the [practice questions](/resources/ocr-a-level-economics-short-run-costs-diminishing-returns-and-cost-curves-practice/). Use the [free short diagnostics](/diagnostics/) to find gaps.
 
 ## Official syllabus
 

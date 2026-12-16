@@ -177,7 +177,7 @@ IR: alcohol O–H 3200–3600 cm⁻¹ (broad); acid O–H 2500–3300 cm⁻¹ (v
 - [Analytical techniques practice](/resources/ocr-a-level-chemistry-analytical-techniques-practice/) for IR and mass spectra
 - [Printable H432 checklist](/checklists/ocr/a-level/chemistry/)
 - [OCR A Level Chemistry hub](/boards/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

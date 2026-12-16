@@ -238,7 +238,7 @@ quotations and your own words. **[8]**
 - [Paper 2 study guide](/resources/ib-dp-language-b-paper-2-receptive-skills/)
 - [Language B course hub](/boards/ib/ib-dp/language-b/)
 - [Printable Language B checklist](/checklists/ib/ib-dp/language-b/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

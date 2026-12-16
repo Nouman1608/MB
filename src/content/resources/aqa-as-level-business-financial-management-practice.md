@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover **3.1.4 Financial management** in AQA AS Business (7137), for first teaching from September 2026, checked on 5 November 2026 against AQA's 7137/7138 specification, Version 1.1 (November 2025), and its annex of formulae. Revise first with the [study guide](/resources/aqa-as-level-business-financial-management/) and the [revision notes](/resources/aqa-as-level-business-financial-management-revision-notes/). Course hub: [AQA AS Business](/boards/aqa/as-level/business/). Checklist: [AQA AS Business checklist](/checklists/aqa/as-level/business/). For a quick check of where you stand, use [all free 10-minute diagnostics](/diagnostics/). All businesses and figures are invented. Show every step.
+These questions cover **3.1.4 Financial management** in AQA AS Business (7137), for first teaching from September 2026, checked on 5 November 2026 against AQA's 7137/7138 specification, Version 1.1 (November 2025), and its annex of formulae. Revise first with the [study guide](/resources/aqa-as-level-business-financial-management/) and the [revision notes](/resources/aqa-as-level-business-financial-management-revision-notes/). Course hub: [AQA AS Business](/boards/aqa/as-level/business/). Checklist: [AQA AS Business checklist](/checklists/aqa/as-level/business/). For a quick check of where you stand, use [all free short diagnostics](/diagnostics/). All businesses and figures are invented. Show every step.
 
 ## Questions
 
@@ -181,7 +181,7 @@ These questions cover **3.1.4 Financial management** in AQA AS Business (7137), 
 - Re-read the [study guide](/resources/aqa-as-level-business-financial-management/) and [revision notes](/resources/aqa-as-level-business-financial-management-revision-notes/).
 - Course hub: [AQA AS Business](/boards/aqa/as-level/business/).
 - Printable list: [AQA AS Business checklist](/checklists/aqa/as-level/business/).
-- Check progress with [all free 10-minute diagnostics](/diagnostics/).
+- Check progress with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

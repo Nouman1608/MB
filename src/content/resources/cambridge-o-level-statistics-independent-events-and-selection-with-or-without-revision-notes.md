@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These are condensed notes for part of topic 11, "Elementary ideas of probability", in the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027. They cover independent events, the multiplication rule, and selections made with or without replacement. For full explanations and longer worked examples, read the [study guide](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without/) first.
 
-Related pages: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/), the [practice questions](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/), the [practice questions](/resources/cambridge-o-level-statistics-independent-events-and-selection-with-or-without-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

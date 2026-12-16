@@ -224,7 +224,7 @@ write-down and provision are realistic, as reliable figures make a credible appl
 - [Study guide for this topic](/resources/oxfordaqa-a-level-accounting-accounting-concepts-used-in-the-preparation-of/)
 - [OxfordAQA A-Level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

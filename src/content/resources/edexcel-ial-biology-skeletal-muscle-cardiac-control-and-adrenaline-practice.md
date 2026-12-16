@@ -159,7 +159,7 @@ These questions cover statements 7.9 to 7.15 of the Pearson Edexcel Internationa
 
 - Revise with the [revision notes](/resources/edexcel-ial-biology-skeletal-muscle-cardiac-control-and-adrenaline-revision-notes/) and the [study guide](/resources/edexcel-ial-biology-skeletal-muscle-cardiac-control-and-adrenaline/).
 - Visit the [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/) and the [printable checklist](/checklists/edexcel/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

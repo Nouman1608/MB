@@ -162,7 +162,7 @@ These questions cover section 3.4.9 of the OxfordAQA *International AS and A-lev
 
 - Return to the [revision notes](/resources/oxfordaqa-a-level-biology-regulation-of-gene-expression-and-stem-cells-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-biology-regulation-of-gene-expression-and-stem-cells/).
 - Course [hub](/boards/oxfordaqa/a-level/biology/) and [checklist](/checklists/oxfordaqa/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

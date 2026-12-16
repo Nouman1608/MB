@@ -123,7 +123,7 @@ These questions cover sections 2.6 (Communication) and 2.7 (Industrial/employee 
 
 - Review the [revision notes](/resources/ib-dp-business-management-communication-and-industrial-employee-relations-hl-only-revision-notes/) and the [study guide](/resources/ib-dp-business-management-communication-and-industrial-employee-relations-hl-only/).
 - Open the [course hub](/boards/ib/ib-dp/business/) and the [checklist](/checklists/ib/ib-dp/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

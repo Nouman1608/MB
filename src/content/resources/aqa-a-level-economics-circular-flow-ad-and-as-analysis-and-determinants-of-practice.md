@@ -177,7 +177,7 @@ They practise the circular flow of income, AD/AS analysis and the determinants o
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-circular-flow-ad-and-as-analysis-and-determinants-of-revision-notes/).
 - Visit the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off topics on the [checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

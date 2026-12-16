@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense IB Diploma Programme Biology sections D1.1 (DNA replication) and D1.3 (Mutation and gene editing) from the IB *Biology guide*, first assessment 2025. For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing/). Statements D1.1.6 to D1.1.9 and D1.3.8 to D1.3.10 are HL only and are marked; the rest is SL and HL.
 
-Test yourself with the [practice set](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-practice/), then check the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Test yourself with the [practice set](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-practice/), then check the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Replication at a glance (D1.1.1 to D1.1.3)
 

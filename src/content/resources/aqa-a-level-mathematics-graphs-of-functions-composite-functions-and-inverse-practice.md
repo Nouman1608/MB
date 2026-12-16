@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow content B7 (graphs of functions) and B8 (composite and inverse functions) of the AQA A-level Mathematics 7357 specification, version 1.3. Use gf(x) to mean g(f(x)).
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [study guide](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse/) | [revision notes](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-revision-notes/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [study guide](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse/) | [revision notes](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-revision-notes/) | [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -175,7 +175,7 @@ A function for which f⁻¹ = f, so ff(x) = x. If finding the inverse gives back
 - Revise with the [revision notes](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse-revision-notes/).
 - Reread the [study guide](/resources/aqa-a-level-mathematics-graphs-of-functions-composite-functions-and-inverse/).
 - Go to the [course hub](/boards/aqa/a-level/mathematics/) and the [checklist](/checklists/aqa/a-level/mathematics/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) with a Marlbridge teacher.
 
 ## Official syllabus

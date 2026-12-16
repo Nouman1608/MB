@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows the AQA AS and A-level Economics specification (version 1.3, 29 June 2022). It covers two parts of the A-level sub-section The market mechanism, market failure and government intervention in markets (numbered 3.1.8 on the AQA website and 4.1.8 in the combined PDF): Merit and demerit goods, and Market imperfections. The content is examined in Paper 1, and Paper 3 assesses all content. All countries, firms and figures below are invented.
 
-Related pages: the [revision notes](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections-revision-notes/), the [practice questions](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections-practice/), the wider [individuals, firms, markets and market failure guide](/resources/aqa-a-level-economics-individuals-firms-markets-and-market-failure/), the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [revision notes](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections-revision-notes/), the [practice questions](/resources/aqa-a-level-economics-merit-and-demerit-goods-and-market-imperfections-practice/), the wider [individuals, firms, markets and market failure guide](/resources/aqa-a-level-economics-individuals-firms-markets-and-market-failure/), the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -139,7 +139,7 @@ These questions cover sections 5.1 Business finance and 5.2 Sources of finance o
 
 - Review with the [revision notes](/resources/cambridge-a-level-business-business-finance-and-sources-of-finance-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-business-finance-and-sources-of-finance/).
 - Course hub: [Cambridge A Level Business](/boards/cambridge/a-level/business/) and the [printable checklist](/checklists/cambridge/a-level/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

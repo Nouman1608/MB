@@ -34,7 +34,7 @@ Links: [course hub](/boards/aqa/a-level/accounting/) ·
 [printable checklist](/checklists/aqa/a-level/accounting/) ·
 [practice questions](/resources/aqa-a-level-accounting-standard-costing-and-variance-analysis-practice/) ·
 [budgeting revision notes](/resources/aqa-a-level-accounting-budgeting-revision-notes/) ·
-[free 10-minute diagnostics](/diagnostics/)
+[free short diagnostics](/diagnostics/)
 
 ## 3.11 Key terms
 

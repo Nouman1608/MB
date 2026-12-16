@@ -167,7 +167,7 @@ Mild side effects occurred in 12% of the vaccine group and 4% of the placebo gro
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-biology-immunity-antigens-antibodies-and-vaccination-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-biology-immunity-antigens-antibodies-and-vaccination/).
 - Go to the [OxfordAQA A-level Biology hub](/boards/oxfordaqa/a-level/biology/) and tick off the [checklist](/checklists/oxfordaqa/a-level/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

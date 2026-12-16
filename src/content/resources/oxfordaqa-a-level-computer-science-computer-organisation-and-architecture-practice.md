@@ -171,7 +171,7 @@ Edge 1: **Q₁ = 1, Q₂ = 0** [1]. Edge 2: **Q₁ = 0, Q₂ = 1** [1]. Edge 3: 
 
 - [Computer organisation and architecture revision notes](/resources/oxfordaqa-a-level-computer-science-computer-organisation-and-architecture-revision-notes/)
 - [Computer organisation and architecture study guide](/resources/oxfordaqa-a-level-computer-science-computer-organisation-and-architecture/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Exam technique for this course](/resources/oxfordaqa-a-level-computer-science-exam-preparation/)
 - [Computer Science course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Book a free trial class](/trial/)

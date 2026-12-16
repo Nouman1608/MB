@@ -135,7 +135,7 @@ These questions cover the first part of specification section P2.6 (Differentiat
 - Revise the method with the [revision notes](/resources/oxfordaqa-a-level-mathematics-differentiating-exponentials-logarithms-trigonometric-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/oxfordaqa-a-level-mathematics-differentiating-exponentials-logarithms-trigonometric/).
 - Return to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

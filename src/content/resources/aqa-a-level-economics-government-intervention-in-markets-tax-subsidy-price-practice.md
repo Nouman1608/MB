@@ -161,7 +161,7 @@ Name the failure the policy addresses, weigh its cost and what the government gi
 
 - Review with the [revision notes](/resources/aqa-a-level-economics-government-intervention-in-markets-tax-subsidy-price-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-government-intervention-in-markets-tax-subsidy-price/).
 - Course pages: [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and [printable checklist](/checklists/aqa/a-level/economics/).
-- Find weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find weak spots with the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes condense the second half of section P2.1 (Algebra and functions) in the OxfordAQA International AS and A-level Mathematics specification, Version 5.2. The specification places this content in International A-level (A2) Unit P2 (Pure Maths); it is not examined at International AS. For full explanations and worked examples, read the [study guide](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division/).
 
-Related pages: the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [practice questions](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division-practice/) and the earlier [Unit P1 polynomials notes](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and-revision-notes/). Find gaps with the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [practice questions](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division-practice/) and the earlier [Unit P1 polynomials notes](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and-revision-notes/). Find gaps with the [free short diagnostics](/diagnostics/).
 
 ## Transformations at a glance
 

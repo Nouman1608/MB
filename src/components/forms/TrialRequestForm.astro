@@ -49,6 +49,7 @@
  * Works without JavaScript: the form posts natively to /api/enquiry.
  */
 import { activeOnly, offersClasses } from '../../utils/academic';
+import Button from '../ui/Button.astro';
 import { syllabusFor } from '../../data/academic/syllabuses';
 import { getAuthors } from '../../utils/content/collections';
 import { FALLBACK_EMAIL } from '../../utils/forms/submit';
@@ -111,7 +112,7 @@ const WA_FROM = 'Free trial class page';
 const apSubjects = Object.fromEntries(AP_COURSES.map(c => [c.slug, c.officialName]));
 const data = JSON.stringify({ courses, apSubjects, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
-const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
+const field = 'min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-small font-medium text-ink';
 ---
 <form data-enquiry-form data-kind="trial" data-trial-form method="post" action="/api/enquiry" novalidate class="grid max-w-[72ch] gap-8">
@@ -135,7 +136,7 @@ const labelCls = 'text-small font-medium text-ink';
   {/* D-407 -- GA4: 3 of 15 visitors who left this form went to WhatsApp from
       the link at its foot. The same option is offered before the fields. */}
   <p class="m-0 text-small text-ink-mute">
-    Takes about a minute. Fields marked <span class="text-error">*</span> are required. Prefer to talk first?{' '}
+    Only four answers are needed, marked <span class="text-error">*</span>. The rest help us match the right teacher. Prefer to talk first?{' '}
     <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp data-wa-position="top" class="font-medium text-navy-800 underline decoration-whatsapp underline-offset-4">Message us on WhatsApp</a>.
   </p>
 
@@ -162,7 +163,7 @@ const labelCls = 'text-small font-medium text-ink';
     </fieldset>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-subject" class={labelCls}>Subjects<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
-      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-rule bg-white px-3 py-2.5 text-small leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
+      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-field bg-white px-3 py-2.5 text-small leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
       <p id="trial-subject-err" data-error-for="subject" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5" data-trial-school-only>
@@ -216,11 +217,11 @@ const labelCls = 'text-small font-medium text-ink';
       <label for="trial-phone" class={labelCls}>Phone or WhatsApp<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
       <div class="flex gap-2">
         <label for="trial-phone-country" class="sr-only">Country code</label>
-        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
+        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-field bg-white px-2 text-small text-ink">
           {DIAL_CODES.map((d) => <option value={d.id} selected={d.id === 'PK'}>{`${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>Other (type the code)</option>
         </select>
-        <input id="trial-phone" name="phone" type="tel" required autocomplete="tel-national" inputmode="tel" maxlength="30" class={field} placeholder="e.g. 300 1234567" aria-describedby="trial-phone-hint trial-phone-err" />
+        <input id="trial-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel-national" inputmode="tel" maxlength="30" class={`${field} rtl:text-right`} placeholder="e.g. 300 1234567" aria-describedby="trial-phone-hint trial-phone-err" />
       </div>
       <p id="trial-phone-hint" class="m-0 text-label text-ink-mute">Choose your country code, then type your number.</p>
       <p id="trial-phone-err" data-error-for="phone" hidden class="m-0 text-label text-error"></p>
@@ -242,7 +243,7 @@ const labelCls = 'text-small font-medium text-ink';
     <details class="sm:col-span-2" data-message>
       <summary data-trial-message-summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
       <label for="trial-message" data-trial-message-label class="sr-only">Message</label>
-      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
+      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-field px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
     </details>
   </fieldset>
 
@@ -251,7 +252,7 @@ const labelCls = 'text-small font-medium text-ink';
   <div class="grid gap-3">
     <p class="m-0 text-small text-ink-mute">We match you with a specialist teacher and confirm a time with you. We set the time in the time zone of the country you enter above; if your country has more than one time zone, tell us which in the message. By sending, you agree to our <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>; we use your details only to respond.</p>
     <div class="flex flex-wrap items-center gap-4">
-      <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
+      <Button type="submit" variant="highlight" class="disabled:opacity-60">Request my free trial class</Button>
       <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-small font-medium text-navy-800 underline decoration-whatsapp underline-offset-4">Prefer WhatsApp? Message us</a>
     </div>
     <p class="m-0 text-label text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>
@@ -681,7 +682,7 @@ const labelCls = 'text-small font-medium text-ink';
         const a = document.createElement('a');
         a.className = 'underline decoration-teal-500 underline-offset-2';
         if (course && !exam) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
-        else { a.href = '/diagnostics/'; a.textContent = '10-minute diagnostics'; }
+        else { a.href = '/diagnostics/'; a.textContent = 'short diagnostics'; }
         // The diagnostics are for school subjects, so an IELTS request gets no "while you wait" link.
         if (exam) next.replaceChildren();
         else next.replaceChildren('While you wait, you can use our ', a, '. They are free, with no sign-up.');

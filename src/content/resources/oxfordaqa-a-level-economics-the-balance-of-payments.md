@@ -28,7 +28,7 @@ This guide follows the OxfordAQA *International AS and A-level Economics (9640)*
 
 All countries, firms and figures in this guide are made up for teaching and are not real data. Exchange rate determination and financial markets belong to the other parts of 3.4.2, so they are not taught here.
 
-Use the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/) to track progress. Then work through the [revision notes](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-practice/). The earlier guide on [the current account and conflicts between objectives](/resources/oxfordaqa-a-level-economics-the-current-account-of-the-balance-of-payments-and/) covers what drives the current account. To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/) to track progress. Then work through the [revision notes](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-economics-the-balance-of-payments-practice/). The earlier guide on [the current account and conflicts between objectives](/resources/oxfordaqa-a-level-economics-the-current-account-of-the-balance-of-payments-and/) covers what drives the current account. To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

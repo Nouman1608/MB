@@ -175,7 +175,7 @@ This formula is entered in B2 of the Mall worksheet and copied down to B5:
 - [Data analysis and visualisation study guide](/resources/a-level-cambridge-ict-data-analysis-and-visualisation/)
 - [Spreadsheets practice questions](/resources/a-level-cambridge-ict-spreadsheets-practice/) for AS function skills
 - [Cambridge A Level IT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

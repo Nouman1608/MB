@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes cover **Section P: Quantities and units in mechanics (P1)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification places Section P in **Paper 2**, and a calculator is required in every 7357 paper. For full explanations and worked examples, start with the [Quantities and units study guide](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics/); these notes are for quick recall in the final weeks.
 
-Practise afterwards with the [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+Practise afterwards with the [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Find your weak spots with the [free short diagnostics](/diagnostics/).
 
 ## P1 at a glance
 
@@ -244,7 +244,7 @@ Work out the units of each term. In s = ut + ½at², every term has units of met
 - Full teaching and worked examples: [Quantities and units study guide](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics/).
 - Exam-style practice: [Quantities and units practice questions](/resources/aqa-a-level-mathematics-quantities-and-units-in-mechanics-practice/).
 - Forces in component form: [Vectors revision notes](/resources/aqa-a-level-mathematics-vectors-revision-notes/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/aqa-a-level-mathematics-kinematics--09-two-angles-one-point.webp" width="900" height="910" alt="Two parabolas from the origin at 14 m/s pass through (10, 5). Using sec²α = 1 + tan²α gives T² − 4T + 3 = 0, so tan α = 1 or 3, α = 45° or 71.6°. The 45° path has range 20 m and is at its top at the point; the 71.6° path has range 12 m and passes it on the way down." loading="lazy">

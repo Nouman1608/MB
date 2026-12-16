@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover statements P1.1a to P1.1f of the OCR GCSE (9-1) Physics A (Gateway Science) specification (J249), Version 5.0 (July 2026). None of these statements is Higher Tier only, so every question is suitable for both tiers. Read the [study guide](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density/) first if a topic is new, or use the [revision notes](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density-revision-notes/) to refresh it.
 
-Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free 10-minute diagnostics](/diagnostics/). More density practice is in the [Matter practice questions](/resources/ocr-gcse-physics-matter-practice/).
+Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free short diagnostics](/diagnostics/). More density practice is in the [Matter practice questions](/resources/ocr-gcse-physics-matter-practice/).
 
 ## Questions
 
@@ -174,7 +174,7 @@ Name the source of error and say which way it affects the result, for example wh
 
 - Review with the [revision notes](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density-revision-notes/) or the [study guide](/resources/ocr-gcse-physics-atomic-model-atomic-size-and-density/).
 - Browse the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off the [printable checklist](/checklists/ocr/gcse/physics/).
-- Find gaps with the [all free 10-minute diagnostics](/diagnostics/).
+- Find gaps with the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

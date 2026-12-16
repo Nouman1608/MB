@@ -173,7 +173,7 @@ Leaving out net exports, or listing exports on their own. The fourth component i
 
 - Review with the [revision notes](/resources/cambridge-a-level-economics-aggregate-demand-and-aggregate-supply-analysis-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of/).
 - Use the [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) to plan what is next.
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Want help? [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -236,7 +236,7 @@ features of A, then features of C.
 - Reread the worked examples in the [study guide](/resources/ib-dp-language-a-language-literature-analysing-literary-forms/).
 - See the [Language and Literature hub](/boards/ib/ib-dp/language-a-language-and-literature/) and the
   [printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

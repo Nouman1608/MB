@@ -31,7 +31,7 @@ featured: false
 
 These questions cover section 2.5, Depreciation, of Topic 2 (Introduction to bookkeeping) in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Businesses are invented; amounts are in dollars. Each question states its depreciation policy.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Teaching is in the [depreciation study guide](/resources/edexcel-igcse-accounting-4ac1-depreciation/) and the [depreciation revision notes](/resources/edexcel-igcse-accounting-4ac1-depreciation-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Teaching is in the [depreciation study guide](/resources/edexcel-igcse-accounting-4ac1-depreciation/) and the [depreciation revision notes](/resources/edexcel-igcse-accounting-4ac1-depreciation-revision-notes/).
 
 ## Questions
 

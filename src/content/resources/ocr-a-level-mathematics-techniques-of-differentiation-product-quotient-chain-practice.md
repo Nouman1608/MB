@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions test differentiation techniques for OCR A Level Mathematics A (H240), written against specification Version 3.1 (August 2026), statements 1.07q to 1.07t. The specification lists all of them under Stage 2 only, so they are **A Level only**. Learn the methods first from the [study guide](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain/) and [revision notes](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain-revision-notes/). The wider course is on the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/) lists every skill, and the [free 10-minute diagnostics](/diagnostics/) help you choose what to practise. Marks are given in bold brackets. Give exact answers unless told otherwise, and decimals to 3 significant figures.
+These questions test differentiation techniques for OCR A Level Mathematics A (H240), written against specification Version 3.1 (August 2026), statements 1.07q to 1.07t. The specification lists all of them under Stage 2 only, so they are **A Level only**. Learn the methods first from the [study guide](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain/) and [revision notes](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain-revision-notes/). The wider course is on the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/), the [printable checklist](/checklists/ocr/a-level/mathematics/) lists every skill, and the [free short diagnostics](/diagnostics/) help you choose what to practise. Marks are given in bold brackets. Give exact answers unless told otherwise, and decimals to 3 significant figures.
 
 ## Questions
 
@@ -184,7 +184,7 @@ The volume must be written in terms of one variable before you differentiate. Fo
 - Revisit the [revision notes](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain-revision-notes/) for the method boxes.
 - Reread the [study guide](/resources/ocr-a-level-mathematics-techniques-of-differentiation-product-quotient-chain/) for the full worked examples.
 - Check progress on the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) for wider Pure Mathematics.
+- Take the [free short diagnostics](/diagnostics/) for wider Pure Mathematics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

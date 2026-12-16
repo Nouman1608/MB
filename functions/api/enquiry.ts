@@ -345,7 +345,11 @@ export const onRequestPost = async (context: { request: Request; env: Env; waitU
       text: body,
       replyTo: typeof result.data.email === 'string' ? result.data.email : undefined,
     });
-  } catch {
+  } catch (err) {
+    // A line in the Worker's logs for every enquiry whose staff email did not go: its reference,
+    // its kind and the mail service's status, never what the family typed. Trial and contact
+    // enquiries also reach the portal's admissions list, marked as having no email.
+    console.error('enquiry email failed', JSON.stringify({ enquiryId, kind, portalCopy: (PORTAL_KINDS as readonly string[]).includes(kind), error: String((err as Error)?.message ?? err).slice(0, 200) }));
     if (logged && env.DB) await discardEnquiry(env.DB, enquiryId).catch(() => undefined);
     await toPortal(true);
     return jsonResponse(502, { ok: false, message: 'Something went wrong sending your enquiry. Please try again, or email us.' });
@@ -364,8 +368,9 @@ export const onRequestPost = async (context: { request: Request; env: Env; waitU
       const ack = renderTrialAcknowledgement(result.data);
       await sendViaResend(env.RESEND_API_KEY, { to: result.data.email, subject: ack.subject, text: ack.text, replyTo: 'hello@marlbridge.com' });
       acknowledged = true;
-    } catch {
+    } catch (err) {
       acknowledged = false;
+      console.error('trial acknowledgement failed', JSON.stringify({ enquiryId, error: String((err as Error)?.message ?? err).slice(0, 200) }));
     }
   }
   await toPortal(false);

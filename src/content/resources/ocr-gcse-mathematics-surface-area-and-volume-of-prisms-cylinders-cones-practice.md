@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow OCR GCSE (9-1) Mathematics J560, Version 2.1 (August 2026), section 10.04 (10.04a to 10.04c). All of them suit both the Foundation tier and the Higher tier. Where a question says "in terms of π", leave π in your answer.
 
-Read the [study guide](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones/) or the [revision notes](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-revision-notes/) first. The hub is [OCR GCSE Mathematics](/boards/ocr/gcse/mathematics/) and the list of skills is the [checklist](/checklists/ocr/gcse/mathematics/). Not sure where you stand? Try the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones/) or the [revision notes](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-revision-notes/) first. The hub is [OCR GCSE Mathematics](/boards/ocr/gcse/mathematics/) and the list of skills is the [checklist](/checklists/ocr/gcse/mathematics/). Not sure where you stand? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -125,7 +125,7 @@ Read the [study guide](/resources/ocr-gcse-mathematics-surface-area-and-volume-o
 
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones/).
 - Tick off the skills on the [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/) and see the [course hub](/boards/ocr/gcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

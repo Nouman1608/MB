@@ -191,7 +191,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-chemistry-carbon-compounds-as-fu
 - Go back over weak areas in the [study guide](/resources/oxfordaqa-igcse-chemistry-carbon-compounds-as-fuels/).
 - For extra reacting-mass work, try the [quantitative chemistry practice set](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - See the whole course on the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

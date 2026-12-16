@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover content reference **B9** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018): transformations of the graph of y = f(x), including y = af(x), y = f(x) + a, y = f(x + a), y = f(ax) and combinations. Read the [study guide](/resources/aqa-a-level-mathematics-transformations-of-graphs/) first, or use the [revision notes](/resources/aqa-a-level-mathematics-transformations-of-graphs-revision-notes/) for a quick refresher. The course pages are the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and the [printable checklist](/checklists/aqa/a-level/mathematics/). Use the [free 10-minute diagnostics](/diagnostics/) to find weak topics.
+These questions cover content reference **B9** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018): transformations of the graph of y = f(x), including y = af(x), y = f(x) + a, y = f(x + a), y = f(ax) and combinations. Read the [study guide](/resources/aqa-a-level-mathematics-transformations-of-graphs/) first, or use the [revision notes](/resources/aqa-a-level-mathematics-transformations-of-graphs-revision-notes/) for a quick refresher. The course pages are the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and the [printable checklist](/checklists/aqa/a-level/mathematics/). Use the [free short diagnostics](/diagnostics/) to find weak topics.
 
 Sketches should be described clearly in your own working: label the coordinates of key points and the equations of asymptotes.
 
@@ -179,7 +179,7 @@ Content reference B9 of AQA A-level Mathematics 7357 covers transformations of t
 - Review the [Transformations of Graphs revision notes](/resources/aqa-a-level-mathematics-transformations-of-graphs-revision-notes/).
 - Re-read the [study guide](/resources/aqa-a-level-mathematics-transformations-of-graphs/) for any question you got wrong.
 - Visit the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and the [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

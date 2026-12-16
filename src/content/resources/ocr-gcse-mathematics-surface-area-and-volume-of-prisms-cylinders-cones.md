@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is written for the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), and covers section 10.04, volume and surface area calculations (10.04a to 10.04c). All of it is assessed on both the Foundation tier and the Higher tier. There is no Higher tier only content in this unit.
 
-For condensed recall use the [revision notes](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-revision-notes/), and for exam-style questions use the [practice set](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-practice/). The course hub is at [OCR GCSE Mathematics](/boards/ocr/gcse/mathematics/), the printable list is the [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/), and you can test yourself with the [free 10-minute diagnostics](/diagnostics/).
+For condensed recall use the [revision notes](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-revision-notes/), and for exam-style questions use the [practice set](/resources/ocr-gcse-mathematics-surface-area-and-volume-of-prisms-cylinders-cones-practice/). The course hub is at [OCR GCSE Mathematics](/boards/ocr/gcse/mathematics/), the printable list is the [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/), and you can test yourself with the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

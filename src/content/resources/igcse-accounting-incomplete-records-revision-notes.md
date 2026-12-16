@@ -48,7 +48,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 > it does not ask why businesses keep them or what their advantages are. If you sit in November 2026, work from the
 > 2026 syllabus on the Cambridge International website.
 
-Quick recall for **syllabus section 5.6 Incomplete records**, Cambridge IGCSE Accounting 0452, syllabus for exams in 2027, 2028 and 2029 (version 1). For full explanations and the Haverford Cycles worked example, use the [study guide](/resources/igcse-accounting-incomplete-records/). Then test yourself with the [practice questions](/resources/igcse-accounting-incomplete-records-practice/). Course links: [hub](/boards/cambridge/igcse/accounting/), [printable checklist](/checklists/cambridge/igcse/accounting/) and [free 10-minute diagnostics](/diagnostics/).
+Quick recall for **syllabus section 5.6 Incomplete records**, Cambridge IGCSE Accounting 0452, syllabus for exams in 2027, 2028 and 2029 (version 1). For full explanations and the Haverford Cycles worked example, use the [study guide](/resources/igcse-accounting-incomplete-records/). Then test yourself with the [practice questions](/resources/igcse-accounting-incomplete-records-practice/). Course links: [hub](/boards/cambridge/igcse/accounting/), [printable checklist](/checklists/cambridge/igcse/accounting/) and [free short diagnostics](/diagnostics/).
 
 The syllabus restricts incomplete records questions to **sole trader** businesses. Service and manufacturing businesses are not asked.
 

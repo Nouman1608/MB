@@ -31,7 +31,7 @@ featured: false
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section **3.3.6.1 Identification of functional groups by test-tube reactions** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Functional group tests study guide](/resources/aqa-a-level-chemistry-7405-functional-group-test-tube-reactions/) and the [Functional group tests revision notes](/resources/aqa-a-level-chemistry-7405-functional-group-test-tube-reactions-revision-notes/). Use Aᵣ values H = 1.0, C = 12.0, O = 16.0, Ag = 107.9 and a molar gas volume of 24.0 dm³ mol⁻¹ at room temperature and pressure.
+These questions cover section **3.3.6.1 Identification of functional groups by test-tube reactions** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Functional group tests study guide](/resources/aqa-a-level-chemistry-7405-functional-group-test-tube-reactions/) and the [Functional group tests revision notes](/resources/aqa-a-level-chemistry-7405-functional-group-test-tube-reactions-revision-notes/). Use Aᵣ values H = 1.0, C = 12.0, O = 16.0, Ag = 107.9, and, for gas volumes, the ideal gas equation pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ## Questions
 
@@ -71,7 +71,7 @@ These questions cover section **3.3.6.1 Identification of functional groups by t
 
 **(a)** Calculate the amount, in mol, of ethanoic acid. **[1]**
 
-**(b)** Calculate the volume of carbon dioxide formed at room temperature and pressure. **[2]**
+**(b)** Calculate the volume of carbon dioxide formed at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[2]**
 
 **8.** 0.0150 mol of propanal reacts completely with excess Tollens' reagent. One mole of propanal produces two moles of silver. Calculate the mass of silver formed. **[2]**
 
@@ -113,7 +113,7 @@ These questions cover section **3.3.6.1 Identification of functional groups by t
 
 **7. (a)** n = 1.50 ÷ 60.0 = **0.0250 mol** [1]
 
-**(b)** n(CO₂) = 0.0250 ÷ 2 = 0.0125 mol [1]; V = 0.0125 × 24.0 = **0.300 dm³** (300 cm³) [1]. **[3]**
+**(b)** n(CO₂) = 0.0250 ÷ 2 = 0.0125 mol [1]; V = nRT ÷ p = 0.0125 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.10 × 10⁻⁴ m³ = **310 cm³** [1]. **[3]**
 
 **8.** n(Ag) = 2 × 0.0150 = 0.0300 mol [1]; mass = 0.0300 × 107.9 = **3.24 g** [1]. **[2]**
 

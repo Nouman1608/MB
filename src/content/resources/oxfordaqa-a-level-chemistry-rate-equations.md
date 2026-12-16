@@ -40,7 +40,7 @@ and [practice questions](/resources/oxfordaqa-a-level-chemistry-rate-equations-p
 theory is in the [kinetics study guide (3.1.6)](/resources/oxfordaqa-a-level-chemistry-kinetics/). See
 also the [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the free
-[10-minute diagnostics](/diagnostics/).
+[short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

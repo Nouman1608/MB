@@ -170,7 +170,7 @@ They follow the OCR A Level Physics A (H556) specification, Version 3.0 (March 2
 
 - Review the [revision notes](/resources/ocr-a-level-physics-capacitance-capacitor-combinations-and-stored-energy-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-physics-capacitance-capacitor-combinations-and-stored-energy/).
 - Tick topics off on the [printable checklist](/checklists/ocr/a-level/physics/) and see the [OCR A Level Physics hub](/boards/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

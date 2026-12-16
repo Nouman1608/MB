@@ -134,7 +134,7 @@ These questions practise Aggregate supply, Aggregate demand and aggregate supply
 
 - Review the [revision notes](/resources/ocr-a-level-economics-aggregate-supply-and-the-ad-as-model-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-aggregate-supply-and-the-ad-as-model/).
 - Check coverage on the [OCR Economics checklist](/checklists/ocr/a-level/economics/) and the [course hub](/boards/ocr/a-level/economics/).
-- Find weak spots with a [free 10-minute diagnostic](/diagnostics/).
+- Find weak spots with a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 1.3.3 (Supply), items 1 and 2, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics (YEC11) specification, Issue 2, June 2018. Unit 1, Markets in action, is an International Advanced Subsidiary (IAS) unit and its content also counts towards the full International Advanced Level. The figures and countries are made up for practice.
 
-Read the [study guide](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply/) first and keep the [revision notes](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-revision-notes/) beside you. Hub: [Edexcel A Level Economics](/boards/edexcel/a-level/economics/). Checklist: [printable checklist](/checklists/edexcel/a-level/economics/). Diagnostics: [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply/) first and keep the [revision notes](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-revision-notes/) beside you. Hub: [Edexcel A Level Economics](/boards/edexcel/a-level/economics/). Checklist: [printable checklist](/checklists/edexcel/a-level/economics/). Diagnostics: [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -127,7 +127,7 @@ Read the [study guide](/resources/edexcel-ial-economics-supply-and-price-elastic
 
 - Read the [study guide](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply/) and the [revision notes](/resources/edexcel-ial-economics-supply-and-price-elasticity-of-supply-revision-notes/).
 - Go to the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/) and the [printable checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

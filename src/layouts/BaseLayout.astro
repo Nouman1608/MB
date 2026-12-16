@@ -8,6 +8,7 @@ import type { SeoProps } from '../utils/seo/meta';
 import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
 import TrialFunnelEvents from '../components/analytics/TrialFunnelEvents.astro';
 import WhatsAppButton from '../components/ui/WhatsAppButton.astro';
+import { site } from '../data/site';
 
 type Props = SeoProps & {
   isHome?: boolean;
@@ -17,6 +18,9 @@ type Props = SeoProps & {
   headerTrialHref?: string;
 };
 const props = Astro.props;
+// Printouts start with the site name and the page's address (see the print
+// rules in src/styles/global.css).
+const printAddress = new URL(Astro.url.pathname, site.url).toString();
 ---
 <!doctype html>
 <html lang="en" dir="ltr">
@@ -41,6 +45,7 @@ const props = Astro.props;
       href="#main"
       class="absolute left-4 top-[-60px] z-[100] rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory focus:top-4 leading-[1.43]"
     >Skip to content</a>
+    <p data-print-source hidden class="m-0 mb-4 border-b border-black pb-2 text-label text-black"><strong>{site.name}</strong> · {printAddress}</p>
     <Header trialHref={props.headerTrialHref} />
     {/* data-pagefind-body scopes Pagefind's index to real page content only --
         QIGT search workstream (Aug 2026). Without it, Pagefind indexes the

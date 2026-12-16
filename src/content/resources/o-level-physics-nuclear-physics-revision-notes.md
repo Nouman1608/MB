@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hassan (accountable teacher, D-379)."
 ---
 These notes condense topic 5, Nuclear physics, from the Cambridge O Level Physics 5054 syllabus for examination in 2026, 2027 and 2028 (sections 5.1.1 to 5.2.6). For full explanations and worked examples, read the [study guide](/resources/o-level-physics-nuclear-physics/) first.
 
-After the notes, test yourself with the [practice questions](/resources/o-level-physics-nuclear-physics-practice/). The [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/) and the [printable checklist](/checklists/cambridge/o-level/physics/) show where this topic sits in the course, and the [free 10-minute diagnostics](/diagnostics/) help you pick what to revise next.
+After the notes, test yourself with the [practice questions](/resources/o-level-physics-nuclear-physics-practice/). The [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/) and the [printable checklist](/checklists/cambridge/o-level/physics/) show where this topic sits in the course, and the [free short diagnostics](/diagnostics/) help you pick what to revise next.
 
 ## Key definitions
 

@@ -25,11 +25,11 @@ syllabusTopics:
 description: "Geopolitical, economic and environmental risks, and local and global resilience, as studied in the Higher Level extension of IB Diploma Programme Geography."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-15
 publishedDate: 2026-11-08
 featured: false
-reviewNote: "2026-11-15: credited to azam-siddique (accountable teacher, D-379)."
+reviewNote: "2026-11-15: credited to azam-siddique (accountable teacher, D-379). 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 ---
 
 This guide covers Unit 6, Global risks and resilience, the final unit of the Higher Level extension of IB Diploma Programme Geography (first assessments 2019). The more tightly places are connected, the more easily a shock in one place can travel to others. This unit asks what the main categories of global risk are, why some people and places are more exposed than others, and how communities and international bodies build the capacity to cope, adapt and recover.
@@ -62,20 +62,14 @@ For each risk you should be able to identify the source, the groups affected, th
 
 ## 13.2 Environmental risks
 
-Environmental risks are those that arise from natural processes, human impact on the environment, or the interaction of the two.
+This sub-topic is about environmental risks that global interactions create or spread, so the source of the harm is often far from the people who suffer it. Natural hazards such as earthquakes belong to Option D (Geophysical hazards), not to this unit.
 
-- **Climate change**: rising temperatures, changing rainfall patterns, sea level rise and more intense extreme events, with consequences for water, food, health and settlement.
-- **Biodiversity loss and ecosystem decline**: habitat loss, overexploitation and pollution weaken the services ecosystems provide.
-- **Pollution and resource pressure**: air, water and plastic pollution, soil degradation and water scarcity.
-- **Disease and pandemics**: spread along travel and trade networks, with impacts that depend on health systems and living conditions.
-- **Natural hazards**: earthquakes, storms, floods and droughts become disasters when they meet vulnerable populations.
+- **Transboundary pollution**: pollution made in one country that harms another, carried by air, rivers or ocean currents. Examples include acid rain in Scandinavia from industrial emissions elsewhere in Europe, fallout from Chernobyl in 1986, and the haze from fires in Indonesia that reached Singapore and Malaysia, worst in 2015.
+- **Shipping lanes**: busy sea routes concentrate risk, from oil spills and invasive species carried in ballast water (zebra mussels reached the Great Lakes this way, found in 1988) to air pollution from ship fuel.
+- **Carbon footprints**: global flows of food, goods and people cause emissions. Counting them where goods are used (consumption-based) rather than where they are made (territorial) changes which countries look responsible.
+- **Agribusiness**: globally organised farming and food chains drive deforestation for palm oil, soy and beef, monoculture, fertiliser run-off and the spread of animal disease.
 
-A useful model is the idea that disaster risk depends on hazard, exposure and vulnerability, reduced by capacity to cope. The pressure and release model, associated with Blaikie and colleagues, explains vulnerability as the result of root causes, such as poverty and political structures, that become dynamic pressures and unsafe conditions. Environmental risks are often transboundary, so one country's actions can create risks for another, which is why they link naturally to global governance.
-
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-geography-global-risks-resilience-study-guide--10-risk-hazard-to-disaster.webp" width="900" height="920" alt="Root causes become dynamic pressures and then unsafe conditions; a natural hazard meets those unsafe conditions and a disaster results." loading="lazy">
-  <figcaption>Disasters happen when hazards meet vulnerable people, and vulnerability has human causes.</figcaption>
-</figure>
+Because the polluter and the people affected answer to different governments, these risks need agreements, shared monitoring and trust between states, and the free-rider problem weakens many agreements. The [13.2 revision notes](/resources/ib-dp-geography-environmental-risks-revision-notes/) set out each strand with case studies.
 
 
 ## 13.3 Local and global resilience

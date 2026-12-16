@@ -167,7 +167,7 @@ This set tests sections 5.3 and 5.4 of the Cambridge IGCSE Economics 0455 syllab
 
 - Re-read the [revision notes](/resources/cambridge-igcse-economics-population-and-differences-in-development-between-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-population-and-differences-in-development-between/).
 - Visit the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) for other topics.
+- Take the [free short diagnostics](/diagnostics/) for other topics.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

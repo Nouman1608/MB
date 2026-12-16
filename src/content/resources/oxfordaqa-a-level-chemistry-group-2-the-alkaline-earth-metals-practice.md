@@ -43,7 +43,7 @@ Learn the content first in the [Group 2 study guide](/resources/oxfordaqa-a-leve
 then revise it with the [Group 2 revision notes](/resources/oxfordaqa-a-level-chemistry-group-2-the-alkaline-earth-metals-revision-notes/).
 The [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) place this topic in the course, and the
-[free 10-minute diagnostics](/diagnostics/) point you to weak areas. For more mole practice, see
+[free short diagnostics](/diagnostics/) point you to weak areas. For more mole practice, see
 [amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/).
 
 Use these Aᵣ values: H 1.0, C 12.0, O 16.0, S 32.1, Cl 35.5, Mg 24.3, Ca 40.1, Ti 47.9, Ba 137.3.
@@ -220,7 +220,7 @@ alone does not explain the difference from BaSO₄.
 - [Group 2 study guide](/resources/oxfordaqa-a-level-chemistry-group-2-the-alkaline-earth-metals/)
 - [OxfordAQA A-Level Chemistry course hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable OxfordAQA A-Level Chemistry checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

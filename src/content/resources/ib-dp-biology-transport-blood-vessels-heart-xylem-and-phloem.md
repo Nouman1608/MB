@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers IB Diploma Programme Biology, section B3.2 (Transport), as set out in the IB *Biology guide*, first assessment 2025. Statements B3.2.1 to B3.2.10 are standard level and higher level. Statements B3.2.11 to B3.2.18 are additional higher level, so they are **HL only** and are labelled that way below.
 
-Use it with the [revision notes](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-revision-notes/) and the [practice questions](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-practice/). Wider theme: [Theme B](/resources/ib-dp-biology-theme-b-form-function/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, take the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-revision-notes/) and the [practice questions](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-practice/). Wider theme: [Theme B](/resources/ib-dp-biology-theme-b-form-function/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, take the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

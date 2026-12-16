@@ -151,7 +151,7 @@ These questions cover section 3.4 of the AQA A-level Business specification (713
 - Re-read the [study guide](/resources/aqa-a-level-business-operational-management/) for any question you missed.
 - Use the [revision notes](/resources/aqa-a-level-business-operational-management-revision-notes/) to rehearse the formulas.
 - Visit the [course hub](/boards/aqa/a-level/business/) and the [printable checklist](/checklists/aqa/a-level/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

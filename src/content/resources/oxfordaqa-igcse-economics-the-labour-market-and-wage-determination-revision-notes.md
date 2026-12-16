@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 These notes summarise section 3.1.5.4, The labour market, from the OxfordAQA International GCSE Economics (9214) specification (first teaching September 2023, first examined May/June 2025). The content sits in Paper 1: How markets work. Full explanations and more worked examples are in the [study guide](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination/). Once you have revised, try the [practice questions](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-practice/).
 
-Other useful pages: [markets revision notes](/resources/igcse-oxfordaqa-economics-markets-revision-notes/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [checklist](/checklists/oxfordaqa/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/). All figures are invented and illustrative.
+Other useful pages: [markets revision notes](/resources/igcse-oxfordaqa-economics-markets-revision-notes/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [checklist](/checklists/oxfordaqa/igcse/economics/) and the [free short diagnostics](/diagnostics/). All figures are invented and illustrative.
 
 ## Key definitions
 

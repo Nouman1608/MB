@@ -28,7 +28,7 @@ This guide follows the Cambridge IGCSE Economics (0455) syllabus for examination
 
 All figures in this guide are invented for illustration, and money is in dollars. The countries, firms and years are fictional.
 
-Related pages: the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/), the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), the [exam preparation guide](/resources/cambridge-igcse-economics-exam-preparation/), the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/), the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), the [exam preparation guide](/resources/cambridge-igcse-economics-exam-preparation/), the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 
@@ -221,7 +221,7 @@ A good evaluation uses a two-sided chain.
 
 ## More on this topic
 
-Test yourself with the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), use the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/) to recall, or take a [10-minute diagnostic](/diagnostics/).
+Test yourself with the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), use the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/) to recall, or take a [short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These revision notes follow the IB *Physics guide*, first assessment 2025, and condense the second half of topic B.1 (Thermal energy transfers): conduction, convection and thermal radiation. They apply to Standard Level and Higher Level, since B.1 has no HL-only material. Full explanations and longer worked examples are in the [study guide](/resources/ib-dp-physics-conduction-convection-and-thermal-radiation-stefan/).
 
-Test yourself with the [practice set](/resources/ib-dp-physics-conduction-convection-and-thermal-radiation-stefan-practice/). Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For the heating-calculation half of B.1 use the [molecular model revision notes](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-revision-notes/). Not sure where you stand? Take the [free 10-minute diagnostics](/diagnostics/).
+Test yourself with the [practice set](/resources/ib-dp-physics-conduction-convection-and-thermal-radiation-stefan-practice/). Course page: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). For the heating-calculation half of B.1 use the [molecular model revision notes](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and-revision-notes/). Not sure where you stand? Take the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

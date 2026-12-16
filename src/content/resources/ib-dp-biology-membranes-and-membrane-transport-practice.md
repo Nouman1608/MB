@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover section B2.1 (Membranes and membrane transport) of the IB *Biology guide*, first assessment 2025, for DP Biology. Questions 1 to 9 are SL and HL. Questions 10 to 12 test additional higher level content and are labelled HL only.
 
-Read the [study guide](/resources/ib-dp-biology-membranes-and-membrane-transport/) and [revision notes](/resources/ib-dp-biology-membranes-and-membrane-transport-revision-notes/) first if you need to. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ib-dp-biology-membranes-and-membrane-transport/) and [revision notes](/resources/ib-dp-biology-membranes-and-membrane-transport-revision-notes/) first if you need to. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -147,7 +147,7 @@ Read the [study guide](/resources/ib-dp-biology-membranes-and-membrane-transport
 - [Study guide for this unit](/resources/ib-dp-biology-membranes-and-membrane-transport/)
 - [IB DP Biology hub](/boards/ib/ib-dp/biology/)
 - [Printable checklist](/checklists/ib/ib-dp/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

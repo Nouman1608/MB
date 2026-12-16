@@ -133,7 +133,7 @@ Explain why a mule is still classified as a living organism, and why the charact
 - Revise with the [Topic 1 revision notes](/resources/igcse-edexcel-biology-nature-variety-revision-notes/).
 - Re-read the [characteristics of living organisms study guide](/resources/edexcel-igcse-biology-4bi1-characteristics-of-living-organisms/).
 - Tick off points on the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

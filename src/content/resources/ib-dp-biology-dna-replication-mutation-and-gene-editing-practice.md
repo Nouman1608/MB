@@ -182,7 +182,7 @@ Read the [study guide](/resources/ib-dp-biology-dna-replication-mutation-and-gen
 
 - Review the [revision notes](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-revision-notes/) and [study guide](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing/).
 - Tick off your progress on the [printable checklist](/checklists/ib/ib-dp/biology/) and visit the [IB DP Biology hub](/boards/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -186,7 +186,7 @@ Tie it to the context, for example a town's population cannot grow without limit
 - [Differentiation practice](/resources/aqa-a-level-mathematics-differentiation-practice/) for more on gradients of eᵏˣ and ln x
 - [AQA A-Level Mathematics hub](/boards/aqa/a-level/mathematics/)
 - [Printable checklist](/checklists/aqa/a-level/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -194,7 +194,7 @@ Route B: C₂H₆ + Cl₂ → C₂H₅Cl + HCl
 - [Monitoring chemical reactions study guide](/resources/ocr-gcse-chemistry-monitoring-chemical-reactions/)
 - [Course hub for OCR J248 chemistry](/boards/ocr/gcse/chemistry/)
 - [Printable J248 statement checklist](/checklists/ocr/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

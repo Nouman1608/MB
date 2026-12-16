@@ -14,6 +14,7 @@
  * statement of entry or timetable; it never guesses a date.
  */
 import PageLayout from '../../layouts/PageLayout.astro';
+import Button from '../../components/ui/Button.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import CTA from '../../components/ui/CTA.astro';
@@ -59,22 +60,23 @@ const faqs = [
           <div class="grid gap-4 rounded-sm border border-rule bg-ivory p-[clamp(16px,2vw,24px)] sm:grid-cols-[1fr_1fr_1.4fr_auto] sm:items-end">
             <div class="grid gap-1.5">
               <label for="pl-q" class="text-label font-medium">Qualification</label>
-              <select id="pl-q" class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-q" class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small">
                 <option value="">Choose…</option>
                 {quals.map((q) => <option value={q.slug}>{q.name}</option>)}
               </select>
             </div>
             <div class="grid gap-1.5">
               <label for="pl-b" class="text-label font-medium">Exam board</label>
-              <select id="pl-b" disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a qualification first</option></select>
+              <select id="pl-b" disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a qualification first</option></select>
             </div>
             <div class="grid gap-1.5">
               <label for="pl-s" class="text-label font-medium">Subject and syllabus code</label>
-              <select id="pl-s" disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a board first</option></select>
+              <select id="pl-s" disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a board first</option></select>
             </div>
-            <button type="button" id="pl-add" disabled class="min-h-11 rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-50">Add subject</button>
+            <Button id="pl-add" disabled variant="primary" class="disabled:opacity-50">Add subject</Button>
           </div>
           <p id="pl-add-status" role="status" aria-live="polite" class="m-0 mt-2 text-small text-ink-mute"></p>
+          <button type="button" id="pl-add-retry" hidden class="mt-2 min-h-11 rounded-sm border border-rule bg-white px-4 text-small font-medium hover:border-teal-500">Try again</button>
 
           <ol id="pl-subjects" class="m-0 mt-5 grid list-none gap-4 p-0"></ol>
           <p id="pl-empty" class="m-0 mt-2 text-small text-ink-mute">No subjects added yet.</p>
@@ -87,7 +89,7 @@ const faqs = [
             {days.map((d, i) => (
               <div class="grid gap-1.5">
                 <label for={`pl-day-${i}`} class="text-label font-medium">{d}</label>
-                <select id={`pl-day-${i}`} data-day={i} class="min-h-11 w-full rounded-sm border border-rule bg-white px-2 text-small">
+                <select id={`pl-day-${i}`} data-day={i} class="min-h-11 w-full rounded-sm border border-field bg-white px-2 text-small">
                   {minuteOptions.map((m) => <option value={m} selected={m === defaults[i]}>{m === 0 ? 'No study' : m < 60 ? `${m} min` : `${m / 60} h`.replace('.5 h', '½ h')}</option>)}
                 </select>
               </div>
@@ -96,7 +98,7 @@ const faqs = [
           <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div class="grid gap-1.5">
               <label for="pl-session" class="text-label font-medium">Session length</label>
-              <select id="pl-session" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-session" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="25">25 minutes</option>
                 <option value="30">30 minutes</option>
                 <option value="45" selected>45 minutes</option>
@@ -105,7 +107,7 @@ const faqs = [
             </div>
             <div class="grid gap-1.5">
               <label for="pl-break" class="text-label font-medium">Break between sessions</label>
-              <select id="pl-break" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-break" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="5">5 minutes</option>
                 <option value="10" selected>10 minutes</option>
                 <option value="15">15 minutes</option>
@@ -113,11 +115,11 @@ const faqs = [
             </div>
             <div class="grid gap-1.5">
               <label for="pl-start" class="text-label font-medium">Start the plan on</label>
-              <input id="pl-start" type="date" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" />
+              <input id="pl-start" type="date" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" />
             </div>
             <div class="grid gap-1.5">
               <label for="pl-weeks" class="text-label font-medium">Weeks to plan if no exam date</label>
-              <select id="pl-weeks" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-weeks" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="4">4 weeks</option>
                 <option value="6">6 weeks</option>
                 <option value="8" selected>8 weeks</option>
@@ -129,7 +131,7 @@ const faqs = [
 
         <div>
           <div id="pl-errors" role="alert" tabindex="-1" class="mb-4 hidden rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error"></div>
-          <button type="submit" id="pl-generate" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700">Make my plan</button>
+          <Button type="submit" id="pl-generate" variant="primary">Make my plan</Button>
           <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">Your plan is made on this device and saved only in this browser. It is not sent to Marlbridge and is never put in a link.</p>
         </div>
       </form>
@@ -168,9 +170,11 @@ const faqs = [
             <li>Sessions on the same topic are spread out: at least 2 days after learning it and 3 days after practising it.</li>
             <li>Each session goes to the subject with the most work left for the time left before its exam. Weaker topics come first.</li>
             <li>The same subject isn't given two sessions in a row on one day if another subject has work.</li>
-            <li>In the last 14 days before an exam, every other session for that subject is mixed exam-style practice.</li>
+            <li>In the last 14 days before an exam, every other session for that subject is mixed exam-style practice, and spare time goes to more of it (one session a day at most).</li>
             <li>Nothing is planned for a subject on or after its exam date.</li>
             <li>If your time can't fit everything, the plan tells you what didn't fit and roughly how much more time it needs.</li>
+            <li>Once every topic has its sessions, spare time goes to further rounds of revision, shared evenly between your subjects. The topic revised longest ago comes first, and the gap before a topic comes back doubles each round (3 days, then 6, 12 and 24). If nothing is due, the time is left free.</li>
+            <li>A plan covers up to 30 weeks, so one made in December reaches the May and June exams.</li>
           </ol>
         </div>
         <div>

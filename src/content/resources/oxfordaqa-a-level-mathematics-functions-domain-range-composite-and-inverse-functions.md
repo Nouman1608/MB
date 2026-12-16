@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers the first part of content area P2.1 (Algebra and functions) in the OxfordAQA *International AS and A-level Mathematics* specification, Version 5.2. The specification places this content in International A-level (A2) Unit P2 (Pure Maths). It is not examined at International AS. The other parts of P2.1 (graph transformations, rational functions, algebraic division and partial fractions) have their own pages and are not repeated here.
 
-Go to the [course hub](/boards/oxfordaqa/a-level/mathematics/) for all Mathematics resources and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) to tick off each outcome. The other two pages for this unit are the [revision notes](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-practice/). To find out which parts need work first, take one of the [free 10-minute diagnostics](/diagnostics/).
+Go to the [course hub](/boards/oxfordaqa/a-level/mathematics/) for all Mathematics resources and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) to tick off each outcome. The other two pages for this unit are the [revision notes](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-practice/). To find out which parts need work first, take one of the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

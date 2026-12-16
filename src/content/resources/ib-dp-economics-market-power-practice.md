@@ -149,7 +149,7 @@ Yes. Sub-topic 2.11, market failure through market power, is HL only, so every q
 
 - Review the [market power revision notes](/resources/ib-dp-economics-market-power-revision-notes/) and the [market power study guide](/resources/ib-dp-economics-market-power/).
 - Check the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -13,158 +13,180 @@ syllabusTopics:
   - qualification: "ib-dp"
     topic: "ib-dp-geography-global-risks-resilience"
     subtopic: "ib-dp-geography-13-2"
-description: "Condensed IB DP Geography notes on 13.2: climate, biodiversity, pollution, pandemic and hazard risks, and the hazard, exposure and vulnerability and pressure and release models, with a self-test."
+description: "Condensed IB DP Geography notes on 13.2 Environmental risks: transboundary pollution, shipping lanes, carbon footprints and agribusiness, with case studies and a self-test."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-16
-reviewNote: "2026-11-16: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17)."
+reviewNote: "2026-11-16: credited to azam-siddique (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17). 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 publishedDate: 2026-11-16
-updatedDate: 2026-11-16
+updatedDate: 2026-12-16
 featured: false
 ---
 
-Condensed recall for **13.2 Environmental risks** (Unit 6: Global risks and resilience). For the
-full explanation and the scoring heuristic, read the
-[Global risks and resilience study guide](/resources/ib-dp-geography-global-risks-resilience-study-guide/).
+Condensed recall for **13.2 Environmental risks** (Unit 6: Global risks and resilience, part of the
+Higher Level extension). This sub-topic is about the environmental risks that **global interactions**
+create or spread: the flows of goods, food, people and capital from Unit 4. Natural hazards such as
+earthquakes are studied in Option D (Geophysical hazards), not here. For the whole unit, read the
+[Global risks and resilience study guide](/resources/ib-dp-geography-global-risks-resilience-study-guide/);
+for worked examples, use the [13.2 study guide](/resources/ib-dp-geography-13-2/).
 
-## Environmental risks
+## The four strands
 
-Risks arising from natural processes, human impact on the environment, or the interaction of the two.
-
-| Risk | Key points |
+| Strand | What to know |
 |---|---|
-| Climate change | Rising temperatures, changing rainfall, sea-level rise, more intense extremes; consequences for water, food, health and settlement |
-| Biodiversity loss and ecosystem decline | Habitat loss, overexploitation and pollution weaken ecosystem services |
-| Pollution and resource pressure | Air, water and plastic pollution, soil degradation, water scarcity |
-| Disease and pandemics | Spread along travel and trade networks; impact depends on health systems and living conditions |
-| Natural hazards | Earthquakes, storms, floods and droughts become disasters when they meet vulnerable populations |
-
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-geography-global-risks-resilience-study-guide--08-risk-three-families.webp" width="900" height="950" alt="Risk is the probability of harm combined with likely consequences. Geopolitical risks (armed conflict, sanctions, state fragility), economic risks (financial crisis, sovereign debt, price volatility) and environmental risks (climate change, pandemics, natural hazards) are shown as three columns." loading="lazy">
-  <figcaption>Risk comes in geopolitical, economic and environmental forms.</figcaption>
-</figure>
+| Transboundary pollution | Pollution made in one country that harms people or environments in another, carried by air, rivers or ocean currents |
+| Shipping lanes | Busy sea routes concentrate risk: oil spills, invasive species in ballast water and air pollution from ship fuel |
+| Carbon footprints | The greenhouse gas emissions caused by global flows of food, goods and people, and who is counted as responsible for them |
+| Agribusiness | Large, globally organised farming and food companies: deforestation, monoculture, chemical run-off and disease risks |
 
 ## Key terms
 
 | Term | Meaning |
 |---|---|
-| Hazard | A natural or human-made event or process that could cause harm |
-| Exposure | People and assets located where a hazard can reach them |
-| Vulnerability | Characteristics that make people or places likely to suffer harm |
-| Disaster | A hazard event that seriously disrupts a community beyond its ability to cope |
-| Ecosystem services | Benefits people get from ecosystems: provisioning (food, timber), regulating (flood control, climate), cultural (recreation) and supporting (soil formation, nutrient cycling) |
-| Zoonosis | A disease that passes from animals to people |
+| Environmental risk | The probability of environmental harm combined with its likely consequences for people and places |
+| Transboundary pollution | Pollution that crosses a national border from its source |
+| Carbon footprint | The total greenhouse gas emissions caused by a product, activity, person or country, given as carbon dioxide equivalent |
+| Production-based (territorial) emissions | Emissions counted in the country where they are released |
+| Consumption-based emissions | Emissions counted in the country where goods are used, including those embodied in imports |
+| Food miles | The distance food travels from producer to consumer; only a rough guide, because the mode of transport matters more than the distance |
+| Agribusiness | Large-scale commercial farming linked to seed and chemical supply, trading, processing and retailing, often run by transnational corporations |
+| Invasive species | An organism moved outside its native range that spreads and causes harm |
 
-## Models of risk
+## Transboundary pollution
 
-- **Disaster risk** depends on hazard, exposure and vulnerability, **reduced by capacity to cope**.
-- **Pressure and release model** (Blaikie and colleagues): vulnerability results from **root causes**,
-  such as poverty and political structures, that become **dynamic pressures** and **unsafe
-  conditions**.
+The source and the harm are in different countries, so the people affected cannot vote out or
+regulate the polluter. Managing it needs agreements, shared monitoring and trust between states, and
+the **free-rider problem** (a state benefiting from others' action without acting itself) weakens
+many agreements.
 
-How the pressure and release chain works:
-
-1. **Root causes:** unequal access to power, structures and resources; political and economic systems.
-2. **Dynamic pressures:** processes that translate root causes into unsafe conditions, such as a
-   lack of local institutions, training and investment, plus wider forces like rapid urbanisation,
-   population growth, debt and deforestation.
-3. **Unsafe conditions:** the specific vulnerable situation, such as people living on unstable
-   slopes, unreinforced buildings, low incomes and no warning system.
-4. The disaster happens where unsafe conditions meet the hazard. **Release** means reducing
-   pressure by tackling each stage, not just the hazard.
-
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-geography-global-risks-resilience-study-guide--10-risk-hazard-to-disaster.webp" width="900" height="920" alt="Root causes become dynamic pressures and then unsafe conditions; a natural hazard meets those unsafe conditions and a disaster results." loading="lazy">
-  <figcaption>Disasters happen when hazards meet vulnerable people, and vulnerability has human causes.</figcaption>
-</figure>
-
-## Scoring heuristic (teaching tool, not an official formula)
-
-Risk score = (hazard x vulnerability) / capacity to cope, each scored 1 to 10, with invented regions:
-
-- Region X: (6 x 8) / 4 = 12. Region Y: (8 x 4) / 8 = 4.
-- Raising X's capacity from 4 to 8 gives 48 / 8 = 6, halving its risk with no change in hazard.
-
-Evaluate the method: scores are subjective, factors interact and one number hides variation within
-a region.
-
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-geography-global-risks-resilience-study-guide--11-risk-score-heuristic.webp" width="900" height="940" alt="Bar charts of invented hazard, vulnerability and capacity scores: Region X risk 12, Region Y risk 4, and Region X with capacity raised to 8 has risk 6." loading="lazy">
-  <figcaption>Raising capacity to cope can halve risk without changing the hazard.</figcaption>
-</figure>
-
-## Case studies to know
-
-- **Haiti and Chile, 2010.** Haiti's magnitude 7.0 earthquake in January 2010 struck close to the
-  capital, Port-au-Prince, and killed a very large number of people (estimates vary widely, from
-  around 100,000 to over 200,000). Chile's magnitude 8.8 earthquake the following month released far
-  more energy but caused several hundred deaths. Chile's building codes, governance and wealth
-  explain most of the difference: a clear illustration of pressure and release.
-- **COVID-19.** First identified in Wuhan, China, in late 2019, and declared a pandemic by the World
-  Health Organization in March 2020. It spread fastest through well-connected hubs, then hit hardest
-  where people had crowded housing, insecure work or weak health systems. Vaccines reached
-  high-income countries long before many low-income ones, despite the COVAX sharing scheme.
-- **Southeast Asian haze.** Fires used to clear forest and drained peatland in Indonesia, especially
-  in 2015, spread thick smoke over Singapore and Malaysia, harming health and economies. The ASEAN
-  Agreement on Transboundary Haze Pollution (2002) shows the difficulty of regional governance.
-- **Chernobyl, 1986.** Radioactive fallout from the Ukrainian (then Soviet) reactor explosion spread
-  across much of Europe, a classic transboundary risk.
-- **Plastic pollution.** Plastic waste travels on ocean currents and accumulates in gyres such as the
+- **Acid rain, Europe.** Sulphur emissions from industrial areas, including the UK and Germany,
+  acidified lakes and forests in Scandinavia. The 1979 Convention on Long-range Transboundary Air
+  Pollution and its later protocols cut emissions substantially.
+- **Chernobyl, 1986.** Radioactive fallout from the reactor explosion in Ukraine (then part of the
+  USSR) spread across much of Europe.
+- **The Rhine, 1986.** A fire at a chemical warehouse at Schweizerhalle near Basel washed toxic
+  chemicals into the river, killing fish downstream in Germany, France and the Netherlands. It
+  strengthened cooperation between the Rhine states.
+- **Southeast Asian haze.** Fires used to clear forest and drained peatland in Indonesia, worst in
+  2015, spread thick smoke over Singapore and Malaysia, harming health and economies. The ASEAN
+  Agreement on Transboundary Haze Pollution (2002) shows how hard regional enforcement is.
+- **Plastic pollution.** Plastic waste travels on ocean currents and gathers in gyres such as the
   Great Pacific Garbage Patch; negotiations on a global plastics treaty began in 2022.
-- **Biodiversity loss.** Deforestation in the Amazon removes carbon storage and regulating services
-  and opens forest edges where people and wildlife come into closer contact, which is one way new
-  zoonotic diseases can emerge.
 
-## Transboundary nature
+## Shipping lanes
 
-Environmental risks often cross borders, so one country's actions can create risks for another. This
-links the subtopic to global governance.
+Most world trade by volume travels by sea, along a small number of busy routes and through
+chokepoints such as the Strait of Malacca and the Suez Canal. Concentrating traffic concentrates
+the environmental risk along those routes.
 
-Because no single government controls the source, transboundary risks need agreements, monitoring and
-trust between states. The **free-rider problem** (a state benefiting from others' action without
-acting itself) weakens many agreements.
+- **Oil spills.** Collisions and groundings of tankers can foul coasts far from where the oil was
+  produced or will be used. When the Exxon Valdez ran aground in Prince William Sound, Alaska, in
+  1989, its crude oil polluted a long stretch of coast and killed large numbers of seabirds.
+- **Invasive species.** Ships take on ballast water in one port and release it in another. Zebra
+  mussels, native to the Black and Caspian Sea region, were found in North America's Great Lakes in
+  1988, probably carried in ballast water; they clog water-intake pipes and alter ecosystems. The
+  International Maritime Organization's Ballast Water Management Convention came into force in 2017.
+- **Air pollution.** Heavy fuel oil releases sulphur dioxide and particulates that harm health in
+  port cities and coastal areas. Since 1 January 2020 the International Maritime Organization has
+  limited the sulphur content of ship fuel to 0.50 per cent (down from 3.50 per cent) outside
+  stricter emission control areas.
+- **Who is responsible?** Emissions from international shipping and aviation are reported
+  separately from national totals, so no single country answers for them; the International
+  Maritime Organization and the International Civil Aviation Organization set the rules.
+
+## Carbon footprints
+
+A carbon footprint counts emissions along the whole chain: production, processing, transport, use
+and disposal.
+
+- **Food.** How food is produced usually matters more than how far it travels: transport is
+  normally a small share of the total. Beef, for example, has a far larger footprint per kilogram
+  than most plant foods, mainly because of land use and methane. The exception is air freight:
+  fresh produce flown in has a much larger transport footprint than the same produce shipped by sea.
+- **Goods.** Global supply chains move the emissions of manufacturing to the producing countries.
+  For a large importer of manufactured goods, such as the UK, consumption-based emissions are
+  higher than territorial ones; for a large exporter, such as China, territorial emissions are
+  higher.
+- **People.** Air travel, international tourism and long-distance commuting add to personal
+  footprints; flying has a much higher footprint per passenger-kilometre than rail.
+- **Why it matters for risk.** Footprints show how consumers in one place add to climate risks
+  carried by people elsewhere, which shapes arguments about who should cut emissions and pay for
+  adaptation.
+
+## Agribusiness
+
+Agribusiness links farms, seed and chemical suppliers, traders, processors and retailers in global
+chains, often controlled by a few transnational corporations.
+
+- **Deforestation and land-use change.** Demand for palm oil, soy and beef drives forest clearance
+  in South-east Asia and South America, releasing stored carbon and reducing biodiversity. Clearing
+  peatland for plantations in Indonesia is one cause of the haze. Under the Amazon Soy Moratorium
+  (2006), major traders agreed not to buy soy grown on newly deforested land in the Amazon.
+- **Monoculture.** Large areas of a single crop reduce biodiversity and leave harvests exposed to a
+  single pest or disease.
+- **Chemical run-off.** Fertiliser washed into rivers causes eutrophication and coastal "dead
+  zones", such as the one in the Gulf of Mexico fed by the Mississippi.
+- **Disease.** Keeping large numbers of animals close together can help diseases such as avian
+  influenza spread, and heavy use of antibiotics adds to antibiotic resistance. Clearing forest also
+  opens edges where people and wildlife come into closer contact, one way new zoonotic diseases can
+  emerge.
+
+## Who carries the risk
+
+The people who bear an environmental risk are often not those who cause it or benefit from it:
+downstream states, coastal communities on busy shipping routes, workers and villages beside
+plantations, and low-income countries exposed to climate change driven mostly by emissions
+elsewhere. **Environmental justice** describes efforts to share risks and benefits more fairly.
 
 ## Model paragraph (examine)
 
-*"The contrast between Haiti and Chile in 2010 shows that disaster risk depends more on vulnerability
-than on hazard size. Chile's earthquake was far larger, but strict building codes and effective
-emergency services kept deaths low. In Haiti, root causes such as long-term poverty and weak
-governance had produced unsafe conditions, such as poorly built concrete housing in a dense capital,
-so a smaller hazard caused a far greater disaster."*
+*"Global interactions spread environmental risk because the place where harm happens is often far
+from the place that causes it. Demand for palm oil in importing countries drives plantation
+clearance in Indonesia; when drained peatland is burned, the haze harms health in Singapore and
+Malaysia, which did not light the fires. Shipping lanes show the same separation of cause and harm:
+ballast water carried zebra mussels to the Great Lakes, far from their native range. Because the
+polluter and the people affected answer to different governments, these risks need regional or
+international agreements, and the repeated haze episodes since the 2002 ASEAN agreement show how
+hard such agreements are to enforce."*
 
 ## Exam traps
 
-- Calling any natural hazard a disaster; a disaster needs vulnerable people.
-- Quoting the scoring heuristic as an official formula.
-- Naming a risk without explaining who is most exposed and why.
-- Comparing hazards by magnitude alone and ignoring vulnerability.
-- Quoting precise death tolls you cannot support; say "estimates vary" where they do.
+- Writing about earthquakes or other geophysical hazards: they belong to Option D, not 13.2.
+- Naming a pollution event without explaining how it crossed a border and how it was governed.
+- Treating food miles as the whole carbon footprint; production often matters more.
+- Forgetting that territorial and consumption-based emissions give different pictures of
+  responsibility.
+- Describing agribusiness only as a source of food, without its environmental risks.
 
 ## Self-test
 
-1. Name three environmental risks.
-2. State the factors in disaster risk.
-3. What are the stages of the pressure and release model?
-4. Why is the scoring heuristic only a teaching tool?
-5. Why are environmental risks often transboundary?
-6. Distinguish a hazard from a disaster.
-7. Name the four types of ecosystem service.
-8. Why did Chile's 2010 earthquake kill far fewer people than Haiti's?
-9. Give two reasons COVID-19 impacts differed between places.
-10. What is the free-rider problem?
-11. What does "release" mean in the pressure and release model?
+1. Define transboundary pollution.
+2. Give two environmental risks linked to shipping lanes.
+3. How did zebra mussels reach the Great Lakes?
+4. What did the International Maritime Organization change for ship fuel in 2020?
+5. Distinguish production-based from consumption-based emissions.
+6. Why are food miles a poor guide to a food's carbon footprint?
+7. Name two environmental risks of agribusiness.
+8. How are agribusiness and the Southeast Asian haze linked?
+9. What is the free-rider problem?
+10. Why are emissions from international shipping hard to assign to one country?
 
-**Answers:** 1. For example climate change, biodiversity loss and pandemics. 2. Hazard, exposure and
-vulnerability, reduced by capacity to cope. 3. Root causes, dynamic pressures and unsafe conditions.
-4. Scores are subjective and a single number hides variation. 5. Their effects cross borders, so
-one country's actions affect others. 6. A hazard is a potentially harmful event; a disaster is when it
-seriously disrupts a community beyond its ability to cope. 7. Provisioning, regulating, cultural and
-supporting. 8. Better building codes, governance and resources. 9. For example health system capacity,
-crowded housing, connectivity or vaccine access. 10. A state benefiting from others' action without
-acting itself. 11. Reducing vulnerability by tackling root causes, pressures and unsafe conditions.
+**Answers:** 1. Pollution made in one country that harms people or environments in another. 2. For
+example oil spills, invasive species in ballast water and air pollution from ship fuel. 3. Probably in
+ships' ballast water, found there in 1988. 4. It limited the sulphur content of ship fuel to 0.50 per
+cent outside emission control areas. 5. Production-based emissions are counted where they are
+released; consumption-based emissions are counted where the goods are used, including emissions
+embodied in imports. 6. Production usually matters more than transport, and the mode of transport
+(air or sea) matters more than the distance. 7. For example deforestation, monoculture, fertiliser
+run-off and the spread of animal disease. 8. Peatland and forest are burned to clear land for
+plantations, and the smoke drifts across borders. 9. A state benefiting from others' action without
+acting itself. 10. They are released in international waters, so they are reported separately from
+national totals.
 
 ## More resources on this topic
 
+- [13.2 Environmental risks study guide](/resources/ib-dp-geography-13-2/)
+- [13.2 practice questions](/resources/ib-dp-geography-13-2-practice/)
 - [Global risks and resilience study guide](/resources/ib-dp-geography-global-risks-resilience-study-guide/)
 - [Local and global resilience revision notes](/resources/ib-dp-geography-local-and-global-resilience-revision-notes/)

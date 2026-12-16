@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 1.3.2 Consumer behaviour and demand, items 1 to 3, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. The content sits in Unit 1, which the specification labels IAS (International Advanced Subsidiary) and which also counts towards the full IAL. All numbers below are made up for illustration, and money amounts are in invented currency units.
 
-Related pages: [revision notes](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-revision-notes/), [practice questions](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-practice/), [Unit 1 overview](/resources/a-level-edexcel-economics-markets-in-action/), the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-revision-notes/), [practice questions](/resources/edexcel-ial-economics-rational-choice-demand-and-the-elasticities-of-demand-practice/), [Unit 1 overview](/resources/a-level-edexcel-economics-markets-in-action/), the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

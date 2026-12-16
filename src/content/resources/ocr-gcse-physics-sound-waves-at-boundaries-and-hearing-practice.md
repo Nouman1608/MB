@@ -147,7 +147,7 @@ In air the frequency is still 1750 Hz [1], so λ = 340 / 1750 = **0.19 m** [1]. 
 
 - Re-read the [revision notes](/resources/ocr-gcse-physics-sound-waves-at-boundaries-and-hearing-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-sound-waves-at-boundaries-and-hearing/).
 - Tick off statements on the [checklist](/checklists/ocr/gcse/physics/) and visit the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/) for help with Higher Tier waves.
 
 ## Frequently asked questions

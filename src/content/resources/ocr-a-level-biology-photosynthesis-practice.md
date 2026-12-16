@@ -180,7 +180,7 @@ These questions cover learning outcomes 5.2.1(a) to 5.2.1(g) of the OCR A Level 
 
 - Re-read the [revision notes](/resources/ocr-a-level-biology-photosynthesis-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-photosynthesis/).
 - Go to the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These notes condense the full explanations in the [study guide](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry/), so read that first if a step is unfamiliar. They are written for the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards), statement G22 in section 3.3.3, Transformations, Matrices and Vectors. G22 appears only in the Extension content column, so all of it is **Extension only**. The specification says all content can be assessed on the Extension papers.
 
-Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). Test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-practice/), or check your level with the [free 10-minute diagnostics](/diagnostics/).
+Course pages: the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). Test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-vectors-and-vector-geometry-practice/), or check your level with the [free short diagnostics](/diagnostics/).
 
 ## Key facts
 

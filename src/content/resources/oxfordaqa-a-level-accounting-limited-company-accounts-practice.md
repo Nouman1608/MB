@@ -233,7 +233,7 @@ Non-current assets [1]; current assets [1]; equity [1]; debentures as non-curren
 - Reread the [study guide](/resources/oxfordaqa-a-level-accounting-limited-company-accounts/)
 - [OxfordAQA Accounting course hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable 9615 topic checklist](/checklists/oxfordaqa/a-level/accounting/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

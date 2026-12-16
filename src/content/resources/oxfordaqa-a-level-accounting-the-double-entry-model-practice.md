@@ -212,7 +212,7 @@ Revenue [1]; cost of sales [1]; gross profit [1]; rent 4,400 and provision decre
 - [Exam preparation guide](/resources/oxfordaqa-a-level-accounting-exam-preparation/)
 - [Course hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

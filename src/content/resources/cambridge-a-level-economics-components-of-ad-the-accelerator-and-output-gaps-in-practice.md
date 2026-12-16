@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover outcomes 9.1.2 and 9.1.3 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content only. The countries and numbers are made up for practice, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in/) and [revision notes](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in-revision-notes/) first. Track progress with the [hub](/boards/cambridge/a-level/economics/), the [checklist](/checklists/cambridge/a-level/economics/) and a [free 10-minute diagnostic](/diagnostics/).
+These questions cover outcomes 9.1.2 and 9.1.3 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content only. The countries and numbers are made up for practice, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in/) and [revision notes](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in-revision-notes/) first. Track progress with the [hub](/boards/cambridge/a-level/economics/), the [checklist](/checklists/cambridge/a-level/economics/) and a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -160,7 +160,7 @@ It covers the components of aggregate demand and their determinants, the acceler
 - Revise with the [revision notes](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-a-level-economics-components-of-ad-the-accelerator-and-output-gaps-in/).
 - Open the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Take a [free 10-minute diagnostic](/diagnostics/).
+- Take a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

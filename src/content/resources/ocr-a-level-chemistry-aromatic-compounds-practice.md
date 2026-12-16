@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 These questions test section 6.1.1, Aromatic compounds, of the OCR A Level Chemistry A (H432) specification, Version 3.1 (May 2026), for first assessment in 2017. They reach all twelve outcomes, 6.1.1(a) to (l); question 9 uses the PAG7 phenol test. Module 6 is assessed in components 02 and 03.
 
-Revise first with the [aromatic compounds study guide](/resources/ocr-a-level-chemistry-aromatic-compounds/) and the [aromatic compounds revision notes](/resources/ocr-a-level-chemistry-aromatic-compounds-revision-notes/). Other H432 units are listed on the [OCR chemistry hub](/boards/ocr/a-level/chemistry/); mark progress against the [H432 checklist](/checklists/ocr/a-level/chemistry/), or try the [10-minute diagnostics](/diagnostics/).
+Revise first with the [aromatic compounds study guide](/resources/ocr-a-level-chemistry-aromatic-compounds/) and the [aromatic compounds revision notes](/resources/ocr-a-level-chemistry-aromatic-compounds-revision-notes/). Other H432 units are listed on the [OCR chemistry hub](/boards/ocr/a-level/chemistry/); mark progress against the [H432 checklist](/checklists/ocr/a-level/chemistry/), or try the [short diagnostics](/diagnostics/).
 
 Relative atomic masses: N 14.0; H 1.0; O 16.0; C 12.0. Any further data is given in the question itself.
 

@@ -216,7 +216,7 @@ Real MYP work is judged against criterion level descriptors with eight achieveme
 - [Criteria in practice questions](/resources/ib-myp-sciences-criteria-in-practice-practice/)
 - [MYP Sciences hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

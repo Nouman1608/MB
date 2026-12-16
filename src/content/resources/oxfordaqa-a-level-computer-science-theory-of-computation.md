@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide teaches section **3.13 Theory of computation** of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). Subsections 3.13.1 to 3.13.5 are included, and every one is **International A-level only**; the section is examined in Unit 4: Advanced concepts and principles of computer science, a written exam.
 
-Useful links: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [theory of computation revision notes](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-revision-notes/) · [theory of computation practice set](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/) · [free 10-minute diagnostics](/diagnostics/)
+Useful links: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [theory of computation revision notes](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-revision-notes/) · [theory of computation practice set](/resources/oxfordaqa-a-level-computer-science-theory-of-computation-practice/) · [free short diagnostics](/diagnostics/)
 
 ## What this topic covers
 

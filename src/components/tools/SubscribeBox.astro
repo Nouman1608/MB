@@ -20,6 +20,7 @@
  * appears once a qualification is chosen.
  */
 import { NEWSLETTER } from '../../data/newsletter';
+import Button from '../ui/Button.astro';
 import { QUALIFICATIONS } from '../../data/academic/qualifications';
 import { site } from '../../data/site';
 import LazyTurnstile from '../forms/LazyTurnstile.astro';
@@ -38,12 +39,12 @@ const uid = `sub-${source}`;
       <input type="hidden" name="source" value={source} />
       <div class="grid gap-1.5">
         <label for={`${uid}-email`} class="text-small font-medium">Email</label>
-        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-email-err`} />
+        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" aria-describedby={`${uid}-email-err`} />
         <p id={`${uid}-email-err`} class="m-0 text-label text-error" hidden data-err="email"></p>
       </div>
       <div class="grid gap-1.5">
         <label for={`${uid}-q`} class="text-small font-medium">Your qualification</label>
-        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
+        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
           <option value="">Select your qualification</option>
           {QUALIFICATIONS.map((q) => <option value={q.slug} selected={preset?.qualification === q.slug}>{q.name}</option>)}
         </select>
@@ -61,13 +62,13 @@ const uid = `sub-${source}`;
       <p id={`${uid}-c-err`} class="m-0 -mt-2 text-label text-error sm:col-span-2" hidden data-err="consent"></p>
       {site.turnstile.siteKey && <div class="sm:col-span-2"><div class="cf-turnstile" data-sitekey={site.turnstile.siteKey}></div></div>}
       <div class="sm:col-span-2">
-        <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-small font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Send me a confirmation email</button>
+        <Button type="submit" variant="primary" class="disabled:opacity-60">Send me a confirmation email</Button>
       </div>
       <p role="status" aria-live="polite" class="m-0 text-small sm:col-span-2" data-subscribe-status></p>
     </form>
   </section>
 )}
-{NEWSLETTER.enabled && site.turnstile.siteKey && <LazyTurnstile />}
+{NEWSLETTER.enabled && site.turnstile.siteKey && <LazyTurnstile when="visible" />}
 {NEWSLETTER.enabled && (
   <script>
     import { loadCatalogue, courseLabel } from '../../scripts/catalogue-client';

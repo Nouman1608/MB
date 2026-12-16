@@ -149,7 +149,7 @@ T₁ = (X₁ + X₂ + X₃)/3, T₂ = (X₁ + 2X₂ + 3X₃)/6, T₃ = (X₁ + X
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit/) for any question that cost you marks.
 - Condense the unit with the [revision notes](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit-revision-notes/).
 - Tick off the skills on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and return to the [course hub](/boards/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak topic.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak topic.
 - [Book a free trial class](/trial/) for help with estimation and sampling distributions.
 
 ## Frequently asked questions

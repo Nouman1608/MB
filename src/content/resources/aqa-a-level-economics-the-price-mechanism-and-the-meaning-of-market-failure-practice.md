@@ -155,7 +155,7 @@ Adding the external cost to marginal private cost to find marginal social cost b
 
 - Revisit the [study guide](/resources/aqa-a-level-economics-the-price-mechanism-and-the-meaning-of-market-failure/) and [revision notes](/resources/aqa-a-level-economics-the-price-mechanism-and-the-meaning-of-market-failure-revision-notes/).
 - Open the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Take all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

@@ -163,7 +163,7 @@ Year 2: gross profit = £135,000 − £64,125 = £70,875; net profit = £70,875 
 
 - Re-read the [revision notes](/resources/edexcel-gcse-business-business-calculations-revision-notes/) and the [study guide](/resources/edexcel-gcse-business-business-calculations/).
 - Go to the [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/) and tick off the [printable checklist](/checklists/edexcel/gcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Frequently asked questions

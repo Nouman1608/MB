@@ -162,7 +162,7 @@ State that the slit separation a is much smaller than the slit-to-screen distanc
 
 - Review with the [revision notes](/resources/ocr-a-level-physics-superposition-interference-and-the-double-slit-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-superposition-interference-and-the-double-slit/).
 - Tick off the unit on the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and [checklist](/checklists/ocr/a-level/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

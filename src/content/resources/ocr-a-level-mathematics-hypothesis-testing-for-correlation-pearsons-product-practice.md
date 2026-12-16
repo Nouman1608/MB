@@ -171,7 +171,7 @@ Give the decision and a sentence in context, using cautious wording such as "the
 
 - Revise with the [revision notes](/resources/ocr-a-level-mathematics-hypothesis-testing-for-correlation-pearsons-product-revision-notes/) and re-read the [study guide](/resources/ocr-a-level-mathematics-hypothesis-testing-for-correlation-pearsons-product/).
 - Check coverage on the [checklist](/checklists/ocr/a-level/mathematics/) and the [course hub](/boards/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

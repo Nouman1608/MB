@@ -31,7 +31,7 @@ May/June 2025 onwards and International A-level exams May/June 2026 onwards. Sec
 decision making, and A-level papers also draw on skills from the AS course. All amounts are in dollars and every business is invented.
 
 Links: [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) ·
-[free 10-minute diagnostics](/diagnostics/). When you finish here, shorten the topic into the
+[free short diagnostics](/diagnostics/). When you finish here, shorten the topic into the
 [revision notes](/resources/oxfordaqa-a-level-accounting-standard-costing-and-variance-analysis-revision-notes/)
 and test yourself on the
 [practice questions](/resources/oxfordaqa-a-level-accounting-standard-costing-and-variance-analysis-practice/).

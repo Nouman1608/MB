@@ -196,7 +196,7 @@ List the advantages and disadvantages and then reach a judgement. A list of pros
 - [Investigation skills and exam preparation](/resources/ib-myp-sciences-investigation-skills-exam-preparation/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

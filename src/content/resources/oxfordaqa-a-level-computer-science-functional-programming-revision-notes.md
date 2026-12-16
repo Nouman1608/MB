@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 These notes condense topic 12, Functional programming, of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. They cover sections 3.12.1 to 3.12.3, all International A-level only and examined in the written Unit 4 paper. The specification says exam questions on this topic use Haskell, so all code below is Haskell.
 
-Each idea is explained at length in the [study guide](/resources/oxfordaqa-a-level-computer-science-functional-programming/). Then work through the [practice questions](/resources/oxfordaqa-a-level-computer-science-functional-programming-practice/). Course links: [course hub](/boards/oxfordaqa/a-level/computer-science/), [printable checklist](/checklists/oxfordaqa/a-level/computer-science/), and a [free 10-minute diagnostic](/diagnostics/) to find your weak spots.
+Each idea is explained at length in the [study guide](/resources/oxfordaqa-a-level-computer-science-functional-programming/). Then work through the [practice questions](/resources/oxfordaqa-a-level-computer-science-functional-programming-practice/). Course links: [course hub](/boards/oxfordaqa/a-level/computer-science/), [printable checklist](/checklists/oxfordaqa/a-level/computer-science/), and a [free short diagnostic](/diagnostics/) to find your weak spots.
 
 ## 3.12.1 Key definitions
 

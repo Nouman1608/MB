@@ -36,7 +36,7 @@ Use it with the [revision notes](/resources/edexcel-ial-chemistry-intermolecular
 [shapes of molecules](/resources/edexcel-ial-chemistry-shapes-of-molecules-and-metallic-bonding/) if needed.
 Course hub: [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/).
 Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/). Find your gaps with the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## What this topic covers
 

@@ -28,7 +28,7 @@ This study guide follows the IB Diploma Programme *Economics guide* (first asses
 
 The guide sets agreements at knowledge depth (AO1), blocs, monetary union and the WTO at analysis depth (AO2), and the advantages and disadvantages at evaluation depth (AO3). It lists no diagram or calculation for this sub-topic. The small calculations below are illustrations of the ideas, not listed guide skills. Every country, firm and figure is fictional.
 
-Use this guide with the [revision notes](/resources/ib-dp-economics-economic-integration-revision-notes/) and the [practice questions](/resources/ib-dp-economics-economic-integration-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. For the trade ideas this builds on, see [benefits of international trade](/resources/ib-dp-economics-benefits-of-international-trade/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use this guide with the [revision notes](/resources/ib-dp-economics-economic-integration-revision-notes/) and the [practice questions](/resources/ib-dp-economics-economic-integration-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. For the trade ideas this builds on, see [benefits of international trade](/resources/ib-dp-economics-benefits-of-international-trade/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What the guide asks for
 

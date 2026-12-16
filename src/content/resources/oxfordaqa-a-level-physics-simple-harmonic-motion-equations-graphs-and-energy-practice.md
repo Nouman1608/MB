@@ -174,7 +174,7 @@ These questions cover section 3.6.2 (simple harmonic motion) of the OxfordAQA In
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-simple-harmonic-motion-equations-graphs-and-energy-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-simple-harmonic-motion-equations-graphs-and-energy/).
 - Go to the [OxfordAQA A-level Physics hub](/boards/oxfordaqa/a-level/physics/) and tick off the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try all free 10-minute diagnostics: [diagnostics](/diagnostics/).
+- Try all free short diagnostics: [diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

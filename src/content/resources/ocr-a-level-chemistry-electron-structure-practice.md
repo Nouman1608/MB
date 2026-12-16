@@ -182,7 +182,7 @@ One electron in each of the five 3d boxes [1]; a single electron in 4s, all six 
 - [Electron structure study guide](/resources/ocr-a-level-chemistry-electron-structure/)
 - [H432 course hub](/boards/ocr/a-level/chemistry/)
 - [H432 topic checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -143,7 +143,7 @@ The specification asks you to appreciate that society weighs advantages and disa
 | Mᵣ of NaClO | 74.5 |
 | Ratio Cl₂ : NaOH | 1 : 2 |
 | Ratio Cl₂ : NaClO | 1 : 1 |
-| Molar volume at room temperature and pressure | 24.0 dm³ mol⁻¹ |
+| Gas volume | From pV = nRT (R = 8.31 J K⁻¹ mol⁻¹), not a molar volume |
 
 ## Exam traps
 

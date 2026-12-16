@@ -174,7 +174,7 @@ Route B: 1-bromopentane is converted into a nitrile with cyanide ions, then the 
 
 - Recap the tables and self-test: [Amines revision notes](/resources/ocr-a-level-chemistry-amines-revision-notes/)
 - Full explanations and worked examples: [Amines study guide](/resources/ocr-a-level-chemistry-amines/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - Mole, titration and yield methods: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)

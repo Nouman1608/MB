@@ -154,7 +154,7 @@ Yes. The relationship between sustainability and poverty in sub-topic 4.7 is HL 
 
 - Revise with the [revision notes](/resources/ib-dp-economics-sustainable-development-revision-notes/) and the [study guide](/resources/ib-dp-economics-sustainable-development/).
 - Return to the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and tick off the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Find weak spots with all [free 10-minute diagnostics](/diagnostics/).
+- Find weak spots with all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

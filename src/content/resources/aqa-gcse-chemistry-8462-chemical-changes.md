@@ -401,7 +401,7 @@ At the cathode, positive ions **gain** electrons: **reduction**. At the anode, n
 Use the [revision notes](/resources/aqa-gcse-chemistry-8462-chemical-changes-revision-notes/), then the
 [practice questions](/resources/aqa-gcse-chemistry-8462-chemical-changes-practice/). Titration moles are in the
 [Quantitative chemistry revision notes](/resources/aqa-gcse-chemistry-8462-quantitative-chemistry-revision-notes/).
-The [free 10-minute diagnostics](/diagnostics/) show where to focus next.
+The [free short diagnostics](/diagnostics/) show where to focus next.
 
 ## Frequently asked questions
 

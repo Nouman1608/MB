@@ -161,7 +161,7 @@ Percentage of actual sales = 175 / 1,075 × 100 = **16.3%** [1]. **[2]**
 
 - Review the [revision notes](/resources/ib-dp-business-management-sales-forecasting-hl-only-revision-notes/) and the [study guide](/resources/ib-dp-business-management-sales-forecasting-hl-only/).
 - Open the [course hub](/boards/ib/ib-dp/business/) and the [printable checklist](/checklists/ib/ib-dp/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your weakest areas.
+- Take one of the [free short diagnostics](/diagnostics/) to find your weakest areas.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Frequently asked questions

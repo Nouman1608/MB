@@ -148,7 +148,7 @@ These questions cover section 5.01, Calculations with ratio, from the OCR GCSE (
 - Go back to the [study guide](/resources/ocr-gcse-mathematics-ratio-simplifying-dividing-ratios-and-fractions-and/) for the explanations.
 - Use the [revision notes](/resources/ocr-gcse-mathematics-ratio-simplifying-dividing-ratios-and-fractions-and-revision-notes/) for the method boxes and self-test.
 - Return to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) or the [checklist](/checklists/ocr/gcse/mathematics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/) to see where to practise next.
+- Take one of the free [short diagnostics](/diagnostics/) to see where to practise next.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

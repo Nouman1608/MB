@@ -183,7 +183,7 @@ Learn the ideas first in the [optical isomerism study guide](/resources/oxfordaq
 - [Introduction to organic chemistry](/resources/oxfordaqa-a-level-chemistry-introduction-to-organic-chemistry/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

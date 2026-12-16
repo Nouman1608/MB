@@ -140,7 +140,7 @@ These questions cover references A19 and A22 of section 3.2.3 of the OxfordAQA I
 - Learn the methods from scratch: [study guide](/resources/oxfordaqa-igcse-mathematics-linear-equations-and-forming-equations-from-problems/)
 - Course hub: [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/)
 - Printable [checklist](/checklists/oxfordaqa/igcse/mathematics/)
-- Find your gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Find your gaps: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 This study guide follows the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, and covers part a) of section 2.1.1, Macroeconomic objectives: economic growth. This content sits in the Paper 2 material, Macroeconomics and the Global Economy. The specification has a single tier of entry. All the countries, firms and figures below are invented for practice.
 
-Other parts of 2.1.1 (inflation, unemployment, the current account, the environment and income redistribution) are taught in separate pages. Start from the [course hub](/boards/edexcel/igcse/economics/) or tick topics off on the [printable checklist](/checklists/edexcel/igcse/economics/). For recall, use the [revision notes](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle-revision-notes/) and then the [practice set](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle-practice/). To find your weak spots first, take one of the [free 10-minute diagnostics](/diagnostics/).
+Other parts of 2.1.1 (inflation, unemployment, the current account, the environment and income redistribution) are taught in separate pages. Start from the [course hub](/boards/edexcel/igcse/economics/) or tick topics off on the [printable checklist](/checklists/edexcel/igcse/economics/). For recall, use the [revision notes](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle-revision-notes/) and then the [practice set](/resources/edexcel-igcse-economics-economic-growth-gdp-and-the-economic-cycle-practice/). To find your weak spots first, take one of the [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

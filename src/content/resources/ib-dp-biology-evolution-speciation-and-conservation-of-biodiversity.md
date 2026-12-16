@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide follows the IB *Biology guide*, first assessment 2025, and covers sections A4.1 (Evolution and speciation) and A4.2 (Conservation of biodiversity) in Theme A, Unity and diversity. A4.1.1 to A4.1.7 and all of A4.2 are SL and HL; A4.1.8 to A4.1.11 are additional higher level, so they are marked **HL only**. It applies to the Diploma Programme Biology examinations from the first assessment in 2025.
 
-Related pages: [revision notes](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-revision-notes/), [practice questions](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-practice/), the [IB Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [Theme A overview](/resources/ib-dp-biology-theme-a-unity-diversity/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-revision-notes/), [practice questions](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-practice/), the [IB Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [Theme A overview](/resources/ib-dp-biology-theme-a-unity-diversity/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

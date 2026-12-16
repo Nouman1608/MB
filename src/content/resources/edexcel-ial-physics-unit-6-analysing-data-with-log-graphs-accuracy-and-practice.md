@@ -152,7 +152,7 @@ These questions cover section 6.5 Analysis of Unit 6: Practical Skills in Physic
 * [Study guide for this topic](/resources/edexcel-ial-physics-unit-6-analysing-data-with-log-graphs-accuracy-and/)
 * [Edexcel International A Level Physics hub](/boards/edexcel/a-level/physics/)
 * [Printable checklist](/checklists/edexcel/a-level/physics/)
-* [All free 10-minute diagnostics](/diagnostics/)
+* [All free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

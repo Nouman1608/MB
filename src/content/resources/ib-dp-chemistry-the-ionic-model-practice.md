@@ -169,7 +169,7 @@ M: [Ar] 3d¹⁰ 4s² 4p³
 - [Structure 2.1 revision notes](/resources/ib-dp-chemistry-the-ionic-model-revision-notes/) for a final read-through
 - [Structure 2.1 study guide](/resources/ib-dp-chemistry-the-ionic-model/) for the full explanations
 - The [IB DP chemistry course hub](/boards/ib/ib-dp/chemistry/) and the [printable checklist](/checklists/ib/ib-dp/chemistry/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

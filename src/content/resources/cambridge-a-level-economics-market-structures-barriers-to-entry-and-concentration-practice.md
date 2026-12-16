@@ -166,7 +166,7 @@ These questions cover outcomes 7.6.1, 7.6.2, 7.6.3 and 7.6.5 of the Cambridge In
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-market-structures-barriers-to-entry-and-concentration-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-market-structures-barriers-to-entry-and-concentration/).
 - Go to the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [course checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

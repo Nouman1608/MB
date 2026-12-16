@@ -178,7 +178,7 @@ These questions cover section 3.7.4, Populations in ecosystems (A-level only), a
 
 - Re-read the [study guide](/resources/aqa-a-level-biology-populations-in-ecosystems-and-succession/) and [revision notes](/resources/aqa-a-level-biology-populations-in-ecosystems-and-succession-revision-notes/).
 - Track progress on the [printable checklist](/checklists/aqa/a-level/biology/) and the [hub](/boards/aqa/a-level/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

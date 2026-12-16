@@ -136,7 +136,7 @@ These questions cover sections 1.2.1 and 1.2.2 of the Pearson Edexcel Internatio
 
 - Revise from the [revision notes](/resources/edexcel-igcse-economics-factors-of-production-sectors-productivity-and-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-factors-of-production-sectors-productivity-and/).
 - Visit the [course hub](/boards/edexcel/igcse/economics/) and tick off topics on the [checklist](/checklists/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

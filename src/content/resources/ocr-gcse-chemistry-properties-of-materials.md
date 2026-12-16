@@ -28,7 +28,7 @@ This study guide teaches sub-topic **C2.3 Properties of materials** from Topic C
 
 C2.3g to C2.3j and CM2.3ii to CM2.3vi carry the specification's separate-chemistry symbol: they are in this course but not in combined science.
 
-Links: [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/), [printable checklist](/checklists/ocr/gcse/chemistry/), [free 10-minute diagnostics](/diagnostics/), [atomic structure guide](/resources/ocr-gcse-chemistry-atomic-structure/) and [bonding guide](/resources/ocr-gcse-chemistry-bonding/).
+Links: [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/), [printable checklist](/checklists/ocr/gcse/chemistry/), [free short diagnostics](/diagnostics/), [atomic structure guide](/resources/ocr-gcse-chemistry-atomic-structure/) and [bonding guide](/resources/ocr-gcse-chemistry-bonding/).
 
 ## Coverage map
 

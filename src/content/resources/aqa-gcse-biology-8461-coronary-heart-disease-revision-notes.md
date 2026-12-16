@@ -35,7 +35,7 @@ specification stresses is **evaluating treatments**: weighing benefits against r
 You need the heart structure and the coronary arteries from the [Principles of organisation; the heart and blood vessels revision notes](/resources/aqa-gcse-biology-8461-principles-of-organisation-heart-and-blood-vessels-revision-notes/).
 Risk factors for heart disease (diet, smoking, exercise) are in the [Health issues and lifestyle revision notes](/resources/aqa-gcse-biology-8461-health-issues-and-lifestyle-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## What coronary heart disease is
 

@@ -230,7 +230,7 @@ how they are assessed.
 - [Study guide for this unit](/resources/ib-dp-ess-ecosystems-energy-biogeochemical-cycles/)
 - [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/)
 - [Printable IB DP ESS checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -158,7 +158,7 @@ These questions cover statements 8.8 to 8.16 (including Core Practical 18) of th
 - [Study guide](/resources/edexcel-ial-biology-sensory-reception-plant-hormones-and-the-brain/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

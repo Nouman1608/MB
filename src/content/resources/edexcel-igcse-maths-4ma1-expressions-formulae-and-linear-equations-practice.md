@@ -195,7 +195,7 @@ Substitute a simple number into the original formula, then put the result into y
 - Earlier algebra skills: [use of symbols and algebraic manipulation study guide](/resources/igcse-edexcel-mathematics-use-of-symbols-and-algebraic-manipulation/)
 - Course hub: [Edexcel IGCSE Mathematics](/boards/edexcel/igcse/mathematics/)
 - Track coverage: [printable checklist](/checklists/edexcel/igcse/mathematics/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Want help from a teacher? [Book a free trial class](/trial/)
 
 ## Official syllabus

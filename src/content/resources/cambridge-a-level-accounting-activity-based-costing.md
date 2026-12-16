@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to zain-ud-din-ahmed (accountable teacher, D-3
 
 This guide covers **4.1 Activity based costing (ABC)**, from section 4, Cost and management accounting (A Level), of the Cambridge International AS & A Level Accounting 9706 syllabus for 2026, 2027 and 2028. Section 4 is assessed in Paper 4, which the syllabus describes as two structured questions worth 50 marks in 1 hour, with AS Level content assumed knowledge. All businesses and figures are invented and all amounts are in dollars.
 
-Use it with the [revision notes](/resources/cambridge-a-level-accounting-activity-based-costing-revision-notes/) and the [practice questions](/resources/cambridge-a-level-accounting-activity-based-costing-practice/). The [course hub](/boards/cambridge/a-level/accounting/), the printable [checklist](/checklists/cambridge/a-level/accounting/) and the [exam preparation guide](/resources/cambridge-a-level-accounting-exam-preparation/) sit alongside. To find weak spots first, try the free [10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/cambridge-a-level-accounting-activity-based-costing-revision-notes/) and the [practice questions](/resources/cambridge-a-level-accounting-activity-based-costing-practice/). The [course hub](/boards/cambridge/a-level/accounting/), the printable [checklist](/checklists/cambridge/a-level/accounting/) and the [exam preparation guide](/resources/cambridge-a-level-accounting-exam-preparation/) sit alongside. To find weak spots first, try the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

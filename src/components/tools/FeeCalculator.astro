@@ -8,8 +8,9 @@
  * the result is announced politely to screen readers as it changes.
  */
 import { REGIONS } from '../../utils/pricing/calculator';
+import Button from '../ui/Button.astro';
 import { routes } from '../../utils/urls/routes';
-const input = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink';
+const input = 'min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink';
 const label = 'text-small font-medium text-ink';
 const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory';
 ---
@@ -72,7 +73,7 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
     <output data-fc-out for="fc-region fc-igcse fc-alevel fc-classes" aria-live="polite" class="mt-2 block text-small leading-relaxed">
       <noscript>The calculator needs JavaScript. Every fee is in the tables below.</noscript>
     </output>
-    <a data-fc-trial href={`${routes.trial}?source=pricing`} data-cta="pricing-trial" class="mt-4 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
+    <Button data-fc-trial href={`${routes.trial}?source=pricing`} variant="highlight" data-cta="pricing-trial" class="mt-4">Request a free trial class</Button>
     <p class="m-0 mt-2 text-label text-ink-mute">An estimate, not a quote or a booking. The fee is confirmed in writing before any payment.</p>
   </div>
 </form>

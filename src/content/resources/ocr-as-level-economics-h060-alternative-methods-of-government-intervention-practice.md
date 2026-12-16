@@ -148,4 +148,4 @@ A tax sets the price of polluting and lets the quantity adjust. Permits set the 
 
 - Re-read the [government intervention study guide](/resources/ocr-as-level-economics-h060-alternative-methods-of-government-intervention/).
 - Move on to [government failure](/resources/ocr-as-level-economics-h060-government-failure/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

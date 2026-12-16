@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 Condensed notes for outcomes 9.4.6 to 9.4.8 (policies to reduce inflation, liquidity preference theory, and loanable funds and Keynesian theories of interest rate determination) in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. These outcomes are in topic 9, which is A Level content and not examined at AS. All figures are invented.
 
-For full explanations, read the [study guide](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest/). Then try the [practice set](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+For full explanations, read the [study guide](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest/). Then try the [practice set](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/) and take the [free short diagnostics](/diagnostics/) to find weak spots.
 
 ## 9.4.6 Policies to reduce inflation
 

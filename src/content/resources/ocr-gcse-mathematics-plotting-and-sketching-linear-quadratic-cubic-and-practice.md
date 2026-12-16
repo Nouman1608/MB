@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow sections 7.01a to 7.01c of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): coordinates, plotting from tables, and recognising and sketching graphs. Questions 1 to 8 and 12 are Foundation and Higher content. Questions 9 to 11 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and/) and the [revision notes](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) are there for planning. Use squared paper for the plotting questions, and draw sketches freehand.
+These questions follow sections 7.01a to 7.01c of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): coordinates, plotting from tables, and recognising and sketching graphs. Questions 1 to 8 and 12 are Foundation and Higher content. Questions 9 to 11 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and/) and the [revision notes](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) are there for planning. Use squared paper for the plotting questions, and draw sketches freehand.
 
 ## Questions
 
@@ -181,7 +181,7 @@ These questions follow sections 7.01a to 7.01c of the OCR GCSE (9-1) Mathematics
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-plotting-and-sketching-linear-quadratic-cubic-and/).
 - Open the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

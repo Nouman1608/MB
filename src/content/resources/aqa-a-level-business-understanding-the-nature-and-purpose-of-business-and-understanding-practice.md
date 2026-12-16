@@ -122,7 +122,7 @@ These questions cover AQA A-level Business (7132) sections 3.1.1 and 3.1.2, for 
 
 - Re-read the [revision notes](/resources/aqa-a-level-business-understanding-the-nature-and-purpose-of-business-and-understanding-revision-notes/) and the [study guide](/resources/aqa-a-level-business-understanding-the-nature-and-purpose-of-business-and-understanding/).
 - Return to the [course hub](/boards/aqa/a-level/business/) and tick the [checklist](/checklists/aqa/a-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

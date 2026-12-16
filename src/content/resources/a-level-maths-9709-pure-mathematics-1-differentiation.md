@@ -28,7 +28,7 @@ featured: false
 
 This guide teaches section **1.7 Differentiation** of the Cambridge International AS & A Level Mathematics 9709 syllabus for exams in 2026 and 2027 (Version 4). Section 1.7 is part of topic 1, Pure Mathematics 1, which is examined on **Paper 1** (1 hour 50 minutes, 75 marks, 10 to 12 structured questions). Paper 1 is compulsory for both AS Level and A Level, and the syllabus says Paper 1 content is assumed knowledge for Papers 2 and 3.
 
-Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). To find your gaps first, take the free [AS Level 10-minute diagnostic](/practice/9709/diagnostic/as/), or try the [9709 self-check bank](/practice/9709/).
+Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/). Printable list: [9709 checklist](/checklists/cambridge/a-level/mathematics/). To find your gaps first, take the free [AS Level short diagnostic](/practice/9709/diagnostic/as/), or try the [9709 self-check bank](/practice/9709/).
 
 ## What this unit covers
 

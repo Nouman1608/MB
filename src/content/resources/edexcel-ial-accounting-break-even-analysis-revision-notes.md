@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense topic 2.7, Break-even analysis, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. They cover outcomes 2.7.1 to 2.7.3 and are **Unit 2 (A2) only**. The [break-even study guide](/resources/edexcel-ial-accounting-break-even-analysis/) has the full teaching and longer worked examples. The firms are fictional and money is in dollars.
 
-Links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/), [break-even practice questions](/resources/edexcel-ial-accounting-break-even-analysis-practice/), free [10-minute diagnostics](/diagnostics/). Cost types first appear in the [costing notes for Unit 1](/resources/edexcel-ial-accounting-introduction-to-costing-revision-notes/).
+Links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/), [break-even practice questions](/resources/edexcel-ial-accounting-break-even-analysis-practice/), free [short diagnostics](/diagnostics/). Cost types first appear in the [costing notes for Unit 1](/resources/edexcel-ial-accounting-introduction-to-costing-revision-notes/).
 
 ## 2.7.1 Costs, selling price and net profit
 

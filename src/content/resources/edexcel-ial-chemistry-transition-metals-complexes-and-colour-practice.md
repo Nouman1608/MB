@@ -185,7 +185,7 @@ Data for this set: Ar values H = 1.0, N = 14.0, Cl = 35.5, Pt = 195.1; molar gas
 - Re-read the [study guide](/resources/edexcel-ial-chemistry-transition-metals-complexes-and-colour/)
 - Edexcel [chemistry course hub](/boards/edexcel/a-level/chemistry/)
 - [Printable chemistry checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -238,7 +238,7 @@ Name the reaction as disproportionation, because chlorine is both oxidised and r
 - [Periodicity practice questions](/resources/aqa-a-level-chemistry-periodicity-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

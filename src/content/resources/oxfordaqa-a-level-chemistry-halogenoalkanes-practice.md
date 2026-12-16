@@ -215,7 +215,7 @@ listing it twice suggests you have not checked for duplicates.
 - [Curly arrows and isomers (organic basics)](/resources/oxfordaqa-a-level-chemistry-introduction-to-organic-chemistry-revision-notes/)
 - [OxfordAQA chemistry course hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable 9620 topic checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

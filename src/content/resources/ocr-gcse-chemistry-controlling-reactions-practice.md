@@ -183,7 +183,7 @@ For a refresher beforehand, see the [study guide](/resources/ocr-gcse-chemistry-
 - Recap with the [Controlling reactions revision notes](/resources/ocr-gcse-chemistry-controlling-reactions-revision-notes/).
 - Re-read the [Controlling reactions study guide](/resources/ocr-gcse-chemistry-controlling-reactions/).
 - Record C5.2 as complete on the [J248 checklist](/checklists/ocr/gcse/chemistry/) and find the next unit to work on via the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/).
-- Take a [free 10-minute diagnostic](/diagnostics/).
+- Take a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

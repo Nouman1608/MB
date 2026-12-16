@@ -136,7 +136,7 @@ Descriptions use human language; Muslims believe the reality is beyond imaginati
 - **2 marks "Give two stages after death":** Barzakh; the Day of Judgement.
 - **4 marks "Explain why the kafan is important":** It is plain white cloth for everyone [1], which shows that rich and poor are equal before Allah [1], and it is simple, so it avoids display [1] and reminds the living that worldly status ends at death [1].
 - **6 marks:** two developed reasons plus a source (for example 99:7-8 or the Hadith on deeds that continue).
-- **12 marks:** support the statement, challenge it, use the passage for each point, and give a judgement.
+- **12 marks:** examine why the statement is significant for Muslims: make two or three developed points (for example accountability, justice and hope of reward), use the passage for each point, and support each with evidence and reasoning.
 
 ## A model 6-mark paragraph
 

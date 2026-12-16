@@ -32,7 +32,7 @@ Useful links: [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/),
 [printable checklist](/checklists/aqa/a-level/accounting/),
 [revision notes for this topic](/resources/aqa-a-level-accounting-marginal-costing-revision-notes/),
 [practice questions](/resources/aqa-a-level-accounting-marginal-costing-practice/) and the
-[free 10-minute diagnostics](/diagnostics/). Marginal costing is a management accounting technique;
+[free short diagnostics](/diagnostics/). Marginal costing is a management accounting technique;
 the difference between financial and management accounting is covered in
 [The role of the accountant](/resources/aqa-a-level-accounting-role-of-the-accountant/).
 

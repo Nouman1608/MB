@@ -171,7 +171,7 @@ Related: [study guide](/resources/edexcel-ial-biology-classification-biodiversit
 
 - Read the [revision notes](/resources/edexcel-ial-biology-classification-biodiversity-hardy-weinberg-and-revision-notes/) and [study guide](/resources/edexcel-ial-biology-classification-biodiversity-hardy-weinberg-and/).
 - Tick off statements on the [printable checklist](/checklists/edexcel/a-level/biology/) and visit the [course hub](/boards/edexcel/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

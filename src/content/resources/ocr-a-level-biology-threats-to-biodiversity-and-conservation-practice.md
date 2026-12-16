@@ -158,7 +158,7 @@ Judgement: it is a useful short-term support for the species but is effective on
 - [Study guide for this topic](/resources/ocr-a-level-biology-threats-to-biodiversity-and-conservation/)
 - [OCR A Level Biology hub](/boards/ocr/a-level/biology/)
 - [Printable OCR Biology checklist](/checklists/ocr/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

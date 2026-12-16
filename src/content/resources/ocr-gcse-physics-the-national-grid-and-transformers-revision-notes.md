@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense statements P8.2c to P8.2f of topic P8.2, Powering Earth, in the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026). **P8.2f is in bold in the specification, so it is Higher Tier only.** P8.2c, P8.2d and P8.2e are for both tiers. For full explanations, use the [study guide](/resources/ocr-gcse-physics-the-national-grid-and-transformers/), and test yourself with the [practice questions](/resources/ocr-gcse-physics-the-national-grid-and-transformers-practice/).
 
-Course pages: the [hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/). Related: [transformers, microphones and loudspeakers](/resources/ocr-gcse-physics-transformers-microphones-and-loudspeakers/) for how a transformer works, and [dissipation, efficiency and reducing energy loss](/resources/ocr-gcse-physics-dissipation-efficiency-and-reducing-energy-loss/).
+Course pages: the [hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/). Not sure where to start? Try the [free short diagnostics](/diagnostics/). Related: [transformers, microphones and loudspeakers](/resources/ocr-gcse-physics-transformers-microphones-and-loudspeakers/) for how a transformer works, and [dissipation, efficiency and reducing energy loss](/resources/ocr-gcse-physics-dissipation-efficiency-and-reducing-energy-loss/).
 
 ## The route in one picture
 

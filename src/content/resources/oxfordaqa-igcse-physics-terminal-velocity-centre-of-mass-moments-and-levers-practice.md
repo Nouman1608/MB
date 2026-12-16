@@ -155,7 +155,7 @@ These questions cover sections 3.1.6 to 3.1.8 of the OxfordAQA International GCS
 - [Study guide for this unit](/resources/oxfordaqa-igcse-physics-terminal-velocity-centre-of-mass-moments-and-levers/)
 - [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/)
 - [Printable checklist](/checklists/oxfordaqa/igcse/physics/)
-- Take any of the [free 10-minute diagnostics](/diagnostics/)
+- Take any of the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

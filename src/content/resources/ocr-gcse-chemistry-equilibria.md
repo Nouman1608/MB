@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 This guide teaches **C5.3 Equilibria**, part of Topic C5 (Monitoring and controlling chemical reactions) in the J248 specification for OCR GCSE (9–1) Chemistry A (Gateway Science), Version 4.0, August 2026. It covers learning outcomes C5.3a to C5.3c and the mathematical learning outcomes CM5.3i to CM5.3iv. Outcomes C5.3a and C5.3b are assessed at both tiers. Outcome C5.3c, predicting how conditions move the position of equilibrium, is **Higher Tier only**. The specification's assessment overview puts Topic C5 on Paper 2 (Foundation) and Paper 4 (Higher).
 
-After this guide, shorten your notes using the [Equilibria revision notes](/resources/ocr-gcse-chemistry-equilibria-revision-notes/) and test yourself with the [Equilibria practice questions](/resources/ocr-gcse-chemistry-equilibria-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) lists the whole course, and the [printable J248 checklist](/checklists/ocr/gcse/chemistry/) helps you track every statement. A free [10-minute diagnostic](/diagnostics/) points to your weakest areas.
+After this guide, shorten your notes using the [Equilibria revision notes](/resources/ocr-gcse-chemistry-equilibria-revision-notes/) and test yourself with the [Equilibria practice questions](/resources/ocr-gcse-chemistry-equilibria-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) lists the whole course, and the [printable J248 checklist](/checklists/ocr/gcse/chemistry/) helps you track every statement. A free [short diagnostic](/diagnostics/) points to your weakest areas.
 
 ## What this sub-topic covers
 

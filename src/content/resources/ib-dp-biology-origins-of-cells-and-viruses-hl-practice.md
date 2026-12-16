@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover IB Diploma Programme Biology sections A2.1 (Origins of cells) and A2.3 (Viruses) from the IB *Biology guide*, first assessment 2025. Every question is **HL only**. Read the [study guide](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl/) first and keep the [revision notes](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free 10-minute diagnostics](/diagnostics/).
+These questions cover IB Diploma Programme Biology sections A2.1 (Origins of cells) and A2.3 (Viruses) from the IB *Biology guide*, first assessment 2025. Every question is **HL only**. Read the [study guide](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl/) first and keep the [revision notes](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -162,7 +162,7 @@ These questions cover IB Diploma Programme Biology sections A2.1 (Origins of cel
 
 - Revise with the [revision notes](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-revision-notes/) and re-read the [study guide](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) or tick off topics on the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

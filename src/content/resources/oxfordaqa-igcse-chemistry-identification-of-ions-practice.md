@@ -187,7 +187,7 @@ Confirm the negative ions on fresh portions: lithium carbonate fizzes with dilut
 - Re-learn anything you missed in the [identification of ions study guide](/resources/oxfordaqa-igcse-chemistry-identification-of-ions/).
 - Practise more moles questions with the [quantitative chemistry practice set](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - Browse every unit on the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and mark your progress on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Spot weak areas quickly with a [free 10-minute diagnostic](/diagnostics/).
+- Spot weak areas quickly with a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

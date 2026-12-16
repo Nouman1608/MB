@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 
 These revision notes cover topic 6, Statistics and probability, of the Pearson Edexcel International GCSE Mathematics A (4MA1) specification, Issue 2 (November 2017), first assessed in June 2018 with papers in January and June. They cover sections 6.1 (Graphical representation of data), 6.2 (Statistical measures) and 6.3 (Probability). Foundation content is needed by both tiers; items marked **Higher tier only** appear only on papers 1H and 2H. For full explanations and worked examples, read the [study guide](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability/) first.
 
-Other links: [practice questions with worked answers](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-practice/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free 10-minute diagnostics](/diagnostics/).
+Other links: [practice questions with worked answers](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-practice/), [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/), [free short diagnostics](/diagnostics/).
 
 A calculator may be used on every 4MA1 paper, and a calculator with Σx and Σfx functions is on the specification's minimum list. None of the formulas below is on the formulae sheet.
 

@@ -41,7 +41,7 @@ When you are ready to test yourself, use the
 [Period 3 oxides and chlorides practice questions](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-practice/).
 Other topics are on the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/); tick
 off points on the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/), and use the free
-[10-minute diagnostics](/diagnostics/) to decide where to focus. Physical trends of the elements
+[short diagnostics](/diagnostics/) to decide where to focus. Physical trends of the elements
 themselves are in the [periodicity revision notes](/resources/oxfordaqa-a-level-chemistry-periodicity-revision-notes/).
 
 ## Definitions

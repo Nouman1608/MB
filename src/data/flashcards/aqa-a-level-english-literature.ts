@@ -1,6 +1,7 @@
 /**
- * D-444 -- flashcards for AQA A-level English Literature B 7717 (recorded in
- * syllabus-topics.ts as '7712 / 7717'; the record verifies Literature B).
+ * D-444 -- flashcards for AQA A-level English Literature B 7717 (the course
+ * record in syllabus-topics.ts is '7712 / 7717' and verifies Literature B; the
+ * deck is labelled 7717 because it covers Literature B only).
  *
  * Literature B is genre-led, so cards cover the five assessment objectives,
  * what each paper, section and NEA task requires, the conventions of each genre
@@ -39,8 +40,10 @@ export const DECK_AQA_A_LEVEL_ENGLISH_LITERATURE: FlashcardDeck = {
   subjectSlug: 'english-literature',
   // D-484: recorded on the owner's word (16 Nov 2026), accountable teacher for this course.
   deckReview: { reviewerSlug: 'ammar-bilal', reviewedOn: '2026-11-16' },
-  syllabusCode: '7712 / 7717',
-  syllabusSeries: 'English Literature B, for first teaching 2025 (AS 7716; code matches this site\'s overview record)',
+  syllabusCode: '7717',
+  // Published as '7712 / 7717' until 16 Dec 2026; kept so saved progress is not lost.
+  storageCode: '7712 / 7717',
+  syllabusSeries: 'English Literature B, for first teaching 2025',
   author: 'marlbridge-academic-team',
   updated: '2026-12-13',
   cards: [

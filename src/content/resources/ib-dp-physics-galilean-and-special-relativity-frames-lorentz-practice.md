@@ -173,7 +173,7 @@ These questions cover **sub-topic A.5, Galilean and special relativity**, from t
 - Revise with the [revision notes](/resources/ib-dp-physics-galilean-and-special-relativity-frames-lorentz-revision-notes/)
 - Reread the [study guide](/resources/ib-dp-physics-galilean-and-special-relativity-frames-lorentz/)
 - Open the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and [printable checklist](/checklists/ib/ib-dp/physics/)
-- Take [all free 10-minute diagnostics](/diagnostics/)
+- Take [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

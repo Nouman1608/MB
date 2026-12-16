@@ -142,7 +142,7 @@ Judgement: benefits outweigh risks, so the vaccine is worthwhile for most childr
 - Revise with the [revision notes](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination-revision-notes/).
 - Read the [study guide](/resources/ocr-gcse-biology-white-blood-cells-the-immune-system-and-vaccination/).
 - Visit the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

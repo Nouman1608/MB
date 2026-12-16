@@ -170,7 +170,7 @@ The triangles are congruent (SAS) **[4]** [1]
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-congruence-and-congruence-proofs-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-congruence-and-congruence-proofs/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

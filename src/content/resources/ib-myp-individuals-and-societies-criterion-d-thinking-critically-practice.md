@@ -133,7 +133,7 @@ Quote figures, calculate where useful, describe what they show and say what they
 - [Criterion D study guide](/resources/ib-myp-individuals-and-societies-criterion-d-thinking-critically/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

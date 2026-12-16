@@ -173,7 +173,7 @@ Compare the full package, not just headline pay. Include commuting time when wor
 
 - Recap with the [revision notes](/resources/cambridge-o-level-economics-workers-occupations-wages-earnings-differences-and-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-workers-occupations-wages-earnings-differences-and/).
 - Use the course [hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Find gaps with the [free 10-minute diagnostics](/diagnostics/), then rework any missed question.
+- Find gaps with the [free short diagnostics](/diagnostics/), then rework any missed question.
 - [Book a free trial class](/trial/) to talk through questions you missed.
 
 ## Official syllabus

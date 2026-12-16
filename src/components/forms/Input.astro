@@ -12,10 +12,17 @@ interface Props {
   placeholder?: string;
 }
 const { name, type = 'text', required = false, autocomplete, inputmode, placeholder } = Astro.props;
+// A phone number is written left to right in every language. On an Arabic or
+// Urdu page the field would otherwise inherit right-to-left and show
+// "+92 300 1234567" as "1234567 300 92+". dir="ltr" keeps the digits in order;
+// rtl:text-right keeps the number against the right edge, where the label and
+// the other answers on that page start.
+const isPhone = type === 'tel';
 ---
 <input
   id={name} name={name} type={type} required={required}
   autocomplete={autocomplete} inputmode={inputmode} placeholder={placeholder}
+  dir={isPhone ? 'ltr' : undefined}
   aria-describedby={`${name}-hint ${name}-error`}
-  class="min-h-11 w-full rounded-sm border border-rule bg-white px-3.5 py-2.5 text-body text-ink focus:border-navy-800"
+  class:list={['min-h-11 w-full rounded-sm border border-field bg-white px-3.5 py-2.5 text-body text-ink focus:border-navy-800', isPhone && 'rtl:text-right']}
 />

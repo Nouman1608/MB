@@ -139,7 +139,7 @@ Appraisal: revenue rose by 10% but gross profit margin fell by 5 percentage poin
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-accounting-appraising-business-performance-cash-and-profit-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-accounting-appraising-business-performance-cash-and-profit/)
 - Visit the [course hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/)
-- Take the [free 10-minute diagnostics](/diagnostics/)
+- Take the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

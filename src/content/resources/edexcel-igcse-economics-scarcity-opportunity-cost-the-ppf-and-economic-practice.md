@@ -157,7 +157,7 @@ Common slips include treating a point inside the curve as unobtainable, showing 
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-scarcity-opportunity-cost-the-ppf-and-economic-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-scarcity-opportunity-cost-the-ppf-and-economic/).
 - Go to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and tick off the [checklist](/checklists/edexcel/igcse/economics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

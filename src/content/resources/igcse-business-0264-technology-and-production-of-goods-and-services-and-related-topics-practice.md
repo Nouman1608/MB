@@ -152,7 +152,7 @@ Convert pence to pounds before multiplying, show the units in the final answer, 
 - Go back to the [revision notes](/resources/igcse-business-0264-technology-and-production-of-goods-and-services-and-related-topics-revision-notes/) for any term you missed.
 - Reread the [study guide](/resources/igcse-business-0264-technology-and-production-of-goods-and-services-and-related-topics/).
 - Check the [course page](/boards/cambridge/igcse/business/) and the [checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

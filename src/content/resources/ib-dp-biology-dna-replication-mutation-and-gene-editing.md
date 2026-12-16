@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide teaches IB Diploma Programme Biology sections D1.1 (DNA replication) and D1.3 (Mutation and gene editing) from scratch. It follows the IB *Biology guide*, first assessment 2025. Statements D1.1.6 to D1.1.9 and D1.3.8 to D1.3.10 are additional higher level, so each is labelled "HL only"; everything else is SL and HL.
 
-Use it with the [revision notes](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-revision-notes/) and the [practice set](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/). You will need the genetic code from D1.2 for the mutation work.
+Use it with the [revision notes](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-revision-notes/) and the [practice set](/resources/ib-dp-biology-dna-replication-mutation-and-gene-editing-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/). You will need the genetic code from D1.2 for the mutation work.
 
 ## What this unit covers
 

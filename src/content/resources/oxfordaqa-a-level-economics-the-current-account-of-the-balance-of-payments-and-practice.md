@@ -149,7 +149,7 @@ These questions cover sections 3.2.3.4 and 3.2.3.5 of the OxfordAQA Internationa
 
 - Return to the [revision notes](/resources/oxfordaqa-a-level-economics-the-current-account-of-the-balance-of-payments-and-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-the-current-account-of-the-balance-of-payments-and/).
 - Check the [course hub](/boards/oxfordaqa/a-level/economics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

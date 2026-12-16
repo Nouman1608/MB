@@ -140,7 +140,7 @@ Evaluate the three questions, choose the best, and improve Q1. **[5]**
 - Practise investigation skills with the [criteria in practice question set](/resources/ib-myp-individuals-and-societies-criteria-in-practice-practice/).
 - Course hub: [MYP Individuals and Societies](/boards/ib/ib-myp/myp-individuals-and-societies/).
 - [Printable checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

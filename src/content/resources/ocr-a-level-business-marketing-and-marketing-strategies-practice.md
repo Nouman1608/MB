@@ -131,7 +131,7 @@ State which divisor you used and show the squared deviations, then link the resu
 - [Study guide](/resources/ocr-a-level-business-marketing-and-marketing-strategies/)
 - [OCR A Level Business hub](/boards/ocr/a-level/business/)
 - [Printable checklist](/checklists/ocr/a-level/business/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

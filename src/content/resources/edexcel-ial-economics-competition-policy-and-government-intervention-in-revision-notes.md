@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense section 3.3.5 Government intervention, item 1 (product markets, points a to f), of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. The specification labels Units 1 and 2 as International AS (IAS) and Units 3 and 4 as International A2 (IA2). This topic is in Unit 3, Business behaviour, so it is IA2 content for the full International Advanced Level only.
 
-For full explanations and worked examples, read the [study guide](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in/). Then try the [practice set](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-practice/). Other links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and our [free 10-minute diagnostics](/diagnostics/). Every number below is made up for illustration ("cu" means currency units).
+For full explanations and worked examples, read the [study guide](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in/). Then try the [practice set](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-practice/). Other links: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and our [free short diagnostics](/diagnostics/). Every number below is made up for illustration ("cu" means currency units).
 
 ## Key definitions
 

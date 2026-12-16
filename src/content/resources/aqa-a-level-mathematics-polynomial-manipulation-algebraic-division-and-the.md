@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide follows the AQA A-level Mathematics 7357 specification (version 1.3, dated 31 January 2018) and covers content statement B6 in section B, Algebra and functions. It teaches how to expand and collect, factorise, divide a polynomial by a linear expression, use the factor theorem, and simplify rational expressions. B6 is pure-maths algebra that sits underneath many other topics, including graphs, calculus and proof.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-practice/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) | [practice questions](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-practice/) | [free short diagnostics](/diagnostics/)
 
 For the quadratic case see [quadratics and inequalities](/resources/a-level-aqa-mathematics-quadratics-and-inequalities/). Proof questions often rely on the algebra here, so the [proof guide](/resources/aqa-a-level-mathematics-proof/) is a useful companion.
 
@@ -293,7 +293,7 @@ Divide the numerator by the denominator, then write the quotient plus the remain
 
 ## More on this topic
 
-Try the [practice questions](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-practice/), then use the [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) to keep the methods fresh. If a method feels shaky, take a [free 10-minute diagnostic](/diagnostics/) to find the gap, and tick off progress on the [checklist](/checklists/aqa/a-level/mathematics/).
+Try the [practice questions](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-practice/), then use the [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) to keep the methods fresh. If a method feels shaky, take a [free short diagnostic](/diagnostics/) to find the gap, and tick off progress on the [checklist](/checklists/aqa/a-level/mathematics/).
 
 ## Official syllabus
 

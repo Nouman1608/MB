@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide follows the OCR GCSE (9-1) Gateway Science Biology A specification (J247), Version 4.0 (August 2026), topic B6.1 "Monitoring and maintaining the environment", statements B6.1a to B6.1d. Statements B6.1a to B6.1c are assessed in both Foundation and Higher Tier papers. Statement B6.1d is printed in bold in the specification, so it is **Higher Tier only**.
 
-Use the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/) to track your progress. When you finish, work through the [revision notes](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-revision-notes/) and the [practice questions](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-practice/). For exam technique across the whole course, see [exam preparation](/resources/ocr-gcse-biology-exam-preparation/). If you are unsure where your gaps are, take one of the [free 10-minute diagnostics](/diagnostics/).
+Use the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/) to track your progress. When you finish, work through the [revision notes](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-revision-notes/) and the [practice questions](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-practice/). For exam technique across the whole course, see [exam preparation](/resources/ocr-gcse-biology-exam-preparation/). If you are unsure where your gaps are, take one of the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

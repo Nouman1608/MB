@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide covers sections 1.1 (Types of business organisation) and 1.2 (Accounting concepts) of Topic 1, The accounting environment, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The specification says Paper 1 draws exclusively on Topics 1 to 3, and Paper 2 builds on those topics as well as Topics 4 and 5, so this material can matter in both papers. Every amount is in dollars ($) and every business and person below is invented.
 
-Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free 10-minute diagnostics](/diagnostics/). Next in this set: the [revision notes](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-practice/).
+Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free short diagnostics](/diagnostics/). Next in this set: the [revision notes](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-practice/).
 
 ## What this unit covers
 

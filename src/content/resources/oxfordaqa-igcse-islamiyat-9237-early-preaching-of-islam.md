@@ -120,7 +120,7 @@ The reasons given are that alcohol and gambling cause hatred, enmity and distrac
 
 ## Exam technique
 
-**Give** questions want a name or term (al-Arqam, Tawhid). **Explain** questions need a teaching and its effect. In the 12-mark question on Surah al-Fatihah, quote "Lord of the worlds" for Tawhid, "It is You we worship" for rejecting idols, and "the straight path" for guidance. Evaluate: the surah is a summary of the early message, but the details of daily life, such as women's rights and the ban on alcohol, are found in other parts of the Qur'an.
+**Give** questions want a name or term (al-Arqam, Tawhid). **Explain** questions need a teaching and its effect. In the 12-mark question on Surah al-Fatihah, quote "Lord of the worlds" for Tawhid, "It is You we worship" for rejecting idols, and "the straight path" for guidance. Then explain why this is significant for Muslims: the surah sums up the early message and is recited in every unit (rak'ah) of prayer, while the details of daily life, such as women's rights and the ban on alcohol, are found in other parts of the Qur'an.
 
 ## Related pages
 

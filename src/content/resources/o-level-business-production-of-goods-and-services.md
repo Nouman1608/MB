@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide is aligned to the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. It covers section 4.1, Production of goods and services, which is part of Topic 4, Operations management. Every content point in 4.1.1, 4.1.2 and 4.1.3 is taught below. The syllabus examines the subject through a short answer and data response paper and a case study paper, so you need the ideas and the skill of applying them to a business you are given.
 
-Use it with the [revision notes](/resources/o-level-business-production-of-goods-and-services-revision-notes/) and the [practice set](/resources/o-level-business-production-of-goods-and-services-practice/). There is also an earlier [operations management practice page](/resources/o-level-business-operations-management-practice/) that covers location, costs and break-even. Check the course [hub](/boards/cambridge/o-level/business/) and the [checklist](/checklists/cambridge/o-level/business/), and try the free [10-minute diagnostics](/diagnostics/) to see where you stand.
+Use it with the [revision notes](/resources/o-level-business-production-of-goods-and-services-revision-notes/) and the [practice set](/resources/o-level-business-production-of-goods-and-services-practice/). There is also an earlier [operations management practice page](/resources/o-level-business-operations-management-practice/) that covers location, costs and break-even. Check the course [hub](/boards/cambridge/o-level/business/) and the [checklist](/checklists/cambridge/o-level/business/), and try the free [short diagnostics](/diagnostics/) to see where you stand.
 
 ## What this section covers
 

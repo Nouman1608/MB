@@ -32,7 +32,7 @@ Also useful:
 
 - [Drugs -- Practice Questions](/resources/igcse-biology-0610-drugs-practice/) with mark-by-mark answers
 - [Cambridge IGCSE Biology course hub](/boards/cambridge/igcse/biology/) and [printable checklist](/checklists/cambridge/igcse/biology/)
-- Free 10-minute diagnostics: [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/)
+- Free short diagnostics: [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/)
 
 ## The whole topic on one screen
 

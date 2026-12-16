@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense sections 1.01 to 1.04 of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026): four rules with integers, whole number theory, priority of operations and inverse operations. All of it is Foundation and Higher content, with no Higher tier only statements in this unit. Full explanations are in the [study guide](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of/), and exam-style questions are in the [practice set](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-practice/).
 
-Course pages: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the printable [checklist](/checklists/ocr/gcse/mathematics/). To find out which of these skills needs work, try a [free 10-minute diagnostic](/diagnostics/).
+Course pages: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the printable [checklist](/checklists/ocr/gcse/mathematics/). To find out which of these skills needs work, try a [free short diagnostic](/diagnostics/).
 
 ## 1.01a Four rules
 

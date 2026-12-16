@@ -151,7 +151,7 @@ These questions cover sections 6.4 (Business and ethical issues) and 6.5 (Pressu
 
 - Re-read the [revision notes](/resources/igcse-business-0264-business-and-ethical-issues-and-pressure-groups-revision-notes/) and the [study guide](/resources/igcse-business-0264-business-and-ethical-issues-and-pressure-groups/).
 - See the [course hub](/boards/cambridge/igcse/business/) and the printable [checklist](/checklists/cambridge/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find other weak topics.
+- Take the [free short diagnostics](/diagnostics/) to find other weak topics.
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

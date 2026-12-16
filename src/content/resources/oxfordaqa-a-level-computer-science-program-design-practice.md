@@ -242,7 +242,7 @@ Normal value inside the range [1]; both valid boundaries, 12.0 and 30.0 [1]; bot
 - [Procedural programming practice](/resources/a-computer-science-procedural-practice/) for subroutines and scope
 - [OxfordAQA A-Level Computer Science course hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

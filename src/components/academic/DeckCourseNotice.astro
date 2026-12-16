@@ -1,0 +1,26 @@
+---
+/**
+ * Shown on a flashcard deck written for a new syllabus while the outgoing
+ * syllabus of the same course is still examined (outgoingCoursesNotCovered,
+ * read from assessments.ts). Renders nothing otherwise.
+ */
+import type { FlashcardDeck } from '../../data/flashcards/types';
+import { deckExamInfo, outgoingCoursesNotCovered } from '../../data/flashcards/exam-years';
+
+interface Props {
+  deck: FlashcardDeck;
+  /** Link to the course's notes and practice. */
+  hubHref: string;
+  class?: string;
+}
+const { deck, hubHref, class: extraClass } = Astro.props;
+const outgoing = outgoingCoursesNotCovered(deck);
+const own = deckExamInfo(deck).map((e) => e.years).join('; ');
+---
+{outgoing.length > 0 && (
+  <p data-deck-course-notice class:list={['m-0 max-w-[68ch] rounded-sm border-s-4 border-gold-500 bg-ivory px-4 py-3 text-small leading-[1.6] text-ink', extraClass]}>
+    <strong class="font-semibold text-navy-800">These cards are for the {deck.syllabusCode} syllabus{own && ` (${own})`}.</strong>{' '}
+    {outgoing.map((o) => `If you are sitting the outgoing ${o.code} syllabus, whose last exams are in ${o.lastExam}, its topics are different and these cards do not cover them.`).join(' ')}{' '}
+    Use the <a href={hubHref} class="underline decoration-teal-500 underline-offset-2">notes and practice for your course</a> instead.
+  </p>
+)}

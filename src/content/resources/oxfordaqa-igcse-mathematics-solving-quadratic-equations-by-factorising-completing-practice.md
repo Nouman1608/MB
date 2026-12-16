@@ -142,7 +142,7 @@ If a method is unfamiliar, start with the [study guide](/resources/oxfordaqa-igc
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-mathematics-solving-quadratic-equations-by-factorising-completing-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-solving-quadratic-equations-by-factorising-completing/).
 - Return to the [OxfordAQA IGCSE Mathematics course page](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

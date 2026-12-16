@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense statements P4.2g to P4.2j of the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026). All four statements are in bold in the specification, so they are **Higher Tier only**. For full explanations and worked examples, read the [study guide](/resources/ocr-gcse-physics-transformers-microphones-and-loudspeakers/). When you are ready, move to the [practice questions](/resources/ocr-gcse-physics-transformers-microphones-and-loudspeakers-practice/).
 
-Course pages: [hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Course pages: [hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

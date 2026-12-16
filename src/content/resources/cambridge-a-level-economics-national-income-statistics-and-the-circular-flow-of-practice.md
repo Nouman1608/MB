@@ -177,7 +177,7 @@ Add up total injections and total leakages and compare them. If injections excee
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-national-income-statistics-and-the-circular-flow-of/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

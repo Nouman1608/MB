@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 These revision notes cover the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.5.1 (electrical circuits), statements p to t: cells in series, series and parallel circuits, mixed circuits and the heating effect of current. Longer explanations and more worked examples are in the [study guide](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of/).
 
-Other links: [practice questions](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of-practice/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), the existing [energy revision notes](/resources/oxfordaqa-igcse-physics-energy-revision-notes/) and the [10-minute diagnostics](/diagnostics/).
+Other links: [practice questions](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of-practice/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/), the existing [energy revision notes](/resources/oxfordaqa-igcse-physics-energy-revision-notes/) and the [short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

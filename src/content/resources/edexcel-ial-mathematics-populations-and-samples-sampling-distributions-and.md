@@ -35,7 +35,7 @@ and the earlier S2 sections on the binomial and Poisson distributions.
 
 Pair it with the [revision notes](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and-revision-notes/)
 and the [practice questions](/resources/edexcel-ial-mathematics-populations-and-samples-sampling-distributions-and-practice/).
-Course links: [hub](/boards/edexcel/a-level/mathematics/), [checklist](/checklists/edexcel/a-level/mathematics/), and the free [10-minute diagnostics](/diagnostics/).
+Course links: [hub](/boards/edexcel/a-level/mathematics/), [checklist](/checklists/edexcel/a-level/mathematics/), and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

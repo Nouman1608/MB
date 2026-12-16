@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-Condensed notes for OxfordAQA International AS and A-level Mathematics (9660), Version 5.2, content area PP1.1 (Circle). The specification places this in International AS, Unit PSM1. For full explanations read the [study guide](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry/), then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry-practice/). Course pages: [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). To find weak spots, try a [free 10-minute diagnostic](/diagnostics/).
+Condensed notes for OxfordAQA International AS and A-level Mathematics (9660), Version 5.2, content area PP1.1 (Circle). The specification places this in International AS, Unit PSM1. For full explanations read the [study guide](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry/), then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-equation-of-a-circle-tangents-and-circle-geometry-practice/). Course pages: [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). To find weak spots, try a [free short diagnostic](/diagnostics/).
 
 ## Key results
 

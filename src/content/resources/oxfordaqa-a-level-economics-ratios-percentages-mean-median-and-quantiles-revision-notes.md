@@ -199,7 +199,7 @@ Step 1: the capital's mean is 29% above its median, so a few high earners are ra
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-ratios-percentages-mean-median-and-quantiles/).
 - Try the [practice questions](/resources/oxfordaqa-a-level-economics-ratios-percentages-mean-median-and-quantiles-practice/).
-- Take a [free 10-minute diagnostic](/diagnostics/).
+- Take a [free short diagnostic](/diagnostics/).
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-ratios-percentages-mean-median-and-quantiles--06-sharing-in-a-ratio.webp" width="900" height="930" alt="A 360 budget in the ratio 5:3:1 is nine parts of 40, giving 200, 120 and 40. Exports of 48 and imports of 60 simplify to 4:5, so exports are 0.8 of imports." loading="lazy">

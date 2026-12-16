@@ -152,7 +152,7 @@ Evaluate which option the business should choose. **[9]**
 - Revise with the [revision notes](/resources/edexcel-gcse-business-limited-liability-and-business-location-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-gcse-business-limited-liability-and-business-location/).
 - Check coverage on the [printable checklist](/checklists/edexcel/gcse/business/) and the [Business hub](/boards/edexcel/gcse/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

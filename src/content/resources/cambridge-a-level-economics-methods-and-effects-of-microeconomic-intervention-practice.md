@@ -163,7 +163,7 @@ These questions cover section 3.2 (outcomes 3.2.1 to 3.2.6) of the Cambridge Int
 - Review the [revision notes](/resources/cambridge-a-level-economics-methods-and-effects-of-microeconomic-intervention-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-methods-and-effects-of-microeconomic-intervention/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Try the [government intervention practice set](/resources/a-level-economics-government-microeconomic-intervention-practice/) for the reasons for intervention.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

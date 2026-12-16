@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-These notes condense section 3.5.1 Electrical circuits, statements a to g, of the OxfordAQA *International GCSE Physics* (9203) specification, for exams from May/June 2018 onwards. For full explanations, read the [study guide](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols/). Then try the [practice questions](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-practice/). See also the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These notes condense section 3.5.1 Electrical circuits, statements a to g, of the OxfordAQA *International GCSE Physics* (9203) specification, for exams from May/June 2018 onwards. For full explanations, read the [study guide](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols/). Then try the [practice questions](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-practice/). See also the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

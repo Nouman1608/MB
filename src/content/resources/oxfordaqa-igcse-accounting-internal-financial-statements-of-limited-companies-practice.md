@@ -197,7 +197,7 @@ Marks: land and machinery net book value 84,000 [1]; non-current assets total 28
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-accounting-internal-financial-statements-of-limited-companies-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-accounting-internal-financial-statements-of-limited-companies/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/accounting/) and tick the [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

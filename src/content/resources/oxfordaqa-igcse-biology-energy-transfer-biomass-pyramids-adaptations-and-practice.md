@@ -162,7 +162,7 @@ These questions cover OxfordAQA International GCSE Biology, Version 5.2 (for exa
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-energy-transfer-biomass-pyramids-adaptations-and-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-biology-energy-transfer-biomass-pyramids-adaptations-and/).
 - Course hub: [OxfordAQA IGCSE Biology](/boards/oxfordaqa/igcse/biology/); [printable checklist](/checklists/oxfordaqa/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

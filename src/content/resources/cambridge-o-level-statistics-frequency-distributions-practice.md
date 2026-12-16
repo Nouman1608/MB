@@ -158,7 +158,7 @@ These questions cover section 3.1 of the Cambridge O Level Statistics (4040) syl
 
 - Review the methods in the [revision notes](/resources/cambridge-o-level-statistics-frequency-distributions-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-frequency-distributions/).
 - Visit the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and tick off the [checklist](/checklists/cambridge/o-level/statistics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - Ask for a [free trial class](/trial/) for help with any question you could not finish.
 
 ## Frequently asked questions

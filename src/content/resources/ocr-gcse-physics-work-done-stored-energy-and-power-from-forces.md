@@ -28,7 +28,7 @@ This guide is aligned to the OCR GCSE (9-1) Gateway Science Physics A specificat
 
 Other P2.2 statements (free body diagrams, Newton's second law, momentum, circular motion) are taught on other pages. The wider energy ideas are in topic P7, so this page keeps to force-based situations: a force moves something, and energy is transferred.
 
-Related pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [revision notes for this unit](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-revision-notes/), [practice questions for this unit](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-practice/), the wider [OCR GCSE Physics forces guide](/resources/ocr-gcse-physics-forces/) and its [practice set](/resources/ocr-gcse-physics-forces-practice/). If you are not sure where your gaps are, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [revision notes for this unit](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-revision-notes/), [practice questions for this unit](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-practice/), the wider [OCR GCSE Physics forces guide](/resources/ocr-gcse-physics-forces/) and its [practice set](/resources/ocr-gcse-physics-forces-practice/). If you are not sure where your gaps are, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -48,7 +48,7 @@ When you have worked through this page, condense it with the
 yourself on the [alkanes practice questions](/resources/oxfordaqa-a-level-chemistry-alkanes-practice/).
 Every 9620 topic sits on the [course hub](/boards/oxfordaqa/a-level/chemistry/), and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) has a line for each point. A free
-[10-minute diagnostic](/diagnostics/) will show you which areas need the most work.
+[short diagnostic](/diagnostics/) will show you which areas need the most work.
 
 Background you will use: van der Waals forces from
 [shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/),

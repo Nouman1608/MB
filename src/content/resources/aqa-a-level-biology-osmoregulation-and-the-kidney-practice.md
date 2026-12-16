@@ -137,7 +137,7 @@ These questions follow AQA A-level Biology (7402), section 3.6.4.3, Control of b
 
 - Go back over the [revision notes](/resources/aqa-a-level-biology-osmoregulation-and-the-kidney-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-osmoregulation-and-the-kidney/).
 - Tick off the topic on the [printable checklist](/checklists/aqa/a-level/biology/) and visit the [course hub](/boards/aqa/a-level/biology/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Take any of the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/) if you would like a teacher to go through your answers.
 
 ## Frequently asked questions

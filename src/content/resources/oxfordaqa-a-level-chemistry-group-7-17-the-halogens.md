@@ -41,7 +41,7 @@ For a condensed version, use the [halogens revision notes](/resources/oxfordaqa-
 Then try the [practice questions](/resources/oxfordaqa-a-level-chemistry-group-7-17-the-halogens-practice/).
 Every 9620 topic is listed on the [course hub](/boards/oxfordaqa/a-level/chemistry/), while the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) has a box for each point. Take a free
-[10-minute diagnostic](/diagnostics/) to find weak spots.
+[short diagnostic](/diagnostics/) to find weak spots.
 
 Background you need: van der Waals forces from [shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/),
 oxidation states and half-equations from [oxidation, reduction and redox equations](/resources/oxfordaqa-a-level-chemistry-oxidation-reduction-and-redox-equations/),

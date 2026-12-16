@@ -197,7 +197,7 @@ Choose the best steel for (i) a kitchen sink and (ii) a car door panel. Give a r
 - [Chemistry of the atmosphere practice questions](/resources/aqa-gcse-chemistry-8462-chemistry-of-the-atmosphere-practice/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

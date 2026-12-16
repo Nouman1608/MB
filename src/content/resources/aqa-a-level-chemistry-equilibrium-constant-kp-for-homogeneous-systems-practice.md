@@ -173,7 +173,7 @@ Name the endothermic or exothermic direction and say which way the equilibrium s
 - Reread the worked examples in the [Kp study guide](/resources/aqa-a-level-chemistry-equilibrium-constant-kp-for-homogeneous-systems/).
 - Practise Kc and Le Chatelier questions in the [Kc practice set](/resources/aqa-a-level-chemistry-chemical-equilibria-le-chateliers-principle-and-kc-practice/).
 - See every topic on the [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/) and track progress on the [printable checklist](/checklists/aqa/a-level/chemistry/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -77,15 +77,16 @@ ENDCASE
 
 ## Operators
 
-- Arithmetic: `+`, `-`, `*`, `/`, and `^` for powers. `DIV` gives the whole-number part of a division and `MOD` gives the remainder. So 17 DIV 5 is 3 and 17 MOD 5 is 2. `MOD` is the standard way to test for even numbers (`Number MOD 2 = 0`).
+- Arithmetic: `+`, `-`, `*`, `/`, and `^` for powers.
+- `DIV` and `MOD` are library routines, written as functions with two parameters. `DIV` gives the whole-number part of a division and `MOD` gives the remainder. So `DIV(17, 5)` is 3 and `MOD(17, 5)` is 2. `MOD` is the standard way to test for even numbers (`MOD(Number, 2) = 0`). Writing `17 DIV 5` or `Number MOD 2` is not the syllabus form.
 - Comparison: `=`, `<>`, `<`, `>`, `<=`, `>=`.
 - Logical: `AND`, `OR`, `NOT`, used to combine conditions, as in `IF Age >= 11 AND Age <= 16 THEN`.
 
 Programs also use library routines supplied with the language, such as `ROUND(Value, 2)` to round to two decimal places and `RANDOM()` to generate a random number, so you do not have to write them yourself.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-programming-study-guide--01-prog-div-mod.webp" width="900" height="660" alt="Seventeen dots are shared into groups of five. There are three full groups of five dots and two dots left over. So 17 DIV 5 is 3 and 17 MOD 5 is 2, while 17 / 5 gives 3.4." loading="lazy">
-  <figcaption>DIV counts the full groups and MOD is what is left over: 17 DIV 5 = 3 and 17 MOD 5 = 2, whereas 17 / 5 = 3.4.</figcaption>
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-programming-study-guide--01-prog-div-mod.webp" width="900" height="660" alt="Seventeen dots are shared into groups of five. There are three full groups of five dots and two dots left over. So DIV(17, 5) is 3 and MOD(17, 5) is 2, while 17 / 5 gives 3.4." loading="lazy">
+  <figcaption>DIV counts the full groups and MOD is what is left over: DIV(17, 5) = 3 and MOD(17, 5) = 2, whereas 17 / 5 = 3.4. In the exam, write DIV and MOD as functions.</figcaption>
 </figure>
 
 
@@ -213,7 +214,8 @@ If the user types 14, then 0, then 7, the loop rejects the first two values beca
 - Using `=` where an assignment arrow is needed, or the reverse.
 - Off-by-one errors in `FOR` loops and in substring positions.
 - Using `AND` where `OR` is needed in a range check on the outside of a range, and the reverse.
-- Treating `/` and `DIV` as the same operation: 17 / 5 is 3.4, while 17 DIV 5 is 3.
+- Treating `/` and `DIV` as the same operation: 17 / 5 is 3.4, while `DIV(17, 5)` is 3.
+- Writing `DIV` and `MOD` between the numbers (`17 DIV 5`) instead of as functions (`DIV(17, 5)`).
 - Trying to use a procedure's result in an expression, or forgetting that a function must return a value.
 - Reading a file without testing for the end of the file.
 - Using a variable before giving it a value.
@@ -224,7 +226,7 @@ Questions on this topic are often "write", "complete" or "identify the error". R
 
 ## Check your understanding
 
-1. Give the result of 29 DIV 4 and 29 MOD 4. *7 and 1.*
+1. Give the result of `DIV(29, 4)` and `MOD(29, 4)`. *7 and 1.*
 2. Which data type should be used for a postcode and why? *STRING, because it contains letters and digits and is not used in calculations.*
 3. What is the difference between a WHILE loop and a REPEAT...UNTIL loop? *WHILE tests before each iteration so may not run at all; REPEAT tests after each iteration so runs at least once.*
 4. State the difference between a procedure and a function. *A function returns a value; a procedure does not.*
@@ -236,7 +238,7 @@ Questions on this topic are often "write", "complete" or "identify the error". R
 ## Frequently asked questions
 
 **What is the difference between DIV and MOD?**
-DIV gives the whole-number part of a division and MOD gives the remainder, so 17 DIV 5 is 3 and 17 MOD 5 is 2. The / operator gives 3.4.
+DIV gives the whole-number part of a division and MOD gives the remainder, so `DIV(17, 5)` is 3 and `MOD(17, 5)` is 2. The / operator gives 3.4. In Cambridge pseudocode both are library routines written as functions.
 
 **Can I answer IGCSE Computer Science programming questions in Python?**
 Practical questions can be answered in the language you have learned, with Python, Visual Basic and Java the usual choices, or in Cambridge pseudocode. The written paper itself uses pseudocode.

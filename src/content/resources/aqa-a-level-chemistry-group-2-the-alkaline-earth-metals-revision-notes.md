@@ -33,7 +33,7 @@ Paper 1, and A-level Paper 3 can test any content. For full explanations and wor
 When you are ready, test yourself with the [Group 2 practice questions](/resources/aqa-a-level-chemistry-group-2-the-alkaline-earth-metals-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) will show you where to start. The Period 3 versions of the same
+[free short diagnostics](/diagnostics/) will show you where to start. The Period 3 versions of the same
 trends are in the [periodicity revision notes](/resources/aqa-a-level-chemistry-periodicity-revision-notes/).
 
 ## 1. Key facts

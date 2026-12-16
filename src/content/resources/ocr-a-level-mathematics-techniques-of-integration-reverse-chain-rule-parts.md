@@ -256,7 +256,7 @@ Use A/(x − 1) + B/(x + 2) + C/(x + 2)². Putting x = 1 gives A = 1. Putting x 
 - Calling a trapezium-rule estimate an overestimate without checking whether the curve is concave or convex.
 - Treating the rectangle sums as the exact value rather than as bounds.
 
-Try the [free 10-minute diagnostics](/diagnostics/) to see which method to revise first.
+Try the [free short diagnostics](/diagnostics/) to see which method to revise first.
 
 ## Frequently asked questions
 

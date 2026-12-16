@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 These notes condense 3.3.16 Chromatography (subsection 3.3.16.1) from the OxfordAQA International AS and A-level Chemistry (9620) specification, Version 5.3, for International AS and A-level exams from May/June 2020 onwards. As International A2 content, the whole section is **International A-level only**. It is part of the organic content assessed in Unit 4, and Unit 5 can test any content.
 
-Full explanations and six worked examples are in the [chromatography study guide](/resources/oxfordaqa-a-level-chemistry-chromatography/). When you are ready to test yourself, use the [practice questions](/resources/oxfordaqa-a-level-chemistry-chromatography-practice/). For the rest of the course, use the [course hub](/boards/oxfordaqa/a-level/chemistry/) and [printable checklist](/checklists/oxfordaqa/a-level/chemistry/); a [free 10-minute diagnostic](/diagnostics/) points to your weakest topics.
+Full explanations and six worked examples are in the [chromatography study guide](/resources/oxfordaqa-a-level-chemistry-chromatography/). When you are ready to test yourself, use the [practice questions](/resources/oxfordaqa-a-level-chemistry-chromatography-practice/). For the rest of the course, use the [course hub](/boards/oxfordaqa/a-level/chemistry/) and [printable checklist](/checklists/oxfordaqa/a-level/chemistry/); a [free short diagnostic](/diagnostics/) points to your weakest topics.
 
 ## What the specification asks for
 

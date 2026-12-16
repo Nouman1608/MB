@@ -238,7 +238,7 @@ Give the amount and the direction for profit and, where asked, for the statement
 - [Revision notes](/resources/aqa-a-level-accounting-verification-of-accounting-records-revision-notes/) and [study guide](/resources/aqa-a-level-accounting-verification-of-accounting-records/).
 - Review [the double entry model](/resources/aqa-a-level-accounting-double-entry-model/).
 - Go back to the [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/) and [checklist](/checklists/aqa/a-level/accounting/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

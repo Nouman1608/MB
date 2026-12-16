@@ -29,7 +29,7 @@ This guide covers syllabus section 6.4 (Exchange rates), outcomes 6.4.1 to 6.4.5
 
 All countries, currencies and figures below are invented for illustration. They are not real statistics. Country A uses the kora and Country B uses the dalo.
 
-Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-floating-exchange-rates-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-floating-exchange-rates-practice/), the [aggregate demand and aggregate supply guide](/resources/cambridge-a-level-economics-aggregate-demand-and-aggregate-supply-analysis/), the [international economic issues practice set](/resources/a-level-economics-international-economic-issues-a-level-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-floating-exchange-rates-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-floating-exchange-rates-practice/), the [aggregate demand and aggregate supply guide](/resources/cambridge-a-level-economics-aggregate-demand-and-aggregate-supply-analysis/), the [international economic issues practice set](/resources/a-level-economics-international-economic-issues-a-level-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

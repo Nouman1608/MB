@@ -180,7 +180,7 @@ These questions cover statements P2.3g to P2.3j and P2.3n to P2.3o of Topic P2 F
 
 - Read the [revision notes](/resources/ocr-gcse-physics-gravity-weight-and-pressure-force-in-fluids-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-gravity-weight-and-pressure-force-in-fluids/).
 - Return to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off the [printable checklist](/checklists/ocr/gcse/physics/).
-- Try all free 10-minute diagnostics: [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics: [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

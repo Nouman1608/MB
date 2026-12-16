@@ -140,7 +140,7 @@ Revise first with the [study guide](/resources/ocr-gcse-mathematics-exact-calcul
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-exact-calculations-with-fractions-pi-and-surds-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-exact-calculations-with-fractions-pi-and-surds/)
 - Visit the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/)
-- Take one of the [free 10-minute diagnostics](/diagnostics/)
+- Take one of the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

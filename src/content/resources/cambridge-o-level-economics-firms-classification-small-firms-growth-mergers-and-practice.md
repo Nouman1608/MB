@@ -158,7 +158,7 @@ The questions below test topic 3.5, Firms, from the Cambridge O Level Economics 
 
 - Review the [revision notes](/resources/cambridge-o-level-economics-firms-classification-small-firms-growth-mergers-and-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-firms-classification-small-firms-growth-mergers-and/).
 - Go to the [course hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weak topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weak topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

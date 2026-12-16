@@ -146,6 +146,14 @@ if (Number.isNaN(asOf.getTime())) {
   problems++;
 } else {
   console.log(`  ✓ FX_RATES is ${ageDays} day(s) old (as of ${FX_RATE_ASOF_DATE}), within the ${FX_STALENESS_LIMIT_DAYS}-day limit.`);
+  // A warning, not a failure, in the last 30 days: every build and check run then says when
+  // the rates must be refreshed, before the limit stops the builds
+  const daysLeft = FX_STALENESS_LIMIT_DAYS - ageDays;
+  if (daysLeft <= 30) {
+    const deadline = new Date(asOf.getTime() + (FX_STALENESS_LIMIT_DAYS + 1) * 86400000).toISOString().slice(0, 10);
+    console.log(`  ⚠ Refresh FX_RATES within ${daysLeft} day(s): from ${deadline} this check fails and builds stop.`);
+    console.log(`    Re-fetch current rates from ${FX_RATE_SOURCE} and update src/data/fx-policy.ts.`);
+  }
 }
 
 // --- [2b] Rounding-rule consistency between pricing.ts and fx-policy.ts ---
@@ -331,6 +339,32 @@ if (!regionPakistan) {
       } else {
         console.log(`  ✓ REGION_PRICING ${row.region} (${row.currency}) ${tierLabel}: published ${published}, FX_RATES implies ${implied} (${diffPercent.toFixed(1)}% drift, indicative)`);
       }
+    }
+  }
+}
+
+// --- [2h] Audit 4.2.8: KWD/BHD/OMR prices are in quarters ------------------
+// A converted figure such as 3.773 KWD reads as calculator output, not a
+// price. Every fee in a three-decimal currency is a whole number of quarters
+// (0.250), so the 8- and 12-class examples are whole numbers too. When the
+// rates are refreshed, round each new conversion to the nearest quarter.
+console.log('\n[2h] KWD, BHD and OMR fees are rounded to the nearest quarter (0.250)');
+{
+  const isQuarter = (/** @type {number} */ n) => Math.abs(n * 4 - Math.round(n * 4)) < 1e-9;
+  /** @type {{ label: string, currency: string, amounts: number[] }[]} */
+  const checks = [];
+  for (const row of REGION_PRICING) checks.push({ label: `REGION_PRICING ${row.region}`, currency: row.currency, amounts: [row.igcse, row.aLevel] });
+  for (const row of ONE_TO_ONE_PRICING) checks.push({ label: `ONE_TO_ONE_PRICING ${row.region}`, currency: row.currency, amounts: [row.igcse, row.aLevel] });
+  for (const row of IB_CONVERSIONS) checks.push({ label: `IB_CONVERSIONS ${row.region}`, currency: row.currency, amounts: [row.perClass] });
+  for (const row of ONE_TO_ONE_ONLY_CONVERSIONS) checks.push({ label: `ONE_TO_ONE_ONLY_CONVERSIONS ${row.region}`, currency: row.currency, amounts: [row.perClass] });
+  for (const { label, currency, amounts } of checks) {
+    if (!THREE_DECIMAL_CURRENCIES.has(currency)) continue;
+    const bad = amounts.filter((n) => !isQuarter(n));
+    if (bad.length) {
+      console.log(`  ✗ ${label} (${currency}): ${bad.join(', ')} -- round to the nearest 0.250.`);
+      problems++;
+    } else {
+      console.log(`  ✓ ${label} (${currency}): ${amounts.map((n) => n.toFixed(3)).join(', ')}`);
     }
   }
 }

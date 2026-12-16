@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 
 This study guide teaches Topic 5, **Probability** (specification references P1 to P9), of the AQA GCSE Mathematics (8300) specification, for teaching from September 2015 with exams from May/June 2017 (version 1.0). Probability can be tested on any of the three papers at Foundation or Higher tier. P1 to P8 are for both tiers; P9, conditional probability, is Higher tier only and is labelled where it appears. Exams run every May/June and November.
 
-Use it with the [Probability revision notes](/resources/aqa-gcse-maths-8300-probability-revision-notes/) and the [Probability practice questions](/resources/aqa-gcse-maths-8300-probability-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free 10-minute diagnostics](/diagnostics/) show where to start.
+Use it with the [Probability revision notes](/resources/aqa-gcse-maths-8300-probability-revision-notes/) and the [Probability practice questions](/resources/aqa-gcse-maths-8300-probability-practice/). The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/), the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement, and the [free short diagnostics](/diagnostics/) show where to start.
 
 ## What this topic covers
 

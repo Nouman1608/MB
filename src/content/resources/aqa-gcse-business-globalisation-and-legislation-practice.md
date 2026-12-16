@@ -106,7 +106,7 @@ These questions cover AQA GCSE Business (8132) sections 3.2.4 Globalisation and 
 - [Study guide](/resources/aqa-gcse-business-globalisation-and-legislation/)
 - [AQA GCSE Business course hub](/boards/aqa/gcse/business/)
 - [Printable checklist](/checklists/aqa/gcse/business/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

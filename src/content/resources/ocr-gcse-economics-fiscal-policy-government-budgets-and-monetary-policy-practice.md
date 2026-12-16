@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 3.5 (Fiscal policy) and 3.6 (Monetary policy) of the OCR GCSE (9-1) Economics (J205) specification, Version 2.0 (June 2026). The course is not tiered. All data are invented: Island C, Country D and the markets are fictional, and "cu" means currency units.
 
-Links: [study guide](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy/) | [revision notes](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-revision-notes/) | [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) | [printable checklist](/checklists/ocr/gcse/economics/) | [free 10-minute diagnostics](/diagnostics/)
+Links: [study guide](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy/) | [revision notes](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-revision-notes/) | [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) | [printable checklist](/checklists/ocr/gcse/economics/) | [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -162,7 +162,7 @@ No. Savers earn less interest when rates fall, so they lose out, while borrowers
 
 - Read the [study guide](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy/) and [revision notes](/resources/ocr-gcse-economics-fiscal-policy-government-budgets-and-monetary-policy-revision-notes/).
 - Check progress against the [checklist](/checklists/ocr/gcse/economics/) and the [course hub](/boards/ocr/gcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial classes](/trial/).
 
 ## Official syllabus

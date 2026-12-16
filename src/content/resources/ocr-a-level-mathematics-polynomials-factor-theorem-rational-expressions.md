@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide follows the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), and covers content references 1.02j, 1.02k, 1.02y and 1.02z in Algebra and functions. It teaches polynomial manipulation, the factor theorem, algebraic division, rational expressions, partial fractions and the use of functions in modelling. Pure Mathematics is examined in Papers 1, 2 and 3 of the A Level. Content is labelled Stage 1 (common with AS) or A Level only (Stage 2), as the specification marks it.
 
-Links: [course hub](/boards/ocr/a-level/mathematics/) | [printable checklist](/checklists/ocr/a-level/mathematics/) | [revision notes](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-revision-notes/) | [practice questions](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-practice/) | [free 10-minute diagnostics](/diagnostics/) | [Pure Mathematics overview](/resources/ocr-a-level-mathematics-pure-mathematics/)
+Links: [course hub](/boards/ocr/a-level/mathematics/) | [printable checklist](/checklists/ocr/a-level/mathematics/) | [revision notes](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-revision-notes/) | [practice questions](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-practice/) | [free short diagnostics](/diagnostics/) | [Pure Mathematics overview](/resources/ocr-a-level-mathematics-pure-mathematics/)
 
 ## What this unit covers
 

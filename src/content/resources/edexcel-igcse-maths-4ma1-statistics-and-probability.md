@@ -36,7 +36,7 @@ This study guide teaches topic 6, Statistics and probability, of the Pearson Ede
 
 Each tier sits two 2-hour papers of 100 marks (1F and 2F, or 1H and 2H), each worth 50% of the qualification. A calculator may be used on every paper. No statistics or probability formula is printed on the formulae sheet, so learn the ones below.
 
-See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-statistics-and-probability-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this topic covers
 

@@ -198,7 +198,7 @@ Show that all four angles are right angles, for example using gradients multiply
 - Relearn any method in the [study guide](/resources/aqa-a-level-mathematics-coordinate-geometry-in-the-plane/).
 - Practise the discriminant with [quadratics practice](/resources/a-level-aqa-mathematics-quadratics-practice/) and parametric gradients with [differentiation practice](/resources/aqa-a-level-mathematics-differentiation-practice/).
 - See all 7357 pages on the [course hub](/boards/aqa/a-level/mathematics/) and tick off the [checklist](/checklists/aqa/a-level/mathematics/).
-- Try one of the [all free 10-minute diagnostics](/diagnostics/).
+- Try one of the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

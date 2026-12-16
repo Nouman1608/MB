@@ -183,7 +183,7 @@ An older classification, based on observable features, placed X and Y in one gen
 
 - Revise with the [revision notes](/resources/ocr-a-level-biology-classification-and-taxonomy-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-classification-and-taxonomy/).
 - See the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/) to find other gaps.
+- Try [all free short diagnostics](/diagnostics/) to find other gaps.
 - [Book a free trial class](/trial/) for help from a teacher.
 
 ## Frequently asked questions

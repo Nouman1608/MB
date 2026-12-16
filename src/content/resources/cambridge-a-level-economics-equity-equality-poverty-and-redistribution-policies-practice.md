@@ -133,7 +133,7 @@ These questions cover section 8.2 (Equity and redistribution of income and wealt
 - Revise with the [revision notes](/resources/cambridge-a-level-economics-equity-equality-poverty-and-redistribution-policies-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-a-level-economics-equity-equality-poverty-and-redistribution-policies/).
 - Tick off topics on the [printable checklist](/checklists/cambridge/a-level/economics/) and see the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

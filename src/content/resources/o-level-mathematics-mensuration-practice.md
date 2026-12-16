@@ -171,7 +171,7 @@ Rounding in the middle of a multi-step problem can change the final third signif
 - [Mensuration revision notes](/resources/o-level-mathematics-mensuration-revision-notes/)
 - [O Level Mathematics hub](/boards/cambridge/o-level/mathematics/)
 - [Printable 4024 checklist](/checklists/cambridge/o-level/mathematics/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

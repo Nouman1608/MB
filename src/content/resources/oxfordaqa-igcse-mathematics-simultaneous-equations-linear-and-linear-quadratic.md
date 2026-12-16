@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This study guide covers statement A21 in section 3.2.3 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). The specification lists Core content and Extension content in two columns, and states that all content can be assessed on the Extension tier papers, so Core content is also Extension content. Solving one linear and one quadratic equation together is **Extension only**. Everything else here is Core.
 
-Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-practice/), the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and [all free 10-minute diagnostics](/diagnostics/). For the algebra skills used here, see [algebra notation and manipulation](/resources/igcse-oxfordaqa-mathematics-algebra-notation-and-manipulation/).
+Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-practice/), the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) and [all free short diagnostics](/diagnostics/). For the algebra skills used here, see [algebra notation and manipulation](/resources/igcse-oxfordaqa-mathematics-algebra-notation-and-manipulation/).
 
 ## What this unit covers
 

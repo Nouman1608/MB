@@ -115,7 +115,7 @@ When the Prophet (pbuh) later called people to Islam, the Quraysh could not accu
 
 ## Exam technique
 
-**Give** or **name** questions ask for a person, place or title (Halimah, Busra, al-Amin). **Explain** questions need the person's role plus its effect. In a 12-mark question on 68:4, use "you [O Muhammad] are of a great moral character" and support it with events: the Black Stone, the trading journey and his honesty with Khadija's (RA) goods. Evaluate whether his early life shows that he was prepared for his mission, noting that Muslims believe revelation, not character alone, made him a prophet.
+**Give** or **name** questions ask for a person, place or title (Halimah, Busra, al-Amin). **Explain** questions need the person's role plus its effect. In a 12-mark question on 68:4, use "you [O Muhammad] are of a great moral character" and support it with events: the Black Stone, the trading journey and his honesty with Khadija's (RA) goods. Then explain why this is significant for Muslims: his character made people trust him and his message, and it is a model for their own conduct, while Muslims believe revelation, not character alone, made him a prophet.
 
 ## Related pages
 

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This set covers **3.2.2 Absorption and activity based costing** of the OxfordAQA International AS and A-level Accounting (9615) specification, Version 1.2, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. All of it is **International A-level only** and is assessed on Paper 4: Accounting for analysis and decision making. All amounts are dollars and every business is invented.
 
-Before you start: [study guide](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing/) · [revision notes](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [free 10-minute diagnostics](/diagnostics/) · [marginal costing practice](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/)
+Before you start: [study guide](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing/) · [revision notes](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/accounting/) · [printable checklist](/checklists/oxfordaqa/a-level/accounting/) · [free short diagnostics](/diagnostics/) · [marginal costing practice](/resources/oxfordaqa-a-level-accounting-marginal-costing-practice/)
 
 ## Questions
 
@@ -209,7 +209,7 @@ Revenue [1]; variable cost of sales 216,200 [1]; contribution 235,000 [1]; profi
 - [Study guide](/resources/oxfordaqa-a-level-accounting-absorption-and-activity-based-costing/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -242,7 +242,7 @@ not explain why an endothermic change happens.
 - [Energetics study guide](/resources/oxfordaqa-a-level-chemistry-energetics/)
 - [OxfordAQA A-level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

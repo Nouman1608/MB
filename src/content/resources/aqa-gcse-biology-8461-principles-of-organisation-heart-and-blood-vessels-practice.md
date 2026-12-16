@@ -268,7 +268,7 @@ Forgetting to convert units before dividing, such as mm to µm or dm³ to cm³, 
 - [Enzymes and the Digestive System study guide](/resources/gcse-aqa-biology-enzymes-and-the-digestive-system/)
 - [AQA GCSE Biology course hub](/boards/aqa/gcse/biology/)
 - [Printable AQA GCSE Biology checklist](/checklists/aqa/gcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

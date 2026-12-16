@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These revision notes condense statement A21 in section 3.2.3 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). Core content is also assessable at Extension. Solving a linear equation with a quadratic one is **Extension only**. For full explanations, read the [study guide](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic/), then test yourself with the [practice questions](/resources/oxfordaqa-igcse-mathematics-simultaneous-equations-linear-and-linear-quadratic-practice/).
 
-Also useful: the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/), [algebra manipulation revision notes](/resources/oxfordaqa-igcse-mathematics-algebra-manipulation-revision-notes/) and [all free 10-minute diagnostics](/diagnostics/).
+Also useful: the [course hub](/boards/oxfordaqa/igcse/mathematics/), the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/), [algebra manipulation revision notes](/resources/oxfordaqa-igcse-mathematics-algebra-manipulation-revision-notes/) and [all free short diagnostics](/diagnostics/).
 
 ## Key ideas
 

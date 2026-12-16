@@ -172,7 +172,7 @@ For Group A, an estimate of the mean is 34.6, of the standard deviation is 10.4 
 
 - Review the [revision notes](/resources/cambridge-o-level-statistics-range-interquartile-range-variance-and-standard-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-range-interquartile-range-variance-and-standard/).
 - Visit the [course page](/boards/cambridge/o-level/statistics/) and tick off the [checklist](/checklists/cambridge/o-level/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

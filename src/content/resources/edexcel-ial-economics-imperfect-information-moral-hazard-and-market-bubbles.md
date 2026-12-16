@@ -29,7 +29,7 @@ This study guide is aligned to the Pearson Edexcel International Advanced Subsid
 
 All countries, firms and figures below are invented for practice. Do not quote them as real data.
 
-Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-imperfect-information-moral-hazard-and-market-bubbles-revision-notes/), the [practice set](/resources/edexcel-ial-economics-imperfect-information-moral-hazard-and-market-bubbles-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Edexcel economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/), the [revision notes](/resources/edexcel-ial-economics-imperfect-information-moral-hazard-and-market-bubbles-revision-notes/), the [practice set](/resources/edexcel-ial-economics-imperfect-information-moral-hazard-and-market-bubbles-practice/), the wider [Unit 1 guide](/resources/a-level-edexcel-economics-markets-in-action/) and our [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

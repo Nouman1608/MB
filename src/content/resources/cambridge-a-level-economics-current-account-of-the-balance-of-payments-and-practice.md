@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 6.3 and 6.5 (outcomes 6.3.1 to 6.3.4 and 6.5.1 to 6.5.2) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is AS Level content, assumed knowledge for A Level Papers 3 and 4. All countries and figures are invented, and money is in billions of currency units (bn cu) unless stated. Read the [study guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [revision notes](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and-revision-notes/) first. Course pages: [hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/). To find weak spots, use the [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 6.3 and 6.5 (outcomes 6.3.1 to 6.3.4 and 6.5.1 to 6.5.2) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is AS Level content, assumed knowledge for A Level Papers 3 and 4. All countries and figures are invented, and money is in billions of currency units (bn cu) unless stated. Read the [study guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [revision notes](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and-revision-notes/) first. Course pages: [hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/). To find weak spots, use the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ These questions cover sections 6.3 and 6.5 (outcomes 6.3.1 to 6.3.4 and 6.5.1 to
 - Review the [revision notes](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Try the [international economic issues practice set](/resources/a-level-economics-international-economic-issues-a-level-practice/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

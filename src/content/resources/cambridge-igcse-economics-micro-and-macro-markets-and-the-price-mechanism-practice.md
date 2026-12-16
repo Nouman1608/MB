@@ -156,7 +156,7 @@ This set tests sections 2.1 and 2.2 of the Cambridge IGCSE Economics 0455 syllab
 
 - Re-read the [revision notes](/resources/cambridge-igcse-economics-micro-and-macro-markets-and-the-price-mechanism-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-micro-and-macro-markets-and-the-price-mechanism/).
 - Tick off what you have covered on the [printable checklist](/checklists/cambridge/igcse/economics/) and see the [course hub](/boards/cambridge/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

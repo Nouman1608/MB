@@ -153,7 +153,7 @@ The mean number of visits is 2.8.
 - Read the [study guide](/resources/cambridge-igcse-statistics-standard-deviation-and-choosing-a-measure-of-dispersion/) again for the worked examples.
 - Use the [revision notes](/resources/cambridge-igcse-statistics-standard-deviation-and-choosing-a-measure-of-dispersion-revision-notes/) to memorise both formulae.
 - Open the [Cambridge IGCSE Statistics course page](/boards/cambridge/igcse/statistics/) and the [syllabus checklist](/checklists/cambridge/igcse/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) for help with this topic.
 
 ## Frequently asked questions

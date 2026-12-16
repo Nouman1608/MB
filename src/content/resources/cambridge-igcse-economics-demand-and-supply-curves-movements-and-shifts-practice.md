@@ -193,7 +193,7 @@ Read the [study guide](/resources/cambridge-igcse-economics-demand-and-supply-cu
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-demand-and-supply-curves-movements-and-shifts-revision-notes/) and [study guide](/resources/cambridge-igcse-economics-demand-and-supply-curves-movements-and-shifts/).
 - Open the course hub, [Cambridge IGCSE Economics](/boards/cambridge/igcse/economics/), and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Check where you stand with the [free 10-minute diagnostics](/diagnostics/).
+- Check where you stand with the [free short diagnostics](/diagnostics/).
 - Or [book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes condense Pearson Edexcel International Advanced Level Mathematics (YMA01), Unit M2 section 1, topics 1.1 to 1.4, from the *Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics* specification, Issue 3, April 2019. M2 is listed as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. For full explanations and longer worked examples, read the [study guide](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using/). Then try the [practice questions](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using-practice/).
 
-Also useful: the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+Also useful: the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## 1.1 Vertical motion: key facts
 

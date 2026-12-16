@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover the first part of content area P2.1 (Algebra and functions) in the OxfordAQA *International AS and A-level Mathematics* specification, Version 5.2: functions, domain and range, composite and inverse functions, and the modulus. This content is in International A-level (A2) Unit P2 (Pure Maths) and is not examined at International AS.
 
-Explanations are in the [study guide](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-revision-notes/). See the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Explanations are in the [study guide](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-revision-notes/). See the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -153,7 +153,7 @@ Explanations are in the [study guide](/resources/oxfordaqa-a-level-mathematics-f
 * Revisit the [revision notes](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions-revision-notes/) for the methods and the quick self-test.
 * Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-functions-domain-range-composite-and-inverse-functions/) for any worked example you found hard.
 * Go to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-* Try all [free 10-minute diagnostics](/diagnostics/).
+* Try all [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

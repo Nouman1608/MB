@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This study guide covers section 3.3.2, The electromagnetic spectrum (statements a to m), of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. The qualification is untiered. Some statements in 3.3.2 are for the full Physics award only (marked P in the specification): the extra detail on emission in statement d, and statements e and f on black-body radiation. They are included below. The wave equation used in the calculations comes from section 3.3.1.
 
-Use it with the [revision notes](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-practice/). Course pages: the [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-revision-notes/) and the [practice questions](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-practice/). Course pages: the [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

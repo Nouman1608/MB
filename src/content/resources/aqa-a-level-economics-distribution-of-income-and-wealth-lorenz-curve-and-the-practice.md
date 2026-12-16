@@ -170,7 +170,7 @@ Not necessarily in absolute terms. A lower Gini shows the distribution is more e
 
 - Recap with the [revision notes](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the-revision-notes/) or the [study guide](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

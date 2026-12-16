@@ -149,7 +149,7 @@ No. State the problem and link it to objectives, conduct and performance, but al
 - Review the [revision notes](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-market-structures-and-the-objectives-of-firms/).
 - Practise wider microeconomics with the [microeconomics practice set](/resources/aqa-a-level-economics-microeconomics-practice/).
 - Tick off progress on the [printable checklist](/checklists/aqa/a-level/economics/) and see the [course hub](/boards/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - To have a teacher mark your working, [book a free trial class](/trial/).
 
 ## Official syllabus

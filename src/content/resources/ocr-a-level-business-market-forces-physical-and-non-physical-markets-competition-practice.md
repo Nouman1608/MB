@@ -140,7 +140,7 @@ Naming all three levels is only the start. The judgement must say which level ma
 
 - Review with the [revision notes](/resources/ocr-a-level-business-market-forces-physical-and-non-physical-markets-competition-revision-notes/) and the [study guide](/resources/ocr-a-level-business-market-forces-physical-and-non-physical-markets-competition/).
 - Go to the [OCR A Level Business hub](/boards/ocr/a-level/business/) and the [printable checklist](/checklists/ocr/a-level/business/).
-- Try the free [10-minute diagnostics](/diagnostics/).
+- Try the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

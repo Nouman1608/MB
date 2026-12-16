@@ -221,4 +221,4 @@ An answer that explains a range of points, reasons about their implications and 
 - Describing a ritual without saying why it matters.
 - Giving two rituals from the same tradition when the question asks for differences.
 - Naming the wrong angel for a role.
-- In the 12-mark questions, ignoring counter-arguments such as intercession, or not quoting the passage.
+- In the 12-mark questions, making only one point of significance or not quoting the passage.

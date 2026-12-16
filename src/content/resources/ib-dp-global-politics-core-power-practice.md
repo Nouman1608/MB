@@ -147,7 +147,7 @@ Learn the content first in the [study guide](/resources/ib-dp-global-politics-co
 - [Study guide for this unit](/resources/ib-dp-global-politics-core-power/)
 - [IB DP Global Politics course hub](/boards/ib/ib-dp/global-politics/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/global-politics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

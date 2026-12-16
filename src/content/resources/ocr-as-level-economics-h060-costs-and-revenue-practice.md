@@ -158,4 +158,4 @@ Fixed costs must be paid whatever price is chosen, so the profit-maximising pric
 
 - Re-read the [costs and revenue study guide](/resources/ocr-as-level-economics-h060-costs-and-revenue/).
 - Recap with the [costs and revenue revision notes](/resources/ocr-as-level-economics-h060-costs-and-revenue-revision-notes/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).

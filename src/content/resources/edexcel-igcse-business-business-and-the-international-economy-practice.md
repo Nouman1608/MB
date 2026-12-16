@@ -139,7 +139,7 @@ These questions cover Topic 1, section 1.5 "Business and the international econo
 
 - Revise with the [revision notes](/resources/edexcel-igcse-business-business-and-the-international-economy-revision-notes/) and the [study guide](/resources/edexcel-igcse-business-business-and-the-international-economy/).
 - Go to the [4BS1 Business hub](/boards/edexcel/igcse/business/) or the [printable checklist](/checklists/edexcel/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

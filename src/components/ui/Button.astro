@@ -41,4 +41,5 @@ const variants = {
 const cls = `${base} ${sizes[size]} ${variants[variant]} ${className}`;
 const Tag = href ? 'a' : 'button';
 ---
-<Tag class={cls} href={href} type={href ? undefined : type} {...rest}><slot /></Tag>
+{/* data-button: printouts leave buttons off paper, links styled as buttons included (global.css). */}
+<Tag class={cls} href={href} type={href ? undefined : type} data-button {...rest}><slot /></Tag>

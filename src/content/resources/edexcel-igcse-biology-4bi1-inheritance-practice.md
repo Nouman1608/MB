@@ -213,7 +213,7 @@ The mean difference for identical twins is 1.8 cm.
 - Re-read the [Inheritance study guide](/resources/edexcel-igcse-biology-4bi1-inheritance/)
 - Back to the [Edexcel IGCSE Biology hub](/boards/edexcel/igcse/biology/)
 - Tick off points on the [printable checklist](/checklists/edexcel/igcse/biology/)
-- Browse [all free 10-minute diagnostics](/diagnostics/)
+- Browse [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

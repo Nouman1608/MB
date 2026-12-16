@@ -199,7 +199,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-mathematics-graphs-of-quadratic-
 - Read the [revision notes](/resources/oxfordaqa-igcse-mathematics-graphs-of-quadratic-cubic-reciprocal-exponential-and-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-mathematics-graphs-of-quadratic-cubic-reciprocal-exponential-and/) for any question you could not start.
 - Return to the [course hub](/boards/oxfordaqa/igcse/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

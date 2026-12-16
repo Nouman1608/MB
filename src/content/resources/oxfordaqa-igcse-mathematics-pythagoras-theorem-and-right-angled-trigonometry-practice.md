@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover statement G19 in section 3.3.2 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1: Pythagoras' theorem and the sine, cosine and tangent ratios in right-angled triangles. Questions 1 to 9 are Core content in 2D figures. Questions 10 and 11 are marked **(Extension only)** because they use 3D figures. All content can be assessed on the Extension papers. Unless told otherwise, round lengths to 3 significant figures and give angles correct to 1 decimal place. A scientific calculator is allowed on every paper.
 
-The [study guide](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry/) and [revision notes](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry-revision-notes/) cover the method. The [course hub](/boards/oxfordaqa/igcse/mathematics/) and [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) show the wider course, and the [free 10-minute diagnostics](/diagnostics/) are a quick check on where you stand.
+The [study guide](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry/) and [revision notes](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry-revision-notes/) cover the method. The [course hub](/boards/oxfordaqa/igcse/mathematics/) and [printable checklist](/checklists/oxfordaqa/igcse/mathematics/) show the wider course, and the [free short diagnostics](/diagnostics/) are a quick check on where you stand.
 
 ## Questions
 
@@ -134,7 +134,7 @@ The [study guide](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-
 - Go back to the [revision notes](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry-revision-notes/) for the one-page methods.
 - Reread the [study guide](/resources/oxfordaqa-igcse-mathematics-pythagoras-theorem-and-right-angled-trigonometry/) for any question you could not start.
 - See the [OxfordAQA IGCSE Mathematics hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Try the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Frequently asked questions

@@ -33,7 +33,7 @@ production and labour budgets "will be assessed at A-level", so those parts are 
 
 Useful pages: the [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/), the
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/) and the free
-[10-minute diagnostics](/diagnostics/). After this guide, use the
+[short diagnostics](/diagnostics/). After this guide, use the
 [revision notes](/resources/oxfordaqa-a-level-accounting-budgeting-revision-notes/) and the
 [practice questions](/resources/oxfordaqa-a-level-accounting-budgeting-practice/). Budgeted statements use
 the layouts from [preparing sole trader financial statements](/resources/oxfordaqa-a-level-accounting-preparation-of-financial-statements-of-sole/),

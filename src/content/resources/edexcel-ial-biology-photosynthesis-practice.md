@@ -136,7 +136,7 @@ These questions cover statements 5.1 to 5.8 (photosynthesis, including Core Prac
 - [Study guide](/resources/edexcel-ial-biology-photosynthesis/)
 - [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/)
 - [Printable checklist](/checklists/edexcel/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

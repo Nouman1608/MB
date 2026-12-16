@@ -70,7 +70,7 @@ import Container from '../../components/layout/Container.astro';
       <form id="sd-key-form" class="mb-6 flex max-w-[68ch] flex-wrap items-end gap-3" autocomplete="off">
         <div>
           <label for="sd-key" class="mb-1 block text-small font-medium text-navy-900 leading-[1.43]">Admin key</label>
-          <input id="sd-key" type="password" class="rounded-lg border border-rule px-3 py-2 text-small leading-[1.43]" aria-describedby="sd-key-help" />
+          <input id="sd-key" type="password" class="rounded-lg border border-field px-3 py-2 text-small leading-[1.43]" aria-describedby="sd-key-help" />
         </div>
         <button type="submit" class="rounded-lg border border-rule px-4 py-2 text-small font-medium text-navy-900 leading-[1.43]">Unlock</button>
         <p id="sd-key-help" class="w-full text-label text-ink-mute leading-[1.333]">The key is the ADMIN_API_KEY secret on the mb Worker. It is kept only for this browser tab.</p>
@@ -167,9 +167,10 @@ import Container from '../../components/layout/Container.astro';
       </div>
 
       <p class="mt-8 max-w-measure text-label text-ink-mute leading-[1.333]">
-        Row caps and window sizes (per-run: last 7 days re-fetched, up to 1,000 rows/day/dimension) are
-        documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap, not a claim of
-        exhaustive coverage — see that file for why the caps were set where they are.
+        Row caps and window sizes (per-run: last 7 days re-fetched, in pages of 1,000 rows, up to 5,000
+        rows/day/dimension) are documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap,
+        not a claim of exhaustive coverage: the refresh log notes any day that reached it — see that file for
+        why the caps were set where they are.
       </p>
     </Container>
   </Section>

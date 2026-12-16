@@ -191,7 +191,7 @@ Identify the EVS of each stakeholder and justify each with evidence from their w
 - Re-read the [study guide](/resources/ib-dp-ess-foundation-perspectives-systems-sustainability/).
 - Visit the [ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/).
 - Tick off topics on the [printable checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

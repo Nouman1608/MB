@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover OCR GCSE (9-1) Gateway Science Biology A (J247), Version 4.0 (August 2026), topic B6.1, B6.1a to B6.1d. Questions 11 and 12 test B6.1d, which is printed in bold in the specification and is **Higher Tier only**. All other questions suit both tiers.
 
-Links: [study guide](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on/), [revision notes](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on/), [revision notes](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -164,7 +164,7 @@ Links: [study guide](/resources/ocr-gcse-biology-field-investigations-biodiversi
 
 - Review the [revision notes](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-field-investigations-biodiversity-and-human-impact-on/).
 - Return to the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

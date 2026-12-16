@@ -29,7 +29,7 @@ This guide covers syllabus section 11.2 (Exchange rates), outcomes 11.2.1 to 11.
 
 All countries, currencies and figures are invented for illustration and are not real statistics. Country M uses the mira and Country N uses the nol. Floating rates, depreciation and appreciation are AS content, covered in the [floating exchange rates guide](/resources/cambridge-a-level-economics-floating-exchange-rates/). Read that first if the demand and supply diagram for a currency is unfamiliar.
 
-Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-practice/), the [current account guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-practice/), the [current account guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

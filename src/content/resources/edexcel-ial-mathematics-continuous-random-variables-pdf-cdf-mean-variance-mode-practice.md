@@ -186,7 +186,7 @@ Continuous random variables are section 2 (topics 2.1 to 2.5) of Unit S2 in Pear
 
 - Revise from the [revision notes](/resources/edexcel-ial-mathematics-continuous-random-variables-pdf-cdf-mean-variance-mode-revision-notes/).
 - Tick off the unit on the [printable checklist](/checklists/edexcel/a-level/mathematics/) and see the [course hub](/boards/edexcel/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with any of this.
 
 ## Official syllabus

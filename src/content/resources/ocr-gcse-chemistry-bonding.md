@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 This study guide teaches sub-topic **C2.2 Bonding** (statements C2.2a to C2.2i, plus the mathematical learning outcomes CM2.2i to CM2.2iii) from Topic C2 of the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification, Version 4.0 (August 2026), for first assessment in 2018. None of the C2.2 statements is Higher Tier only, so all of it is assessed on both tiers. The specification says Paper 1 (Foundation) and Paper 3 (Higher) assess Topics C1–C3 and C7, and Papers 2 and 4 assume knowledge of C1–C3.
 
-Use it with the [Bonding revision notes](/resources/ocr-gcse-chemistry-bonding-revision-notes/) and the [Bonding practice questions](/resources/ocr-gcse-chemistry-bonding-practice/). For the full course, see the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [printable J248 checklist](/checklists/ocr/gcse/chemistry/). To find your weak spots first, take a free [10-minute diagnostic](/diagnostics/).
+Use it with the [Bonding revision notes](/resources/ocr-gcse-chemistry-bonding-revision-notes/) and the [Bonding practice questions](/resources/ocr-gcse-chemistry-bonding-practice/). For the full course, see the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [printable J248 checklist](/checklists/ocr/gcse/chemistry/). To find your weak spots first, take a free [short diagnostic](/diagnostics/).
 
 ## What this sub-topic covers
 

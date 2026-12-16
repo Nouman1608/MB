@@ -144,7 +144,7 @@ Links: the [study guide](/resources/ib-dp-physics-electric-charge-coulombs-law-e
 - Review with the [revision notes](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic-revision-notes/).
 - Reread the [study guide](/resources/ib-dp-physics-electric-charge-coulombs-law-electric-and-magnetic/).
 - Go to the [IB DP Physics course hub](/boards/ib/ib-dp/physics/) and tick off the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weak spots.
+- Try the [free short diagnostics](/diagnostics/) to find your weak spots.
 - Or [book a free trial class](/trial/).
 
 ## Frequently asked questions

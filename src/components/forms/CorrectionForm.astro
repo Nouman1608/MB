@@ -21,6 +21,7 @@
  * still fill it in by hand, and can correct it if the guess is wrong.
  */
 import FormField from './FormField.astro';
+import Button from '../ui/Button.astro';
 import Input from './Input.astro';
 import Select from './Select.astro';
 import Textarea from './Textarea.astro';
@@ -87,7 +88,7 @@ const ISSUE_TYPES = [
   </p>
 
   <div class="sm:col-span-2">
-    <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Send correction</button>
+    <Button type="submit" variant="primary" class="disabled:opacity-60">Send correction</Button>
     <p class="m-0 mt-3 text-label text-ink-mute">
       Prefer email? Write to <a href={mailto} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>.
     </p>

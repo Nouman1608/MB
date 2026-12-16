@@ -148,7 +148,7 @@ These questions cover section 3.9 of the AQA AS and A-level Business specificati
 
 - Recap with the [revision notes](/resources/aqa-a-level-business-strategic-methods-how-to-pursue-strategies-revision-notes/) and the [study guide](/resources/aqa-a-level-business-strategic-methods-how-to-pursue-strategies/).
 - Visit the [A-level Business hub](/boards/aqa/a-level/business/) and tick off topics on the [printable checklist](/checklists/aqa/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

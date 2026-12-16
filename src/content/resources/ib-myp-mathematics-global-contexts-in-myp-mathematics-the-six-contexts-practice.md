@@ -170,7 +170,7 @@ When the groups being compared are different sizes, compare a rate such as cost 
 
 - Re-read the [revision notes](/resources/ib-myp-mathematics-global-contexts-in-myp-mathematics-the-six-contexts-revision-notes/) and the [study guide](/resources/ib-myp-mathematics-global-contexts-in-myp-mathematics-the-six-contexts/).
 - Go to the [MYP mathematics hub](/boards/ib/ib-myp/mathematics/) and tick off topics on the [printable checklist](/checklists/ib/ib-myp/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take any of the [free short diagnostics](/diagnostics/) to find weak spots.
 - Practise criterion D with [criteria in practice](/resources/ib-myp-mathematics-criteria-in-practice/).
 - [Book a free trial class](/trial/).
 

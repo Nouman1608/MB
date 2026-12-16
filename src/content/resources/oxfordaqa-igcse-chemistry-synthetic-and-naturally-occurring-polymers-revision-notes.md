@@ -251,7 +251,7 @@ Cornstarch comes from plants, so it is renewable; most synthetic polymers come f
 - [Intermolecular forces: bonding and structure notes](/resources/oxfordaqa-igcse-chemistry-bonding-structure-and-properties-revision-notes/) for intermolecular forces
 - [Relative formula mass and moles: quantitative notes](/resources/oxfordaqa-igcse-chemistry-quantitative-revision-notes/)
 - [Carbon compounds as fuels](/resources/oxfordaqa-igcse-chemistry-carbon-compounds-as-fuels/) for cracking and alkenes
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

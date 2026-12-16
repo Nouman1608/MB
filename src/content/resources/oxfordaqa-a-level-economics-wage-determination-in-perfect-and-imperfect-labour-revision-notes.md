@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 These notes cover OxfordAQA International AS and A-level Economics (9640), specification version 1.2, sections 3.3.4.3 (perfectly competitive labour markets) and 3.3.4.4 (imperfectly competitive labour markets). Section 3.3 is extra International A2 content. All figures are invented and illustrative. For full explanations, use the [study guide](/resources/oxfordaqa-a-level-economics-wage-determination-in-perfect-and-imperfect-labour/), then try the [practice questions](/resources/oxfordaqa-a-level-economics-wage-determination-in-perfect-and-imperfect-labour-practice/).
 
-Demand and supply curves for labour are in the [demand for and supply of labour revision notes](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour-revision-notes/). Course pages: [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). To find weak spots first, take a free [10-minute diagnostic](/diagnostics/).
+Demand and supply curves for labour are in the [demand for and supply of labour revision notes](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour-revision-notes/). Course pages: [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). To find weak spots first, take a free [short diagnostic](/diagnostics/).
 
 ## Key terms
 

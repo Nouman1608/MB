@@ -177,7 +177,7 @@ State which meter measures the current through the lamp. **[1]**
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-revision-notes/).
 - Return to the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Ask about a [free trial class](/trial/).
 
 ## Frequently asked questions

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is aligned to the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). It covers specification statements N6 to N9 in section 3.1.1 (Number: structure and calculation). Core content is also assessable on the Extension tier. Two statements are Extension only and are labelled that way below: fractional powers (N6) and calculating exactly with surds, including rationalising a denominator (N7).
 
-Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets-practice/), the [number overview](/resources/igcse-oxfordaqa-mathematics-number/), the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To find your weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-mathematics-index-laws-surds-standard-form-and-sets-practice/), the [number overview](/resources/igcse-oxfordaqa-mathematics-number/), the [course hub](/boards/oxfordaqa/igcse/mathematics/) and the [printable checklist](/checklists/oxfordaqa/igcse/mathematics/). To find your weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -162,7 +162,7 @@ These questions cover section 6.1 (6.1.1 and 6.1.2, international specialisation
 
 - Return to the [revision notes](/resources/cambridge-o-level-economics-international-specialisation-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-international-specialisation/).
 - Check your coverage on the [printable checklist](/checklists/cambridge/o-level/economics/) and the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/).
-- Try a [free 10-minute diagnostic](/diagnostics/) to find weak spots.
+- Try a [free short diagnostic](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -177,7 +177,7 @@ Evaluate the two vans. Give a conclusion. **[6]**
 - [Revision notes](/resources/oxfordaqa-igcse-chemistry-chemical-cells-and-fuel-cells-revision-notes/) for a fast recap and self-test.
 - [Study guide](/resources/oxfordaqa-igcse-chemistry-chemical-cells-and-fuel-cells/) for full explanations and worked examples.
 - [Quantitative chemistry practice](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/) for more mole questions.
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [OxfordAQA chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and [checklist to print](/checklists/oxfordaqa/igcse/chemistry/).
 - [Book a free trial class](/trial/).
 

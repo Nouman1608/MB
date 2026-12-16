@@ -121,7 +121,7 @@ featured: false
 - **2 marks "Give two ways belief in Al-Qadr affects a Muslim":** patience in hardship; gratitude in success.
 - **4 marks "Explain why Al-Qadr is important":** It completes belief in Allah's power and knowledge, since nothing is outside His knowledge [1 and 1]. It brings comfort in difficulty, because Muslims believe the hardship is a test within Allah's wisdom [1 and 1].
 - **6 marks:** two developed points plus a source (Bukhari 1362, 2:286 or 54:49).
-- **12 marks:** structure as support (importance), challenge (does it remove responsibility?), reply (the Hadith: deeds made easy), judgement.
+- **12 marks:** examine why the statement is significant for Muslims: the belief completes faith in Allah's power and knowledge; it sits with human responsibility (the Hadith: deeds made easy); and it shapes patience and gratitude. Tie each point to the passage.
 
 ## A model 6-mark paragraph
 

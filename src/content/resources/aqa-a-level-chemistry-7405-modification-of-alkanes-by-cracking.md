@@ -123,13 +123,13 @@ The specification asks you to explain the economic reasons, so give the reasonin
 
 ### Worked example 3: mass and volume of a product
 
-100 g of decane (Mᵣ = 142.0) is cracked completely according to C₁₀H₂₂ → C₈H₁₈ + C₂H₄. Calculate the mass and the volume of ethene formed (molar gas volume 24.0 dm³ mol⁻¹ at room temperature and pressure).
+100 g of decane (Mᵣ = 142.0) is cracked completely according to C₁₀H₂₂ → C₈H₁₈ + C₂H₄. Calculate the mass of ethene formed and its volume at 298 K and 100 kPa. Use pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ```
 n(C₁₀H₂₂) = 100 ÷ 142.0 = 0.704 mol
 n(C₂H₄) = 0.704 mol (1 : 1)
 mass = 0.704 × 28.0 = 19.7 g
-volume = 0.704 × 24.0 = 16.9 dm³
+volume = nRT ÷ p = 0.704 × 8.31 × 298 ÷ 1.00 × 10⁵ = 1.74 × 10⁻² m³ = 17.4 dm³
 ```
 
 ### Worked example 4: atom economy

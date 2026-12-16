@@ -151,7 +151,7 @@ Improvements: rewrite the statement around new students' need with evidence, for
 - [Global contexts study guide](/resources/ib-myp-design-global-contexts-and-design-situations/)
 - [IB MYP Design course hub](/boards/ib/ib-myp/myp-design/)
 - [Printable MYP Design checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions
