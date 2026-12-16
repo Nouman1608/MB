@@ -444,7 +444,7 @@ export function examCalendarSeo(todayIso: string, list: readonly ExamSeriesKeyDa
   // it fits. Second pass: lengthen each kept item, in the same order, to its
   // longest sentence that still fits.
   const chosen: (number | undefined)[] = items.map(() => undefined);
-  const join = () => items.flatMap((v, i) => (chosen[i] === undefined ? [] : [v[chosen[i] as number]])).join(' ');
+  const join = (): string => items.flatMap((v, i) => (chosen[i] === undefined ? [] : [v[chosen[i] as number]])).join(' ');
   items.forEach((variants, i) => {
     chosen[i] = variants.length - 1;
     if (join().length > SEO_DESCRIPTION_MAX) chosen[i] = undefined;
@@ -452,7 +452,7 @@ export function examCalendarSeo(todayIso: string, list: readonly ExamSeriesKeyDa
   items.forEach((variants, i) => {
     if (chosen[i] === undefined) return;
     for (let v = 0; v < (chosen[i] as number); v++) {
-      const kept = chosen[i];
+      const kept: number | undefined = chosen[i];
       chosen[i] = v;
       if (join().length <= SEO_DESCRIPTION_MAX) return;
       chosen[i] = kept;
