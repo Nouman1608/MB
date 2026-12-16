@@ -343,6 +343,32 @@ if (!regionPakistan) {
   }
 }
 
+// --- [2h] Audit 4.2.8: KWD/BHD/OMR prices are in quarters ------------------
+// A converted figure such as 3.773 KWD reads as calculator output, not a
+// price. Every fee in a three-decimal currency is a whole number of quarters
+// (0.250), so the 8- and 12-class examples are whole numbers too. When the
+// rates are refreshed, round each new conversion to the nearest quarter.
+console.log('\n[2h] KWD, BHD and OMR fees are rounded to the nearest quarter (0.250)');
+{
+  const isQuarter = (/** @type {number} */ n) => Math.abs(n * 4 - Math.round(n * 4)) < 1e-9;
+  /** @type {{ label: string, currency: string, amounts: number[] }[]} */
+  const checks = [];
+  for (const row of REGION_PRICING) checks.push({ label: `REGION_PRICING ${row.region}`, currency: row.currency, amounts: [row.igcse, row.aLevel] });
+  for (const row of ONE_TO_ONE_PRICING) checks.push({ label: `ONE_TO_ONE_PRICING ${row.region}`, currency: row.currency, amounts: [row.igcse, row.aLevel] });
+  for (const row of IB_CONVERSIONS) checks.push({ label: `IB_CONVERSIONS ${row.region}`, currency: row.currency, amounts: [row.perClass] });
+  for (const row of ONE_TO_ONE_ONLY_CONVERSIONS) checks.push({ label: `ONE_TO_ONE_ONLY_CONVERSIONS ${row.region}`, currency: row.currency, amounts: [row.perClass] });
+  for (const { label, currency, amounts } of checks) {
+    if (!THREE_DECIMAL_CURRENCIES.has(currency)) continue;
+    const bad = amounts.filter((n) => !isQuarter(n));
+    if (bad.length) {
+      console.log(`  ✗ ${label} (${currency}): ${bad.join(', ')} -- round to the nearest 0.250.`);
+      problems++;
+    } else {
+      console.log(`  ✓ ${label} (${currency}): ${amounts.map((n) => n.toFixed(3)).join(', ')}`);
+    }
+  }
+}
+
 console.log('');
 if (problems > 0) {
   console.log(`FX POLICY VALIDATION FAILED: ${problems} problem(s) found.`);
