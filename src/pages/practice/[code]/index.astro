@@ -155,7 +155,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <span id="mb-practice-score" class="text-ink-mute"></span>
           <label class="ml-auto flex items-center gap-2 text-ink-mute">
             <span>Show:</span>
-            <select id="mb-practice-filter" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
+            <select id="mb-practice-filter" class="rounded-sm border border-field bg-white px-2 py-1 text-label">
               <option value="all">All questions</option>
               <option value="unattempted">Unattempted only</option>
               <option value="wrong">Previously wrong only</option>
@@ -163,7 +163,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           </label>
           <label class="flex items-center gap-2 text-ink-mute">
             <span>Mode:</span>
-            <select id="mb-practice-mode" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
+            <select id="mb-practice-mode" class="rounded-sm border border-field bg-white px-2 py-1 text-label">
               <option value="standard">Standard practice</option>
               <option value="mixed">Mixed revision (20, balanced by topic)</option>
               {diagnosticSets.length === 0 && <option value="diagnostic">Diagnostic check (one-time, broad coverage)</option>}

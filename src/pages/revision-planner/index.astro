@@ -59,18 +59,18 @@ const faqs = [
           <div class="grid gap-4 rounded-sm border border-rule bg-ivory p-[clamp(16px,2vw,24px)] sm:grid-cols-[1fr_1fr_1.4fr_auto] sm:items-end">
             <div class="grid gap-1.5">
               <label for="pl-q" class="text-label font-medium">Qualification</label>
-              <select id="pl-q" class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-q" class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small">
                 <option value="">Choose…</option>
                 {quals.map((q) => <option value={q.slug}>{q.name}</option>)}
               </select>
             </div>
             <div class="grid gap-1.5">
               <label for="pl-b" class="text-label font-medium">Exam board</label>
-              <select id="pl-b" disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a qualification first</option></select>
+              <select id="pl-b" disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a qualification first</option></select>
             </div>
             <div class="grid gap-1.5">
               <label for="pl-s" class="text-label font-medium">Subject and syllabus code</label>
-              <select id="pl-s" disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a board first</option></select>
+              <select id="pl-s" disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a board first</option></select>
             </div>
             <button type="button" id="pl-add" disabled class="min-h-11 rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-50">Add subject</button>
           </div>
@@ -87,7 +87,7 @@ const faqs = [
             {days.map((d, i) => (
               <div class="grid gap-1.5">
                 <label for={`pl-day-${i}`} class="text-label font-medium">{d}</label>
-                <select id={`pl-day-${i}`} data-day={i} class="min-h-11 w-full rounded-sm border border-rule bg-white px-2 text-small">
+                <select id={`pl-day-${i}`} data-day={i} class="min-h-11 w-full rounded-sm border border-field bg-white px-2 text-small">
                   {minuteOptions.map((m) => <option value={m} selected={m === defaults[i]}>{m === 0 ? 'No study' : m < 60 ? `${m} min` : `${m / 60} h`.replace('.5 h', '½ h')}</option>)}
                 </select>
               </div>
@@ -96,7 +96,7 @@ const faqs = [
           <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div class="grid gap-1.5">
               <label for="pl-session" class="text-label font-medium">Session length</label>
-              <select id="pl-session" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-session" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="25">25 minutes</option>
                 <option value="30">30 minutes</option>
                 <option value="45" selected>45 minutes</option>
@@ -105,7 +105,7 @@ const faqs = [
             </div>
             <div class="grid gap-1.5">
               <label for="pl-break" class="text-label font-medium">Break between sessions</label>
-              <select id="pl-break" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-break" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="5">5 minutes</option>
                 <option value="10" selected>10 minutes</option>
                 <option value="15">15 minutes</option>
@@ -113,11 +113,11 @@ const faqs = [
             </div>
             <div class="grid gap-1.5">
               <label for="pl-start" class="text-label font-medium">Start the plan on</label>
-              <input id="pl-start" type="date" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" />
+              <input id="pl-start" type="date" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" />
             </div>
             <div class="grid gap-1.5">
               <label for="pl-weeks" class="text-label font-medium">Weeks to plan if no exam date</label>
-              <select id="pl-weeks" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small">
+              <select id="pl-weeks" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small">
                 <option value="4">4 weeks</option>
                 <option value="6">6 weeks</option>
                 <option value="8" selected>8 weeks</option>

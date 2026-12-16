@@ -43,7 +43,7 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
   <h2 id="region-fees-heading" class="m-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Fees for your region</h2>
   <div class="grid max-w-[460px] gap-1.5">
     <label for="rf-region" class="text-small font-medium text-ink">Show fees for</label>
-    <select id="rf-region" data-rf-select disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink">
+    <select id="rf-region" data-rf-select disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink">
       {REGION_FEE_CARDS.map((c) => <option value={c.region}>{c.optionLabel}</option>)}
     </select>
     <p data-rf-guess hidden class={small}>Chosen from your device's time zone and language settings. You can pick another region.</p>

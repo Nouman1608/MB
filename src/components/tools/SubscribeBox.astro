@@ -38,12 +38,12 @@ const uid = `sub-${source}`;
       <input type="hidden" name="source" value={source} />
       <div class="grid gap-1.5">
         <label for={`${uid}-email`} class="text-small font-medium">Email</label>
-        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-email-err`} />
+        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" aria-describedby={`${uid}-email-err`} />
         <p id={`${uid}-email-err`} class="m-0 text-label text-error" hidden data-err="email"></p>
       </div>
       <div class="grid gap-1.5">
         <label for={`${uid}-q`} class="text-small font-medium">Your qualification</label>
-        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
+        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-field bg-white px-3 text-small" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
           <option value="">Select your qualification</option>
           {QUALIFICATIONS.map((q) => <option value={q.slug} selected={preset?.qualification === q.slug}>{q.name}</option>)}
         </select>

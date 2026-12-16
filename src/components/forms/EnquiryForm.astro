@@ -155,7 +155,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
     <FormField name="phone" label={isSchools ? 'Phone or WhatsApp' : t.phone} required={phoneRequired} hint={isSchools ? 'Choose the country code, then type the number.' : t.phoneHint}>
       <div class="flex gap-2">
         <label for="phoneCountry" class="sr-only">{t.phoneCountryLabel}</label>
-        <select id="phoneCountry" name="phoneCountry" autocomplete="tel-country-code" data-phone-country data-dial-by-country={dialByCountry} class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
+        <select id="phoneCountry" name="phoneCountry" autocomplete="tel-country-code" data-phone-country data-dial-by-country={dialByCountry} class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-field bg-white px-2 text-small text-ink">
           <option value="">{t.phoneCountryPlaceholder}</option>
           {DIAL_CODES.map((d) => <option value={d.id}>{t.lang ? `${countryName(d)} \u2066${d.dial}\u2069` : `${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>{t.phoneCountryOther}</option>

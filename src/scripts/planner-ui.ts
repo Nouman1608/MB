@@ -232,7 +232,7 @@ function init(): void {
       const dId = `pl-exam-${idx}`;
       const dl = el('label', 'text-label font-medium', 'Exam date (first paper)');
       dl.htmlFor = dId;
-      const di = el('input', 'min-h-11 rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory');
+      const di = el('input', 'min-h-11 rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory');
       di.type = 'date';
       di.id = dId;
       di.value = s.examDate ?? '';
@@ -279,7 +279,7 @@ function init(): void {
           const id = `pl-t-${idx}-${ti}`;
           const lab = el('label', 'text-small text-ink', t.name);
           lab.htmlFor = id;
-          const sel = el('select', 'min-h-11 rounded-sm border border-rule bg-white px-2 text-small');
+          const sel = el('select', 'min-h-11 rounded-sm border border-field bg-white px-2 text-small');
           sel.id = id;
           [['', 'Not rated'], ['1', '1 — very weak'], ['2', '2 — weak'], ['3', '3 — OK'], ['4', '4 — good'], ['5', '5 — confident']]
             .forEach(([v, l]) => sel.append(new Option(l, v)));

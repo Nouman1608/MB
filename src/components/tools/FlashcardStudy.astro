@@ -43,7 +43,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
   <div class="rounded-sm border border-rule bg-ivory p-[clamp(18px,2.4vw,28px)]">
     <h2 class="m-0 mb-4 text-body font-semibold text-navy-800">Choose your cards</h2>
     <label for="fc-group" class="block text-small font-medium">{groupNoun === 'subtopic' ? 'Subtopic' : 'Topic'}</label>
-    <select id="fc-group" class="mt-1.5 w-full rounded-sm border border-rule bg-white px-3 py-2.5 text-small">
+    <select id="fc-group" class="mt-1.5 w-full rounded-sm border border-field bg-white px-3 py-2.5 text-small">
       <option value="">All {groupNoun}s</option>
       {groups.map((g) => <option value={g.key}>{g.label}</option>)}
     </select>
@@ -57,7 +57,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     {cards.length > 10 && (
       <div class="mt-4">
         <label for="fc-limit" class="block text-small font-medium">Session length</label>
-        <select id="fc-limit" class="mt-1.5 w-full rounded-sm border border-rule bg-white px-3 py-2.5 text-small">
+        <select id="fc-limit" class="mt-1.5 w-full rounded-sm border border-field bg-white px-3 py-2.5 text-small">
           <option value="">All the selected cards</option>
           <option value="10">10 cards at a time</option>
           <option value="20">20 cards at a time</option>

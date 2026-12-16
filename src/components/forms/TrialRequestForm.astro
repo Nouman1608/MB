@@ -111,7 +111,7 @@ const WA_FROM = 'Free trial class page';
 const apSubjects = Object.fromEntries(AP_COURSES.map(c => [c.slug, c.officialName]));
 const data = JSON.stringify({ courses, apSubjects, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, resources: TRIAL_FORM_RESOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
-const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
+const field = 'min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-small font-medium text-ink';
 ---
 <form data-enquiry-form data-kind="trial" data-trial-form method="post" action="/api/enquiry" novalidate class="grid max-w-[72ch] gap-8">
@@ -162,7 +162,7 @@ const labelCls = 'text-small font-medium text-ink';
     </fieldset>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-subject" class={labelCls}>Subjects<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
-      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-rule bg-white px-3 py-2.5 text-small leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
+      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-field bg-white px-3 py-2.5 text-small leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
       <p id="trial-subject-err" data-error-for="subject" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5" data-trial-school-only>
@@ -216,7 +216,7 @@ const labelCls = 'text-small font-medium text-ink';
       <label for="trial-phone" class={labelCls}>Phone or WhatsApp<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
       <div class="flex gap-2">
         <label for="trial-phone-country" class="sr-only">Country code</label>
-        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
+        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-field bg-white px-2 text-small text-ink">
           {DIAL_CODES.map((d) => <option value={d.id} selected={d.id === 'PK'}>{`${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>Other (type the code)</option>
         </select>
@@ -242,7 +242,7 @@ const labelCls = 'text-small font-medium text-ink';
     <details class="sm:col-span-2" data-message>
       <summary data-trial-message-summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
       <label for="trial-message" data-trial-message-label class="sr-only">Message</label>
-      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
+      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-field px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
     </details>
   </fieldset>
 
