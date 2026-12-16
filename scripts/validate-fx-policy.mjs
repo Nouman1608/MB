@@ -146,6 +146,14 @@ if (Number.isNaN(asOf.getTime())) {
   problems++;
 } else {
   console.log(`  ✓ FX_RATES is ${ageDays} day(s) old (as of ${FX_RATE_ASOF_DATE}), within the ${FX_STALENESS_LIMIT_DAYS}-day limit.`);
+  // A warning, not a failure, in the last 30 days: every build and check run then says when
+  // the rates must be refreshed, before the limit stops the builds
+  const daysLeft = FX_STALENESS_LIMIT_DAYS - ageDays;
+  if (daysLeft <= 30) {
+    const deadline = new Date(asOf.getTime() + (FX_STALENESS_LIMIT_DAYS + 1) * 86400000).toISOString().slice(0, 10);
+    console.log(`  ⚠ Refresh FX_RATES within ${daysLeft} day(s): from ${deadline} this check fails and builds stop.`);
+    console.log(`    Re-fetch current rates from ${FX_RATE_SOURCE} and update src/data/fx-policy.ts.`);
+  }
 }
 
 // --- [2b] Rounding-rule consistency between pricing.ts and fx-policy.ts ---

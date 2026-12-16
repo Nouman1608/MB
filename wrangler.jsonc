@@ -4,6 +4,13 @@
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-08-15",
 
+  // Only marlbridge.com serves the site. The default *.workers.dev address and the public
+  // preview address made for every branch served the whole site, admin and API included, under
+  // a second name. Workers Builds still builds and checks every branch; previews can be turned
+  // back on behind Cloudflare Access if a review step needs them.
+  "workers_dev": false,
+  "preview_urls": false,
+
   // Static output from `npm run build` (Astro, output: 'static').
   //
   // `not_found_handling: "404-page"` makes Cloudflare serve dist/404.html
