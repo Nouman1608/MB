@@ -167,4 +167,4 @@ Applications (AO2), for example:
 - "None touch it except the purified" supports cleanliness when handling it.
 - "A revelation from the Lord of the worlds" supports obedience to it.
 
-Level 4 answers use the passage directly, give reasoning for both views, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, each supported by evidence and reasoning.

@@ -166,4 +166,4 @@ Applications (AO2), for example:
 - "Save this nation before they differ" shows the aim: unity of the Ummah.
 - "As the Jews and the Christians did before" shows the concern to avoid disagreement over the Book.
 
-Level 4 answers use the passage directly, argue both sides with named people and events, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with named people and events.

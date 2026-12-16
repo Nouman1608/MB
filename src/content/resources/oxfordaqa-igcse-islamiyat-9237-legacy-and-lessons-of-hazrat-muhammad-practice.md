@@ -165,4 +165,4 @@ Applications (AO2), for example:
 - "Fear them not, but fear Me" shows that Muslims are accountable to Allah alone.
 - "Despaired of [defeating] your religion" shows that the community had become secure.
 
-Level 4 answers use the passage directly, develop points on both sides with named teachings, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with named teachings.

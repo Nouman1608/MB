@@ -51,8 +51,8 @@ revelation. **[4]**
 
 **1 (d)** Explain **two** reasons why the leaders of Makkah opposed the Prophet's (pbuh) message. **[6]**
 
-**1 (e)** "The Hijrah was the most important event in the Prophet's (pbuh) life." Examine this
-statement, referring to Islamic teaching. **[12]**
+**1 (e)** "The Hijrah was the most important event in the Prophet's (pbuh) life." Examine why
+this statement is significant for Muslims, referring to Islamic teaching. **[12]**
 
 ## Practice set 2
 
@@ -65,7 +65,7 @@ statement, referring to Islamic teaching. **[12]**
 **2 (d)** Explain **two** ways in which the Ansar supported the Muhajirun. **[6]**
 
 **2 (e)** "The Farewell Sermon is still the best guide for how Muslims should live today." Examine
-this statement, referring to Islamic teaching. **[12]**
+why this statement is significant for Muslims, referring to Islamic teaching. **[12]**
 
 ---
 
@@ -88,14 +88,14 @@ who came to worship the idols at the Ka'ba [1]; the call to worship one God thre
 people are equal before Allah [1]; this challenged the power of the Quraysh leaders and the tribal
 system [1]; and their loyalty to the religion of their ancestors [1].
 
-**1 (e)** Levels-marked. *Arguments for:* the Hijrah saved the Muslim community from persecution
+**1 (e)** Levels-marked. *Points of significance:* the Hijrah saved the Muslim community from persecution
 [2]; it allowed the first Muslim state, the Prophet (pbuh)'s Mosque and the Charter of Madinah [2]; it marks
 the start of the Islamic calendar, showing how central it is [1–2]; it showed trust in Allah, as in
-the cave of Thawr (Qur'an 9.40 tells of the two in the cave and Allah's support) [1–2]. *Arguments
-against:* the first revelation in Hira was the beginning of prophethood, without which nothing else
+the cave of Thawr (Qur'an 9.40 tells of the two in the cave and Allah's support) [1–2]. *Other events
+that give it context:* the first revelation in Hira was the beginning of prophethood, without which nothing else
 would follow [2]; the conquest of Makkah completed the mission and purified the Ka'ba [1–2]; the
-Farewell Sermon summarised his teaching for all time [1–2]. A reasoned conclusion that weighs these
-views earns the top level.
+Farewell Sermon summarised his teaching for all time [1–2]. The top level needs a range of
+developed points on why the Hijrah matters to Muslims, each supported by teaching.
 
 ## Answers: set 2
 
@@ -115,19 +115,20 @@ Muhajirun into their homes [1] because the migrants had left their property in M
 Ansari (RA) hosted the Prophet (pbuh) himself [1]. *Brotherhood:* the Prophet (pbuh) paired each Muhajir with
 an Ansari [1]; they shared land, wealth and work [1]; this built a united community in Madinah [1].
 
-**2 (e)** Levels-marked. *Arguments for:* it summarises key teachings: sanctity of life and property
+**2 (e)** Levels-marked. *Points of significance:* it summarises key teachings: sanctity of life and property
 [1–2]; equality, with no superiority of Arab over non-Arab except by piety, which challenges racism
 today [2]; rights of women [1–2]; the end of interest and blood feuds [1–2]; instruction to hold to the
-Qur'an [1]. *Arguments against:* the Qur'an itself is the primary guide and the Sermon points to it
+Qur'an [1]. *How it fits with other guidance:* the Qur'an itself is the primary guide and the Sermon points to it
 [2]; the whole Sunnah, not one speech, guides daily life [1–2]; modern questions need scholarship using
-ijma' and qiyas [1–2]. A balanced conclusion, for example that the Sermon is an excellent summary that
-directs Muslims back to the Qur'an and Sunnah, reaches the top level.
+ijma' and qiyas [1–2]. The top level needs a range of developed points
+on why the Sermon matters to Muslims, for example that it is an excellent summary that directs them
+back to the Qur'an and Sunnah.
 
 ## Frequently asked questions
 
 **How long should a 12-mark answer be?**
-Around a page: two or three developed arguments on each side,
-references to teaching, and a justified conclusion.
+Around a page: two or three developed points on why the statement
+is significant for Muslims, each supported by teaching and, where one is printed, the passage.
 
 **Will a passage be printed?**
 Yes. In the exam the 12-mark part prints a prescribed passage from

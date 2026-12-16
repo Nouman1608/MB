@@ -115,7 +115,7 @@ Allah informed the Prophet (pbuh) through Jibril (AS). That night he left with A
 
 ## Exam technique
 
-**Give** questions need a name (Abu Lahab, Zayd, Thaqif). **Describe** questions need the events in order. **Explain** questions need a reason and its effect. In the 12-mark question on Surah al-Masad, use "may the hands of Abu Lahab be ruined" for Allah's judgement on an opponent, "his wealth will not avail him" for the limits of wealth, and consider whether the surah is a lesson about one man or a warning to all who oppose truth.
+**Give** questions need a name (Abu Lahab, Zayd, Thaqif). **Describe** questions need the events in order. **Explain** questions need a reason and its effect. In the 12-mark question on Surah al-Masad, use "may the hands of Abu Lahab be ruined" for Allah's judgement on an opponent, "his wealth will not avail him" for the limits of wealth, and explain why the surah is significant for Muslims: it is a lesson about one man and also a warning to all who oppose the truth.
 
 ## Related pages
 

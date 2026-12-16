@@ -129,7 +129,7 @@ Each point names the benefit and then explains it. Spending time on a story or o
 
 ## Exam technique
 
-**Give** and **name** questions want a single fact: the rate, a term or a recipient. **Explain** questions need a reason followed by development. In the 6-mark question, add a source of authority, for example 2:43 ("establish prayer and give Zakah") or 9:60 (the recipients). In the 12-mark question on the prescribed passage, quote 9:60 directly: "for the poor and for the needy" for social justice, "an obligation [imposed] by Allah" for worship and duty, and "Knowing and Wise" for the wisdom behind the system. Then weigh the argument: Zakah is a duty that also solves real social problems, but it works only if Muslims pay sincerely.
+**Give** and **name** questions want a single fact: the rate, a term or a recipient. **Explain** questions need a reason followed by development. In the 6-mark question, add a source of authority, for example 2:43 ("establish prayer and give Zakah") or 9:60 (the recipients). In the 12-mark question on the prescribed passage, quote 9:60 directly: "for the poor and for the needy" for social justice, "an obligation [imposed] by Allah" for worship and duty, and "Knowing and Wise" for the wisdom behind the system. Then explain why this is significant for Muslims: Zakah is a duty to Allah that also solves real social problems, and its benefit depends on sincere giving.
 
 ## Related pages
 

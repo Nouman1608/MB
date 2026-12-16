@@ -139,7 +139,7 @@ The hadith shows the spirit shared by the companions: eagerness to give, to sacr
 
 ## Exam technique
 
-**Give** questions need a name or a fact (Abu Ayyub, Uhud, Sayyid al-Shuhada). **Explain** questions need a contribution and its effect. In the 12-mark question on the Tirmidhi hadith, use "half of my wealth" and "everything he had" to compare giving, and "Allah and His Messenger" for trust. Evaluate whether such generosity is a model for all Muslims or a special sacrifice, noting that Islam also teaches balance and care for one's family.
+**Give** questions need a name or a fact (Abu Ayyub, Uhud, Sayyid al-Shuhada). **Explain** questions need a contribution and its effect. In the 12-mark question on the Tirmidhi hadith, use "half of my wealth" and "everything he had" to compare giving, and "Allah and His Messenger" for trust. Then explain why this is significant for Muslims: it is a model of trust and generosity, while Islam also teaches balance and care for one's family.
 
 ## Related pages
 

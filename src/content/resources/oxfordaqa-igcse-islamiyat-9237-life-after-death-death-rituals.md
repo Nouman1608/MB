@@ -141,7 +141,7 @@ Each difference is identified and then explained by what it reveals, rather than
 
 ## Exam technique
 
-**Give** questions want a stage or a ritual. **Explain** questions want what the belief or ritual is plus its effect on a Muslim's life. For the 12-mark question, plan three points (for example accountability, justice, equality in death), tie each to a phrase from the passage, then weigh a counter-view, such as whether fear of judgement or hope of reward motivates Muslims more.
+**Give** questions want a stage or a ritual. **Explain** questions want what the belief or ritual is plus its effect on a Muslim's life. For the 12-mark question, plan three points (for example accountability, justice, equality in death), tie each to a phrase from the passage, then explain why each point is significant for how a Muslim lives, for example through both fear of judgement and hope of reward.
 
 ## Related pages
 

@@ -164,4 +164,4 @@ Applications (AO2), for example:
 - "And teach it" shows that the duty is to pass it on, as parents do.
 - Credit candidates who link the Hadith to the duty of parents as "shepherds" of the household.
 
-Level 4 answers use the passage directly, argue both sides with examples, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with examples.

@@ -122,7 +122,7 @@ Why it is the prescribed passage: it is the shortest complete statement of Tawhi
 
 - **2 marks, "Give two types of Tawhid":** Rububiyyah (oneness of lordship); Uluhiyyah (oneness of worship).
 - **4 marks, "Explain two ways Shirk can be committed":** Worshipping an idol or other created thing, which gives it the worship that belongs to Allah alone [2]. Doing good deeds for praise, which spoils sincerity because the deed is meant for people not Allah [2].
-- **12 marks:** plan three points (foundation, equality, freedom from fear), tie each to a phrase of Qur'an 112:1-4, add a counter-view (other beliefs also shape behaviour), then reach a judgement.
+- **12 marks:** plan three points of significance (foundation, equality, freedom from fear), tie each to a phrase of Qur'an 112:1-4, and explain why each matters for how Muslims live.
 
 ## A model 6-mark paragraph
 
