@@ -2,9 +2,18 @@
  * D-286 -- optional revision emails: double opt-in subscription.
  *
  *   POST /api/subscribe               validate -> email a signed confirm link
- *   GET  /api/subscribe/confirm?t=    verify -> add the contact in Resend
+ *   GET  /api/subscribe/confirm?t=    verify -> a page with one "confirm" button
+ *   POST /api/subscribe/confirm?t=    verify -> add the contact in Resend
  *                                     -> 303 to /subscribe/confirmed/
- *   GET|POST /api/subscribe/unsubscribe?t=  verify -> mark unsubscribed
+ *   GET  /api/subscribe/unsubscribe?t=  verify -> a page with one button
+ *   POST /api/subscribe/unsubscribe?t=  verify -> mark unsubscribed (the
+ *                                     button, or a mail client's RFC 8058
+ *                                     one-click request)
+ *
+ * Opening a link never changes anything. Mail scanners and link previews
+ * open links in emails before the person sees them, so a link that acted on
+ * GET could subscribe or unsubscribe someone who never clicked. The change
+ * happens only when the button on the page is pressed (a POST).
  *
  * Nobody is added to a list until they click the confirmation link, and the
  * site says "subscribed" only after Resend accepted the contact. Until the
@@ -47,6 +56,50 @@ export interface SubscribeEnv {
 const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 const redirect = (path: string) => new Response(null, { status: 303, headers: { Location: `${SITE_ORIGIN}${path}`, 'Cache-Control': 'no-store' } });
+
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+/**
+ * The page a confirm or unsubscribe link opens: one sentence and one button.
+ * The form has no action, so it posts back to this same address, signed
+ * token included. The page is self-contained on purpose: no site scripts,
+ * analytics or outside files, and no referrer, so the token in the address
+ * bar is never sent anywhere else.
+ */
+function buttonPage(title: string, text: string, button: string): Response {
+  const html = `<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>${escapeHtml(title)} | Marlbridge</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0F2B4A;background:#F7F8FA;line-height:1.55}
+main{max-width:32rem;margin:12vh auto 0;padding:2rem 1.5rem;background:#fff;border-top:4px solid #127F79;border-radius:4px}
+.brand{margin:0 0 1rem;font-weight:700;letter-spacing:.02em}
+h1{margin:0 0 .75rem;font-size:1.6rem;line-height:1.2}
+p{margin:0 0 1.25rem}
+button{font:inherit;font-weight:600;color:#fff;background:#0F2B4A;border:0;border-radius:4px;padding:.75rem 1.5rem;cursor:pointer}
+button:focus-visible{outline:3px solid #127F79;outline-offset:2px}
+.small{margin:1.5rem 0 0;font-size:.9rem;color:#4A5568}
+a{color:#0F2B4A}
+</style></head>
+<body><main>
+<p class="brand">Marlbridge</p>
+<h1>${escapeHtml(title)}</h1>
+<p>${escapeHtml(text)}</p>
+<form method="post"><button type="submit" name="from" value="page">${escapeHtml(button)}</button></form>
+<p class="small">Changed your mind? <a href="${SITE_ORIGIN}/">Go to marlbridge.com</a> and nothing changes.</p>
+</main></body></html>`;
+  return new Response(html, {
+    status: 200,
+    headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Cache-Control': 'no-store',
+      'Referrer-Policy': 'no-referrer',
+      'X-Robots-Tag': 'noindex',
+      'Content-Security-Policy': `default-src 'none'; style-src 'unsafe-inline'; form-action 'self' ${SITE_ORIGIN}; base-uri 'none'; frame-ancestors 'none'`,
+    },
+  });
+}
 
 export const newsletterConfigured = (env: SubscribeEnv): boolean =>
   !!(env.RESEND_API_KEY && env.RESEND_CONTACTS_API_KEY && env.SUBSCRIBE_SIGNING_SECRET);
@@ -113,7 +166,7 @@ export async function onSubscribePost(ctx: { request: Request; env: SubscribeEnv
       text: [
         'Please confirm that you want revision emails from Marlbridge.',
         '',
-        `Confirm: ${confirmUrl}`,
+        `Open this link and press the button to confirm: ${confirmUrl}`,
         '',
         'You will receive occasional practice questions, explanations and links to free resources for the qualification and subjects you chose. You can unsubscribe from any email.',
         '',
@@ -134,6 +187,13 @@ export async function onSubscribeConfirm(ctx: { request: Request; env: Subscribe
   const t = new URL(request.url).searchParams.get('t') ?? '';
   const p = await verifyToken<{ e: string; q: string; c: string[]; exp: number }>(t, env.SUBSCRIBE_SIGNING_SECRET!);
   if (!p) return redirect('/subscribe/error/?reason=expired');
+  if (request.method !== 'POST') {
+    return buttonPage(
+      'Confirm your revision emails',
+      `Press the button to start Marlbridge revision emails to ${p.e}. You can unsubscribe from any email.`,
+      'Yes, send me revision emails',
+    );
+  }
   try {
     await upsertContact(env.RESEND_CONTACTS_API_KEY!, {
       email: p.e,
@@ -173,10 +233,22 @@ export async function onUnsubscribe(ctx: { request: Request; env: SubscribeEnv; 
   const t = new URL(request.url).searchParams.get('t') ?? '';
   const p = await verifyToken<{ e: string; exp: number }>(t, env.SUBSCRIBE_SIGNING_SECRET);
   if (!p) return redirect('/subscribe/error/?reason=link');
+  if (request.method !== 'POST') {
+    return buttonPage(
+      'Unsubscribe from revision emails?',
+      `Press the button and no more Marlbridge revision emails will go to ${p.e}.`,
+      'Unsubscribe',
+    );
+  }
+  // The page's button sends from=page and the person is shown a page. A mail
+  // client's one-click request (RFC 8058: body "List-Unsubscribe=One-Click")
+  // gets an empty 204, which is all it needs.
+  let fromPage = false;
+  try { fromPage = (await request.formData()).get('from') === 'page'; } catch { /* one-click or empty body */ }
   try {
     await unsubscribeContact(env.RESEND_CONTACTS_API_KEY, p.e, ctx.fetchImpl ?? fetch);
   } catch {
     return redirect('/subscribe/error/');
   }
-  return request.method === 'POST' ? new Response(null, { status: 204 }) : redirect('/subscribe/unsubscribed/');
+  return fromPage ? redirect('/subscribe/unsubscribed/') : new Response(null, { status: 204 });
 }

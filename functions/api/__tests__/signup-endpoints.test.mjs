@@ -84,11 +84,32 @@ test('subscribe: cross-origin posts are refused', async () => {
   assert.equal(res.status, 403);
 });
 
-test('confirm: adds the contact only with a valid token, then redirects to confirmed', async () => {
+const press = (path) => new Request(`${ORIGIN}${path}`, { method: 'POST', body: new URLSearchParams({ from: 'page' }) });
+
+test('confirm: opening the link only shows a page with a button; nothing is added', async () => {
+  const env = fullEnv();
+  const t = await signToken({ e: 'a&b@c.co', q: 'igcse', c: [], exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
+  const r = recorder();
+  const res = await onSubscribeConfirm({ request: new Request(`${ORIGIN}/api/subscribe/confirm?t=${t}`), env, fetchImpl: r.fn });
+  assert.equal(res.status, 200);
+  assert.equal(r.calls.length, 0, 'a mail scanner opening the link must not subscribe anyone');
+  assert.equal(res.headers.get('Cache-Control'), 'no-store');
+  assert.equal(res.headers.get('Referrer-Policy'), 'no-referrer');
+  assert.match(res.headers.get('Content-Security-Policy'), /default-src 'none'/);
+  const html = await res.text();
+  assert.match(html, /<form method="post"><button type="submit" name="from" value="page">/);
+  assert.match(html, /a&amp;b@c\.co/, 'the address is shown, escaped');
+  assert.doesNotMatch(html, /<script/i, 'no scripts on the page, so the token stays private');
+
+  const bad = await onSubscribeConfirm({ request: new Request(`${ORIGIN}/api/subscribe/confirm?t=garbage`), env, fetchImpl: r.fn });
+  assert.match(bad.headers.get('Location'), /\/subscribe\/error\//, 'a bad link goes straight to the error page');
+});
+
+test('confirm: pressing the button adds the contact only with a valid token, then redirects to confirmed', async () => {
   const env = fullEnv();
   const t = await signToken({ e: 'a@b.co', q: 'igcse', c: ['cambridge/igcse/chemistry'], exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
   const r = recorder();
-  const res = await onSubscribeConfirm({ request: new Request(`${ORIGIN}/api/subscribe/confirm?t=${t}`), env, fetchImpl: r.fn });
+  const res = await onSubscribeConfirm({ request: press(`/api/subscribe/confirm?t=${t}`), env, fetchImpl: r.fn });
   assert.equal(res.status, 303);
   assert.equal(res.headers.get('Location'), `${ORIGIN}/subscribe/confirmed/?s=1`);
   const contact = r.calls.find((c) => c.url === 'https://api.resend.com/contacts');
@@ -97,24 +118,46 @@ test('confirm: adds the contact only with a valid token, then redirects to confi
   assert.equal(contact.body.properties.subjects, 'cambridge/igcse/chemistry');
   assert.ok(r.calls.some((c) => /emails$/.test(c.url) && /unsubscribe\?t=/.test(c.body.text)), 'welcome email carries an unsubscribe link');
 
-  const bad = await onSubscribeConfirm({ request: new Request(`${ORIGIN}/api/subscribe/confirm?t=garbage`), env, fetchImpl: r.fn });
+  const bad = await onSubscribeConfirm({ request: press('/api/subscribe/confirm?t=garbage'), env, fetchImpl: r.fn });
   assert.match(bad.headers.get('Location'), /\/subscribe\/error\//);
 });
 
 test('confirm: when Resend rejects the contact the visitor sees the error page, not confirmed', async () => {
   const env = fullEnv();
   const t = await signToken({ e: 'a@b.co', q: 'igcse', c: [], exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
-  const res = await onSubscribeConfirm({ request: new Request(`${ORIGIN}/api/subscribe/confirm?t=${t}`), env, fetchImpl: recorder(422).fn });
+  const res = await onSubscribeConfirm({ request: press(`/api/subscribe/confirm?t=${t}`), env, fetchImpl: recorder(422).fn });
   assert.match(res.headers.get('Location'), /\/subscribe\/error\//);
 });
 
-test('unsubscribe: marks the contact unsubscribed', async () => {
+test('unsubscribe: opening the link only shows a page with a button', async () => {
   const env = fullEnv();
   const t = await signToken({ e: 'a@b.co', exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
   const r = recorder();
   const res = await onUnsubscribe({ request: new Request(`${ORIGIN}/api/subscribe/unsubscribe?t=${t}`), env, fetchImpl: r.fn });
+  assert.equal(res.status, 200);
+  assert.equal(r.calls.length, 0, 'a mail scanner opening the link must not unsubscribe anyone');
+  assert.match(await res.text(), /Unsubscribe<\/button>/);
+});
+
+test('unsubscribe: pressing the button marks the contact unsubscribed and shows the page', async () => {
+  const env = fullEnv();
+  const t = await signToken({ e: 'a@b.co', exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
+  const r = recorder();
+  const res = await onUnsubscribe({ request: press(`/api/subscribe/unsubscribe?t=${t}`), env, fetchImpl: r.fn });
   assert.equal(res.headers.get('Location'), `${ORIGIN}/subscribe/unsubscribed/`);
   assert.equal(r.calls[0].init.method, 'PATCH');
+  assert.equal(r.calls[0].body.unsubscribed, true);
+});
+
+test('unsubscribe: a mail client one-click request (RFC 8058) works and gets an empty answer', async () => {
+  const env = fullEnv();
+  const t = await signToken({ e: 'a@b.co', exp: Date.now() + 60000 }, env.SUBSCRIBE_SIGNING_SECRET);
+  const r = recorder();
+  const oneClick = new Request(`${ORIGIN}/api/subscribe/unsubscribe?t=${t}`, {
+    method: 'POST', body: 'List-Unsubscribe=One-Click', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+  });
+  const res = await onUnsubscribe({ request: oneClick, env, fetchImpl: r.fn });
+  assert.equal(res.status, 204);
   assert.equal(r.calls[0].body.unsubscribed, true);
 });
 
