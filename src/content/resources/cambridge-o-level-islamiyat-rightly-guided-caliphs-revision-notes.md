@@ -45,6 +45,9 @@ states. Events before 632, during the Prophet's (pbuh) lifetime, belong to Paper
 | Key achievement | Unity restored; Qur'an gathered into one copy | Conquests and administration | Standard copies of the Qur'an; navy | Justice and learning in a time of crisis |
 | End of rule | Died of illness | Stabbed by Abu Lu'lu'a | Martyred by rebels in Madina | Struck by Ibn Muljam in Kufa |
 
+The "How chosen" row is the Sunni account. Shi'a Muslims believe that the Prophet (pbuh) had already named
+Ali (RA) as his successor at Ghadir Khumm, and so regard Ali (RA) as the first rightful Imam.
+
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-o-level-islamiyat-2058-rightly-guided-caliphs--01-caliphs-timeline.webp" width="900" height="517" alt="A scaled bar from 632 to 661 divided into the rules of Abu Bakr (632–634), Umar (634–644), Uthman (644–656) and Ali (RA) (656–661), with key events for each: Usama's army, the Ridda wars and the collection of the Qur'an; Umar's conquests and administration; Uthman's expansion, navy, standard copies and the siege; and Ali (RA)'s battles of the Camel, Siffin and Nahrawan." loading="lazy">
   <figcaption>Four rules in under thirty years; Umar (RA) and Uthman (RA) ruled longest.</figcaption>

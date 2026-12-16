@@ -50,6 +50,10 @@ Their lives during the Prophet's (pbuh) lifetime belong to Paper 1; this topic b
 choose a leader. Abu Bakr (RA), Umar (RA) and Abu Ubayda (RA) went to them; after discussion, Umar (RA) pledged allegiance
 to Abu Bakr (RA) and the others followed, and the next day the people pledged in the mosque.
 
+This is the Sunni account of the succession. Shi'a Muslims believe that the Prophet (pbuh) had already
+named Ali (RA) as his successor, citing the occasion at Ghadir Khumm, and so regard Ali (RA) as the
+first rightful Imam.
+
 **His first address.** He said he had been given authority though he was not the best of them, asked
 them to help him if he did well and correct him if he did wrong, said that the weak among them would be
 strong with him until he secured their rights, and told them to obey him only as long as he obeyed
