@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense sub-sections 4.2.4.2 and 4.2.4.4 of the AQA A-level Economics (7136) specification (3.2.4.2 and 3.2.4.4 on the AQA website). For full explanations and longer worked examples, read the [study guide](/resources/aqa-a-level-economics-commercial-and-investment-banks-credit-creation-and/). Test yourself afterwards with the [practice set](/resources/aqa-a-level-economics-commercial-and-investment-banks-credit-creation-and-practice/).
 
-Related pages: the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/), the [aggregate demand and supply guide](/resources/aqa-a-level-economics-aggregate-demand-supply/) and the [free 10-minute diagnostics](/diagnostics/). All banks, countries and figures are invented for illustration.
+Related pages: the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/), the [aggregate demand and supply guide](/resources/aqa-a-level-economics-aggregate-demand-supply/) and the [free short diagnostics](/diagnostics/). All banks, countries and figures are invented for illustration.
 
 ## Key definitions
 

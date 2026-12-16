@@ -263,7 +263,7 @@ Read the x-values where the curve and the line intersect when the question asks 
 
 - [Graphs of functions and sketching curves practice questions](/resources/igcse-mathematics-0580-graphs-of-functions-and-sketching-curves-practice/)
 - [Algebra and graphs practice questions](/resources/igcse-mathematics-algebra-and-graphs-practice/) and [Extended algebra practice](/resources/igcse-mathematics-algebra-extended-practice/)
-- Free 10-minute diagnostics: [Core](/practice/0580/diagnostic/core/) and [Extended](/practice/0580/diagnostic/extended/)
+- Free short diagnostics: [Core](/practice/0580/diagnostic/core/) and [Extended](/practice/0580/diagnostic/extended/)
 
 ## Official syllabus
 

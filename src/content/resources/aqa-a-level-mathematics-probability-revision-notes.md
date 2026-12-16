@@ -33,7 +33,7 @@ Test yourself afterwards with the
 [Probability practice questions](/resources/aqa-a-level-mathematics-probability-practice/). The
 [7357 course hub](/boards/aqa/a-level/mathematics/), the
 [printable checklist](/checklists/aqa/a-level/mathematics/) and the free
-[10-minute diagnostics](/diagnostics/) help you plan the rest of your revision.
+[short diagnostics](/diagnostics/) help you plan the rest of your revision.
 
 ## Notation
 

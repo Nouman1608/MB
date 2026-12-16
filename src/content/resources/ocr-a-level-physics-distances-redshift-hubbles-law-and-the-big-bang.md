@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide covers section 5.5.3 (Cosmology), statements (a) to (o), of the OCR Advanced GCE in Physics A specification (H556), Version 3.0 (March 2026), for first assessment in 2017. H556 is the full A level. It belongs to module 5 (Newtonian world and astrophysics). Stellar evolution, the Hertzsprung-Russell diagram, spectra, Wien's law and Stefan's law are separate units, so they are not repeated here.
 
-Related pages: [revision notes](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang-revision-notes/), [practice questions](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang-practice/), [OCR A Level Physics hub](/boards/ocr/a-level/physics/), [printable checklist](/checklists/ocr/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang-revision-notes/), [practice questions](/resources/ocr-a-level-physics-distances-redshift-hubbles-law-and-the-big-bang-practice/), [OCR A Level Physics hub](/boards/ocr/a-level/physics/), [printable checklist](/checklists/ocr/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

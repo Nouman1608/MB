@@ -37,7 +37,7 @@ business and figure here is made up.
 Links: [practice questions](/resources/edexcel-ial-accounting-project-appraisal-practice/) |
 [course hub](/boards/edexcel/a-level/accounting/) |
 [printable checklist](/checklists/edexcel/a-level/accounting/) |
-[free 10-minute diagnostics](/diagnostics/) |
+[free short diagnostics](/diagnostics/) |
 [Unit 2 exam preparation](/resources/edexcel-ial-accounting-exam-preparation/)
 
 ## The six methods at a glance

@@ -37,7 +37,7 @@ explanations and worked examples, read the
 Test yourself with the [Use of data practice questions](/resources/aqa-a-level-mathematics-use-of-data-in-statistics-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/), the
 [printable checklist](/checklists/aqa/a-level/mathematics/) and the free
-[10-minute diagnostics](/diagnostics/) help you plan.
+[short diagnostics](/diagnostics/) help you plan.
 
 ## The four requirements (3.21)
 

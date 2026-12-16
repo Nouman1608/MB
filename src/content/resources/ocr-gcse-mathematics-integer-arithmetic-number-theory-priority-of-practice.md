@@ -178,7 +178,7 @@ Check: 4 x 27 x 5 = 540.
 
 - Revise with the [revision notes](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-revision-notes/) or the [study guide](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of/).
 - Back to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the printable [checklist](/checklists/ocr/gcse/mathematics/).
-- Find your weak spots with the free [10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

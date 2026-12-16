@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This study guide teaches Topic 10, Respiration, for Cambridge O Level Biology 5090. It is aligned to the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4), and covers every learning outcome in sections 10.1 Respiration, 10.2 Aerobic respiration and 10.3 Anaerobic respiration, including the yeast investigation the syllabus lists. The 5090 syllabus is not tiered, so every candidate studies all of it.
 
-Use it with the [revision notes for this topic](/resources/o-level-biology-5090-respiration-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-respiration-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. Respiration is a set of enzyme-controlled reactions, so the [Enzymes study guide](/resources/enzymes/) explains why temperature matters. To find your weak spots quickly, try one of the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes for this topic](/resources/o-level-biology-5090-respiration-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-respiration-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. Respiration is a set of enzyme-controlled reactions, so the [Enzymes study guide](/resources/enzymes/) explains why temperature matters. To find your weak spots quickly, try one of the [free short diagnostics](/diagnostics/).
 
 ## What this topic covers
 

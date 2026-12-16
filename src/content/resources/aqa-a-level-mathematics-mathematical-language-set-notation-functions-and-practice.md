@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow overarching theme OT1.1 to OT1.5 of the AQA 7357 A-level Mathematics specification (version 1.3), with the notation of Appendix A. They cover precise language, set notation applied to inequalities and probability, functions with domain and range, and critiquing arguments. Work through the [study guide](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and/) first if any topic is new.
 
-Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) | [free 10-minute diagnostics](/diagnostics/)
+Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/checklists/aqa/a-level/mathematics/) | [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) | [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -177,7 +177,7 @@ Find one counter-example and show why it fails, for example n = 4 gives 25 = 5 Ã
 
 - Revise with the [revision notes](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and-revision-notes/) and the [study guide](/resources/aqa-a-level-mathematics-mathematical-language-set-notation-functions-and/).
 - Return to the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and tick off the [checklist](/checklists/aqa/a-level/mathematics/).
-- Use the [free 10-minute diagnostics](/diagnostics/) to locate gaps.
+- Use the [free short diagnostics](/diagnostics/) to locate gaps.
 - [Book a free trial class](/trial/) for teacher-led help.
 
 ## Official syllabus

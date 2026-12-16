@@ -195,7 +195,7 @@ Scale λ in proportion to the interval. A rate of 0.8 faults per metre, for exam
 - [Probability & Statistics 2 study guide](/resources/a-level-maths-9709-probability-statistics-2/)
 - [A Level Mathematics hub](/boards/cambridge/a-level/mathematics/)
 - [Printable 9709 checklist](/checklists/cambridge/a-level/mathematics/)
-- [A Level diagnostic](/practice/9709/diagnostic/a-level/), or [all free 10-minute diagnostics](/diagnostics/)
+- [A Level diagnostic](/practice/9709/diagnostic/a-level/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

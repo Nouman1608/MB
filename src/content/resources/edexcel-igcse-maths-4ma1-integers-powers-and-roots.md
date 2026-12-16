@@ -33,7 +33,7 @@ This study guide teaches sections 1.1 (Integers) and 1.4 (Powers and roots) of t
 
 Each tier sits two papers (1F and 2F, or 1H and 2H). Each paper lasts 2 hours, carries 100 marks and is worth 50% of the qualification. A calculator may be used on every paper. Even so, questions on primes, index laws and surds expect exact working, and a calculator answer with no method often scores nothing on them.
 
-See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-practice/), the topic-level [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-integers-powers-and-roots-practice/), the topic-level [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

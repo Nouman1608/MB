@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the OCR A Level Economics (H460) topics "Alternative methods of government intervention" and "Government failure" (Version 3.0, June 2026, first assessment 2021). All figures are invented ("cu" is a currency unit). Links: [study guide](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and/), [revision notes](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-revision-notes/), [OCR economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover the OCR A Level Economics (H460) topics "Alternative methods of government intervention" and "Government failure" (Version 3.0, June 2026, first assessment 2021). All figures are invented ("cu" is a currency unit). Links: [study guide](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and/), [revision notes](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-revision-notes/), [OCR economics hub](/boards/ocr/a-level/economics/), [printable checklist](/checklists/ocr/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -148,7 +148,7 @@ These questions cover the OCR A Level Economics (H460) topics "Alternative metho
 
 - Review the [revision notes](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-government-intervention-cost-benefit-analysis-and/).
 - Check your coverage on the [printable checklist](/checklists/ocr/a-level/economics/) and the [OCR economics hub](/boards/ocr/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

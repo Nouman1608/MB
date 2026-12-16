@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This set follows the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. It covers sub-topic 4.4, Economic integration. Questions not labelled HL are SL and HL. Questions labelled HL only cover trade creation, trade diversion and the advantages and disadvantages of monetary union. All countries, firms and figures are fictional, and the guide lists no calculations for this sub-topic, so the arithmetic is practice for the ideas. The marks shown in the answers are a revision aid. Real answers are judged against IB criteria, not point by point.
 
-Related pages: the [study guide](/resources/ib-dp-economics-economic-integration/), the [revision notes](/resources/ib-dp-economics-economic-integration-revision-notes/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/). For a quick check of what to revise, use the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [study guide](/resources/ib-dp-economics-economic-integration/), the [revision notes](/resources/ib-dp-economics-economic-integration-revision-notes/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/). For a quick check of what to revise, use the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -155,7 +155,7 @@ Explain the advantages and disadvantages with their mechanisms, say which stakeh
 - Re-read the [revision notes](/resources/ib-dp-economics-economic-integration-revision-notes/) for the definitions and methods.
 - Go back to the [study guide](/resources/ib-dp-economics-economic-integration/) for worked explanations.
 - Tick off outcomes on the [printable checklist](/checklists/ib/ib-dp/economics/) and visit the [IB DP Economics hub](/boards/ib/ib-dp/economics/).
-- Take a [free 10-minute diagnostic](/diagnostics/) to pick your next topic.
+- Take a [free short diagnostic](/diagnostics/) to pick your next topic.
 - [Book a free trial class](/trial/) for live feedback on the answers you found hardest.
 
 ## Official syllabus

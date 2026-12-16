@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers IB Diploma Programme Biology, sections A2.1 (Origins of cells) and A2.3 (Viruses), as set out in the IB *Biology guide*, first assessment 2025. Both sections are additional higher level, so everything here is **HL only**: there is no standard level content in either.
 
-Use it with the [revision notes](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-revision-notes/) and the [practice questions](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-practice/). The wider theme is in [Theme A: Unity and diversity](/resources/ib-dp-biology-theme-a-unity-diversity/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-revision-notes/) and the [practice questions](/resources/ib-dp-biology-origins-of-cells-and-viruses-hl-practice/). The wider theme is in [Theme A: Unity and diversity](/resources/ib-dp-biology-theme-a-unity-diversity/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

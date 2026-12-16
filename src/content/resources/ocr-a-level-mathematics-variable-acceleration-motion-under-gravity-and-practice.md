@@ -184,7 +184,7 @@ Integrating a or v gives a family of answers, so you must add a constant and fin
 
 - Revisit the [revision notes](/resources/ocr-a-level-mathematics-variable-acceleration-motion-under-gravity-and-revision-notes/) and the [study guide](/resources/ocr-a-level-mathematics-variable-acceleration-motion-under-gravity-and/).
 - Use the [course hub](/boards/ocr/a-level/mathematics/) and [checklist](/checklists/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

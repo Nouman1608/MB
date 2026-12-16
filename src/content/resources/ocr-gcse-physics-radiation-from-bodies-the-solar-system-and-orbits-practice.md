@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements P8.3d, P8.3e, P8.3f, P8.3g and P8.3h of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). P8.3f, P8.3g and P8.3h are in bold in the specification, so Questions 6 to 11, which test them, are Higher Tier only. Questions 1 to 5 and 12 (P8.3d, P8.3e and orbital speed from distance and time) are for both tiers. All five statements are separate Physics only content (not in Combined Science). Learn the content first in the [study guide](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits/) or the [revision notes](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits-revision-notes/). The [course hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/) are linked for planning.
+These questions cover statements P8.3d, P8.3e, P8.3f, P8.3g and P8.3h of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). P8.3f, P8.3g and P8.3h are in bold in the specification, so Questions 6 to 11, which test them, are Higher Tier only. Questions 1 to 5 and 12 (P8.3d, P8.3e and orbital speed from distance and time) are for both tiers. All five statements are separate Physics only content (not in Combined Science). Learn the content first in the [study guide](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits/) or the [revision notes](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits-revision-notes/). The [course hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/) are linked for planning.
 
 ## Questions
 
@@ -145,7 +145,7 @@ These questions cover statements P8.3d, P8.3e, P8.3f, P8.3g and P8.3h of OCR GCS
 - Go back to the [revision notes](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits-revision-notes/) for the short summary.
 - Re-read the [study guide](/resources/ocr-gcse-physics-radiation-from-bodies-the-solar-system-and-orbits/) for the worked examples.
 - Check progress on the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -39,7 +39,7 @@ Learn the methods first in the [Data presentation study guide](/resources/aqa-a-
 and the [Data presentation revision notes](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) list the rest of the course, and the
-free [10-minute diagnostics](/diagnostics/) show which topic to practise next.
+free [short diagnostics](/diagnostics/) show which topic to practise next.
 
 ## Questions
 
@@ -242,7 +242,7 @@ Give one comparison of location (such as the median) and one of spread (such as 
 - [Statistical sampling practice questions](/resources/aqa-a-level-mathematics-statistical-sampling-practice/), for where your data come from
 - [AQA A-level Mathematics course hub](/boards/aqa/a-level/mathematics/)
 - [Printable 7357 checklist](/checklists/aqa/a-level/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

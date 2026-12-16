@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense sections 2.1 Business documentation and 2.2 Books of original entry of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Paper 1 draws on topics 1 to 3. For full explanations and worked examples, use the [study guide](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry/). All businesses and figures are invented, and amounts are in dollars ($).
 
-Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). For exam-style questions, use the [practice set](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry-practice/).
+Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). For exam-style questions, use the [practice set](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry-practice/).
 
 Note: the specification names only the documents and books listed under 2.1 and 2.2. Terms such as imprest system, contra entry, trade and cash discount, analysis columns and narrative are standard practice added here to help you prepare them, not specification wording.
 

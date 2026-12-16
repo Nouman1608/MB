@@ -185,7 +185,7 @@ Give two separate pieces of evidence, such as melting below the known value and 
 - [Chemical analysis study guide](/resources/aqa-gcse-chemistry-8462-chemical-analysis/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable AQA GCSE Chemistry checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

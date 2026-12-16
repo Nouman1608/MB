@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 2.1.2 c (Supply-side policy) and section 2.1.3 a (the trade-off between macroeconomic objectives) of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026. Both sit in Topic 2.1, Government and the economy, which belongs to Paper 2: Macroeconomics and the Global Economy. The specification has a single tier of entry, so everything here is for every candidate. All figures are invented, and Country A and the other places are fictional.
 
-Use it with the [revision notes](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-revision-notes/) and the [practice questions](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-practice/). Course pages: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/). Fiscal policy, monetary policy and government controls are separate parts of 2.1.2 and are not taught here.
+Use it with the [revision notes](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-revision-notes/) and the [practice questions](/resources/edexcel-igcse-economics-supply-side-policy-and-trade-offs-between-objectives-practice/). Course pages: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/) and the [free short diagnostics](/diagnostics/). Fiscal policy, monetary policy and government controls are separate parts of 2.1.2 and are not taught here.
 
 ## What you must be able to do
 

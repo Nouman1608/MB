@@ -206,7 +206,7 @@ For the rest of J248, use the [course hub](/boards/ocr/gcse/chemistry/) and the 
 ## More on this topic
 
 - [Revision notes for this sub-topic](/resources/ocr-gcse-chemistry-improving-processes-and-products-revision-notes/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Study guide with worked examples](/resources/ocr-gcse-chemistry-improving-processes-and-products/)
 - [Book a free trial class](/trial/)
 - [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/)

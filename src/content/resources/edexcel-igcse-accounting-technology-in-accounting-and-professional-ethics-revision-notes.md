@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense sections 1.3 Use of technology in accounting and 1.4 Professional ethics of Topic 1, The accounting environment, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Paper 1 draws exclusively on Topics 1 to 3. For full explanations and worked examples, use the [study guide](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). For exam-style questions, use the [practice set](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-practice/). All money amounts here are in dollars.
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). For exam-style questions, use the [practice set](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-practice/). All money amounts here are in dollars.
 
 ## 1.3 (a) Benefits of technology
 

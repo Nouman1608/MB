@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to asif-iqbal (accountable teacher, D-379). 20
 
 These questions cover section 3.3 Costs and break-even analysis of the Pearson Edexcel International GCSE in Business (4BS1) specification, Issue 2, February 2026. They suit both Paper 1 (small businesses) and Paper 2 (large businesses), as both can draw on the whole content. Money is in pounds; businesses are invented. The standard form is: break-even output = fixed costs ÷ contribution per unit, where contribution per unit = selling price − variable cost per unit. Rounding break-even output up to a whole unit is the writer's own advice, and the formula is the standard form; neither is specification text.
 
-Course links: [Edexcel IGCSE Business hub](/boards/edexcel/igcse/business/) and the [printable checklist](/checklists/edexcel/igcse/business/). Read the [study guide](/resources/edexcel-igcse-business-costs-and-break-even-analysis/) and [revision notes](/resources/edexcel-igcse-business-costs-and-break-even-analysis-revision-notes/) first. The [free 10-minute diagnostics](/diagnostics/) test wider knowledge.
+Course links: [Edexcel IGCSE Business hub](/boards/edexcel/igcse/business/) and the [printable checklist](/checklists/edexcel/igcse/business/). Read the [study guide](/resources/edexcel-igcse-business-costs-and-break-even-analysis/) and [revision notes](/resources/edexcel-igcse-business-costs-and-break-even-analysis-revision-notes/) first. The [free short diagnostics](/diagnostics/) test wider knowledge.
 
 ## Questions
 
@@ -165,7 +165,7 @@ Course links: [Edexcel IGCSE Business hub](/boards/edexcel/igcse/business/) and 
 - Recap the formulas in the [revision notes](/resources/edexcel-igcse-business-costs-and-break-even-analysis-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-igcse-business-costs-and-break-even-analysis/).
 - Course hub: [Edexcel IGCSE Business](/boards/edexcel/igcse/business/) and the [printable checklist](/checklists/edexcel/igcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

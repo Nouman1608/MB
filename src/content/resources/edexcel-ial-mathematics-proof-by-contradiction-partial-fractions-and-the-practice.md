@@ -199,7 +199,7 @@ A repeated factor such as (x − 3)² needs two terms, B/(x − 3) + C/(x − 3)
 - Review the [revision notes](/resources/edexcel-ial-mathematics-proof-by-contradiction-partial-fractions-and-the-revision-notes/) for this unit.
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-proof-by-contradiction-partial-fractions-and-the/) for any section you found hard.
 - Return to the [course hub](/boards/edexcel/a-level/mathematics/) and tick off the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+- Take the [free short diagnostics](/diagnostics/) to see what to revise next.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Official syllabus

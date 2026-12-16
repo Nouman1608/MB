@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-The questions below draw on the AQA AS and A-level Economics specification (version 1.3, 29 June 2022) sub-section Fiscal policy, numbered 3.2.5.1 on the AQA website (4.2.5.1 in the combined PDF). None of this content is labelled AS-only or A-level-only. All figures are invented. Start with the [study guide](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the/) and [revision notes](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the-revision-notes/) first. See also the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+The questions below draw on the AQA AS and A-level Economics specification (version 1.3, 29 June 2022) sub-section Fiscal policy, numbered 3.2.5.1 on the AQA website (4.2.5.1 in the combined PDF). None of this content is labelled AS-only or A-level-only. All figures are invented. Start with the [study guide](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the/) and [revision notes](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the-revision-notes/) first. See also the [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -146,7 +146,7 @@ End with a judgement tied to a condition, such as how much spare capacity there 
 
 - Go back over the [revision notes](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the-revision-notes/) and [study guide](/resources/aqa-a-level-economics-fiscal-policy-government-spending-taxation-and-the/).
 - Use the [course hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/) to plan what to revise next.
-- Take the [free 10-minute diagnostics](/diagnostics/) for all topics.
+- Take the [free short diagnostics](/diagnostics/) for all topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements B3.3f to B3.3j of module B3.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions labelled Higher Tier only draw on B3.3i (ADH) or B3.3j (responses to challenges), which are in bold in the specification. The others suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh/) or the [revision notes](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [all free 10-minute diagnostics](/diagnostics/).
+These questions cover statements B3.3f to B3.3j of module B3.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions labelled Higher Tier only draw on B3.3i (ADH) or B3.3j (responses to challenges), which are in bold in the specification. The others suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh/) or the [revision notes](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -168,7 +168,7 @@ These questions cover statements B3.3f to B3.3j of module B3.3 in OCR GCSE (9-1)
 
 - Reread the [revision notes](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-osmoregulation-water-balance-the-kidney-and-adh/).
 - Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [checklist](/checklists/ocr/gcse/biology/).
-- Find weak spots with the [all free 10-minute diagnostics](/diagnostics/).
+- Find weak spots with the [all free short diagnostics](/diagnostics/).
 - Want a teacher to go through your answers? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

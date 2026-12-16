@@ -198,7 +198,7 @@ where k, m ∈ ℝ.
 - Re-learn any weak topic in the [vectors, lines and planes study guide](/resources/ib-dp-mathematics-aa-hl-vectors-lines-planes/).
 - See the rest of the course on the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
 - Plan with the [AA exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

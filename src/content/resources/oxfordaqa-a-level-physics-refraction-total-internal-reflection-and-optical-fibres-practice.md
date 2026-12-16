@@ -150,7 +150,7 @@ These questions follow section 3.5.8 (Refraction at a plane surface) of the Oxfo
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-refraction-total-internal-reflection-and-optical-fibres-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-refraction-total-internal-reflection-and-optical-fibres/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and visit the [course hub](/boards/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to check what to revise next.
+- Take one of the [free short diagnostics](/diagnostics/) to check what to revise next.
 - [Book a free trial class](/trial/) if you want help with any of these questions.
 
 ## Frequently asked questions

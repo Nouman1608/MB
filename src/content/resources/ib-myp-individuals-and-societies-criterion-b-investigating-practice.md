@@ -130,7 +130,7 @@ Add sub-questions, a sample, named sources, a timeline and ethical steps, then c
 - [Criterion B study guide](/resources/ib-myp-individuals-and-societies-criterion-b-investigating/)
 - [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/)
 - [Printable MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

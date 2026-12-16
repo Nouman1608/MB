@@ -171,7 +171,7 @@ A tariff may cut imports, but trading partners can retaliate with their own barr
 
 - Re-read the [revision notes](/resources/ib-dp-economics-arguments-for-and-against-protection-revision-notes/) and [study guide](/resources/ib-dp-economics-arguments-for-and-against-protection/).
 - Return to the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and tick off the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/) if you would like feedback on a written answer.
 
 ## Official syllabus

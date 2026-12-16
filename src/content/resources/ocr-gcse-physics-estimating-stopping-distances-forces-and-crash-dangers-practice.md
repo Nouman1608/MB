@@ -143,7 +143,7 @@ These questions follow the OCR GCSE (9-1) Gateway Science Physics A specificatio
 
 - Review the [revision notes](/resources/ocr-gcse-physics-estimating-stopping-distances-forces-and-crash-dangers-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-estimating-stopping-distances-forces-and-crash-dangers/).
 - Tick off the topic on the [OCR GCSE Physics checklist](/checklists/ocr/gcse/physics/) and see the [course hub](/boards/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

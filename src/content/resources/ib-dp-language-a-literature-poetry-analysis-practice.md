@@ -200,7 +200,7 @@ As with Question 11, real comparative work is marked holistically against the IB
 - [Poetry study guide](/resources/ib-dp-language-a-literature-poetry-analysis/)
 - [Language A: Literature course hub](/boards/ib/ib-dp/language-a-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

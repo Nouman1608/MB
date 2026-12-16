@@ -69,7 +69,18 @@ export interface FlashcardDeck {
   boardSlug: string;
   qualificationSlug: string;
   subjectSlug: string;
+  /**
+   * The syllabus the cards follow. Equals the current SyllabusVersion's code,
+   * or, where that record names two syllabuses ("7712 / 7717"), the one of
+   * them the deck is written for.
+   */
   syllabusCode: string;
+  /**
+   * Set only when syllabusCode was changed after the deck was published: the
+   * code the deck was first published under, so progress saved in the browser
+   * (keyed by deckStorageId) is kept.
+   */
+  storageCode?: string;
   /** Must equal the current SyllabusVersion.syllabusSeries -- a deck never silently spans series. */
   syllabusSeries: string;
   /**

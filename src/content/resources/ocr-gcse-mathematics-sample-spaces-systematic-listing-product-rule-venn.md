@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379). 2026-11-24: markdown section headings retitled so they read apart from the page blocks (audit P17)."
 ---
 
-This study guide is written for OCR GCSE (9-1) Mathematics J560, using the specification Version 2.1 (August 2026). It covers sections 11.02a, 11.02b and 11.02c: sample spaces, systematic listing, the product rule for counting, and Venn diagrams and sets. Most of the content is for both tiers. Anything that is Higher tier only is labelled "Higher tier only". Use the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/) to see where this fits, and take a [10-minute diagnostic](/diagnostics/) to find your weak spots.
+This study guide is written for OCR GCSE (9-1) Mathematics J560, using the specification Version 2.1 (August 2026). It covers sections 11.02a, 11.02b and 11.02c: sample spaces, systematic listing, the product rule for counting, and Venn diagrams and sets. Most of the content is for both tiers. Anything that is Higher tier only is labelled "Higher tier only". Use the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/) to see where this fits, and take a [short diagnostic](/diagnostics/) to find your weak spots.
 
 Tree diagrams and the addition and multiplication laws are separate sections of the specification and are not taught here.
 

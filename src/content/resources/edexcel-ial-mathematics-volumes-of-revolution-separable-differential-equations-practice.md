@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover Pearson Edexcel International Advanced Level Mathematics (Specification Issue 3, April 2019), unit P4 sections 6.1, 6.4 and 6.5. P4 is compulsory for IAL Mathematics and Pure Mathematics and has no IAS weighting. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations/) and the [revision notes](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations-revision-notes/). See also the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Give exact answers unless told otherwise.
+These questions cover Pearson Edexcel International Advanced Level Mathematics (Specification Issue 3, April 2019), unit P4 sections 6.1, 6.4 and 6.5. P4 is compulsory for IAL Mathematics and Pure Mathematics and has no IAS weighting. Teaching is in the [study guide](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations/) and the [revision notes](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations-revision-notes/). See also the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Give exact answers unless told otherwise.
 
 ## Questions
 
@@ -126,7 +126,7 @@ Add a single constant on one side when you integrate, then use the given values 
 - Condense the topic with the [revision notes](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations-revision-notes/).
 - Re-read worked methods in the [study guide](/resources/edexcel-ial-mathematics-volumes-of-revolution-separable-differential-equations/).
 - See the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - Book a free trial class at the [trial page](/trial/) for help with this unit.
 
 ## Official syllabus

@@ -185,7 +185,7 @@ Use these relative atomic masses: N = 14.0, C = 12.0, Cl = 35.5, H = 1.0, O = 16
 - [Topic 19 study guide](/resources/edexcel-ial-chemistry-amines-amides-amino-acids-and-proteins/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable Edexcel Chemistry checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

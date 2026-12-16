@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section **1.10 Vectors (1.10a to 1.10h)** of the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026). For the reasoning and longer worked examples, go to the [study guide](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions/). Test yourself afterwards with the [practice questions](/resources/ocr-a-level-mathematics-vectors-in-two-and-three-dimensions-practice/).
 
-Two-dimensional work is Stage 1 (shared with AS). Three-dimensional vectors (1.10b) and kinematics with vectors (1.10h) are **A Level only**. The specification excludes the direction of a vector in three dimensions. Course hub: [/boards/ocr/a-level/mathematics/](/boards/ocr/a-level/mathematics/). Printable checklist: [/checklists/ocr/a-level/mathematics/](/checklists/ocr/a-level/mathematics/). The [free 10-minute diagnostics](/diagnostics/) will show which parts need most work.
+Two-dimensional work is Stage 1 (shared with AS). Three-dimensional vectors (1.10b) and kinematics with vectors (1.10h) are **A Level only**. The specification excludes the direction of a vector in three dimensions. Course hub: [/boards/ocr/a-level/mathematics/](/boards/ocr/a-level/mathematics/). Printable checklist: [/checklists/ocr/a-level/mathematics/](/checklists/ocr/a-level/mathematics/). The [free short diagnostics](/diagnostics/) will show which parts need most work.
 
 ## Key definitions
 

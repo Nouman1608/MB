@@ -16,11 +16,11 @@ syllabusTopics:
 description: "Comparison-table notes on the four Rightly Guided Caliphs: rules, policies, challenges and lessons for government, for Cambridge O Level Islamiyat 2058."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-08
 publishedDate: 2026-11-08
 featured: false
-reviewNote: "2026-11-08 recheck: added a short exam-format/content section (page was under 900 words); please re-review; 2026-11-08: credited to azam-siddique (accountable teacher, D-379). 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1)."
+reviewNote: "2026-11-08 recheck: added a short exam-format/content section (page was under 900 words); please re-review; 2026-11-08: credited to azam-siddique (accountable teacher, D-379). 2026-11-23: (pbuh) and (RA) honorifics and apostrophe style standardised (audit D1). 2026-12-16: attributed Shi'a view of the succession added (audit 4.8); please re-review."
 ---
 
 **These notes cover Paper 2 Topic 3 of Cambridge O Level Islamiyat 2058, The Period of Rule of the
@@ -44,6 +44,9 @@ states. Events before 632, during the Prophet's (pbuh) lifetime, belong to Paper
 | Main challenge | Apostasy, false prophets, refusal of zakat | Governing a rapidly growing state | Unrest and accusations of favouritism | Civil conflict and the Kharijites |
 | Key achievement | Unity restored; Qur'an gathered into one copy | Conquests and administration | Standard copies of the Qur'an; navy | Justice and learning in a time of crisis |
 | End of rule | Died of illness | Stabbed by Abu Lu'lu'a | Martyred by rebels in Madina | Struck by Ibn Muljam in Kufa |
+
+The "How chosen" row is the Sunni account. Shi'a Muslims believe that the Prophet (pbuh) had already named
+Ali (RA) as his successor at Ghadir Khumm, and so regard Ali (RA) as the first rightful Imam.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-o-level-islamiyat-2058-rightly-guided-caliphs--01-caliphs-timeline.webp" width="900" height="517" alt="A scaled bar from 632 to 661 divided into the rules of Abu Bakr (632–634), Umar (634–644), Uthman (644–656) and Ali (RA) (656–661), with key events for each: Usama's army, the Ridda wars and the collection of the Qur'an; Umar's conquests and administration; Uthman's expansion, navy, standard copies and the siege; and Ali (RA)'s battles of the Camel, Siffin and Nahrawan." loading="lazy">

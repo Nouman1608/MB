@@ -179,7 +179,7 @@ Read the [study guide](/resources/aqa-gcse-business-marketing/) and the [revisio
 
 - Revise with the [revision notes](/resources/aqa-gcse-business-marketing-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-business-marketing/).
 - Tick off the topic on the [checklist](/checklists/aqa/gcse/business/) and visit the [course hub](/boards/aqa/gcse/business/).
-- Try a [free 10-minute diagnostic](/diagnostics/) next.
+- Try a [free short diagnostic](/diagnostics/) next.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

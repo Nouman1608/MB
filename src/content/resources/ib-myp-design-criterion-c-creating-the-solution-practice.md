@@ -179,7 +179,7 @@ Credit, one each: workable order [1]; one action per step [1]; a time for every 
 - [Study guide](/resources/ib-myp-design-criterion-c-creating-the-solution/) for full explanations.
 - More practice: [criteria in practice questions](/resources/ib-myp-design-criteria-in-practice-practice/), [design cycle questions](/resources/ib-myp-design-design-cycle-practice/).
 - [IB MYP Design hub](/boards/ib/ib-myp/myp-design/) and [printable checklist](/checklists/ib/ib-myp/myp-design/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

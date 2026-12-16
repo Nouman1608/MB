@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 11, Video and audio editing**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), sections 11.1 Video editing and 11.2 Audio editing. Topic 11 is an **AS Level** topic. Paper 1 (Theory) questions are based on sections 1–11 and Paper 2 (Practical) tasks on sections 8–11. Every question can be answered on paper. Calculators are not allowed in Paper 1, so the numbers work by hand.
 
-Learn the content first in the [Video and audio editing study guide](/resources/a-level-cambridge-ict-video-and-audio-editing/) and the [Video and audio editing revision notes](/resources/a-level-cambridge-ict-video-and-audio-editing-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [Video and audio editing study guide](/resources/a-level-cambridge-ict-video-and-audio-editing/) and the [Video and audio editing revision notes](/resources/a-level-cambridge-ict-video-and-audio-editing-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 Answers show one acceptable set of points, with a [1] per creditworthy point. This is indicative marking, not an official mark scheme; other valid points also earn credit.
 
@@ -155,7 +155,7 @@ Answers show one acceptable set of points, with a [1] per creditworthy point. Th
 - Revise with the [Video and audio editing revision notes](/resources/a-level-cambridge-ict-video-and-audio-editing-revision-notes/).
 - Go back to the [Video and audio editing study guide](/resources/a-level-cambridge-ict-video-and-audio-editing/) for full explanations.
 - [Cambridge A Level ICT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

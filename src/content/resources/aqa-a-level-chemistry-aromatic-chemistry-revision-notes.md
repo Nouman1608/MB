@@ -34,7 +34,7 @@ For full explanations and worked examples, read the
 yourself with the [aromatic chemistry practice questions](/resources/aqa-a-level-chemistry-aromatic-chemistry-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. The
-[free 10-minute diagnostics](/diagnostics/) help you find weak spots. Electrophiles and curly arrows were
+[free short diagnostics](/diagnostics/) help you find weak spots. Electrophiles and curly arrows were
 first met in the [alkenes revision notes](/resources/aqa-a-level-chemistry-alkenes-revision-notes/), and
 enthalpy changes in the [energetics revision notes](/resources/aqa-a-level-chemistry-energetics-revision-notes/).
 

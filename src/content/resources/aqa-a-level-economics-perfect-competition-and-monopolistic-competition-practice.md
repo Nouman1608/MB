@@ -139,7 +139,7 @@ Not at the lowest point of average cost. It makes normal profit where AR touches
 - Re-read the [study guide](/resources/aqa-a-level-economics-perfect-competition-and-monopolistic-competition/).
 - More practice: [microeconomics practice](/resources/aqa-a-level-economics-microeconomics-practice/).
 - Go to the [course hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

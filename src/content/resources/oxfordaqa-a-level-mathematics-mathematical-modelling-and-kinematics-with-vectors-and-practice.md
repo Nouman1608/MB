@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover sections M2.1 (mathematical modelling) and M2.2 (kinematics) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International A-level Unit M2 (Mechanics); it is not examined at International AS. Distances are in metres and times in seconds unless stated, and where needed take g = 9.8 m s⁻².
 
-Learn the method first in the [study guide](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and-revision-notes/). Course links: [hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Learn the method first in the [study guide](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and-revision-notes/). Course links: [hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -176,7 +176,7 @@ Learn the method first in the [study guide](/resources/oxfordaqa-a-level-mathema
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-mathematics-mathematical-modelling-and-kinematics-with-vectors-and/).
 - Tick off M2.1 and M2.2 on the [checklist](/checklists/oxfordaqa/a-level/mathematics/) and visit the course [hub](/boards/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+- Take the [free short diagnostics](/diagnostics/) to find gaps.
 - [Book a free trial class](/trial/) for help with any question you could not finish.
 
 ## Frequently asked questions

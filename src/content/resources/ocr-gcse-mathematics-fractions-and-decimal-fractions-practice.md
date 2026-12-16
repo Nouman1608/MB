@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover sections **2.01 Fractions** and **2.02 Decimal fractions** of OCR GCSE (9-1) Mathematics, J560, in Version 2.1 of the specification (August 2026). Everything is for both tiers except question 8, which tests recurring decimals and exact fractions and is **Higher tier only**. Attempt every question by hand: the specification asks for the decimal skills in section 2.02 without a calculator, and Paper 2 and Paper 5 do not allow one.
 
-Read the [study guide](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions/) or the [revision notes](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions-revision-notes/) first. The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/) cover the whole course. For percentages and mixed topic questions, see the [fractions, decimals and percentages practice](/resources/ocr-gcse-mathematics-fractions-decimals-percentages-practice/). A [free 10-minute diagnostic](/diagnostics/) can show where your gaps are.
+Read the [study guide](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions/) or the [revision notes](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions-revision-notes/) first. The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/) cover the whole course. For percentages and mixed topic questions, see the [fractions, decimals and percentages practice](/resources/ocr-gcse-mathematics-fractions-decimals-percentages-practice/). A [free short diagnostic](/diagnostics/) can show where your gaps are.
 
 ## Questions
 
@@ -149,7 +149,7 @@ Read the [study guide](/resources/ocr-gcse-mathematics-fractions-and-decimal-fra
 - Recap with the [revision notes](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions-revision-notes/).
 - Return to the [study guide](/resources/ocr-gcse-mathematics-fractions-and-decimal-fractions/) for any skill that went wrong.
 - Visit the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Use the [free 10-minute diagnostics](/diagnostics/) to choose your next topic.
+- Use the [free short diagnostics](/diagnostics/) to choose your next topic.
 - [Book a free trial class](/trial/) for help from a teacher.
 
 ## Frequently asked questions

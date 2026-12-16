@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow the *OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2*, sections P2.3 (Cartesian and parametric equations) and P2.5 (eˣ, ln x, exponential growth and decay). This content sits in Unit P2 (Pure Maths), part of the International A-level only. It applies to International AS exams from May/June 2018 and International A-level exams from May/June 2019.
 
-Learn the content first from the [study guide](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic-revision-notes/). The [course hub](/boards/oxfordaqa/a-level/mathematics/) and [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) show the rest of the course, and the [free 10-minute diagnostics](/diagnostics/) help you find weak topics. Give exact answers where asked, and otherwise 3 significant figures.
+Learn the content first from the [study guide](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic-revision-notes/). The [course hub](/boards/oxfordaqa/a-level/mathematics/) and [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) show the rest of the course, and the [free short diagnostics](/diagnostics/) help you find weak topics. Give exact answers where asked, and otherwise 3 significant figures.
 
 ## Questions
 
@@ -162,7 +162,7 @@ Learn the content first from the [study guide](/resources/oxfordaqa-a-level-math
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic-revision-notes/) and then redo any question you lost marks on.
 - Go back to the [study guide](/resources/oxfordaqa-a-level-mathematics-parametric-equations-and-exponential-and-logarithmic/) for full explanations.
 - Open the [course page](/boards/oxfordaqa/a-level/mathematics/) and tick the outcomes on the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take all the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Frequently asked questions

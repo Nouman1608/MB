@@ -226,7 +226,7 @@ t = 9.65, so **after 9.65 years (during the 10th year)** [1]
 - Relearn weak topics in the [study guide](/resources/ib-dp-mathematics-ai-functions-modelling/).
 - See every unit on the [IB Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Tick off each section on the [printable checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

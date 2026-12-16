@@ -126,7 +126,7 @@ Judgement: choose A, because it earns more in year one (60,200 against 50,000), 
 - Re-read the [study guide](/resources/cambridge-a-level-business-capacity-utilisation-and-outsourcing/) for any question you missed.
 - Revise from the [revision notes](/resources/cambridge-a-level-business-capacity-utilisation-and-outsourcing-revision-notes/).
 - Open the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and tick off the [checklist](/checklists/cambridge/a-level/business/).
-- Find weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find weak spots with the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

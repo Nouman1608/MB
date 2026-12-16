@@ -184,7 +184,7 @@ Explain how closing the switch in circuit A starts the motor, and what happens w
 - [Waves practice questions](/resources/aqa-gcse-physics-8463-waves-practice/)
 - [AQA GCSE Physics course hub](/boards/aqa/gcse/physics/)
 - [Printable checklist](/checklists/aqa/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

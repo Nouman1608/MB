@@ -217,7 +217,7 @@ Callum Reyes owns Northgate Tiles. Draft profit for the year is 41,600 on revenu
 - Exam-style questions with marked answers: [practice questions](/resources/edexcel-ial-accounting-social-and-ethical-accounting-practice/)
 - Depreciation methods and the accounting concepts: [principles and double entry guide](/resources/a-level-edexcel-accounting-principles-and-double-entry-bookkeeping/)
 - Time and question choice on the Unit 1 paper: [exam preparation guide](/resources/edexcel-ial-accounting-exam-preparation/)
-- Find your weak spots: [all free 10-minute diagnostics](/diagnostics/)
+- Find your weak spots: [all free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

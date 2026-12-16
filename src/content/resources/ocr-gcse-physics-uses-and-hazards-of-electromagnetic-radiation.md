@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide covers statements P5.2g to P5.2j of the OCR GCSE (9-1) Gateway Science Physics A specification (J249, Version 5.0, July 2026, first assessment 2018). They sit in topic P5, Waves in matter, under P5.2 The electromagnetic spectrum. The statement on hidden structures, P5.2i, and the statement on radio waves and circuits, P5.2j, are printed in bold in the specification, so they are tested only in the Higher Tier papers. P5.2g and P5.2h are assessed in both tiers. P5.2i is also marked as separate Physics only content. The nature of the waves, their common speed and the frequency and wavelength relationships are separate statements and are not taught here.
 
-Related pages: the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), the [printable checklist](/checklists/ocr/gcse/physics/), the [revision notes](/resources/ocr-gcse-physics-uses-and-hazards-of-electromagnetic-radiation-revision-notes/), the [practice questions](/resources/ocr-gcse-physics-uses-and-hazards-of-electromagnetic-radiation-practice/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), the [printable checklist](/checklists/ocr/gcse/physics/), the [revision notes](/resources/ocr-gcse-physics-uses-and-hazards-of-electromagnetic-radiation-revision-notes/), the [practice questions](/resources/ocr-gcse-physics-uses-and-hazards-of-electromagnetic-radiation-practice/) and the free [short diagnostics](/diagnostics/).
 
 ## What this guide covers
 

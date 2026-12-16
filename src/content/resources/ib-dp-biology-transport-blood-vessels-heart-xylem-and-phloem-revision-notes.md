@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense IB Diploma Programme Biology section B3.2 (Transport) from the IB *Biology guide*, first assessment 2025. Statements B3.2.1 to B3.2.10 are SL and HL. Statements B3.2.11 to B3.2.18 are additional higher level, so they are **HL only**.
 
-For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem/), then test yourself with the [practice questions](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-practice/). Wider theme: [Theme B revision notes](/resources/ib-dp-biology-theme-b-form-function-revision-notes/). Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To locate weak areas, try the [free 10-minute diagnostics](/diagnostics/).
+For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem/), then test yourself with the [practice questions](/resources/ib-dp-biology-transport-blood-vessels-heart-xylem-and-phloem-practice/). Wider theme: [Theme B revision notes](/resources/ib-dp-biology-theme-b-form-function-revision-notes/). Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To locate weak areas, try the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

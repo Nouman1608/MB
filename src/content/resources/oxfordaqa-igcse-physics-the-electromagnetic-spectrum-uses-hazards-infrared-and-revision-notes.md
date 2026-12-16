@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 These revision notes condense section 3.3.2, The electromagnetic spectrum (statements a to m), of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. The qualification is untiered. Statements e and f, and the emission detail in d, are for the full Physics award. For full explanations read the [study guide](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and/) first, then try the [practice questions](/resources/oxfordaqa-igcse-physics-the-electromagnetic-spectrum-uses-hazards-infrared-and-practice/).
 
-Course pages: [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Course pages: [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

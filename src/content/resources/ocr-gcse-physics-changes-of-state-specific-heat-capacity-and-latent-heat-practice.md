@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover topic P1.2 (Changes of state, statements P1.2a to P1.2f) of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). None of the statements is Higher Tier only, so every question is suitable for both tiers. Where data are needed they are given in the question. Learn the ideas first in the [study guide](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat/) or the [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/). The [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/) show the rest of the course, and the [free 10-minute diagnostics](/diagnostics/) help you find weak topics.
+These questions cover topic P1.2 (Changes of state, statements P1.2a to P1.2f) of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). None of the statements is Higher Tier only, so every question is suitable for both tiers. Where data are needed they are given in the question. Learn the ideas first in the [study guide](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat/) or the [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/). The [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/) show the rest of the course, and the [free short diagnostics](/diagnostics/) help you find weak topics.
 
 ## Questions
 
@@ -173,7 +173,7 @@ Split it into stages: use E = mcΔθ for each temperature change and E = mL for 
 
 - Re-read the [revision notes](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-changes-of-state-specific-heat-capacity-and-latent-heat/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off the [checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

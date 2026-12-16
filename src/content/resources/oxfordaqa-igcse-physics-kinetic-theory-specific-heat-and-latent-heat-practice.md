@@ -171,7 +171,7 @@ These questions cover sections 3.4.1 and 3.4.2 of the OxfordAQA International GC
 
 * Read the [revision notes](/resources/oxfordaqa-igcse-physics-kinetic-theory-specific-heat-and-latent-heat-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-physics-kinetic-theory-specific-heat-and-latent-heat/).
 * Go to the [course hub](/boards/oxfordaqa/igcse/physics/) and tick this topic off on the [checklist](/checklists/oxfordaqa/igcse/physics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+* Take the [free short diagnostics](/diagnostics/) to see what to revise next.
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

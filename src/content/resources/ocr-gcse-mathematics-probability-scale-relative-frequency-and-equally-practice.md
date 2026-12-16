@@ -168,7 +168,7 @@ Tree: 320 tickets, adult 200 (popcorn 140, no popcorn 60), child 120 (popcorn 90
 - Re-read the [study guide](/resources/ocr-gcse-mathematics-probability-scale-relative-frequency-and-equally/) for any outcome you found hard.
 - Use the [revision notes](/resources/ocr-gcse-mathematics-probability-scale-relative-frequency-and-equally-revision-notes/) for a final recap.
 - Check the [course hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - For help with any question you could not do, [book a free trial class](/trial/).
 
 ## Frequently asked questions

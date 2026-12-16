@@ -45,7 +45,7 @@ specification examines it.
 Before you start, work through the [study guide](/resources/oxfordaqa-a-level-chemistry-periodicity/) and the
 [revision notes](/resources/oxfordaqa-a-level-chemistry-periodicity-revision-notes/). The questions use
 rounded values from standard data tables (phosphorus as white P₄, sulfur as S₈). If you would
-rather see where you stand before you begin, a free [10-minute diagnostic](/diagnostics/) will tell you.
+rather see where you stand before you begin, a free [short diagnostic](/diagnostics/) will tell you.
 
 ## Questions
 
@@ -212,7 +212,7 @@ change, with the data, and then give the reason; a reason on its own leaves the 
 - [Bonding and structure](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

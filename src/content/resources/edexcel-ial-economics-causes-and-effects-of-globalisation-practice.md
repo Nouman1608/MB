@@ -168,7 +168,7 @@ Separate the gain to the TNC from the gain to the host country. The host's net b
 - [Study guide](/resources/edexcel-ial-economics-causes-and-effects-of-globalisation/)
 - [Course hub](/boards/edexcel/a-level/economics/)
 - [Checklist](/checklists/edexcel/a-level/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

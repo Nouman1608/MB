@@ -161,7 +161,7 @@ Learn the content first with the [study guide](/resources/a-level-cambridge-ict-
 - Related practice: [expert systems practice](/resources/a-level-cambridge-ict-expert-systems-practice/) and [monitoring and control practice](/resources/a-level-ict-monitoring-control-practice/)
 - Course hub: [Cambridge A Level IT](/boards/cambridge/a-level/ict/)
 - Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/)
-- Find your gaps with [all free 10-minute diagnostics](/diagnostics/)
+- Find your gaps with [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -144,7 +144,7 @@ Arguments for and against, followed by a decision and a reason that depends on t
 - Re-read the [revision notes](/resources/o-level-business-enterprise-business-growth-and-size-revision-notes/) for the points you missed.
 - Revisit the [study guide](/resources/enterprise-business-growth-and-size/).
 - Check coverage on the [checklist](/checklists/cambridge/o-level/business/) and the [course hub](/boards/cambridge/o-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

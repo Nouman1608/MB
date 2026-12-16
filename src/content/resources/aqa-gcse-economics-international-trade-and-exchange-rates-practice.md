@@ -121,7 +121,7 @@ Yes. A firm that exports and also buys imported materials gains on one side and 
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-international-trade-and-exchange-rates-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-international-trade-and-exchange-rates/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

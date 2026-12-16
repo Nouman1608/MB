@@ -150,7 +150,7 @@ These questions cover the first part of sub-topic C4.2, Transfers of energy and 
 
 - Review with the [revision notes](/resources/ib-dp-biology-energy-flow-in-ecosystems-food-chains-trophic-levels-revision-notes/) and the [study guide](/resources/ib-dp-biology-energy-flow-in-ecosystems-food-chains-trophic-levels/).
 - Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/); [checklist](/checklists/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak topics.
+- Take the [free short diagnostics](/diagnostics/) to find weak topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

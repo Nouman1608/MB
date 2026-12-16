@@ -167,7 +167,7 @@ Learn the content first from the [study guide](/resources/aqa-a-level-biology-dn
 
 - Return to the [revision notes](/resources/aqa-a-level-biology-dna-genes-chromosomes-and-protein-synthesis-revision-notes/) and [study guide](/resources/aqa-a-level-biology-dna-genes-chromosomes-and-protein-synthesis/).
 - Visit the [subject hub](/boards/aqa/a-level/biology/) and mark progress on the [checklist to print](/checklists/aqa/a-level/biology/).
-- Use the [10-minute diagnostics](/diagnostics/) to choose your next topic.
+- Use the [short diagnostics](/diagnostics/) to choose your next topic.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

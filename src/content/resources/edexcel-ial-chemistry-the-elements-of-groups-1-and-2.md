@@ -35,7 +35,7 @@ For quick recall there are [revision notes](/resources/edexcel-ial-chemistry-the
 for exam-style work, try the [practice questions](/resources/edexcel-ial-chemistry-the-elements-of-groups-1-and-2-practice/).
 The [course hub](/boards/edexcel/a-level/chemistry/) links to every Edexcel IAL Chemistry page. Use the
 [printable checklist](/checklists/edexcel/a-level/chemistry/) to track outcomes, and take a free
-[10-minute diagnostic](/diagnostics/) to find your gaps. Titration maths builds on
+[short diagnostic](/diagnostics/) to find your gaps. Titration maths builds on
 [formulae, equations and amount of substance](/resources/edexcel-ial-chemistry-formulae-equations-and-amount-of-substance/).
 
 **Data used on this page (use these values):** Sr 87.6, O 16.0, N 14.0, Cl 35.5, H 1.0.

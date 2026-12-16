@@ -164,7 +164,7 @@ Using the key concept of communication and the related concepts of ergonomics an
 - [ePortfolio preparation checklist](/resources/ib-myp-design-eportfolio-exam-preparation/)
 - [IB MYP Design course hub](/boards/ib/ib-myp/myp-design/)
 - [Printable MYP Design checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -34,7 +34,7 @@ Use it with the [Statistical sampling revision notes](/resources/aqa-a-level-mat
 and the [Statistical sampling practice questions](/resources/aqa-a-level-mathematics-statistical-sampling-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start. The problem-solving cycle that
+free [short diagnostics](/diagnostics/) show where to start. The problem-solving cycle that
 frames any statistical enquiry is covered in the
 [overarching themes guide](/resources/aqa-a-level-mathematics-overarching-themes/).
 

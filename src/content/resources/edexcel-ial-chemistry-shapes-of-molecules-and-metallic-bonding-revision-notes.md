@@ -36,7 +36,7 @@ Earlier Topic 3 material (ionic and covalent bonding, polarity) is in the
 [bonding revision notes](/resources/edexcel-a-level-chemistry-bonding-revision-notes/) and the [ionic and covalent bonding revision notes](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding-revision-notes/). Other links: the
 [Edexcel International A Level Chemistry course hub](/boards/edexcel/a-level/chemistry/), a
 [printable checklist](/checklists/edexcel/a-level/chemistry/) of outcomes, and
-[free 10-minute diagnostics](/diagnostics/) to show where your gaps are.
+[free short diagnostics](/diagnostics/) to show where your gaps are.
 
 ## Definitions to write word for word
 

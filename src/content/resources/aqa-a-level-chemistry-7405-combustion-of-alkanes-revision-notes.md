@@ -125,12 +125,13 @@ Burning alkanes produces CO₂, a greenhouse gas that contributes to global warm
 
 ## Calculations
 
-**Volume of gas.** 20.0 g of propane (44.0) burns completely.
+**Volume of gas.** 20.0 g of propane (44.0) burns completely at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹).
 
 ```
 n = 20.0 ÷ 44.0 = 0.4545 mol
-V(CO₂) = 3 × 0.4545 × 24.0 = 32.7 dm³
-V(O₂) = 5 × 0.4545 × 24.0 = 54.5 dm³
+n(CO₂) = 3 × 0.4545 = 1.364 mol;  n(O₂) = 5 × 0.4545 = 2.273 mol
+V(CO₂) = nRT ÷ p = 1.364 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.38 × 10⁻² m³ = 33.8 dm³
+V(O₂)  = nRT ÷ p = 2.273 × 8.31 × 298 ÷ 1.00 × 10⁵ = 5.63 × 10⁻² m³ = 56.3 dm³
 ```
 
 **Mass of CO₂.** 1.00 kg of octane.

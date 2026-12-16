@@ -186,7 +186,7 @@ Route B: CH₄ + H₂O → CO + 3H₂
 - [Quantitative chemistry study guide](/resources/aqa-gcse-chemistry-quantitative-chemistry/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable AQA GCSE Chemistry checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -176,7 +176,7 @@ State how temperature is kept constant, for example by changing the volume slowl
 - Re-read the [revision notes](/resources/ocr-a-level-physics-ideal-gases-and-kinetic-theory-revision-notes/).
 - Return to the [study guide](/resources/ocr-a-level-physics-ideal-gases-and-kinetic-theory/).
 - Visit the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [checklist](/checklists/ocr/a-level/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

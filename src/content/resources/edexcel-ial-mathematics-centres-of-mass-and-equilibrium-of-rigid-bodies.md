@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide teaches sections 2 and 5 of unit M2 (Mechanics 2) in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics specification, Issue 3, April 2019: centres of mass (2.1 to 2.3) and statics of rigid bodies (5.1 and 5.2). The specification lists M2 as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. It assumes the M1 work on moments.
 
-Use it with the [revision notes](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies-revision-notes/) and the [practice questions](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies-practice/). The course hub is [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/) and the printable checklist is [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/). To find your weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies-revision-notes/) and the [practice questions](/resources/edexcel-ial-mathematics-centres-of-mass-and-equilibrium-of-rigid-bodies-practice/). The course hub is [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/) and the printable checklist is [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/). To find your weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What the sections ask for
 

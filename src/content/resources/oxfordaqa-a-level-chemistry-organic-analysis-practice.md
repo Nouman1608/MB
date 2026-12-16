@@ -47,7 +47,7 @@ acid–carbonate reaction from 3.3.9.1, an **International A-level only** statem
 
 Before starting, read the [study guide](/resources/oxfordaqa-a-level-chemistry-organic-analysis/)
 and [revision notes](/resources/oxfordaqa-a-level-chemistry-organic-analysis-revision-notes/), and use the
-[free 10-minute diagnostics](/diagnostics/) to choose what to revise next.
+[free short diagnostics](/diagnostics/) to choose what to revise next.
 
 **Data for these questions.** Precise masses: C = 12.0000, H = 1.0078, O = 15.9949, N = 14.0031.
 IR ranges (cm⁻¹): C=O 1680–1750; C=C 1620–1680; C≡N 2220–2260; C–O 1000–1300; C–H 2850–3300;
@@ -203,7 +203,7 @@ CH₂=CHCH₂CH₂C(OH)(CH₃)₂** [1]: the OH carbon carries three carbon grou
 - [Atomic structure (time of flight mass spectrometer)](/resources/oxfordaqa-a-level-chemistry-atomic-structure/)
 - [9620 chemistry course hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -178,7 +178,7 @@ constant temperature to 0.050 m³. Calculate its final pressure. **[3]**
 - Relearn weak areas in the [Particle model of matter study guide](/resources/aqa-gcse-physics-8463-particle-model-of-matter/)
 - Course hub: [AQA GCSE Physics](/boards/aqa/gcse/physics/)
 - [Printable AQA GCSE Physics checklist](/checklists/aqa/gcse/physics/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -269,7 +269,7 @@ Over 200 plays the expected total gain for a player is 200 × (−0.75) = −£1
 
 ## Where next
 
-Try the [practice questions](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation-practice/), use the [revision notes](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation-revision-notes/) for quick recall, and tick off the topic on the [printable checklist](/checklists/cambridge/igcse/statistics/). The [course hub](/boards/cambridge/igcse/statistics/) lists the other topics, and the [free 10-minute diagnostics](/diagnostics/) show which topics need most work.
+Try the [practice questions](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation-practice/), use the [revision notes](/resources/cambridge-igcse-statistics-probability-distributions-and-expectation-revision-notes/) for quick recall, and tick off the topic on the [printable checklist](/checklists/cambridge/igcse/statistics/). The [course hub](/boards/cambridge/igcse/statistics/) lists the other topics, and the [free short diagnostics](/diagnostics/) show which topics need most work.
 
 ## Frequently asked questions
 

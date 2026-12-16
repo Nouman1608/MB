@@ -178,7 +178,7 @@ Learn the methods in the [differential equations study guide](/resources/ib-dp-m
 - Re-learn any weak topic in the [differential equations study guide](/resources/ib-dp-mathematics-ai-hl-differential-equations/).
 - See the rest of the course on the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Plan your final weeks with the [AI exam preparation guide](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

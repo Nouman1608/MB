@@ -149,7 +149,7 @@ These questions follow the IB *Biology guide*, first assessment 2025, section D4
 
 - Review the [revision notes](/resources/ib-dp-biology-natural-selection-and-allele-frequencies-hardy-revision-notes/) and the [study guide](/resources/ib-dp-biology-natural-selection-and-allele-frequencies-hardy/).
 - Open the [IB Biology hub](/boards/ib/ib-dp/biology/) and tick off the [checklist](/checklists/ib/ib-dp/biology/).
-- Try all free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Try all free short diagnostics at [diagnostics](/diagnostics/).
 - Book a free trial class at [trial](/trial/).
 
 ## Frequently asked questions

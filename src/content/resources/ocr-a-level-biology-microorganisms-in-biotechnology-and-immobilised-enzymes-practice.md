@@ -138,7 +138,7 @@ These questions cover learning outcomes 6.2.1(e) to 6.2.1(i) of the OCR A Level 
 - Re-read the [revision notes](/resources/ocr-a-level-biology-microorganisms-in-biotechnology-and-immobilised-enzymes-revision-notes/) for any weak parts.
 - Go back to the [study guide](/resources/ocr-a-level-biology-microorganisms-in-biotechnology-and-immobilised-enzymes/) for full worked examples.
 - Check the [course hub](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

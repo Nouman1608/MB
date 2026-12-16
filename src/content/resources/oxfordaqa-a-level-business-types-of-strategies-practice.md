@@ -144,7 +144,7 @@ They cover section 3.4.4 Types of strategies of OxfordAQA International AS and A
 - Recall the formulas with the [revision notes](/resources/oxfordaqa-a-level-business-types-of-strategies-revision-notes/).
 - Reread the [study guide](/resources/oxfordaqa-a-level-business-types-of-strategies/) for any question you missed.
 - Return to the [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/) and tick off the [9725 checklist](/checklists/oxfordaqa/a-level/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -151,7 +151,7 @@ These questions cover outcomes B6.2a, B6.2b and B6.2c of the OCR *GCSE (9-1) Gat
 
 - Review the [revision notes](/resources/ocr-gcse-biology-food-security-agricultural-solutions-and-selective-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-food-security-agricultural-solutions-and-selective/).
 - Tick off outcomes on the [printable checklist](/checklists/ocr/gcse/biology/) and see the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Talk to a teacher: [book a free trial class](/trial/).
 
 ## Frequently asked questions

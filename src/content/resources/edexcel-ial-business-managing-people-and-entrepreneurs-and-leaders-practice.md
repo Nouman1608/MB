@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 1.3.4 Managing people and 1.3.5 Entrepreneurs and leaders of Unit 1, Marketing and people, in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Business specification (Issue 1, September 2017). Command words follow the specification's appendix on command words, and calculators may be used. All businesses and figures are invented. Teaching is in the [study guide](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders/) and the [revision notes](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders-revision-notes/). More Unit 1 practice is in [Marketing and people practice](/resources/a-business-marketing-people-practice/). Links: [course hub](/boards/edexcel/a-level/business/), [printable checklist](/checklists/edexcel/a-level/business/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover sections 1.3.4 Managing people and 1.3.5 Entrepreneurs and leaders of Unit 1, Marketing and people, in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Business specification (Issue 1, September 2017). Command words follow the specification's appendix on command words, and calculators may be used. All businesses and figures are invented. Teaching is in the [study guide](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders/) and the [revision notes](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders-revision-notes/). More Unit 1 practice is in [Marketing and people practice](/resources/a-business-marketing-people-practice/). Links: [course hub](/boards/edexcel/a-level/business/), [printable checklist](/checklists/edexcel/a-level/business/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -113,7 +113,7 @@ Judgement. She should not commit the whole sum yet [1]: pilot a smaller rise wit
 
 - Review the [revision notes](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders-revision-notes/) and [study guide](/resources/edexcel-ial-business-managing-people-and-entrepreneurs-and-leaders/).
 - Check coverage with the [printable checklist](/checklists/edexcel/a-level/business/) and the [course hub](/boards/edexcel/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

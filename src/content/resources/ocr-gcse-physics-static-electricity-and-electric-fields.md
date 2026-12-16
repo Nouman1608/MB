@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 This guide teaches static electricity for OCR GCSE Physics A (Gateway Science, J249), using the specification Version 5.0 (July 2026). It covers learning outcomes P3.1a to P3.1d of topic P3.1 Static and charge. None of these statements is printed in bold, so P3.1a to P3.1d are all assessed in both tiers. P3.1d is marked in the specification as separate Physics only content (not in Combined Science). The later outcomes in P3.1 (current as a flow of charge, and charge = current x time) are covered separately and are not repeated here.
 
-Related pages: [revision notes](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-revision-notes/) and [practice questions](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-practice/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-revision-notes/) and [practice questions](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-practice/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

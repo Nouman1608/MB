@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense sections 3.1.3.3 (Equilibrium price) and 3.1.3.4 (Intermarket relationships) of the AQA GCSE Economics (8136) specification, for first teaching from September 2017. The specification marks no tiers. For full explanations and worked examples, read the [study guide](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket/). Then test yourself with the [practice questions](/resources/aqa-gcse-economics-equilibrium-price-revenue-on-diagrams-and-intermarket-practice/).
 
-Other links: [course hub](/boards/aqa/gcse/economics/), [printable checklist](/checklists/aqa/gcse/economics/), [How Markets Work revision notes](/resources/gcse-economics-how-markets-work-revision-notes/) and the free [10-minute diagnostics](/diagnostics/).
+Other links: [course hub](/boards/aqa/gcse/economics/), [printable checklist](/checklists/aqa/gcse/economics/), [How Markets Work revision notes](/resources/gcse-economics-how-markets-work-revision-notes/) and the free [short diagnostics](/diagnostics/).
 
 All figures are invented and illustrative (a made-up Town B), not real statistics.
 

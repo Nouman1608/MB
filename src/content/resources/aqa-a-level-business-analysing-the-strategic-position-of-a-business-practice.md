@@ -133,7 +133,7 @@ These questions cover topic 3.7, Analysing the strategic position of a business 
 
 - Review the [revision notes](/resources/aqa-a-level-business-analysing-the-strategic-position-of-a-business-revision-notes/) and the [study guide](/resources/aqa-a-level-business-analysing-the-strategic-position-of-a-business/).
 - Course hub: [AQA A-level Business](/boards/aqa/a-level/business/) and the [printable checklist](/checklists/aqa/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

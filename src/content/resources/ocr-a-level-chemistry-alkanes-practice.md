@@ -172,7 +172,7 @@ Any data you need is supplied in each question.
 
 - Reasoning chains and a self-test: [Alkanes revision notes](/resources/ocr-a-level-chemistry-alkanes-revision-notes/)
 - Worked examples for every outcome: [Alkanes study guide](/resources/ocr-a-level-chemistry-alkanes/)
-- Short checks across the course: [all free 10-minute diagnostics](/diagnostics/)
+- Short checks across the course: [all free short diagnostics](/diagnostics/)
 - Other H432 topics: [OCR chemistry course hub](/boards/ocr/a-level/chemistry/)
 - Record secure outcomes: [printable OCR checklist](/checklists/ocr/a-level/chemistry/)
 - Mole calculations: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)

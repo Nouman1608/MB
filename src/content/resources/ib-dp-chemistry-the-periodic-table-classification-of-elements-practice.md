@@ -179,7 +179,7 @@ First read the [study guide](/resources/ib-dp-chemistry-the-periodic-table-class
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Structure 3.1 revision notes](/resources/ib-dp-chemistry-the-periodic-table-classification-of-elements-revision-notes/)
 - [Structure 3.1 study guide](/resources/ib-dp-chemistry-the-periodic-table-classification-of-elements/)
 - [Hub page for the course](/boards/ib/ib-dp/chemistry/)

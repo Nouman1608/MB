@@ -154,7 +154,7 @@ Judge which causes or consequences matter most rather than listing them, and whe
 - Review the [revision notes](/resources/ocr-a-level-economics-the-multiplier-the-economic-cycle-and-output-gaps-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-the-multiplier-the-economic-cycle-and-output-gaps/).
 - Try the [macroeconomics practice set](/resources/ocr-a-level-economics-macroeconomics-practice/).
 - Use the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

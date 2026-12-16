@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.5.1 (electrical circuits), statements p to t: cells in series, series and parallel circuits, mixed circuits and the heating effect of current.
 
-Links: [study guide](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of/), [revision notes](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/). Use V = IR throughout. Ammeters have negligible resistance and meters do not change the circuit.
+Links: [study guide](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of/), [revision notes](/resources/oxfordaqa-igcse-physics-series-and-parallel-circuits-and-heating-effect-of-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/). Use V = IR throughout. Ammeters have negligible resistance and meters do not change the circuit.
 
 ## Questions
 

@@ -172,7 +172,7 @@ Real MYP work is judged against criterion level descriptors with achievement lev
 - [Study guide](/resources/ib-myp-language-acquisition-text-types-and-conventions/) for the annotated models
 - [Course hub](/boards/ib/ib-myp/myp-language-acquisition/)
 - [Printable checklist](/checklists/ib/ib-myp/myp-language-acquisition/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

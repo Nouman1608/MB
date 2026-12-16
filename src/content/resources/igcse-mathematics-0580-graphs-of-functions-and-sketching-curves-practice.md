@@ -206,7 +206,7 @@ No. A reciprocal graph has two separate branches that never cross the asymptote 
 - [Algebra and graphs study guide](/resources/igcse-mathematics-algebra-and-graphs/)
 - Course hub: [Cambridge IGCSE Mathematics](/boards/cambridge/igcse/mathematics/)
 - Printable checklist: [0580 checklist](/checklists/cambridge/igcse/mathematics/)
-- Free 10-minute diagnostics: [Core](/practice/0580/diagnostic/core/) and [Extended](/practice/0580/diagnostic/extended/)
+- Free short diagnostics: [Core](/practice/0580/diagnostic/core/) and [Extended](/practice/0580/diagnostic/extended/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

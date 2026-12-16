@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 Sub-topic **C4.1 Predicting chemical reactions** opens Topic C4 of the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification (Version 4.0, August 2026). This guide teaches all of it: learning outcomes C4.1a to C4.1f, the mathematical learning outcome CM4.1i, and the practical suggestions linked to PAG C1, C5, C7 and C8. None of the C4.1 statements is Higher Tier only, so everything here is assessed at both tiers. The specification marks C4.1c (transition metals) as content found only in the separate chemistry qualification, which is the one you are taking. In the assessment overview, Topic C4 is examined on Paper 2 (Foundation Tier) and Paper 4 (Higher Tier).
 
-Afterwards, condense it with the [revision notes](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-revision-notes/) then try the [practice questions](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) lists every J248 page; tick off statements on the [printable J248 checklist](/checklists/ocr/gcse/chemistry/). A free [10-minute diagnostic](/diagnostics/) shows where your chemistry is weakest.
+Afterwards, condense it with the [revision notes](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-revision-notes/) then try the [practice questions](/resources/ocr-gcse-chemistry-predicting-chemical-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) lists every J248 page; tick off statements on the [printable J248 checklist](/checklists/ocr/gcse/chemistry/). A free [short diagnostic](/diagnostics/) shows where your chemistry is weakest.
 
 ## What this sub-topic covers
 

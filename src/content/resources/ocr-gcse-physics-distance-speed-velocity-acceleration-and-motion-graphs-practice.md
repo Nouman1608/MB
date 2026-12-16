@@ -180,7 +180,7 @@ Match the precision of the data, usually 2 or 3 significant figures, and avoid r
 
 - Re-read the [revision notes](/resources/ocr-gcse-physics-distance-speed-velocity-acceleration-and-motion-graphs-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-distance-speed-velocity-acceleration-and-motion-graphs/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

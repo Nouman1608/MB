@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense the first part of the sub-section The distribution of income and wealth: poverty and inequality in the AQA AS and A-level Economics specification (version 1.3, 29 June 2022), first taught from September 2015: 3.1.7.1 on the AQA website, 4.1.7.1 in the combined PDF. Poverty and redistribution policy are covered in other units. All data are invented, for illustration only.
 
-For full explanations read the [study guide](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the/), then test yourself with the [practice questions](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the-practice/). Track progress on the [printable checklist](/checklists/aqa/a-level/economics/), find the rest of the course on the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+For full explanations read the [study guide](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the/), then test yourself with the [practice questions](/resources/aqa-a-level-economics-distribution-of-income-and-wealth-lorenz-curve-and-the-practice/). Track progress on the [printable checklist](/checklists/aqa/a-level/economics/), find the rest of the course on the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and take the [free short diagnostics](/diagnostics/) to find weak spots.
 
 ## Key definitions
 

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide follows the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). It covers straight-line graphs (7.02a), parallel and perpendicular lines (7.02b) and the equation of a circle with centre at the origin (7.01f). Gradient, intercept, sketching, equations of lines and parallel lines are Foundation and Higher content. Inequality regions, perpendicular lines, tangents and circles are marked **Higher tier only**.
 
-Use the [revision notes](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-revision-notes/) for quick recall and the [practice questions](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-practice/) to test yourself. The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/), the [exam preparation guide](/resources/ocr-gcse-mathematics-exam-preparation/) and the [10-minute diagnostics](/diagnostics/) help you plan.
+Use the [revision notes](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-revision-notes/) for quick recall and the [practice questions](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-practice/) to test yourself. The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/), the [exam preparation guide](/resources/ocr-gcse-mathematics-exam-preparation/) and the [short diagnostics](/diagnostics/) help you plan.
 
 ## What this guide covers
 

@@ -174,7 +174,7 @@ A volunteer enters: six legs; hard wing cases; black wing cases.
 - More AS practice: [The digital divide practice](/resources/a-level-cambridge-ict-the-digital-divide-practice/) and [Algorithms and flowcharts practice](/resources/a-level-cambridge-ict-algorithms-and-flowcharts-practice/)
 - Course hub: [Cambridge A Level IT](/boards/cambridge/a-level/ict/)
 - Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/)
-- Find your gaps with [all free 10-minute diagnostics](/diagnostics/)
+- Find your gaps with [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -167,7 +167,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-ideal-gases-and-kine
 
 - Recheck the [revision notes](/resources/oxfordaqa-a-level-physics-ideal-gases-and-kinetic-theory-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-ideal-gases-and-kinetic-theory/).
 - Visit the [course page](/boards/oxfordaqa/a-level/physics/) and the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Next, [book a free trial class](/trial/).
 
 ## Frequently asked questions

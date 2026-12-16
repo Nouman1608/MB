@@ -144,7 +144,7 @@ Weigh the options, for example raising AD against raising LRAS, using the data g
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run/).
 - Check the [course hub](/boards/oxfordaqa/a-level/economics/) and [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

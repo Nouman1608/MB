@@ -183,7 +183,7 @@ These questions follow the OxfordAQA International GCSE Physics (9203) specifica
 - Reread the [study guide](/resources/oxfordaqa-igcse-physics-lenses-image-formation-and-the-eye/)
 - Visit the [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/)
 - Tick off the [printable checklist](/checklists/oxfordaqa/igcse/physics/)
-- Take the [free 10-minute diagnostics](/diagnostics/)
+- Take the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

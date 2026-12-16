@@ -149,7 +149,7 @@ A real answer is judged on the quality of the argument, not on counting points. 
 
 - Revise with the [revision notes](/resources/ib-dp-economics-supply-side-policies-revision-notes/) and re-read the [study guide](/resources/ib-dp-economics-supply-side-policies/).
 - Check the [Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Try all free 10-minute diagnostics at [diagnostics](/diagnostics/).
+- Try all free short diagnostics at [diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

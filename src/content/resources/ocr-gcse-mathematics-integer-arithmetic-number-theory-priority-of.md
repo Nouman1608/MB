@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide is aligned to the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026), and covers specification sections 1.01 to 1.04 of Number Operations and Integers: calculations with integers, whole number theory, priority of operations and inverse operations. Everything here is Foundation and Higher content, so it applies to both tiers. A few statements in 1.02b and 1.02c sit in the Foundation column of the specification, and they are marked below. Nothing in this unit is labelled Higher tier only.
 
-For condensed notes and a self-test, use the [revision notes](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-revision-notes/). For exam-style questions with full answers, use the [practice set](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-practice/). The wider course is at the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), with a printable [checklist](/checklists/ocr/gcse/mathematics/). If you are not sure where your gaps are, take a [free 10-minute diagnostic](/diagnostics/) first.
+For condensed notes and a self-test, use the [revision notes](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-revision-notes/). For exam-style questions with full answers, use the [practice set](/resources/ocr-gcse-mathematics-integer-arithmetic-number-theory-priority-of-practice/). The wider course is at the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), with a printable [checklist](/checklists/ocr/gcse/mathematics/). If you are not sure where your gaps are, take a [free short diagnostic](/diagnostics/) first.
 
 ## What this unit covers
 

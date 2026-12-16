@@ -145,7 +145,7 @@ They cover section 3.3 Business operations of OxfordAQA International GCSE Busin
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-business-business-operations-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-business-business-operations/).
 - Browse the [OxfordAQA IGCSE Business hub](/boards/oxfordaqa/igcse/business/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/business/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

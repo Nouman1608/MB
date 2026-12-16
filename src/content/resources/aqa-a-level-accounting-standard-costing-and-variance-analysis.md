@@ -299,7 +299,7 @@ Standards take time and money to set and update, can become out of date, suit re
 - [Practice questions](/resources/aqa-a-level-accounting-standard-costing-and-variance-analysis-practice/)
 - [Budgeting study guide](/resources/aqa-a-level-accounting-budgeting/) for flexed budgets
 - [AQA A-level Accounting exam preparation](/resources/aqa-a-level-accounting-exam-preparation/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 
 ## Official syllabus
 

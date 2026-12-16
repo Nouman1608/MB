@@ -33,7 +33,7 @@ questions, use the [practice set](/resources/aqa-a-level-mathematics-exponential
 
 Course hub: [AQA A-Level Mathematics](/boards/aqa/a-level/mathematics/) ·
 [printable checklist](/checklists/aqa/a-level/mathematics/) ·
-[free 10-minute diagnostics](/diagnostics/)
+[free short diagnostics](/diagnostics/)
 
 ## Key definitions
 

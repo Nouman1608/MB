@@ -37,7 +37,7 @@ appear in Unit 5 (Practical and synoptic).
 Pair it with the [Period 3 oxides and chlorides revision notes](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-revision-notes/)
 and the [Period 3 oxides and chlorides practice questions](/resources/oxfordaqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-practice/).
 See also the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/), the
-[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free [10-minute diagnostic](/diagnostics/).
+[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free [short diagnostic](/diagnostics/).
 
 Background: [Periodicity](/resources/oxfordaqa-a-level-chemistry-periodicity/),
 [Bonding and structure](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/),

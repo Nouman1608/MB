@@ -148,7 +148,7 @@ Common slips include using the later figure as the base of a percentage change, 
 
 - Revisit the [revision notes](/resources/edexcel-igcse-economics-price-supply-and-income-elasticity-calculation-and-use-revision-notes/) or re-read the [study guide](/resources/edexcel-igcse-economics-price-supply-and-income-elasticity-calculation-and-use/).
 - Tick off statements on the [printable checklist](/checklists/edexcel/igcse/economics/) and browse the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

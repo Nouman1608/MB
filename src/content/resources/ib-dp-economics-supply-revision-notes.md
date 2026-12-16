@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover **sub-topic 2.2 Supply** for SL and HL. Anything marked **HL only** is outside SL. Full explanations are in the [study guide](/resources/ib-dp-economics-supply/), then test yourself with the [practice set](/resources/ib-dp-economics-supply-practice/).
 
-Course navigation: [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/), and a free [10-minute diagnostic](/diagnostics/) to find weak spots. Supply is combined with demand in the [demand, supply and market equilibrium guide](/resources/ib-dp-economics-demand-supply-equilibrium/).
+Course navigation: [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/), and a free [short diagnostic](/diagnostics/) to find weak spots. Supply is combined with demand in the [demand, supply and market equilibrium guide](/resources/ib-dp-economics-demand-supply-equilibrium/).
 
 ## Definitions to know
 

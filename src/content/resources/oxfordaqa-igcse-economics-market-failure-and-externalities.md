@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide follows specification references 3.1.6.1 (misallocation of resources) and 3.1.6.2 (externalities) in OxfordAQA International GCSE Economics (9214), first teaching September 2023 and first examined May/June 2025. The course is not tiered. Market failure sits under the Paper 1 heading "How markets work" in the assessment overview, and the specification tells you to draw on the whole course in the exam. Section 3.2.3.4 returns to policies for externalities in the second half of the course.
 
-Related pages: [course hub](/boards/oxfordaqa/igcse/economics/), [printable checklist](/checklists/oxfordaqa/igcse/economics/), [revision notes for this unit](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-revision-notes/), [practice questions for this unit](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-practice/), [How markets work overview](/resources/igcse-oxfordaqa-economics-how-markets-work/), and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/oxfordaqa/igcse/economics/), [printable checklist](/checklists/oxfordaqa/igcse/economics/), [revision notes for this unit](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-revision-notes/), [practice questions for this unit](/resources/oxfordaqa-igcse-economics-market-failure-and-externalities-practice/), [How markets work overview](/resources/igcse-oxfordaqa-economics-how-markets-work/), and the [free short diagnostics](/diagnostics/).
 
 All figures below are invented and illustrative. They do not describe any real country, firm or market.
 

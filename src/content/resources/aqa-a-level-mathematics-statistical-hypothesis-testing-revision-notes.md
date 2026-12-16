@@ -31,7 +31,7 @@ for exam-style questions, use the [practice set](/resources/aqa-a-level-mathemat
 
 Course links: [7357 hub](/boards/aqa/a-level/mathematics/) |
 [printable checklist](/checklists/aqa/a-level/mathematics/) |
-[free 10-minute diagnostics](/diagnostics/) |
+[free short diagnostics](/diagnostics/) |
 [statistical sampling notes](/resources/aqa-a-level-mathematics-statistical-sampling-revision-notes/) |
 [data presentation notes](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation-revision-notes/)
 

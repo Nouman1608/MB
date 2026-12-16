@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense Topic 5, sections 5.2 Depreciation, 5.3 Irrecoverable debts and 5.4 Other receivables and other payables, of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The specification marks none of these points as tier-specific. For fuller explanations and ledgers, see the [study guide](/resources/edexcel-igcse-accounting-end-of-period-adjustments/).
 
-Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/), [practice questions](/resources/edexcel-igcse-accounting-end-of-period-adjustments-practice/).
+Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/), [practice questions](/resources/edexcel-igcse-accounting-end-of-period-adjustments-practice/).
 
 Examples are invented. Amounts are in dollars, written without a currency sign. SPL means statement of profit or loss; SFP means statement of financial position.
 

@@ -164,7 +164,7 @@ Build a chain of reasoning for each group affected, such as savers, borrowers, p
 - [Revision notes](/resources/ocr-gcse-economics-distribution-of-income-and-wealth-inflation-and-price-revision-notes/)
 - [Study guide](/resources/ocr-gcse-economics-distribution-of-income-and-wealth-inflation-and-price/)
 - [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) and [checklist](/checklists/ocr/gcse/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

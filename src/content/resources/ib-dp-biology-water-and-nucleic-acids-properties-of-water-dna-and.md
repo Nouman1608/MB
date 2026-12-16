@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide teaches IB Diploma Programme Biology topics A1.1 (Water) and A1.2 (Nucleic acids) in depth. It follows the IB *Biology guide*, first assessment 2025. Statements A1.1.7, A1.1.8 and A1.2.11 to A1.2.15 are additional higher level and are marked "HL only"; the rest is SL and HL.
 
-Use it with the [revision notes](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-revision-notes/) and the [practice set](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-practice/). Wider theme: [Theme A: Unity and Diversity](/resources/ib-dp-biology-theme-a-unity-diversity/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-revision-notes/) and the [practice set](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-practice/). Wider theme: [Theme A: Unity and Diversity](/resources/ib-dp-biology-theme-a-unity-diversity/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 These revision notes condense section **3.4 Searching and sorting algorithms** (3.4.1 Searching algorithms and 3.4.2 Sorting algorithms) of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1, for International AS exams May/June 2025 onwards and International A-level exams May/June 2026 onwards. It is AS content, assessed in Unit 1: Programming. For full explanations and longer traces, use the [study guide](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms/).
 
-Links: [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [practice questions](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-practice/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [course hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [practice questions](/resources/oxfordaqa-a-level-computer-science-searching-and-sorting-algorithms-practice/) · [free short diagnostics](/diagnostics/)
 
 Pseudo-code below is language-neutral (the specification text does not define its own conventions). Lists start at index 0, and `DIV` is integer division.
 
@@ -265,7 +265,7 @@ Formal Big O comparisons are not required at AS but may be required at A-level, 
 - [Procedural programming revision notes](/resources/a-computer-science-procedural-revision-notes/): the loops, selection and subroutines these algorithms are built from.
 - [Arrays and lists revision notes](/resources/oxfordaqa-a-level-computer-science-arrays-lists-revision-notes/): indexing and list handling used in every trace above.
 - [Exam preparation guide](/resources/oxfordaqa-a-level-computer-science-exam-preparation/): how the on-screen programming paper works.
-- [Free 10-minute diagnostics](/diagnostics/): find your weakest topics before you revise.
+- [Free short diagnostics](/diagnostics/): find your weakest topics before you revise.
 
 ## Official syllabus
 

@@ -168,7 +168,7 @@ These questions cover section 1.1 of OCR A Level Biology A (H420, Version 4.1, A
 
 ## More on this topic
 
-Revisit the [revision notes](/resources/ocr-a-level-biology-planning-implementing-analysing-and-evaluating-revision-notes/) and [study guide](/resources/ocr-a-level-biology-planning-implementing-analysing-and-evaluating/), then try the [all free 10-minute diagnostics](/diagnostics/). Use the [course hub](/boards/ocr/a-level/biology/) and [checklist](/checklists/ocr/a-level/biology/) to track coverage. [Book a free trial class](/trial/).
+Revisit the [revision notes](/resources/ocr-a-level-biology-planning-implementing-analysing-and-evaluating-revision-notes/) and [study guide](/resources/ocr-a-level-biology-planning-implementing-analysing-and-evaluating/), then try the [all free short diagnostics](/diagnostics/). Use the [course hub](/boards/ocr/a-level/biology/) and [checklist](/checklists/ocr/a-level/biology/) to track coverage. [Book a free trial class](/trial/).
 
 ## Frequently asked questions
 

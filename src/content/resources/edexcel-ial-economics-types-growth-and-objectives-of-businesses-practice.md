@@ -140,7 +140,7 @@ Fixed cost is 40.
 
 - Re-read the [study guide](/resources/edexcel-ial-economics-types-growth-and-objectives-of-businesses/) and the [revision notes](/resources/edexcel-ial-economics-types-growth-and-objectives-of-businesses-revision-notes/).
 - Return to the [course hub](/boards/edexcel/a-level/economics/) and the [checklist](/checklists/edexcel/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

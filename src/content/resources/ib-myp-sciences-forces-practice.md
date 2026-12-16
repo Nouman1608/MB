@@ -185,7 +185,7 @@ It needs an evaluation: weigh the benefits and drawbacks of the option or techno
 - [Criteria in practice questions](/resources/ib-myp-sciences-criteria-in-practice-practice/)
 - Visit the [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/).
 - Print the [IB MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

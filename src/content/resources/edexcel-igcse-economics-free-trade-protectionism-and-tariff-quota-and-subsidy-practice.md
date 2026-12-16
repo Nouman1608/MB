@@ -165,7 +165,7 @@ If demand for imports is price inelastic, spending on imports falls only a littl
 - Revisit the [study guide](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy/) for any question that cost you marks.
 - Use the [revision notes](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-revision-notes/) and try the self-test again.
 - Tick off what you know on the [printable checklist](/checklists/edexcel/igcse/economics/) and visit the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

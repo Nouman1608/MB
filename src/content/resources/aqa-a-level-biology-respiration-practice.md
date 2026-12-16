@@ -156,7 +156,7 @@ These questions cover section 3.5.2 Respiration of the AQA A-level Biology (7402
 
 - Review the [revision notes](/resources/aqa-a-level-biology-respiration-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-respiration/).
 - Visit the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

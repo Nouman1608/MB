@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 1.2.3, Business costs, revenues and profit, of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3, February 2026. It sits in the Microeconomics and Business Economics theme. The specification has one tier of entry, so nothing here is reserved for one group. Every firm and number below is made up for illustration, with money shown as plain amounts and no currency sign.
 
-Links: [course hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/), [revision notes](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of-practice/), the broader guide to [production and business costs](/resources/igcse-edexcel-economics-production-and-business-costs/) and the [10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/), [revision notes](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-costs-revenue-profit-economies-and-diseconomies-of-practice/), the broader guide to [production and business costs](/resources/igcse-edexcel-economics-production-and-business-costs/) and the [short diagnostics](/diagnostics/).
 
 ## Coverage of 1.2.3
 

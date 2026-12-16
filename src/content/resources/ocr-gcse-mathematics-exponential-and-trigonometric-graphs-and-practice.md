@@ -174,7 +174,7 @@ y |    | 2.67| 4 |   | 9 |
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-revision-notes/) for the key points.
 - Go back to the [study guide](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and/) for worked examples.
 - Tick off the [checklist](/checklists/ocr/gcse/mathematics/) and visit the [course hub](/boards/ocr/gcse/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -157,7 +157,7 @@ Say who gains, who loses and over what period, and end with a judgement rather t
 - Revisit the [study guide](/resources/aqa-a-level-economics-globalisation-and-multinational-corporations/) for any chain you could not write from memory.
 - Condense it with the [revision notes](/resources/aqa-a-level-economics-globalisation-and-multinational-corporations-revision-notes/).
 - Tick off the topic on the [printable checklist](/checklists/aqa/a-level/economics/) and browse the [course hub](/boards/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

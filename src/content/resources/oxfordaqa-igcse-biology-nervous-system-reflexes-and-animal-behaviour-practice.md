@@ -174,7 +174,7 @@ These questions are aligned to the OxfordAQA International GCSE Biology (9201) s
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-revision-notes/) or [study guide](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour/).
 - Use the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/) and [checklist](/checklists/oxfordaqa/igcse/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

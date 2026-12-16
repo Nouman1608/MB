@@ -138,7 +138,7 @@ Related pages: the [course hub](/boards/ib/ib-dp/physics/) and the [printable ch
 
 - Review the ideas in the [revision notes](/resources/ib-dp-physics-entropy-the-second-law-heat-engines-and-the-carnot-revision-notes/) and the [study guide](/resources/ib-dp-physics-entropy-the-second-law-heat-engines-and-the-carnot/).
 - Go to the [course hub](/boards/ib/ib-dp/physics/) or tick items off the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take any of the [free short diagnostics](/diagnostics/) to find your next topic.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Frequently asked questions

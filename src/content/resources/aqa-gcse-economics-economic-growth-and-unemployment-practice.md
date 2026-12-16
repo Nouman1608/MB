@@ -136,7 +136,7 @@ They cover AQA GCSE Economics 8136 sections 3.2.2.2 Economic growth and 3.2.2.3 
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-economic-growth-and-unemployment-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-economic-growth-and-unemployment/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

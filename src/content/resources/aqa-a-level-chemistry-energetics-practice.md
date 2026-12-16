@@ -245,7 +245,7 @@ Quote no more significant figures than the least precise data justify. Giving to
 - [Energetics study guide](/resources/aqa-a-level-chemistry-energetics/)
 - [AQA A-level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable AQA A-level Chemistry checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

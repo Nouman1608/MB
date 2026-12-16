@@ -109,7 +109,7 @@ The answer names each type, explains it with a concrete example, and finishes wi
 
 ## Exam technique
 
-For **give** or **name** questions, state one term such as Bil-lisan. For **explain** questions, define the type, give an example and say why it matters. For the 12-mark question on Qur'an 2:190, use "Fight in the way of Allah" for the purpose, "those who fight against you" for defence, and "do not transgress" for limits. Examine both sides: the verse allows armed defence, but it surrounds it with firm limits, and the wider meaning of Jihad is the peaceful struggle of daily life.
+For **give** or **name** questions, state one term such as Bil-lisan. For **explain** questions, define the type, give an example and say why it matters. For the 12-mark question on Qur'an 2:190, use "Fight in the way of Allah" for the purpose, "those who fight against you" for defence, and "do not transgress" for limits. Explain why each point is significant for Muslims: the verse allows armed defence only within firm limits, and the wider meaning of Jihad is the peaceful struggle of daily life.
 
 ## Related pages
 

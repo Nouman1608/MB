@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense Unit P4 section 7 (Vectors, topics 7.1 to 7.7) of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019. The specification lists P4 as compulsory for IAL Mathematics and Pure Mathematics, with IAS weighting N/A. For full explanations read the [study guide](/resources/edexcel-ial-mathematics-vectors-in-two-and-three-dimensions-lines-distances/), then test yourself with the [practice questions](/resources/edexcel-ial-mathematics-vectors-in-two-and-three-dimensions-lines-distances-practice/).
 
-Other links: course hub [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/), printable checklist [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/), and the [free 10-minute diagnostics](/diagnostics/).
+Other links: course hub [/boards/edexcel/a-level/mathematics/](/boards/edexcel/a-level/mathematics/), printable checklist [/checklists/edexcel/a-level/mathematics/](/checklists/edexcel/a-level/mathematics/), and the [free short diagnostics](/diagnostics/).
 
 ## Key results
 

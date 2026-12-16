@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-This guide covers topic C2.1, Chemical signalling, from the IB Diploma Programme *Biology guide*, first assessment 2025, statements C2.1.1 to C2.1.14. The guide gives this topic no standard level content, so everything here is **HL only** (additional higher level). You can see it all on the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick it off on the [printable checklist](/checklists/ib/ib-dp/biology/). For condensed recall use the [revision notes](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-revision-notes/), and test yourself with the [practice questions](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-practice/). Try the [free 10-minute diagnostics](/diagnostics/) to see where you stand.
+This guide covers topic C2.1, Chemical signalling, from the IB Diploma Programme *Biology guide*, first assessment 2025, statements C2.1.1 to C2.1.14. The guide gives this topic no standard level content, so everything here is **HL only** (additional higher level). You can see it all on the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick it off on the [printable checklist](/checklists/ib/ib-dp/biology/). For condensed recall use the [revision notes](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-revision-notes/), and test yourself with the [practice questions](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-practice/). Try the [free short diagnostics](/diagnostics/) to see where you stand.
 
 ## What you must be able to do
 

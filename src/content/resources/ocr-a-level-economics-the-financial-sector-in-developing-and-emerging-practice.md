@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover The financial sector in developing and emerging economies in Component 2, Macroeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. All countries and data are invented. Teaching is in the [study guide](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging/) and the [revision notes](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging-revision-notes/). See the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover The financial sector in developing and emerging economies in Component 2, Macroeconomics, of the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. All countries and data are invented. Teaching is in the [study guide](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging/) and the [revision notes](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging-revision-notes/). See the [OCR Economics hub](/boards/ocr/a-level/economics/), the [printable checklist](/checklists/ocr/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ Look beyond the debt-to-GDP ratio alone: the debt service ratio, the interest ra
 
 - Review the [revision notes](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-the-financial-sector-in-developing-and-emerging/).
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [printable checklist](/checklists/ocr/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

@@ -151,7 +151,7 @@ Refer to its size relative to GDP, its cause and how it is financed, rather than
 - [Revision notes](/resources/aqa-a-level-economics-the-balance-of-payments-and-correcting-imbalances-revision-notes/) for condensed recall.
 - [Study guide](/resources/aqa-a-level-economics-the-balance-of-payments-and-correcting-imbalances/) for full explanations.
 - [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and [checklist](/checklists/aqa/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

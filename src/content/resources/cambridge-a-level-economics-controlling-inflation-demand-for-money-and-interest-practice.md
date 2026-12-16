@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover outcomes 9.4.6 to 9.4.8 of the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. They are A Level content (topic 9). All countries and figures are invented, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest/) and the [revision notes](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest-revision-notes/) first. The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and the [free 10-minute diagnostics](/diagnostics/) help you choose what to revise next.
+These questions cover outcomes 9.4.6 to 9.4.8 of the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. They are A Level content (topic 9). All countries and figures are invented, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest/) and the [revision notes](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest-revision-notes/) first. The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and the [free short diagnostics](/diagnostics/) help you choose what to revise next.
 
 ## Questions
 
@@ -152,7 +152,7 @@ These questions cover outcomes 9.4.6 to 9.4.8 of the Cambridge International AS 
 
 - Review with the [revision notes](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-controlling-inflation-demand-for-money-and-interest/).
 - Use the [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) to plan what is next.
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Want help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -111,7 +111,7 @@ A Hadith in Bukhari and Muslim says Allah created a hundred parts of mercy and s
 - **2 marks "Give two names of Allah":** Al-Khaliq; Al-Aleem.
 - **4 marks "Explain why belief in Allah as Al-Khaliq is important":** Muslims believe that everything exists because Allah created it, so they see their life and the world as a gift [1 and 1]. This leads to thanks and to caring for the environment as a trust [1 and 1].
 - **6 marks:** two points explained, plus a source such as "to Him belong the best names" (59:24).
-- **12 marks:** choose three or four names, use the passage for each, then weigh up whether mercy or power is more important in shaping Muslim life, and conclude.
+- **12 marks:** choose three or four names, use the passage for each, and explain why each is significant for how Muslims live, for example in worship, in hope of mercy and in awareness of Allah's power.
 
 ## A model 6-mark paragraph
 

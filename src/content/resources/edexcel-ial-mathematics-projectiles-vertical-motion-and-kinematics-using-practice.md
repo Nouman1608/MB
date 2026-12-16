@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover Pearson Edexcel International Advanced Level Mathematics (YMA01), Unit M2 section 1, topics 1.1 to 1.4, from the *Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics* specification, Issue 3, April 2019. M2 is listed as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. Each question that needs g says to use 9.8 m s⁻². Give answers to 3 significant figures unless told otherwise.
 
-Read the [study guide](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using/) first and keep the [revision notes](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using-revision-notes/) to hand. Also see the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using/) first and keep the [revision notes](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using-revision-notes/) to hand. Also see the [course hub](/boards/edexcel/a-level/mathematics/), the [printable checklist](/checklists/edexcel/a-level/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -182,7 +182,7 @@ No. The suvat equations only apply to constant acceleration. When acceleration v
 - Review the facts and methods in the [revision notes](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using-revision-notes/).
 - Re-read hard sections in the [study guide](/resources/edexcel-ial-mathematics-projectiles-vertical-motion-and-kinematics-using/).
 - Go to the [course hub](/boards/edexcel/a-level/mathematics/) or print the [checklist](/checklists/edexcel/a-level/mathematics/).
-- Take one of the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Take one of the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide teaches **Section R: Forces and Newton's laws (R1 to R6)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification lists Section R under **Paper 2**, alongside vectors, quantities and units, kinematics and moments. A calculator is required in every 7357 paper. Take g = 9.8 m s⁻² throughout unless a question says otherwise, and give answers to 3 significant figures where they are not exact.
 
-Use this guide with the [Forces and Newton's laws revision notes](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-revision-notes/) and the [Forces and Newton's laws practice questions](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and the [free 10-minute diagnostics](/diagnostics/) will show you where to start.
+Use this guide with the [Forces and Newton's laws revision notes](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-revision-notes/) and the [Forces and Newton's laws practice questions](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and the [free short diagnostics](/diagnostics/) will show you where to start.
 
 ## What Section R covers
 
@@ -281,7 +281,7 @@ It is the constant μ in the friction model F ≤ μR, where R is the normal rea
 - Test yourself: [Forces and Newton's laws practice questions](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-practice/).
 - Force vectors: [Vectors practice questions](/resources/aqa-a-level-mathematics-vectors-practice/).
 - Related topics: [Kinematics](/resources/aqa-a-level-mathematics-kinematics/) and [Moments](/resources/aqa-a-level-mathematics-moments/).
-- Find your gaps: [all free 10-minute diagnostics](/diagnostics/).
+- Find your gaps: [all free short diagnostics](/diagnostics/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
 
 ## Official syllabus

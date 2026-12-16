@@ -393,7 +393,7 @@ Work out the numerator and the denominator separately, write both down, then div
 
 ## More on this topic
 
-Test recall with the [revision notes](/resources/edexcel-igcse-maths-4ma1-expressions-formulae-and-linear-equations-revision-notes/), then try the [practice questions](/resources/edexcel-igcse-maths-4ma1-expressions-formulae-and-linear-equations-practice/). To find gaps elsewhere, use the [free 10-minute diagnostics](/diagnostics/).
+Test recall with the [revision notes](/resources/edexcel-igcse-maths-4ma1-expressions-formulae-and-linear-equations-revision-notes/), then try the [practice questions](/resources/edexcel-igcse-maths-4ma1-expressions-formulae-and-linear-equations-practice/). To find gaps elsewhere, use the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

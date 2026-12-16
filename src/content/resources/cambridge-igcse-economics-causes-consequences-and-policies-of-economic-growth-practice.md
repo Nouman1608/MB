@@ -151,7 +151,7 @@ These questions cover sections 4.6.4 to 4.6.6 of the Cambridge IGCSE Economics 0
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-causes-consequences-and-policies-of-economic-growth-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-causes-consequences-and-policies-of-economic-growth/).
 - Tick off topics on the [printable checklist](/checklists/cambridge/igcse/economics/) and explore the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your weakest areas.
+- Take one of the [free short diagnostics](/diagnostics/) to find your weakest areas.
 - [Book a free trial class](/trial/) for help with evaluation answers.
 
 ## Frequently asked questions

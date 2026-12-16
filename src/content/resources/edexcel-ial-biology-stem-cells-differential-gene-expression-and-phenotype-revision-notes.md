@@ -24,7 +24,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 Quick recall for specification statements 3.17 to 3.21 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Biology specification (YBI11), Issue 2. These statements are in Topic 3, which is part of the International AS (IAS) content. For full explanations and longer worked examples use the [study guide](/resources/edexcel-ial-biology-stem-cells-differential-gene-expression-and-phenotype/), then test yourself with the [practice questions](/resources/edexcel-ial-biology-stem-cells-differential-gene-expression-and-phenotype-practice/).
 
-Course pages: [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/), [printable checklist](/checklists/edexcel/a-level/biology/), [free 10-minute diagnostics](/diagnostics/) and the [IAL Biology exam preparation page](/resources/edexcel-ial-biology-exam-preparation/).
+Course pages: [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/), [printable checklist](/checklists/edexcel/a-level/biology/), [free short diagnostics](/diagnostics/) and the [IAL Biology exam preparation page](/resources/edexcel-ial-biology-exam-preparation/).
 
 ## Key terms at a glance (3.17 i)
 

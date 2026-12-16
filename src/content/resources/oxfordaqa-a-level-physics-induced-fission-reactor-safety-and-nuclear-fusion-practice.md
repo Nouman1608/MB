@@ -39,7 +39,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 For mass-energy background see the [nuclear radius and binding energy guide](/resources/oxfordaqa-a-level-physics-nuclear-radius-mass-energy-and-binding-energy/). These questions cover sections 3.12.3 to 3.12.5 of the OxfordAQA International AS and A-level Physics (9630) specification, version 4.4, for exams from May/June 2020 onwards. Section 3.12 is International A-level only. Use k = 1.38 × 10⁻²³ J K⁻¹, e = 1.60 × 10⁻¹⁹ C, ε₀ = 8.85 × 10⁻¹² F m⁻¹, 1 MeV = 1.60 × 10⁻¹³ J, 1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV, R₀ = 1.2 × 10⁻¹⁵ m and c = 3.00 × 10⁸ m s⁻¹ unless a question gives other values.
 
-Links: [study guide](/resources/oxfordaqa-a-level-physics-induced-fission-reactor-safety-and-nuclear-fusion/), [revision notes](/resources/oxfordaqa-a-level-physics-induced-fission-reactor-safety-and-nuclear-fusion-revision-notes/), the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-a-level-physics-induced-fission-reactor-safety-and-nuclear-fusion/), [revision notes](/resources/oxfordaqa-a-level-physics-induced-fission-reactor-safety-and-nuclear-fusion-revision-notes/), the [OxfordAQA Physics hub](/boards/oxfordaqa/a-level/physics/), the [printable checklist](/checklists/oxfordaqa/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 

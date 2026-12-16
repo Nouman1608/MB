@@ -39,7 +39,7 @@ Before you start, see the [hypothesis testing study guide](/resources/aqa-a-leve
 or the [revision notes](/resources/aqa-a-level-mathematics-statistical-hypothesis-testing-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and
 [printable checklist](/checklists/aqa/a-level/mathematics/) list every topic, and the free
-[10-minute diagnostics](/diagnostics/) help you find gaps.
+[short diagnostics](/diagnostics/) help you find gaps.
 
 ## Questions
 
@@ -239,7 +239,7 @@ Compare with the significance level, then conclude in context using non-definite
 - [Statistical sampling practice](/resources/aqa-a-level-mathematics-statistical-sampling-practice/)
 - [AQA A-level Mathematics course hub](/boards/aqa/a-level/mathematics/)
 - [Printable 7357 checklist](/checklists/aqa/a-level/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

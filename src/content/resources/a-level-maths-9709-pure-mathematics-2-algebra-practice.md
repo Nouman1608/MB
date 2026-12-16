@@ -154,7 +154,7 @@ Squaring is safe when both sides are moduli, because both are non-negative. If o
 - [Pure Mathematics 2 mixed practice](/resources/a-level-mathematics-pure-mathematics-2-practice/) and [Pure 1 mixed practice](/resources/a-level-mathematics-pure-1-mixed-practice/)
 - [A Level Mathematics hub](/boards/cambridge/a-level/mathematics/)
 - [Printable 9709 checklist](/checklists/cambridge/a-level/mathematics/)
-- [AS Level diagnostic](/practice/9709/diagnostic/as/), or [all free 10-minute diagnostics](/diagnostics/)
+- [AS Level diagnostic](/practice/9709/diagnostic/as/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense **Section S: Moments (S1)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification lists Section S under **Paper 2**, and a calculator is required in every 7357 paper. For full explanations and six worked examples, use the [Moments study guide](/resources/aqa-a-level-mathematics-moments/).
 
-Practise afterwards with the [Moments practice questions](/resources/aqa-a-level-mathematics-moments-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Check your gaps with the [free 10-minute diagnostics](/diagnostics/).
+Practise afterwards with the [Moments practice questions](/resources/aqa-a-level-mathematics-moments-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Check your gaps with the [free short diagnostics](/diagnostics/).
 
 ## S1 in one line
 

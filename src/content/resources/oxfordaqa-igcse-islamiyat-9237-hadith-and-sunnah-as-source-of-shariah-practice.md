@@ -165,4 +165,4 @@ Applications (AO2), for example:
 - "It is not but a revelation revealed" shows the divine origin of the message; some scholars apply this to his explanation of it.
 - Credit candidates who note that scholars differ on whether this passage covers the Sunnah.
 
-Level 4 answers use the passage directly, argue both sides with named verses and examples, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with named verses and examples.

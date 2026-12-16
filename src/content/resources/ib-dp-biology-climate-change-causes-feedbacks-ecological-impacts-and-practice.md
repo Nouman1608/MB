@@ -174,7 +174,7 @@ These questions cover IB Diploma Programme Biology section D4.3 (Climate change)
 
 - Review with the [revision notes](/resources/ib-dp-biology-climate-change-causes-feedbacks-ecological-impacts-and-revision-notes/) and the [study guide](/resources/ib-dp-biology-climate-change-causes-feedbacks-ecological-impacts-and/).
 - Tick off outcomes on the [IB DP Biology checklist](/checklists/ib/ib-dp/biology/) and visit the [course hub](/boards/ib/ib-dp/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

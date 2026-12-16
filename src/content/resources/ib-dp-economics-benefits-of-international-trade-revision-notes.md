@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. They cover sub-topic 4.1, Benefits of international trade. The benefits and the two free-trade diagrams are SL and HL. Absolute and comparative advantage, the HL calculations and the limitations of the theory are HL only.
 
-For full explanations and worked examples, read the [study guide](/resources/ib-dp-economics-benefits-of-international-trade/). Then try the [practice questions](/resources/ib-dp-economics-benefits-of-international-trade-practice/). Also see the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+For full explanations and worked examples, read the [study guide](/resources/ib-dp-economics-benefits-of-international-trade/). Then try the [practice questions](/resources/ib-dp-economics-benefits-of-international-trade-practice/). Also see the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key terms
 

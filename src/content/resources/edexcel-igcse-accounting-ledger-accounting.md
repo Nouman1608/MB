@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide covers section 2.3, Ledger accounting, of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The section has two points: explain the purpose of the nominal ledger, the receivables ledger and the payables ledger, and record transactions in ledger accounts using double entry principles. The specification lists no tiers and no paper-only markers for this content. It says Paper 1 draws exclusively from topics 1 to 3, and that Paper 2 builds on the knowledge, understanding and skills from those topics.
 
-Links: [Edexcel IGCSE Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/) and [all free 10-minute diagnostics](/diagnostics/). For condensed recall use the [ledger accounting revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/). For exam-style questions use the [ledger accounting practice set](/resources/edexcel-igcse-accounting-ledger-accounting-practice/).
+Links: [Edexcel IGCSE Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/) and [all free short diagnostics](/diagnostics/). For condensed recall use the [ledger accounting revision notes](/resources/edexcel-igcse-accounting-ledger-accounting-revision-notes/). For exam-style questions use the [ledger accounting practice set](/resources/edexcel-igcse-accounting-ledger-accounting-practice/).
 
 All amounts are in dollars. Every business, person and figure in this guide is invented.
 

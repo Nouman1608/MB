@@ -166,7 +166,7 @@ These questions follow the OxfordAQA International GCSE Mathematics (9260) speci
 
 - Read the [study guide](/resources/oxfordaqa-igcse-mathematics-functions-coordinates-and-straight-line-graphs/) and the [revision notes](/resources/oxfordaqa-igcse-mathematics-functions-coordinates-and-straight-line-graphs-revision-notes/) again for any question you missed.
 - Visit the [course hub](/boards/oxfordaqa/igcse/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

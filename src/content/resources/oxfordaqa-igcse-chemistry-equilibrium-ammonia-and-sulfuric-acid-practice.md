@@ -182,7 +182,7 @@ CO(g) + Cl₂(g) ⇌ COCl₂(g), with energy given out in the forward direction.
 - Return to the full teaching in the [study guide for this unit](/resources/oxfordaqa-igcse-chemistry-equilibrium-ammonia-and-sulfuric-acid/).
 - Practise more reacting masses with the [quantitative chemistry practice set](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - See the whole course on the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -180,7 +180,7 @@ Yes. Model answers are in English, but the tasks can be repeated in your target 
 - [eAssessment exam preparation](/resources/ib-myp-language-acquisition-eassessment-exam-preparation/)
 - [MYP Language Acquisition course hub](/boards/ib/ib-myp/myp-language-acquisition/)
 - [Printable MYP Language Acquisition checklist](/checklists/ib/ib-myp/myp-language-acquisition/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

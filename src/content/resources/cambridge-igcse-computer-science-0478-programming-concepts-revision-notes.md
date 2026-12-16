@@ -78,7 +78,8 @@ Condensed notes for syllabus section 8.1, Programming concepts, with the pseudoc
 
 | Group | Operators |
 |---|---|
-| Arithmetic | `+ - * / ^ MOD DIV` |
+| Arithmetic | `+ - * / ^` |
+| Library routines | `MOD(a, b)`, `DIV(a, b)` (functions, not operators) |
 | Relational | `= < <= > >= <>` |
 | Logical | `AND OR NOT` |
 

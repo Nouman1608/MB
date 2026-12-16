@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-These are condensed revision notes for OCR A Level Biology A (H420), aligned to the OCR specification Version 4.1 (April 2026), for first assessment in 2025. They cover module 2.1.3 learning outcomes (f) and (g). For full explanations read the [study guide](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation/), then test yourself with the [practice questions](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation-practice/). Course pages: the [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the free [10-minute diagnostics](/diagnostics/). Background is in [Foundations in Biology revision notes](/resources/ocr-a-level-biology-foundations-revision-notes/).
+These are condensed revision notes for OCR A Level Biology A (H420), aligned to the OCR specification Version 4.1 (April 2026), for first assessment in 2025. They cover module 2.1.3 learning outcomes (f) and (g). For full explanations read the [study guide](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation/), then test yourself with the [practice questions](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation-practice/). Course pages: the [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the free [short diagnostics](/diagnostics/). Background is in [Foundations in Biology revision notes](/resources/ocr-a-level-biology-foundations-revision-notes/).
 
 ## The big picture
 

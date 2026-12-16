@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover the second half of section P2.1 (Algebra and functions) in the OxfordAQA International AS and A-level Mathematics specification, Version 5.2: combined transformations, the Factor and Remainder Theorems, simplifying rational expressions, algebraic division and partial fractions. The specification places this content in International A-level (A2) Unit P2 (Pure Maths); it is not examined at International AS.
 
-Related pages: the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [study guide](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division-revision-notes/). Try the [free 10-minute diagnostics](/diagnostics/) as well.
+Related pages: the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), the [study guide](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division-revision-notes/). Try the [free short diagnostics](/diagnostics/) as well.
 
 ## Questions
 
@@ -138,7 +138,7 @@ Related pages: the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathema
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-mathematics-transformations-rational-functions-algebraic-division/).
 - Go back to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and tick items off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take all [free 10-minute diagnostics](/diagnostics/).
+- Take all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

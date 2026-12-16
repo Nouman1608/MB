@@ -136,7 +136,7 @@ These questions practise section 4.4 Market research of the IB *Business managem
 
 - Revise with the [revision notes](/resources/ib-dp-business-management-market-research-revision-notes/) and the [study guide](/resources/ib-dp-business-management-market-research/).
 - See the [Business Management hub](/boards/ib/ib-dp/business/) and the [printable checklist](/checklists/ib/ib-dp/business/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

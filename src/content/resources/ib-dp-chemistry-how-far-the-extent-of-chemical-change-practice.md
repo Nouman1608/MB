@@ -149,7 +149,7 @@ To see where this unit sits in the course, use the [IB DP chemistry hub](/boards
 - Re-read the [study guide](/resources/ib-dp-chemistry-how-far-the-extent-of-chemical-change/)
 - Link rates and catalysts with the [How fast? practice questions](/resources/ib-dp-chemistry-how-fast-rates-and-collision-theory-practice/)
 - See the [IB DP chemistry hub](/boards/ib/ib-dp/chemistry/) and print the [checklist](/checklists/ib/ib-dp/chemistry/)
-- Browse [all free 10-minute diagnostics](/diagnostics/)
+- Browse [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

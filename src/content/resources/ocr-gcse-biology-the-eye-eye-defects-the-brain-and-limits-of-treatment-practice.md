@@ -147,7 +147,7 @@ These questions follow the OCR *GCSE (9-1) Gateway Science Biology A (J247)* spe
 
 - Re-read the [revision notes](/resources/ocr-gcse-biology-the-eye-eye-defects-the-brain-and-limits-of-treatment-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-the-eye-eye-defects-the-brain-and-limits-of-treatment/).
 - Tick off statements on the [printable checklist](/checklists/ocr/gcse/biology/) and visit the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+- Try the [free short diagnostics](/diagnostics/) to find gaps.
 - [Book a free trial class](/trial/) if you want help with any of these topics.
 
 ## Frequently asked questions

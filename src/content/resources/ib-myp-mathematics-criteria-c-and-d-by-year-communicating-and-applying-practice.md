@@ -176,7 +176,7 @@ No. Let the context decide: if you cannot buy part of a tile or a box, round up 
 - Read the [revision notes](/resources/ib-myp-mathematics-criteria-c-and-d-by-year-communicating-and-applying-revision-notes/) for the one-page version.
 - Revisit the [study guide](/resources/ib-myp-mathematics-criteria-c-and-d-by-year-communicating-and-applying/) for the worked examples.
 - Use the [MYP Mathematics hub](/boards/ib/ib-myp/mathematics/) and [checklist](/checklists/ib/ib-myp/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

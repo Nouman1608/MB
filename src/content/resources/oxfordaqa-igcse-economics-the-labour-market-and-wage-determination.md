@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 This guide is aligned to the OxfordAQA International GCSE Economics (9214) specification, first teaching September 2023, first examined May/June 2025. It covers section 3.1.5.4, The labour market, which sits in the content for Paper 1: How markets work. The other parts of 3.1.5 (market structures, competitive and non-competitive markets) are covered elsewhere.
 
-Related pages: [revision notes](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-practice/), [How markets work](/resources/igcse-oxfordaqa-economics-how-markets-work/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-revision-notes/), [practice questions](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-practice/), [How markets work](/resources/igcse-oxfordaqa-economics-how-markets-work/), the [course hub](/boards/oxfordaqa/igcse/economics/), the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 All figures below are invented for teaching. The towns, occupations and currency units (cu) are illustrative, not real statistics.
 

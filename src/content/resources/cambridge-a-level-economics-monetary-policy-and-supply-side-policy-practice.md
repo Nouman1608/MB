@@ -34,7 +34,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 5.3 and 5.4 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. They are AS Level content, assumed knowledge for A Level Papers 3 and 4. All countries and figures are invented, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy/) and the [revision notes](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy-revision-notes/) first. The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and the [free 10-minute diagnostics](/diagnostics/) help you choose what to revise next.
+These questions cover sections 5.3 and 5.4 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. They are AS Level content, assumed knowledge for A Level Papers 3 and 4. All countries and figures are invented, and money is in currency units (cu). Read the [study guide](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy/) and the [revision notes](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy-revision-notes/) first. The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and the [free short diagnostics](/diagnostics/) help you choose what to revise next.
 
 ## Questions
 
@@ -174,7 +174,7 @@ Start with the cause: a rate rise suits demand-pull inflation better than cost-p
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy/).
 - Check the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

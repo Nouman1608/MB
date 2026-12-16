@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover syllabus section 11.2 (Exchange rates), outcomes 11.2.1 to 11.2.5, in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is A Level content (topic 11). All countries, currencies and figures are invented. Country R uses the ruv and Country S uses the sab.
 
-Links: [study guide](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve/), [revision notes](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve/), [revision notes](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -122,7 +122,7 @@ Links: [study guide](/resources/cambridge-a-level-economics-exchange-rate-system
 - Re-read the [study guide](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve/) for any step you missed.
 - Use the [revision notes](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-revision-notes/) for a quick recap.
 - Tick off the [checklist](/checklists/cambridge/a-level/economics/) and visit the [course hub](/boards/cambridge/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

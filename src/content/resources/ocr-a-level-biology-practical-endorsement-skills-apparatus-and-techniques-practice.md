@@ -194,7 +194,7 @@ These questions cover sections 1.2.1 and 1.2.2 of OCR A Level Biology A (H420), 
 - [Revision notes](/resources/ocr-a-level-biology-practical-endorsement-skills-apparatus-and-techniques-revision-notes/)
 - [Study guide](/resources/ocr-a-level-biology-practical-endorsement-skills-apparatus-and-techniques/)
 - [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and [checklist](/checklists/ocr/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

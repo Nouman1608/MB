@@ -131,7 +131,7 @@ The November payments include a supplier invoice of 5,200 that the supplier says
 
 - Revise with the [cash flow revision notes](/resources/ib-dp-business-management-cash-flow-revision-notes/) and the [study guide](/resources/ib-dp-business-management-cash-flow/).
 - Visit the [IB Business Management hub](/boards/ib/ib-dp/business/) and tick off topics on the [printable checklist](/checklists/ib/ib-dp/business/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

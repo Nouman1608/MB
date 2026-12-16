@@ -279,4 +279,4 @@ The goals are low and stable inflation, low unemployment, reducing business cycl
 
 ## Official syllabus
 
-IB Diploma Programme *Economics guide*, first assessment 2022, published by the International Baccalaureate Organization, February 2020, sub-topic 3.5. See also the [exam preparation page](/resources/ib-dp-economics-exam-preparation/) and the free [10-minute diagnostics](/diagnostics/).
+IB Diploma Programme *Economics guide*, first assessment 2022, published by the International Baccalaureate Organization, February 2020, sub-topic 3.5. See also the [exam preparation page](/resources/ib-dp-economics-exam-preparation/) and the free [short diagnostics](/diagnostics/).

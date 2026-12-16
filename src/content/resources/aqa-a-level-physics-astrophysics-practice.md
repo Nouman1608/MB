@@ -190,7 +190,7 @@ Data: c = 3.00 × 10⁸ m s⁻¹; G = 6.67 × 10⁻¹¹ N m² kg⁻²; σ = 5.67
 - [Astrophysics study guide](/resources/aqa-a-level-physics-astrophysics/)
 - [AQA A-Level Physics course hub](/boards/aqa/a-level/physics/)
 - [Printable checklist](/checklists/aqa/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -149,7 +149,7 @@ The questions cover sections 3.3.1.1 and 3.3.1.2 of OxfordAQA's economics specif
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-economics-the-rational-and-behavioural-individual-decision-maker-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-the-rational-and-behavioural-individual-decision-maker/).
 - Return to the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -31,7 +31,7 @@ featured: false
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section **3.3.3.2 Elimination** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Elimination study guide](/resources/aqa-a-level-chemistry-7405-elimination-halogenoalkanes/) and the [Elimination revision notes](/resources/aqa-a-level-chemistry-7405-elimination-halogenoalkanes-revision-notes/). Use Aᵣ values H = 1.0, C = 12.0, Br = 79.9, and a molar gas volume of 24.0 dm³ mol⁻¹ at room temperature and pressure.
+These questions cover section **3.3.3.2 Elimination** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Elimination study guide](/resources/aqa-a-level-chemistry-7405-elimination-halogenoalkanes/) and the [Elimination revision notes](/resources/aqa-a-level-chemistry-7405-elimination-halogenoalkanes-revision-notes/). Use Aᵣ values H = 1.0, C = 12.0, Br = 79.9, and, for gas volumes, the ideal gas equation pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ## Questions
 
@@ -67,7 +67,7 @@ These questions cover section **3.3.3.2 Elimination** of the AQA AS and A-level 
 
 **(b)** Calculate the mass of propene (Mᵣ = 42.0) formed. **[2]**
 
-**(c)** Calculate the volume of propene formed at room temperature and pressure. **[1]**
+**(c)** Calculate the volume of propene formed at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[1]**
 
 **(d)** Calculate the mass of propan-2-ol (Mᵣ = 60.0) formed. **[2]**
 
@@ -105,7 +105,7 @@ These questions cover section **3.3.3.2 Elimination** of the AQA AS and A-level 
 
 **(b)** n(propene) = 0.70 × 0.2000 = 0.1400 mol [1]; mass = 0.1400 × 42.0 = **5.88 g** [1]
 
-**(c)** V = 0.1400 × 24.0 = **3.36 dm³** [1]
+**(c)** V = nRT ÷ p = 0.1400 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.47 × 10⁻³ m³ = **3.47 dm³** [1]
 
 **(d)** n(propan-2-ol) = 0.30 × 0.2000 = 0.0600 mol [1]; mass = 0.0600 × 60.0 = **3.60 g** [1]. **[6]**
 

@@ -137,7 +137,7 @@ These questions cover sections 5.1 Introduction to operations management and 5.2
 
 - Re-read the [revision notes](/resources/ib-dp-business-management-introduction-to-operations-management-and-operations-methods-revision-notes/) and the [study guide](/resources/ib-dp-business-management-introduction-to-operations-management-and-operations-methods/).
 - Course hub: [IB DP Business Management](/boards/ib/ib-dp/business/) and the [printable checklist](/checklists/ib/ib-dp/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/) to find the next topic to revise.
+- Try [all free short diagnostics](/diagnostics/) to find the next topic to revise.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

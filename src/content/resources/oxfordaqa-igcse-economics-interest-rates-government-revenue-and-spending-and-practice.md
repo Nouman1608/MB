@@ -168,7 +168,7 @@ These questions cover sections 3.2.1.1 and 3.2.1.2 of the OxfordAQA Internationa
 
 * Go back over the [revision notes](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-economics-interest-rates-government-revenue-and-spending-and/).
 * Tick off the topic on the [printable checklist](/checklists/oxfordaqa/igcse/economics/) and the [course hub](/boards/oxfordaqa/igcse/economics/).
-* Take the free [10-minute diagnostics](/diagnostics/).
+* Take the free [short diagnostics](/diagnostics/).
 * Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

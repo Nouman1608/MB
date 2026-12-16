@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide covers **topic 9, Modelling**, of Cambridge International AS & A Level Information Technology (9626). It follows the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3), section 9.1 Modelling and simulations. Topic 9 is an **AS Level** topic, so it is part of both the AS Level and the full A Level. The syllabus bases **Paper 1 (Theory)** questions on sections 1–11 and **Paper 2 (Practical)** tasks on sections 8–11, so you can meet modelling in both papers. Paper 4 (Advanced Practical) may also include practical tasks from sections 8–10 within a problem-solving context.
 
-Modelling uses the spreadsheet skills from topic 8, and A Level topic 17 (Data analysis and visualisation) builds on it. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Not sure where your gaps are? Try a [free 10-minute diagnostic](/diagnostics/).
+Modelling uses the spreadsheet skills from topic 8, and A Level topic 17 (Data analysis and visualisation) builds on it. Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Not sure where your gaps are? Try a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

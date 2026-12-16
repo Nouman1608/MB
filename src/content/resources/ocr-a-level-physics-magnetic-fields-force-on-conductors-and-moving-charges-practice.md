@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover 6.3.1 (Magnetic fields) and 6.3.2 (Motion of charged particles) of the H556 Physics A specification from OCR (Version 3.0, March 2026). Take g = 9.81 m s⁻², e = 1.60 × 10⁻¹⁹ C, electron mass 9.11 × 10⁻³¹ kg, proton mass 1.673 × 10⁻²⁷ kg and 1 u = 1.66 × 10⁻²⁷ kg. Worked explanations are in the [study guide](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges/) and the [revision notes](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges-revision-notes/). Also see the [hub](/boards/ocr/a-level/physics/) and [checklist](/checklists/ocr/a-level/physics/). If several answers go wrong, try a [free 10-minute diagnostic](/diagnostics/).
+These questions cover 6.3.1 (Magnetic fields) and 6.3.2 (Motion of charged particles) of the H556 Physics A specification from OCR (Version 3.0, March 2026). Take g = 9.81 m s⁻², e = 1.60 × 10⁻¹⁹ C, electron mass 9.11 × 10⁻³¹ kg, proton mass 1.673 × 10⁻²⁷ kg and 1 u = 1.66 × 10⁻²⁷ kg. Worked explanations are in the [study guide](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges/) and the [revision notes](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges-revision-notes/). Also see the [hub](/boards/ocr/a-level/physics/) and [checklist](/checklists/ocr/a-level/physics/). If several answers go wrong, try a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -165,7 +165,7 @@ Point the second finger opposite to the electron's velocity, because conventiona
 
 - Revisit the [revision notes](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-magnetic-fields-force-on-conductors-and-moving-charges/).
 - See the [checklist to print](/checklists/ocr/a-level/physics/) and the [subject hub](/boards/ocr/a-level/physics/).
-- Find gaps with the [free 10-minute diagnostics](/diagnostics/).
+- Find gaps with the [free short diagnostics](/diagnostics/).
 - Want a tutor? [Book a free trial class](/trial/).
 
 ## Official syllabus

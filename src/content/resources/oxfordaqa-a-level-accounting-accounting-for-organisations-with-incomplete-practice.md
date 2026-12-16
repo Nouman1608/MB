@@ -149,7 +149,7 @@ Both opening balances correct [1]; bank and returns credited [1]; contra and irr
 - [Incomplete records study guide](/resources/oxfordaqa-a-level-accounting-accounting-for-organisations-with-incomplete/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

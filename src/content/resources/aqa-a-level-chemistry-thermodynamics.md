@@ -33,7 +33,7 @@ Use it with the [Thermodynamics revision notes](/resources/aqa-a-level-chemistry
 and the [Thermodynamics practice questions](/resources/aqa-a-level-chemistry-thermodynamics-practice/).
 The [AQA A-level Chemistry hub](/boards/aqa/a-level/chemistry/) lists every topic, and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lets you tick off each outcome. To find gaps
-quickly, try the free [10-minute diagnostics](/diagnostics/).
+quickly, try the free [short diagnostics](/diagnostics/).
 
 It builds on [Energetics](/resources/aqa-a-level-chemistry-energetics/) (enthalpy of formation,
 Hess's law, bond enthalpy), [Atomic structure](/resources/a-level-aqa-chemistry-atomic-structure/)

@@ -28,7 +28,7 @@ This guide follows OxfordAQA's economics specification (9640, version 1.2), whic
 
 Every figure here is invented and illustrative.
 
-Links: [course hub](/boards/oxfordaqa/a-level/economics/), [printable checklist](/checklists/oxfordaqa/a-level/economics/), [revision notes](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-practice/), [the wider operation of markets guide](/resources/a-level-oxfordaqa-economics-operation-of-markets/) and [all free 10-minute diagnostics](/diagnostics/).
+Links: [course hub](/boards/oxfordaqa/a-level/economics/), [printable checklist](/checklists/oxfordaqa/a-level/economics/), [revision notes](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-revision-notes/), [practice questions](/resources/oxfordaqa-a-level-economics-demand-and-the-elasticities-of-demand-practice/), [the wider operation of markets guide](/resources/a-level-oxfordaqa-economics-operation-of-markets/) and [all free short diagnostics](/diagnostics/).
 
 ## Outcomes to learn
 

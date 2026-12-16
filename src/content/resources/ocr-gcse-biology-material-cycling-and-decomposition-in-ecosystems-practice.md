@@ -162,7 +162,7 @@ These questions cover statements B4.1a to B4.1d of the OCR GCSE (9-1) Gateway Sc
 
 - Read the [study guide](/resources/ocr-gcse-biology-material-cycling-and-decomposition-in-ecosystems/) and the [revision notes](/resources/ocr-gcse-biology-material-cycling-and-decomposition-in-ecosystems-revision-notes/).
 - Return to the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off the [checklist](/checklists/ocr/gcse/biology/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want to go through any of these with a teacher.
 
 ## Frequently asked questions

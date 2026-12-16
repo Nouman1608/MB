@@ -176,7 +176,7 @@ These questions cover topic P4.1, Magnets and magnetic fields (P4.1a to P4.1g), 
 - [Study guide](/resources/ocr-gcse-physics-magnets-magnetic-fields-and-electromagnets/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

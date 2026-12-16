@@ -135,7 +135,7 @@ Study first with the [criterion D study guide](/resources/ib-myp-design-criterio
 - [ePortfolio preparation](/resources/ib-myp-design-eportfolio-exam-preparation/)
 - [MYP Design course hub](/boards/ib/ib-myp/myp-design/)
 - [Printable MYP Design checklist](/checklists/ib/ib-myp/myp-design/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

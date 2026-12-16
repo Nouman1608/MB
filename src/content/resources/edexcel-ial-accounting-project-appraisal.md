@@ -36,7 +36,7 @@ Useful links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accountin
 [printable checklist](/checklists/edexcel/a-level/accounting/),
 [revision notes for this topic](/resources/edexcel-ial-accounting-project-appraisal-revision-notes/),
 [practice questions](/resources/edexcel-ial-accounting-project-appraisal-practice/) and the
-[free 10-minute diagnostics](/diagnostics/). For how Unit 2 is structured and timed, see the
+[free short diagnostics](/diagnostics/). For how Unit 2 is structured and timed, see the
 [exam preparation guide](/resources/edexcel-ial-accounting-exam-preparation/).
 
 ## What this topic covers

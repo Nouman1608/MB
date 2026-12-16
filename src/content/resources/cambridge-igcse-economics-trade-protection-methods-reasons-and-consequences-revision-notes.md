@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense sections 6.2.4 to 6.2.6 of the Cambridge IGCSE Economics (0455) syllabus for examination in 2026: methods of protection, reasons for protection and consequences of protection. For full explanations and a longer worked example, read the [study guide](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences/). When you are ready to test yourself, use the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These notes condense sections 6.2.4 to 6.2.6 of the Cambridge IGCSE Economics (0455) syllabus for examination in 2026: methods of protection, reasons for protection and consequences of protection. For full explanations and a longer worked example, read the [study guide](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences/). When you are ready to test yourself, use the [practice questions](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-practice/), the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 Every figure below is invented for illustration. Money is in dollars. The country is fictional.
 

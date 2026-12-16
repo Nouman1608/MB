@@ -186,7 +186,7 @@ Profit and depreciation [1]; oven [1]; inventory, receivables and payables chang
 ## More on this topic
 
 - Review the [revision notes](/resources/igcse-accounting-calculating-and-interpreting-accounting-ratios-revision-notes/) and the [study guide](/resources/igcse-accounting-calculating-and-interpreting-accounting-ratios/).
-- Try the [Analysis and interpretation practice questions](/resources/igcse-accounting-analysis-practice/) and [all free 10-minute diagnostics](/diagnostics/).
+- Try the [Analysis and interpretation practice questions](/resources/igcse-accounting-analysis-practice/) and [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

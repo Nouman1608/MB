@@ -41,7 +41,7 @@ Full explanations and worked examples are in the [halogens study guide](/resourc
 Afterwards, check your recall with the [halogens practice questions](/resources/oxfordaqa-a-level-chemistry-group-7-17-the-halogens-practice/).
 Other 9620 topics are on the [course hub](/boards/oxfordaqa/a-level/chemistry/), and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) helps you track progress. A free
-[10-minute diagnostic](/diagnostics/) shows where to focus. For half-equation technique, revise
+[short diagnostic](/diagnostics/) shows where to focus. For half-equation technique, revise
 [oxidation, reduction and redox equations](/resources/oxfordaqa-a-level-chemistry-oxidation-reduction-and-redox-equations-revision-notes/).
 
 ## 3.2.3.1 The four trends at a glance

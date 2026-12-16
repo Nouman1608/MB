@@ -218,7 +218,7 @@ Use the figures given in the question and link each benefit and limitation to th
 
 - Review the [revision notes](/resources/accounting-reconciliation-verification-revision-notes/) and [study guide](/resources/accounting-reconciliation-and-verification/).
 - Use the [course hub](/boards/cambridge/a-level/accounting/) and [checklist](/checklists/cambridge/a-level/accounting/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

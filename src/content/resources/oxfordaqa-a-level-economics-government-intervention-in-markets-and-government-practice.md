@@ -150,7 +150,7 @@ These questions cover sections 3.1.5.7 (government intervention in markets) and 
 - [Study guide](/resources/oxfordaqa-a-level-economics-government-intervention-in-markets-and-government/)
 - [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/economics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

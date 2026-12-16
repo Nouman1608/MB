@@ -28,7 +28,7 @@ This study guide follows the IB Diploma Programme *Economics guide* (first asses
 
 The guide sets the individual arguments at analysis depth (AO2) and the comparison of free trade with protection at evaluation depth (AO3). Every figure below is invented: the countries, firms and markets are fictional and illustrative.
 
-Use this page with the [revision notes](/resources/ib-dp-economics-arguments-for-and-against-protection-revision-notes/) and the [practice questions](/resources/ib-dp-economics-arguments-for-and-against-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use this page with the [revision notes](/resources/ib-dp-economics-arguments-for-and-against-protection-revision-notes/) and the [practice questions](/resources/ib-dp-economics-arguments-for-and-against-protection-practice/). The course page is the [IB DP Economics hub](/boards/ib/ib-dp/economics/), and the [printable checklist](/checklists/ib/ib-dp/economics/) lets you tick off each outcome. To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What the guide asks for
 

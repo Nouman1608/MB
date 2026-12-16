@@ -219,7 +219,7 @@ Correct SELECT fields and all four tables in FROM [1]; three correct join condit
 - [Databases study guide](/resources/oxfordaqa-a-level-computer-science-databases/)
 - [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/computer-science/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

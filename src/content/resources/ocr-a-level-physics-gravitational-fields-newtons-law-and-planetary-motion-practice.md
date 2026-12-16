@@ -187,7 +187,7 @@ Only at the closest and furthest points of the orbit, where the velocity is perp
 
 - Revisit the [revision notes](/resources/ocr-a-level-physics-gravitational-fields-newtons-law-and-planetary-motion-revision-notes/) and [study guide](/resources/ocr-a-level-physics-gravitational-fields-newtons-law-and-planetary-motion/).
 - Go back to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick off the [checklist](/checklists/ocr/a-level/physics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

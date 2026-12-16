@@ -155,7 +155,7 @@ Evaluate whether both the price and the quantity of rice will rise. **[8]**
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-demand-supply-and-market-equilibrium-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-demand-supply-and-market-equilibrium/).
 - Go to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [checklist](/checklists/edexcel/igcse/economics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

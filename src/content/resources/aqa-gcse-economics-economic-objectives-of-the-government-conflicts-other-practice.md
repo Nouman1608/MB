@@ -195,7 +195,7 @@ Name the result as a deficit or a surplus, not just its sign, and give the unit.
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-economic-objectives-of-the-government-conflicts-other-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-economic-objectives-of-the-government-conflicts-other/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Want a teacher's help? [Book a free trial class](/trial/).
 
 ## Official syllabus

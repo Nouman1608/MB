@@ -165,7 +165,7 @@ Read the [study guide](/resources/aqa-a-level-biology-monomers-polymers-and-carb
 
 - Return to the [study guide](/resources/aqa-a-level-biology-monomers-polymers-and-carbohydrates/) wherever an answer fell short.
 - Recall with the [revision notes](/resources/aqa-a-level-biology-monomers-polymers-and-carbohydrates-revision-notes/).
-- Find gaps with the [free 10-minute diagnostics](/diagnostics/).
+- Find gaps with the [free short diagnostics](/diagnostics/).
 - Check progress against the [printable checklist](/checklists/aqa/a-level/biology/) and the [course hub](/boards/aqa/a-level/biology/).
 - [Book a free trial class](/trial/).
 

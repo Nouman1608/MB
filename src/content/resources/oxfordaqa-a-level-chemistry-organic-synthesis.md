@@ -34,7 +34,7 @@ Pair this page with the [revision notes](/resources/oxfordaqa-a-level-chemistry-
 for recall and the [practice questions](/resources/oxfordaqa-a-level-chemistry-organic-synthesis-practice/)
 for exam-style work. Course links: the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/),
 the [printable 9620 checklist](/checklists/oxfordaqa/a-level/chemistry/) and the
-[free 10-minute diagnostics](/diagnostics/), which flag weak topics.
+[free short diagnostics](/diagnostics/), which flag weak topics.
 
 ## Coverage
 

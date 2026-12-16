@@ -211,7 +211,7 @@ In experiments with a bung on a string, the centripetal force is found from the 
 
 ## Check yourself
 
-Try the [practice questions](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force-practice/), then use the [revision notes](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force-revision-notes/) for the final weeks. If you are unsure where you stand across physics, take one of the [free 10-minute diagnostics](/diagnostics/).
+Try the [practice questions](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force-practice/), then use the [revision notes](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force-revision-notes/) for the final weeks. If you are unsure where you stand across physics, take one of the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

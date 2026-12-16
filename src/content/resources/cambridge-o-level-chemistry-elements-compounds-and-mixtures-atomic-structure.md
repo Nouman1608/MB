@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 This study guide follows the Cambridge O Level Chemistry 5070 syllabus for examination in 2026, 2027 and 2028. It covers sections 2.1, 2.2 and 2.3 under the heading Atoms, elements and compounds: elements, compounds and mixtures; atomic structure and the Periodic Table; and isotopes. Every outcome in those three sections is taught here, in the syllabus's own wording where possible.
 
-Use it with the [Atomic Structure revision notes](/resources/atomic-structure/), the [Atomic Structure practice questions](/resources/atomic-structure-practice/), the [Cambridge O Level Chemistry hub](/boards/cambridge/o-level/chemistry/), the [printable checklist](/checklists/cambridge/o-level/chemistry/) and the [free 10-minute diagnostics](/diagnostics/). The examples below are new ones, so they do not repeat the examples in those pages.
+Use it with the [Atomic Structure revision notes](/resources/atomic-structure/), the [Atomic Structure practice questions](/resources/atomic-structure-practice/), the [Cambridge O Level Chemistry hub](/boards/cambridge/o-level/chemistry/), the [printable checklist](/checklists/cambridge/o-level/chemistry/) and the [free short diagnostics](/diagnostics/). The examples below are new ones, so they do not repeat the examples in those pages.
 
 ## What this unit covers
 
@@ -292,7 +292,7 @@ Ar = **28.1** (to one decimal place). Always check the abundances add to 100 bef
 
 ## More on this topic
 
-Work through the [Atomic Structure practice questions](/resources/atomic-structure-practice/), then use the [revision notes](/resources/atomic-structure/) for recall. Check the [printable checklist](/checklists/cambridge/o-level/chemistry/) and the [Cambridge O Level Chemistry hub](/boards/cambridge/o-level/chemistry/). To see where you stand, try the [free 10-minute diagnostics](/diagnostics/).
+Work through the [Atomic Structure practice questions](/resources/atomic-structure-practice/), then use the [revision notes](/resources/atomic-structure/) for recall. Check the [printable checklist](/checklists/cambridge/o-level/chemistry/) and the [Cambridge O Level Chemistry hub](/boards/cambridge/o-level/chemistry/). To see where you stand, try the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

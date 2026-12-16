@@ -28,7 +28,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-These notes condense sections 3.5.6 (Interference) and 3.5.7 (Diffraction) of the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4. Both are shared content for International AS and A-level. For full explanations and derivations, read the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings/), then test yourself with the [practice set](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). To find weak spots first, try the free [10-minute diagnostics](/diagnostics/).
+These notes condense sections 3.5.6 (Interference) and 3.5.7 (Diffraction) of the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4. Both are shared content for International AS and A-level. For full explanations and derivations, read the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings/), then test yourself with the [practice set](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-practice/). Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). To find weak spots first, try the free [short diagnostics](/diagnostics/).
 
 ## Key definitions
 

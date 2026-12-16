@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes condense IB Diploma Programme Biology topic C1.2 (Cell respiration), as set out in the IB *Biology guide*, first assessment 2025. C1.2.1 to C1.2.6 are SL and HL. C1.2.7 to C1.2.17 are additional higher level and are marked "HL only". For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-cell-respiration-atp-glycolysis-krebs-cycle-and-the/).
 
-Then test yourself with the [practice set](/resources/ib-dp-biology-cell-respiration-atp-glycolysis-krebs-cycle-and-the-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Then test yourself with the [practice set](/resources/ib-dp-biology-cell-respiration-atp-glycolysis-krebs-cycle-and-the-practice/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

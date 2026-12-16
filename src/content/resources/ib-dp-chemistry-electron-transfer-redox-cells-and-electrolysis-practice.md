@@ -204,7 +204,7 @@ Where needed, use Ar(H) = 1.01, Ar(C) = 12.01, Ar(O) = 16.00, Ar(Mg) = 24.31, an
 - [Reactivity 3.2 study guide](/resources/ib-dp-chemistry-electron-transfer-redox-cells-and-electrolysis/) for full explanations
 - [Course hub for IB DP chemistry](/boards/ib/ib-dp/chemistry/)
 - [Printable topic checklist](/checklists/ib/ib-dp/chemistry/)
-- Take [all free 10-minute diagnostics](/diagnostics/)
+- Take [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

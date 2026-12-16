@@ -31,7 +31,7 @@ featured: false
 
 These questions cover section 1.4, Professional ethics, of Topic 1 (The accounting environment) in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. People and businesses are invented; amounts are in dollars. Answers use the five fundamental principles of the international code, because the specification does not list them.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Teaching is in the [professional ethics study guide](/resources/edexcel-igcse-accounting-4ac1-professional-ethics/) and the [professional ethics revision notes](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Teaching is in the [professional ethics study guide](/resources/edexcel-igcse-accounting-4ac1-professional-ethics/) and the [professional ethics revision notes](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-revision-notes/).
 
 ## Questions
 
@@ -149,7 +149,7 @@ Evaluate whether Nadia's duty of confidentiality to her employer should prevent 
 - Revisit the [professional ethics study guide](/resources/edexcel-igcse-accounting-4ac1-professional-ethics/) for any principle you mixed up.
 - Condense with the [professional ethics revision notes](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-revision-notes/).
 - Try the wider [technology and ethics practice questions](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-practice/).
-- Browse the [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/) and take a [free 10-minute diagnostic](/diagnostics/).
+- Browse the [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/) and take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -152,7 +152,7 @@ f(x) = kx for 0 ≤ x < 2, f(x) = k(6 − x)/2 for 2 ≤ x ≤ 6, and f(x) = 0 o
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-probability-density-and-cumulative-distribution/) for the sections you found hardest.
 - Use the [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-density-and-cumulative-distribution-revision-notes/) for the method boxes.
 - Return to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you would like help with this topic.
 
 ## Frequently asked questions

@@ -203,7 +203,7 @@ S₂O₈²⁻ + 2e⁻ ⇌ 2SO₄²⁻, E⦵ = +2.01 V
 - [Equilibria practice (Le Chatelier's principle)](/resources/oxfordaqa-a-level-chemistry-equilibria-practice/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable OxfordAQA A-Level Chemistry checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -182,7 +182,7 @@ These notes condense OxfordAQA International AS and A-level Physics (9630), Vers
 - Forgetting to take the square root when rearranging F = mv²/r for v.
 - Quoting an unrounded value, or too many significant figures, when the data have two.
 
-Take one of the [free 10-minute diagnostics](/diagnostics/) when you want a quick check of weaker areas.
+Take one of the [free short diagnostics](/diagnostics/) when you want a quick check of weaker areas.
 
 ## Frequently asked questions
 

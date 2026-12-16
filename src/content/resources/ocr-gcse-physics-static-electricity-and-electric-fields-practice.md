@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR GCSE Physics A (Gateway Science, J249), specification Version 5.0 (July 2026), learning outcomes P3.1a to P3.1d. None of these statements is printed in bold, so every question is for both tiers. Questions 8 to 10 and part 11(e) test P3.1d, which is separate Physics only content (not in Combined Science). Read the [study guide](/resources/ocr-gcse-physics-static-electricity-and-electric-fields/) first, or use the [revision notes](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-revision-notes/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover OCR GCSE Physics A (Gateway Science, J249), specification Version 5.0 (July 2026), learning outcomes P3.1a to P3.1d. None of these statements is printed in bold, so every question is for both tiers. Questions 8 to 10 and part 11(e) test P3.1d, which is separate Physics only content (not in Combined Science). Read the [study guide](/resources/ocr-gcse-physics-static-electricity-and-electric-fields/) first, or use the [revision notes](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-revision-notes/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -152,7 +152,7 @@ These questions cover OCR GCSE Physics A (Gateway Science, J249), specification 
 - Read the [revision notes](/resources/ocr-gcse-physics-static-electricity-and-electric-fields-revision-notes/) for a short recap.
 - Re-read the [study guide](/resources/ocr-gcse-physics-static-electricity-and-electric-fields/) for any part that felt weak.
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and tick off outcomes on the [printable checklist](/checklists/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

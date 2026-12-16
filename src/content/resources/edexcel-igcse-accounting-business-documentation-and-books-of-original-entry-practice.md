@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover sections 2.1 Business documentation and 2.2 Books of original entry of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Paper 1 draws on topics 1 to 3. Businesses and figures are invented; amounts are in dollars ($).
 
-Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -254,7 +254,7 @@ Layout with columns and the float received [1]; payments in date order with vouc
 - [Study guide](/resources/edexcel-igcse-accounting-business-documentation-and-books-of-original-entry/)
 - [Accounting course hub](/boards/edexcel/igcse/accounting/)
 - [Printable checklist](/checklists/edexcel/igcse/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

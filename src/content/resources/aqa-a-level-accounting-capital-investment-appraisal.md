@@ -32,7 +32,7 @@ Useful links: [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/),
 [printable checklist](/checklists/aqa/a-level/accounting/),
 [revision notes for this topic](/resources/aqa-a-level-accounting-capital-investment-appraisal-revision-notes/),
 [practice questions](/resources/aqa-a-level-accounting-capital-investment-appraisal-practice/) and the
-[free 10-minute diagnostics](/diagnostics/). Investment appraisal uses the same idea of relevant costs
+[free short diagnostics](/diagnostics/). Investment appraisal uses the same idea of relevant costs
 as [marginal costing](/resources/aqa-a-level-accounting-marginal-costing/), and its cash flows often
 feed a [cash budget](/resources/aqa-a-level-accounting-budgeting/).
 

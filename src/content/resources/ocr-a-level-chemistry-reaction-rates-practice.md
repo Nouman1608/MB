@@ -184,7 +184,7 @@ C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
 - Rules in brief: [Reaction rates revision notes](/resources/ocr-a-level-chemistry-reaction-rates-revision-notes/)
 - Teaching and examples: [Reaction rates study guide](/resources/ocr-a-level-chemistry-reaction-rates/)
 - [Book a free trial class](/trial/)
-- A wider check: [all free 10-minute diagnostics](/diagnostics/)
+- A wider check: [all free short diagnostics](/diagnostics/)
 - The H432 [course hub](/boards/ocr/a-level/chemistry/)
 - Tick-off list: [printable OCR checklist](/checklists/ocr/a-level/chemistry/)
 

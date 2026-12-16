@@ -202,7 +202,7 @@ f(x) = 0,              otherwise
 - Re-learn any weak topic in the [probability and distributions study guide](/resources/ib-dp-mathematics-aa-probability-distributions/).
 - Revise integration for Question 11 with the [AA calculus study guide](/resources/ib-dp-mathematics-aa-calculus/).
 - See the rest of the course on the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These revision notes are for the Cambridge O Level Business Studies 7115 syllabus for examination in 2026, sections 1.4 (Types of business organisation) and 1.5 (Business objectives and stakeholder objectives). The syllabus is not tiered. For full explanations go to the [study guide](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder/), then test yourself with the [practice questions](/resources/o-level-business-types-of-business-organisation-and-business-objectives-and-stakeholder-practice/).
 
-Other links: [Cambridge O Level Business hub](/boards/cambridge/o-level/business/), the printable [checklist](/checklists/cambridge/o-level/business/), and the [free 10-minute diagnostics](/diagnostics/). Money is in dollars and every business named is invented.
+Other links: [Cambridge O Level Business hub](/boards/cambridge/o-level/business/), the printable [checklist](/checklists/cambridge/o-level/business/), and the [free short diagnostics](/diagnostics/). Money is in dollars and every business named is invented.
 
 ## 1.4 Key terms
 

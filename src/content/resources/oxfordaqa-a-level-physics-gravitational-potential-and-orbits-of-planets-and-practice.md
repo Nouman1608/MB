@@ -159,7 +159,7 @@ Data: G = 6.67 × 10⁻¹¹ N m² kg⁻². Masses: Earth 5.97 × 10²⁴ kg, Moo
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-physics-gravitational-potential-and-orbits-of-planets-and-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-gravitational-potential-and-orbits-of-planets-and/).
 - Tick off the [checklist](/checklists/oxfordaqa/a-level/physics/) on the [course hub](/boards/oxfordaqa/a-level/physics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

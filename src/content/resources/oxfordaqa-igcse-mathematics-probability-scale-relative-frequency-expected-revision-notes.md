@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These revision notes condense statements S9 to S13 of section 3.4.3 Probability in the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1. All of this content is Core, so it can be assessed on both the Core and the Extension papers. The [study guide](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected/) has the full explanations. For testing yourself, try the [practice questions](/resources/oxfordaqa-igcse-mathematics-probability-scale-relative-frequency-expected-practice/).
 
-Related links: the course hub at [/boards/oxfordaqa/igcse/mathematics/](/boards/oxfordaqa/igcse/mathematics/), the printable [checklist](/checklists/oxfordaqa/igcse/mathematics/), and the [free 10-minute diagnostics](/diagnostics/).
+Related links: the course hub at [/boards/oxfordaqa/igcse/mathematics/](/boards/oxfordaqa/igcse/mathematics/), the printable [checklist](/checklists/oxfordaqa/igcse/mathematics/), and the [free short diagnostics](/diagnostics/).
 
 ## Key words (S9)
 

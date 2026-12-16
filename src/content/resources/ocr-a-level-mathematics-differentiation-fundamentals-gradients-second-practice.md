@@ -170,7 +170,7 @@ Give the value with its units and describe what it means in the context of the q
 - Recap with the [revision notes](/resources/ocr-a-level-mathematics-differentiation-fundamentals-gradients-second-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-mathematics-differentiation-fundamentals-gradients-second/) for any topic you missed.
 - Open the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

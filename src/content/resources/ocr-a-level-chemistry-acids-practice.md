@@ -158,7 +158,7 @@ Mass concentration = 0.852 × 17.0 = **14.5 g dm⁻³** [1]
 - [Acids, bases and buffers](/resources/ocr-a-level-chemistry-acids-bases-and-buffers/) for the quantitative treatment of weak acids
 - [OCR A Level chemistry hub](/boards/ocr/a-level/chemistry/)
 - [Printable OCR chemistry checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

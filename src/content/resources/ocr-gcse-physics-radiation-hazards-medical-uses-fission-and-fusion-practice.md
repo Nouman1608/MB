@@ -174,7 +174,7 @@ These questions follow the OCR *GCSE (9-1) Gateway Science Physics A* specificat
 - [Study guide](/resources/ocr-gcse-physics-radiation-hazards-medical-uses-fission-and-fusion/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Printable checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

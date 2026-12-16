@@ -154,7 +154,7 @@ These questions follow sections 3.5.3 and 3.5.4 of the OxfordAQA International A
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-physics-progressive-waves-longitudinal-and-transverse-waves-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-progressive-waves-longitudinal-and-transverse-waves/)
 - Check the [course hub](/boards/oxfordaqa/a-level/physics/) and the [checklist](/checklists/oxfordaqa/a-level/physics/)
-- Take the free [diagnostics](/diagnostics/): all free 10-minute diagnostics
+- Take the free [diagnostics](/diagnostics/): all free short diagnostics
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

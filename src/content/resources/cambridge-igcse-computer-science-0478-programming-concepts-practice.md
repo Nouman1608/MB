@@ -60,7 +60,7 @@ Total ← 0
 Count ← 0
 FOR Index ← 1 TO 6
     INPUT Number
-    IF Number MOD 2 = 0
+    IF MOD(Number, 2) = 0
        THEN
          Total ← Total + Number
          Count ← Count + 1

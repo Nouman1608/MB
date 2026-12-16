@@ -60,7 +60,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This study guide covers sections 7.1 Accounting concepts, 7.2 Ethical considerations and 7.3 Technology and sustainability of the Cambridge IGCSE Accounting 0452 syllabus for exams in 2027, 2028 and 2029 (version 1). All candidates follow the same content, so there are no tier labels. It teaches through one invented business, Pinewood Cycles, owned by Haleem Bashir. The earlier [Accounting Concepts and Modern Practice study guide](/resources/igcse-accounting-concepts-and-modern-practice/) covers the same sections with different examples. All amounts are in dollars.
 
-Related pages: [revision notes](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit-revision-notes/), [practice questions](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit-practice/), the [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/), the [printable checklist](/checklists/cambridge/igcse/accounting/) and the [free 10-minute diagnostics](/diagnostics/). Many concepts explain [Accounting Procedures](/resources/igcse-accounting-accounting-procedures/).
+Related pages: [revision notes](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit-revision-notes/), [practice questions](/resources/igcse-accounting-accounting-concepts-ethics-technology-and-sustainabilit-practice/), the [Cambridge IGCSE Accounting hub](/boards/cambridge/igcse/accounting/), the [printable checklist](/checklists/cambridge/igcse/accounting/) and the [free short diagnostics](/diagnostics/). Many concepts explain [Accounting Procedures](/resources/igcse-accounting-accounting-procedures/).
 
 ## What you must cover
 

@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover syllabus section 7.8 (Differing objectives and policies of firms), outcomes 7.8.1 to 7.8.5, in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 7 is A Level content only. All firms and figures are invented for illustration; money is in "mu" (money units).
 
-Related pages: the [study guide](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing/), the [revision notes](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-revision-notes/), the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [checklist](/checklists/cambridge/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [study guide](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing/), the [revision notes](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-revision-notes/), the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [checklist](/checklists/cambridge/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -171,7 +171,7 @@ Related pages: the [study guide](/resources/cambridge-a-level-economics-firms-ob
 
 - Revisit the [revision notes](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-firms-objectives-price-discrimination-and-pricing/).
 - Check your coverage on the [checklist](/checklists/cambridge/a-level/economics/) and the [course hub](/boards/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

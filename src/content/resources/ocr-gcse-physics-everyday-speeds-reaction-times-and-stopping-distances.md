@@ -28,7 +28,7 @@ This guide is aligned to the OCR GCSE (9-1) Gateway Science Physics A specificat
 
 The later P8.1 statements (P8.1f to P8.1i) are taught on other pages.
 
-Related pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [revision notes for this unit](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-revision-notes/), [practice questions for this unit](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-practice/) and the wider [OCR GCSE Physics forces guide](/resources/ocr-gcse-physics-forces/). To find your gaps first, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [revision notes for this unit](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-revision-notes/), [practice questions for this unit](/resources/ocr-gcse-physics-everyday-speeds-reaction-times-and-stopping-distances-practice/) and the wider [OCR GCSE Physics forces guide](/resources/ocr-gcse-physics-forces/). To find your gaps first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

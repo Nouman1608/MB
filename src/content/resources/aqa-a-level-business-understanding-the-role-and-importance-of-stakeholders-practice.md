@@ -122,7 +122,7 @@ Evaluate the extent to which Vellmoor should give priority to the needs of its s
 - Revisit the [study guide](/resources/aqa-a-level-business-understanding-the-role-and-importance-of-stakeholders/) for worked examples.
 - Use the [revision notes](/resources/aqa-a-level-business-understanding-the-role-and-importance-of-stakeholders-revision-notes/) for a quick recall check.
 - Tick off the topic on the [checklist](/checklists/aqa/a-level/business/) and return to the [course hub](/boards/aqa/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/) if you want help with evaluation answers.
 
 ## Frequently asked questions

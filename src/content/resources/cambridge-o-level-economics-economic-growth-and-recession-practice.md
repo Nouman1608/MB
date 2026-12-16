@@ -142,7 +142,7 @@ This set tests section 4.6 (Economic growth) of the Cambridge O Level Economics 
 
 - Go over the [revision notes](/resources/cambridge-o-level-economics-economic-growth-and-recession-revision-notes/) and the [study guide](/resources/cambridge-o-level-economics-economic-growth-and-recession/).
 - Visit the [course hub](/boards/cambridge/o-level/economics/) and the [checklist](/checklists/cambridge/o-level/economics/).
-- Try a [free 10-minute diagnostic](/diagnostics/).
+- Try a [free short diagnostic](/diagnostics/).
 - Book a [free trial class](/trial/).
 
 ## Frequently asked questions

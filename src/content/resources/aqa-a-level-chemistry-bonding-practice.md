@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 3.1.3 (Bonding), 3.1.3.1 to 3.1.3.7, of the AQA AS and A-level Chemistry specification (7404/7405). Read the [study guide](/resources/aqa-a-level-chemistry-bonding/) and [revision notes](/resources/aqa-a-level-chemistry-bonding-revision-notes/) first. Course hub: [AQA A-level Chemistry](/boards/aqa/a-level/chemistry/). Checklist: [printable checklist](/checklists/aqa/a-level/chemistry/). To spot weak areas fast, try the [free 10-minute diagnostics](/diagnostics/).
+These questions cover section 3.1.3 (Bonding), 3.1.3.1 to 3.1.3.7, of the AQA AS and A-level Chemistry specification (7404/7405). Read the [study guide](/resources/aqa-a-level-chemistry-bonding/) and [revision notes](/resources/aqa-a-level-chemistry-bonding-revision-notes/) first. Course hub: [AQA A-level Chemistry](/boards/aqa/a-level/chemistry/). Checklist: [printable checklist](/checklists/aqa/a-level/chemistry/). To spot weak areas fast, try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -159,7 +159,7 @@ Address both substances explicitly, naming the bonding or force in each and sayi
 
 - Review the [revision notes](/resources/aqa-a-level-chemistry-bonding-revision-notes/) and the [study guide](/resources/aqa-a-level-chemistry-bonding/).
 - See the [AQA A-level Chemistry hub](/boards/aqa/a-level/chemistry/) and [checklist](/checklists/aqa/a-level/chemistry/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

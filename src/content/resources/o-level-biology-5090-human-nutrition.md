@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This guide teaches Topic 8, Human nutrition, for Cambridge O Level Biology 5090. It follows the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4), and covers every learning outcome in sections 8.1 Diet, 8.2 Human digestive system and 8.3 Absorption and assimilation. The syllabus is not tiered: every candidate studies all of this content.
 
-Use it with the [human nutrition revision notes](/resources/o-level-biology-5090-human-nutrition-revision-notes/) and the [human nutrition practice questions](/resources/o-level-biology-5090-human-nutrition-practice/). The course hub is at [Cambridge O Level Biology](/boards/cambridge/o-level/biology/), and you can tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/). To find your weak spots first, try a [free 10-minute diagnostic](/diagnostics/).
+Use it with the [human nutrition revision notes](/resources/o-level-biology-5090-human-nutrition-revision-notes/) and the [human nutrition practice questions](/resources/o-level-biology-5090-human-nutrition-practice/). The course hub is at [Cambridge O Level Biology](/boards/cambridge/o-level/biology/), and you can tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/). To find your weak spots first, try a [free short diagnostic](/diagnostics/).
 
 Food tests are in [biological molecules](/resources/biological-molecules/); how enzymes work is in [enzymes](/resources/enzymes/).
 

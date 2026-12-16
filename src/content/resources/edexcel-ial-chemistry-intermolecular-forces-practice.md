@@ -39,7 +39,7 @@ longer problems that combine outcomes.
 Related: the [study guide](/resources/edexcel-ial-chemistry-intermolecular-forces/) or the
 [revision notes](/resources/edexcel-ial-chemistry-intermolecular-forces-revision-notes/).
 Course hub: [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/).
-Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/). Diagnostics: [free 10-minute diagnostics](/diagnostics/).
+Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/). Diagnostics: [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -216,7 +216,7 @@ temperature change.
 - [Revision notes](/resources/edexcel-ial-chemistry-intermolecular-forces-revision-notes/) and [study guide](/resources/edexcel-ial-chemistry-intermolecular-forces/).
 - Course hub: [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/).
 - Printable checklist: [Edexcel A Level Chemistry checklist](/checklists/edexcel/a-level/chemistry/).
-- Find your gaps with [all free 10-minute diagnostics](/diagnostics/).
+- Find your gaps with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

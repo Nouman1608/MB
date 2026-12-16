@@ -38,7 +38,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 Section 3.3.12, Polymers, is the focus of this set, taken from OxfordAQA's International AS and A-level Chemistry specification (9620), Version 5.3, for International AS and A-level exams from May/June 2020: 3.3.12.1 Condensation polymers and 3.3.12.2 Biodegradability and disposal of polymers. The whole section is **International A-level only**. It belongs to the International A2 organic content assessed in Unit 4, and Unit 5 may test anything in the course.
 
-If the ideas are new, start with the [polymers study guide](/resources/oxfordaqa-a-level-chemistry-polymers/) and the [polymers revision notes](/resources/oxfordaqa-a-level-chemistry-polymers-revision-notes/). Addition polymer questions are in the [alkenes practice questions](/resources/oxfordaqa-a-level-chemistry-alkenes-practice/). The [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free 10-minute diagnostics](/diagnostics/) help you plan. Where a question needs relative atomic masses, use Cl = 35.5, C = 12.0, H = 1.0, N = 14.0 and O = 16.0. C₆H₄ in a formula means a benzene ring bonded at positions 1 and 4.
+If the ideas are new, start with the [polymers study guide](/resources/oxfordaqa-a-level-chemistry-polymers/) and the [polymers revision notes](/resources/oxfordaqa-a-level-chemistry-polymers-revision-notes/). Addition polymer questions are in the [alkenes practice questions](/resources/oxfordaqa-a-level-chemistry-alkenes-practice/). The [course hub](/boards/oxfordaqa/a-level/chemistry/), the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the [free short diagnostics](/diagnostics/) help you plan. Where a question needs relative atomic masses, use Cl = 35.5, C = 12.0, H = 1.0, N = 14.0 and O = 16.0. C₆H₄ in a formula means a benzene ring bonded at positions 1 and 4.
 
 ## Questions
 
@@ -175,7 +175,7 @@ Recycling: conserves crude oil, uses less landfill and recovers the material [1]
 - [Shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/)
 - [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

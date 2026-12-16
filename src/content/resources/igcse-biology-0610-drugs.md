@@ -34,7 +34,7 @@ Useful pages for this topic:
 - Printable checklist: [Cambridge IGCSE Biology checklist](/checklists/cambridge/igcse/biology/)
 - Condensed notes: [Drugs -- Revision Notes](/resources/igcse-biology-0610-drugs-revision-notes/)
 - Questions with worked answers: [Drugs -- Practice Questions](/resources/igcse-biology-0610-drugs-practice/)
-- Free 10-minute diagnostics: [Core diagnostic](/practice/0610/diagnostic/core/) and [Extended diagnostic](/practice/0610/diagnostic/extended/)
+- Free short diagnostics: [Core diagnostic](/practice/0610/diagnostic/core/) and [Extended diagnostic](/practice/0610/diagnostic/extended/)
 
 ## What this topic covers
 

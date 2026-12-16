@@ -161,7 +161,7 @@ Between each pair of readings the velocity changes at a steady rate.
 * Recall the content using the [revision notes](/resources/oxfordaqa-igcse-physics-resultant-forces-acceleration-and-newtons-laws-revision-notes/).
 * Return to the [study guide](/resources/oxfordaqa-igcse-physics-resultant-forces-acceleration-and-newtons-laws/).
 * Go to the [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/) or tick off the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-* Take the [free 10-minute diagnostics](/diagnostics/).
+* Take the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -149,7 +149,7 @@ Range: **6.95 N ≤ X ≤ 31.2 N** [1]. **[8]**
 * Condense with the [revision notes](/resources/oxfordaqa-a-level-mathematics-statics-force-diagrams-friction-resolving-forces-and-revision-notes/).
 * Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-statics-force-diagrams-friction-resolving-forces-and/).
 * Course [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-* Take the [free 10-minute diagnostics](/diagnostics/).
+* Take the [free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

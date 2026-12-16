@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions are aligned to the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026), for first assessment in 2018. They cover B6.2d, B6.2e, B6.2f and B6.2g. B6.2e is Higher Tier only, so questions 2 to 5 are labelled; the rest suit both tiers. All data are invented.
 
-Links: [study guide](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food/), [revision notes](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food/), [revision notes](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-revision-notes/), [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -182,7 +182,7 @@ Judgement: a clear conclusion that weighs the two sides, for example that benefi
 
 - Re-read the [study guide](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food/) and use the [revision notes](/resources/ocr-gcse-biology-genetic-engineering-and-biotechnology-in-food-revision-notes/) for recall.
 - Tick off each statement on the [OCR GCSE Biology checklist](/checklists/ocr/gcse/biology/) and visit the [course hub](/boards/ocr/gcse/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/) to find other weak spots.
+- Take [all free short diagnostics](/diagnostics/) to find other weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

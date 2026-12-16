@@ -28,7 +28,7 @@ This study guide follows the IB Diploma Programme *Economics guide* (first asses
 
 All countries and numbers below are invented for illustration.
 
-Related pages: [revision notes for this unit](/resources/ib-dp-economics-fiscal-policy-revision-notes/), [practice questions for this unit](/resources/ib-dp-economics-fiscal-policy-practice/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/). For the AD/AS models, see [measuring and managing the economy](/resources/ib-dp-economics-macroeconomics-measuring-and-managing-the-economy/).
+Related pages: [revision notes for this unit](/resources/ib-dp-economics-fiscal-policy-revision-notes/), [practice questions for this unit](/resources/ib-dp-economics-fiscal-policy-practice/), the [IB DP Economics hub](/boards/ib/ib-dp/economics/), the [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/). For the AD/AS models, see [measuring and managing the economy](/resources/ib-dp-economics-macroeconomics-measuring-and-managing-the-economy/).
 
 ## What the guide asks you to know
 

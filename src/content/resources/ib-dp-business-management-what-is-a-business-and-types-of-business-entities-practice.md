@@ -151,7 +151,7 @@ Read the [study guide](/resources/ib-dp-business-management-what-is-a-business-a
 
 - Revise from the [revision notes](/resources/ib-dp-business-management-what-is-a-business-and-types-of-business-entities-revision-notes/) and re-read the [study guide](/resources/ib-dp-business-management-what-is-a-business-and-types-of-business-entities/).
 - Course pages: the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [printable checklist](/checklists/ib/ib-dp/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

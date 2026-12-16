@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019, unit S2 content 3.1 and 3.2. The specification lists S2 as an optional unit for IAS Further Mathematics and for IAL Mathematics and Further Mathematics. Give Normal probabilities to 3 significant figures, working from unrounded z values.
 
-Read the [study guide](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal/) and [revision notes](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal-revision-notes/) first if a topic is new. The [course hub](/boards/edexcel/a-level/mathematics/), [printable checklist](/checklists/edexcel/a-level/mathematics/) and [free 10-minute diagnostics](/diagnostics/) are also linked for planning.
+Read the [study guide](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal/) and [revision notes](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal-revision-notes/) first if a topic is new. The [course hub](/boards/edexcel/a-level/mathematics/), [printable checklist](/checklists/edexcel/a-level/mathematics/) and [free short diagnostics](/diagnostics/) are also linked for planning.
 
 ## Questions
 
@@ -183,7 +183,7 @@ Rewrite the event using whole numbers first: P(X < 45) means P(X ≤ 44), which 
 
 - Review the [revision notes](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal-revision-notes/) and [study guide](/resources/edexcel-ial-mathematics-the-continuous-uniform-distribution-and-the-normal/).
 - Visit the [course hub](/boards/edexcel/a-level/mathematics/) and [checklist](/checklists/edexcel/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Take the [free short diagnostics](/diagnostics/) to find weak areas.
 - Book a [free trial class](/trial/).
 
 ## Official syllabus

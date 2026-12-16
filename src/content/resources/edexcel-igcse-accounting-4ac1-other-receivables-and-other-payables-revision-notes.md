@@ -25,7 +25,7 @@ featured: false
 
 These notes condense section 2.7, Other receivables and other payables, of Topic 2 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content, and the same outcomes appear in Topic 5 for Paper 2. Worked ledger accounts are in the [other receivables and payables study guide](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables/); exam-style questions are in the [other receivables and payables practice set](/resources/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-practice/). The combined unit is in the [irrecoverable debts and other receivables and payables revision notes](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-revision-notes/). Amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

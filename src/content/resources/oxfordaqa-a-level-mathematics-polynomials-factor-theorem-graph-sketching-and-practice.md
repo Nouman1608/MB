@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2, content area P1.1: polynomials, the Remainder Theorem and Factor Theorem, sketching, intersections and transformations. This content is part of International AS, Unit P1 (Pure Maths), and the specification gives no Core, Extension or Higher labels. It applies to International AS exams from May/June 2018 and International A-level exams from May/June 2019. Marks in square brackets are Marlbridge's own guide to the size of each part.
 
-Links: [study guide](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and/), [revision notes](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and-revision-notes/), [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [Unit P1 practice](/resources/oxfordaqa-a-level-mathematics-p1-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and/), [revision notes](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and-revision-notes/), [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [Unit P1 practice](/resources/oxfordaqa-a-level-mathematics-p1-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -193,7 +193,7 @@ x = (−1 ± √65)/2, so **x = 0, (−1 − √65)/2, (−1 + √65)/2** [1]
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and-revision-notes/).
 - Read the [study guide](/resources/oxfordaqa-a-level-mathematics-polynomials-factor-theorem-graph-sketching-and/) for any question you missed.
 - Go to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

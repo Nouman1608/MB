@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions are aligned to the OxfordAQA International GCSE Biology (9201) specification, Version 5.2, for exams May/June 2018 onwards. They cover section 3.4.3, Control of water and ion content of the body, statements a to g. The qualification is untiered.
 
-Links: the [OxfordAQA Biology hub](/boards/oxfordaqa/igcse/biology/), the [printable checklist](/checklists/oxfordaqa/igcse/biology/), the [study guide](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh/), the [revision notes](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: the [OxfordAQA Biology hub](/boards/oxfordaqa/igcse/biology/), the [printable checklist](/checklists/oxfordaqa/igcse/biology/), the [study guide](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh/), the [revision notes](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -157,7 +157,7 @@ Links: the [OxfordAQA Biology hub](/boards/oxfordaqa/igcse/biology/), the [print
 - Reread the [study guide](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh/) for any answer you lost marks on.
 - Use the [revision notes](/resources/oxfordaqa-igcse-biology-water-and-ion-balance-liver-kidneys-and-adh-revision-notes/) for recall.
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/igcse/biology/) and return to the [OxfordAQA Biology hub](/boards/oxfordaqa/igcse/biology/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

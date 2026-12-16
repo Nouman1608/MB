@@ -155,7 +155,7 @@ Learn the content first in the [study guide](/resources/a-level-cambridge-ict-co
 - [Study guide](/resources/a-level-cambridge-ict-communications-technology/)
 - [9626 course hub](/boards/cambridge/a-level/ict/)
 - [Printable checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

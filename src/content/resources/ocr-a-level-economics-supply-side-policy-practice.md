@@ -169,7 +169,7 @@ Build a chain from each policy to its effect on an objective rather than listing
 
 - Review the [revision notes](/resources/ocr-a-level-economics-supply-side-policy-revision-notes/) and [study guide](/resources/ocr-a-level-economics-supply-side-policy/).
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

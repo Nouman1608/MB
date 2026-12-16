@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow content statement B6 of the AQA A-level Mathematics 7357 specification (version 1.3, 31 January 2018): expanding and collecting, factorising, algebraic division by linear expressions, the factor theorem and remainders, and rational expressions. Answers show every step, with a bracketed [1] beside each step that would earn credit. Read the [study guide](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the/) first if a method is new, and keep the [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) beside you. Related pages: [course hub](/boards/aqa/a-level/mathematics/), [checklist](/checklists/aqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions follow content statement B6 of the AQA A-level Mathematics 7357 specification (version 1.3, 31 January 2018): expanding and collecting, factorising, algebraic division by linear expressions, the factor theorem and remainders, and rational expressions. Answers show every step, with a bracketed [1] beside each step that would earn credit. Read the [study guide](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the/) first if a method is new, and keep the [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/) beside you. Related pages: [course hub](/boards/aqa/a-level/mathematics/), [checklist](/checklists/aqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -188,7 +188,7 @@ Take the excluded values from the original denominator, not the simplified one, 
 - Review the methods in the [revision notes](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the-revision-notes/).
 - Re-read the [study guide](/resources/aqa-a-level-mathematics-polynomial-manipulation-algebraic-division-and-the/) for any method you missed.
 - Visit the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and tick progress on the [checklist](/checklists/aqa/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weakest area.
+- Try the [free short diagnostics](/diagnostics/) to find your weakest area.
 - Tutor help: [Book a free trial class](/trial/) if you would like it.
 
 ## Official syllabus

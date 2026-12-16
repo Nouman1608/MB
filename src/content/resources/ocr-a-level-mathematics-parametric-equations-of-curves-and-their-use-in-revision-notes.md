@@ -231,7 +231,7 @@ Content statements 1.03g and 1.03h, on parametric equations of curves and their 
 
 ## More on this topic
 
-Try the [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/) under timed conditions, and use the [free 10-minute diagnostics](/diagnostics/) to check wider Pure Mathematics. The course-level [Pure Mathematics revision notes](/resources/ocr-a-level-mathematics-pure-revision-notes/) put this unit in context.
+Try the [practice questions](/resources/ocr-a-level-mathematics-parametric-equations-of-curves-and-their-use-in-practice/) under timed conditions, and use the [free short diagnostics](/diagnostics/) to check wider Pure Mathematics. The course-level [Pure Mathematics revision notes](/resources/ocr-a-level-mathematics-pure-revision-notes/) put this unit in context.
 
 ## Official syllabus
 

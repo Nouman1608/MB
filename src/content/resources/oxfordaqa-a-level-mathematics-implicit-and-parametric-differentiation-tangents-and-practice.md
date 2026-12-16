@@ -145,7 +145,7 @@ Related pages: [study guide](/resources/oxfordaqa-a-level-mathematics-implicit-a
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-implicit-and-parametric-differentiation-tangents-and/) for any method you found hard.
 - Condense it with the [revision notes](/resources/oxfordaqa-a-level-mathematics-implicit-and-parametric-differentiation-tangents-and-revision-notes/).
 - Go to the [OxfordAQA A-level Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

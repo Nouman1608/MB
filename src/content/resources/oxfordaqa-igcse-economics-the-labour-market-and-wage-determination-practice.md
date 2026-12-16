@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 3.1.5.4, The labour market, of the OxfordAQA International GCSE Economics (9214) specification (first teaching September 2023, first examined May/June 2025). The content sits in Paper 1: How markets work. All data are invented and illustrative.
 
-Links: [study guide](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination/), [revision notes](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-revision-notes/), [course hub](/boards/oxfordaqa/igcse/economics/), [checklist](/checklists/oxfordaqa/igcse/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination/), [revision notes](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-revision-notes/), [course hub](/boards/oxfordaqa/igcse/economics/), [checklist](/checklists/oxfordaqa/igcse/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -140,7 +140,7 @@ Links: [study guide](/resources/oxfordaqa-igcse-economics-the-labour-market-and-
 
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-economics-the-labour-market-and-wage-determination/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/economics/) and tick off the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense sections 6.2.1 to 6.2.3 of the Cambridge O Level Economics 2281 syllabus for examination in 2026: globalisation, multinational companies (MNCs) and the benefits of free trade. The [study guide](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade/) has the full explanations. Test yourself afterwards with the [practice questions](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-practice/). Protection (6.2.4 to 6.2.6) is covered separately. Course links: [hub](/boards/cambridge/o-level/economics/), [checklist](/checklists/cambridge/o-level/economics/) and [free 10-minute diagnostics](/diagnostics/). All figures are invented and illustrative.
+These notes condense sections 6.2.1 to 6.2.3 of the Cambridge O Level Economics 2281 syllabus for examination in 2026: globalisation, multinational companies (MNCs) and the benefits of free trade. The [study guide](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade/) has the full explanations. Test yourself afterwards with the [practice questions](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-practice/). Protection (6.2.4 to 6.2.6) is covered separately. Course links: [hub](/boards/cambridge/o-level/economics/), [checklist](/checklists/cambridge/o-level/economics/) and [free short diagnostics](/diagnostics/). All figures are invented and illustrative.
 
 ## Definitions to learn
 

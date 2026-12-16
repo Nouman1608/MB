@@ -154,7 +154,7 @@ Learn the methods in the [study guide](/resources/ib-dp-mathematics-ai-voronoi-p
 - [Study guide](/resources/ib-dp-mathematics-ai-voronoi-perpendicular-bisectors/) for full explanations and worked examples
 - [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

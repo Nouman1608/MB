@@ -156,7 +156,7 @@ Glucose: Her muscles use glucose in respiration, so blood glucose falls. [1] The
 * Re-read the [study guide](/resources/oxfordaqa-igcse-biology-homeostasis-temperature-control-and-blood-glucose/) for any question you lost marks on.
 * Learn the [revision notes](/resources/oxfordaqa-igcse-biology-homeostasis-temperature-control-and-blood-glucose-revision-notes/).
 * Go to the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/biology/).
-* Find gaps with the free [10-minute diagnostics](/diagnostics/).
+* Find gaps with the free [short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

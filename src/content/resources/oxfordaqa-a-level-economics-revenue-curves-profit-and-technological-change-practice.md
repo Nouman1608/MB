@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover the OxfordAQA International AS and A-level Economics specification (9640), version 1.2, sections 3.3.2.4 to 3.3.2.6: revenue curves, profit and technological change. Section 3.3 is extra International A2 content. Every firm, country and figure is invented, and the mark totals are for practice only. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change/) and [revision notes](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change-revision-notes/). Track progress with the [course hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/), and use the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+These questions cover the OxfordAQA International AS and A-level Economics specification (9640), version 1.2, sections 3.3.2.4 to 3.3.2.6: revenue curves, profit and technological change. Section 3.3 is extra International A2 content. Every firm, country and figure is invented, and the mark totals are for practice only. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change/) and [revision notes](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change-revision-notes/). Track progress with the [course hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/), and use the [free short diagnostics](/diagnostics/) to find gaps.
 
 ## Questions
 
@@ -148,7 +148,7 @@ These questions cover the OxfordAQA International AS and A-level Economics speci
 
 - Go through the [revision notes](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change-revision-notes/) and then the [study guide](/resources/oxfordaqa-a-level-economics-revenue-curves-profit-and-technological-change/).
 - Visit the [course hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Ready for more help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

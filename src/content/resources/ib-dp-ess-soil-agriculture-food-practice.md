@@ -159,7 +159,7 @@ Learn the content first in the [study guide](/resources/ib-dp-ess-soil-agricultu
 - [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/)
 - [ESS exam preparation guide](/resources/ib-dp-environmental-systems-and-societies-exam-preparation/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

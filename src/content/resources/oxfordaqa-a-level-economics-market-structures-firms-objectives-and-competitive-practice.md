@@ -142,7 +142,7 @@ These questions cover sections 3.1.4.1 to 3.1.4.3 of the OxfordAQA *Internationa
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-economics-market-structures-firms-objectives-and-competitive-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-market-structures-firms-objectives-and-competitive/).
 - Hub: [OxfordAQA A-level Economics](/boards/oxfordaqa/a-level/economics/); [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Prefer a teacher? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

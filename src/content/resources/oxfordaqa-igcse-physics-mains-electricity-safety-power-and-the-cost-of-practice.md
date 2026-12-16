@@ -142,7 +142,7 @@ These questions cover sections 3.6.3 (Using electricity in the home) and 3.6.5 (
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-physics-mains-electricity-safety-power-and-the-cost-of/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -162,7 +162,7 @@ Course links: [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/
 - More questions: [infectious diseases practice questions](/resources/a-level-biology-infectious-diseases-practice/)
 - Course overview: [Cambridge A Level Biology hub](/boards/cambridge/a-level/biology/)
 - Track every outcome: [printable 9700 checklist](/checklists/cambridge/a-level/biology/)
-- [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or [all free 10-minute diagnostics](/diagnostics/)
+- [9700 AS Level diagnostic](/practice/9700/diagnostic/as/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

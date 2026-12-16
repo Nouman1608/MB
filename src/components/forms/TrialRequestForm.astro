@@ -682,7 +682,7 @@ const labelCls = 'text-small font-medium text-ink';
         const a = document.createElement('a');
         a.className = 'underline decoration-teal-500 underline-offset-2';
         if (course && !exam) { a.href = course.hub; a.textContent = `${course.label} resources and checklist`; }
-        else { a.href = '/diagnostics/'; a.textContent = '10-minute diagnostics'; }
+        else { a.href = '/diagnostics/'; a.textContent = 'short diagnostics'; }
         // The diagnostics are for school subjects, so an IELTS request gets no "while you wait" link.
         if (exam) next.replaceChildren();
         else next.replaceChildren('While you wait, you can use our ', a, '. They are free, with no sign-up.');

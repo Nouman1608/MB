@@ -150,7 +150,7 @@ Split the possibilities into a finite list of cases, often by remainder on divis
 - Review with the [revision notes](/resources/ocr-a-level-mathematics-proof-deduction-exhaustion-counter-example-logical-revision-notes/).
 - Re-read the full explanations in the [study guide](/resources/ocr-a-level-mathematics-proof-deduction-exhaustion-counter-example-logical/).
 - Visit the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and tick off topics on the [checklist](/checklists/ocr/a-level/mathematics/).
-- Take any of the [free 10-minute diagnostics](/diagnostics/).
+- Take any of the [free short diagnostics](/diagnostics/).
 - Want a teacher's help? [Book a free trial class](/trial/).
 
 ## Official syllabus

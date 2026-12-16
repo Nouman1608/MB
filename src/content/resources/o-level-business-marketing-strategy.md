@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 3.4 (Marketing strategy) of the Cambridge O Level Business Studies 7115 syllabus for examination in 2026. It teaches every content point the syllabus lists for 3.4.1, 3.4.2 and 3.4.3. The syllabus says that each written paper (Paper 1, Short Answer and Data Response, and Paper 2, Case Study) assesses content from the entire syllabus, so strategy questions can appear on either paper.
 
-Related pages: [revision notes](/resources/o-level-business-marketing-strategy-revision-notes/), [practice questions](/resources/o-level-business-marketing-strategy-practice/), the topic-level [Marketing practice set](/resources/o-level-business-marketing-practice/), the [Cambridge O Level Business hub](/boards/cambridge/o-level/business/), the [printable checklist](/checklists/cambridge/o-level/business/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/o-level-business-marketing-strategy-revision-notes/), [practice questions](/resources/o-level-business-marketing-strategy-practice/), the topic-level [Marketing practice set](/resources/o-level-business-marketing-practice/), the [Cambridge O Level Business hub](/boards/cambridge/o-level/business/), the [printable checklist](/checklists/cambridge/o-level/business/) and the [free short diagnostics](/diagnostics/).
 
 ## What this section covers
 

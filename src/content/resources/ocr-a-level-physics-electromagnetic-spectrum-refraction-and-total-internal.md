@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This study guide is aligned to the OCR Advanced GCE in Physics A (H556) specification, Version 3.0 (March 2026), section 4.4.2 Electromagnetic waves, statements (a) to (e). It sits inside Module 4, Electrons, waves and photons. It teaches the electromagnetic spectrum, polarisation of EM waves, refraction and refractive index, the refraction and total internal reflection practical, the critical angle and total internal reflection.
 
-Quick links: [OCR A Level Physics hub](/boards/ocr/a-level/physics/), [printable checklist](/checklists/ocr/a-level/physics/), [revision notes for this topic](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-revision-notes/), [practice questions for this topic](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-practice/), and [all free 10-minute diagnostics](/diagnostics/). For uncertainties, see [Development of Practical Skills](/resources/ocr-a-level-physics-development-of-practical-skills/).
+Quick links: [OCR A Level Physics hub](/boards/ocr/a-level/physics/), [printable checklist](/checklists/ocr/a-level/physics/), [revision notes for this topic](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-revision-notes/), [practice questions for this topic](/resources/ocr-a-level-physics-electromagnetic-spectrum-refraction-and-total-internal-practice/), and [all free short diagnostics](/diagnostics/). For uncertainties, see [Development of Practical Skills](/resources/ocr-a-level-physics-development-of-practical-skills/).
 
 ## Scope of this unit
 

@@ -178,7 +178,7 @@ Plan an experiment to test the prediction that adding more of either reactant ma
 - Recap the key words in the [Equilibria revision notes](/resources/ocr-gcse-chemistry-equilibria-revision-notes/).
 - Go back to the [Equilibria study guide](/resources/ocr-gcse-chemistry-equilibria/) for anything that went wrong.
 - Mark C5.3 as done on the [J248 checklist](/checklists/ocr/gcse/chemistry/), then pick your next sub-topic from the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/).
-- Find your next weak spot with a [free 10-minute diagnostic](/diagnostics/).
+- Find your next weak spot with a [free short diagnostic](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

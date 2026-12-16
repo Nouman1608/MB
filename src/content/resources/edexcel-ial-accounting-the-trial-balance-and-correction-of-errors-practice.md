@@ -178,7 +178,7 @@ Starting balance [1]; debit 350 [1]; credit 2,840, twice 1,420 [1]; credit 600 [
 
 - Revisit the [study guide](/resources/edexcel-ial-accounting-the-trial-balance-and-correction-of-errors/) and [revision notes](/resources/edexcel-ial-accounting-the-trial-balance-and-correction-of-errors-revision-notes/).
 - Open the [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/) and tick off the [printable checklist](/checklists/edexcel/a-level/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

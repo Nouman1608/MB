@@ -160,7 +160,7 @@ Revise first with the [ionic and covalent bonding study guide](/resources/edexce
 - [More Unit 1 bonding practice](/resources/edexcel-a-level-chemistry-bonding-practice/)
 - [Course hub: every Edexcel IAL Chemistry page](/boards/edexcel/a-level/chemistry/)
 - [Outcome checklist to print](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

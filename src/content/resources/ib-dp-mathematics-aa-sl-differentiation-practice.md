@@ -200,7 +200,7 @@ Numerator = 2x² + 4 − 4x² − 2x = −2x² − 2x + 4 [1]
 - [Differentiation study guide](/resources/ib-dp-mathematics-aa-sl-differentiation/)
 - [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

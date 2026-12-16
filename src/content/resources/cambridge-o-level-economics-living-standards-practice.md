@@ -159,7 +159,7 @@ Evaluate whether people in Country P have higher living standards than people in
 
 - Recap with the [revision notes](/resources/cambridge-o-level-economics-living-standards-revision-notes/) and re-read the [study guide](/resources/cambridge-o-level-economics-living-standards/).
 - Go to the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and tick off topics on the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak spots.
 - [Book a free trial class](/trial/) for help with any question you could not answer.
 
 ## Frequently asked questions

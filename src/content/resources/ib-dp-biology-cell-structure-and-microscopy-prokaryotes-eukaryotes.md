@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide covers section A2.2 (Cell structure) of the IB *Biology guide*, first assessment 2025, for DP Biology. Statements A2.2.1 to A2.2.11 are for both SL and HL. Statements A2.2.12 to A2.2.14 are additional higher level, so they are HL only and are marked that way below.
 
-Use it with the [revision notes](/resources/ib-dp-biology-cell-structure-and-microscopy-prokaryotes-eukaryotes-revision-notes/) and the [practice set](/resources/ib-dp-biology-cell-structure-and-microscopy-prokaryotes-eukaryotes-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/). Not sure where to start? Take a [free 10-minute diagnostic](/diagnostics/). For the whole theme, see [Theme A: Unity and Diversity](/resources/ib-dp-biology-theme-a-unity-diversity/).
+Use it with the [revision notes](/resources/ib-dp-biology-cell-structure-and-microscopy-prokaryotes-eukaryotes-revision-notes/) and the [practice set](/resources/ib-dp-biology-cell-structure-and-microscopy-prokaryotes-eukaryotes-practice/). See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/). Not sure where to start? Take a [free short diagnostic](/diagnostics/). For the whole theme, see [Theme A: Unity and Diversity](/resources/ib-dp-biology-theme-a-unity-diversity/).
 
 ## What this unit covers
 | Statement | Topic | Level |

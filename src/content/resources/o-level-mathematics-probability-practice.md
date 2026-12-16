@@ -142,7 +142,7 @@ Give a fraction, decimal or percentage between 0 and 1. A ratio such as 5:2, or 
 
 - Visit the [Cambridge O Level Mathematics hub](/boards/cambridge/o-level/mathematics/) and the [printable checklist](/checklists/cambridge/o-level/mathematics/).
 - Re-read the [Probability study guide](/resources/o-level-mathematics-probability/) and the [revision notes](/resources/o-level-mathematics-probability-revision-notes/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find the next topic to practise.
+- Take one of the [free short diagnostics](/diagnostics/) to find the next topic to practise.
 - Book a [free trial class](/trial/).
 
 ## Official syllabus

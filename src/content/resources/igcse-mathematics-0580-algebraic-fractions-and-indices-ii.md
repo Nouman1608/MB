@@ -320,7 +320,7 @@ No. Only whole factors cancel in an algebraic fraction, so factorise the numerat
 
 - Practise with the [Algebra and graphs practice questions](/resources/igcse-mathematics-algebra-and-graphs-practice/) and the [Extended algebra practice](/resources/igcse-mathematics-algebra-extended-practice/), which also covers fractional equations (E2.5).
 - Recap the topic with the [Algebra and graphs revision notes](/resources/igcse-mathematics-algebra-and-graphs-revision-notes/).
-- Find your weak spots with the free 10-minute diagnostic: [Core](/practice/0580/diagnostic/core/) or [Extended](/practice/0580/diagnostic/extended/).
+- Find your weak spots with the free short diagnostic: [Core](/practice/0580/diagnostic/core/) or [Extended](/practice/0580/diagnostic/extended/).
 - See other resources for syllabus 0580 on the [course hub](/boards/cambridge/igcse/mathematics/), and tick off sections on the [checklist](/checklists/cambridge/igcse/mathematics/).
 
 ## Official syllabus

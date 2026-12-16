@@ -175,7 +175,7 @@ Keep each point under the aspect the question asks for: the cost of a system is 
 - [Budgeting practice questions](/resources/edexcel-ial-accounting-budgeting-practice/)
 - [Course hub](/boards/edexcel/a-level/accounting/)
 - [Printable checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

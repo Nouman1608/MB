@@ -35,7 +35,7 @@ NMR builds on mass spectrometry and infrared spectroscopy, which are taught in
 [Organic analysis](/resources/aqa-a-level-chemistry-organic-analysis/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are.
+[free short diagnostics](/diagnostics/) show where your gaps are.
 
 ## What this topic covers
 

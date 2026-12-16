@@ -133,7 +133,7 @@ The hadith reports that Umar (RA) bin al-Khattab (RA) said, "The Messenger of Al
 
 ## Exam technique
 
-For **explain** questions, give an action, then the reason. In a 6-mark question add a source of authority, such as 2:183-185 for Fitr, 37:102-107 for Adha or the Ibn Majah hadith for the rule against fasting. For the 12-mark question, use the words "break your fast" and "eat the meat of your sacrifices" to link the passage to the meaning of each festival, and weigh whether the celebrations or the acts of worship matter more.
+For **explain** questions, give an action, then the reason. In a 6-mark question add a source of authority, such as 2:183-185 for Fitr, 37:102-107 for Adha or the Ibn Majah hadith for the rule against fasting. For the 12-mark question, use the words "break your fast" and "eat the meat of your sacrifices" to link the passage to the meaning of each festival, and explain why each point is significant for Muslims, such as thanks to Allah, sharing with the poor and the unity of the community.
 
 ## Related pages
 

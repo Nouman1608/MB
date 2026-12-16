@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense section 5.1, Application of accounting concepts, from Topic 5 of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. For full explanations and worked examples, use the [application of accounting concepts study guide](/resources/edexcel-igcse-accounting-application-of-accounting-concepts/). The specification wording is "apply", so every note below ends with what to do and what changes in the accounts. Amounts are in dollars, written without a currency sign.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). For exam-style questions, use the [practice questions](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-practice/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). For exam-style questions, use the [practice questions](/resources/edexcel-igcse-accounting-application-of-accounting-concepts-practice/).
 
 ## The six concepts at a glance
 

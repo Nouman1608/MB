@@ -134,7 +134,7 @@ Money figures are in dollars. All businesses and people are invented, and any le
 - Revise the [revision notes](/resources/igcse-business-0264-human-resource-management-hrm-revision-notes/).
 - Re-read the [study guide](/resources/igcse-business-0264-human-resource-management-hrm/).
 - Visit the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -134,7 +134,7 @@ Identify whether each statement is a mission statement, an aim, an objective, a 
 - Re-read the [study guide](/resources/cambridge-a-level-business-business-objectives-and-stakeholders-in-a-business/) for any question you missed.
 - Use the [revision notes](/resources/cambridge-a-level-business-business-objectives-and-stakeholders-in-a-business-revision-notes/) for recall.
 - Check the [course hub](/boards/cambridge/a-level/business/) and [checklist](/checklists/cambridge/a-level/business/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

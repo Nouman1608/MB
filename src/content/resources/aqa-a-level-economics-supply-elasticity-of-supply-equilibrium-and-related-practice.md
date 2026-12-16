@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the AQA AS and A-level Economics specification (version 1.3, 29 June 2022) for the A-level, first taught from September 2015. They cover the determinants of supply, price elasticity of supply, equilibrium market prices and the interrelationship between markets, numbered 3.1.3 on the AQA website. All data are invented. Work through the [study guide](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related/) and the [revision notes](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related-revision-notes/). The [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/) are also useful.
+These questions follow the AQA AS and A-level Economics specification (version 1.3, 29 June 2022) for the A-level, first taught from September 2015. They cover the determinants of supply, price elasticity of supply, equilibrium market prices and the interrelationship between markets, numbered 3.1.3 on the AQA website. All data are invented. Work through the [study guide](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related/) and the [revision notes](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related-revision-notes/). The [AQA A-level Economics hub](/boards/aqa/a-level/economics/), the [printable checklist](/checklists/aqa/a-level/economics/) and the [free short diagnostics](/diagnostics/) are also useful.
 
 ## Questions
 
@@ -148,7 +148,7 @@ No. A price rise causes an extension along the supply curve; writing supply incr
 
 - Review the [revision notes](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-supply-elasticity-of-supply-equilibrium-and-related/).
 - Visit the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

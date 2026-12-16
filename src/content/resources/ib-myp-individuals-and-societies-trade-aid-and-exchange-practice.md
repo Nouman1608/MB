@@ -173,7 +173,7 @@ Link each value and limitation to the source's origin or purpose and to the rese
 - [Source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/).
 - Course hub: [MYP Individuals and Societies](/boards/ib/ib-myp/myp-individuals-and-societies/).
 - [Printable checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

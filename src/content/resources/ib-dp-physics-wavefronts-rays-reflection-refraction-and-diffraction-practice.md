@@ -136,7 +136,7 @@ These questions cover the first half of sub-topic C.3 (Wave phenomena) in the IB
 - Use the [revision notes](/resources/ib-dp-physics-wavefronts-rays-reflection-refraction-and-diffraction-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-physics-wavefronts-rays-reflection-refraction-and-diffraction/).
 - Visit the [course hub](/boards/ib/ib-dp/physics/) and tick off the [checklist](/checklists/ib/ib-dp/physics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

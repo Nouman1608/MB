@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover section S2.4 (Normal distribution) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places this content in International A-level (A2) Unit S2 (Statistics); it is not examined at International AS.
 
-Read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables-revision-notes/) first. Use the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/) alongside.
+Read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables-revision-notes/) first. Use the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/) alongside.
 
 Round z-values to 2 decimal places and give probabilities to 4 decimal places unless told otherwise. Where a percentage point is needed, it is given in the question.
 
@@ -171,7 +171,7 @@ P = 1 − Φ(1) = 1 − 0.8413 = **0.1587** [1]
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables-revision-notes/) for the methods boxes.
 - Reread the [study guide](/resources/oxfordaqa-a-level-mathematics-the-normal-distribution-and-sums-of-normal-variables/) for any question you missed.
 - Check coverage on the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

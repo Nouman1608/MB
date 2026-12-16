@@ -33,7 +33,7 @@ This study guide teaches sections 1.10 (Applying number) and 1.11 (Electronic ca
 
 Each tier sits two 2-hour papers of 100 marks (1F and 2F, or 1H and 2H), each worth 50% of the qualification. A calculator may be used on every paper, and the specification says questions are set in SI units.
 
-See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/). For the rest of topic 1 (fractions, percentages, ratio, bounds, standard form), use the [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/).
+See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [short diagnostics](/diagnostics/). For the rest of topic 1 (fractions, percentages, ratio, bounds, standard form), use the [Numbers and the number system study guide](/resources/igcse-edexcel-mathematics-numbers-and-the-number-system/).
 
 ## What this unit covers
 

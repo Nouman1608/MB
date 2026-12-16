@@ -47,7 +47,7 @@ worked examples, so start there. When these notes feel secure, move on to the
 [alkenes practice questions](/resources/oxfordaqa-a-level-chemistry-alkenes-practice/). Every other topic
 appears on the [OxfordAQA A-Level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/) and the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/), while the
-[free 10-minute diagnostics](/diagnostics/) point you at weak areas. For the forces between chains, see
+[free short diagnostics](/diagnostics/) point you at weak areas. For the forces between chains, see
 [shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/).
 
 ## Key terms

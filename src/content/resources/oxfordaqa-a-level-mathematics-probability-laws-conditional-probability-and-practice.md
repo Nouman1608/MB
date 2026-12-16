@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions are aligned to the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2, section S1.1 (Further probability). The spec states this content is part of International AS, Unit PSM1. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and/) first, or use the [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-revision-notes/) for a quick recap. See also the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions are aligned to the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2, section S1.1 (Further probability). The spec states this content is part of International AS, Unit PSM1. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and/) first, or use the [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-revision-notes/) for a quick recap. See also the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 Show your working. Give exact fractions or decimals unless a question says otherwise.
 
@@ -180,7 +180,7 @@ A pupil is chosen at random from the 200.
 - Recap the laws in the [revision notes](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/oxfordaqa-a-level-mathematics-probability-laws-conditional-probability-and/).
 - Visit the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take one of the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

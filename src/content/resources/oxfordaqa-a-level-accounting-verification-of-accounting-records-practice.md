@@ -253,7 +253,7 @@ Judgement: the owner is wrong; the trial balance is a necessary but limited chec
 - [Study guide for this topic](/resources/oxfordaqa-a-level-accounting-verification-of-accounting-records/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

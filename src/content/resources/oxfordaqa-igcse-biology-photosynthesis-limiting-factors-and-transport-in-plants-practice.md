@@ -166,7 +166,7 @@ These questions cover sections 3.2.1 and 3.2.2 of the OxfordAQA International GC
 - [Revision notes](/resources/oxfordaqa-igcse-biology-photosynthesis-limiting-factors-and-transport-in-plants-revision-notes/)
 - [Study guide](/resources/oxfordaqa-igcse-biology-photosynthesis-limiting-factors-and-transport-in-plants/)
 - [Course hub](/boards/oxfordaqa/igcse/biology/) and [checklist](/checklists/oxfordaqa/igcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

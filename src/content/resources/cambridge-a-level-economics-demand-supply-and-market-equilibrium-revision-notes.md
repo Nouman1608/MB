@@ -28,7 +28,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense sections 2.1 (Demand and supply curves) and 2.4 (The interaction of demand and supply) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is AS Level content, assumed knowledge for A Level Papers 3 and 4. Read the [study guide](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium/) for full explanations, then test yourself with the [practice questions](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium-practice/). The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and a [free 10-minute diagnostic](/diagnostics/) shows where to focus. All figures are invented.
+These notes condense sections 2.1 (Demand and supply curves) and 2.4 (The interaction of demand and supply) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is AS Level content, assumed knowledge for A Level Papers 3 and 4. Read the [study guide](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium/) for full explanations, then test yourself with the [practice questions](/resources/cambridge-a-level-economics-demand-supply-and-market-equilibrium-practice/). The [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/) show the rest of the syllabus, and a [free short diagnostic](/diagnostics/) shows where to focus. All figures are invented.
 
 ## Definitions to know word for word
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 Here is the whole of sub-topic **C3.2 Energetics**, cut down for last-minute recall, from the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification (Version 4.0, August 2026). The notes cover learning outcomes C3.2a–C3.2d, mathematical learning outcomes CM3.2i and CM3.2ii, and the temperature-change practical in PAG C8. C3.2a, C3.2b and C3.2c are assessed at both tiers; C3.2d (bond energy calculations) is **Higher Tier only**. For full explanations and longer worked examples, read the [Energetics study guide](/resources/ocr-gcse-chemistry-energetics/) first.
 
-When you are ready for exam-style problems, use the [Energetics practice questions](/resources/ocr-gcse-chemistry-energetics-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) links every J248 topic, and the [printable checklist](/checklists/ocr/gcse/chemistry/) lets you track which statements you have revised. A free [10-minute diagnostic](/diagnostics/) is a quick way to find out what to revise next.
+When you are ready for exam-style problems, use the [Energetics practice questions](/resources/ocr-gcse-chemistry-energetics-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) links every J248 topic, and the [printable checklist](/checklists/ocr/gcse/chemistry/) lets you track which statements you have revised. A free [short diagnostic](/diagnostics/) is a quick way to find out what to revise next.
 
 ## Core definitions
 

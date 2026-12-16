@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow OCR GCSE (9-1) Mathematics J560, Version 2.1 (August 2026), section 6.02, Algebraic formulae (6.02a to 6.02e). Questions 1 to 8 and 11 are for both tiers. Questions 9 and 10 use content that is **Higher tier only** and are labelled. The specification says no formula sheet is provided, so recall the standard formulae before you start. Show your working on every question.
 
-Learn the method first in the [study guide](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging/) or the [revision notes](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-revision-notes/). See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Learn the method first in the [study guide](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging/) or the [revision notes](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-revision-notes/). See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -186,7 +186,7 @@ Isolate the square root first, then square the whole of both sides. Squaring onl
 - Review with the [revision notes](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/ocr-gcse-mathematics-algebraic-formulae-forming-substituting-rearranging/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and tick off the [printable checklist](/checklists/ocr/gcse/mathematics/).
-- Try the [all free 10-minute diagnostics](/diagnostics/).
+- Try the [all free short diagnostics](/diagnostics/).
 - Book a free trial class on the [trial page](/trial/).
 
 ## Official syllabus

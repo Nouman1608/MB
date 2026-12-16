@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 3.3.5 Government intervention, item 1 (product markets), of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification (YEC11), Issue 2, June 2018. This is Unit 3 content, labelled IA2, so it belongs to the full International Advanced Level only. All figures are invented; currency units are "cu".
 
-Links: [study guide](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in/), [revision notes](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in/), [revision notes](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-revision-notes/), [Edexcel economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -146,7 +146,7 @@ Pick a limit such as regulatory capture or asymmetric information and show how i
 
 - Review the [revision notes](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-competition-policy-and-government-intervention-in/).
 - Check coverage on the [printable checklist](/checklists/edexcel/a-level/economics/) and the [Edexcel economics hub](/boards/edexcel/a-level/economics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - Book a free trial class through the [trial page](/trial/).
 
 ## Official syllabus

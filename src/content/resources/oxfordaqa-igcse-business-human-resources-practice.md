@@ -150,7 +150,7 @@ They cover section 3.4 Human resources of OxfordAQA International GCSE Business 
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-business-human-resources-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-business-human-resources/).
 - Browse the [OxfordAQA IGCSE Business hub](/boards/oxfordaqa/igcse/business/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/business/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

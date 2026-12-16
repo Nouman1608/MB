@@ -165,7 +165,7 @@ Learn the content first with the [excretion study guide](/resources/edexcel-igcs
 - Revise with the [excretion revision notes](/resources/edexcel-igcse-biology-4bi1-excretion-revision-notes/).
 - Re-read any weak sections in the [excretion study guide](/resources/edexcel-igcse-biology-4bi1-excretion/).
 - See the full course on the [Edexcel IGCSE Biology hub](/boards/edexcel/igcse/biology/) and tick off points on the [printable checklist](/checklists/edexcel/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

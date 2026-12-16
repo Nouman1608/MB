@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 For full explanations and worked examples, use the [Structure and calculation study guide](/resources/aqa-gcse-maths-8300-structure-and-calculation/). These notes condense section 3.1.1, **Structure and calculation** (N1 to N9), of the AQA GCSE Mathematics (8300) specification, for teaching from September 2015 with exams from May/June 2017 (version 1.0). Content marked **(Higher)** is in the specification's Higher content only column: the product rule (N5), estimating powers and roots (N6), fractional indices (N7) and surds (N8). Everything else is assessed at both tiers.
 
-The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/) and the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement. For the rest of Topic 1, see the [Number revision notes](/resources/aqa-gcse-mathematics-number-revision-notes/). The [free 10-minute diagnostics](/diagnostics/) show which areas to revise first.
+The course hub is [AQA GCSE Mathematics](/boards/aqa/gcse/mathematics/) and the [printable checklist](/checklists/aqa/gcse/mathematics/) lists every statement. For the rest of Topic 1, see the [Number revision notes](/resources/aqa-gcse-mathematics-number-revision-notes/). The [free short diagnostics](/diagnostics/) show which areas to revise first.
 
 ## Key definitions
 

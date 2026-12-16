@@ -181,7 +181,7 @@ One paired and four singly occupied orbitals, following Hund's rule [1]; **four*
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Structure 1.3 revision notes](/resources/ib-dp-chemistry-electron-configurations-revision-notes/) for a quick recap
 - [Structure 1.3 study guide](/resources/ib-dp-chemistry-electron-configurations/) for full explanations
 - [Course hub for IB DP Chemistry](/boards/ib/ib-dp/chemistry/)

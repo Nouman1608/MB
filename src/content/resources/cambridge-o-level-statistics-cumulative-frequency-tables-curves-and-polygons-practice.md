@@ -209,7 +209,7 @@ The class 10 < d ≤ 15 has frequency 18. Find x, and find the frequency of the 
 
 - Revise with the [revision notes](/resources/cambridge-o-level-statistics-cumulative-frequency-tables-curves-and-polygons-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-cumulative-frequency-tables-curves-and-polygons/).
 - Tick it off on the [checklist](/checklists/cambridge/o-level/statistics/) and see the [4040 hub](/boards/cambridge/o-level/statistics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Try all the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - Want a teacher? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

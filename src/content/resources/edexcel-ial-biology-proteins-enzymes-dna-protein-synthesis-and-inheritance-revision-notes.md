@@ -24,7 +24,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 ---
 Quick recall for specification statements 2.6 to 2.18 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Biology specification (YBI11), Issue 2. These statements complete Topic 2 (Membranes, Proteins, DNA and Gene Expression), which is part of the International AS (IAS) content and is examined in Unit 1. Statements 2.1 to 2.5 (gas exchange, membranes and transport) are in the separate [gas exchange, membranes and osmosis revision notes](/resources/edexcel-a-level-biology-membranes-gas-exchange-revision-notes/).
 
-Course pages: [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/), [printable checklist](/checklists/edexcel/a-level/biology/), [free 10-minute diagnostics](/diagnostics/) and the [IAL Biology exam preparation page](/resources/edexcel-ial-biology-exam-preparation/).
+Course pages: [Edexcel A Level Biology hub](/boards/edexcel/a-level/biology/), [printable checklist](/checklists/edexcel/a-level/biology/), [free short diagnostics](/diagnostics/) and the [IAL Biology exam preparation page](/resources/edexcel-ial-biology-exam-preparation/).
 
 ## Amino acids and polypeptides (2.6 i-ii)
 

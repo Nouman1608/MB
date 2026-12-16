@@ -148,7 +148,7 @@ Use the figures given in the question. Replacing them with real-world figures fr
 
 - Review the [revision notes](/resources/aqa-a-level-economics-competition-policy-public-ownership-regulation-and-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-competition-policy-public-ownership-regulation-and/).
 - Check progress on the [course hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to see which topics need work next.
+- Take the [free short diagnostics](/diagnostics/) to see which topics need work next.
 - Prefer to talk answers through with a tutor? [Book a free trial class](/trial/).
 
 ## Official syllabus

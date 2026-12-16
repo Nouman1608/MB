@@ -40,7 +40,7 @@ For fuller explanations start with the [atomic structure study guide](/resources
 When the notes feel secure, test yourself with the [atomic structure practice questions](/resources/oxfordaqa-a-level-chemistry-atomic-structure-practice/).
 The [course hub](/boards/oxfordaqa/a-level/chemistry/) lists every 9620 topic, the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) lets you tick off each point, and a free
-[10-minute diagnostic](/diagnostics/) shows where to focus. Relative atomic mass feeds straight into
+[short diagnostic](/diagnostics/) shows where to focus. Relative atomic mass feeds straight into
 [amount of substance](/resources/oxfordaqa-a-level-chemistry-amount-of-substance/), and electron arrangements
 underpin [bonding and structure](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/).
 

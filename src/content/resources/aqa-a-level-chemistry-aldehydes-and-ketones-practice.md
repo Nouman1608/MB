@@ -39,7 +39,7 @@ Learn the ideas first in the [aldehydes and ketones study guide](/resources/aqa-
 and the [aldehydes and ketones revision notes](/resources/aqa-a-level-chemistry-aldehydes-and-ketones-revision-notes/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point. For a quick check
-across the whole course, try the [free 10-minute diagnostics](/diagnostics/). Use Ar values C = 12.0,
+across the whole course, try the [free short diagnostics](/diagnostics/). Use Ar values C = 12.0,
 H = 1.0, N = 14.0, O = 16.0, Cu = 63.5, Ag = 107.9.
 
 ## Questions
@@ -204,7 +204,7 @@ Saying "toxic" twice counts as one point. The second mark needs the separate ide
 - [Organic analysis practice questions](/resources/aqa-a-level-chemistry-organic-analysis-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

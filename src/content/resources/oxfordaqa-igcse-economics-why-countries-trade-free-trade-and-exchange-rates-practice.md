@@ -154,7 +154,7 @@ These questions cover sections 3.2.4.1 and 3.2.4.2 of the OxfordAQA Internationa
 - Recap: [revision notes](/resources/oxfordaqa-igcse-economics-why-countries-trade-free-trade-and-exchange-rates-revision-notes/) and [study guide](/resources/oxfordaqa-igcse-economics-why-countries-trade-free-trade-and-exchange-rates/)
 - Course pages: [hub](/boards/oxfordaqa/igcse/economics/) and [checklist](/checklists/oxfordaqa/igcse/economics/)
 - Related practice: [markets practice](/resources/igcse-oxfordaqa-economics-markets-practice/)
-- Find gaps with the [free 10-minute diagnostics](/diagnostics/)
+- Find gaps with the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

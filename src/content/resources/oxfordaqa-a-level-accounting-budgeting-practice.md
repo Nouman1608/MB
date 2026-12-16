@@ -38,7 +38,7 @@ budgets "will be assessed at A-level", so questions on them are labelled (Assess
 
 Read the [study guide](/resources/oxfordaqa-a-level-accounting-budgeting/) or
 [revision notes](/resources/oxfordaqa-a-level-accounting-budgeting-revision-notes/) first, and try the free
-[10-minute diagnostics](/diagnostics/). Course pages: [hub](/boards/oxfordaqa/a-level/accounting/) and
+[short diagnostics](/diagnostics/). Course pages: [hub](/boards/oxfordaqa/a-level/accounting/) and
 [printable checklist](/checklists/oxfordaqa/a-level/accounting/). All figures are invented.
 
 ## Questions
@@ -216,7 +216,7 @@ Judgement: the view is mostly wrong; a simple budget with monthly comparison is 
 - [Study guide for this topic](/resources/oxfordaqa-a-level-accounting-budgeting/)
 - [OxfordAQA A-level Accounting hub](/boards/oxfordaqa/a-level/accounting/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

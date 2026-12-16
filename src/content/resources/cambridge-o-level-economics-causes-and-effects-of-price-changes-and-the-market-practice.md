@@ -160,7 +160,7 @@ This set tests sections 2.6 and 2.9 of the Cambridge O Level Economics syllabus 
 - Revise from the [revision notes](/resources/cambridge-o-level-economics-causes-and-effects-of-price-changes-and-the-market-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-o-level-economics-causes-and-effects-of-price-changes-and-the-market/).
 - Visit the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a [free trial class](/trial/).
 
 ## Frequently asked questions

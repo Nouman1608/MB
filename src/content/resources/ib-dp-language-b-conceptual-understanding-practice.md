@@ -187,7 +187,7 @@ A closing call to action [1]. **[8]**
 - Reread the [conceptual understanding study guide](/resources/ib-dp-language-b-conceptual-understanding/) and its worked examples.
 - Browse the [Language B course hub](/boards/ib/ib-dp/language-b/).
 - Tick off the [printable checklist](/checklists/ib/ib-dp/language-b/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

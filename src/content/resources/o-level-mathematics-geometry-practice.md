@@ -143,7 +143,7 @@ Common slips include forgetting that a tangent meets the radius at 90°, applyin
 - [Geometry study guide](/resources/o-level-mathematics-geometry/)
 - [O Level Mathematics hub](/boards/cambridge/o-level/mathematics/)
 - [Printable 4024 checklist](/checklists/cambridge/o-level/mathematics/)
-- [Free 10-minute diagnostics](/diagnostics/)
+- [Free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

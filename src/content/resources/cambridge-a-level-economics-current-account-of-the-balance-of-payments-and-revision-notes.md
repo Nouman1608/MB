@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense sections 6.3 (Current account of the balance of payments) and 6.5 (Policies to correct imbalances in the current account) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 6 is AS Level content, assumed knowledge for A Level Papers 3 and 4. For full explanations and longer worked examples, read the [study guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/). Then test yourself with the [practice questions](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and-practice/). All figures are invented for illustration, in billions of currency units (bn cu) unless stated.
 
-Related pages: [course hub](/boards/cambridge/a-level/economics/), [printable checklist](/checklists/cambridge/a-level/economics/), the [international economic issues practice set](/resources/a-level-economics-international-economic-issues-a-level-practice/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [course hub](/boards/cambridge/a-level/economics/), [printable checklist](/checklists/cambridge/a-level/economics/), the [international economic issues practice set](/resources/a-level-economics-international-economic-issues-a-level-practice/) and the [free short diagnostics](/diagnostics/).
 
 ## Definitions (6.3.1)
 

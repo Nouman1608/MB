@@ -165,4 +165,4 @@ Applications (AO2), for example:
 - "From his evil" includes harm by words and neglect as well as by hands.
 - Credit candidates who explain that the Hadith speaks of perfect faith.
 
-Level 4 answers use the passage directly, give reasoning on both sides, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, each supported by evidence and reasoning.

@@ -148,7 +148,7 @@ Follow the chain to the real economy, such as reduced lending, lower investment 
 
 - Review with the [revision notes](/resources/aqa-a-level-economics-commercial-and-investment-banks-credit-creation-and-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-commercial-and-investment-banks-credit-creation-and/).
 - Return to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

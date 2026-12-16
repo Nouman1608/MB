@@ -41,7 +41,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 3.2.3 Finance of the OxfordAQA International AS and A-level Business (9725) specification, Version 1.1: 3.2.3.1 Sources of finance, 3.2.3.2 Break-even analysis and 3.2.3.3 Profit and cash. All of it is International AS content (Unit 2), examined from May/June 2027; none is International A-level only. If you are finishing the older 9625 specification, use your own specification. All businesses are invented.
 
-Links: [Finance study guide](/resources/oxfordaqa-a-level-business-finance/) · [Finance revision notes](/resources/oxfordaqa-a-level-business-finance-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [free 10-minute diagnostics](/diagnostics/)
+Links: [Finance study guide](/resources/oxfordaqa-a-level-business-finance/) · [Finance revision notes](/resources/oxfordaqa-a-level-business-finance-revision-notes/) · [course hub](/boards/oxfordaqa/a-level/business/) · [printable checklist](/checklists/oxfordaqa/a-level/business/) · [free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -167,7 +167,7 @@ They cover section 3.2.3 Finance of OxfordAQA International AS and A-level Busin
 - [Marketing practice questions](/resources/oxfordaqa-a-level-business-marketing-practice/)
 - [OxfordAQA A-Level Business course hub](/boards/oxfordaqa/a-level/business/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/business/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

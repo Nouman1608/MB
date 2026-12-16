@@ -181,7 +181,7 @@ number = 3.00 × 10⁻³ × 6.02 × 10²³ = **1.81 × 10²¹ K⁺ ions** [1]
 - [Study guide for Structure 1.4](/resources/ib-dp-chemistry-counting-particles-by-mass-the-mole/)
 - [IB DP Chemistry course hub](/boards/ib/ib-dp/chemistry/)
 - [Printable IB DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

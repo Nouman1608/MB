@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover **sections 3.1.3.1 (demand) and 3.1.3.2 (supply)** of the AQA specification for GCSE Economics (8136), first taught from September 2017, part of Paper 1, How markets work. The specification has no tiers. All firms, places and figures are invented. For explanations see the [study guide](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements/) and the [revision notes](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-revision-notes/). Further links: the course [hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [10-minute diagnostics](/diagnostics/).
+These questions cover **sections 3.1.3.1 (demand) and 3.1.3.2 (supply)** of the AQA specification for GCSE Economics (8136), first taught from September 2017, part of Paper 1, How markets work. The specification has no tiers. All firms, places and figures are invented. For explanations see the [study guide](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements/) and the [revision notes](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-revision-notes/). Further links: the course [hub](/boards/aqa/gcse/economics/), the [printable checklist](/checklists/aqa/gcse/economics/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -173,7 +173,7 @@ Say whether it is a movement or a shift and give its direction, such as a shift 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements-revision-notes/).
 - Learn the full explanations in the [study guide](/resources/aqa-gcse-economics-demand-and-supply-factors-curves-shifts-and-movements/).
 - See the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/) and the [printable checklist](/checklists/aqa/gcse/economics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

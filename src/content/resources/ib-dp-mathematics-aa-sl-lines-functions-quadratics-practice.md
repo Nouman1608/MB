@@ -189,7 +189,7 @@ Learn the methods in the [study guide](/resources/ib-dp-mathematics-aa-sl-lines-
 - [Study guide for this unit](/resources/ib-dp-mathematics-aa-sl-lines-functions-quadratics/)
 - [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

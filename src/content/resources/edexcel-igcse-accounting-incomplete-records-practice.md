@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 4.3 Incomplete records of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This content sits in Topic 4, which Paper 2 assesses. All businesses and amounts (in dollars) are invented. Learn the methods first from the [study guide](/resources/edexcel-igcse-accounting-incomplete-records/) and the [revision notes](/resources/edexcel-igcse-accounting-incomplete-records-revision-notes/). Course links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), the [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover section 4.3 Incomplete records of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This content sits in Topic 4, which Paper 2 assesses. All businesses and amounts (in dollars) are invented. Learn the methods first from the [study guide](/resources/edexcel-igcse-accounting-incomplete-records/) and the [revision notes](/resources/edexcel-igcse-accounting-incomplete-records-revision-notes/). Course links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), the [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -164,7 +164,7 @@ She took 8,000 from the bank as drawings and goods that cost 600 for her own use
 - Recap the methods in the [revision notes](/resources/edexcel-igcse-accounting-incomplete-records-revision-notes/).
 - Re-read the worked examples in the [study guide](/resources/edexcel-igcse-accounting-incomplete-records/).
 - Course hub: [Edexcel IGCSE Accounting](/boards/edexcel/igcse/accounting/) and the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

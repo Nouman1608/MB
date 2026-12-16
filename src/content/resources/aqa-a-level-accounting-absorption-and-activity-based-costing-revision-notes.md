@@ -33,7 +33,7 @@ course is untiered and this section is assessed on Paper 2. All businesses and f
 Links: [course hub](/boards/aqa/a-level/accounting/) ·
 [printable checklist](/checklists/aqa/a-level/accounting/) ·
 [practice questions](/resources/aqa-a-level-accounting-absorption-and-activity-based-costing-practice/) ·
-[free 10-minute diagnostics](/diagnostics/) ·
+[free short diagnostics](/diagnostics/) ·
 [marginal costing notes](/resources/aqa-a-level-accounting-marginal-costing-revision-notes/)
 
 ## 3.12 Key terms

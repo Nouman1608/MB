@@ -153,7 +153,7 @@ It covers section 3.1.1 of AQA A-level Economics 7136: economic methodology, the
 
 - Recap with the [revision notes](/resources/aqa-a-level-economics-economic-methodology-scarcity-resources-and-production-revision-notes/) or reread the [study guide](/resources/aqa-a-level-economics-economic-methodology-scarcity-resources-and-production/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

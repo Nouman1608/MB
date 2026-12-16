@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover part of section 4.3.6, item 2 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics specification (YEC11), Issue 2, June 2018: the demographic, debt, credit, infrastructure and skills statements in 2a, and the non-economic statements in 2b. This is International A2 content, in Unit 4 (full International A Level only). Every country, firm and figure here is invented. Study first with the [study guide](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on/) and [revision notes](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-revision-notes/). Also see the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover part of section 4.3.6, item 2 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level Economics specification (YEC11), Issue 2, June 2018: the demographic, debt, credit, infrastructure and skills statements in 2a, and the non-economic statements in 2b. This is International A2 content, in Unit 4 (full International A Level only). Every country, firm and figure here is invented. Study first with the [study guide](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on/) and [revision notes](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-revision-notes/). Also see the [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), the [printable checklist](/checklists/edexcel/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -170,7 +170,7 @@ No. Emigration of skilled workers can cause a brain drain, but remittances sent 
 
 - Re-read the [study guide](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on/) and the [revision notes](/resources/edexcel-ial-economics-demographic-financial-and-non-economic-constraints-on-revision-notes/).
 - Check progress on the [printable checklist](/checklists/edexcel/a-level/economics/) and the [course hub](/boards/edexcel/a-level/economics/).
-- Take all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Take all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

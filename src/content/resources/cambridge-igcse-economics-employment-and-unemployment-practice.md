@@ -137,7 +137,7 @@ These questions cover section 4.7 of the Cambridge IGCSE Economics (0455) syllab
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-employment-and-unemployment-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-employment-and-unemployment/).
 - Check progress against the [printable checklist](/checklists/cambridge/igcse/economics/) and the [course hub](/boards/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find weak spots.
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

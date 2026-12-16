@@ -36,7 +36,7 @@ Kw and Ka are equilibrium constants, so revise
 first if Kc is shaky. Titration arithmetic uses the [mole revision notes](/resources/aqa-a-level-chemistry-mole-revision-notes/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where to start.
+[free short diagnostics](/diagnostics/) show where to start.
 
 ## What this unit covers
 

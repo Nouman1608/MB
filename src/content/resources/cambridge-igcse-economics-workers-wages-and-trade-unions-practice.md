@@ -166,7 +166,7 @@ This set tests sections 3.3 (Workers) and 3.4 (Trade unions) of the Cambridge IG
 
 - Review with the [revision notes](/resources/cambridge-igcse-economics-workers-wages-and-trade-unions-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-workers-wages-and-trade-unions/).
 - Go to the [course hub](/boards/cambridge/igcse/economics/) and tick off the [checklist](/checklists/cambridge/igcse/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

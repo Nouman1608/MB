@@ -41,7 +41,7 @@ Use it with the [Thermodynamics revision notes](/resources/oxfordaqa-a-level-che
 and the [Thermodynamics practice questions](/resources/oxfordaqa-a-level-chemistry-thermodynamics-practice/).
 See also the [OxfordAQA A-level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the free
-[10-minute diagnostics](/diagnostics/).
+[short diagnostics](/diagnostics/).
 
 This topic builds on three International AS pages:
 [Energetics](/resources/oxfordaqa-a-level-chemistry-energetics/) (enthalpy of formation, Hess's law,

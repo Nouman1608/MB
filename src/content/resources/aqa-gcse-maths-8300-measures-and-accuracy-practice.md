@@ -171,7 +171,7 @@ Divide the upper bound of the first value by the lower bound of the second. Pair
 - [Number practice questions](/resources/aqa-gcse-mathematics-number-practice/) for the rest of Topic 1
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable AQA GCSE Mathematics checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

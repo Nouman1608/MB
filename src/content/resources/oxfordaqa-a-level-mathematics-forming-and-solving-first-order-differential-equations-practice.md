@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section P2.8 (Differential equations) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. It belongs to International A-level (A2) Unit P2 and is not examined at International AS. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations-revision-notes/) first. See also the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Give decimal answers to 3 significant figures unless told otherwise.
+These questions cover section P2.8 (Differential equations) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. It belongs to International A-level (A2) Unit P2 and is not examined at International AS. Read the [study guide](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations-revision-notes/) first. See also the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Give decimal answers to 3 significant figures unless told otherwise.
 
 ## Questions
 
@@ -141,7 +141,7 @@ These questions cover section P2.8 (Differential equations) of the OxfordAQA Int
 - Condense the topic with the [revision notes](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations-revision-notes/).
 - Go back to the [study guide](/resources/oxfordaqa-a-level-mathematics-forming-and-solving-first-order-differential-equations/) for method and worked examples.
 - See the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

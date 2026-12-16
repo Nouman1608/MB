@@ -132,7 +132,7 @@ These questions cover specification section P1.3 (Differentiation) of the Oxford
 - Revise the method with the [revision notes](/resources/oxfordaqa-a-level-mathematics-differentiation-gradients-tangents-normals-and-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/oxfordaqa-a-level-mathematics-differentiation-gradients-tangents-normals-and/).
 - Return to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

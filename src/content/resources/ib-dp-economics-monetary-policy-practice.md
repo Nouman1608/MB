@@ -142,7 +142,7 @@ Weigh the constraints against the strengths and apply them to the details of the
 - Review with the [revision notes](/resources/ib-dp-economics-monetary-policy-revision-notes/) and the [study guide](/resources/ib-dp-economics-monetary-policy/).
 - Tick off the content on the [printable checklist](/checklists/ib/ib-dp/economics/) and visit the [IB DP Economics course page](/boards/ib/ib-dp/economics/).
 - Check the wider unit with the [macroeconomics measuring and managing practice set](/resources/ib-dp-economics-macroeconomics-practice/).
-- Try the free [10-minute diagnostics](/diagnostics/).
+- Try the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

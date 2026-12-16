@@ -142,7 +142,7 @@ They cover section 3.4.3 Deciding on a strategic investment of OxfordAQA Interna
 
 - Recap every formula with the [strategic investment revision notes](/resources/oxfordaqa-a-level-business-deciding-on-a-strategic-investment-revision-notes/)
 - Rework the examples in the [strategic investment study guide](/resources/oxfordaqa-a-level-business-deciding-on-a-strategic-investment/)
-- Find gaps quickly: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps quickly: [all free short diagnostics](/diagnostics/)
 - Case-study technique: [9725 exam preparation guide](/resources/oxfordaqa-a-level-business-exam-preparation/)
 - See all the 9725 topics on the [OxfordAQA A-level Business hub](/boards/oxfordaqa/a-level/business/)
 - Mark your progress on the [printable 9725 checklist](/checklists/oxfordaqa/a-level/business/)

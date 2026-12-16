@@ -201,7 +201,7 @@ Weigh benefits against drawbacks and finish with a clear conclusion. Evaluations
 - Relearn any weak area from the [study guide](/resources/ib-myp-sciences-evolution-and-interactions/).
 - See the [MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/) and the [printable checklist](/checklists/ib/ib-myp/myp-sciences/).
 - Prepare for the 50-mark task with [investigation skills exam preparation](/resources/ib-myp-sciences-investigation-skills-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

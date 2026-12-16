@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hassan (accountable teacher, D-379)."
 ---
 These revision notes condense topic 6, Space physics, from the Cambridge O Level Physics (5054) syllabus for examination in 2026, 2027 and 2028. They cover sections 6.1 and 6.2. For full explanations and worked examples, read the [study guide](/resources/o-level-physics-space-physics/) first. For exam-style questions, use the [practice questions](/resources/o-level-physics-space-physics-practice/).
 
-Related pages: [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/), the [Physics checklist](/checklists/cambridge/o-level/physics/) and the [free 10-minute diagnostics](/diagnostics/). Paper 2 (Theory) has short-answer and structured questions and Paper 1 is multiple choice, so you need both quick recall and short calculations.
+Related pages: [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/), the [Physics checklist](/checklists/cambridge/o-level/physics/) and the [free short diagnostics](/diagnostics/). Paper 2 (Theory) has short-answer and structured questions and Paper 1 is multiple choice, so you need both quick recall and short calculations.
 
 ## 6.1.1 The Earth: facts to recall
 

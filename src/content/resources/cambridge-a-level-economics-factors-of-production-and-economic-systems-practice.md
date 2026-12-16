@@ -173,7 +173,7 @@ Judgement: keep the system, since unit cost has nearly halved, but monitor turno
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-factors-of-production-and-economic-systems-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-factors-of-production-and-economic-systems/).
 - Check your coverage on the [printable checklist](/checklists/cambridge/a-level/economics/) and the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

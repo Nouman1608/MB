@@ -255,7 +255,7 @@ To evaluate, weigh these against each other, ask which gap is being closed, how 
 
 ## Examination context
 
-In the guide's assessment outline, Paper 1 asks for extended responses (choose one of three), Paper 2 is data response with some quantitative questions, and the HL policy paper is Paper 3. HL-only content is examined only at HL. The command terms define the depth, so check whether you are asked to *explain* (reasons) or *evaluate* (strengths and limitations). Monetary policy is one of two demand-management policies; the other is covered in the [fiscal policy guide](/resources/ib-dp-economics-fiscal-policy/). For general advice see the [exam preparation page](/resources/ib-dp-economics-exam-preparation/). Take a free [10-minute diagnostic](/diagnostics/) when you are ready.
+In the guide's assessment outline, Paper 1 asks for extended responses (choose one of three), Paper 2 is data response with some quantitative questions, and the HL policy paper is Paper 3. HL-only content is examined only at HL. The command terms define the depth, so check whether you are asked to *explain* (reasons) or *evaluate* (strengths and limitations). Monetary policy is one of two demand-management policies; the other is covered in the [fiscal policy guide](/resources/ib-dp-economics-fiscal-policy/). For general advice see the [exam preparation page](/resources/ib-dp-economics-exam-preparation/). Take a free [short diagnostic](/diagnostics/) when you are ready.
 
 ## Frequently asked questions
 

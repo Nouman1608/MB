@@ -27,7 +27,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-These notes condense sections 3.1 (Economic growth) and 3.2 (Low unemployment) of the OCR GCSE (9-1) Economics specification (J205), Version 2.0 (June 2026), for first assessment in 2019. They sit in topic 3, Economic objectives and the role of government. Full explanations are in the [study guide](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment/). Test yourself with the [practice questions](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment-practice/), tick off topics on the [printable checklist](/checklists/ocr/gcse/economics/), see the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) and use the [10-minute diagnostics](/diagnostics/) as a check. Every number below is invented. Country Y is a made-up economy.
+These notes condense sections 3.1 (Economic growth) and 3.2 (Low unemployment) of the OCR GCSE (9-1) Economics specification (J205), Version 2.0 (June 2026), for first assessment in 2019. They sit in topic 3, Economic objectives and the role of government. Full explanations are in the [study guide](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment/). Test yourself with the [practice questions](/resources/ocr-gcse-economics-economic-growth-gdp-and-unemployment-practice/), tick off topics on the [printable checklist](/checklists/ocr/gcse/economics/), see the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) and use the [short diagnostics](/diagnostics/) as a check. Every number below is invented. Country Y is a made-up economy.
 
 ## Key definitions
 

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches topic 2.4, Budgeting, from the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. It covers learning outcomes 2.4.1 to 2.4.5. The topic sits in Unit 2 (Corporate and Management Accounting), so it is **Unit 2 (A2) only**: it is examined in the second unit of the full International A Level. Every business and figure below is made up; amounts are in dollars.
 
-Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). For fast recall use the [budgeting revision notes](/resources/edexcel-ial-accounting-budgeting-revision-notes/), then test yourself with the [budgeting practice questions](/resources/edexcel-ial-accounting-budgeting-practice/). To find your weak areas first, take a free [10-minute diagnostic](/diagnostics/).
+Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Printable checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). For fast recall use the [budgeting revision notes](/resources/edexcel-ial-accounting-budgeting-revision-notes/), then test yourself with the [budgeting practice questions](/resources/edexcel-ial-accounting-budgeting-practice/). To find your weak areas first, take a free [short diagnostic](/diagnostics/).
 
 ## Outcomes in this topic
 

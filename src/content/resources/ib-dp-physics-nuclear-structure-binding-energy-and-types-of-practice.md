@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover the first part of sub-topic E.3, Radioactive decay, from the IB *Physics guide* (first assessment 2025): nuclear structure, binding energy and types of decay. Questions apply to SL and HL except those marked "HL only". Learn the content in the [study guide](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of/) and the [revision notes](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of-revision-notes/). Related pages: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover the first part of sub-topic E.3, Radioactive decay, from the IB *Physics guide* (first assessment 2025): nuclear structure, binding energy and types of decay. Questions apply to SL and HL except those marked "HL only". Learn the content in the [study guide](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of/) and the [revision notes](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of-revision-notes/). Related pages: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [free short diagnostics](/diagnostics/).
 
 Data where needed: 1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV/c²; 1 MeV = 1.602 × 10⁻¹³ J; e = 1.602 × 10⁻¹⁹ C; k = 8.99 × 10⁹ N m² C⁻²; G = 6.67 × 10⁻¹¹ N m² kg⁻². Mass of hydrogen-1 atom 1.007825 u; neutron 1.008665 u; proton 1.673 × 10⁻²⁷ kg.
 
@@ -143,7 +143,7 @@ Data where needed: 1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV/c²; 1 MeV = 1.602 �
 
 - Re-read the [revision notes](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of-revision-notes/) and the [study guide](/resources/ib-dp-physics-nuclear-structure-binding-energy-and-types-of/).
 - Visit the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and tick off topics on the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

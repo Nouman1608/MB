@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to asif-iqbal (accountable teacher, D-379). 20
 
 These notes condense content item 2.4.1, Business calculations, from Topic 2.4 Making financial decisions in Theme 2, Building a business, of the Pearson Edexcel Level 1/Level 2 GCSE (9-1) in Business (1BS0) specification, Issue 2, July 2022. For full explanations and worked examples, read the [study guide](/resources/edexcel-gcse-business-business-calculations/) first. Then test yourself with the [practice questions](/resources/edexcel-gcse-business-business-calculations-practice/).
 
-Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/), the [printable checklist](/checklists/edexcel/gcse/business/) and the [free 10-minute diagnostics](/diagnostics/). The specification sets two written papers, Theme 1 (1BS0/01) and Theme 2 (1BS0/02), each 1 hour 45 minutes, 90 marks and 50% of the qualification. Calculators may be used. The formulae are listed in the specification (Appendix 3) and are not provided in the examinations, so learn the ones below. All businesses in these notes are invented.
+Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/), the [printable checklist](/checklists/edexcel/gcse/business/) and the [free short diagnostics](/diagnostics/). The specification sets two written papers, Theme 1 (1BS0/01) and Theme 2 (1BS0/02), each 1 hour 45 minutes, 90 marks and 50% of the qualification. Calculators may be used. The formulae are listed in the specification (Appendix 3) and are not provided in the examinations, so learn the ones below. All businesses in these notes are invented.
 
 ## What 2.4.1 covers
 

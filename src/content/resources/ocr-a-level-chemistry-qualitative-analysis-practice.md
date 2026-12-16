@@ -157,7 +157,7 @@ Identify M, giving the evidence for each ion, and write the full equation for th
 - Tables and method steps: [Qualitative analysis revision notes](/resources/ocr-a-level-chemistry-qualitative-analysis-revision-notes/)
 - Full explanations and worked examples: [Qualitative analysis study guide](/resources/ocr-a-level-chemistry-qualitative-analysis/)
 - Every H432 section in one place: [OCR chemistry hub](/boards/ocr/a-level/chemistry/)
-- Course-wide check: [all free 10-minute diagnostics](/diagnostics/)
+- Course-wide check: [all free short diagnostics](/diagnostics/)
 - Mark off outcomes: [H432 checklist](/checklists/ocr/a-level/chemistry/)
 - Gravimetric and gas-volume calculations: [Amount of substance questions](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - Book a free trial class: [/trial/](/trial/)

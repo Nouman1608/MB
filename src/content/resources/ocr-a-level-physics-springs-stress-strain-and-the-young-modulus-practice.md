@@ -160,7 +160,7 @@ Say that the object does not return to its original dimensions when the force is
 
 - Read the [revision notes](/resources/ocr-a-level-physics-springs-stress-strain-and-the-young-modulus-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-springs-stress-strain-and-the-young-modulus/).
 - Return to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick items off the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

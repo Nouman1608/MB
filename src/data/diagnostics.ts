@@ -1,6 +1,6 @@
 /**
- * Revision-tools round (2026-09-23, D-286) -- the 10-minute study
- * diagnostics.
+ * Revision-tools round (2026-09-23, D-286) -- the short study diagnostics
+ * (about 15 to 25 minutes each; see minutesForMarks).
  *
  * WHAT A DIAGNOSTIC IS HERE. A short, fixed set of questions spread across
  * a syllabus, taken from Marlbridge's own published practice-questions
@@ -11,7 +11,7 @@
  *
  * WHY A FIXED LIST, NOT A RANDOM DRAW. A fixed set can be reviewed as a
  * set by a subject teacher (does it cover the right spread, are the answers
- * sound, is ~10 minutes realistic?) and gives every student the same check.
+ * sound, is the stated time realistic?) and gives every student the same check.
  * `setReview` records that review once it has actually happened; until
  * then the page says plainly that the set has not been checked as a set.
  *
@@ -75,7 +75,11 @@ export interface DiagnosticSet {
    * reportTopicSlug in src/utils/practice/topic-filter.ts).
    */
   topicOverrides?: Readonly<Record<string, string>>;
-  /** Approximate minutes, stated to the student. */
+  /**
+   * Approximate minutes, stated to the student. Must equal
+   * minutesForMarks(total marks of the set's questions): validate-diagnostics.mjs
+   * computes it from the practice bank and fails the build if it differs.
+   */
   minutes: number;
   /**
    * Set only once a named subject teacher has reviewed THIS SET as a set
@@ -108,7 +112,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'identification-tests-practice-q10',
       'electrolysis-practice-q10',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'extended',
@@ -132,7 +136,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'alcohols-and-carboxylic-acids-practice-q11',
       'acids-bases-and-salts-practice-q11',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'as',
@@ -155,7 +159,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'as-chem-alcohols-practice-q9',
       'as-chem-hydrocarbons-practice-q9',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -178,7 +182,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-chemistry-nmr-practice-q11',
       'a-chemistry-electrochemistry-practice-q10',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'as',
@@ -201,7 +205,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'as-physics-dynamics-practice-q9',
       'as-physics-electricity-practice-q10',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -224,7 +228,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-physics-capacitance-practice-q9',
       'a-physics-quantum-physics-practice-q9',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'core',
@@ -246,7 +250,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'igcse-mathematics-trigonometry-practice-q9',
       'igcse-mathematics-probability-practice-q8',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'core',
@@ -271,7 +275,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'igcse-physics-electricity-and-magnetism-practice-q1',
       'igcse-physics-electricity-and-magnetism-practice-q2',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'all-topics',
@@ -293,7 +297,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'edexcel-igcse-chemistry-physical-chemistry-practice-q2',
       'edexcel-igcse-chemistry-organic-practice-q1',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'all-topics',
@@ -315,7 +319,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'edexcel-igcse-physics-magnetism-practice-q10',
       'edexcel-igcse-physics-radioactivity-practice-q12',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'as',
@@ -336,7 +340,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-economics-macroeconomy-practice-q2',
       'a-level-economics-macroeconomy-practice-q3',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'as',
@@ -357,7 +361,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-business-marketing-practice-q8',
       'a-level-business-operations-practice-q1',
     ],
-    minutes: 10,
+    minutes: 15,
   },
   {
     slug: 'as',
@@ -378,7 +382,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-computer-science-processor-fundamentals-practice-q10',
       'a-level-computer-science-databases-practice-q1',
     ],
-    minutes: 10,
+    minutes: 15,
   },
   {
     slug: 'all-topics',
@@ -400,7 +404,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'formulae-equations-and-the-mole-practice-q11',
       'organic-chemistry-practice-q10',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'as',
@@ -421,7 +425,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-mathematics-mechanics-practice-q1',
       'a-level-mathematics-probability-statistics-1-practice-q1',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'all-topics',
@@ -443,7 +447,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-mathematics-geometry-practice-q1',
       'o-level-mathematics-probability-practice-q1',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'core',
@@ -463,7 +467,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'igcse-biology-reproduction-practice-q2',
       'igcse-biology-inheritance-practice-q4',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'as',
@@ -484,7 +488,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-biology-infectious-diseases-practice-q2',
       'a-level-biology-immunity-practice-q3',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'all-topics',
@@ -505,7 +509,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-physics-electricity-and-magnetism-practice-q3',
       'o-level-physics-nuclear-physics-practice-q2',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'all-topics',
@@ -526,7 +530,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-economics-economic-development-practice-q1',
       'o-level-economics-international-trade-practice-q1',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'all-topics',
@@ -546,7 +550,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-business-financial-information-and-decisions-practice-q1',
       'o-level-business-external-influences-practice-q3',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'all-topics',
@@ -567,7 +571,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-computer-science-internet-and-its-uses-practice-q2',
       'o-level-computer-science-automated-and-emerging-technologies-practice-q5',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'extended',
@@ -593,7 +597,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       // zygote (16.2 Supplement 3; the same idea as 17.1 Supplement 10-12).
       'igcse-biology-reproduction-practice-q6',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'extended',
@@ -620,7 +624,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
     topicOverrides: {
       'igcse-mathematics-statistics-and-probability-extended-practice-q4': 'statistics-cambridge-igcse-maths',
     },
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'extended',
@@ -641,7 +645,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'igcse-physics-electricity-and-magnetism-extended-practice-q5',
       'igcse-physics-nuclear-physics-extended-practice-q3',
     ],
-    minutes: 10,
+    minutes: 20,
   },
   {
     slug: 'a-level',
@@ -662,7 +666,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-biology-control-and-coordination-practice-q6',
       'a-level-biology-inheritance-practice-q3',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -683,7 +687,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-economics-government-macroeconomic-intervention-a-level-practice-q7',
       'a-level-economics-international-economic-issues-a-level-practice-q2',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -704,7 +708,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-business-operations-a-level-practice-q1',
       'a-level-business-finance-a-level-practice-q1',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -725,7 +729,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-computer-science-system-software-a-level-practice-q4',
       'a-level-computer-science-further-programming-a-level-practice-q2',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'a-level',
@@ -753,7 +757,7 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'a-level-mathematics-mechanics-practice-q3',
       'a-level-mathematics-probability-statistics-1-practice-q1',
     ],
-    minutes: 10,
+    minutes: 25,
   },
   {
     slug: 'paper-2',
@@ -774,9 +778,25 @@ export const DIAGNOSTIC_SETS: readonly DiagnosticSet[] = [
       'o-level-computer-science-boolean-logic-practice-q4',
       'o-level-computer-science-boolean-logic-practice-q5',
     ],
-    minutes: 10,
+    minutes: 25,
   },
 ] as const;
+
+/** Minutes allowed per mark when stating a set's time: the pace of short exam questions. */
+export const MINUTES_PER_MARK = 1.5;
+
+/** A realistic time for a set from its total marks: 1.5 minutes a mark, to the nearest 5 minutes. */
+export function minutesForMarks(totalMarks: number): number {
+  return Math.max(5, Math.round((totalMarks * MINUTES_PER_MARK) / 5) * 5);
+}
+
+/** "15 to 25 minutes": the range of stated times across all sets, for pages that list them together. */
+export function diagnosticTimeRange(sets: readonly Pick<DiagnosticSet, 'minutes'>[] = DIAGNOSTIC_SETS): string {
+  const mins = sets.map((s) => s.minutes);
+  const lo = Math.min(...mins);
+  const hi = Math.max(...mins);
+  return lo === hi ? `${lo} minutes` : `${lo} to ${hi} minutes`;
+}
 
 export const diagnosticPath = (s: Pick<DiagnosticSet, 'code' | 'slug'>): string =>
   `/practice/${s.code}/diagnostic/${s.slug}/`;

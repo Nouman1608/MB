@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow Topic B7, Practical skills, of the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026): practical activity groups (PAGs) 1 to 4 and working scientifically skills 2a to 2d. No Higher Tier only statements appear here. Read the [study guide](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and/) and [revision notes](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-revision-notes/) first, and see the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions follow Topic B7, Practical skills, of the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026): practical activity groups (PAGs) 1 to 4 and working scientifically skills 2a to 2d. No Higher Tier only statements appear here. Read the [study guide](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and/) and [revision notes](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and-revision-notes/) first, and see the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), the [printable checklist](/checklists/ocr/gcse/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 

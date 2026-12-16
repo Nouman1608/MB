@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense topic 1.5, Analysis of accounting statements, from Unit 1 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. They cover outcomes 1.5.1 to 1.5.3, which are Unit 1 (International AS) content and count towards both the International AS and the full International A Level. For full explanations and worked examples, use the [study guide](/resources/edexcel-ial-accounting-analysis-of-accounting-statements/).
 
-Then test yourself with the [practice questions](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-practice/). Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/) and the free [10-minute diagnostics](/diagnostics/).
+Then test yourself with the [practice questions](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-practice/). Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/) and the free [short diagnostics](/diagnostics/).
 
 ## The ten ratios (1.5.1)
 

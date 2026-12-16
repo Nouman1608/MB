@@ -198,7 +198,7 @@ Only cancel whole factors that multiply the entire numerator and denominator. Fa
 - Re-learn anything you missed: [study guide](/resources/edexcel-igcse-maths-4ma1-use-of-symbols-and-algebraic-manipulation/)
 - Course hub: [Edexcel IGCSE Mathematics](/boards/edexcel/igcse/mathematics/)
 - Track coverage: [printable checklist](/checklists/edexcel/igcse/mathematics/)
-- Check other topics: [all free 10-minute diagnostics](/diagnostics/)
+- Check other topics: [all free short diagnostics](/diagnostics/)
 - Want help from a teacher? [Book a free trial class](/trial/)
 
 ## Official syllabus

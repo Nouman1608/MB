@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. The subject is sub-topic 2.7, Role of government in microeconomics, at SL and HL. Two items are HL only: the calculation of effects on markets and stakeholders, and consumer nudges. Longer explanations are in the [study guide](/resources/ib-dp-economics-role-of-government-in-microeconomics/); test yourself with the [practice set](/resources/ib-dp-economics-role-of-government-in-microeconomics-practice/).
 
-All markets and figures below are fictional. Related pages: the course [hub for IB DP Economics](/boards/ib/ib-dp/economics/), a [checklist to print](/checklists/ib/ib-dp/economics/), and some [free 10-minute diagnostics](/diagnostics/). Equilibrium basics are in the [demand, supply and equilibrium revision notes](/resources/ib-dp-economics-demand-supply-equilibrium-revision-notes/).
+All markets and figures below are fictional. Related pages: the course [hub for IB DP Economics](/boards/ib/ib-dp/economics/), a [checklist to print](/checklists/ib/ib-dp/economics/), and some [free short diagnostics](/diagnostics/). Equilibrium basics are in the [demand, supply and equilibrium revision notes](/resources/ib-dp-economics-demand-supply-equilibrium-revision-notes/).
 
 ## Reasons for intervention (list of seven)
 

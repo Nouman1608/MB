@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide teaches IB Diploma Programme Biology topic B1.1 (Carbohydrates and lipids) from scratch. It follows the IB *Biology guide*, first assessment 2025, and covers statements B1.1.1 to B1.1.13. The guide notes that B1.1 has no additional higher level content, so everything here is SL and HL.
 
-Use it with the [revision notes](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-revision-notes/) and the [practice set](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-practice/). Related pages: [Theme B: Form and function](/resources/ib-dp-biology-theme-b-form-function/) and [Water and nucleic acids](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-revision-notes/) and the [practice set](/resources/ib-dp-biology-carbohydrates-and-lipids-macromolecules-sugars-fats-practice/). Related pages: [Theme B: Form and function](/resources/ib-dp-biology-theme-b-form-function/) and [Water and nucleic acids](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR A Level Physics A (H556), sections 3.2.1 Dynamics and 3.2.2 Motion with non-uniform acceleration (specification Version 3.0, March 2026). Use g = 9.81 N kg⁻¹ unless told otherwise. Read the [study guide](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity/) and [revision notes](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-revision-notes/) first. See the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover OCR A Level Physics A (H556), sections 3.2.1 Dynamics and 3.2.2 Motion with non-uniform acceleration (specification Version 3.0, March 2026). Use g = 9.81 N kg⁻¹ unless told otherwise. Read the [study guide](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity/) and [revision notes](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-revision-notes/) first. See the [OCR A Level Physics hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -186,7 +186,7 @@ Give the final answer to a number of significant figures consistent with the dat
 - [Study guide](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity/)
 - [OCR A Level Physics hub](/boards/ocr/a-level/physics/)
 - [Printable checklist](/checklists/ocr/a-level/physics/)
-- All free 10-minute diagnostics: [/diagnostics/](/diagnostics/)
+- All free short diagnostics: [/diagnostics/](/diagnostics/)
 - Book a free trial class: [/trial/](/trial/)
 
 ## Official syllabus

@@ -167,7 +167,7 @@ For y = kxⁿ, ln y = ln k + n ln x, so the gradient is n and the intercept on t
 - [Pure Mathematics 2 guide](/resources/a-level-mathematics-pure-mathematics-2/)
 - [A Level Mathematics hub](/boards/cambridge/a-level/mathematics/)
 - [Printable 9709 checklist](/checklists/cambridge/a-level/mathematics/)
-- [AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free 10-minute diagnostics](/diagnostics/)
+- [AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/), or [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

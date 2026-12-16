@@ -149,7 +149,7 @@ Read the [study guide](/resources/cambridge-a-level-economics-effectiveness-of-f
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-effectiveness-of-fiscal-and-monetary-policy-including-revision-notes/).
 - Tick off outcomes on the [checklist](/checklists/cambridge/a-level/economics/) and see the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

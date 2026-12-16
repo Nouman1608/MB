@@ -189,7 +189,7 @@ Carry full calculator accuracy between steps and write down at least four decima
 - Recall methods with the [revision notes](/resources/edexcel-ial-mathematics-the-exponential-and-natural-logarithm-functions-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-the-exponential-and-natural-logarithm-functions/).
 - Use the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

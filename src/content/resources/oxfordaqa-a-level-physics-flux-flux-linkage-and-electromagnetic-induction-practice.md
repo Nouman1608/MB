@@ -178,7 +178,7 @@ The flux linkage changes uniformly between readings.
 - Use the [revision notes](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-physics-flux-flux-linkage-and-electromagnetic-induction/) for missed questions.
 - Visit the [OxfordAQA A-level Physics hub](/boards/oxfordaqa/a-level/physics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

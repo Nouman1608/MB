@@ -172,7 +172,7 @@ Only when the volume cancels, which happens when the total powers on the top and
 - Reread the full explanations in the [study guide](/resources/aqa-a-level-chemistry-chemical-equilibria-le-chateliers-principle-and-kc/).
 - Practise the underlying [mole calculations](/resources/aqa-a-level-chemistry-mole-practice/).
 - See every topic on the [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/) and track progress on the [printable checklist](/checklists/aqa/a-level/chemistry/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

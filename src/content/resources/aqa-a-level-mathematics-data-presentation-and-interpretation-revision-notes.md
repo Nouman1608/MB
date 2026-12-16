@@ -32,7 +32,7 @@ and longer worked examples, use the [Data presentation study guide](/resources/a
 Practise with the [Data presentation practice questions](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation-practice/),
 see every topic on the [7357 course hub](/boards/aqa/a-level/mathematics/), tick off outcomes on
 the [printable checklist](/checklists/aqa/a-level/mathematics/), and find your weak spots with
-the free [10-minute diagnostics](/diagnostics/).
+the free [short diagnostics](/diagnostics/).
 
 ## Key definitions
 

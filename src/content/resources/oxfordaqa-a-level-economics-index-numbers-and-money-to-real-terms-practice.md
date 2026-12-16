@@ -146,7 +146,7 @@ These questions practise quantitative skills QS5 (calculate and interpret index 
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-index-numbers-and-money-to-real-terms/) and the [revision notes](/resources/oxfordaqa-a-level-economics-index-numbers-and-money-to-real-terms-revision-notes/).
 - Check the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

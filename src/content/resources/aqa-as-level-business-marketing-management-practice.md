@@ -145,7 +145,7 @@ These questions cover section **3.1.3 Marketing management** of the AQA AS and A
 - Re-read the [revision notes](/resources/aqa-as-level-business-marketing-management-revision-notes/) for formulas and tables.
 - Return to the [study guide](/resources/aqa-as-level-business-marketing-management/) for any weak area.
 - Check the [AQA AS Business hub](/boards/aqa/as-level/business/) and the [checklist](/checklists/aqa/as-level/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

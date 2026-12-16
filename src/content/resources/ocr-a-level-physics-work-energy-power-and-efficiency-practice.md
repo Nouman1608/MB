@@ -170,7 +170,7 @@ No. Carry full values through the working and round only at the end, otherwise t
 
 - Go over the [revision notes](/resources/ocr-a-level-physics-work-energy-power-and-efficiency-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-work-energy-power-and-efficiency/).
 - Return to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick items off the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

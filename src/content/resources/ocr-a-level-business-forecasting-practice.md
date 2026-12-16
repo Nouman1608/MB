@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover Forecasting in the Business objectives and strategy area of study of the OCR A Level Business (H431) specification, Version 2.1 (January 2026), with final assessment in summer 2027. All businesses are invented. Study first with the [study guide](/resources/ocr-a-level-business-forecasting/) and [revision notes](/resources/ocr-a-level-business-forecasting-revision-notes/). Related: [objectives and strategic decisions guide](/resources/ocr-a-level-business-objectives-and-strategic-decisions/), [strategy revision notes](/resources/a-business-strategy-revision-notes/), [strategy practice set](/resources/a-business-strategy-practice/), [course hub](/boards/ocr/a-level/business/), [checklist](/checklists/ocr/a-level/business/) and [free 10-minute diagnostics](/diagnostics/).
+These questions cover Forecasting in the Business objectives and strategy area of study of the OCR A Level Business (H431) specification, Version 2.1 (January 2026), with final assessment in summer 2027. All businesses are invented. Study first with the [study guide](/resources/ocr-a-level-business-forecasting/) and [revision notes](/resources/ocr-a-level-business-forecasting-revision-notes/). Related: [objectives and strategic decisions guide](/resources/ocr-a-level-business-objectives-and-strategic-decisions/), [strategy revision notes](/resources/a-business-strategy-revision-notes/), [strategy practice set](/resources/a-business-strategy-practice/), [course hub](/boards/ocr/a-level/business/), [checklist](/checklists/ocr/a-level/business/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -156,7 +156,7 @@ A reasoned conclusion that refers to the business's circumstances, such as wheth
 - Review: [revision notes](/resources/ocr-a-level-business-forecasting-revision-notes/) and [study guide](/resources/ocr-a-level-business-forecasting/).
 - Wider area: [objectives and strategic decisions guide](/resources/ocr-a-level-business-objectives-and-strategic-decisions/).
 - Course: [OCR A Level Business hub](/boards/ocr/a-level/business/) and [checklist](/checklists/ocr/a-level/business/).
-- All free 10-minute diagnostics: [diagnostics](/diagnostics/).
+- All free short diagnostics: [diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Official syllabus

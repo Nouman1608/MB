@@ -177,7 +177,7 @@ Learn the methods first in the [integration study guide](/resources/ib-dp-mathem
 - [AA exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/)
 - [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/)
 - [Printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -89,13 +89,13 @@ The starting alkane is saturated. When it splits, there is not enough hydrogen t
 
 ## Worked examples
 
-**Mass and volume.** 100 g of decane, C₁₀H₂₂ (Mᵣ 142.0), is cracked: C₁₀H₂₂ → C₈H₁₈ + C₂H₄.
+**Mass and volume.** 100 g of decane, C₁₀H₂₂ (Mᵣ 142.0), is cracked: C₁₀H₂₂ → C₈H₁₈ + C₂H₄. The ethene is at 298 K and 100 kPa (R = 8.31 J K⁻¹ mol⁻¹).
 
 ```
 n(C₁₀H₂₂) = 100 ÷ 142.0 = 0.704 mol
 n(C₂H₄) = 0.704 mol
 mass = 0.704 × 28.0 = 19.7 g
-volume = 0.704 × 24.0 = 16.9 dm³
+volume = nRT ÷ p = 0.704 × 8.31 × 298 ÷ 1.00 × 10⁵ = 1.74 × 10⁻² m³ = 17.4 dm³
 ```
 
 **Atom economy for ethene.** In C₁₀H₂₂ → C₈H₁₈ + C₂H₄: 28.0 ÷ 142.0 × 100 = 19.7%. In C₁₄H₃₀ → C₁₀H₂₂ + 2C₂H₄: 56.0 ÷ 198.0 × 100 = 28.3%.
@@ -126,7 +126,7 @@ volume = 0.704 × 24.0 = 16.9 dm³
 1. Balance the cracking equation.
 2. Convert the mass of the reactant to moles (mass ÷ Mᵣ).
 3. Use the equation ratio to find moles of the product.
-4. Convert to mass (moles × Mᵣ) or volume (moles × 24.0 dm³ mol⁻¹ at room temperature and pressure).
+4. Convert to mass (moles × Mᵣ) or to a gas volume with pV = nRT (V = nRT ÷ p, in m³ when p is in Pa and T in K).
 
 ## Products and their uses
 

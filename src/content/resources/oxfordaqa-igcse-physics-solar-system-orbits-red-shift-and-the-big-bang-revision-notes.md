@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 These notes condense sections 3.8.2 (solar system and orbital motion) and 3.8.3 (red shift and the expanding universe) of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. The qualification is untiered, and section 3.8.3 is for the full Physics award only. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang/).
 
-Related pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [practice questions](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang-practice/) and the [10-minute diagnostics](/diagnostics/).
+Related pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [practice questions](/resources/oxfordaqa-igcse-physics-solar-system-orbits-red-shift-and-the-big-bang-practice/) and the [short diagnostics](/diagnostics/).
 
 ## Solar system and universe (3.8.2 a, b)
 

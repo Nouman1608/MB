@@ -35,7 +35,7 @@ part of Unit 2: Energetics, Group Chemistry, Halogenoalkanes and Alcohols, an IA
 When you are ready, try the [practice questions](/resources/edexcel-ial-chemistry-intermolecular-forces-practice/).
 Course hub: [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/).
 Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/).
-Diagnostics: [free 10-minute diagnostics](/diagnostics/).
+Diagnostics: [free short diagnostics](/diagnostics/).
 
 ## The three forces at a glance (7.1)
 

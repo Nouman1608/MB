@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide covers OCR A Level Physics A (H556), Module 3 Forces and motion, sections 3.2.1 Dynamics and 3.2.2 Motion with non-uniform acceleration. It follows the OCR specification Version 3.0 (March 2026), for first assessment in 2017. H556 is the full A level. Moments, equilibrium, density and pressure (3.2.3 and 3.2.4) are taught separately.
 
-Related pages: [revision notes](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-revision-notes/), [practice questions](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-practice/), [vectors and resolving](/resources/ocr-a-level-physics-foundations-of-physics/), the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [printable checklist](/checklists/ocr/a-level/physics/). Check your level with the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-revision-notes/), [practice questions](/resources/ocr-a-level-physics-dynamics-free-body-diagrams-drag-and-terminal-velocity-practice/), [vectors and resolving](/resources/ocr-a-level-physics-foundations-of-physics/), the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [printable checklist](/checklists/ocr/a-level/physics/). Check your level with the [free short diagnostics](/diagnostics/).
 
 ## What the specification asks for
 

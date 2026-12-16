@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 Quick recall for section P1.5 of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification places it in International AS Unit P1 (Pure Maths). For full explanations, read the [study guide](/resources/oxfordaqa-a-level-mathematics-sequences-arithmetic-and-geometric-series-and-binomial/), then test yourself with the [practice set](/resources/oxfordaqa-a-level-mathematics-sequences-arithmetic-and-geometric-series-and-binomial-practice/).
 
-Related pages: the [Unit P1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Unit P1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/), the [course hub](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Formulae to learn
 

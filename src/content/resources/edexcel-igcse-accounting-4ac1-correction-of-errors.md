@@ -27,7 +27,7 @@ This guide goes deeper into section 3.3, Correction of errors, of Topic 3 (Intro
 
 The [correction of errors and bank reconciliation statements study guide](/resources/edexcel-igcse-accounting-correction-of-errors-and-bank-reconciliation-statements/) names the error types and clears a suspense account with three errors. This page concentrates on the reasoning: a three-step method that works for any error, wrong-side and casting errors, a suspense account that starts on the credit side, and how the corrections change profit. Condense it with the [correction of errors revision notes](/resources/edexcel-igcse-accounting-4ac1-correction-of-errors-revision-notes/) and test it with the [correction of errors practice questions](/resources/edexcel-igcse-accounting-4ac1-correction-of-errors-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 3.3 asks you to do
 

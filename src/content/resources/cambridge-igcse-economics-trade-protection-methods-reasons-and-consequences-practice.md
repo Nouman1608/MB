@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover sections 6.2.4 to 6.2.6 of the Cambridge IGCSE Economics (0455) syllabus for examination in 2026: methods, reasons and consequences of protection. The syllabus is not tiered. All countries, firms and figures are invented, and money is in dollars. The syllabus says calculators may be used in both papers, so use one for the arithmetic, but show your working.
 
-Revise first with the [study guide](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences/) and the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/). Other links: the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Revise first with the [study guide](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences/) and the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/). Other links: the [course hub](/boards/cambridge/igcse/economics/), the [printable checklist](/checklists/cambridge/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -159,7 +159,7 @@ Revise first with the [study guide](/resources/cambridge-igcse-economics-trade-p
 - Recall the key points in the [revision notes](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/cambridge-igcse-economics-trade-protection-methods-reasons-and-consequences/).
 - Go to the [course hub](/boards/cambridge/igcse/economics/) and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -143,7 +143,7 @@ The mosque was made of mud brick and palm trunks. It was used for prayer, learni
 
 ## Exam technique
 
-**Give** questions need a name (Mus'ab, Thawr, Quba). **Explain** questions need an event and its effect. For the 12-mark question, use two or three phrases from 9:108, and give a balanced judgement.
+**Give** questions need a name (Mus'ab, Thawr, Quba). **Explain** questions need an event and its effect. For the 12-mark question, use two or three phrases from 9:108 and explain why each is significant for Muslims.
 
 ## Related pages
 

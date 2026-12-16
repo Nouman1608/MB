@@ -29,7 +29,7 @@ This guide covers syllabus outcomes 9.4.1 to 9.4.5 (Money and banking) in the Ca
 
 All countries, banks and figures below are invented for illustration. They are not real statistics. Country A uses the kora.
 
-Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply-practice/), the [monetary policy guide](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy/), the [current account guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply-practice/), the [monetary policy guide](/resources/cambridge-a-level-economics-monetary-policy-and-supply-side-policy/), the [current account guide](/resources/cambridge-a-level-economics-current-account-of-the-balance-of-payments-and/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

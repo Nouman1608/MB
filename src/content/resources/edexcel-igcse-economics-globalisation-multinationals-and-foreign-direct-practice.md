@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-This set covers section 2.2.1 of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3: globalisation, MNCs and FDI. The specification has one tier. All countries, firms and figures are invented. Teaching is in the [study guide](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct/) and [revision notes](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-revision-notes/). See also the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [checklist](/checklists/edexcel/igcse/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+This set covers section 2.2.1 of the Pearson Edexcel International GCSE Economics (4EC1) specification, Issue 3: globalisation, MNCs and FDI. The specification has one tier. All countries, firms and figures are invented. Teaching is in the [study guide](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct/) and [revision notes](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-revision-notes/). See also the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), the [checklist](/checklists/edexcel/igcse/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -161,7 +161,7 @@ Tax avoidance uses legal rules to reduce a tax bill, for example by moving profi
 
 - Re-read the [revision notes](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-globalisation-multinationals-and-foreign-direct/).
 - Check progress on the [Edexcel IGCSE Economics checklist](/checklists/edexcel/igcse/economics/) and the [course hub](/boards/edexcel/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

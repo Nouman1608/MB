@@ -40,7 +40,7 @@ Learn the methods first in the
 [Statistical sampling revision notes](/resources/aqa-a-level-mathematics-statistical-sampling-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) show where this topic fits, and the
-free [10-minute diagnostics](/diagnostics/) help you find weak spots.
+free [short diagnostics](/diagnostics/) help you find weak spots.
 
 ## Questions
 
@@ -237,7 +237,7 @@ Section K: Statistical sampling (K1) covers populations and samples, sampling te
 - Re-read the [Statistical sampling study guide](/resources/aqa-a-level-mathematics-statistical-sampling/) for any method you missed.
 - See every topic on the [7357 course hub](/boards/aqa/a-level/mathematics/).
 - Tick off outcomes on the [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

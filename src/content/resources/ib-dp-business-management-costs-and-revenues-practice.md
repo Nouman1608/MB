@@ -137,7 +137,7 @@ Judgment: the proposal looks worthwhile on these figures, even though total reve
 
 - Re-read the [3.3 study guide](/resources/ib-dp-business-management-costs-and-revenues/) and the [3.3 revision notes](/resources/ib-dp-business-management-costs-and-revenues-revision-notes/).
 - Check progress on the [printable checklist](/checklists/ib/ib-dp/business/) and the [IB Business Management hub](/boards/ib/ib-dp/business/).
-- Try the free 10-minute diagnostics: [all free 10-minute diagnostics](/diagnostics/).
+- Try the free short diagnostics: [all free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial](/trial/).
 
 ## Frequently asked questions

@@ -182,7 +182,7 @@ Use: h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹
 - [AQA A-level Physics hub](/boards/aqa/a-level/physics/)
 - [AQA A-level Physics checklist](/checklists/aqa/a-level/physics/)
 - [AQA A-level Physics exam preparation](/resources/aqa-a-level-physics-exam-preparation/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

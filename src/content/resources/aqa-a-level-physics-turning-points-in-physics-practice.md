@@ -179,7 +179,7 @@ Use e = 1.60 × 10⁻¹⁹ C, mₑ = 9.11 × 10⁻³¹ kg, mass of hydrogen ion 
 - [Turning points study guide](/resources/aqa-a-level-physics-turning-points-in-physics/)
 - [AQA A-level Physics course hub](/boards/aqa/a-level/physics/)
 - [Printable checklist](/checklists/aqa/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

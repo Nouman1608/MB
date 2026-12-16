@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover Topic 4, Measures of central tendency (outcomes 4.1 to 4.4), of the Cambridge IGCSE Statistics (0479) syllabus for examination in 2027. Use the [study guide](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from/) for methods and the [revision notes](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from-revision-notes/) for a recap. Other links: the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/), the [printable checklist](/checklists/cambridge/igcse/statistics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover Topic 4, Measures of central tendency (outcomes 4.1 to 4.4), of the Cambridge IGCSE Statistics (0479) syllabus for examination in 2027. Use the [study guide](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from/) for methods and the [revision notes](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from-revision-notes/) for a recap. Other links: the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/), the [printable checklist](/checklists/cambridge/igcse/statistics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -181,7 +181,7 @@ The estimated mean call length is 22.5 minutes.
 
 - Recap with the [revision notes](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from-revision-notes/) or return to the [study guide](/resources/cambridge-igcse-statistics-mean-median-and-mode-calculation-estimation-from/).
 - Open the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

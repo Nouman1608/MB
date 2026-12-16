@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.8.1 (Life cycle of a star, statements a to i). The qualification is untiered. Links: [study guide](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star/), [revision notes](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [10-minute diagnostics](/diagnostics/). Where a question needs data, it is supplied in the question. One year is 3.156 × 10⁷ s.
+These questions follow the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards, section 3.8.1 (Life cycle of a star, statements a to i). The qualification is untiered. Links: [study guide](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star/), [revision notes](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star-revision-notes/), [course hub](/boards/oxfordaqa/igcse/physics/), [printable checklist](/checklists/oxfordaqa/igcse/physics/) and the [short diagnostics](/diagnostics/). Where a question needs data, it is supplied in the question. One year is 3.156 × 10⁷ s.
 
 ## Questions
 
@@ -127,7 +127,7 @@ These questions follow the OxfordAQA International GCSE Physics (9203) specifica
 
 - Revise with the [revision notes](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star-revision-notes/) and re-read the [study guide](/resources/oxfordaqa-igcse-physics-life-cycle-of-a-star/).
 - See the [OxfordAQA IGCSE Physics hub](/boards/oxfordaqa/igcse/physics/) and the [printable checklist](/checklists/oxfordaqa/igcse/physics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

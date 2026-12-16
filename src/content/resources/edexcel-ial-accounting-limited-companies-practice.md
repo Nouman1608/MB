@@ -207,7 +207,7 @@ Agreed values differ as follows: Caldbeck's property 300,000 and inventory 52,00
 - [Study guide](/resources/edexcel-ial-accounting-limited-companies/)
 - [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/)
 - [Printable checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

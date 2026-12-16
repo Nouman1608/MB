@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 15, Coordination and response in plants, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): every learning outcome in section 15.1 (15.1.1 to 15.1.4). The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-coordination-and-response-in-plants/) and the [revision notes](/resources/o-level-biology-5090-coordination-and-response-in-plants-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free 10-minute diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5, 6, 9, 10 and 11. All data in these questions are invented for practice.
+Revise first with the [study guide](/resources/o-level-biology-5090-coordination-and-response-in-plants/) and the [revision notes](/resources/o-level-biology-5090-coordination-and-response-in-plants-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free short diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 5, 6, 9, 10 and 11. All data in these questions are invented for practice.
 
 ## Questions
 
@@ -184,7 +184,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-coordination
 - Reread any section you found hard in the [study guide](/resources/o-level-biology-5090-coordination-and-response-in-plants/).
 - Link this topic to light and photosynthesis in [Plant nutrition](/resources/o-level-biology-5090-plant-nutrition-practice/) and to water uptake in [Transport in flowering plants](/resources/o-level-biology-5090-transport-in-flowering-plants-practice/).
 - See every topic on the [course hub](/boards/cambridge/o-level/biology/) and tick off outcomes on the [printable checklist](/checklists/cambridge/o-level/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

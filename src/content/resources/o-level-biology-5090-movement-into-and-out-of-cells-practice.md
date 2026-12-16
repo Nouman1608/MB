@@ -173,7 +173,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-movement-int
 - [Cell structure and organisation practice](/resources/cell-structure-and-organisation-practice/)
 - [Cambridge O Level Biology course hub](/boards/cambridge/o-level/biology/)
 - [Printable checklist](/checklists/cambridge/o-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

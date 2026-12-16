@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 Sub-topic **C5.2 Controlling reactions** sits in Topic C5 Monitoring and controlling chemical reactions of the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification (Version 4.0, August 2026). Every part of it is taught here: learning outcomes C5.2a to C5.2i, the mathematical learning outcomes CM5.2i to CM5.2iv, and the practical suggestions linked to PAG C1, PAG C7 and PAG C8. No statement in C5.2 is in bold type, so every outcome here is assessed at both Foundation and Higher Tier. According to the assessment overview, Topic C5 is examined in Paper 2 if you sit Foundation Tier, or Paper 4 if you sit Higher Tier.
 
-Once you finish, move on to the [revision notes](/resources/ocr-gcse-chemistry-controlling-reactions-revision-notes/) and the [practice questions](/resources/ocr-gcse-chemistry-controlling-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) holds the whole course, the [J248 checklist](/checklists/ocr/gcse/chemistry/) lists every statement, and a free [10-minute diagnostic](/diagnostics/) shows where to start.
+Once you finish, move on to the [revision notes](/resources/ocr-gcse-chemistry-controlling-reactions-revision-notes/) and the [practice questions](/resources/ocr-gcse-chemistry-controlling-reactions-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) holds the whole course, the [J248 checklist](/checklists/ocr/gcse/chemistry/) lists every statement, and a free [short diagnostic](/diagnostics/) shows where to start.
 
 ## Statements in C5.2
 

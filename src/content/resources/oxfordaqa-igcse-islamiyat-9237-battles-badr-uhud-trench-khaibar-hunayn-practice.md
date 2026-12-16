@@ -222,4 +222,4 @@ An answer that explains a range of points, reasons about their implications and 
 - Getting the order of events wrong, especially placing Khaibar or Hunayn too early.
 - Saying Uhud was lost because the Muslims were outnumbered.
 - Treating Aam ul Wufood as a battle.
-- In the 12-mark questions, giving only one side or not quoting the passage.
+- In the 12-mark questions, making only one point of significance (maximum Level 2) or not quoting the passage (maximum Level 1).

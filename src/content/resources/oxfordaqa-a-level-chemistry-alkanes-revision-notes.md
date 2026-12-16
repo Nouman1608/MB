@@ -46,7 +46,7 @@ Full explanations and worked examples are in the
 the [alkanes practice questions](/resources/oxfordaqa-a-level-chemistry-alkanes-practice/). The
 [course hub](/boards/oxfordaqa/a-level/chemistry/) lists every 9620 topic, the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) lets you tick off each point, and a free
-[10-minute diagnostic](/diagnostics/) shows where to focus. Intermolecular forces are covered in
+[short diagnostic](/diagnostics/) shows where to focus. Intermolecular forces are covered in
 [shapes, polarity and intermolecular forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/).
 
 ## Definitions to quote

@@ -163,7 +163,7 @@ Family and community ties: workers with children in school or relatives nearby a
 - Re-read the [study guide](/resources/cambridge-igcse-economics-scarcity-free-and-economic-goods-and-the-factors-of/) for any part that cost you marks.
 - Revise from the [revision notes](/resources/cambridge-igcse-economics-scarcity-free-and-economic-goods-and-the-factors-of-revision-notes/).
 - Check the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and tick off the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

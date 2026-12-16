@@ -27,7 +27,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-These notes condense sections 7.01f, 7.02a and 7.02b of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Read the [full study guide](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines/) for explanations, then test yourself with the [practice questions](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-practice/). Items marked **Higher tier only** are not needed on the Foundation tier. See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/).
+These notes condense sections 7.01f, 7.02a and 7.02b of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Read the [full study guide](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines/) for explanations, then test yourself with the [practice questions](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-practice/). Items marked **Higher tier only** are not needed on the Foundation tier. See also the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/).
 
 ## Key facts
 

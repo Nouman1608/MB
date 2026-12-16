@@ -33,7 +33,7 @@ section is assessed on Paper 2. All businesses and figures are invented.
 Links: [course hub](/boards/aqa/a-level/accounting/) ·
 [printable checklist](/checklists/aqa/a-level/accounting/) ·
 [practice questions](/resources/aqa-a-level-accounting-marginal-costing-practice/) ·
-[free 10-minute diagnostics](/diagnostics/)
+[free short diagnostics](/diagnostics/)
 
 ## 3.10 Cost terms
 

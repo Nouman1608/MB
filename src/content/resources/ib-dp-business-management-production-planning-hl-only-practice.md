@@ -162,7 +162,7 @@ Evaluate whether Cadenza Foods should use JIT or JIC for its ingredients. **[8]*
 
 - Review the [revision notes](/resources/ib-dp-business-management-production-planning-hl-only-revision-notes/) and the [study guide](/resources/ib-dp-business-management-production-planning-hl-only/).
 - See the [IB DP Business Management hub](/boards/ib/ib-dp/business/) and the [syllabus checklist](/checklists/ib/ib-dp/business/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

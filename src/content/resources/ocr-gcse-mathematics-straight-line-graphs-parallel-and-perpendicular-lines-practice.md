@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow sections 7.01f, 7.02a and 7.02b of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Questions 1 to 6 are Foundation and Higher content. Questions 7 to 12 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines/) and the [revision notes](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) help with planning.
+These questions follow sections 7.01f, 7.02a and 7.02b of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). Questions 1 to 6 are Foundation and Higher content. Questions 7 to 12 are **(Higher tier only)**. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines/) and the [revision notes](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) help with planning.
 
 ## Questions
 
@@ -162,7 +162,7 @@ C: 6x − 2y = 1
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines-revision-notes/) for any method that cost you marks.
 - Go back to the [study guide](/resources/ocr-gcse-mathematics-straight-line-graphs-parallel-and-perpendicular-lines/) for the worked examples.
 - Plan your work with the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Try all the free [10-minute diagnostics](/diagnostics/).
+- Try all the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

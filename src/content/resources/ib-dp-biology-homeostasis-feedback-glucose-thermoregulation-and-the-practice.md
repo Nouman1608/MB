@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover section D3.3 (Homeostasis) of the IB *Biology guide*, first assessment 2025. Questions 8 to 12 test D3.3.7 to D3.3.11 and are **HL only**; the rest are SL and HL. Read the [study guide](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the/) first and keep the [revision notes](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free 10-minute diagnostics](/diagnostics/).
+These questions cover section D3.3 (Homeostasis) of the IB *Biology guide*, first assessment 2025. Questions 8 to 12 test D3.3.7 to D3.3.11 and are **HL only**; the rest are SL and HL. Read the [study guide](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the/) first and keep the [revision notes](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the-revision-notes/) beside you. Hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak areas first, take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -153,7 +153,7 @@ These questions cover section D3.3 (Homeostasis) of the IB *Biology guide*, firs
 
 - Revise with the [revision notes](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the-revision-notes/) and re-read the [study guide](/resources/ib-dp-biology-homeostasis-feedback-glucose-thermoregulation-and-the/).
 - Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/) to find your weakest areas.
+- Try [all free short diagnostics](/diagnostics/) to find your weakest areas.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

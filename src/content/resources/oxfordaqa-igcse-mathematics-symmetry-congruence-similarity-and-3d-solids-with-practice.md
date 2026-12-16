@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover references G6, G7, G10 and G11 in section 3.3.1 of the OxfordAQA International GCSE Mathematics (9260) specification, Version 5.1 (for exams May/June 2018 onwards). Conditions for congruent triangles and constructing plans and elevations are Extension only, so questions on them carry the label "(Extension only)". Every Core statement can also be assessed on the Extension papers.
 
-If a topic is unfamiliar, start with the [study guide](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with/). The [revision notes](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with-revision-notes/) give quick recall. The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/) and the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free 10-minute diagnostics](/diagnostics/) show which topics need work first.
+If a topic is unfamiliar, start with the [study guide](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with/). The [revision notes](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with-revision-notes/) give quick recall. The course page is [OxfordAQA IGCSE Mathematics](/boards/oxfordaqa/igcse/mathematics/) and the printable list is the [checklist](/checklists/oxfordaqa/igcse/mathematics/). The [free short diagnostics](/diagnostics/) show which topics need work first.
 
 ## Questions
 
@@ -182,7 +182,7 @@ Plan (6 by 4)       Front elevation      Side elevation (from right)
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-mathematics-symmetry-congruence-similarity-and-3d-solids-with/).
 - Return to the [OxfordAQA IGCSE Mathematics course page](/boards/oxfordaqa/igcse/mathematics/) and tick off topics on the [checklist](/checklists/oxfordaqa/igcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -152,7 +152,7 @@ Mixing them up. A default applies unless the person acts, restricted choice limi
 
 - Recap with the [revision notes](/resources/aqa-a-level-economics-rational-choice-information-problems-behavioural-revision-notes/) or the [study guide](/resources/aqa-a-level-economics-rational-choice-information-problems-behavioural/).
 - Go to the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Take all the [free 10-minute diagnostics](/diagnostics/).
+- Take all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

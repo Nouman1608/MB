@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover section C3.2 (Defence against disease) of the IB *Biology guide*, first assessment 2025, for DP Biology. All content is SL and HL; the guide has no additional higher level content here. All data and places in the questions are fictional.
 
-Read the [study guide](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv/) and [revision notes](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-revision-notes/) first if you need to. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv/) and [revision notes](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-revision-notes/) first if you need to. See also the [IB DP Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ Read the [study guide](/resources/ib-dp-biology-defence-against-disease-barriers
 
 - Review the [revision notes](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv-revision-notes/) and the [study guide](/resources/ib-dp-biology-defence-against-disease-barriers-immunity-hiv/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick off the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Book a free trial class: [trial class](/trial/).
 
 ## Frequently asked questions

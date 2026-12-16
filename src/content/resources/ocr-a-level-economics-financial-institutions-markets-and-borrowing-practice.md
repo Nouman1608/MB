@@ -176,7 +176,7 @@ Evaluate the role of the financial sector in the real economy of Country C. **[1
 
 - Re-read the [revision notes](/resources/ocr-a-level-economics-financial-institutions-markets-and-borrowing-revision-notes/) and [study guide](/resources/ocr-a-level-economics-financial-institutions-markets-and-borrowing/).
 - Open the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

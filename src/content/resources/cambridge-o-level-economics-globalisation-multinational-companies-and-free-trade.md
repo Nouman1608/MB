@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 This guide follows the Cambridge O Level Economics 2281 syllabus for examination in 2026. It covers sections 6.2.1 to 6.2.3: what globalisation means, what multinational companies (MNCs) do and who gains or loses in host and home countries, and why free trade helps. The course is not tiered. Protection (6.2.4 to 6.2.6) has its own pages, so this guide only touches it where it helps you evaluate. All figures are invented and illustrative.
 
-Course links: [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/), [printable checklist](/checklists/cambridge/o-level/economics/) and the [free 10-minute diagnostics](/diagnostics/). Companion pages: [revision notes](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-revision-notes/) and [practice questions](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-practice/).
+Course links: [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/), [printable checklist](/checklists/cambridge/o-level/economics/) and the [free short diagnostics](/diagnostics/). Companion pages: [revision notes](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-revision-notes/) and [practice questions](/resources/cambridge-o-level-economics-globalisation-multinational-companies-and-free-trade-practice/).
 
 ## What you must be able to do
 

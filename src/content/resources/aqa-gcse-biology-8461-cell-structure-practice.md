@@ -177,7 +177,7 @@ Use this information to explain how these cells are adapted to their function. *
 - Reread weak areas in the [Cell structure study guide](/resources/aqa-gcse-biology-8461-cell-structure/).
 - Course hub: [AQA GCSE Biology](/boards/aqa/gcse/biology/).
 - Tick off topics on the [printable checklist](/checklists/aqa/gcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

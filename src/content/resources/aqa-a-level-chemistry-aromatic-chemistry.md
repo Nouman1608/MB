@@ -34,7 +34,7 @@ For quick recall, use the [aromatic chemistry revision notes](/resources/aqa-a-l
 To test yourself, try the [aromatic chemistry practice questions](/resources/aqa-a-level-chemistry-aromatic-chemistry-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. This topic builds on
+[free short diagnostics](/diagnostics/) show where your gaps are. This topic builds on
 electrophilic addition in [alkenes](/resources/aqa-a-level-chemistry-alkenes/), enthalpy changes in
 [energetics](/resources/aqa-a-level-chemistry-energetics/), and naming and mechanism conventions in
 [introduction to organic chemistry](/resources/aqa-a-level-chemistry-introduction-to-organic-chemistry/).

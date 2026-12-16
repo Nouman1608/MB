@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions practise the standard level and higher level part of **sub-topic D.1, Gravitational fields**, from the IB Diploma Programme *Physics guide*, first assessment 2025: Kepler's laws, Newton's law of gravitation, field strength and field lines. All questions are suitable for SL and HL. Use G = 6.67 × 10⁻¹¹ N m² kg⁻² and give numerical answers to three significant figures unless told otherwise.
 
-Read the [study guide](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field/) first, then use the [revision notes](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field-revision-notes/) for a quick recap. See the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). To find gaps first, try the [free 10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field/) first, then use the [revision notes](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field-revision-notes/) for a quick recap. See the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/). To find gaps first, try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -151,7 +151,7 @@ The distance must be measured from the centre of Venus, since the planet acts as
 - Recap with the [revision notes](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-physics-gravitational-fields-kepler-newtons-law-and-field/).
 - Visit the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

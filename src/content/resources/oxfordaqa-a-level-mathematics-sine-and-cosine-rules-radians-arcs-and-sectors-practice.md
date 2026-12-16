@@ -175,7 +175,7 @@ Segment = 92.73 − 48 = **44.7 cm²** [1]
 - Review the [revision notes](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors-revision-notes/) for this unit.
 - Reread the [study guide](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors/) where a question went wrong.
 - Visit the [course hub](/boards/oxfordaqa/a-level/mathematics/), and record progress on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- The [free 10-minute diagnostics](/diagnostics/) show you what to work on next.
+- The [free short diagnostics](/diagnostics/) show you what to work on next.
 - Book a free trial class with a teacher: see the [trial class page](/trial/).
 
 ## Frequently asked questions

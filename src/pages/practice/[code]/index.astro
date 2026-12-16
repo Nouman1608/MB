@@ -96,7 +96,7 @@ const tierNames = tierScheme ? TIER_NAMES[tierScheme] : null;
 // D-286: the trial form now takes the exact course (validated there against
 // the taught-course allow-list), replacing the D-149 programme-only link.
 const trialHref = studyTrial(path, { course: spec.combination })?.replace('source=resource', 'source=practice');
-// D-286: where a 10-minute diagnostic exists for this code, it replaces the
+// D-286: where a short diagnostic exists for this code, it replaces the
 // older in-page "Diagnostic check" mode (25 questions, answers shown as you
 // go) so there are not two competing diagnostics for the same syllabus.
 const diagnosticSets = diagnosticsForCode(spec.code);
@@ -160,10 +160,10 @@ const sampleQuestions = bankTopics.slice(0, SAMPLE_COUNT).map((t) => ({ topic: t
 
       {diagnosticSets.length > 0 && (
         <div class="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-gold-500 bg-ivory p-4">
-          <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a 10-minute diagnostic first. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
+          <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a short diagnostic first{diagnosticSets.length === 1 ? ` (about ${diagnosticSets[0].minutes} minutes)` : ''}. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
           <div class="flex flex-wrap gap-2">
             {diagnosticSets.map((d) => (
-              <Button href={diagnosticPath(d)} variant="primary">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</Button>
+              <Button href={diagnosticPath(d)} variant="primary">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : `Start the ${diagnosticSets[0].minutes}-minute diagnostic`}</Button>
             ))}
           </div>
         </div>

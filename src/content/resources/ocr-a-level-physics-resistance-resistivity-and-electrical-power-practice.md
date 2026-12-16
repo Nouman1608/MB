@@ -172,7 +172,7 @@ Say that heating releases more charge carriers in the semiconductor, which outwe
 
 - Re-read the [revision notes](/resources/ocr-a-level-physics-resistance-resistivity-and-electrical-power-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-resistance-resistivity-and-electrical-power/).
 - Go to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and the [printable checklist](/checklists/ocr/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

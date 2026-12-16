@@ -145,7 +145,7 @@ Links: [study guide](/resources/ocr-gcse-physics-gas-pressure-compression-and-th
 
 - Review: [revision notes](/resources/ocr-gcse-physics-gas-pressure-compression-and-the-atmosphere-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-gas-pressure-compression-and-the-atmosphere/).
 - Tick off statements on the [OCR GCSE Physics checklist](/checklists/ocr/gcse/physics/) and browse the [course hub](/boards/ocr/gcse/physics/).
-- Find weak areas with the [free 10-minute diagnostics](/diagnostics/).
+- Find weak areas with the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -158,7 +158,7 @@ Give the case for and against using the facts of the country in the question, th
 
 - Re-read the [study guide](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses/) and the [revision notes](/resources/edexcel-igcse-economics-fiscal-policy-taxes-spending-deficits-and-surpluses-revision-notes/).
 - Visit the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and tick off the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Try all free [10-minute diagnostics](/diagnostics/).
+- Try all free [short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

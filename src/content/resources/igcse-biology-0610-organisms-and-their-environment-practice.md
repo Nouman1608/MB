@@ -186,7 +186,7 @@ See also the [IGCSE Biology hub](/boards/cambridge/igcse/biology/) and the [0610
 - Recap with the [Organisms and their environment revision notes](/resources/igcse-biology-0610-organisms-and-their-environment-revision-notes/).
 - Reread weak sections in the [study guide](/resources/igcse-biology-0610-organisms-and-their-environment/).
 - Browse the [Cambridge IGCSE Biology hub](/boards/cambridge/igcse/biology/) and tick off the [0610 checklist](/checklists/cambridge/igcse/biology/).
-- Take the [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or try [all free 10-minute diagnostics](/diagnostics/).
+- Take the [Core diagnostic](/practice/0610/diagnostic/core/) or [Extended diagnostic](/practice/0610/diagnostic/extended/), or try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

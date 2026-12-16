@@ -189,7 +189,7 @@ Also creditworthy in place of a missing point: an overall statement that sodium 
 - [Atomic structure and the periodic table study guide](/resources/gcse-aqa-chemistry-atomic-structure-and-periodic-table/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable AQA GCSE Chemistry checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

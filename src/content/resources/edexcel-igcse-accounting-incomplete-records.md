@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide teaches section 4.3 Incomplete records of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. It sits in Topic 4, The preparation of financial statements, which Paper 2 assesses (1 hour 15 minutes, 50 marks). The specification says Paper 2 also builds on topics 1-3, so expect to use your control account skills here. All amounts below are in dollars and every business is invented.
 
-Course links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), the [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free 10-minute diagnostics](/diagnostics/). Companion pages: the [revision notes](/resources/edexcel-igcse-accounting-incomplete-records-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-incomplete-records-practice/).
+Course links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), the [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free short diagnostics](/diagnostics/). Companion pages: the [revision notes](/resources/edexcel-igcse-accounting-incomplete-records-revision-notes/) and the [practice questions](/resources/edexcel-igcse-accounting-incomplete-records-practice/).
 
 ## What 4.3 asks you to do
 

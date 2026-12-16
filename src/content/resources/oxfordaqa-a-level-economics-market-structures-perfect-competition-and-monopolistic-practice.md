@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-The questions test sections 3.3.3.1 to 3.3.3.3 of the OxfordAQA *International AS and A-level Economics* specification (9640), version 1.2. Section 3.3 is the extra International A2 content. All markets, firms and figures are invented. Read the [study guide](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic/) first, and use the [revision notes](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic-revision-notes/) for recall. Course pages: [hub](/boards/oxfordaqa/a-level/economics/), [checklist](/checklists/oxfordaqa/a-level/economics/) and the free [10-minute diagnostics](/diagnostics/).
+The questions test sections 3.3.3.1 to 3.3.3.3 of the OxfordAQA *International AS and A-level Economics* specification (9640), version 1.2. Section 3.3 is the extra International A2 content. All markets, firms and figures are invented. Read the [study guide](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic/) first, and use the [revision notes](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic-revision-notes/) for recall. Course pages: [hub](/boards/oxfordaqa/a-level/economics/), [checklist](/checklists/oxfordaqa/a-level/economics/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -129,7 +129,7 @@ The questions test sections 3.3.3.1 to 3.3.3.3 of the OxfordAQA *International A
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic/) and the [revision notes](/resources/oxfordaqa-a-level-economics-market-structures-perfect-competition-and-monopolistic-revision-notes/).
 - Tick off the [checklist](/checklists/oxfordaqa/a-level/economics/) and visit the [course hub](/boards/oxfordaqa/a-level/economics/).
-- Try all the free [10-minute diagnostics](/diagnostics/).
+- Try all the free [short diagnostics](/diagnostics/).
 - Need help? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -157,7 +157,7 @@ Not saying who holds the import licences. The quota rent goes to whoever holds t
 
 - Review the [revision notes](/resources/aqa-a-level-economics-protectionism-trading-blocs-and-the-wto-revision-notes/) and [study guide](/resources/aqa-a-level-economics-protectionism-trading-blocs-and-the-wto/).
 - See the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -170,7 +170,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-alternating-currents
 - Condense the topic with the [revision notes](/resources/oxfordaqa-a-level-physics-alternating-currents-and-the-transformer-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/oxfordaqa-a-level-physics-alternating-currents-and-the-transformer/).
 - Use the [course hub](/boards/oxfordaqa/a-level/physics/) and the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

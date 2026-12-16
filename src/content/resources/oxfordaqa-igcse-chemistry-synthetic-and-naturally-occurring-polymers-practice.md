@@ -192,7 +192,7 @@ Conclusion: a justified judgement, for example that the plan reduces the problem
 - [Quantitative chemistry practice](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/)
 - [OxfordAQA chemistry topics hub](/boards/oxfordaqa/igcse/chemistry/)
 - [Printable course checklist](/checklists/oxfordaqa/igcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

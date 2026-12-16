@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover section P2.7 (the second part of Integration) of the *OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2*: integration by parts, partial fractions and volumes of revolution. This content is part of Unit P2 (Pure Maths) in the International A-level and is not examined at International AS.
 
-Learn the methods first in the [study guide](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of-revision-notes/). See also the [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/). For other topics, try the [free 10-minute diagnostics](/diagnostics/). Leave answers exact unless the question asks for a decimal.
+Learn the methods first in the [study guide](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of/) and the [revision notes](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of-revision-notes/). See also the [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/). For other topics, try the [free short diagnostics](/diagnostics/). Leave answers exact unless the question asks for a decimal.
 
 ## Questions
 
@@ -119,7 +119,7 @@ Learn the methods first in the [study guide](/resources/oxfordaqa-a-level-mathem
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of-revision-notes/) and redo any question you lost marks on.
 - Return to the [study guide](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of/) for the worked examples.
 - Visit the [course page](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all the free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all the free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

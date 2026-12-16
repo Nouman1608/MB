@@ -153,7 +153,7 @@ These questions cover sections 3.4.6.1, 3.4.6.2 and 3.4.8 of the OxfordAQA Inter
 - [Study guide](/resources/oxfordaqa-a-level-biology-homeostasis-feedback-and-control-of-heart-rate/)
 - [OxfordAQA A-level Biology hub](/boards/oxfordaqa/a-level/biology/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

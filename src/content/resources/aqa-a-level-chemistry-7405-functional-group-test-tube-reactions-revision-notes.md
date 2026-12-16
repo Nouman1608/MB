@@ -107,9 +107,9 @@ Always **acidify with nitric acid** first. Hydrochloric or sulfuric acid would a
 
 - CO₂ from a carbonate test: n(CO₂) = ½ n(RCOOH) for sodium carbonate.
 - Silver from Tollens': n(Ag) = 2 × n(RCHO).
-- Volume of gas at room temperature and pressure = moles × 24.0 dm³ mol⁻¹.
+- Volume of gas: V = nRT ÷ p, with p in Pa, T in K and V in m³ (R = 8.31 J K⁻¹ mol⁻¹).
 
-Example: 0.0250 mol of ethanoic acid with excess sodium carbonate gives 0.0125 mol of CO₂, which is 0.0125 × 24.0 = 0.300 dm³, or 300 cm³.
+Example: 0.0250 mol of ethanoic acid with excess sodium carbonate gives 0.0125 mol of CO₂. At 298 K and 100 kPa, V = 0.0125 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.10 × 10⁻⁴ m³, or 310 cm³.
 
 ## Command words
 

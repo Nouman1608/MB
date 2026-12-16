@@ -184,7 +184,7 @@ every point.
 - [Infection and response study guide](/resources/aqa-gcse-biology-infection-and-response/)
 - [AQA GCSE Biology course hub](/boards/aqa/gcse/biology/)
 - [Printable AQA GCSE Biology checklist](/checklists/aqa/gcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

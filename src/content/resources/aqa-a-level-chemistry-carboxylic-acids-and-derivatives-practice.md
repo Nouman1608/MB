@@ -215,7 +215,7 @@ The reasons are its safer by-product and easier control of the reaction, not ato
 - [Study guide for this topic](/resources/aqa-a-level-chemistry-carboxylic-acids-and-derivatives/)
 - [AQA A-Level Chemistry course hub](/boards/aqa/a-level/chemistry/)
 - [Printable AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

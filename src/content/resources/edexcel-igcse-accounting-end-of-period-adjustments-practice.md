@@ -40,7 +40,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This set is aligned to the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. It covers Topic 5, sections 5.2 Depreciation, 5.3 Irrecoverable debts and 5.4 Other receivables and other payables. None of these points is marked as tier-specific. All businesses and figures are invented. Amounts are in dollars, written without a currency sign.
 
-Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-end-of-period-adjustments/), [revision notes](/resources/edexcel-igcse-accounting-end-of-period-adjustments-revision-notes/).
+Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-end-of-period-adjustments/), [revision notes](/resources/edexcel-igcse-accounting-end-of-period-adjustments-revision-notes/).
 
 ## Questions
 
@@ -213,7 +213,7 @@ Opening accrual on the credit side [1]; bank payments on the debit side [1]; clo
 
 - Review the [revision notes](/resources/edexcel-igcse-accounting-end-of-period-adjustments-revision-notes/) and the [study guide](/resources/edexcel-igcse-accounting-end-of-period-adjustments/).
 - Check the [course hub](/boards/edexcel/igcse/accounting/) and the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

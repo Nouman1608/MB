@@ -111,7 +111,7 @@ These questions cover sections 3.1.1 (The purpose and nature of businesses) and 
 - [Study guide for this unit](/resources/aqa-gcse-business-the-purpose-and-nature-of-businesses-and-business-ownership/)
 - [AQA GCSE Business hub](/boards/aqa/gcse/business/)
 - [Printable checklist](/checklists/aqa/gcse/business/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

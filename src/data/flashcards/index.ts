@@ -36,7 +36,7 @@ export const topicCardCounts = (d: FlashcardDeck): Record<string, number> =>
  * "DP Economics" or "9625 / 9725" are reduced to [a-z0-9-].
  */
 export const deckStorageId = (d: FlashcardDeck): string =>
-  d.syllabusCode.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  (d.storageCode ?? d.syllabusCode).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** "(0620)" style code suffix for titles -- only for a real short code, not "DP Economics". */
 export const codeSuffix = (d: FlashcardDeck): string =>

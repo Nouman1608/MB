@@ -174,7 +174,7 @@ No. Each branch is connected directly across the supply, so each branch has the 
 - Revise the key points in the [revision notes](/resources/ocr-gcse-physics-current-charge-and-circuit-conventions-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/ocr-gcse-physics-current-charge-and-circuit-conventions/).
 - Tick off statements on the [printable checklist](/checklists/ocr/gcse/physics/) and browse the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

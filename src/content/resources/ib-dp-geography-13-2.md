@@ -16,14 +16,14 @@ syllabusTopics:
 description: "IB DP Geography 13.2 in depth: return periods and probability, planetary boundaries and tipping points, invasive species, acid rain and a polluted Rhine."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-18
-reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check its content against the guide's wording for sub-topic 13.2."
+reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check its content against the guide's wording for sub-topic 13.2. 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 publishedDate: 2026-11-18
 featured: false
 ---
 
-This guide goes deeper into sub-topic 13.2 of Unit 6, Global risks and resilience, part of the Higher Level extension of IB Diploma Programme Geography (first assessments 2019), examined in Paper 3. The [13.2 revision notes](/resources/ib-dp-geography-environmental-risks-revision-notes/) already define hazard, exposure, vulnerability and disaster, explain the pressure and release model, and summarise Haiti and Chile in 2010, COVID-19, the South-east Asian haze, Chernobyl, plastic pollution and Amazon deforestation. This page adds how to express risk as probability, two frameworks for global limits, further examples of environmental risks spread by global interactions, and a model of how transboundary pollution has been governed. Practise with the [13.2 practice questions](/resources/ib-dp-geography-13-2-practice/); the [Global risks and resilience study guide](/resources/ib-dp-geography-global-risks-resilience-study-guide/) gives the unit overview.
+This guide goes deeper into sub-topic 13.2 of Unit 6, Global risks and resilience, part of the Higher Level extension of IB Diploma Programme Geography (first assessments 2019), examined in Paper 3. The [13.2 revision notes](/resources/ib-dp-geography-environmental-risks-revision-notes/) already set out the four strands of environmental risk from global interactions (transboundary pollution, shipping lanes, carbon footprints and agribusiness), with the South-east Asian haze, Chernobyl, the Rhine, ballast-water invasions and palm-oil clearance as examples. This page adds how to express risk as probability, two frameworks for global limits, further examples of environmental risks spread by global interactions, and a model of how transboundary pollution has been governed. Practise with the [13.2 practice questions](/resources/ib-dp-geography-13-2-practice/); the [Global risks and resilience study guide](/resources/ib-dp-geography-global-risks-resilience-study-guide/) gives the unit overview.
 
 ## What this sub-topic asks you to do
 

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide follows the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), for first assessment in 2018. It covers the modulus function and its graph (1.02l, 1.02s), functions, inverses and composites (1.02u, 1.02v) and graph transformations (1.02w, 1.02x). The specification lists Pure Mathematics content in each of its three components. Stage 1 content is common with AS (H230); Stage 2 content is A Level only, and each section below says which applies.
 
-Use it with the [revision notes](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-revision-notes/) and the [practice questions](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-practice/). Hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/). Tick-list: [printable checklist](/checklists/ocr/a-level/mathematics/). To find your weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-revision-notes/) and the [practice questions](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-practice/). Hub: [OCR A Level Mathematics](/boards/ocr/a-level/mathematics/). Tick-list: [printable checklist](/checklists/ocr/a-level/mathematics/). To find your weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## Scope of this guide
 

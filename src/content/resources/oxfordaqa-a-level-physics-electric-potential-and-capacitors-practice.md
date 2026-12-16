@@ -159,7 +159,7 @@ Data: ε₀ = 8.85 × 10⁻¹² F m⁻¹, so 1/(4πε₀) = 8.99 × 10⁹ N m² 
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-physics-electric-potential-and-capacitors-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-physics-electric-potential-and-capacitors/).
 - Check your progress on the [course hub](/boards/oxfordaqa/a-level/physics/) and the [printable checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find the next weak area.
+- Take one of the [free short diagnostics](/diagnostics/) to find the next weak area.
 - [Book a free trial class](/trial/) if you want help with any of this.
 
 ## Frequently asked questions

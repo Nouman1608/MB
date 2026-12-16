@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This study guide teaches Topic 12, Disease and immunity, for Cambridge O Level Biology 5090. It is aligned to the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028, and covers every learning outcome in sections 12.1 Disease, 12.2 Antibiotics and 12.3 Immunity. The 5090 syllabus is not tiered, so every candidate studies all of it.
 
-Use it with the [revision notes for this topic](/resources/o-level-biology-5090-disease-and-immunity-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-disease-and-immunity-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. To find your weak spots quickly, try one of the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes for this topic](/resources/o-level-biology-5090-disease-and-immunity-revision-notes/) and the [practice questions](/resources/o-level-biology-5090-disease-and-immunity-practice/). The [course hub](/boards/cambridge/o-level/biology/) lists every topic, and the [printable checklist](/checklists/cambridge/o-level/biology/) lets you tick off each outcome. To find your weak spots quickly, try one of the [free short diagnostics](/diagnostics/).
 
 ## What this topic covers
 

@@ -172,7 +172,7 @@ Scurvy; athlete's foot; cystic fibrosis; malaria; a cancer of the lung.
 
 - Revise with the [revision notes](/resources/ocr-gcse-biology-health-disease-types-and-the-spread-and-prevention-of-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-biology-health-disease-types-and-the-spread-and-prevention-of/).
 - Tick off statements on the [printable checklist](/checklists/ocr/gcse/biology/) and see the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to check other topics.
+- Try the [free short diagnostics](/diagnostics/) to check other topics.
 - [Book a free trial class](/trial/) for help from a teacher.
 
 ## Frequently asked questions

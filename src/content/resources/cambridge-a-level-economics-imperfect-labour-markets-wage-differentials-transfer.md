@@ -29,7 +29,7 @@ This guide covers outcomes 8.3.8 to 8.3.10 of the Cambridge International AS and
 
 All firms, markets and figures below are invented for illustration. They are not real statistics. Wages are in currency units (cu) per hour and labour is counted in workers.
 
-Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer-practice/), the guide to [labour demand, supply and wages in perfect markets](/resources/cambridge-a-level-economics-labour-demand-supply-and-wage-determination-in-perfect/) (outcomes 8.3.1 to 8.3.7, assumed here) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/), the [printable checklist](/checklists/cambridge/a-level/economics/), the [revision notes](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer-revision-notes/), the [practice set](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer-practice/), the guide to [labour demand, supply and wages in perfect markets](/resources/cambridge-a-level-economics-labour-demand-supply-and-wage-determination-in-perfect/) (outcomes 8.3.1 to 8.3.7, assumed here) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -163,7 +163,7 @@ These questions cover section 6.2 (Protectionism) of the Cambridge International
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-protectionism-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-protectionism/).
 - Course hub: [Cambridge A Level Economics](/boards/cambridge/a-level/economics/), and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

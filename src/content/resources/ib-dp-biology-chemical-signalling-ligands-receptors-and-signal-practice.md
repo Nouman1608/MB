@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions practise topic C2.1, Chemical signalling, statements C2.1.1 to C2.1.14, from the IB *Biology guide*, first assessment 2025. All of C2.1 is **HL only**, so every question is HL. Data values are supplied in the questions.
 
-Learn the content in the [study guide](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal/) and [revision notes](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Learn the content in the [study guide](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal/) and [revision notes](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -161,7 +161,7 @@ Learn the content in the [study guide](/resources/ib-dp-biology-chemical-signall
 
 - Revisit the [revision notes](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal-revision-notes/) and the [study guide](/resources/ib-dp-biology-chemical-signalling-ligands-receptors-and-signal/).
 - Tick off the topic on the [printable checklist](/checklists/ib/ib-dp/biology/) and return to the [IB DP Biology hub](/boards/ib/ib-dp/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

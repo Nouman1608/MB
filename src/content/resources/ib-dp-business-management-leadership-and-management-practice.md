@@ -124,7 +124,7 @@ On balance, Tomas should move toward a democratic approach for the rota, because
 
 - Revisit the [revision notes](/resources/ib-dp-business-management-leadership-and-management-revision-notes/) and the [study guide](/resources/ib-dp-business-management-leadership-and-management/).
 - Return to the [Business Management hub](/boards/ib/ib-dp/business/) and tick your progress on the [checklist](/checklists/ib/ib-dp/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find other gaps.
+- Take the [free short diagnostics](/diagnostics/) to find other gaps.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

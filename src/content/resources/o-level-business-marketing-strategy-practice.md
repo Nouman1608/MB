@@ -150,7 +150,7 @@ Use the figures for both offers, then bring in a qualitative point such as contr
 - Review the [revision notes](/resources/o-level-business-marketing-strategy-revision-notes/) and the [study guide](/resources/o-level-business-marketing-strategy/).
 - Try the topic-level [Marketing practice set](/resources/o-level-business-marketing-practice/).
 - Open the [Cambridge O Level Business hub](/boards/cambridge/o-level/business/) and the [printable checklist](/checklists/cambridge/o-level/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -131,7 +131,7 @@ Apply the points to the country in the question and finish with a supported judg
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-exchange-rate-systems-and-currency-unions-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-exchange-rate-systems-and-currency-unions/).
 - Use the [printable checklist](/checklists/aqa/a-level/economics/) and the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) to plan your next topic.
-- Take [all free 10-minute diagnostics](/diagnostics/) to check other topics.
+- Take [all free short diagnostics](/diagnostics/) to check other topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

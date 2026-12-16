@@ -153,7 +153,7 @@ They test section 3.3.2 of OxfordAQA International AS and A-level Business (9725
 - Previous section: [mission, objectives and SWOT practice](/resources/oxfordaqa-a-level-business-mission-objective-and-swot-analysis-practice/)
 - Hub page: [OxfordAQA A-level Business](/boards/oxfordaqa/a-level/business/)
 - Tick off the spec: [course checklist](/checklists/oxfordaqa/a-level/business/)
-- Check weak spots: [all free 10-minute diagnostics](/diagnostics/)
+- Check weak spots: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -154,7 +154,7 @@ Free provision may over-supply if demand rises beyond the social optimum [1]. Al
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-production-possibility-curves-and-the-classification-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-production-possibility-curves-and-the-classification/).
 - Go to the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

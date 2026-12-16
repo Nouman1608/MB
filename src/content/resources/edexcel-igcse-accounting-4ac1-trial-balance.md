@@ -27,7 +27,7 @@ This guide goes deeper into section 3.1, Trial balance, of Topic 3 (Introduction
 
 The [trial balance and control accounts study guide](/resources/edexcel-igcse-accounting-trial-balance-and-control-accounts/) sets out the debit and credit rules with one straightforward list of balances. This page adds what makes trial balance questions harder: balancing ledger accounts first, placing provisions, carriage and returns, finding capital as the missing figure, and using the size of a difference to search for errors. Condense it with the [trial balance revision notes](/resources/edexcel-igcse-accounting-4ac1-trial-balance-revision-notes/) and test it with the [trial balance practice questions](/resources/edexcel-igcse-accounting-4ac1-trial-balance-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 3.1 asks you to do
 

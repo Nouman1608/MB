@@ -43,7 +43,7 @@ worked examples, use the [organic analysis study guide](/resources/oxfordaqa-a-l
 When you can recall these notes, try the [practice questions](/resources/oxfordaqa-a-level-chemistry-organic-analysis-practice/).
 Other links: [9620 chemistry hub](/boards/oxfordaqa/a-level/chemistry/),
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## 3.3.6.1 Test tube reactions (Required practical 5)
 

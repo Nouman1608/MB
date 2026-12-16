@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-This practice set covers statement B4 of Section B (Algebra and functions) in the AQA A-level Mathematics specification, first teaching 2017: solving simultaneous equations by elimination and substitution, including one linear and one quadratic equation. Read the [study guide](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and/) first if a method is unfamiliar, and use the [revision notes](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and-revision-notes/) for a quick recap. Course links: [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/), [printable checklist](/checklists/aqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Mark totals are shown in bold brackets. Show every step and give exact answers unless told otherwise.
+This practice set covers statement B4 of Section B (Algebra and functions) in the AQA A-level Mathematics specification, first teaching 2017: solving simultaneous equations by elimination and substitution, including one linear and one quadratic equation. Read the [study guide](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and/) first if a method is unfamiliar, and use the [revision notes](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and-revision-notes/) for a quick recap. Course links: [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/), [printable checklist](/checklists/aqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Mark totals are shown in bold brackets. Show every step and give exact answers unless told otherwise.
 
 ## Questions
 
@@ -149,7 +149,7 @@ Common losses include giving only x-values instead of points, forgetting that a 
 - Recap with the [revision notes](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and-revision-notes/).
 - Re-read the [study guide](/resources/aqa-a-level-mathematics-solving-simultaneous-equations-by-elimination-and/) for any method that felt shaky.
 - Visit the [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and tick items off the [checklist](/checklists/aqa/a-level/mathematics/).
-- Take any of our [free 10-minute diagnostics](/diagnostics/).
+- Take any of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 21, Programming for the web**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), section 21.1. Topic 21 is **A Level only**. Paper 3 (Advanced Theory) questions are based on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21. Every question here can be answered on paper.
 
-Learn the content first in the [Programming for the web study guide](/resources/a-level-cambridge-ict-programming-for-the-web/) and the [Programming for the web revision notes](/resources/a-level-cambridge-ict-programming-for-the-web-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [Programming for the web study guide](/resources/a-level-cambridge-ict-programming-for-the-web/) and the [Programming for the web revision notes](/resources/a-level-cambridge-ict-programming-for-the-web-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 Answers show one acceptable version, with a [1] per creditworthy point. This is indicative marking, not an official mark scheme; other correct code also earns credit.
 
@@ -271,7 +271,7 @@ function setTheme() {
 - Revise with the [Programming for the web revision notes](/resources/a-level-cambridge-ict-programming-for-the-web-revision-notes/).
 - Go back to the [Programming for the web study guide](/resources/a-level-cambridge-ict-programming-for-the-web/) for full explanations.
 - [Cambridge A Level ICT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers sections 7.5.1 and 7.5.2 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topics 1 to 6 of the syllabus are AS Level content and topics 7 to 11 are A Level content, so this unit is A Level only and is not examined at AS. Papers 3 and 4 are based on the A Level content, with AS knowledge assumed. Every firm, market and figure below is invented and illustrative, and money is in currency units (cu).
 
-Use the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/) to see the rest of the syllabus. Once you have read this guide, test yourself with the [revision notes](/resources/cambridge-a-level-economics-short-run-production-and-costs-revision-notes/) and the [practice questions](/resources/cambridge-a-level-economics-short-run-production-and-costs-practice/). Not sure where your gaps are? Try the [free 10-minute diagnostics](/diagnostics/).
+Use the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/) to see the rest of the syllabus. Once you have read this guide, test yourself with the [revision notes](/resources/cambridge-a-level-economics-short-run-production-and-costs-revision-notes/) and the [practice questions](/resources/cambridge-a-level-economics-short-run-production-and-costs-practice/). Not sure where your gaps are? Try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

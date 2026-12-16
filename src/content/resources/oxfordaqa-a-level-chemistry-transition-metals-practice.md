@@ -208,7 +208,7 @@ Values for this change: ΔH = −1.8 kJ mol⁻¹, ΔS = +205 J K⁻¹ mol⁻¹.
 - [Course hub for OxfordAQA A-Level Chemistry](/boards/oxfordaqa/a-level/chemistry/)
 - [Topic checklist to print](/checklists/oxfordaqa/a-level/chemistry/)
 - [Book a free trial class](/trial/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

@@ -27,7 +27,7 @@ For full explanations and longer worked examples, use the [Kinematics study guid
 
 They cover **Section Q: Kinematics (Q1 to Q5)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification assesses Section Q on **Paper 2**. A calculator is required in every 7357 paper.
 
-Practise with the [Kinematics practice questions](/resources/aqa-a-level-mathematics-kinematics-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Find gaps fast with the [free 10-minute diagnostics](/diagnostics/).
+Practise with the [Kinematics practice questions](/resources/aqa-a-level-mathematics-kinematics-practice/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Find gaps fast with the [free short diagnostics](/diagnostics/).
 
 ## Q1: Key terms
 

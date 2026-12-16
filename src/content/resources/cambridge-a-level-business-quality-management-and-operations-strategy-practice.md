@@ -115,7 +115,7 @@ These questions practise sections 9.2 Quality management and 9.3 Operations stra
 - [Revision notes](/resources/cambridge-a-level-business-quality-management-and-operations-strategy-revision-notes/)
 - [Study guide](/resources/cambridge-a-level-business-quality-management-and-operations-strategy/)
 - [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and [checklist](/checklists/cambridge/a-level/business/)
-- Try all [free 10-minute diagnostics](/diagnostics/)
+- Try all [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

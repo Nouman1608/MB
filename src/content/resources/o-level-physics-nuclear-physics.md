@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to hassan (accountable teacher, D-379)."
 ---
 This guide is aligned to the Cambridge O Level Physics 5054 syllabus for examination in 2026, 2027 and 2028. The whole of topic 5 is here, Nuclear physics: 5.1 The nuclear model of the atom and 5.2 Radioactivity (detection, the three types of emission, decay, fission and fusion, half-life and safety). The syllabus does not split this topic into tiers, so all of it applies to every candidate.
 
-Use it with the [revision notes](/resources/o-level-physics-nuclear-physics-revision-notes/), the [practice questions](/resources/o-level-physics-nuclear-physics-practice/), the [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/) and the [printable checklist](/checklists/cambridge/o-level/physics/). When you finish, try a [free 10-minute diagnostic](/diagnostics/) to find what still needs work.
+Use it with the [revision notes](/resources/o-level-physics-nuclear-physics-revision-notes/), the [practice questions](/resources/o-level-physics-nuclear-physics-practice/), the [Cambridge O Level Physics hub](/boards/cambridge/o-level/physics/) and the [printable checklist](/checklists/cambridge/o-level/physics/). When you finish, try a [free short diagnostic](/diagnostics/) to find what still needs work.
 
 ## What this topic covers
 

@@ -226,7 +226,7 @@ The cause must match the direction of the variance, and where two variances are 
 - [Marginal costing practice questions](/resources/aqa-a-level-accounting-marginal-costing-practice/)
 - [AQA A-level Accounting hub](/boards/aqa/a-level/accounting/)
 - [Printable checklist](/checklists/aqa/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

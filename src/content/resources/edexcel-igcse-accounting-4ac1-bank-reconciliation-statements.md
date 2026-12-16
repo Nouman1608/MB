@@ -27,7 +27,7 @@ This guide goes deeper into section 3.4, Bank reconciliation statements, of Topi
 
 The [correction of errors and bank reconciliation statements study guide](/resources/edexcel-igcse-accounting-correction-of-errors-and-bank-reconciliation-statements/) works from a list of differences already identified. This page starts one step earlier, with a cash book and a bank statement side by side, so you practise finding the differences yourself. It then handles an overdraft and a bank error, which are the two situations where signs most often go wrong. Condense it with the [bank reconciliation revision notes](/resources/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements-revision-notes/) and test it with the [bank reconciliation practice questions](/resources/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements-practice/).
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What section 3.4 asks you to do
 

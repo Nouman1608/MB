@@ -181,7 +181,7 @@ Judgement: with high import dependence and inelastic demand, stability is likely
 
 - Review the [revision notes](/resources/ocr-a-level-economics-exchange-rate-determination-measures-and-systems-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-exchange-rate-determination-measures-and-systems/).
 - See the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [printable checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

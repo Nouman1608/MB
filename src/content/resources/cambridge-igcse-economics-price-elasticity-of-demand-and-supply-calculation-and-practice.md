@@ -178,7 +178,7 @@ This set tests sections 2.7 and 2.8 of the Cambridge IGCSE Economics 0455 syllab
 
 - Re-read the [revision notes](/resources/cambridge-igcse-economics-price-elasticity-of-demand-and-supply-calculation-and-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-price-elasticity-of-demand-and-supply-calculation-and/).
 - Visit the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and use the [printable checklist](/checklists/cambridge/igcse/economics/) to record progress.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

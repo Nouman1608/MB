@@ -25,7 +25,7 @@ featured: false
 
 These notes condense section 1.4, Professional ethics, from Topic 1 of the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Full explanations and annotated answers are in the [professional ethics study guide](/resources/edexcel-igcse-accounting-4ac1-professional-ethics/); exam-style questions are in the [professional ethics practice set](/resources/edexcel-igcse-accounting-4ac1-professional-ethics-practice/). The wider unit, including data security, is in the [technology and ethics revision notes](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-revision-notes/). Amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

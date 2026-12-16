@@ -162,7 +162,7 @@ Reject it with a reason: −1 ≤ cos x ≤ 1, so cos x = −4 has no solutions.
 - Review the method in the [trigonometry study guide](/resources/a-level-maths-9709-pure-mathematics-1-trigonometry/).
 - Course hub: [Cambridge A Level Mathematics](/boards/cambridge/a-level/mathematics/).
 - Printable [9709 checklist](/checklists/cambridge/a-level/mathematics/).
-- Take the [AS 10-minute diagnostic](/practice/9709/diagnostic/as/) or use the [9709 self-check bank](/practice/9709/).
+- Take the [AS short diagnostic](/practice/9709/diagnostic/as/) or use the [9709 self-check bank](/practice/9709/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

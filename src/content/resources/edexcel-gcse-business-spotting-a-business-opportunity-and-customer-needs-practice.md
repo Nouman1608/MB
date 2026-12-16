@@ -182,7 +182,7 @@ Justify which option Meadowbank should choose. **[6]**
 
 - Recap the [revision notes](/resources/edexcel-gcse-business-spotting-a-business-opportunity-and-customer-needs-revision-notes/) and re-read the [study guide](/resources/edexcel-gcse-business-spotting-a-business-opportunity-and-customer-needs/).
 - Course hub: [Edexcel GCSE Business](/boards/edexcel/gcse/business/) and the [printable checklist](/checklists/edexcel/gcse/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

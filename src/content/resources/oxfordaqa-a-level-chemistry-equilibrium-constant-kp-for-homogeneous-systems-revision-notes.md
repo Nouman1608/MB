@@ -39,7 +39,7 @@ specification, so it may appear there too. The section names no required practic
 
 Other 9620 topics are on the [course hub](/boards/oxfordaqa/a-level/chemistry/), and a
 [checklist to print](/checklists/oxfordaqa/a-level/chemistry/) keeps track of outcomes. Check weaker
-areas with the free [10-minute diagnostics](/diagnostics/), then drill with the
+areas with the free [short diagnostics](/diagnostics/), then drill with the
 [Kp practice questions](/resources/oxfordaqa-a-level-chemistry-equilibrium-constant-kp-for-homogeneous-systems-practice/).
 The AS groundwork on Kc and Le Chatelier's principle has its own
 [summary page](/resources/oxfordaqa-a-level-chemistry-equilibria-revision-notes/).

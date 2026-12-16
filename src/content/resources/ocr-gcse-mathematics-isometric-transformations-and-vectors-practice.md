@@ -157,7 +157,7 @@ Revise first with the [study guide](/resources/ocr-gcse-mathematics-isometric-tr
 
 - Re-read the [revision notes](/resources/ocr-gcse-mathematics-isometric-transformations-and-vectors-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-isometric-transformations-and-vectors/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next topic.
+- Take the [free short diagnostics](/diagnostics/) to find your next topic.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

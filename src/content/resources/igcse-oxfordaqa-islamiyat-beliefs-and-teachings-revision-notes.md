@@ -181,7 +181,7 @@ daily life [2].
 
 ## How is this topic examined?
 
-Islam: Beliefs and teachings is examined in OxfordAQA 9237 Paper 1, Section A (25 marks). Each section has short questions worth 1, 2, 4 and 6 marks, building to an extended response worth 12 marks that is linked to a set passage. Learn the Arabic terms and their meanings for the short items, and for the 12-mark answer plan two or three developed points that quote or refer to the passage and reach a judgement. For beliefs, the strongest answers show how a belief shapes a Muslim's actions, such as how belief in angels recording deeds encourages good conduct.
+Islam: Beliefs and teachings is examined in OxfordAQA 9237 Paper 1, Section A (25 marks). Each section has short questions worth 1, 2, 4 and 6 marks, building to an extended response worth 12 marks that is linked to a set passage. Learn the Arabic terms and their meanings for the short items, and for the 12-mark answer, which asks you to examine why a statement is significant for Muslims, plan two or three developed points of significance that quote or refer to the passage. For beliefs, the strongest answers show how a belief shapes a Muslim's actions, such as how belief in angels recording deeds encourages good conduct.
 
 ## Frequently asked questions
 

@@ -161,7 +161,7 @@ Related pages: the [study guide](/resources/oxfordaqa-a-level-mathematics-the-po
 - Read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-poisson-distribution/) for full explanations.
 - Recap with the [revision notes](/resources/oxfordaqa-a-level-mathematics-the-poisson-distribution-revision-notes/).
 - Return to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

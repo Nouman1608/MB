@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to asif-iqbal (accountable teacher, D-379)."
 
 These notes condense content items 1.3.1 (Business aims and objectives) and 1.3.2 (Business revenues, costs and profits) of Topic 1.3, Putting a business idea into practice, in the Pearson Edexcel Level 1/Level 2 GCSE (9-1) in Business (1BS0) specification, Issue 2, July 2022. This topic sits in Theme 1, Investigating small business. Read the [study guide](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit/) first. Then test yourself with the [practice questions](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit-practice/).
 
-Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/), the [printable checklist](/checklists/edexcel/gcse/business/) and the [free 10-minute diagnostics](/diagnostics/). Appendix 3 holds the formulae and the examinations do not hand them out, so memorise them. Calculators are allowed, and the Calculate command word expects workings.
+Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/), the [printable checklist](/checklists/edexcel/gcse/business/) and the [free short diagnostics](/diagnostics/). Appendix 3 holds the formulae and the examinations do not hand them out, so memorise them. Calculators are allowed, and the Calculate command word expects workings.
 
 ## 1.3.1 Aims and objectives at a glance
 

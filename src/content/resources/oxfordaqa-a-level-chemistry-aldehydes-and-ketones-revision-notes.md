@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 These notes condense section 3.3.8 (subsection 3.3.8.1), Aldehydes and ketones, of the OxfordAQA *International AS and A-level Chemistry (9620)* specification (Version 5.3; International AS and A-level exams May/June 2020 onwards). Its content is **International A-level only**, and the unit that examines it is Unit 4 (Organic 2 and Physical 2); Unit 5, the practical and synoptic unit, can also use it. The [aldehydes and ketones study guide](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones/) explains each point in full with worked examples; begin there if anything below is unclear.
 
-When you are ready, try the [practice questions](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones-practice/). The [course hub](/boards/oxfordaqa/a-level/chemistry/) and the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) span the whole course; the [free 10-minute diagnostics](/diagnostics/) help you pick what to revise next.
+When you are ready, try the [practice questions](/resources/oxfordaqa-a-level-chemistry-aldehydes-and-ketones-practice/). The [course hub](/boards/oxfordaqa/a-level/chemistry/) and the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) span the whole course; the [free short diagnostics](/diagnostics/) help you pick what to revise next.
 
 ## 3.3.8.1 at a glance
 

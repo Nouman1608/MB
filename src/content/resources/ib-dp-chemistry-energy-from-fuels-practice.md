@@ -175,7 +175,7 @@ Recommendation: **A**, because it gives lower net emissions without land-use har
 - [Reactivity 1.3 study guide](/resources/ib-dp-chemistry-energy-from-fuels/) for full explanations
 - [Course hub for IB DP chemistry](/boards/ib/ib-dp/chemistry/)
 - [Printable topic checklist](/checklists/ib/ib-dp/chemistry/)
-- Take [all free 10-minute diagnostics](/diagnostics/)
+- Take [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

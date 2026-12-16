@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This guide follows the OxfordAQA *International GCSE Physics* (9203) specification, for exams from May/June 2018 onwards. It covers section 3.5.1 Electrical circuits, statements a to g. The qualification is untiered.
 
-Related pages: the [revision notes](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-practice/), the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [Energy study guide](/resources/igcse-oxfordaqa-physics-energy/) and the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [revision notes](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-physics-charge-current-potential-difference-and-circuit-symbols-practice/), the [OxfordAQA International GCSE Physics hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [Energy study guide](/resources/igcse-oxfordaqa-physics-energy/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

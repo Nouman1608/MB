@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements B1.1a to B1.1c of OCR GCSE (9-1) Gateway Science Suite Biology A (J247), Version 4.0, first assessment in 2018. No statement in B1.1 is Higher Tier only, so every question suits both tiers. Learn the content first from the [study guide](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and/) and [revision notes](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and-revision-notes/). The course hub is [OCR GCSE Biology](/boards/ocr/gcse/biology/), with a printable [checklist](/checklists/ocr/gcse/biology/). Not sure where you stand? Try a [free 10-minute diagnostic](/diagnostics/).
+These questions cover statements B1.1a to B1.1c of OCR GCSE (9-1) Gateway Science Suite Biology A (J247), Version 4.0, first assessment in 2018. No statement in B1.1 is Higher Tier only, so every question suits both tiers. Learn the content first from the [study guide](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and/) and [revision notes](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and-revision-notes/). The course hub is [OCR GCSE Biology](/boards/ocr/gcse/biology/), with a printable [checklist](/checklists/ocr/gcse/biology/). Not sure where you stand? Try a [free short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -118,7 +118,7 @@ These questions cover statements B1.1a to B1.1c of OCR GCSE (9-1) Gateway Scienc
 - Re-read the [study guide](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and/) for any question you found hard.
 - Condense with the [revision notes](/resources/ocr-gcse-biology-microscopy-eukaryotic-and-prokaryotic-cells-and-revision-notes/).
 - Return to the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and tick off statements on the [checklist](/checklists/ocr/gcse/biology/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with magnification sums.
 
 ## Frequently asked questions

@@ -182,7 +182,7 @@ These questions cover the first part of section 8.1.1 of the Cambridge Internati
 
 - Re-read the [revision notes](/resources/cambridge-a-level-economics-market-failure-policies-taxes-subsidies-controls-and-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-market-failure-policies-taxes-subsidies-controls-and/).
 - Use the [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

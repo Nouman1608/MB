@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 Practise **C6.3 Interpreting and interacting with earth systems** from OCR's J248 specification for GCSE (9–1) Chemistry A (Gateway Science), Version 4.0 of August 2026, here. The set tests statements C6.3a to C6.3g with maths outcomes CM6.3i and CM6.3ii. C6.3 contains no Higher Tier only statements, so every question here is fair game on either tier. Topic C6 sits in Paper 2 for Foundation entrants and Paper 4 for Higher entrants.
 
-Other J248 topics are on the [OCR chemistry course hub](/boards/ocr/gcse/chemistry/); the [J248 checklist](/checklists/ocr/gcse/chemistry/) lets you mark progress. To find gaps across chemistry, try the free [10-minute diagnostics](/diagnostics/).
+Other J248 topics are on the [OCR chemistry course hub](/boards/ocr/gcse/chemistry/); the [J248 checklist](/checklists/ocr/gcse/chemistry/) lets you mark progress. To find gaps across chemistry, try the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -172,7 +172,7 @@ Judgement: the claim is well supported because correlation and mechanism agree, 
 - [J248 course hub](/boards/ocr/gcse/chemistry/)
 - [J248 statement checklist](/checklists/ocr/gcse/chemistry/)
 - [Book a free trial class](/trial/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

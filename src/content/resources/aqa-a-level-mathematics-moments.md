@@ -27,7 +27,7 @@ This guide teaches **Section S: Moments (S1)** of the AQA A-level Mathematics (7
 
 Section S is a single statement, but it draws on most of the mechanics before it. You need resolving and friction from Section R, units from Section P, and the modelling assumptions from the overarching theme OT3.
 
-Use this guide with the [Moments revision notes](/resources/aqa-a-level-mathematics-moments-revision-notes/) and the [Moments practice questions](/resources/aqa-a-level-mathematics-moments-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free 10-minute diagnostics](/diagnostics/).
+Use this guide with the [Moments revision notes](/resources/aqa-a-level-mathematics-moments-revision-notes/) and the [Moments practice questions](/resources/aqa-a-level-mathematics-moments-practice/). The course hub is at [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/), the printable checklist at [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/), and you can find your weak spots first with the [free short diagnostics](/diagnostics/).
 
 ## What Section S covers
 
@@ -281,7 +281,7 @@ Take moments about a second point. If the clockwise and anticlockwise moments ba
 - Forces as vectors: [Vectors study guide](/resources/aqa-a-level-mathematics-vectors/).
 - Resolving and friction: [Forces and Newton's laws study guide](/resources/aqa-a-level-mathematics-forces-and-newtons-laws/); motion: [Kinematics study guide](/resources/aqa-a-level-mathematics-kinematics/).
 - Exam planning: [AQA A-level Maths exam preparation](/resources/aqa-a-level-mathematics-exam-preparation/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

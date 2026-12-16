@@ -142,7 +142,7 @@ Identify the phase of the economic cycle in each year, using the indicators to s
 
 - Revise with the [revision notes](/resources/oxfordaqa-a-level-economics-economic-growth-and-the-economic-cycle-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-economic-growth-and-the-economic-cycle/).
 - Visit the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -163,7 +163,7 @@ It covers section 11.4 Characteristics of countries at different levels of devel
 
 - Revisit the [revision notes](/resources/cambridge-a-level-economics-characteristics-of-countries-at-different-levels-of-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-characteristics-of-countries-at-different-levels-of/).
 - Return to the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and tick off the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

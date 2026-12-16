@@ -171,7 +171,7 @@ Revise first with the [study guide](/resources/oxfordaqa-igcse-chemistry-structu
 - [Quantitative chemistry practice](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/) for more mole calculations
 - [OxfordAQA International GCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/igcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover **Section H: Integration (H1 to H8)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. Section H is Paper 1 content and can also be assessed on Papers 2 and 3. A calculator is required in every paper of this specification, but where a question asks for an exact answer or says "show that", give full working.
 
-Learn the content first with the [Integration study guide](/resources/aqa-a-level-mathematics-integration/) and the [Integration revision notes](/resources/aqa-a-level-mathematics-integration-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Free 10-minute diagnostics: [/diagnostics/](/diagnostics/).
+Learn the content first with the [Integration study guide](/resources/aqa-a-level-mathematics-integration/) and the [Integration revision notes](/resources/aqa-a-level-mathematics-integration-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Free short diagnostics: [/diagnostics/](/diagnostics/).
 
 ## Questions
 
@@ -172,7 +172,7 @@ Let t → ∞ and state the limit in context, then give a limitation linked to t
 - [Differentiation practice questions](/resources/aqa-a-level-mathematics-differentiation-practice/), since every integral can be checked by differentiating
 - [AQA A-level Mathematics course hub](/boards/aqa/a-level/mathematics/)
 - [Printable checklist](/checklists/aqa/a-level/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

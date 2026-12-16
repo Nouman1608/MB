@@ -150,7 +150,7 @@ They practise the content point Economic growth and development: indicators incl
 
 - Review the [revision notes](/resources/aqa-a-level-economics-economic-growth-and-development-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-economic-growth-and-development/).
 - Visit the [course hub](/boards/aqa/a-level/economics/) and the [printable checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

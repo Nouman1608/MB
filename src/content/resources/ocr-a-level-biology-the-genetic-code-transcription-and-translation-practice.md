@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions are for OCR A Level Biology A (H420), written to the OCR specification Version 4.1 (April 2026), for first assessment in 2025. They cover module 2.1.3 learning outcomes (f) and (g). Codons needed for each question are given in the question. Learn the content first in the [study guide](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation/) or the [revision notes](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation-revision-notes/). Course pages: [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the free [10-minute diagnostics](/diagnostics/).
+These questions are for OCR A Level Biology A (H420), written to the OCR specification Version 4.1 (April 2026), for first assessment in 2025. They cover module 2.1.3 learning outcomes (f) and (g). Codons needed for each question are given in the question. Learn the content first in the [study guide](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation/) or the [revision notes](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation-revision-notes/). Course pages: [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/) and the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -146,7 +146,7 @@ Explain, with reference to the genetic code, why this is possible. **[3]**
 - Re-read the [revision notes](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation-revision-notes/) for anything you missed.
 - Go back to the [study guide](/resources/ocr-a-level-biology-the-genetic-code-transcription-and-translation/) for the explanations.
 - Go to the [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and the [printable checklist](/checklists/ocr/a-level/biology/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

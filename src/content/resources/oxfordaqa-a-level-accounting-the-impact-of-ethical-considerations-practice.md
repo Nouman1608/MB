@@ -137,7 +137,7 @@ Evaluate the corporate governance of Yarrowfield Foods plc and recommend changes
 - Full explanations and worked examples: [study guide](/resources/oxfordaqa-a-level-accounting-the-impact-of-ethical-considerations/)
 - Exam technique for the course: [9615 exam preparation guide](/resources/oxfordaqa-a-level-accounting-exam-preparation/)
 - Other topics: [course hub](/boards/oxfordaqa/a-level/accounting/) and [topic checklist](/checklists/oxfordaqa/a-level/accounting/)
-- Find your weak spots: [all free 10-minute diagnostics](/diagnostics/)
+- Find your weak spots: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

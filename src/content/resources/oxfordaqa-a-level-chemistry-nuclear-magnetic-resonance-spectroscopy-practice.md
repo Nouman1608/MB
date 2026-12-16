@@ -43,7 +43,7 @@ the [revision notes](/resources/oxfordaqa-a-level-chemistry-nuclear-magnetic-res
 the [Organic analysis practice set](/resources/oxfordaqa-a-level-chemistry-organic-analysis-practice/),
 the [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the
-[free 10-minute diagnostics](/diagnostics/).
+[free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -227,7 +227,7 @@ with four carbon environments [1].
 - [NMR study guide](/resources/oxfordaqa-a-level-chemistry-nuclear-magnetic-resonance-spectroscopy/)
 - [OxfordAQA A-Level Chemistry course hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is written for the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. It covers the first part of content statement PP1.2 (Trigonometry): the sine and cosine rules, the area of a triangle, degree and radian measure, arc length and sector area, and the sine, cosine and tangent graphs. The specification files this content under International AS Unit PSM1 (section 3.2, PP1). Solving trigonometric equations and the identities are taught separately.
 
-Links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [revision notes for this unit](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors-revision-notes/), [practice questions for this unit](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors-practice/) and [Pure Maths 1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/). The [free 10-minute diagnostics](/diagnostics/) can show you where to begin.
+Links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [revision notes for this unit](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors-revision-notes/), [practice questions for this unit](/resources/oxfordaqa-a-level-mathematics-sine-and-cosine-rules-radians-arcs-and-sectors-practice/) and [Pure Maths 1 revision notes](/resources/oxfordaqa-a-level-mathematics-p1-revision-notes/). The [free short diagnostics](/diagnostics/) can show you where to begin.
 
 ## What this unit covers
 

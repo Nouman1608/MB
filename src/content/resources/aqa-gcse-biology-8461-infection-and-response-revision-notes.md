@@ -379,4 +379,4 @@ Preclinical testing on cells, tissues and live animals, then clinical trials on 
 
 AQA GCSE Biology (8461) specification, Version 1.0, for teaching from September 2016 and exams from 2018
 onwards (AQA), section 4.3 Infection and response. Next, try the [practice questions](/resources/aqa-gcse-biology-8461-infection-and-response-practice/)
-or one of the [free 10-minute diagnostics](/diagnostics/).
+or one of the [free short diagnostics](/diagnostics/).

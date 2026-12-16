@@ -174,7 +174,7 @@ Describe how the experiment should be set up and carried out safely, and explain
 - Keep the [Electrolysis revision notes](/resources/ocr-gcse-chemistry-electrolysis-revision-notes/) for last-minute recall.
 - When C3.4 feels secure, record it on your [printable checklist](/checklists/ocr/gcse/chemistry/), then choose the next topic from the [J248 course hub](/boards/ocr/gcse/chemistry/).
 - [Book a free trial class](/trial/).
-- See all [free 10-minute diagnostics](/diagnostics/).
+- See all [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

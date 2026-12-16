@@ -39,7 +39,7 @@ Learn the methods first in the [Numerical methods study guide](/resources/aqa-a-
 and the [Numerical methods revision notes](/resources/aqa-a-level-mathematics-numerical-methods-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) list the rest of the course, and the
-free [10-minute diagnostics](/diagnostics/) show which topic to practise next.
+free [short diagnostics](/diagnostics/) show which topic to practise next.
 
 ## Questions
 
@@ -210,7 +210,7 @@ Questions with trigonometric functions use radians, and degree mode gives wrong 
 - [Differentiation practice questions](/resources/aqa-a-level-mathematics-differentiation-practice/), for the f′ work Newton-Raphson needs
 - [AQA A-level Mathematics course hub](/boards/aqa/a-level/mathematics/)
 - [Printable 7357 checklist](/checklists/aqa/a-level/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

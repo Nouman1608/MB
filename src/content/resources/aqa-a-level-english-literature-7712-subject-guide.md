@@ -7,7 +7,7 @@ level: ["a-levels"]
 boards: ["aqa"]
 qualifications: ["a-level"]
 syllabusCodes: ["7712 / 7717"]
-syllabusSeries: "English Literature B, for first teaching 2025 (AS 7716; code matches this site's overview record)"
+syllabusSeries: "English Literature B, for first teaching 2025"
 order: 0
 description: "An overview of AQA A-Level English Literature B (7717), first taught in 2025: genre-based papers, the Theory and independence NEA, and how to plan your study."
 author: "marlbridge-academic-team"

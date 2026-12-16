@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense exchange rates, sub-topic 4.5 of Unit 4 (The global economy), for the final weeks of revision. They follow the IB Diploma Programme *Economics guide* (first assessment 2022, published February 2020), the course examined from the 2022 session onwards. Everything is for SL and HL except the fixed versus floating comparison, which is **HL only**. For full explanations and worked examples, read the [study guide](/resources/ib-dp-economics-exchange-rates/), then test yourself with the [practice set](/resources/ib-dp-economics-exchange-rates-practice/).
 
-The examples use Pelland (currency the pel) and Dunmark (currency the dun). Both are invented and the figures are illustrative. The rate is quoted as duns per pel. Links: [IB DP Economics course page](/boards/ib/ib-dp/economics/), [printable checklist](/checklists/ib/ib-dp/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+The examples use Pelland (currency the pel) and Dunmark (currency the dun). Both are invented and the figures are illustrative. The rate is quoted as duns per pel. Links: [IB DP Economics course page](/boards/ib/ib-dp/economics/), [printable checklist](/checklists/ib/ib-dp/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Definitions
 

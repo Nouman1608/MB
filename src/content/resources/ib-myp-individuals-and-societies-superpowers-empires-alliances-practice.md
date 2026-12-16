@@ -160,7 +160,7 @@ Compare and contrast the usefulness of Sources A and B for a historian studying 
 - [Source-evaluation exam preparation](/resources/ib-myp-individuals-societies-source-evaluation-exam-preparation/)
 - Visit the [IB MYP Individuals and Societies course hub](/boards/ib/ib-myp/myp-individuals-and-societies/).
 - Print the [IB MYP Individuals and Societies checklist](/checklists/ib/ib-myp/myp-individuals-and-societies/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

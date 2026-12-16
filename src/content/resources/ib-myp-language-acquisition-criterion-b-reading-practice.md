@@ -182,7 +182,7 @@ Yes. The texts are in English, so answer in your target language for extra pract
 - [Criterion B study guide](/resources/ib-myp-language-acquisition-criterion-b-reading/)
 - [IB MYP Language Acquisition course hub](/boards/ib/ib-myp/myp-language-acquisition/)
 - [Printable MYP Language Acquisition checklist](/checklists/ib/ib-myp/myp-language-acquisition/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

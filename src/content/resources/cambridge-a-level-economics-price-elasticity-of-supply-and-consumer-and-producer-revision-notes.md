@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense sections 2.3 (Price elasticity of supply) and 2.5 (Consumer and producer surplus) of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 2 is AS Level content and is assumed knowledge for A Level Papers 3 and 4. All figures are invented for illustration. Money is in currency units (cu).
 
-For full explanations read the [study guide](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer/), then test yourself with the [practice questions](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer-practice/). Use the [course hub](/boards/cambridge/a-level/economics/) and [printable checklist](/checklists/cambridge/a-level/economics/) to track progress, and take a [free 10-minute diagnostic](/diagnostics/) to find weak spots.
+For full explanations read the [study guide](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer/), then test yourself with the [practice questions](/resources/cambridge-a-level-economics-price-elasticity-of-supply-and-consumer-and-producer-practice/). Use the [course hub](/boards/cambridge/a-level/economics/) and [printable checklist](/checklists/cambridge/a-level/economics/) to track progress, and take a [free short diagnostic](/diagnostics/) to find weak spots.
 
 ## 2.3.1 to 2.3.2 Definition and formula
 

@@ -169,7 +169,7 @@ End with a judgement, not just a summary. For decision-making questions, comment
 - Review the [revision notes](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-price-income-and-cross-elasticity-of-demand/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - Try the [price system practice set](/resources/a-level-economics-price-system-practice/) for the rest of topic 2.
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

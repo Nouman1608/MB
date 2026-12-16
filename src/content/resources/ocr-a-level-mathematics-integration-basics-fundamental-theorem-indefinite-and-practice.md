@@ -161,7 +161,7 @@ Give an exact value or the stated form when the question asks for one, such as 1
 
 - Recap the methods in the [revision notes](/resources/ocr-a-level-mathematics-integration-basics-fundamental-theorem-indefinite-and-revision-notes/) or re-read the [study guide](/resources/ocr-a-level-mathematics-integration-basics-fundamental-theorem-indefinite-and/).
 - See the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and tick items off the [checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/) if you would like help with this topic.
 
 ## Official syllabus

@@ -186,7 +186,7 @@ Section 1.4 of the Cambridge O Level Economics 2281 syllabus covers the definiti
 
 - Re-read the [revision notes](/resources/o-level-economics-basic-economic-problem-revision-notes/) and [study guide](/resources/the-basic-economic-problem/).
 - Visit the [course hub](/boards/cambridge/o-level/economics/) and [checklist](/checklists/cambridge/o-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

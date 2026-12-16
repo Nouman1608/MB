@@ -156,7 +156,7 @@ Study first with the [study guide](/resources/ib-dp-biology-cell-respiration-atp
 
 - Revise with the [revision notes](/resources/ib-dp-biology-cell-respiration-atp-glycolysis-krebs-cycle-and-the-revision-notes/) and re-read the [study guide](/resources/ib-dp-biology-cell-respiration-atp-glycolysis-krebs-cycle-and-the/).
 - Open the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

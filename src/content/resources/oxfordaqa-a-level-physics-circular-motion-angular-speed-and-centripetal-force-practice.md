@@ -187,7 +187,7 @@ These questions cover OxfordAQA International AS and A-level Physics (9630), Ver
 - Use the [revision notes](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force/) for missed questions.
 - Visit the [OxfordAQA A-level Physics hub](/boards/oxfordaqa/a-level/physics/) and tick off the [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

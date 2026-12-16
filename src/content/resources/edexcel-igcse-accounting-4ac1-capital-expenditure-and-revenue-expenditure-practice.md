@@ -31,7 +31,7 @@ featured: false
 
 These questions cover section 2.4, Capital expenditure and revenue expenditure, of Topic 2 (Introduction to bookkeeping) in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. This is Paper 1 content. Businesses are invented; amounts are in dollars. Where depreciation is needed, a full year's charge is made in the year of purchase.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Teaching is in the [capital and revenue expenditure study guide](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure/) and the [capital and revenue expenditure revision notes](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable 4AC1 checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Teaching is in the [capital and revenue expenditure study guide](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure/) and the [capital and revenue expenditure revision notes](/resources/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure-revision-notes/).
 
 ## Questions
 

@@ -305,7 +305,7 @@ $84,500** [1].
 - Revisit the [study guide](/resources/igcse-accounting-financial-statements-of-partnerships/) and [revision notes](/resources/igcse-accounting-financial-statements-of-partnerships-revision-notes/).
 - More Topic 5 practice: [practice questions](/resources/igcse-accounting-financial-statements-practice/).
 - [Course home](/boards/cambridge/igcse/accounting/) and printable [checklist](/checklists/cambridge/igcse/accounting/).
-- All [free 10-minute diagnostics](/diagnostics/).
+- All [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

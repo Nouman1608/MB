@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions follow the IB *Biology guide*, first assessment 2025, sections A4.1 and A4.2. Questions marked **(HL only)** test additional higher level content (A4.1.8 to A4.1.11); the rest are SL and HL. Read the [study guide](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity/) first if you need explanations, and keep the [revision notes](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-revision-notes/) beside you. Course pages: [IB Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+These questions follow the IB *Biology guide*, first assessment 2025, sections A4.1 and A4.2. Questions marked **(HL only)** test additional higher level content (A4.1.8 to A4.1.11); the rest are SL and HL. Read the [study guide](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity/) first if you need explanations, and keep the [revision notes](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-revision-notes/) beside you. Course pages: [IB Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -159,7 +159,7 @@ These questions follow the IB *Biology guide*, first assessment 2025, sections A
 
 - Review the [revision notes](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity-revision-notes/) and the [study guide](/resources/ib-dp-biology-evolution-speciation-and-conservation-of-biodiversity/).
 - Tick off outcomes on the [printable checklist](/checklists/ib/ib-dp/biology/) and return to the [IB Biology hub](/boards/ib/ib-dp/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find remaining gaps.
+- Take the [free short diagnostics](/diagnostics/) to find remaining gaps.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

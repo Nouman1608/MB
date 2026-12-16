@@ -179,7 +179,7 @@ Data for this set: H = 1.0, C = 12.0, N = 14.0, O = 16.0, Cl = 35.5, Ca = 40.1. 
 - [Alkenes study guide](/resources/edexcel-ial-chemistry-alkenes/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable Edexcel Chemistry checklist](/checklists/edexcel/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -184,7 +184,7 @@ Give separate evidence for the audience and for the purpose, drawing on register
 - [Criterion A study guide](/resources/ib-myp-language-acquisition-criterion-a-listening/)
 - [IB MYP Language Acquisition course hub](/boards/ib/ib-myp/myp-language-acquisition/)
 - [Printable MYP Language Acquisition checklist](/checklists/ib/ib-myp/myp-language-acquisition/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

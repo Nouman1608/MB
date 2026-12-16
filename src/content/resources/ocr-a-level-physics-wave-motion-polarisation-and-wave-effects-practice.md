@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 4.4.1 Wave motion, statements (a) to (g), of the OCR A Level Physics A (H556) specification, Version 3.0 (March 2026), for first assessment in 2017. This is full A level content. Learn the content from the [study guide](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects/) or the [revision notes](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects-revision-notes/). The [course hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free 10-minute diagnostics](/diagnostics/) help you plan.
+These questions cover section 4.4.1 Wave motion, statements (a) to (g), of the OCR A Level Physics A (H556) specification, Version 3.0 (March 2026), for first assessment in 2017. This is full A level content. Learn the content from the [study guide](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects/) or the [revision notes](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects-revision-notes/). The [course hub](/boards/ocr/a-level/physics/), the [printable checklist](/checklists/ocr/a-level/physics/) and the [free short diagnostics](/diagnostics/) help you plan.
 
 Use v = 343 m s⁻¹ for the speed of sound in air.
 
@@ -172,7 +172,7 @@ Taking displacement to the right as positive, the centre of a compression is at 
 
 - Review the [revision notes](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-wave-motion-polarisation-and-wave-effects/).
 - Tick off outcomes on the [printable checklist](/checklists/ocr/a-level/physics/) and browse the [course hub](/boards/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to check other topics.
+- Take the [free short diagnostics](/diagnostics/) to check other topics.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

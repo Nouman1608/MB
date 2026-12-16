@@ -29,7 +29,7 @@ For full explanations and longer worked examples, read the [spectroscopy and chr
 
 Included here: Topic 15E: Spectroscopy and chromatography, outcomes 15.17 to 15.23, of the Pearson Edexcel International Advanced Level in Chemistry (YCH11) specification, Issue 1, September 2017. This is International A2 (IA2) material, assessed in Unit 4, whose title is Rates, Equilibria and Further Organic Chemistry. Unit 2, Topic 10D is assumed knowledge; recap it with the [Topic 10D notes on mass spectra and IR](/resources/edexcel-ial-chemistry-mass-spectra-and-infrared-spectroscopy-revision-notes/).
 
-Test yourself afterwards with the [spectroscopy and chromatography practice set](/resources/edexcel-ial-chemistry-spectroscopy-and-chromatography-practice/). For other topics, open the [course hub for Edexcel IAL Chemistry](/boards/edexcel/a-level/chemistry/) or print the [chemistry checklist for Edexcel](/checklists/edexcel/a-level/chemistry/). Unsure where you stand? Try a free [10-minute diagnostic](/diagnostics/).
+Test yourself afterwards with the [spectroscopy and chromatography practice set](/resources/edexcel-ial-chemistry-spectroscopy-and-chromatography-practice/). For other topics, open the [course hub for Edexcel IAL Chemistry](/boards/edexcel/a-level/chemistry/) or print the [chemistry checklist for Edexcel](/checklists/edexcel/a-level/chemistry/). Unsure where you stand? Try a free [short diagnostic](/diagnostics/).
 
 ## Key terms
 

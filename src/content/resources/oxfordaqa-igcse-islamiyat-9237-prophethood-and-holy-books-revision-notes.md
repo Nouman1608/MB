@@ -139,7 +139,7 @@ Use it for Muhammad's (pbuh) character, for the continuing link between Risalah 
 - **2 marks "Give two books revealed before the Qur'an":** the Tawrat; the Injil.
 - **4 marks "Explain why Musa (AS) is important":** He confronted the tyrant Pharaoh and led his people to freedom, showing that Allah helps the oppressed [1 and 1]. He received the Tawrat, which Muslims believe was guidance and light for his people [1 and 1].
 - **6 marks:** two prophets or reasons developed, plus a source (for example 33:40 or 21:69).
-- **12 marks:** discuss whether belief in all prophets or belief in the Seal is more significant, use three phrases from 9:128-129, and give a judgement.
+- **12 marks:** examine why the statement is significant for Muslims, for example belief in all prophets and in Hazrat Muhammad (pbuh) as the Seal of the Prophets; use three phrases from 9:128-129 and explain each.
 
 ## A model 6-mark paragraph
 

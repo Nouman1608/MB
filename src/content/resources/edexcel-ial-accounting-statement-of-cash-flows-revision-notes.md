@@ -28,7 +28,7 @@ For full explanations and a complete worked statement, read the [study guide](/r
 
 These notes cover topic 2.3, Statement of cash flows (outcomes 2.3.1 and 2.3.2), in Unit 2 of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. This is **Unit 2 (A2) only** content, assessed for the full International A Level. All figures are invented and in dollars.
 
-Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/), [practice questions](/resources/edexcel-ial-accounting-statement-of-cash-flows-practice/) and the free [10-minute diagnostics](/diagnostics/). Liquidity ratios are revised in [analysis of accounting statements](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-revision-notes/).
+Course links: [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/), [printable checklist](/checklists/edexcel/a-level/accounting/), [practice questions](/resources/edexcel-ial-accounting-statement-of-cash-flows-practice/) and the free [short diagnostics](/diagnostics/). Liquidity ratios are revised in [analysis of accounting statements](/resources/edexcel-ial-accounting-analysis-of-accounting-statements-revision-notes/).
 
 ## The two outcomes
 

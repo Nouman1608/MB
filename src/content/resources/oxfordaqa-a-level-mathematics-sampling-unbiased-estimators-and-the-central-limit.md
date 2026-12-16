@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This study guide covers section S2.5 (Estimation) of the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The specification states that this content belongs to International A-level (A2) Unit S2 (Statistics). It is not examined at International AS. You should already be comfortable with the normal distribution (S2.4), including the result for sums of independent normal variables.
 
-Revise from the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off skills on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/). When you finish, use the [revision notes](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit-revision-notes/) for recall and the [practice set](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit-practice/) for timed work. If you are unsure where to start, try a [free 10-minute diagnostic](/diagnostics/).
+Revise from the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick off skills on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/). When you finish, use the [revision notes](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit-revision-notes/) for recall and the [practice set](/resources/oxfordaqa-a-level-mathematics-sampling-unbiased-estimators-and-the-central-limit-practice/) for timed work. If you are unsure where to start, try a [free short diagnostic](/diagnostics/).
 
 ## What this unit covers
 

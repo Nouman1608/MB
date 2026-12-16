@@ -163,4 +163,4 @@ Applications (AO2), for example:
 - "Whoever tells a lie on me intentionally" explains why testing was needed.
 - "Take his place in the Fire" shows how serious a false Hadith is.
 
-Level 4 answers use the passage directly, discuss both Isnad and Matn with examples, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, covering both Isnad and Matn with examples.

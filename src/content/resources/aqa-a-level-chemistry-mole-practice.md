@@ -54,7 +54,7 @@ Related: [Relative Mass, the Mole and the Avogadro Constant study guide](/resour
 
 **6.** Ethanoic acid reacts with sodium hydroxide according to the equation CH₃COOH + NaOH → CH₃COONa + H₂O. A student uses 25.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide to exactly neutralise a sample of ethanoic acid. Calculate the number of moles of ethanoic acid present, and the mass of ethanoic acid in the sample (Mr of CH₃COOH = 60). **[5]**
 
-**7.** 0.24 g of magnesium reacts completely with excess dilute sulfuric acid according to the equation Mg + H₂SO₄ → MgSO₄ + H₂. Using the GCSE shortcut that 1 mole of any gas occupies 24 000 cm³ at room temperature and pressure (rather than the ideal gas equation) and the Ar of Mg is 24, calculate the volume of hydrogen gas produced. **[4]**
+**7.** 0.24 g of magnesium reacts completely with excess dilute sulfuric acid according to the equation Mg + H₂SO₄ → MgSO₄ + H₂. The Ar of Mg is 24. Calculate the volume of hydrogen gas produced at 298 K and 100 kPa, using the ideal gas equation pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[4]**
 
 **8.** Explain the difference between "amount in moles" and "number of particles", and describe the single calculation step that converts between them. **[3]**
 
@@ -74,7 +74,7 @@ Related: [Relative Mass, the Mole and the Avogadro Constant study guide](/resour
 
 **6.** Moles of NaOH = concentration × volume = 0.100 × 0.0250 = **0.00250 mol** [1] [1]. The equation shows a **1:1 mole ratio** between NaOH and CH₃COOH, so moles of ethanoic acid = **0.00250 mol** [1]. Mass = moles × Mr = 0.00250 × 60 = **0.15 g** [1] [1].
 
-**7.** Moles of Mg = mass ÷ Ar = 0.24 ÷ 24 = **0.01 mol** [1]. The equation shows a **1:1 mole ratio** between Mg and H₂, so moles of H₂ produced = 0.01 mol [1]. Volume = moles × molar volume = 0.01 × 24 000 [1] = **240 cm³** [1].
+**7.** Moles of Mg = mass ÷ Ar = 0.24 ÷ 24 = **0.01 mol** [1]. The equation shows a **1:1 mole ratio** between Mg and H₂, so moles of H₂ produced = 0.01 mol [1]. V = nRT ÷ p = 0.0100 × 8.31 × 298 ÷ 1.00 × 10⁵ [1] = 2.5 × 10⁻⁴ m³ = **250 cm³** (2 significant figures, matching 0.24 g) [1].
 
 **8.** **Amount in moles** measures the quantity of substance using the mole as the counting unit, while **number of particles** is the actual count of individual atoms, molecules or ions [1] [1]. The two are related by the **Avogadro constant**: number of particles = moles × Avogadro constant (or moles = number of particles ÷ Avogadro constant) [1].
 

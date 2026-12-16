@@ -145,7 +145,7 @@ Machine B uses much less water and is quieter.
 - [Exam preparation for the Unit 1 paper](/resources/edexcel-ial-accounting-exam-preparation/)
 - [Course hub](/boards/edexcel/a-level/accounting/)
 - [Printable checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

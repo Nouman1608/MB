@@ -169,7 +169,7 @@ The bag must fill to 60.0 dm³ at 30.0 °C and 125 kPa.
 - [Ideal gases study guide](/resources/ib-dp-chemistry-ideal-gases/)
 - [All DP Chemistry units on the hub](/boards/ib/ib-dp/chemistry/)
 - [DP Chemistry topic checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

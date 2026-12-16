@@ -58,7 +58,7 @@ Learn the content first from the [ionic, covalent and metallic bonding guide](/r
 the [shapes, polarity and intermolecular forces guide](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/)
 and the [bonding revision notes](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces-revision-notes/).
 See also the [course hub](/boards/oxfordaqa/a-level/chemistry/), the
-[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free [10-minute diagnostic](/diagnostics/).
+[printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and a free [short diagnostic](/diagnostics/).
 Approximate melting and boiling points are quoted in the questions where needed.
 
 ## Questions
@@ -198,7 +198,7 @@ The force is **electrostatic attraction** between oppositely charged ions. [1] *
 - Revisit the [bonding revision notes](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces-revision-notes/).
 - Reread the [shapes, polarity and forces guide](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/) and the [bonding and structure guide](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/).
 - Check the [course hub](/boards/oxfordaqa/a-level/chemistry/) and the [printable checklist](/checklists/oxfordaqa/a-level/chemistry/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

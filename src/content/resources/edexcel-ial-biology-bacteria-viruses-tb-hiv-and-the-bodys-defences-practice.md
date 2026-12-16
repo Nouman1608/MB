@@ -132,7 +132,7 @@ These questions cover statements 6.5 to 6.9 of the Pearson Edexcel International
 
 - Revise from the [revision notes](/resources/edexcel-ial-biology-bacteria-viruses-tb-hiv-and-the-bodys-defences-revision-notes/) or the [study guide](/resources/edexcel-ial-biology-bacteria-viruses-tb-hiv-and-the-bodys-defences/).
 - Tick off statements on the [checklist](/checklists/edexcel/a-level/biology/) and browse the [course hub](/boards/edexcel/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

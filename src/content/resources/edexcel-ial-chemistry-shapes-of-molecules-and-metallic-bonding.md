@@ -37,7 +37,7 @@ The wider Unit 1 picture is in the [structure, bonding and organic chemistry stu
 and the earlier parts of Topic 3 (3A and 3B) are in the [ionic and covalent bonding study guide](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding/) and the [bonding revision notes](/resources/edexcel-a-level-chemistry-bonding-revision-notes/).
 See the [Edexcel International A Level Chemistry course hub](/boards/edexcel/a-level/chemistry/) for every
 unit, and tick outcomes off on the [printable checklist](/checklists/edexcel/a-level/chemistry/). To find gaps
-across the course, take one of the [free 10-minute diagnostics](/diagnostics/).
+across the course, take one of the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

@@ -178,7 +178,7 @@ No. Use the sense given in the IB MYP Mathematics guide's glossary; for example,
 - Recap with the [revision notes](/resources/ib-myp-mathematics-related-concepts-in-myp-mathematics-the-twelve-revision-notes/).
 - Re-read the [study guide](/resources/ib-myp-mathematics-related-concepts-in-myp-mathematics-the-twelve/).
 - Go to the [MYP Mathematics hub](/boards/ib/ib-myp/mathematics/) and the [printable checklist](/checklists/ib/ib-myp/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-These notes condense the [full study guide](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions/) for the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), content references 1.02j, 1.02k, 1.02y and 1.02z. Use them in the final weeks, then test yourself with the [practice questions](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-practice/). Other links: [course hub](/boards/ocr/a-level/mathematics/), [printable checklist](/checklists/ocr/a-level/mathematics/), [free 10-minute diagnostics](/diagnostics/) and the [Pure Mathematics revision notes](/resources/ocr-a-level-mathematics-pure-revision-notes/).
+These notes condense the [full study guide](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions/) for the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), content references 1.02j, 1.02k, 1.02y and 1.02z. Use them in the final weeks, then test yourself with the [practice questions](/resources/ocr-a-level-mathematics-polynomials-factor-theorem-rational-expressions-practice/). Other links: [course hub](/boards/ocr/a-level/mathematics/), [printable checklist](/checklists/ocr/a-level/mathematics/), [free short diagnostics](/diagnostics/) and the [Pure Mathematics revision notes](/resources/ocr-a-level-mathematics-pure-revision-notes/).
 
 ## What is Stage 1 and what is A Level only
 

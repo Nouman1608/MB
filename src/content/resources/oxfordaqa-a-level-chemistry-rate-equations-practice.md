@@ -45,7 +45,7 @@ Learn the ideas first in the [study guide](/resources/oxfordaqa-a-level-chemistr
 [revision notes](/resources/oxfordaqa-a-level-chemistry-rate-equations-revision-notes/). See also the
 [course hub](/boards/oxfordaqa/a-level/chemistry/), the
 [printable checklist](/checklists/oxfordaqa/a-level/chemistry/) and the free
-[10-minute diagnostics](/diagnostics/). Use R = 8.31 J K⁻¹ mol⁻¹. Temperature is constant unless stated.
+[short diagnostics](/diagnostics/). Use R = 8.31 J K⁻¹ mol⁻¹. Temperature is constant unless stated.
 
 ## Questions
 
@@ -223,7 +223,7 @@ titration [1].
 - [Rate equations study guide](/resources/oxfordaqa-a-level-chemistry-rate-equations/)
 - [OxfordAQA A-level Chemistry hub](/boards/oxfordaqa/a-level/chemistry/)
 - [Printable checklist](/checklists/oxfordaqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

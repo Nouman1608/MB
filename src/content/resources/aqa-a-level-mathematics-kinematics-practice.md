@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover **Section Q: Kinematics (Q1 to Q5)** of the AQA A-level Mathematics (7357) specification, version 1.3 (31 January 2018), for A-level exams from June 2018 onwards. The specification assesses Section Q on Paper 2. A calculator is required in every 7357 paper. Take g = 9.8 m s⁻² and give answers to 3 significant figures unless a question says otherwise. In projectiles, i is horizontal and j vertically upwards.
 
-Learn the content first with the [Kinematics study guide](/resources/aqa-a-level-mathematics-kinematics/) and the [Kinematics revision notes](/resources/aqa-a-level-mathematics-kinematics-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/).
+Learn the content first with the [Kinematics study guide](/resources/aqa-a-level-mathematics-kinematics/) and the [Kinematics revision notes](/resources/aqa-a-level-mathematics-kinematics-revision-notes/). Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/). Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/). Not sure where to start? Try the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -221,7 +221,7 @@ Find the time to reach the wall from the constant horizontal velocity, find the 
 - Then try the [Forces and Newton's laws practice](/resources/aqa-a-level-mathematics-forces-and-newtons-laws-practice/) and [Moments practice](/resources/aqa-a-level-mathematics-moments-practice/).
 - Course hub: [/boards/aqa/a-level/mathematics/](/boards/aqa/a-level/mathematics/).
 - Printable checklist: [/checklists/aqa/a-level/mathematics/](/checklists/aqa/a-level/mathematics/).
-- [All free 10-minute diagnostics](/diagnostics/).
+- [All free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -35,7 +35,7 @@ To practise exam-style questions, use the
 [Period 3 oxides practice questions](/resources/aqa-a-level-chemistry-properties-of-period-3-elements-and-their-oxides-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. The physical trends across Period 3
+[free short diagnostics](/diagnostics/) show where your gaps are. The physical trends across Period 3
 (atomic radius, ionisation energy, melting points of the elements) are in the
 [periodicity revision notes](/resources/aqa-a-level-chemistry-periodicity-revision-notes/).
 

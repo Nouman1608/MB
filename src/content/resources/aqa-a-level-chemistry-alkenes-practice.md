@@ -40,7 +40,7 @@ Learn the ideas first in the [alkenes study guide](/resources/aqa-a-level-chemis
 [alkenes revision notes](/resources/aqa-a-level-chemistry-alkenes-revision-notes/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Mole calculations are practised
+[free short diagnostics](/diagnostics/) show where your gaps are. Mole calculations are practised
 further in the [mole practice questions](/resources/aqa-a-level-chemistry-mole-practice/). Questions 7,
 10 and 12 need a calculator. Use Ar: H = 1.0, C = 12.0, Br = 79.9.
 
@@ -247,7 +247,7 @@ A repeating unit must contain two main-chain carbons joined by a single C–C bo
 - [Mole practice questions](/resources/aqa-a-level-chemistry-mole-practice/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

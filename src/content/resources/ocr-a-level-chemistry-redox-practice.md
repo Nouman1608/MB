@@ -181,7 +181,7 @@ Deduce the new oxidation number of X. Show your working. **[4]**
 
 - Recap the rules and tables: [Redox revision notes](/resources/ocr-a-level-chemistry-redox-revision-notes/)
 - Full explanations and worked examples: [Redox study guide](/resources/ocr-a-level-chemistry-redox/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - Mole and gas-volume methods: [Amount of substance practice](/resources/ocr-a-level-chemistry-amount-of-substance-practice/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)
 - Printable checklist: [OCR A Level Chemistry checklist](/checklists/ocr/a-level/chemistry/)

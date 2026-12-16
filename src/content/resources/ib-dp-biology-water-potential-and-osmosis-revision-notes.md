@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These revision notes cover section D2.3 (Water potential) of the IB *Biology guide*, first assessment 2025, for DP Biology. Statements D2.3.1 to D2.3.7 are SL and HL. Statements D2.3.8 to D2.3.11 are additional higher level, so they are HL only. For full explanations and worked examples, read the [study guide](/resources/ib-dp-biology-water-potential-and-osmosis/).
 
-Test yourself with the [practice set](/resources/ib-dp-biology-water-potential-and-osmosis-practice/). Other links: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free 10-minute diagnostics](/diagnostics/) and [Membranes and membrane transport](/resources/ib-dp-biology-membranes-and-membrane-transport/).
+Test yourself with the [practice set](/resources/ib-dp-biology-water-potential-and-osmosis-practice/). Other links: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/), [free short diagnostics](/diagnostics/) and [Membranes and membrane transport](/resources/ib-dp-biology-membranes-and-membrane-transport/).
 
 ## Key terms
 

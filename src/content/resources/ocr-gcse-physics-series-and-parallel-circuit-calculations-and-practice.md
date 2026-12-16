@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover learning outcomes P3.2i to P3.2m of the OCR GCSE (9-1) Gateway Science Physics A (J249) specification, Version 5.0 (July 2026): series and parallel circuit calculations, measurement and testing circuits, and electrical power and energy. All of these outcomes are assessed in both tiers, so no question is labelled Higher Tier only.
 
-Related: [Study guide](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and/) | [Revision notes](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and-revision-notes/) | [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) | [Printable checklist](/checklists/ocr/gcse/physics/) | [All free 10-minute diagnostics](/diagnostics/)
+Related: [Study guide](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and/) | [Revision notes](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and-revision-notes/) | [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) | [Printable checklist](/checklists/ocr/gcse/physics/) | [All free short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -142,7 +142,7 @@ Related: [Study guide](/resources/ocr-gcse-physics-series-and-parallel-circuit-c
 
 - Review the [revision notes](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-series-and-parallel-circuit-calculations-and/).
 - Open the [course hub](/boards/ocr/gcse/physics/) and record progress on the [checklist](/checklists/ocr/gcse/physics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

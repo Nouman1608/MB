@@ -284,7 +284,7 @@ Present it in an order a reader can follow: the aim, the information used, the m
 
 ## More on this topic
 
-Use the [practice questions](/resources/ib-myp-mathematics-criteria-c-and-d-by-year-communicating-and-applying-practice/) to try each strand. See also [the four criteria in practice](/resources/ib-myp-mathematics-criteria-in-practice/) and the [MYP Mathematics subject guide](/resources/ib-myp-mathematics-subject-guide/). Find your gaps with the [free 10-minute diagnostics](/diagnostics/).
+Use the [practice questions](/resources/ib-myp-mathematics-criteria-c-and-d-by-year-communicating-and-applying-practice/) to try each strand. See also [the four criteria in practice](/resources/ib-myp-mathematics-criteria-in-practice/) and the [MYP Mathematics subject guide](/resources/ib-myp-mathematics-subject-guide/). Find your gaps with the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

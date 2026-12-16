@@ -48,7 +48,7 @@ Useful pages for this topic:
 - Course hub: [Cambridge IGCSE Biology](/boards/cambridge/igcse/biology/) and [printable checklist](/checklists/cambridge/igcse/biology/)
 - [Reproduction -- Revision Notes](/resources/igcse-biology-0610-reproduction-revision-notes/) for final-weeks recall
 - [Reproduction -- Practice Questions](/resources/igcse-biology-reproduction-practice/) with worked answers
-- Free 10-minute diagnostics: [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/)
+- Free short diagnostics: [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/)
 
 ## What this topic covers
 

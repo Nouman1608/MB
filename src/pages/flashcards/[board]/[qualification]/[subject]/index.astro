@@ -21,6 +21,7 @@ import { FLASHCARD_DECKS, flashcardsPath, flashcardsDataPath, deckStorageId, cod
 import { flashcardDeckTitle, boardQualificationPhrase } from '../../../../../utils/flashcards/search-title';
 import { versionForSeries } from '../../../../../data/academic/syllabus-topics';
 import EditionNotice from '../../../../../components/academic/EditionNotice.astro';
+import DeckCourseNotice from '../../../../../components/academic/DeckCourseNotice.astro';
 import { syllabusFor } from '../../../../../data/academic/syllabuses';
 import { activeOnly, academicHubPath, type Combination } from '../../../../../utils/academic';
 import { getEntry } from 'astro:content';
@@ -78,6 +79,7 @@ const topicsWithCards = version.topics.filter((t) => counts[t.slug]);
   <Section surface="white" spacing="md" labelledby="fc-topics-heading">
     <Container>
       <EditionNotice syllabuses={[syllabus]} series={deck.syllabusSeries} what="flashcard deck" class="mb-6" />
+      <DeckCourseNotice deck={deck} hubHref={hub} class="mb-6" />
       <h2 id="fc-topics-heading" class="m-0 mb-5 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{codeWord} flashcards by topic</h2>
       <ol class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {topicsWithCards.map((t) => (

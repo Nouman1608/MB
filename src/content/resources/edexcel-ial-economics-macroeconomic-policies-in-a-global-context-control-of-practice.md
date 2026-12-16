@@ -149,7 +149,7 @@ Cover each scale the question names. A policy can work nationally while harming 
 
 - Revisit the [revision notes](/resources/edexcel-ial-economics-macroeconomic-policies-in-a-global-context-control-of-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-macroeconomic-policies-in-a-global-context-control-of/).
 - Tick off the content on the [printable checklist](/checklists/edexcel/a-level/economics/) and see the [course hub](/boards/edexcel/a-level/economics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

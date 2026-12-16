@@ -154,7 +154,7 @@ These questions test supply-side policies in the OxfordAQA International AS and 
 - Go through the [study guide](/resources/oxfordaqa-a-level-economics-supply-side-policies/) again.
 - Use the [revision notes](/resources/oxfordaqa-a-level-economics-supply-side-policies-revision-notes/) for quick recall.
 - Open the [OxfordAQA Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

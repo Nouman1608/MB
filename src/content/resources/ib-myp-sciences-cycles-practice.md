@@ -185,7 +185,7 @@ List each controlled variable and say how it is controlled. Listing variables wi
 - [Cycles study guide](/resources/ib-myp-sciences-cycles/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

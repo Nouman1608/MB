@@ -39,7 +39,7 @@ Learn the ideas first in the [optical isomerism study guide](/resources/aqa-a-le
 and the [revision notes](/resources/aqa-a-level-chemistry-optical-isomerism-revision-notes/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you decide what to revise first.
+[free short diagnostics](/diagnostics/) help you decide what to revise first.
 
 **Data for this set.** Relative atomic masses: H = 1.0, C = 12.0, N = 14.0, O = 16.0. In 3D drawings, a plain
 line is a bond in the plane of the paper, ▼ marks a wedge (towards you) and ⋮ a hashed bond (away from you).
@@ -197,7 +197,7 @@ Answers must refer to equal amounts of the two enantiomers rotating plane-polari
 - [AQA A-Level Chemistry exam preparation](/resources/aqa-a-level-chemistry-exam-preparation/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

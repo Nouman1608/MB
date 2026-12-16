@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 
 These questions cover section 9.3 (Employment/unemployment), outcomes 9.3.1 to 9.3.7, of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content only. All countries and figures are invented for illustration and are not real statistics. Each answer step carries a mark in square brackets, and the bold figure at the end is the question total. Draw any diagram described before you read the answer.
 
-Links: [study guide](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility/), [revision notes](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility/), [revision notes](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility-revision-notes/), [course hub](/boards/cambridge/a-level/economics/), [checklist](/checklists/cambridge/a-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -150,7 +150,7 @@ Links: [study guide](/resources/cambridge-a-level-economics-employment-unemploym
 
 - Revisit the [revision notes](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-employment-unemployment-and-labour-mobility/).
 - Tick off outcomes on the [checklist](/checklists/cambridge/a-level/economics/) and see the [course hub](/boards/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -174,7 +174,7 @@ Use these values: C 12.0, H 1.0, N 14.0, O 16.0. Proton NMR shifts: alkyl CH abo
 
 ## More on this topic
 
-- [All free 10-minute diagnostics](/diagnostics/), to find weak topics
+- [All free short diagnostics](/diagnostics/), to find weak topics
 - [Organic synthesis revision notes](/resources/edexcel-ial-chemistry-organic-synthesis-revision-notes/) for a final recap
 - [Organic synthesis study guide](/resources/edexcel-ial-chemistry-organic-synthesis/) to relearn anything you missed
 - [Printable chemistry checklist](/checklists/edexcel/a-level/chemistry/) to tick off 20.1 to 20.5

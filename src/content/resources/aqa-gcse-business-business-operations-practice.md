@@ -159,7 +159,7 @@ Option JIT: four weekly deliveries at full price, with a delivery charge of £30
 
 - Revise with the [revision notes](/resources/aqa-gcse-business-business-operations-revision-notes/) and the [study guide](/resources/aqa-gcse-business-business-operations/).
 - Return to the [AQA GCSE Business hub](/boards/aqa/gcse/business/) and tick topics off on the [checklist](/checklists/aqa/gcse/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak areas.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak areas.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

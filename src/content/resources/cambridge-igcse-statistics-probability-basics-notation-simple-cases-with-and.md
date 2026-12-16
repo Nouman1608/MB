@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 This guide covers outcomes 7.1 to 7.4 of Topic 7 (Probability) in the Cambridge IGCSE Statistics (0479) syllabus for examination in 2027. It teaches probability notation, probabilities in simple cases (including selecting with and without replacement), the complement rule and the addition rule. The syllabus has one set of content for all candidates, so there is no tier split. The remaining Topic 7 outcomes (mutually exclusive and independent events, conditional probability and tree diagrams) are a separate unit and are not taught here.
 
-Use it with the [revision notes](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and-revision-notes/) and the [practice questions](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and-practice/). The [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/) show where this unit sits in the course. To locate your weak spots before you start, use the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and-revision-notes/) and the [practice questions](/resources/cambridge-igcse-statistics-probability-basics-notation-simple-cases-with-and-practice/). The [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/) show where this unit sits in the course. To locate your weak spots before you start, use the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

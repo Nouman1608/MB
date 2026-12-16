@@ -157,7 +157,7 @@ Data: Callisto mass 1.08 × 10²³ kg, radius 2.41 × 10⁶ m. Triton mass 2.14 
 
 - Revise with the [revision notes](/resources/ib-dp-physics-gravitational-potential-escape-speed-and-orbital-energy-revision-notes/) and the [study guide](/resources/ib-dp-physics-gravitational-potential-escape-speed-and-orbital-energy/).
 - Course hub: [IB DP Physics](/boards/ib/ib-dp/physics/). Checklist: [IB DP Physics checklist](/checklists/ib/ib-dp/physics/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

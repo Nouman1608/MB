@@ -143,7 +143,7 @@ Related: [study guide](/resources/ib-dp-physics-atomic-structure-rutherford-scat
 
 * Revise from the [revision notes](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the-revision-notes/) and re-read the [study guide](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the/).
 * Go to the [IB Physics course hub](/boards/ib/ib-dp/physics/) and tick off the [printable checklist](/checklists/ib/ib-dp/physics/).
-* Try [all free 10-minute diagnostics](/diagnostics/).
+* Try [all free short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -39,7 +39,7 @@ Learn the ideas first in the [polymers study guide](/resources/aqa-a-level-chemi
 [polymers revision notes](/resources/aqa-a-level-chemistry-polymers-revision-notes/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Addition polymer questions are in
+[free short diagnostics](/diagnostics/) show where your gaps are. Addition polymer questions are in
 the [alkenes practice questions](/resources/aqa-a-level-chemistry-alkenes-practice/). Questions 7, 9, 10
 and 12 need a calculator. Use Ar: H = 1.0, C = 12.0, N = 14.0, O = 16.0, Cl = 35.5. In formulas, C₆H₄ is
 a benzene ring joined at positions 1 and 4.
@@ -238,7 +238,7 @@ Give an advantage and a disadvantage for each method, with chemistry where relev
 - [Bonding](/resources/aqa-a-level-chemistry-bonding/)
 - [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - [Printable checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

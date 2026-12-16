@@ -224,7 +224,7 @@ Confidence is how secure households feel about jobs, future income and prices. W
 - Treating saving and borrowing as opposites for every household. Many do both.
 - Mixing up the saving ratio (a share of income) with the amount saved: in the example, Household A saves 450 at 15 per cent and B saves 24 at 2 per cent, so say which one you are using.
 
-For practice questions with worked answers use the [practice set](/resources/cambridge-o-level-economics-money-banking-and-household-spending-saving-and-practice/), take a free [10-minute diagnostic](/diagnostics/), and see the [past papers page](/resources/cambridge-o-level-economics-2281-past-papers/). Both papers allow calculators, according to the assessment overview.
+For practice questions with worked answers use the [practice set](/resources/cambridge-o-level-economics-money-banking-and-household-spending-saving-and-practice/), take a free [short diagnostic](/diagnostics/), and see the [past papers page](/resources/cambridge-o-level-economics-2281-past-papers/). Both papers allow calculators, according to the assessment overview.
 
 ## Frequently asked questions
 

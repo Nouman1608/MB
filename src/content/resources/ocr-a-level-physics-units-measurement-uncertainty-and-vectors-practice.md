@@ -167,7 +167,7 @@ Place the forces tip to tail and use the interior angle of the triangle, which i
 - [Study guide](/resources/ocr-a-level-physics-units-measurement-uncertainty-and-vectors/)
 - [OCR A Level Physics hub](/boards/ocr/a-level/physics/)
 - [Printable checklist](/checklists/ocr/a-level/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

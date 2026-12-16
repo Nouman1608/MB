@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section P2.7 (the second part of Integration) of the *OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2*: integration by parts, partial fractions and volumes of revolution. The content is part of Unit P2 (Pure Maths) in the International A-level and is not examined at International AS. For full explanations, read the [study guide](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of/), then test yourself with the [practice questions](/resources/oxfordaqa-a-level-mathematics-integration-by-parts-partial-fractions-and-volumes-of-practice/).
 
-Other links: [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/). Inspection and substitution are taught on a separate page and are not repeated here.
+Other links: [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/). Inspection and substitution are taught on a separate page and are not repeated here.
 
 ## Key results
 

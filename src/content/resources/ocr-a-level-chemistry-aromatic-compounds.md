@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 This study guide teaches section 6.1.1, Aromatic compounds, of the OCR A Level Chemistry A (H432) specification, Version 3.1 (May 2026), for first assessment in 2017. It opens Module 6, Organic chemistry and analysis, and all twelve lettered outcomes, 6.1.1(a) to (l), are taught below. According to the specification, Module 6 content is examined in component 02 (Synthesis and analytical techniques) and component 03 (Unified chemistry). PAG7 is linked to outcome 6.1.1(h).
 
-Browse other H432 units from the [OCR chemistry hub](/boards/ocr/a-level/chemistry/), mark progress against the [H432 checklist](/checklists/ocr/a-level/chemistry/), or find gaps with a [free 10-minute diagnostic](/diagnostics/).
+Browse other H432 units from the [OCR chemistry hub](/boards/ocr/a-level/chemistry/), mark progress against the [H432 checklist](/checklists/ocr/a-level/chemistry/), or find gaps with a [free short diagnostic](/diagnostics/).
 
 ## Outcomes in 6.1.1
 

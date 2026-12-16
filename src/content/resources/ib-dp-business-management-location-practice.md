@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover section 5.4 (Location) of Unit 5 in the IB *Business management guide*, first assessment 2024, at SL and HL. Learn the content from the [study guide](/resources/ib-dp-business-management-location/) and the [revision notes](/resources/ib-dp-business-management-location-revision-notes/). Other links: the [course hub](/boards/ib/ib-dp/business/), the [printable checklist](/checklists/ib/ib-dp/business/) and the [free 10-minute diagnostics](/diagnostics/). Money is in dollars. Every business is invented.
+These questions cover section 5.4 (Location) of Unit 5 in the IB *Business management guide*, first assessment 2024, at SL and HL. Learn the content from the [study guide](/resources/ib-dp-business-management-location/) and the [revision notes](/resources/ib-dp-business-management-location-revision-notes/). Other links: the [course hub](/boards/ib/ib-dp/business/), the [printable checklist](/checklists/ib/ib-dp/business/) and the [free short diagnostics](/diagnostics/). Money is in dollars. Every business is invented.
 
 ## Questions
 
@@ -129,7 +129,7 @@ These questions cover section 5.4 (Location) of Unit 5 in the IB *Business manag
 
 - Re-read the [revision notes](/resources/ib-dp-business-management-location-revision-notes/) and the [study guide](/resources/ib-dp-business-management-location/).
 - Return to the [course hub](/boards/ib/ib-dp/business/) and tick off the [printable checklist](/checklists/ib/ib-dp/business/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

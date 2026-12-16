@@ -171,7 +171,7 @@ Links: [study guide](/resources/ocr-gcse-mathematics-factorising-completing-the-
 - Re-read the [study guide](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic/) for any question you got wrong.
 - Use the [revision notes](/resources/ocr-gcse-mathematics-factorising-completing-the-square-and-algebraic-revision-notes/) for the self-test.
 - Visit the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and tick items off the [checklist](/checklists/ocr/gcse/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

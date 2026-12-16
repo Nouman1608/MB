@@ -127,7 +127,7 @@ These questions cover section 11.6 (outcomes 11.6.1 to 11.6.3) of the Cambridge 
 
 - Revise with the [revision notes](/resources/cambridge-a-level-economics-globalisation-trading-blocs-trade-creation-and-revision-notes/) and re-read the [study guide](/resources/cambridge-a-level-economics-globalisation-trading-blocs-trade-creation-and/).
 - Check your coverage on the [Cambridge A Level Economics checklist](/checklists/cambridge/a-level/economics/) and the [course hub](/boards/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take one of the [free short diagnostics](/diagnostics/) to find weak spots.
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

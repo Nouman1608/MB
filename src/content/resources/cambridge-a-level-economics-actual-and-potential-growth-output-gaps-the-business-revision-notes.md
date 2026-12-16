@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 These notes condense outcomes 9.2.1 to 9.2.4 of the Cambridge International AS & A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. Topic 9 is A Level content and is not examined at AS. For full explanations read the [study guide](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business/), then test yourself with the [practice questions](/resources/cambridge-a-level-economics-actual-and-potential-growth-output-gaps-the-business-practice/). All figures are invented for illustration.
 
-Track your coverage on the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/). If you are unsure where to start, take a [free 10-minute diagnostic](/diagnostics/).
+Track your coverage on the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/). If you are unsure where to start, take a [free short diagnostic](/diagnostics/).
 
 ## Key definitions (9.2.1 and 9.2.2)
 

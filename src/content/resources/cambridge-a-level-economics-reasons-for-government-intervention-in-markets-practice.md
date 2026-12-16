@@ -153,7 +153,7 @@ These questions cover section 3.1 of the Cambridge International AS and A Level 
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-reasons-for-government-intervention-in-markets-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-reasons-for-government-intervention-in-markets/).
 - Visit the [Cambridge A Level Economics hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

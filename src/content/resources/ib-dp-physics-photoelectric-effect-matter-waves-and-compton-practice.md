@@ -167,7 +167,7 @@ The photon model fits all three, since one photon of energy hf gives its energy 
 
 * Re-read the [revision notes](/resources/ib-dp-physics-photoelectric-effect-matter-waves-and-compton-revision-notes/) and the [study guide](/resources/ib-dp-physics-photoelectric-effect-matter-waves-and-compton/).
 * Go back to the [DP Physics hub](/boards/ib/ib-dp/physics/) and tick the topic off on the [checklist](/checklists/ib/ib-dp/physics/).
-* Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+* Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 * Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

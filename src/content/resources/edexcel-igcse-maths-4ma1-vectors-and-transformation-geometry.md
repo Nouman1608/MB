@@ -33,7 +33,7 @@ This study guide teaches topic 5, Vectors and transformation geometry, of the Pe
 
 Each tier sits two papers (1F and 2F, or 1H and 2H). Each paper lasts 2 hours, carries 100 marks and is worth 50% of the qualification. A calculator may be used on every paper, but most of this topic is exact counting on a grid, so show each step. None of the results below is on the formulae sheet.
 
-See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [10-minute diagnostics](/diagnostics/).
+See also the [revision notes](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-revision-notes/), the [practice questions](/resources/edexcel-igcse-maths-4ma1-vectors-and-transformation-geometry-practice/), the [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/), the [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) and the free [short diagnostics](/diagnostics/).
 
 ## What this topic covers
 

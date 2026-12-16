@@ -171,7 +171,7 @@ x = **366 kJ mol⁻¹** [1] **[3]**
 
 - Revise from the [revision notes](/resources/oxfordaqa-a-level-chemistry-energetics-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-chemistry-energetics/).
 - Find the topic on the [course page](/boards/oxfordaqa/a-level/chemistry/) and tick it off on the [checklist](/checklists/oxfordaqa/a-level/chemistry/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

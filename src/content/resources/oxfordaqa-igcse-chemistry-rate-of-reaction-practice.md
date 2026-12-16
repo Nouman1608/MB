@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379). 
 
 Every question here is based on the OxfordAQA International GCSE Chemistry (9202) specification, Version 6.2, for exams May/June 2018 onwards. Together they test section 3.8.1 Rate of reaction, statements a to h, and the required practical on factors affecting rate. There are no tiers. Where needed, use relative atomic masses C = 12, O = 16 and Ca = 40, and take one mole of any gas to occupy 24 dm³ at room temperature and pressure.
 
-Links: [rate of reaction study guide](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction/) · [rate of reaction revision notes](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction-revision-notes/) · [OxfordAQA chemistry hub](/boards/oxfordaqa/igcse/chemistry/) · [topic checklist](/checklists/oxfordaqa/igcse/chemistry/) · [10-minute diagnostics](/diagnostics/)
+Links: [rate of reaction study guide](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction/) · [rate of reaction revision notes](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction-revision-notes/) · [OxfordAQA chemistry hub](/boards/oxfordaqa/igcse/chemistry/) · [topic checklist](/checklists/oxfordaqa/igcse/chemistry/) · [short diagnostics](/diagnostics/)
 
 ## Questions
 
@@ -210,7 +210,7 @@ Volume = 0.0175 × 24 000 = **420 cm³** [1]
 - Re-learn topics in the [rate of reaction study guide](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction/).
 - Practise moles with the [quantitative practice set](/resources/oxfordaqa-igcse-chemistry-quantitative-practice/).
 - [Book a free trial class](/trial/).
-- Take a [free 10-minute diagnostic](/diagnostics/).
+- Take a [free short diagnostic](/diagnostics/).
 - Browse every unit from the [OxfordAQA chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and mark off rate of reaction on the [topic checklist](/checklists/oxfordaqa/igcse/chemistry/).
 
 ## Frequently asked questions

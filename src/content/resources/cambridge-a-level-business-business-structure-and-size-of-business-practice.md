@@ -138,7 +138,7 @@ These questions cover sections 1.2 (Business structure) and 1.3 (Size of busines
 - [Revision notes for sections 1.2 and 1.3](/resources/cambridge-a-level-business-business-structure-and-size-of-business-revision-notes/)
 - [Study guide for sections 1.2 and 1.3](/resources/cambridge-a-level-business-business-structure-and-size-of-business/)
 - [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and [checklist](/checklists/cambridge/a-level/business/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

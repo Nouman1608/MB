@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-Condensed recall for IB DP Physics sub-topic E.1 (Structure of the atom), from the IB *Physics guide*, first assessment 2025. The core ideas are SL and HL; parts marked HL only are the additional higher level. For full explanations and worked examples use the [study guide](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the/), and for exam-style practice the [practice questions](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the-practice/). Not sure where to start? Try the [free 10-minute diagnostics](/diagnostics/). Also see the [course hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
+Condensed recall for IB DP Physics sub-topic E.1 (Structure of the atom), from the IB *Physics guide*, first assessment 2025. The core ideas are SL and HL; parts marked HL only are the additional higher level. For full explanations and worked examples use the [study guide](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the/), and for exam-style practice the [practice questions](/resources/ib-dp-physics-atomic-structure-rutherford-scattering-spectra-and-the-practice/). Not sure where to start? Try the [free short diagnostics](/diagnostics/). Also see the [course hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
 
 Constants used below: c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, k = 8.99 × 10⁹ N m² C⁻², u = 1.66 × 10⁻²⁷ kg and m(electron) = 9.11 × 10⁻³¹ kg.
 

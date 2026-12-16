@@ -181,7 +181,7 @@ Learn the methods first in the [matrices and eigenvalues study guide](/resources
 - See the whole course on the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Tick off topics with the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Read [AI exam preparation](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/) for paper-by-paper advice.
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -238,7 +238,7 @@ connection.
   [Sharing the planet practice questions](/resources/ib-dp-language-b-sharing-the-planet-practice/)
 - [Language B course hub](/boards/ib/ib-dp/language-b/)
 - [Printable Language B checklist](/checklists/ib/ib-dp/language-b/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

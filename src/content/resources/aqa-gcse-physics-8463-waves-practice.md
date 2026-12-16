@@ -199,7 +199,7 @@ Learn the content first in the [study guide](/resources/aqa-gcse-physics-8463-wa
 - [Magnetism and electromagnetism practice questions](/resources/aqa-gcse-physics-8463-magnetism-and-electromagnetism-practice/)
 - [AQA GCSE Physics course hub](/boards/aqa/gcse/physics/)
 - [Printable checklist](/checklists/aqa/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

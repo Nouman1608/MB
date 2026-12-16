@@ -27,7 +27,7 @@ This guide follows the Pearson Edexcel International GCSE Economics (4EC1) speci
 
 All figures below are invented and illustrative. They describe a made-up Country A and a made-up tile market, not real statistics.
 
-Useful links: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/), [revision notes](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-practice/), [the current account](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments/), [demand, supply and equilibrium](/resources/edexcel-igcse-economics-demand-supply-and-market-equilibrium/) and the [free 10-minute diagnostics](/diagnostics/).
+Useful links: [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/), [printable checklist](/checklists/edexcel/igcse/economics/), [revision notes](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-revision-notes/), [practice questions](/resources/edexcel-igcse-economics-free-trade-protectionism-and-tariff-quota-and-subsidy-practice/), [the current account](/resources/edexcel-igcse-economics-the-current-account-of-the-balance-of-payments/), [demand, supply and equilibrium](/resources/edexcel-igcse-economics-demand-supply-and-market-equilibrium/) and the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

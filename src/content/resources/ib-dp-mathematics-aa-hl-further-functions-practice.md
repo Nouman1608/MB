@@ -176,7 +176,7 @@ f(f(x)) = 17x/17 = x [1].
 - Re-read any section of the [further functions study guide](/resources/ib-dp-mathematics-aa-hl-further-functions/) where you lost marks.
 - See the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/) and the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
 - Read the [exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/) for paper strategy.
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

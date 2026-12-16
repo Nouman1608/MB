@@ -147,7 +147,7 @@ These questions cover the second part of *Trade policies and negotiations* in th
 
 - Review the [revision notes](/resources/ocr-a-level-economics-economic-integration-the-eu-and-the-wto-revision-notes/) and the [study guide](/resources/ocr-a-level-economics-economic-integration-the-eu-and-the-wto/).
 - See the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

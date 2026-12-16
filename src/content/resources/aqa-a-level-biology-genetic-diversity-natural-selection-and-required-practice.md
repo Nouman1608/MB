@@ -179,7 +179,7 @@ These questions cover AQA A-level Biology (7402) section 3.4.4, *Genetic diversi
 - Revision notes: [revision notes](/resources/aqa-a-level-biology-genetic-diversity-natural-selection-and-required-revision-notes/)
 - Study guide: [study guide](/resources/aqa-a-level-biology-genetic-diversity-natural-selection-and-required/)
 - [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and [printable checklist](/checklists/aqa/a-level/biology/)
-- All free 10-minute diagnostics: [diagnostics](/diagnostics/)
+- All free short diagnostics: [diagnostics](/diagnostics/)
 - Book a free trial class: [trial](/trial/)
 
 ## Frequently asked questions

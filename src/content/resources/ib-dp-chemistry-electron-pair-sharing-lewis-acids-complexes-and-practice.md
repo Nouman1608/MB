@@ -173,7 +173,7 @@ Where a question asks you to describe a mechanism in words, say where each curly
 - [Electron-pair sharing study guide](/resources/ib-dp-chemistry-electron-pair-sharing-lewis-acids-complexes-and/)
 - [All DP Chemistry units on the hub](/boards/ib/ib-dp/chemistry/)
 - [DP Chemistry checklist](/checklists/ib/ib-dp/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

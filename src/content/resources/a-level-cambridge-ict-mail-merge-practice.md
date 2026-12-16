@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 18, Mail merge** (section 18.1) of the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3). It is **A Level only** content. The syllabus bases Paper 3 (Advanced Theory) questions on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21, so mail merge can appear in both. Every question can be answered on paper, and the arithmetic works by hand (calculators are not allowed in Paper 3).
 
-Learn the content first in the [mail merge study guide](/resources/a-level-cambridge-ict-mail-merge/) and the [mail merge revision notes](/resources/a-level-cambridge-ict-mail-merge-revision-notes/). Course hub: [Cambridge A Level IT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [mail merge study guide](/resources/a-level-cambridge-ict-mail-merge/) and the [mail merge revision notes](/resources/a-level-cambridge-ict-mail-merge-revision-notes/). Course hub: [Cambridge A Level IT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 Answers show one acceptable set of points, with a [1] per creditworthy point. This is indicative marking, not an official mark scheme.
 
@@ -159,7 +159,7 @@ Answers show one acceptable set of points, with a [1] per creditworthy point. Th
 - [Mail merge revision notes](/resources/a-level-cambridge-ict-mail-merge-revision-notes/)
 - [Mail merge study guide](/resources/a-level-cambridge-ict-mail-merge/)
 - [Cambridge A Level IT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

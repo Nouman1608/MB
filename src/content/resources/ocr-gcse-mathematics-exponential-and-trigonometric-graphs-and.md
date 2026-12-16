@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 This guide is written for OCR GCSE (9-1) Mathematics J560, using the specification Version 2.1 (August 2026). It covers statements 7.01b (plotting exponential graphs), 7.01d (exponential functions), 7.01e (trigonometric functions) and 7.03a (translations and reflections of curves). **All of it is Higher tier only.** It sits in column 3 of the specification, so Foundation tier candidates are not assessed on it. Function notation is not required for 7.03a, so this guide talks about "the graph of y = ..." throughout.
 
-Related pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [revision notes](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-revision-notes/) and the [practice questions](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-practice/). To find your weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [printable checklist](/checklists/ocr/gcse/mathematics/), the [revision notes](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-revision-notes/) and the [practice questions](/resources/ocr-gcse-mathematics-exponential-and-trigonometric-graphs-and-practice/). To find your weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

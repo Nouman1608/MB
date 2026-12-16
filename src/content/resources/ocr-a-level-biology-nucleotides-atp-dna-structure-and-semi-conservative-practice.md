@@ -141,7 +141,7 @@ These questions follow the OCR *A Level Biology A* specification (H420, Version 
 
 - Re-read the [revision notes](/resources/ocr-a-level-biology-nucleotides-atp-dna-structure-and-semi-conservative-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-nucleotides-atp-dna-structure-and-semi-conservative/).
 - Tick off outcomes on the [printable checklist](/checklists/ocr/a-level/biology/) and visit the [course hub](/boards/ocr/a-level/biology/).
-- Take [all free 10-minute diagnostics](/diagnostics/).
+- Take [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

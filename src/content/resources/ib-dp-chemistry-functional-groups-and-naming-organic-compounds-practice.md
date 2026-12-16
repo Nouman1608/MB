@@ -183,7 +183,7 @@ D: HOCH₂CH₂CH₂CH=CHCH₃
 - [Structure 3.2 revision notes](/resources/ib-dp-chemistry-functional-groups-and-naming-organic-compounds-revision-notes/) for a final read-through
 - [Structure 3.2 study guide](/resources/ib-dp-chemistry-functional-groups-and-naming-organic-compounds/) for the full explanations
 - The [IB DP chemistry course hub](/boards/ib/ib-dp/chemistry/) and the [printable checklist](/checklists/ib/ib-dp/chemistry/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

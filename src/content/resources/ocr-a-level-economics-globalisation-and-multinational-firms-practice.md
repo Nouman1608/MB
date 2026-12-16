@@ -131,7 +131,7 @@ Evaluation (up to 3): outcomes depend on starting position and institutions [1];
 - Re-read the [study guide](/resources/ocr-a-level-economics-globalisation-and-multinational-firms/) for any weak area.
 - Use the [revision notes](/resources/ocr-a-level-economics-globalisation-and-multinational-firms-revision-notes/) for a final check.
 - Visit the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

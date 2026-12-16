@@ -134,7 +134,7 @@ They cover section 3.3.4 of OxfordAQA International AS and A-level Business (972
 - Course hub: [OxfordAQA A-level Business](/boards/oxfordaqa/a-level/business/)
 - Tick off topics: [printable checklist](/checklists/oxfordaqa/a-level/business/)
 - Exam skills: [preparing for the Business exams](/resources/oxfordaqa-a-level-business-exam-preparation/)
-- Spot weak areas: [all free 10-minute diagnostics](/diagnostics/)
+- Spot weak areas: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

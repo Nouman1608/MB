@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section 5.1 of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: the mean, median, mode and modal class, calculated or estimated from a set of numbers, an ungrouped frequency distribution or a grouped frequency distribution, and the choice of the appropriate average. Full explanations and longer worked examples are in the [study guide](/resources/cambridge-o-level-statistics-averages-mean-median-mode-and-modal-class/). For exam-style questions, use the [practice questions](/resources/cambridge-o-level-statistics-averages-mean-median-mode-and-modal-class-practice/).
 
-Other links: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/), [formation of frequency distributions](/resources/cambridge-o-level-statistics-frequency-distributions/) for class limits and boundaries, and the [free 10-minute diagnostics](/diagnostics/).
+Other links: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/), [formation of frequency distributions](/resources/cambridge-o-level-statistics-frequency-distributions/) for class limits and boundaries, and the [free short diagnostics](/diagnostics/).
 
 ## Definitions
 

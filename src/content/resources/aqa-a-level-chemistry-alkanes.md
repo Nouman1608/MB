@@ -35,7 +35,7 @@ For quick recall, use the [alkanes revision notes](/resources/aqa-a-level-chemis
 To test yourself, try the [alkanes practice questions](/resources/aqa-a-level-chemistry-alkanes-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Van der Waals forces are taught in
+[free short diagnostics](/diagnostics/) show where your gaps are. Van der Waals forces are taught in
 [bonding](/resources/aqa-a-level-chemistry-bonding/), and enthalpy of combustion in
 [energetics](/resources/aqa-a-level-chemistry-energetics/).
 

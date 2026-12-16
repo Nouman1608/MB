@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover topic 2.6 Trends in macroeconomic indicators, in Economic policy objectives, Component 02, Macroeconomics, of the OCR *AS Level Economics (H060)* specification, Version 3.0 (June 2026). All countries and data are invented. Use the [study guide](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators/) and the [revision notes](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators-revision-notes/). See the [OCR AS Economics hub](/boards/ocr/as-level/economics/), the [printable checklist](/checklists/ocr/as-level/economics/) and the [free 10-minute diagnostics](/diagnostics/).
+These questions cover topic 2.6 Trends in macroeconomic indicators, in Economic policy objectives, Component 02, Macroeconomics, of the OCR *AS Level Economics (H060)* specification, Version 3.0 (June 2026). All countries and data are invented. Use the [study guide](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators/) and the [revision notes](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators-revision-notes/). See the [OCR AS Economics hub](/boards/ocr/as-level/economics/), the [printable checklist](/checklists/ocr/as-level/economics/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -184,7 +184,7 @@ Use the same years, definitions and units, quote figures from the data, prefer p
 
 - Revise with the [revision notes](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators-revision-notes/) and the [study guide](/resources/ocr-as-level-economics-trends-in-macroeconomic-indicators/).
 - Check progress against the [OCR AS Economics hub](/boards/ocr/as-level/economics/) and the [printable checklist](/checklists/ocr/as-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

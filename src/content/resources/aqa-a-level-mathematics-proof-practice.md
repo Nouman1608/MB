@@ -159,7 +159,7 @@ The final sentence restates exactly what has been proved. Stopping at an express
 - Recap the methods: [Proof revision notes](/resources/aqa-a-level-mathematics-proof-revision-notes/).
 - Full explanations and worked proofs: [Proof study guide](/resources/aqa-a-level-mathematics-proof/).
 - [AQA A-level Mathematics hub](/boards/aqa/a-level/mathematics/) and [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

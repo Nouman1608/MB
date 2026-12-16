@@ -162,7 +162,7 @@ Common slips include saying a price change shifts the supply curve, drawing a ta
 
 - Revise with the [revision notes](/resources/ib-dp-economics-supply-revision-notes/) or reread the [study guide](/resources/ib-dp-economics-supply/).
 - See the [IB DP Economics hub](/boards/ib/ib-dp/economics/) and the [printable checklist](/checklists/ib/ib-dp/economics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/).
+- Take one of the free [short diagnostics](/diagnostics/).
 - Book a free [trial class](/trial/).
 
 ## Official syllabus

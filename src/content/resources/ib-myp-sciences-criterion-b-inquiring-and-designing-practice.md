@@ -145,7 +145,7 @@ The descriptors ask for appropriate materials and equipment. Sizes and ranges sh
 - [Criterion B study guide](/resources/ib-myp-sciences-criterion-b-inquiring-and-designing/)
 - [IB MYP Sciences course hub](/boards/ib/ib-myp/myp-sciences/)
 - [Printable MYP Sciences checklist](/checklists/ib/ib-myp/myp-sciences/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -38,7 +38,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These notes condense topic 1.4, Introduction to costing, of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Accounting (XAC11/YAC11) specification, Issue 2, September 2018. They cover outcomes 1.4.1 to 1.4.13, all Unit 1 (The Accounting System and Costing) content, so this is International AS material that also counts towards the full International A Level. For full explanations and longer worked examples, use the [Introduction to costing study guide](/resources/edexcel-ial-accounting-introduction-to-costing/). All money amounts are in dollars.
 
-Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Practice: [costing practice questions](/resources/edexcel-ial-accounting-introduction-to-costing-practice/). Free [10-minute diagnostics](/diagnostics/).
+Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/). Checklist: [YAC11 topic checklist](/checklists/edexcel/a-level/accounting/). Practice: [costing practice questions](/resources/edexcel-ial-accounting-introduction-to-costing-practice/). Free [short diagnostics](/diagnostics/).
 
 ## 1. Inventory valuation (1.4.1 to 1.4.3)
 

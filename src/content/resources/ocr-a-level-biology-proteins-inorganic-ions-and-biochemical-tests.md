@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This guide follows the OCR A Level Biology A specification (H420), Version 4.1 (April 2026), for first assessment in 2025. It covers module 2.1.2 Biological molecules, statements (k) to (s): amino acids, peptide bonds, protein structure, globular and fibrous proteins, inorganic ions, the biochemical tests, colorimetry and chromatography. Water, carbohydrates and lipids (statements (a) to (j)) are taught in separate pages.
 
-Use it with the [revision notes](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-revision-notes/) and the [practice questions](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-practice/). Course links: [OCR A Level Biology hub](/boards/ocr/a-level/biology/), [printable checklist](/checklists/ocr/a-level/biology/), [Foundations in Biology study guide](/resources/ocr-a-level-biology-foundations-in-biology/) and [all free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-revision-notes/) and the [practice questions](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-practice/). Course links: [OCR A Level Biology hub](/boards/ocr/a-level/biology/), [printable checklist](/checklists/ocr/a-level/biology/), [Foundations in Biology study guide](/resources/ocr-a-level-biology-foundations-in-biology/) and [all free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

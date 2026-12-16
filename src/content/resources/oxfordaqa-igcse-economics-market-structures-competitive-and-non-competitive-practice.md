@@ -148,7 +148,7 @@ These questions cover sections 3.1.5.1 to 3.1.5.3 of the OxfordAQA International
 - Re-read the [revision notes](/resources/oxfordaqa-igcse-economics-market-structures-competitive-and-non-competitive-revision-notes/) for the chains of reasoning.
 - Review the [study guide](/resources/oxfordaqa-igcse-economics-market-structures-competitive-and-non-competitive/) examples again.
 - Return to the [course hub](/boards/oxfordaqa/igcse/economics/) and tick off the [checklist](/checklists/oxfordaqa/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

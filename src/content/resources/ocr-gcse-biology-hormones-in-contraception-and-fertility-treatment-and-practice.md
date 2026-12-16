@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements B3.2e to B3.2i of module B3.2 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions labelled Higher Tier only draw on B3.2f, B3.2i, or the gibberellin and ethene part of B3.2h, which are in bold in the specification. The others suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and/) or the [revision notes](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [free 10-minute diagnostics](/diagnostics/).
+These questions cover statements B3.2e to B3.2i of module B3.2 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. Questions labelled Higher Tier only draw on B3.2f, B3.2i, or the gibberellin and ethene part of B3.2h, which are in bold in the specification. The others suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and/) or the [revision notes](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -153,7 +153,7 @@ These questions cover statements B3.2e to B3.2i of module B3.2 in OCR GCSE (9-1)
 
 - Check the key points in the [revision notes](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-biology-hormones-in-contraception-and-fertility-treatment-and/).
 - Tick off statements on the [printable checklist](/checklists/ocr/gcse/biology/) and see the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Try the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) for help with any question here.
 
 ## Frequently asked questions

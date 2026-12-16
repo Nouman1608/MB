@@ -37,7 +37,7 @@ any content and any practical skill. For full explanations and worked examples, 
 Test yourself afterwards with the [practice questions](/resources/aqa-a-level-chemistry-carboxylic-acids-and-derivatives-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), and the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every point. The
-[free 10-minute diagnostics](/diagnostics/) show which topics to revise first.
+[free short diagnostics](/diagnostics/) show which topics to revise first.
 
 ## 3.3.9.1 Carboxylic acids and esters
 

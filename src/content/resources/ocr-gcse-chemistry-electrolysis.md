@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 This guide covers sub-topic **C3.4 Electrolysis** from the J248 specification for OCR GCSE (9–1) Chemistry A (Gateway Science), Version 4.0 (August 2026), where it belongs to Topic C3 Chemical reactions. It teaches learning outcomes C3.4a to C3.4e, the mathematical learning outcome CM3.4i and the practical suggestions tied to PAG C2. The half equations in C3.4d are printed in bold and are Higher Tier only; the rest of C3.4 applies to Foundation and Higher candidates alike. The assessment overview places Topic C3 in Paper 1 (Foundation Tier) and Paper 3 (Higher Tier).
 
-After this guide, the [Electrolysis revision notes](/resources/ocr-gcse-chemistry-electrolysis-revision-notes/) give a shorter version for the final weeks and the [Electrolysis practice questions](/resources/ocr-gcse-chemistry-electrolysis-practice/) test it. Every J248 topic is listed on the [J248 course hub](/boards/ocr/gcse/chemistry/), and the [statement-by-statement checklist](/checklists/ocr/gcse/chemistry/) has every C3.4 point ready to tick. To find your weakest areas of chemistry, try a free [10-minute diagnostic](/diagnostics/). Electrolysis builds on ionic bonding, so the [OCR bonding guide](/resources/ocr-gcse-chemistry-bonding/) is worth a look first if ions feel shaky.
+After this guide, the [Electrolysis revision notes](/resources/ocr-gcse-chemistry-electrolysis-revision-notes/) give a shorter version for the final weeks and the [Electrolysis practice questions](/resources/ocr-gcse-chemistry-electrolysis-practice/) test it. Every J248 topic is listed on the [J248 course hub](/boards/ocr/gcse/chemistry/), and the [statement-by-statement checklist](/checklists/ocr/gcse/chemistry/) has every C3.4 point ready to tick. To find your weakest areas of chemistry, try a free [short diagnostic](/diagnostics/). Electrolysis builds on ionic bonding, so the [OCR bonding guide](/resources/ocr-gcse-chemistry-bonding/) is worth a look first if ions feel shaky.
 
 ## The C3.4 outcomes at a glance
 
@@ -282,7 +282,7 @@ For reliable masses, rinse each electrode gently with distilled water, dry it fu
 - Condense the content with the [Electrolysis revision notes](/resources/ocr-gcse-chemistry-electrolysis-revision-notes/).
 - Test yourself with the [Electrolysis practice questions](/resources/ocr-gcse-chemistry-electrolysis-practice/).
 - Revisit formulae, ions and balancing in the [Introducing chemical reactions guide](/resources/ocr-gcse-chemistry-introducing-chemical-reactions/).
-- Once C3.4 feels secure, tick it off on your [checklist](/checklists/ocr/gcse/chemistry/), then check yourself with a [10-minute diagnostic](/diagnostics/).
+- Once C3.4 feels secure, tick it off on your [checklist](/checklists/ocr/gcse/chemistry/), then check yourself with a [short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

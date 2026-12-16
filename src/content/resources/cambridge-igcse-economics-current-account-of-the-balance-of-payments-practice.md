@@ -139,7 +139,7 @@ This set covers sections 6.4.1 to 6.4.4 of the Cambridge IGCSE Economics 0455 sy
 
 - Revise with the [revision notes](/resources/cambridge-igcse-economics-current-account-of-the-balance-of-payments-revision-notes/) and re-read the [study guide](/resources/cambridge-igcse-economics-current-account-of-the-balance-of-payments/).
 - Tick off the topic on the [printable checklist](/checklists/cambridge/igcse/economics/) and see the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

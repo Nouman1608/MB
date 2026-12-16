@@ -96,7 +96,7 @@ const checklistHref = checklistVersion && checklistVersion.status === 'current'
 // otherwise produce a real count here with no page to link to, a
 // broken link caught by audit-internal-links.mjs during verification.
 const practiceCount = syllabus && isFlagshipCode(syllabus.code) ? practiceQuestionsForCode(syllabus.code).length : 0;
-// D-319: link the free 10-minute diagnostic(s) for this syllabus, when any exist.
+// D-319: link the free diagnostic(s) for this syllabus, when any exist.
 const hubDiagnostics = syllabus && practiceCount > 0 ? diagnosticsForCode(syllabus.code) : [];
 // D-444: the course's flashcard deck, when one exists, and per-topic links into it.
 const hubDeck = deckFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
@@ -763,7 +763,7 @@ const jsonLd = [
           <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free practice questions?</dt><dd class="m-0 mt-1 text-ink">Yes — <a href={`/practice/${syllabus!.code}/`} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{practiceCount} self-check questions</a></dd></div>
         )}
         {hubDiagnostics.length > 0 && (
-          <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free 10-minute diagnostic?</dt><dd class="m-0 mt-1 text-ink">Yes — {hubDiagnostics.map((d, i) => <>{i > 0 && ' · '}<a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.scopeLabel}</a></>)}</dd></div>
+          <div class="m-0"><dt class="m-0 mb-label text-teal-700">Free diagnostic?</dt><dd class="m-0 mt-1 text-ink">Yes — {hubDiagnostics.map((d, i) => <>{i > 0 && ' · '}<a href={diagnosticPath(d)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.scopeLabel}</a> (about {d.minutes} minutes)</>)}</dd></div>
         )}
       </dl>
       <p class="m-0 mt-6 text-label text-ink-mute">

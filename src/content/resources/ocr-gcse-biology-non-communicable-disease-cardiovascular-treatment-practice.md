@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements B6.3r to B6.3u of module B6.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. None of these statements is in bold, so all questions suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment/) or the [revision notes](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [all free 10-minute diagnostics](/diagnostics/).
+These questions cover statements B6.3r to B6.3u of module B6.3 in OCR GCSE (9-1) Gateway Science Biology A (J247), specification Version 4.0 (August 2026), for first assessment in 2018. None of these statements is in bold, so all questions suit both tiers. Learn the content from the [study guide](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment/) or the [revision notes](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment-revision-notes/). Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) | [checklist](/checklists/ocr/gcse/biology/) | [all free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -168,7 +168,7 @@ These questions cover statements B6.3r to B6.3u of module B6.3 in OCR GCSE (9-1)
 - Revise with the [revision notes](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment-revision-notes/).
 - Go back to the [study guide](/resources/ocr-gcse-biology-non-communicable-disease-cardiovascular-treatment/).
 - Visit the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

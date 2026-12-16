@@ -183,7 +183,7 @@ Use a dashed boundary for a strict inequality (< or >) and a solid boundary for 
 - Review the [revision notes](/resources/ocr-a-level-mathematics-indices-surds-simultaneous-equations-quadratics-and-revision-notes/) for any method you missed.
 - Reread the [study guide](/resources/ocr-a-level-mathematics-indices-surds-simultaneous-equations-quadratics-and/) for the worked examples.
 - Return to the [course hub](/boards/ocr/a-level/mathematics/) and tick off the [checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/) to find the next weak area.
+- Take one of our [free short diagnostics](/diagnostics/) to find the next weak area.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

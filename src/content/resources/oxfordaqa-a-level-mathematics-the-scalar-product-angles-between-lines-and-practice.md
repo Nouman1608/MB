@@ -171,7 +171,7 @@ Area = ½ × BC × AD = ½ × 9 × 6 = **27** [1] **[2]**
 - Re-read the [study guide](/resources/oxfordaqa-a-level-mathematics-the-scalar-product-angles-between-lines-and/) for any question you missed.
 - Condense your learning with the [revision notes](/resources/oxfordaqa-a-level-mathematics-the-scalar-product-angles-between-lines-and-revision-notes/).
 - Visit the [course hub](/boards/oxfordaqa/a-level/mathematics/) and tick items off the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

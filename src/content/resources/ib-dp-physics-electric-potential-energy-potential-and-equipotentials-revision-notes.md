@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379)."
 ---
 
-These notes condense the additional higher level (AHL) part of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). All of it is HL only. Read the [study guide](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials/); to test yourself, use the [practice questions](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-practice/). Check what you already know with the [free 10-minute diagnostics](/diagnostics/).
+These notes condense the additional higher level (AHL) part of sub-topic D.2, Electric and magnetic fields, from the IB *Physics guide* (first assessment 2025). All of it is HL only. Read the [study guide](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials/); to test yourself, use the [practice questions](/resources/ib-dp-physics-electric-potential-energy-potential-and-equipotentials-practice/). Check what you already know with the [free short diagnostics](/diagnostics/).
 
 Related: the [course hub](/boards/ib/ib-dp/physics/), the [printable checklist](/checklists/ib/ib-dp/physics/) and the [syllabus guide](/resources/ib-dp-physics-syllabus-guide/). Constants in the examples are given as data: k = 8.99 × 10⁹ N m² C⁻², e = 1.60 × 10⁻¹⁹ C.
 

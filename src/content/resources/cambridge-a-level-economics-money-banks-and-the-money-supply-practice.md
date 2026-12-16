@@ -159,7 +159,7 @@ Not automatically. The inflow raises the money supply when the central bank inte
 
 - Re-read the [study guide](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply/) for any part you got wrong.
 - Use the [revision notes](/resources/cambridge-a-level-economics-money-banks-and-the-money-supply-revision-notes/) for recall.
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Visit the [course hub](/boards/cambridge/a-level/economics/) and [checklist](/checklists/cambridge/a-level/economics/).
 - [Book a free trial class](/trial/).
 

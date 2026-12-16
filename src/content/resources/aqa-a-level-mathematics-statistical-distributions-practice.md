@@ -42,7 +42,7 @@ and the
 [Statistical distributions revision notes](/resources/aqa-a-level-mathematics-statistical-distributions-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) show where this topic fits, and the free
-[10-minute diagnostics](/diagnostics/) help you find weak spots.
+[short diagnostics](/diagnostics/) help you find weak spots.
 
 ## Questions
 
@@ -226,7 +226,7 @@ Section N: Statistical distributions (N1 to N3) of AQA 7357 is listed as Paper 3
 - Review sampling in the [Statistical sampling practice questions](/resources/aqa-a-level-mathematics-statistical-sampling-practice/).
 - See every topic on the [7357 course hub](/boards/aqa/a-level/mathematics/).
 - Tick off outcomes on the [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

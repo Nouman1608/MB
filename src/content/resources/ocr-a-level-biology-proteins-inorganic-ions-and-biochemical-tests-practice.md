@@ -127,7 +127,7 @@ These questions follow the OCR A Level Biology A specification (H420), Version 4
 * [Revision notes](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-revision-notes/)
 * [Study guide](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests/)
 * [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and [printable checklist](/checklists/ocr/a-level/biology/)
-* [All free 10-minute diagnostics](/diagnostics/)
+* [All free short diagnostics](/diagnostics/)
 * [Book a free trial class](/trial/)
 
 ## Frequently asked questions

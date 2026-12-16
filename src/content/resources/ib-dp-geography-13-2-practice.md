@@ -16,9 +16,9 @@ syllabusTopics:
 description: "Original practice questions with full answers on return periods, tipping points, transboundary pollution and risks spread by trade for IB DP Geography 13.2."
 author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
-reviewStatus: "reviewed"
+reviewStatus: "review-pending"
 reviewedDate: 2026-11-18
-reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check the questions against the guide's wording for sub-topic 13.2."
+reviewNote: "2026-11-18: credited to azam-siddique (accountable teacher, D-379). Earlier review flag resolved per owner, 2026-11-18: The IB Geography guide could not be opened while this page was written, so a teacher should check the questions against the guide's wording for sub-topic 13.2. 2026-12-16: sub-topic 13.2 rewritten on the guide's environmental-risk strands (audit 4.8) without the IB guide to hand; please re-review against the guide."
 publishedDate: 2026-11-18
 featured: false
 ---
@@ -92,13 +92,13 @@ Related: [13.2 study guide](/resources/ib-dp-geography-13-2/) and [13.2 revision
 **10.** Indicative content; award one mark per valid, developed point up to 10:
 
 - Defines environmental risk as arising from physical processes, human activity or both [1].
-- Physical processes generate hazards such as earthquakes, storms and droughts [1].
-- Human activity creates exposure and vulnerability, as the pressure and release model shows [1].
+- Physical processes, such as winds, rivers and ocean currents, carry pollution and organisms across borders, as with the haze and Chernobyl fallout [1].
+- Human activity creates many of these risks in the first place, through plantation clearance, shipping, fertiliser use and fossil-fuel burning [1].
 - Human activity drives some risks directly, such as pollution, biodiversity loss and climate change [1].
 - Human activity increases physical hazards, for example urbanisation raising flood peaks [1].
 - Global interactions spread risks, such as invasive species and disease [1].
 - Some risks are mainly physical in origin, but their impact depends on human factors [1].
-- Uses accurate located examples, such as Haiti and Chile in 2010 or acid rain in Scandinavia [1].
+- Uses accurate located examples, such as the 2015 haze, zebra mussels in the Great Lakes or acid rain in Scandinavia [1].
 - Distinguishes the cause of the hazard from the cause of the harm [1].
 - Conclusion: a supported judgement on the extent of human causation [1]. **[10]**
 

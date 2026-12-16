@@ -142,7 +142,7 @@ These questions test outcomes 7.7.1 to 7.7.5 in the Cambridge International AS &
 - Review the [revision notes](/resources/cambridge-a-level-economics-growth-and-survival-of-firms-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-growth-and-survival-of-firms/).
 - Return to the [course hub](/boards/cambridge/a-level/economics/) and the [printable checklist](/checklists/cambridge/a-level/economics/).
 - For wider microeconomics, work through the [price system practice set](/resources/a-level-economics-price-system-practice/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/), which are all free.
+- Take one of the [free short diagnostics](/diagnostics/), which are all free.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

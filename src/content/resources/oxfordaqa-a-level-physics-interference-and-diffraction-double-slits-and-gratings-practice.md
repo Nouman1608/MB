@@ -36,7 +36,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These questions cover sections 3.5.6 (Interference) and 3.5.7 (Diffraction) of the OxfordAQA International AS and A-level Physics (9630) specification, Version 4.4. The content is shared International AS and A-level. Use these data where needed: speed of electromagnetic waves in air 3.00 × 10⁸ m s⁻¹; speed of sound in air 340 m s⁻¹.
 
-Read the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings/) first if needed, and use the [revision notes](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-revision-notes/) for recall. Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). For a quick check of where you stand, try the free [10-minute diagnostics](/diagnostics/).
+Read the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings/) first if needed, and use the [revision notes](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-revision-notes/) for recall. Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/). For a quick check of where you stand, try the free [short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -183,7 +183,7 @@ Read the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-dif
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-physics-interference-and-diffraction-double-slits-and-gratings/).
 - Course pages: [physics hub](/boards/oxfordaqa/a-level/physics/) and [checklist](/checklists/oxfordaqa/a-level/physics/).
-- Take the free [10-minute diagnostics](/diagnostics/) to find weak topics.
+- Take the free [short diagnostics](/diagnostics/) to find weak topics.
 - [Book a free trial class](/trial/) for help with anything unclear.
 
 ## Frequently asked questions

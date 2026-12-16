@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level Mathematics specification (YMA01), Issue 3, April 2019, M1 topics 4.3, 5.1, 5.2, 5.3 and 6.1. The specification lists M1 as an optional unit for IAS and IAL Mathematics and Further Mathematics. Use g = 9.8 m s⁻² and give decimal answers to 3 significant figures unless a question says otherwise.
 
-Start with the [study guide](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and/) and [revision notes](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and-revision-notes/) if a topic is new. See also the [course hub](/boards/edexcel/a-level/mathematics/), [printable checklist](/checklists/edexcel/a-level/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+Start with the [study guide](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and/) and [revision notes](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and-revision-notes/) if a topic is new. See also the [course hub](/boards/edexcel/a-level/mathematics/), [printable checklist](/checklists/edexcel/a-level/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -163,7 +163,7 @@ Use the perpendicular distance from the pivot to the line of action of the force
 - Review the [revision notes](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and-revision-notes/) for the key results and methods.
 - Reread the [study guide](/resources/edexcel-ial-mathematics-momentum-and-impulse-equilibrium-of-a-particle-and/) for the worked examples behind each topic.
 - Return to the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/) and tick topics on the [checklist](/checklists/edexcel/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find the next gap.
+- Take one of the [free short diagnostics](/diagnostics/) to find the next gap.
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Official syllabus

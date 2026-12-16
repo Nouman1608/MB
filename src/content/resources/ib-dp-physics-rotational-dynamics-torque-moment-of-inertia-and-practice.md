@@ -145,7 +145,7 @@ Read the [study guide](/resources/ib-dp-physics-rotational-dynamics-torque-momen
 
 - Review the [revision notes](/resources/ib-dp-physics-rotational-dynamics-torque-moment-of-inertia-and-revision-notes/) and the [study guide](/resources/ib-dp-physics-rotational-dynamics-torque-moment-of-inertia-and/).
 - Return to the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Try the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -241,7 +241,7 @@ Boron melts at 2076 °C and nitrogen at −210 °C, a gap of 2286 °C. Boron is 
 
 - Condensed tables and a self-test: [Periodicity revision notes](/resources/ocr-a-level-chemistry-periodicity-revision-notes/)
 - Original questions with marked answers: [Periodicity practice questions](/resources/ocr-a-level-chemistry-periodicity-practice/)
-- Find gaps across the course: [all free 10-minute diagnostics](/diagnostics/)
+- Find gaps across the course: [all free short diagnostics](/diagnostics/)
 
 ## Frequently asked questions
 

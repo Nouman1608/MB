@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These are quick-recall notes for the working scientifically section (5e) of the OCR GCSE (9-1) Gateway Science Biology A (J247) specification, Version 4.0 (August 2026): practical skills 2a to 2d plus statements 1.2, 1.3 and 1.4 as used in the Topic B7 practicals. None of it is marked Higher Tier only. The [study guide](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting/) has the full explanations and longer worked examples.
 
-Links: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/), [practice questions](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting-practice/), [PAG 1 to 4 guide](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and/), [PAG 5 to 8 guide](/resources/ocr-gcse-biology-practical-skills-ii-photosynthesis-physiology/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/), [printable checklist](/checklists/ocr/gcse/biology/), [practice questions](/resources/ocr-gcse-biology-working-scientifically-planning-recording-presenting-practice/), [PAG 1 to 4 guide](/resources/ocr-gcse-biology-practical-skills-i-microscopy-food-tests-sampling-and/), [PAG 5 to 8 guide](/resources/ocr-gcse-biology-practical-skills-ii-photosynthesis-physiology/) and the [free short diagnostics](/diagnostics/).
 
 ## The cycle in one line
 

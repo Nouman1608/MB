@@ -150,7 +150,7 @@ These questions cover learning outcomes 5.1.2(c) to 5.1.2(f) of the OCR A Level 
 
 - Revisit the [revision notes](/resources/ocr-a-level-biology-the-kidney-osmoregulation-and-renal-failure-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-the-kidney-osmoregulation-and-renal-failure/).
 - Tick off outcomes on the [printable checklist](/checklists/ocr/a-level/biology/) and see the [course hub](/boards/ocr/a-level/biology/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -186,7 +186,7 @@ Write the antiderivative, substitute both limits and simplify line by line until
 
 - Memorise the methods in the [revision notes](/resources/ocr-a-level-mathematics-techniques-of-integration-reverse-chain-rule-parts-revision-notes/) and reread the [study guide](/resources/ocr-a-level-mathematics-techniques-of-integration-reverse-chain-rule-parts/).
 - Check coverage on the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your weakest topic.
+- Take one of the [free short diagnostics](/diagnostics/) to find your weakest topic.
 - [Book a free trial class](/trial/) for help with any method here.
 
 ## Official syllabus

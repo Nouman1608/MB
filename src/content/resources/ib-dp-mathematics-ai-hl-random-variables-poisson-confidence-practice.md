@@ -190,7 +190,7 @@ Find unbiased estimates of the population mean and the population variance. **[3
 - See the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Tick this unit off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Paper advice: [AI exam preparation](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

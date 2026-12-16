@@ -178,7 +178,7 @@ Explain how the policy works with a chain, weigh its advantages against its disa
 
 - Revise with the [revision notes](/resources/edexcel-igcse-economics-the-labour-market-and-government-intervention-in-revision-notes/) and the [study guide](/resources/edexcel-igcse-economics-the-labour-market-and-government-intervention-in/).
 - Go to the [Edexcel IGCSE Economics hub](/boards/edexcel/igcse/economics/) and the [printable checklist](/checklists/edexcel/igcse/economics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

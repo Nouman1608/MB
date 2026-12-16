@@ -1,6 +1,6 @@
 ---
 /**
- * D-286 -- /practice/{code}/diagnostic/{set}/: a 10-minute study diagnostic.
+ * D-286 -- /practice/{code}/diagnostic/{set}/: a short study diagnostic (its time comes from its marks).
  *
  * Built on the existing self-check engine rather than beside it:
  *   - the questions are a fixed selection (src/data/diagnostics.ts) from the
@@ -120,11 +120,11 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
 ---
 <PageLayout
   headerTrialHref={trialHref?.replace('source=diagnostic', 'source=header')}
-  title={`${c.qualification} ${c.subject} (${set.code}) 10-Minute Diagnostic${({ core: diagnosticsForCode(set.code).length > 1 ? ' — Core' : '', extended: ' — Extended', as: ' — AS Topics', 'a-level': ' — A Level Topics', 'paper-2': ' — Paper 2 Topics' } as Record<string, string>)[set.slug] ?? ''}`}
-  description={`Free 10-minute study check for ${courseTitle}, ${set.scopeLabel.replace(/ \(.*\)$/, '')}: ${questions.length} questions, worked answers and topics to practise next. Not a predicted grade.`}
+  title={`${c.qualification} ${c.subject} (${set.code}) ${set.minutes}-Minute Diagnostic${({ core: diagnosticsForCode(set.code).length > 1 ? ' — Core' : '', extended: ' — Extended', as: ' — AS Topics', 'a-level': ' — A Level Topics', 'paper-2': ' — Paper 2 Topics' } as Record<string, string>)[set.slug] ?? ''}`}
+  description={`Free ${set.minutes}-minute study check for ${courseTitle}, ${set.scopeLabel.replace(/ \(.*\)$/, '')}: ${questions.length} questions, worked answers and topics to practise next. Not a predicted grade.`}
   path={path}
   eyebrow={`Free diagnostic · ${c.board} ${c.qualification} · ${set.code}`}
-  heading={`${c.subject}: 10-minute diagnostic`}
+  heading={`${c.subject}: ${set.minutes}-minute diagnostic`}
   lead={`${set.scopeLabel}. ${questions.length} short questions, about ${set.minutes} minutes. Answer them first, then mark yourself against the worked answers and see which topics to practise next.`}
   breadcrumbs={[
     { label: 'Home', href: routes.home },

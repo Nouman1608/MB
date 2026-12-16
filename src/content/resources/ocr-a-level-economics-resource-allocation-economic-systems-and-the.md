@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers two topics in the area of study How competitive markets work, in the OCR *A Level Economics (H460)* specification, Version 3.0 (June 2026), for first assessment in 2021. The topics are Allocation of resources and The objectives of economic agents, both in the microeconomics content. The specification does not label any of this as AS or Extension, so all of it is A Level content. All figures and countries below are invented for practice.
 
-Course pages: the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/). Find your weak spots with the [free 10-minute diagnostics](/diagnostics/). Then use the [revision notes](/resources/ocr-a-level-economics-resource-allocation-economic-systems-and-the-revision-notes/) and the [practice set](/resources/ocr-a-level-economics-resource-allocation-economic-systems-and-the-practice/).
+Course pages: the [OCR Economics hub](/boards/ocr/a-level/economics/) and the [checklist](/checklists/ocr/a-level/economics/). Find your weak spots with the [free short diagnostics](/diagnostics/). Then use the [revision notes](/resources/ocr-a-level-economics-resource-allocation-economic-systems-and-the-revision-notes/) and the [practice set](/resources/ocr-a-level-economics-resource-allocation-economic-systems-and-the-practice/).
 
 ## What this unit covers
 

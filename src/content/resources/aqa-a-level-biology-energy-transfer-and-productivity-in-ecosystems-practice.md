@@ -181,7 +181,7 @@ These questions cover section 3.5.3, Energy and ecosystems (A-level only), in th
 - Relearn: [Energy transfer and productivity study guide](/resources/aqa-a-level-biology-energy-transfer-and-productivity-in-ecosystems/)
 - Course hub: [AQA A-level Biology](/boards/aqa/a-level/biology/)
 - Printable checklist: [AQA A-level Biology checklist](/checklists/aqa/a-level/biology/)
-- Check your gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Check your gaps: [all free short diagnostics](/diagnostics/)
 - Book a free trial class: [/trial/](/trial/)
 
 ## Frequently asked questions

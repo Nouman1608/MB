@@ -175,4 +175,4 @@ Applications (AO2), for example:
 - "Whoever has received an admonition ... and desists may have what is past" shows the way back for those who stop.
 - "Companions of the Fire" shows the seriousness of returning to it.
 
-Level 4 answers use the passage directly, argue both sides with examples, and reach a reasoned judgement.
+Level 4 answers use the passage directly and examine a range of developed points on why the statement is significant for Muslims, with examples.

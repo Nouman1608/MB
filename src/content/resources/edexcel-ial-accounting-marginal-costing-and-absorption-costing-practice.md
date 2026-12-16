@@ -188,7 +188,7 @@ Reconciliation: inventory rose by 3,000 cases × 3.00 = 9,000, so absorption pro
 - [Study guide](/resources/edexcel-ial-accounting-marginal-costing-and-absorption-costing/)
 - [Edexcel A-Level Accounting hub](/boards/edexcel/a-level/accounting/)
 - [YAC11 checklist](/checklists/edexcel/a-level/accounting/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -178,7 +178,7 @@ It now produces 40 capital goods and 170 consumer goods. The government plans to
 - Revisit the [revision notes](/resources/cambridge-igcse-economics-opportunity-cost-and-production-possibility-curves-revision-notes/) for the method boxes.
 - Reread the [study guide](/resources/cambridge-igcse-economics-opportunity-cost-and-production-possibility-curves/) for any question you missed.
 - Check the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your next weak spot.
+- Take the [free short diagnostics](/diagnostics/) to find your next weak spot.
 - [Book a free trial class](/trial/) if you want help from a teacher.
 
 ## Frequently asked questions

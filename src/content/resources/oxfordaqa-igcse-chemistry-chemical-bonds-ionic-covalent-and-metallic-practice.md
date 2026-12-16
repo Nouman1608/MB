@@ -167,7 +167,7 @@ Check: 1 + 6 + 6 + 1 = 14 = 2 × (3 + 4).
 - [Chemical bonds study guide](/resources/oxfordaqa-igcse-chemistry-chemical-bonds-ionic-covalent-and-metallic/)
 - [Course hub](/boards/oxfordaqa/igcse/chemistry/)
 - [Course checklist](/checklists/oxfordaqa/igcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

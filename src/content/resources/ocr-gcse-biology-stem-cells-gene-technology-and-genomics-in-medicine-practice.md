@@ -147,7 +147,7 @@ These questions cover statements B6.3v, B6.3w and B6.3x of OCR GCSE (9-1) Gatewa
 
 - Revise from the [revision notes](/resources/ocr-gcse-biology-stem-cells-gene-technology-and-genomics-in-medicine-revision-notes/) and re-read the [study guide](/resources/ocr-gcse-biology-stem-cells-gene-technology-and-genomics-in-medicine/).
 - See the [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and the [printable checklist](/checklists/ocr/gcse/biology/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/).
+- Take one of our [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

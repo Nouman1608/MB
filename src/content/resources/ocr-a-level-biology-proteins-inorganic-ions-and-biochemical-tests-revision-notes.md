@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 These notes condense OCR A Level Biology A (H420, Version 4.1, April 2026, first assessment 2025), module 2.1.2 Biological molecules, statements (k) to (s). For full explanations go to the [study guide](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests/), then test yourself with the [practice questions](/resources/ocr-a-level-biology-proteins-inorganic-ions-and-biochemical-tests-practice/).
 
-Also useful: the [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/), the [Foundations in Biology revision notes](/resources/ocr-a-level-biology-foundations-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Also useful: the [OCR A Level Biology hub](/boards/ocr/a-level/biology/), the [printable checklist](/checklists/ocr/a-level/biology/), the [Foundations in Biology revision notes](/resources/ocr-a-level-biology-foundations-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Amino acids and peptide bonds: 2.1.2(k), (l)
 

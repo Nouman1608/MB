@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OxfordAQA International AS and A-level Economics (9640) specification, version 1.2, sections 3.2.2.1 to 3.2.2.3: the circular flow of income, AD and AS analysis, and the determinants of aggregate demand. Section 3.2 is International AS content. All countries and figures are invented and illustrative. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply/) and the [revision notes](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). Not sure what to practise? Take a free [10-minute diagnostic](/diagnostics/).
+These questions follow the OxfordAQA International AS and A-level Economics (9640) specification, version 1.2, sections 3.2.2.1 to 3.2.2.3: the circular flow of income, AD and AS analysis, and the determinants of aggregate demand. Section 3.2 is International AS content. All countries and figures are invented and illustrative. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply/) and the [revision notes](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). Not sure what to practise? Take a free [short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -126,7 +126,7 @@ These questions follow the OxfordAQA International AS and A-level Economics (964
 
 - Revise from the [revision notes](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-the-circular-flow-and-aggregate-demand-and-supply/).
 - Course pages: [hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of the free [10-minute diagnostics](/diagnostics/) to find weak spots.
+- Take one of the free [short diagnostics](/diagnostics/) to find weak spots.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

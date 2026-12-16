@@ -170,7 +170,7 @@ Work through the [study guide](/resources/ocr-a-level-chemistry-practical-skills
 - [Study guide](/resources/ocr-a-level-chemistry-practical-skills-practical-endorsement/)
 - [Course hub for OCR A Level Chemistry A](/boards/ocr/a-level/chemistry/)
 - [Printable H432 checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

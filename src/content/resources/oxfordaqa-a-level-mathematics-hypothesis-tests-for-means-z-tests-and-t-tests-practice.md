@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover S2.6 (tests for a mean using z and t) from the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The content is part of International A-level Unit S2 (Statistics) and is not examined at International AS. Critical values are given in each question. See the [study guide](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests/) for methods, the [revision notes](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests-revision-notes/) for recall, the [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). The [free 10-minute diagnostics](/diagnostics/) are also available.
+These questions cover S2.6 (tests for a mean using z and t) from the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2. The content is part of International A-level Unit S2 (Statistics) and is not examined at International AS. Critical values are given in each question. See the [study guide](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests/) for methods, the [revision notes](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests-revision-notes/) for recall, the [hub](/boards/oxfordaqa/a-level/mathematics/) and [checklist](/checklists/oxfordaqa/a-level/mathematics/). The [free short diagnostics](/diagnostics/) are also available.
 
 ## Questions
 
@@ -162,7 +162,7 @@ Check: n = 24 gives z = 1.633 and n = 25 gives z = 1.667, so **n = 25** [1]. **[
 
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests-revision-notes/) and [study guide](/resources/oxfordaqa-a-level-mathematics-hypothesis-tests-for-means-z-tests-and-t-tests/).
 - Tick off the topic on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and see the [course hub](/boards/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next gap.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next gap.
 - [Book a free trial class](/trial/) if you want help with this topic.
 
 ## Frequently asked questions

@@ -201,7 +201,7 @@ Layout, Show as rows and Area as columns [1]; Glasshouse and Red Kite rows [1]; 
 - Re-read weak sections in the [study guide](/resources/a-level-cambridge-ict-database-and-file-concepts/).
 - Pivot table practice: [Spreadsheets practice questions](/resources/a-level-cambridge-ict-spreadsheets-practice/).
 - See the full course on the [course hub](/boards/cambridge/a-level/ict/) and tick off the [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

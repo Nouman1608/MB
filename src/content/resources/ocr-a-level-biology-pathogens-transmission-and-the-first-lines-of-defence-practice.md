@@ -164,7 +164,7 @@ These questions cover OCR A Level Biology A (H420) statements 4.1.1(a) to 4.1.1(
 
 - Recap with the [revision notes](/resources/ocr-a-level-biology-pathogens-transmission-and-the-first-lines-of-defence-revision-notes/) and the [study guide](/resources/ocr-a-level-biology-pathogens-transmission-and-the-first-lines-of-defence/).
 - Course hub: [OCR A Level Biology](/boards/ocr/a-level/biology/) and the [checklist](/checklists/ocr/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find other weak spots.
+- Take one of the [free short diagnostics](/diagnostics/) to find other weak spots.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

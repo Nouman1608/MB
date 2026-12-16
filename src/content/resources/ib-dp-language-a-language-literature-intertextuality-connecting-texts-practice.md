@@ -242,7 +242,7 @@ covers Passage A in full and then Passage C leaves the connection unargued.
 - [Intertextuality study guide](/resources/ib-dp-language-a-language-literature-intertextuality-connecting-texts/)
 - [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

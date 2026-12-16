@@ -181,7 +181,7 @@ Learn the content first with the [study guide](/resources/edexcel-igcse-biology-
 - [Cell structure revision notes](/resources/edexcel-igcse-biology-cell-structure-revision-notes/)
 - [Edexcel IGCSE Biology course hub](/boards/edexcel/igcse/biology/)
 - [Printable 4BI1 checklist](/checklists/edexcel/igcse/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

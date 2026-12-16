@@ -191,7 +191,7 @@ A sectional bar chart is drawn with 1 cm for 10 vehicles, with cars at the botto
 - Reread the [study guide](/resources/cambridge-o-level-statistics-tables-and-bar-type-pie-and-pictorial-charts/) for any question you missed.
 - Use the [revision notes](/resources/cambridge-o-level-statistics-tables-and-bar-type-pie-and-pictorial-charts-revision-notes/) as a final check.
 - Visit the [course hub](/boards/cambridge/o-level/statistics/) and the [checklist](/checklists/cambridge/o-level/statistics/).
-- Find [all free 10-minute diagnostics](/diagnostics/) here.
+- Find [all free short diagnostics](/diagnostics/) here.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -226,7 +226,7 @@ Name the specific feature that is misleading, such as the sticks, gaps, ion size
 - [Chemical bonds and ionic bonding revision notes](/resources/aqa-gcse-chemistry-ionic-bonding-revision-notes/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

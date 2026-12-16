@@ -106,7 +106,7 @@ Links: [study guide](/resources/edexcel-ial-business-global-business/), [revisio
 ## More on this topic
 - Revise with the [revision notes](/resources/edexcel-ial-business-global-business-revision-notes/) and the [study guide](/resources/edexcel-ial-business-global-business/).
 - Course hub: [Edexcel A Level Business](/boards/edexcel/a-level/business/) and the [printable checklist](/checklists/edexcel/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

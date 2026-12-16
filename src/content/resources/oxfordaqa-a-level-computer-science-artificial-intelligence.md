@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 This study guide teaches section **3.16 Artificial intelligence** of the OxfordAQA International AS and A-level Computer Science (9645) specification, Version 1.1 (International AS exams May/June 2025 onwards, International A-level exams May/June 2026 onwards). It covers subsections 3.16.1 to 3.16.3, all **International A-level only**. The section belongs to Unit 4 (Advanced concepts and principles of computer science), which the specification assesses by written exam.
 
-Related pages: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [AI revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/) · [AI practice set](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/) · [9645 exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/) · [free 10-minute diagnostics](/diagnostics/)
+Related pages: [OxfordAQA A-level Computer Science hub](/boards/oxfordaqa/a-level/computer-science/) · [printable checklist](/checklists/oxfordaqa/a-level/computer-science/) · [AI revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/) · [AI practice set](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/) · [9645 exam preparation](/resources/oxfordaqa-a-level-computer-science-exam-preparation/) · [free short diagnostics](/diagnostics/)
 
 ## Outcomes in this section
 
@@ -237,7 +237,7 @@ When a question gives a scenario, **apply** each benefit or risk to it. "It is f
 
 ## Where next
 
-For the short version, use the [revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/); to check your answers under pressure, use the [practice set](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/). Heuristics and intractable problems, which matter in game playing, are in the [theory of computation guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/). To spot weak areas across the course, take a [free 10-minute diagnostic](/diagnostics/).
+For the short version, use the [revision notes](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-revision-notes/); to check your answers under pressure, use the [practice set](/resources/oxfordaqa-a-level-computer-science-artificial-intelligence-practice/). Heuristics and intractable problems, which matter in game playing, are in the [theory of computation guide](/resources/oxfordaqa-a-level-computer-science-theory-of-computation/). To spot weak areas across the course, take a [free short diagnostic](/diagnostics/).
 
 ## Frequently asked questions
 

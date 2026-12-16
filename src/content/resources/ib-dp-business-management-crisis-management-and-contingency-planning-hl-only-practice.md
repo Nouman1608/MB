@@ -108,7 +108,7 @@ These questions cover section 5.7, Crisis management and contingency planning (H
 - Re-read the [study guide](/resources/ib-dp-business-management-crisis-management-and-contingency-planning-hl-only/) for any factor you found hard to apply.
 - Use the [revision notes](/resources/ib-dp-business-management-crisis-management-and-contingency-planning-hl-only-revision-notes/) for the self-test.
 - Tick off the section on the [syllabus checklist](/checklists/ib/ib-dp/business/) and visit the [course hub](/boards/ib/ib-dp/business/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

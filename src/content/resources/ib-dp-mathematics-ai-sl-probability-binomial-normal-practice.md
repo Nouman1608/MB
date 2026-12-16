@@ -212,7 +212,7 @@ Links: [course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation
 - Re-read the [study guide](/resources/ib-dp-mathematics-ai-sl-probability-binomial-normal/) for any question you missed.
 - Return to the [course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Tick off sections on the [printable checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

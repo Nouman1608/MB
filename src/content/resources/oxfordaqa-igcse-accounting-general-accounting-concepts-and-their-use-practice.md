@@ -170,7 +170,7 @@ Asset at cost on the debit side [1], depreciation to date on the credit side [1]
 
 - Review the [revision notes](/resources/oxfordaqa-igcse-accounting-general-accounting-concepts-and-their-use-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-accounting-general-accounting-concepts-and-their-use/).
 - Use the [course hub](/boards/oxfordaqa/igcse/accounting/) and [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

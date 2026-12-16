@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to nouman-ahmed (accountable teacher, D-379)."
 
 This study guide covers Topic 3 parts 3A (Ionic bonding) and 3B (Covalent bonding) of the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Chemistry (XCH11/YCH11) specification, Issue 1, September 2017. It teaches learning outcomes 3.1 to 3.15. This is International AS (IAS) content, examined in Unit 1: Structure, Bonding and Introduction to Organic Chemistry. [Shapes of molecules (3C) and metallic bonding (3D)](/resources/edexcel-ial-chemistry-shapes-of-molecules-and-metallic-bonding/) are not taught here.
 
-Condensed recall is in the [ionic and covalent bonding revision notes](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding-revision-notes/), and the [practice set](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding-practice/) tests every outcome. Other topics are on the [Edexcel IAL Chemistry hub](/boards/edexcel/a-level/chemistry/); track outcomes with the [printable checklist](/checklists/edexcel/a-level/chemistry/). A [free 10-minute diagnostic](/diagnostics/) shows which outcomes to start with.
+Condensed recall is in the [ionic and covalent bonding revision notes](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding-revision-notes/), and the [practice set](/resources/edexcel-ial-chemistry-ionic-and-covalent-bonding-practice/) tests every outcome. Other topics are on the [Edexcel IAL Chemistry hub](/boards/edexcel/a-level/chemistry/); track outcomes with the [printable checklist](/checklists/edexcel/a-level/chemistry/). A [free short diagnostic](/diagnostics/) shows which outcomes to start with.
 
 ## What this unit covers
 

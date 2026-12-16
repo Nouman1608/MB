@@ -195,7 +195,7 @@ Fossils show that C diverged from the lineage leading to A and B 60 million year
 - [Study guide for this unit](/resources/ib-dp-biology-classification-and-cladistics-clades-cladograms-and/)
 - [IB Biology hub](/boards/ib/ib-dp/biology/)
 - [Printable checklist](/checklists/ib/ib-dp/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

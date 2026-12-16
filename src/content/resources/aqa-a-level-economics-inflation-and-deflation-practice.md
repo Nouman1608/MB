@@ -156,7 +156,7 @@ It covers the inflation and deflation content of AQA 7136, including demand-pull
 
 - Re-read the [revision notes](/resources/aqa-a-level-economics-inflation-and-deflation-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-inflation-and-deflation/).
 - Visit the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off topics on the [checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

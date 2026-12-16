@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This study guide covers IB Diploma Programme Biology, sections D3.2.16 to D3.2.21 of the second part of D3.2 Inheritance, as set out in the IB *Biology guide*, first assessment 2025. All six statements are in the additional higher level (AHL) part of the guide, so everything here is **HL only**. The single-gene material in D3.2.1 to D3.2.15 is not repeated.
 
-Use it with the [revision notes](/resources/ib-dp-biology-dihybrid-crosses-gene-linkage-and-the-chi-squared-test-revision-notes/) and the [practice questions](/resources/ib-dp-biology-dihybrid-crosses-gene-linkage-and-the-chi-squared-test-practice/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Use it with the [revision notes](/resources/ib-dp-biology-dihybrid-crosses-gene-linkage-and-the-chi-squared-test-revision-notes/) and the [practice questions](/resources/ib-dp-biology-dihybrid-crosses-gene-linkage-and-the-chi-squared-test-practice/). Course hub: [IB DP Biology](/boards/ib/ib-dp/biology/). Checklist: [printable checklist](/checklists/ib/ib-dp/biology/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

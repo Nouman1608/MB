@@ -166,7 +166,7 @@ Revise first with the [Analytical techniques study guide](/resources/ocr-a-level
 - Full explanations and worked examples: [Analytical techniques study guide](/resources/ocr-a-level-chemistry-analytical-techniques/)
 - All H432 topics: [OCR chemistry hub](/boards/ocr/a-level/chemistry/)
 - Track your progress: [printable checklist](/checklists/ocr/a-level/chemistry/)
-- Whole-course check: [all free 10-minute diagnostics](/diagnostics/)
+- Whole-course check: [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

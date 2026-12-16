@@ -211,7 +211,7 @@ Section 3.2.1 Notation, vocabulary and manipulation (A1 to A7) of AQA GCSE Mathe
 - [Algebra study guide (all of Topic 2)](/resources/aqa-gcse-mathematics-algebra/)
 - [AQA GCSE Mathematics hub](/boards/aqa/gcse/mathematics/)
 - [Printable AQA GCSE Mathematics checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

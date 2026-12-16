@@ -5,10 +5,11 @@
  * A diagnostic is a fixed selection of questions from the published practice
  * bank. This fails the build if any selected question stops existing (a
  * practice file renamed, renumbered or removed), belongs to another code,
- * breaks the stated selection rules, or if a set drifts far from its
- * "about 10 minutes" promise. Run: npm run validate:diagnostics
+ * breaks the stated selection rules, or if a set's stated time is not the one
+ * its marks give (minutesForMarks: 1.5 minutes a mark, to the nearest 5).
+ * Run: npm run validate:diagnostics
  */
-import { DIAGNOSTIC_SETS } from '../src/data/diagnostics.ts';
+import { DIAGNOSTIC_SETS, minutesForMarks } from '../src/data/diagnostics.ts';
 import { flagshipSpecs } from '../src/utils/academic/index.ts';
 import { buildClientQuestions } from '../src/utils/practice/client-questions.ts';
 import { reportTopicSlug } from '../src/utils/practice/topic-filter.ts';
@@ -105,7 +106,8 @@ for (const set of DIAGNOSTIC_SETS) {
     if (!set.questionIds.includes(id)) problems.push(`${key}: topicOverrides names ${id}, which is not in the set`);
   }
   if (set.questionIds.length < 4 || set.questionIds.length > 8) problems.push(`${key}: ${set.questionIds.length} questions; keep a diagnostic at 4-8`);
-  if (marks > 16) problems.push(`${key}: ${marks} marks is too many for about ${set.minutes} minutes`);
+  if (marks > 16) problems.push(`${key}: ${marks} marks is too many for a short diagnostic (keep a set at 16 marks or fewer)`);
+  if (set.minutes !== minutesForMarks(marks)) problems.push(`${key}: states about ${set.minutes} minutes, but its ${marks} marks need about ${minutesForMarks(marks)} (minutesForMarks in src/data/diagnostics.ts)`);
   if (topics.size < Math.min(4, set.questionIds.length)) problems.push(`${key}: only ${topics.size} distinct topics sampled`);
   // T13 (audit, 23 Nov 2026): a number word in scopeLabel ("Four topics") must equal the distinct topics the
   // questions are reported under, so the label never disagrees with the list on the page.

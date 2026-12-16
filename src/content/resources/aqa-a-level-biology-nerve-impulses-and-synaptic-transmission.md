@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This guide covers AQA A-level Biology (7402) sections 3.6.2.1 (Nerve impulses) and 3.6.2.2 (Synaptic transmission), from the AQA AS and A-level Biology specification for first teaching 2015. Both sections are marked A-level only. Topic 6 is part of the content of the A-level papers that list topics 5 to 8 and topics 1 to 8. It follows on from [Survival, Response and Receptors](/resources/aqa-a-level-biology-survival-response-and-receptors/) and leads into skeletal muscle in 3.6.3.
 
-Use the [revision notes](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission-revision-notes/) for quick recall and the [practice questions](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission-practice/) to test yourself. The [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/) show where this unit sits, and the [free 10-minute diagnostics](/diagnostics/) help you find weak spots first.
+Use the [revision notes](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission-revision-notes/) for quick recall and the [practice questions](/resources/aqa-a-level-biology-nerve-impulses-and-synaptic-transmission-practice/) to test yourself. The [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/) show where this unit sits, and the [free short diagnostics](/diagnostics/) help you find weak spots first.
 
 ## What the specification asks for
 

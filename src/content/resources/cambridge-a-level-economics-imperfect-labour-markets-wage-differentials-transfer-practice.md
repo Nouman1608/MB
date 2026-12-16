@@ -167,7 +167,7 @@ Learn the content first in the [study guide](/resources/cambridge-a-level-econom
 
 - Review the [revision notes](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer-revision-notes/) and the [study guide](/resources/cambridge-a-level-economics-imperfect-labour-markets-wage-differentials-transfer/).
 - Visit the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

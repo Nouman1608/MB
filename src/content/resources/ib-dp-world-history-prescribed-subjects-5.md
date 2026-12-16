@@ -105,13 +105,13 @@ Most refugees returned quickly, but many Serbs and Roma then fled reprisals. The
 
 *Source:* a memoir by a UN force commander in Rwanda, published nine years after the genocide.
 
-"The origin, a memoir by the commander of the UN force, gives it great value for a historian studying the failure of intervention, since he took part in the decisions and saw their effects directly. Its purpose, to explain and perhaps justify his conduct and to indict those who refused him support, is also a limitation: he may stress his warnings and the faults of UN headquarters and Western governments more than his own choices. Written nine years later, it benefits from documents released since, but memory may have been reshaped by later debate."
+"The origin, a memoir by the commander of the UN force, gives it great value for a historian studying the failure of intervention, since he took part in the decisions and saw their effects directly; written nine years later, it benefits from documents released since, but memory may have been reshaped by later debate. Its purpose, to explain and perhaps justify his conduct and to indict those who refused him support, is a limitation: he may stress his warnings and the faults of UN headquarters and Western governments more than his own choices. Its content is valuable for its detail on what the UN knew and when, such as his January 1994 warning about arms caches and the order not to raid them, but it shows events from Kigali rather than how decisions were taken in New York or Western capitals, so it needs checking against UN and government records."
 
-Note how every point is tied to the stated topic, the failure of intervention.
+Note how every point is tied to the stated topic, the failure of intervention, and how the answer covers origin, purpose and content, as the question asks, with the date treated as part of the origin.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-ib-dp-world-history-dp-history-ib-dp-world-history-prescribed-subjects-5--07-memoir-opvl.webp" width="900" height="692" alt="Origin, purpose and date of a UN force commander's memoir each lead to value or limitation. Origin: he took part in the decisions, a value. Purpose: to explain and justify himself and indict others, a limitation because he may stress others' faults. Date: nine years later, a value because of documents released since, and a limitation because memory may have been reshaped." loading="lazy">
-  <figcaption>Origin, purpose and date each point to value, limitation or both.</figcaption>
+  <img src="https://img.marlbridge.com/ib-ib-dp-world-history-dp-history-ib-dp-world-history-prescribed-subjects-5--07-memoir-opvl.webp" width="900" height="692" alt="Origin, purpose and content of a UN force commander's memoir each lead to value or limitation. Origin: he took part in the decisions and wrote nine years later, a value because of documents released since, and a limitation because memory may have been reshaped. Purpose: to explain and justify himself and indict others, a limitation because he may stress others' faults. Content: his January 1994 warning and the order not to raid arms caches, a value as specific evidence of what the UN knew, and a limitation because it shows the view from Kigali rather than from New York or Western capitals." loading="lazy">
+  <figcaption>Origin, purpose and content each point to value, limitation or both; the date is part of the origin.</figcaption>
 </figure>
 
 ## Interpretations

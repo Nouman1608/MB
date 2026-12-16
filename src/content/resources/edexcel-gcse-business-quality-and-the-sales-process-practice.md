@@ -141,7 +141,7 @@ Evaluate whether Hexby Plants should go ahead with the plan. **[9]**
 - Revise with the [revision notes](/resources/edexcel-gcse-business-quality-and-the-sales-process-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-gcse-business-quality-and-the-sales-process/).
 - Check coverage on the [printable checklist](/checklists/edexcel/gcse/business/) and the [Business hub](/boards/edexcel/gcse/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

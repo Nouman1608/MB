@@ -161,7 +161,7 @@ A tangent drawn at time 0 passes through (0, 0.00) and (30, 0.53).
 
 - Re-read the [revision notes](/resources/aqa-a-level-biology-enzymes-and-required-practical-1-revision-notes/) and the [study guide](/resources/aqa-a-level-biology-enzymes-and-required-practical-1/).
 - Go to the [AQA A-level Biology hub](/boards/aqa/a-level/biology/) and the [printable checklist](/checklists/aqa/a-level/biology/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

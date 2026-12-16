@@ -172,7 +172,7 @@ Total **10 points** [1]
 - Re-learn anything you missed: [study guide](/resources/ocr-gcse-mathematics-inequalities-and-the-language-of-functions/)
 - Course hub: [OCR GCSE Mathematics](/boards/ocr/gcse/mathematics/)
 - Checklist: [OCR GCSE Mathematics checklist](/checklists/ocr/gcse/mathematics/)
-- Find weak spots with the [free 10-minute diagnostics](/diagnostics/)
+- Find weak spots with the [free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-This set practises **Topic 6, Transformations of data sets**, from the Cambridge IGCSE Statistics (0479) syllabus for examination in 2027, outcomes 6.1 to 6.6. The standard deviation here divides by n. Read the [study guide](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding/) first, and use the [revision notes](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding-revision-notes/) as a quick reference. Tick off the topic on the [printable checklist](/checklists/cambridge/igcse/statistics/), see the [Statistics hub](/boards/cambridge/igcse/statistics/), or check your level with the [free 10-minute diagnostics](/diagnostics/).
+This set practises **Topic 6, Transformations of data sets**, from the Cambridge IGCSE Statistics (0479) syllabus for examination in 2027, outcomes 6.1 to 6.6. The standard deviation here divides by n. Read the [study guide](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding/) first, and use the [revision notes](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding-revision-notes/) as a quick reference. Tick off the topic on the [printable checklist](/checklists/cambridge/igcse/statistics/), see the [Statistics hub](/boards/cambridge/igcse/statistics/), or check your level with the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -143,7 +143,7 @@ Standard deviation = √3.654 = **1.91** (3 s.f.) [1]
 - Review the short summary in the [revision notes](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding-revision-notes/).
 - Re-read the explanations in the [study guide](/resources/cambridge-igcse-statistics-transforming-combining-and-comparing-data-sets-coding/).
 - Go to the [Cambridge IGCSE Statistics hub](/boards/cambridge/igcse/statistics/) and the [printable checklist](/checklists/cambridge/igcse/statistics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/) if you want help with any of these topics.
 
 ## Frequently asked questions

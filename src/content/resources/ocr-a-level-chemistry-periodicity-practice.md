@@ -169,7 +169,7 @@ Describe and explain the variation in melting point across Period 3 in terms of 
 
 - Recap the tables and methods: [Periodicity revision notes](/resources/ocr-a-level-chemistry-periodicity-revision-notes/)
 - Full explanations and worked examples: [Periodicity study guide](/resources/ocr-a-level-chemistry-periodicity/)
-- Check the whole course: [all free 10-minute diagnostics](/diagnostics/)
+- Check the whole course: [all free short diagnostics](/diagnostics/)
 - The background to orbitals and configurations: [Electron structure](/resources/ocr-a-level-chemistry-electron-structure/)
 - Simple molecular lattices and London forces: [Bonding and structure](/resources/ocr-a-level-chemistry-bonding-and-structure/)
 - More OCR chemistry topics: [course hub](/boards/ocr/a-level/chemistry/)

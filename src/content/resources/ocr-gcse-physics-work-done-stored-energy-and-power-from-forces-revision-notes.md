@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 These notes condense statements P2.2m, P2.2n and P2.2o of the OCR GCSE (9-1) Gateway Science Physics A specification (J249), Version 5.0, July 2026, first assessment in 2018. All three statements are assessed in both tiers. For full explanations and longer worked examples, read the [study guide](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces/).
 
-Useful links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [practice questions](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-practice/), [OCR GCSE Physics forces revision notes](/resources/ocr-gcse-physics-forces-revision-notes/) and the [free 10-minute diagnostics](/diagnostics/).
+Useful links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/), [practice questions](/resources/ocr-gcse-physics-work-done-stored-energy-and-power-from-forces-practice/), [OCR GCSE Physics forces revision notes](/resources/ocr-gcse-physics-forces-revision-notes/) and the [free short diagnostics](/diagnostics/).
 
 ## Key definitions
 

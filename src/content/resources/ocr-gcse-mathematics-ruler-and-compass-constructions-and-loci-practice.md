@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow section 8.02 (8.02a to 8.02d) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). All of the content is Foundation and Higher; no part of it is restricted to the Higher tier. You need a ruler, compasses, a protractor and a sharp pencil. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci/) and the [revision notes](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [10-minute diagnostics](/diagnostics/) are linked for planning.
+These questions follow section 8.02 (8.02a to 8.02d) of the OCR GCSE (9-1) Mathematics J560 specification, Version 2.1 (August 2026). All of the content is Foundation and Higher; no part of it is restricted to the Higher tier. You need a ruler, compasses, a protractor and a sharp pencil. Learn the methods first from the [study guide](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci/) and the [revision notes](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci-revision-notes/). The [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), the [checklist](/checklists/ocr/gcse/mathematics/) and the [short diagnostics](/diagnostics/) are linked for planning.
 
 ## Questions
 
@@ -122,7 +122,7 @@ Then state how far from AD the boundary arc meets the line that is equidistant f
 
 - Review the [revision notes](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci-revision-notes/) and the [study guide](/resources/ocr-gcse-mathematics-ruler-and-compass-constructions-and-loci/).
 - Go to the [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/) and the [checklist](/checklists/ocr/gcse/mathematics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

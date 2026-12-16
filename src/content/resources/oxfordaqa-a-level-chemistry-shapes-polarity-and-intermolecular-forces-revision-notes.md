@@ -53,7 +53,7 @@ types](/resources/oxfordaqa-a-level-chemistry-bonding-and-structure/) and on [sh
 forces](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces/). Then test yourself with the
 [bonding practice questions](/resources/oxfordaqa-a-level-chemistry-shapes-polarity-and-intermolecular-forces-practice/),
 check the [course hub](/boards/oxfordaqa/a-level/chemistry/) and [printable
-checklist](/checklists/oxfordaqa/a-level/chemistry/), or take a free [10-minute diagnostic](/diagnostics/).
+checklist](/checklists/oxfordaqa/a-level/chemistry/), or take a free [short diagnostic](/diagnostics/).
 
 ## 3.1.3.1 Ionic bonding
 

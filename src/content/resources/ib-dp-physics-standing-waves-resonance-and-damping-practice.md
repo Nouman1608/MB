@@ -164,7 +164,7 @@ These questions cover section C.4 (standing waves and resonance) of the IB *Phys
 - Recap with the [revision notes](/resources/ib-dp-physics-standing-waves-resonance-and-damping-revision-notes/).
 - Re-read the [study guide](/resources/ib-dp-physics-standing-waves-resonance-and-damping/).
 - Return to the [IB Physics hub](/boards/ib/ib-dp/physics/) and the [printable checklist](/checklists/ib/ib-dp/physics/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

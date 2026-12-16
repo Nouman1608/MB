@@ -28,7 +28,7 @@ This guide follows the OxfordAQA *International AS and A-level Economics (9640)*
 
 All figures, countries and firms below are invented for teaching. They are not real statistics.
 
-Go to the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/). Then use the [revision notes](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run-practice/). For index numbers and real versus nominal data, see [Measurement of Macroeconomic Performance](/resources/a-level-oxfordaqa-economics-measurement-of-macroeconomic-performance/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Go to the [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and the [printable checklist](/checklists/oxfordaqa/a-level/economics/). Then use the [revision notes](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run-revision-notes/) and the [practice questions](/resources/oxfordaqa-a-level-economics-aggregate-demand-and-activity-short-run-and-long-run-practice/). For index numbers and real versus nominal data, see [Measurement of Macroeconomic Performance](/resources/a-level-oxfordaqa-economics-measurement-of-macroeconomic-performance/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What you must be able to do
 

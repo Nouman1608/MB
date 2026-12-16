@@ -211,7 +211,7 @@ Section 3.2.2 Graphs, references A8 to A16, covers coordinates, straight lines, 
 - [Algebra practice questions](/resources/aqa-gcse-mathematics-algebra-practice/)
 - [AQA GCSE Mathematics course hub](/boards/aqa/gcse/mathematics/)
 - [Printable checklist](/checklists/aqa/gcse/mathematics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

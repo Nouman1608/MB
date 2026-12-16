@@ -170,7 +170,7 @@ Common slips are using the whole spring length instead of the extension, forgett
 
 * Read the [revision notes](/resources/oxfordaqa-igcse-physics-work-kinetic-gravitational-and-elastic-energy-and-power-revision-notes/) and the [study guide](/resources/oxfordaqa-igcse-physics-work-kinetic-gravitational-and-elastic-energy-and-power/).
 * Go to the [course hub](/boards/oxfordaqa/igcse/physics/) and tick off this topic on the [checklist](/checklists/oxfordaqa/igcse/physics/).
-* Take the [free 10-minute diagnostics](/diagnostics/) to see what to revise next.
+* Take the [free short diagnostics](/diagnostics/) to see what to revise next.
 * [Book a free trial class](/trial/).
 
 ## Official syllabus

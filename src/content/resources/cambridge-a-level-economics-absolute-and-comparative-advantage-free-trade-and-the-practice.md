@@ -180,7 +180,7 @@ It covers section 6.1 of Cambridge International AS & A Level Economics 9708: co
 - Revise with the [revision notes](/resources/cambridge-a-level-economics-absolute-and-comparative-advantage-free-trade-and-the-revision-notes/).
 - Re-read the [study guide](/resources/cambridge-a-level-economics-absolute-and-comparative-advantage-free-trade-and-the/).
 - Check the [course hub](/boards/cambridge/a-level/economics/) and the [checklist](/checklists/cambridge/a-level/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

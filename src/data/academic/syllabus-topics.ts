@@ -5084,7 +5084,7 @@ export const SYLLABUS_VERSIONS: readonly SyllabusVersion[] = [
   },
   {
     boardSlug: 'aqa', qualificationSlug: 'a-level', subjectSlug: 'english-literature',
-    syllabusCode: '7712 / 7717', syllabusSeries: 'English Literature B, for first teaching 2025 (AS 7716; code matches this site\'s overview record)',
+    syllabusCode: '7712 / 7717', syllabusSeries: 'English Literature B, for first teaching 2025',
     effectiveFrom: '2025', effectiveTo: 'ongoing', status: 'current',
     tiered: false,
     source: 'AQA — official specification pages at aqa.org.uk/subjects/english/a-level/english-7717/specification',

@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This set practises sections 2.6 (Irrecoverable debts) and 2.7 (Other receivables and other payables) of Topic 2 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The specification describes two papers and does not divide them into tiers. The businesses and numbers here are fictional. Currency is dollars, and the sign is left off.
 
-Links: [study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/), [revision notes](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-revision-notes/), [4AC1 course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free 10-minute diagnostics](/diagnostics/).
+Links: [study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/), [revision notes](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-revision-notes/), [4AC1 course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/) and the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -173,7 +173,7 @@ Opening 300 credit [1], bank 4,800 [1], 400 owed carried down on the credit side
 
 - Revise from the [revision notes](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables-revision-notes/) and re-read the [study guide](/resources/edexcel-igcse-accounting-irrecoverable-debts-and-other-receivables-payables/).
 - Tick off the topic on the [printable checklist](/checklists/edexcel/igcse/accounting/) and see the [4AC1 course hub](/boards/edexcel/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

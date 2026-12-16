@@ -162,7 +162,7 @@ State whether the central bank buys or sells its own currency, and with what. To
 
 - Re-read the [revision notes](/resources/edexcel-ial-economics-exchange-rates-and-their-effects-revision-notes/) and the [study guide](/resources/edexcel-ial-economics-exchange-rates-and-their-effects/).
 - Check coverage on the [checklist](/checklists/edexcel/a-level/economics/) and see the [course hub](/boards/edexcel/a-level/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 For full explanations and worked examples, read the [human nutrition study guide](/resources/o-level-biology-5090-human-nutrition/) first.
 
-These notes cover Topic 8, Human nutrition, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): sections 8.1 Diet, 8.2 Human digestive system and 8.3 Absorption and assimilation. The syllabus is not tiered, so everything here is for every candidate. Test yourself with the [practice questions](/resources/o-level-biology-5090-human-nutrition-practice/), track progress on the [printable checklist](/checklists/cambridge/o-level/biology/), or start from the [course hub](/boards/cambridge/o-level/biology/). A [free 10-minute diagnostic](/diagnostics/) shows which topics need work first.
+These notes cover Topic 8, Human nutrition, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028 (version 4): sections 8.1 Diet, 8.2 Human digestive system and 8.3 Absorption and assimilation. The syllabus is not tiered, so everything here is for every candidate. Test yourself with the [practice questions](/resources/o-level-biology-5090-human-nutrition-practice/), track progress on the [printable checklist](/checklists/cambridge/o-level/biology/), or start from the [course hub](/boards/cambridge/o-level/biology/). A [free short diagnostic](/diagnostics/) shows which topics need work first.
 
 ## 8.1 Diet in one table
 

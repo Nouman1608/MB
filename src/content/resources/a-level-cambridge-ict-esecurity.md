@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 This study guide covers **topic 5, eSecurity**, of Cambridge International AS & A Level Information Technology (9626). It follows the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3), sections 5.1 Personal data and 5.2 Malware. Topic 5 is an **AS Level** topic, so it is part of both the AS Level and the full A Level. It is examined in **Paper 1 (Theory)**, which is based on sections 1–11; Paper 2 (Practical) also expects you to apply knowledge from sections 1–7.
 
-Encryption and the TLS/SSL and IPsec protocols belong to topic 1 and are taught in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Not sure where your gaps are? Try a [free 10-minute diagnostic](/diagnostics/).
+Encryption and the TLS/SSL and IPsec protocols belong to topic 1 and are taught in the [Data Processing and Information study guide](/resources/a-level-cambridge-ict-data-processing-and-information/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Printable checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Not sure where your gaps are? Try a [free short diagnostic](/diagnostics/).
 
 ## What this topic covers
 

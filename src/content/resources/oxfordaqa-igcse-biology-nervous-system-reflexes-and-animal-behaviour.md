@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 This guide is aligned to the OxfordAQA International GCSE Biology (9201) specification, Version 5.2, for exams May/June 2018 onwards. It covers sections 3.4.1 (the human nervous system) and 3.4.6 (behaviour). The qualification is untiered, so everything here is for every candidate. Find the course on the [OxfordAQA IGCSE Biology hub](/boards/oxfordaqa/igcse/biology/) and tick off each statement on the [printable checklist](/checklists/oxfordaqa/igcse/biology/).
 
-Companion pages: [revision notes](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-revision-notes/) and [practice questions](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-practice/). To find your weak spots first, take one of the [free 10-minute diagnostics](/diagnostics/).
+Companion pages: [revision notes](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-revision-notes/) and [practice questions](/resources/oxfordaqa-igcse-biology-nervous-system-reflexes-and-animal-behaviour-practice/). To find your weak spots first, take one of the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

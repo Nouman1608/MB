@@ -170,7 +170,7 @@ Before you start, you may want the [Drugs study guide](/resources/igcse-biology-
 - Review the [Drugs revision notes](/resources/igcse-biology-0610-drugs-revision-notes/) for the method box on resistance.
 - Reread the [Drugs study guide](/resources/igcse-biology-0610-drugs/) for anything you got wrong.
 - Go to the [Cambridge IGCSE Biology course hub](/boards/cambridge/igcse/biology/) and the [printable checklist](/checklists/cambridge/igcse/biology/).
-- Try [all free 10-minute diagnostics](/diagnostics/), including the 0610 [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/) ones.
+- Try [all free short diagnostics](/diagnostics/), including the 0610 [Core](/practice/0610/diagnostic/core/) and [Extended](/practice/0610/diagnostic/extended/) ones.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

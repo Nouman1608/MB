@@ -27,7 +27,7 @@ featured: false
 
 Condensed recall for the final weeks. These notes follow the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Economics specification, Issue 2, June 2018, sub-topic 2.3.1 (Measures of economic performance), items 2 (Inflation) and 3 (Employment and unemployment). The specification places this in Unit 2, an IAS compulsory unit that is also part of the full International Advanced Level. Item 1 of the same sub-topic, economic growth, is in the [measuring economic growth revision notes](/resources/edexcel-a-level-economics-economic-growth-revision-notes/). All data below is invented, for Country K.
 
-Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [macroeconomic objectives revision notes](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-revision-notes/) and [10-minute diagnostics](/diagnostics/).
+Links: [Edexcel A Level Economics hub](/boards/edexcel/a-level/economics/), [printable checklist](/checklists/edexcel/a-level/economics/), [macroeconomic objectives revision notes](/resources/edexcel-ial-economics-macroeconomic-objectives-and-conflicts-between-them-revision-notes/) and [short diagnostics](/diagnostics/).
 
 ## 1. Inflation, deflation and disinflation (item 2a)
 

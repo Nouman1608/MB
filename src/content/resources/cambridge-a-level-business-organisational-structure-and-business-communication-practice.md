@@ -119,7 +119,7 @@ These questions cover sections 7.1 Organisational structure and 7.2 Business com
 
 - Revisit the [revision notes](/resources/cambridge-a-level-business-organisational-structure-and-business-communication-revision-notes/) and [study guide](/resources/cambridge-a-level-business-organisational-structure-and-business-communication/).
 - Go to the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

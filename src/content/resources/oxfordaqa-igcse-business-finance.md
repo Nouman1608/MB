@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 This guide covers section 3.6 Finance of the OxfordAQA International GCSE Business (9225) specification, version 3.1, for exams from May/June 2022 onwards. It follows the four parts of the section in order: 3.6.1 sources of finance, 3.6.2 cash flow, 3.6.3 financial terms and calculations, and 3.6.4 analysing the financial performance of a business. Finance is assessed in Paper 2, alongside marketing.
 
-Related pages: the [revision notes](/resources/oxfordaqa-igcse-business-finance-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-business-finance-practice/), the [course hub](/boards/oxfordaqa/igcse/business/), the [printable checklist](/checklists/oxfordaqa/igcse/business/) and the free [10-minute diagnostics](/diagnostics/).
+Related pages: the [revision notes](/resources/oxfordaqa-igcse-business-finance-revision-notes/), the [practice questions](/resources/oxfordaqa-igcse-business-finance-practice/), the [course hub](/boards/oxfordaqa/igcse/business/), the [printable checklist](/checklists/oxfordaqa/igcse/business/) and the free [short diagnostics](/diagnostics/).
 
 ## Map of the topic
 

@@ -167,7 +167,7 @@ These questions cover sections 3.4.1, 3.4.2.1 and 3.4.2.2 of the OxfordAQA Inter
 
 - Re-read the [study guide](/resources/oxfordaqa-a-level-biology-reflexes-taxes-and-kineses-and-sensory-receptors/) or the [revision notes](/resources/oxfordaqa-a-level-biology-reflexes-taxes-and-kineses-and-sensory-receptors-revision-notes/).
 - Open the [OxfordAQA A-level Biology hub](/boards/oxfordaqa/a-level/biology/) and the [checklist](/checklists/oxfordaqa/a-level/biology/).
-- Take the free 10-minute diagnostics: [all free 10-minute diagnostics](/diagnostics/).
+- Take the free short diagnostics: [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

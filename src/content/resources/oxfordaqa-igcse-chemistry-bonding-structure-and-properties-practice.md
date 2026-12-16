@@ -200,7 +200,7 @@ To check the rest of the course, try a free [diagnostic](/diagnostics/). All uni
 - [Revision notes for this section](/resources/oxfordaqa-igcse-chemistry-bonding-structure-and-properties-revision-notes/)
 - [Study guide for this section](/resources/oxfordaqa-igcse-chemistry-bonding-structure-and-properties/)
 - [Every unit of this course, on the hub](/boards/oxfordaqa/igcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Tick-off checklist](/checklists/oxfordaqa/igcse/chemistry/)
 - [Book a free trial class](/trial/)
 

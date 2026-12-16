@@ -34,7 +34,7 @@ Use it with the [Statistical distributions revision notes](/resources/aqa-a-leve
 and the [Statistical distributions practice questions](/resources/aqa-a-level-mathematics-statistical-distributions-practice/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) lists every topic, the
 [printable checklist](/checklists/aqa/a-level/mathematics/) lets you tick off outcomes, and the
-free [10-minute diagnostics](/diagnostics/) show where to start. Binomial coefficients ⁿCᵣ are
+free [short diagnostics](/diagnostics/) show where to start. Binomial coefficients ⁿCᵣ are
 taught in the [Sequences and series guide](/resources/aqa-a-level-mathematics-sequences-and-series/),
 and histograms, mean and standard deviation in the
 [Data presentation and interpretation guide](/resources/aqa-a-level-mathematics-data-presentation-and-interpretation/).

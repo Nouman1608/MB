@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 This guide covers sections 2.4 (Capital expenditure and revenue expenditure) and 2.5 (Depreciation) of Topic 2, Introduction to bookkeeping, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. The specification does not divide content into tiers. Paper 1 draws exclusively from topics 1 to 3, so both sections can be examined there. Depreciation also appears again in Topic 5 (Accounting for end of period adjustments), which belongs to Paper 2, with the same four outcomes.
 
-Quick links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/). Companion pages: [revision notes](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation-revision-notes/) and [practice questions](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation-practice/). All businesses and figures below are invented. Amounts are in dollars (shown without the dollar sign).
+Quick links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/). Companion pages: [revision notes](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation-revision-notes/) and [practice questions](/resources/edexcel-igcse-accounting-capital-and-revenue-expenditure-and-depreciation-practice/). All businesses and figures below are invented. Amounts are in dollars (shown without the dollar sign).
 
 ## What the specification asks for
 

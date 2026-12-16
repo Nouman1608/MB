@@ -169,7 +169,7 @@ Name the source, the wave, the absorber and the effect on the absorber, for exam
 
 - Re-read the [revision notes](/resources/ocr-gcse-physics-electromagnetic-waves-and-the-spectrum-revision-notes/) and the [study guide](/resources/ocr-gcse-physics-electromagnetic-waves-and-the-spectrum/).
 - Course pages: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find what to revise next.
+- Try the [free short diagnostics](/diagnostics/) to find what to revise next.
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

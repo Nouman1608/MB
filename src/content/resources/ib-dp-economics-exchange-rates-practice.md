@@ -149,7 +149,7 @@ Compare the two systems against two or three criteria, such as certainty, moneta
 
 - Review with the [revision notes](/resources/ib-dp-economics-exchange-rates-revision-notes/) and the [study guide](/resources/ib-dp-economics-exchange-rates/).
 - Tick off the content on the [printable checklist](/checklists/ib/ib-dp/economics/) and visit the [IB DP Economics course page](/boards/ib/ib-dp/economics/).
-- Take the free [10-minute diagnostics](/diagnostics/).
+- Take the free [short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

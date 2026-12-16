@@ -186,7 +186,7 @@ C  ATGAGGCTAGATTTCGATCCGATA
 
 * [Revision notes](/resources/ocr-a-level-biology-dna-sequencing-profiling-pcr-and-electrophoresis-revision-notes/) and [study guide](/resources/ocr-a-level-biology-dna-sequencing-profiling-pcr-and-electrophoresis/).
 * [OCR A Level Biology hub](/boards/ocr/a-level/biology/) and [printable checklist](/checklists/ocr/a-level/biology/).
-* All free [10-minute diagnostics](/diagnostics/).
+* All free [short diagnostics](/diagnostics/).
 * [Book a free trial class](/trial/).
 
 ## Frequently asked questions

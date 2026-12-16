@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 
 This study guide follows the IB *Physics guide*, first assessment 2025, and covers topic B.3 (Gas laws) in the theme on the particulate nature of matter. B.3 applies to Standard Level and Higher Level alike, and the guide lists no additional higher level content in it. Everything here is for both.
 
-Pair it with the [revision notes](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-revision-notes/) and the [practice set](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-practice/). The course page is [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). The molecular picture of solids, liquids and gases, temperature and internal energy is in [the B.1 guide](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and/). To find weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Pair it with the [revision notes](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-revision-notes/) and the [practice set](/resources/ib-dp-physics-ideal-gases-pressure-the-gas-laws-and-kinetic-theory-practice/). The course page is [IB DP Physics](/boards/ib/ib-dp/physics/) and the printable list is the [IB DP Physics checklist](/checklists/ib/ib-dp/physics/). The molecular picture of solids, liquids and gases, temperature and internal energy is in [the B.1 guide](/resources/ib-dp-physics-molecular-model-temperature-internal-energy-and/). To find weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

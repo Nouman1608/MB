@@ -274,7 +274,7 @@ Together these **reduce costs**.
 - Condense this unit with the [rate of reaction revision notes](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction-revision-notes/).
 - Test yourself with the [rate of reaction practice questions](/resources/oxfordaqa-igcse-chemistry-rate-of-reaction-practice/).
 - Revise moles with the [moles and quantitative chemistry guide](/resources/oxfordaqa-igcse-chemistry-quantitative-chemistry/).
-- See what still needs work with a [free 10-minute diagnostic](/diagnostics/).
+- See what still needs work with a [free short diagnostic](/diagnostics/).
 - Browse every unit from the [OxfordAQA chemistry hub](/boards/oxfordaqa/igcse/chemistry/), and track progress on the [topic checklist](/checklists/oxfordaqa/igcse/chemistry/).
 
 ## Frequently asked questions

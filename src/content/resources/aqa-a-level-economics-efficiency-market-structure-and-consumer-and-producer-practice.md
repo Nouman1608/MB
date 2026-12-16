@@ -159,7 +159,7 @@ Avoid a one-sided conclusion. Argue from the evidence and say under what conditi
 
 - Review the [revision notes](/resources/aqa-a-level-economics-efficiency-market-structure-and-consumer-and-producer-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-efficiency-market-structure-and-consumer-and-producer/).
 - Visit the [AQA A-level Economics hub](/boards/aqa/a-level/economics/) and tick off the [checklist](/checklists/aqa/a-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your gaps.
+- Take the [free short diagnostics](/diagnostics/) to find your gaps.
 - Book a free trial class at [/trial/](/trial/).
 
 ## Official syllabus

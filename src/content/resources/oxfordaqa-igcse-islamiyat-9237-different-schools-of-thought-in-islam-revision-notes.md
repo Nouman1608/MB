@@ -102,18 +102,18 @@ featured: false
 
 > The Maliki school treats the practice of the people of Madinah as evidence of the Sunnah [1], because Imam Malik believed the city's way of life passed on the Prophet's (pbuh) example [1]. It also uses public interest (maslahah) [1], which lets scholars weigh benefit and harm when the texts do not settle a question [1].
 
-## Evaluating a statement
+## Examining a 12-mark statement
 
-**Statement:** "Having different schools of law weakens the Muslim community."
+**Statement:** "Having different schools of law weakens the Muslim community." The 12-mark question asks you to examine why a statement like this is significant for Muslims.
 
-| Agree | Disagree |
+| Point of significance | Evidence |
 |---|---|
-| Differences in practice may cause disputes or pride in one school | The schools agree on belief and the pillars |
-| Some may treat a school as a division of faith | The Sunni schools recognise each other; the Amman Message recognised more |
-| | Variety gives flexibility and a record of careful scholarship |
-| | Qur'an 4:59 expects disagreement and gives the method to handle it |
+| Unity matters to the Ummah | Differences in practice may cause disputes or pride in one school, and some may treat a school as a division of faith |
+| The schools share the essentials | They agree on belief and the pillars; the Sunni schools recognise each other, and the Amman Message recognised more |
+| Diversity brings flexibility | Variety gives flexibility and a record of careful scholarship |
+| Disagreement has a method | Qur'an 4:59 expects disagreement and gives the method to handle it |
 
-**Judgement:** the schools weaken unity only when differences of method are treated as differences of faith.
+**Key idea:** differences of method are not differences of faith, which is why many Muslims see the schools as compatible with unity.
 
 ## How the schools spread
 

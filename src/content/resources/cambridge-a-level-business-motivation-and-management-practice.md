@@ -137,7 +137,7 @@ These questions cover sections 2.2 Motivation and 2.3 Management of the Cambridg
 
 - Read the [revision notes](/resources/cambridge-a-level-business-motivation-and-management-revision-notes/) and the [study guide](/resources/cambridge-a-level-business-motivation-and-management/).
 - Go to the [Cambridge A Level Business hub](/boards/cambridge/a-level/business/) and the [checklist](/checklists/cambridge/a-level/business/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

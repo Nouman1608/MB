@@ -178,7 +178,7 @@ Identify which solid is pure T, which is impure T, and which is a different pure
 - Recap fast with the [revision notes for this unit](/resources/oxfordaqa-igcse-chemistry-purity-chromatography-and-gas-tests-revision-notes/).
 - Re-learn anything you missed in the [study guide for this unit](/resources/oxfordaqa-igcse-chemistry-purity-chromatography-and-gas-tests/).
 - See the whole course on the [OxfordAQA IGCSE Chemistry hub](/boards/oxfordaqa/igcse/chemistry/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/igcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

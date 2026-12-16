@@ -206,7 +206,7 @@ Immerse the bulb, stir gently and record the value only when the reading is stea
 - Go over the [revision notes](/resources/ocr-a-level-chemistry-acids-bases-and-buffers-revision-notes/) again.
 - Return to the [study guide](/resources/ocr-a-level-chemistry-acids-bases-and-buffers/) for any outcome you found hard.
 - Browse the [course hub](/boards/ocr/a-level/chemistry/) for the next topic, and record what you have finished on the [printable statement-by-statement checklist](/checklists/ocr/a-level/chemistry/).
-- Try a [free 10-minute diagnostic](/diagnostics/) on your weakest topics.
+- Try a [free short diagnostic](/diagnostics/) on your weakest topics.
 - [Book a free trial class](/trial/) and work through buffers or titration curves with one of our chemistry teachers.
 
 ## Frequently asked questions

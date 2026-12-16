@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to asif-iqbal (accountable teacher, D-379). 20
 
 These questions cover content items 1.3.1 and 1.3.2 of Topic 1.3, Putting a business idea into practice, in the Pearson Edexcel Level 1/Level 2 GCSE (9-1) in Business (1BS0) specification, Issue 2, July 2022. Calculators may be used; the Appendix 3 formulae are not supplied in the examinations. Money is in pounds and every business is invented. Profit is taken as revenue minus total costs, and the mark splits in the answers are the writer's own.
 
-Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/) and the [printable checklist](/checklists/edexcel/gcse/business/). Read the [study guide](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit/) and [revision notes](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit-revision-notes/) first. The [free 10-minute diagnostics](/diagnostics/) test wider knowledge.
+Course links: [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/) and the [printable checklist](/checklists/edexcel/gcse/business/). Read the [study guide](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit/) and [revision notes](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit-revision-notes/) first. The [free short diagnostics](/diagnostics/) test wider knowledge.
 
 ## Questions
 
@@ -169,7 +169,7 @@ Judgement: choose Plan A on the figures, because it earns more profit and carrie
 
 - Re-read the [revision notes](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit-revision-notes/) and the [study guide](/resources/edexcel-gcse-business-aims-objectives-revenue-costs-and-profit/).
 - Tick off the topic on the [printable checklist](/checklists/edexcel/gcse/business/) and visit the [Edexcel GCSE Business hub](/boards/edexcel/gcse/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

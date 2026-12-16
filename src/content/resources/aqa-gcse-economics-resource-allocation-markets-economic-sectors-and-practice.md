@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover **section 3.1.2, Resource allocation**, in the AQA GCSE Economics specification (code 8136), which began first teaching in September 2017: markets, factor and product markets, the three sectors, goods and services, and specialisation and the division of labour. There are no tiers, and every firm, country and number here is made up. Use the [study guide](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and/) if a topic is new and the [revision notes](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and-revision-notes/) for definitions. You can also visit the [subject hub](/boards/aqa/gcse/economics/) and the [printable checklist](/checklists/aqa/gcse/economics/), or take the [free 10-minute diagnostics](/diagnostics/).
+These questions cover **section 3.1.2, Resource allocation**, in the AQA GCSE Economics specification (code 8136), which began first teaching in September 2017: markets, factor and product markets, the three sectors, goods and services, and specialisation and the division of labour. There are no tiers, and every firm, country and number here is made up. Use the [study guide](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and/) if a topic is new and the [revision notes](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and-revision-notes/) for definitions. You can also visit the [subject hub](/boards/aqa/gcse/economics/) and the [printable checklist](/checklists/aqa/gcse/economics/), or take the [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -157,7 +157,7 @@ Check whether the question asks about the worker or the firm, and answer for tha
 
 - Recheck terms in the [revision notes](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and-revision-notes/), then return to the [study guide](/resources/aqa-gcse-economics-resource-allocation-markets-economic-sectors-and/) for any weak area.
 - Mark progress on the [printable checklist](/checklists/aqa/gcse/economics/) and browse the [subject hub](/boards/aqa/gcse/economics/).
-- Take a [free 10-minute diagnostic](/diagnostics/) to find your next weak spot.
+- Take a [free short diagnostic](/diagnostics/) to find your next weak spot.
 - Ask about a [free trial class](/trial/) if this topic still feels shaky.
 
 ## Official syllabus

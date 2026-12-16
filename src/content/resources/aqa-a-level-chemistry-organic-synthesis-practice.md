@@ -39,7 +39,7 @@ Learn the ideas first in the [organic synthesis study guide](/resources/aqa-a-le
 and the [revision notes](/resources/aqa-a-level-chemistry-organic-synthesis-revision-notes/). The course hub is
 [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) help you decide what to revise first.
+[free short diagnostics](/diagnostics/) help you decide what to revise first.
 
 **Data for this set.** Relative atomic masses: H = 1.0, C = 12.0, N = 14.0, O = 16.0, Na = 23.0, Br = 79.9.
 
@@ -208,7 +208,7 @@ Give two different points, each linked to a consequence such as risk to people o
   [alcohols](/resources/aqa-a-level-chemistry-alcohols-practice/)
 - [AQA A-Level Chemistry course hub](/boards/aqa/a-level/chemistry/)
 - [Printable AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

@@ -182,7 +182,7 @@ Only when the common ratio satisfies |r| < 1. State this condition before quotin
 - Practise modelling skills with the [overarching themes practice](/resources/aqa-a-level-mathematics-themes-practice/)
 - Plan your papers with the [7357 exam preparation guide](/resources/aqa-a-level-mathematics-exam-preparation/)
 - Browse the [AQA A-Level Mathematics hub](/boards/aqa/a-level/mathematics/) and tick off the [7357 checklist](/checklists/aqa/a-level/mathematics/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

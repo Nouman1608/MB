@@ -161,7 +161,7 @@ These questions cover statements B3.2a to B3.2d of module B3.2 in OCR GCSE (9-1)
 
 - Re-read the [revision notes](/resources/ocr-gcse-biology-the-endocrine-system-thyroxine-adrenaline-and-the-revision-notes/) and the [study guide](/resources/ocr-gcse-biology-the-endocrine-system-thyroxine-adrenaline-and-the/).
 - Course pages: [OCR GCSE Biology hub](/boards/ocr/gcse/biology/) and [checklist](/checklists/ocr/gcse/biology/).
-- Find your weak spots with the [free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with the [free short diagnostics](/diagnostics/).
 - Want a teacher to go through your answers? [Book a free trial class](/trial/).
 
 ## Frequently asked questions

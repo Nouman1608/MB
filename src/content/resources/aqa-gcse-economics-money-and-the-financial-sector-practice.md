@@ -114,7 +114,7 @@ A) Medium of exchange  B) Unit of account  C) Store of value  D) Means of deferr
 
 - Revise with the [revision notes](/resources/aqa-gcse-economics-money-and-the-financial-sector-revision-notes/) and re-read the [study guide](/resources/aqa-gcse-economics-money-and-the-financial-sector/).
 - Check coverage on the [checklist](/checklists/aqa/gcse/economics/) and see the [AQA GCSE Economics hub](/boards/aqa/gcse/economics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 
 ## Official syllabus
 

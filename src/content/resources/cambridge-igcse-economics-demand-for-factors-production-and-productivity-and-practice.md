@@ -150,7 +150,7 @@ This set tests sections 3.6 and 3.8 of the Cambridge IGCSE Economics 0455 syllab
 
 - Read the [revision notes](/resources/cambridge-igcse-economics-demand-for-factors-production-and-productivity-and-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-demand-for-factors-production-and-productivity-and/).
 - Tick off what you know on the [printable checklist](/checklists/cambridge/igcse/economics/) and see the [course hub](/boards/cambridge/igcse/economics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

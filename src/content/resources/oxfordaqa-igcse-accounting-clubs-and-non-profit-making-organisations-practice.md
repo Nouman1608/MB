@@ -165,7 +165,7 @@ Closing balance c/d = (1,150 plus 5,560) less 4,050 = **2,660** [1]. Both totals
 - Review the [revision notes](/resources/oxfordaqa-igcse-accounting-clubs-and-non-profit-making-organisations-revision-notes/).
 - Re-read the [study guide](/resources/oxfordaqa-igcse-accounting-clubs-and-non-profit-making-organisations/).
 - Visit the [course hub](/boards/oxfordaqa/igcse/accounting/) and the [checklist](/checklists/oxfordaqa/igcse/accounting/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

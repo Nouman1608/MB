@@ -174,7 +174,7 @@ Learn the content first in the [study guide](/resources/ib-dp-ess-climate-biomes
 - [Study guide for this unit](/resources/ib-dp-ess-climate-biomes-succession/)
 - [IB DP ESS course hub](/boards/ib/ib-dp/environmental-systems-and-societies/)
 - [Printable ESS checklist](/checklists/ib/ib-dp/environmental-systems-and-societies/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

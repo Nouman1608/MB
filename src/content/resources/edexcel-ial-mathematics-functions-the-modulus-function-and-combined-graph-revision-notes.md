@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense topics 1.1 to 1.4 of Unit P3 in the Pearson Edexcel International Advanced Subsidiary/Advanced Level in Mathematics, Further Mathematics and Pure Mathematics specification, Issue 3 (April 2019). For full explanations and worked examples, read the [study guide](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph/). The specification lists P3 as compulsory for IAL Mathematics and IAL Pure Mathematics, with IAS weighting N/A.
 
-When you are ready to test yourself, use the [practice questions](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph-practice/). The course pages are the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). The [free 10-minute diagnostics](/diagnostics/) show which topics need work first.
+When you are ready to test yourself, use the [practice questions](/resources/edexcel-ial-mathematics-functions-the-modulus-function-and-combined-graph-practice/). The course pages are the [Edexcel A-level Mathematics hub](/boards/edexcel/a-level/mathematics/) and the [printable checklist](/checklists/edexcel/a-level/mathematics/). The [free short diagnostics](/diagnostics/) show which topics need work first.
 
 ## 1.1 Rational expressions
 

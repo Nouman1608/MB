@@ -31,7 +31,7 @@ For full explanations and worked examples, use the [Database and file concepts s
 
 These notes cover **topic 10, Database and file concepts**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), sections 10.1 to 10.4. It is an **AS Level** topic. **Paper 1 (Theory)** is based on sections 1–11 and **Paper 2 (Practical)** on sections 8–11, so expect written questions and practical tasks; **Paper 4 (Advanced Practical)** may also include tasks from sections 8–10. Calculators are not allowed in Paper 1.
 
-Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Practise with the [Database and file concepts practice questions](/resources/a-level-cambridge-ict-database-and-file-concepts-practice/). Validation checks and verification methods: [Data Processing revision notes](/resources/a-ict-data-processing-revision-notes/). Find weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Practise with the [Database and file concepts practice questions](/resources/a-level-cambridge-ict-database-and-file-concepts-practice/). Validation checks and verification methods: [Data Processing revision notes](/resources/a-ict-data-processing-revision-notes/). Find weak spots with a [free short diagnostic](/diagnostics/).
 
 ## 10.1 Data types and field sizes
 

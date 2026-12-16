@@ -41,7 +41,7 @@ Related notes: [Coronary heart disease](/resources/aqa-gcse-biology-8461-coronar
 [Infection and response revision notes](/resources/aqa-gcse-biology-8461-infection-and-response-revision-notes/).
 Type 2 diabetes is explained further in the [Homeostasis and response revision notes](/resources/aqa-gcse-biology-8461-homeostasis-and-response-revision-notes/).
 The course hub is [AQA GCSE Biology](/boards/aqa/gcse/biology/), and the [printable checklist](/checklists/aqa/gcse/biology/)
-lists every point. To find your weak spots fast, try the [free 10-minute diagnostics](/diagnostics/).
+lists every point. To find your weak spots fast, try the [free short diagnostics](/diagnostics/).
 
 ## 4.2.2.5 Health and disease
 

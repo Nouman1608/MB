@@ -152,7 +152,7 @@ This set tests sections 2.9 and 2.10 of the Cambridge IGCSE Economics 0455 sylla
 
 - Review the [revision notes](/resources/cambridge-igcse-economics-the-market-economic-system-and-market-failure-revision-notes/) and the [study guide](/resources/cambridge-igcse-economics-the-market-economic-system-and-market-failure/).
 - Visit the [Cambridge IGCSE Economics hub](/boards/cambridge/igcse/economics/) and the [printable checklist](/checklists/cambridge/igcse/economics/).
-- Try all [free 10-minute diagnostics](/diagnostics/).
+- Try all [free short diagnostics](/diagnostics/).
 - Book a free trial class: [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OxfordAQA International AS and A-level Economics (9640) specification, version 1.2, sections 3.3.4.1 and 3.3.4.2: the demand for labour, marginal productivity theory and the supply of labour to different labour markets. Section 3.3 is extra International A2 content. All firms and figures are invented and illustrative. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour/) and the [revision notes](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). Not sure of your level? Try a free [10-minute diagnostic](/diagnostics/).
+These questions follow the OxfordAQA International AS and A-level Economics (9640) specification, version 1.2, sections 3.3.4.1 and 3.3.4.2: the demand for labour, marginal productivity theory and the supply of labour to different labour markets. Section 3.3 is extra International A2 content. All firms and figures are invented and illustrative. Learn the content first from the [study guide](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour/) and the [revision notes](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour-revision-notes/). Course pages: [hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/). Not sure of your level? Try a free [short diagnostic](/diagnostics/).
 
 ## Questions
 
@@ -133,7 +133,7 @@ These questions follow the OxfordAQA International AS and A-level Economics (964
 
 - Re-read the [revision notes](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-economics-demand-for-and-supply-of-labour/).
 - Course pages: [OxfordAQA A-level Economics hub](/boards/oxfordaqa/a-level/economics/) and [checklist](/checklists/oxfordaqa/a-level/economics/).
-- Take one of our [all free 10-minute diagnostics](/diagnostics/).
+- Take one of our [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 For full explanations and longer worked examples, use the [Equilibria study guide](/resources/ocr-gcse-chemistry-equilibria/).
 
-Here is **C5.3 Equilibria** in short form, from the J248 specification for OCR GCSE (9–1) Chemistry A (Gateway Science), Version 4.0, August 2026: learning outcomes C5.3a–C5.3c and mathematical learning outcomes CM5.3i–CM5.3iv. C5.3a and C5.3b are tested at both tiers; C5.3c is **Higher Tier only**. Topic C5 is assessed on Paper 2 (Foundation) or Paper 4 (Higher), according to the assessment overview. Then test yourself with the [Equilibria practice questions](/resources/ocr-gcse-chemistry-equilibria-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) has the rest of the course, the [J248 checklist](/checklists/ocr/gcse/chemistry/) lets you tick statements off, and the [free 10-minute diagnostics](/diagnostics/) show where to focus.
+Here is **C5.3 Equilibria** in short form, from the J248 specification for OCR GCSE (9–1) Chemistry A (Gateway Science), Version 4.0, August 2026: learning outcomes C5.3a–C5.3c and mathematical learning outcomes CM5.3i–CM5.3iv. C5.3a and C5.3b are tested at both tiers; C5.3c is **Higher Tier only**. Topic C5 is assessed on Paper 2 (Foundation) or Paper 4 (Higher), according to the assessment overview. Then test yourself with the [Equilibria practice questions](/resources/ocr-gcse-chemistry-equilibria-practice/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) has the rest of the course, the [J248 checklist](/checklists/ocr/gcse/chemistry/) lets you tick statements off, and the [free short diagnostics](/diagnostics/) show where to focus.
 
 ## Key definitions
 

@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover OCR GCSE Physics A (Gateway Science, J249), specification Version 5.0 (July 2026), learning outcomes P6.1a to P6.1g. All of them test content assessed in both Foundation and Higher Tier papers. Read the [study guide](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations/) first, or use the [revision notes](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-revision-notes/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/). Use a periodic table where you need an element's name or atomic number.
+These questions cover OCR GCSE Physics A (Gateway Science, J249), specification Version 5.0 (July 2026), learning outcomes P6.1a to P6.1g. All of them test content assessed in both Foundation and Higher Tier papers. Read the [study guide](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations/) first, or use the [revision notes](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-revision-notes/). Course links: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/). Use a periodic table where you need an element's name or atomic number.
 
 ## Questions
 
@@ -151,7 +151,7 @@ These questions cover OCR GCSE Physics A (Gateway Science, J249), specification 
 - Condense the topic with the [revision notes](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations-revision-notes/).
 - Re-read the full explanations in the [study guide](/resources/ocr-gcse-physics-nuclear-structure-isotopes-and-decay-equations/).
 - Course page: [OCR GCSE Physics hub](/boards/ocr/gcse/physics/), and the [printable checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find your weakest topics.
+- Take the [free short diagnostics](/diagnostics/) to find your weakest topics.
 - [Book a free trial class](/trial/) if you want help with any of these.
 
 ## Frequently asked questions

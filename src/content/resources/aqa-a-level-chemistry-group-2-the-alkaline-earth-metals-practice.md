@@ -234,7 +234,7 @@ Forgetting the 1 : 2 ratio of TiCl₄ to Mg when finding the limiting reagent, a
 - [Group 2 study guide](/resources/aqa-a-level-chemistry-group-2-the-alkaline-earth-metals/)
 - [AQA A-Level Chemistry course hub](/boards/aqa/a-level/chemistry/)
 - [Printable AQA A-Level Chemistry checklist](/checklists/aqa/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

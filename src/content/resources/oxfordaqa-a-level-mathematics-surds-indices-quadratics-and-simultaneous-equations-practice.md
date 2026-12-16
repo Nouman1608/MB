@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These questions cover specification content P1.1 (Algebra) in the OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2: surds, indices, quadratics, simultaneous equations and inequalities. The specification states this content is part of International AS Unit P1 (Pure Maths, section 3.1). Learn the methods first in the [study guide](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations/) or the [revision notes](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations-revision-notes/).
 
-Related links: [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [Pure Maths 1 practice questions](/resources/oxfordaqa-a-level-mathematics-p1-practice/) and [free 10-minute diagnostics](/diagnostics/).
+Related links: [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/), [printable checklist](/checklists/oxfordaqa/a-level/mathematics/), [Pure Maths 1 practice questions](/resources/oxfordaqa-a-level-mathematics-p1-practice/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -148,7 +148,7 @@ Related links: [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics
 
 - Review the [revision notes](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations-revision-notes/) and the [study guide](/resources/oxfordaqa-a-level-mathematics-surds-indices-quadratics-and-simultaneous-equations/).
 - Go to the [OxfordAQA Mathematics hub](/boards/oxfordaqa/a-level/mathematics/) and the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/) to see which topics need work.
+- Try all the [free short diagnostics](/diagnostics/) to see which topics need work.
 - [Book a free trial class](/trial/) for support with anything you could not finish.
 
 ## Frequently asked questions

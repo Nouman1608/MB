@@ -186,7 +186,7 @@ A single net figure without the ledger account gives no route to partial credit 
 - Practise topic 1.1 with the [principles practice questions](/resources/edexcel-a-level-accounting-principles-practice/)
 - Course hub: [Edexcel A-Level Accounting](/boards/edexcel/a-level/accounting/)
 - Printable [checklist](/checklists/edexcel/a-level/accounting/)
-- Try [all free 10-minute diagnostics](/diagnostics/)
+- Try [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

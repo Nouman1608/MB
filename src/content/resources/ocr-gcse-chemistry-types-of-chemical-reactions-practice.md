@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to farhat-ul-ain-sehgal (accountable teacher, 
 
 Every question below is on sub-topic **C3.3 Types of chemical reactions** of the OCR GCSE (9–1) Chemistry A (Gateway Science) J248 specification (Version 4.0, August 2026). Together the questions test outcomes C3.3a–C3.3k, mathematical learning outcome CM3.3i, and the PAG C6 and PAG C7 practical suggestions. Questions on C3.3b, C3.3g, C3.3i and C3.3j are labelled **Higher Tier only**; the rest suit both tiers.
 
-Before you start, work through the [Types of chemical reactions study guide](/resources/ocr-gcse-chemistry-types-of-chemical-reactions/) or the [Types of chemical reactions revision notes](/resources/ocr-gcse-chemistry-types-of-chemical-reactions-revision-notes/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [J248 checklist](/checklists/ocr/gcse/chemistry/) place C3.3 in the whole course; a free [10-minute diagnostic](/diagnostics/) points you to weak areas.
+Before you start, work through the [Types of chemical reactions study guide](/resources/ocr-gcse-chemistry-types-of-chemical-reactions/) or the [Types of chemical reactions revision notes](/resources/ocr-gcse-chemistry-types-of-chemical-reactions-revision-notes/). The [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/) and the [J248 checklist](/checklists/ocr/gcse/chemistry/) place C3.3 in the whole course; a free [short diagnostic](/diagnostics/) points you to weak areas.
 
 ## Questions
 
@@ -197,7 +197,7 @@ Explain, in terms of oxygen, which substance is oxidised and which is reduced, a
 - Recap with the [Types of chemical reactions revision notes](/resources/ocr-gcse-chemistry-types-of-chemical-reactions-revision-notes/).
 - Go back to the [Types of chemical reactions study guide](/resources/ocr-gcse-chemistry-types-of-chemical-reactions/) for the outcomes that caught you out.
 - Tick off C3.3 on the [J248 checklist](/checklists/ocr/gcse/chemistry/) and pick your next topic from the [OCR GCSE Chemistry hub](/boards/ocr/gcse/chemistry/).
-- Try one of the [free 10-minute diagnostics](/diagnostics/).
+- Try one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

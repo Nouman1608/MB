@@ -196,7 +196,7 @@ Estimate the limit of k(x) as x → 0, and explain why k(0) cannot be found by s
 - Re-learn any weak topic in the [study guide](/resources/ib-dp-mathematics-ai-calculus-sl/).
 - See the rest of the course on the [IB DP Maths AI course hub](/boards/ib/ib-dp/mathematics-applications-and-interpretation/) and tick off the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-applications-and-interpretation/).
 - Plan your final weeks with the [AI exam preparation guide](/resources/ib-dp-mathematics-applications-and-interpretation-exam-preparation/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -40,7 +40,7 @@ Related: the [study guide](/resources/edexcel-ial-chemistry-shapes-of-molecules-
 or the [revision notes](/resources/edexcel-ial-chemistry-shapes-of-molecules-and-metallic-bonding-revision-notes/).
 For earlier parts of Topic 3, use the [Unit 1 bonding practice questions](/resources/edexcel-a-level-chemistry-bonding-practice/).
 Course hub: [Edexcel International A Level Chemistry](/boards/edexcel/a-level/chemistry/).
-Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/). Diagnostics: [free 10-minute diagnostics](/diagnostics/).
+Checklist: [printable checklist](/checklists/edexcel/a-level/chemistry/). Diagnostics: [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -201,7 +201,7 @@ N₂ = 0.110 nm. Explain why the N≡N bond is shorter than the N-N bond. **[2]*
 - [Study guide](/resources/edexcel-ial-chemistry-shapes-of-molecules-and-metallic-bonding/)
 - [Edexcel International A Level Chemistry hub](/boards/edexcel/a-level/chemistry/)
 - [Printable checklist](/checklists/edexcel/a-level/chemistry/)
-- Find your weak spots with [all free 10-minute diagnostics](/diagnostics/).
+- Find your weak spots with [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

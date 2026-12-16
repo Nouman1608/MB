@@ -69,7 +69,8 @@
     "audit:course-isolation": "node scripts/audit-course-isolation.mjs",
     "audit:filler-blocks": "node scripts/audit-filler-blocks.mjs",
     "audit:overview-consistency": "node scripts/audit-overview-subtopic-consistency.mjs",
-    "check:content-store": "node scripts/check-content-store-size.mjs"
+    "check:content-store": "node scripts/check-content-store-size.mjs",
+    "check:figure-board-labels": "node --experimental-strip-types scripts/validate-figure-board-labels.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",

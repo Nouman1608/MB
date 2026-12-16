@@ -182,7 +182,7 @@ Learn the methods first in the [study guide](/resources/ib-dp-mathematics-aa-sl-
 - Check paper structure and timing in the [exam preparation guide](/resources/ib-dp-mathematics-analysis-and-approaches-exam-preparation/).
 - See the full course on the [IB DP Maths AA course hub](/boards/ib/ib-dp/mathematics-analysis-and-approaches/).
 - Tick off sections on the [printable syllabus checklist](/checklists/ib/ib-dp/mathematics-analysis-and-approaches/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

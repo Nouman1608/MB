@@ -248,7 +248,7 @@ Dividing by cos x at the start would lose π/2 and 3π/2.
 - In R cos(θ − α) form, finding α from tan α = a/b instead of b/a, or giving α in degrees when the interval is in radians.
 - Using the sine rule for an angle without checking whether the obtuse alternative is possible.
 
-For the link between small angles and differentiating sin x from first principles, see the [Differentiation revision notes](/resources/aqa-a-level-mathematics-differentiation-revision-notes/). For examiner-style setting out of a "show that", see the [exam preparation guide](/resources/aqa-a-level-mathematics-exam-preparation/). When you're ready, the [free 10-minute diagnostics](/diagnostics/) help you find other gaps.
+For the link between small angles and differentiating sin x from first principles, see the [Differentiation revision notes](/resources/aqa-a-level-mathematics-differentiation-revision-notes/). For examiner-style setting out of a "show that", see the [exam preparation guide](/resources/aqa-a-level-mathematics-exam-preparation/). When you're ready, the [free short diagnostics](/diagnostics/) help you find other gaps.
 
 ## Frequently asked questions
 

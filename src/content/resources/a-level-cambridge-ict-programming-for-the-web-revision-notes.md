@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 These revision notes cover **topic 21, Programming for the web**, of Cambridge International AS & A Level Information Technology (9626), following the syllabus for examination in 2025, 2026 and 2027 (version 3), section 21.1. Topic 21 is **A Level only**. Paper 3 (Advanced Theory) questions are based on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21, so expect JavaScript in both. For full explanations and worked examples, use the [Programming for the web study guide](/resources/a-level-cambridge-ict-programming-for-the-web/).
 
-Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Test yourself with the [Programming for the web practice questions](/resources/a-level-cambridge-ict-programming-for-the-web-practice/), and find your weak spots with a [free 10-minute diagnostic](/diagnostics/). Pseudocode versions of loops and selection are in the [Algorithms and flowcharts revision notes](/resources/a-level-cambridge-ict-algorithms-and-flowcharts-revision-notes/).
+Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Test yourself with the [Programming for the web practice questions](/resources/a-level-cambridge-ict-programming-for-the-web-practice/), and find your weak spots with a [free short diagnostic](/diagnostics/). Pseudocode versions of loops and selection are in the [Algorithms and flowcharts revision notes](/resources/a-level-cambridge-ict-algorithms-and-flowcharts-revision-notes/).
 
 ## Topic 21 at a glance
 

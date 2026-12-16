@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover sections 1.1 (Types of business organisation) and 1.2 (Accounting concepts) of Topic 1 in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. All businesses and people are invented and amounts are in dollars ($). The specification does not list business-type characteristics or stakeholder groups, so those questions use standard accounting knowledge.
 
-Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free 10-minute diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts/), [revision notes](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-revision-notes/).
+Links: [Edexcel IGCSE Accounting hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [all free short diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts/), [revision notes](/resources/edexcel-igcse-accounting-types-of-business-organisation-and-accounting-concepts-revision-notes/).
 
 ## Questions
 

@@ -30,7 +30,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379). 
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section 2.11 of the Cambridge O Level Economics syllabus for examination in 2026: the mixed economic system and government intervention. All figures are invented and illustrative. If a method is unfamiliar, work through the [study guide](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention/) before trying these. The [revision notes](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention-revision-notes/) give quick recall. Course links: [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and [printable checklist](/checklists/cambridge/o-level/economics/). The [free 10-minute diagnostics](/diagnostics/) show where to start.
+These questions cover section 2.11 of the Cambridge O Level Economics syllabus for examination in 2026: the mixed economic system and government intervention. All figures are invented and illustrative. If a method is unfamiliar, work through the [study guide](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention/) before trying these. The [revision notes](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention-revision-notes/) give quick recall. Course links: [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and [printable checklist](/checklists/cambridge/o-level/economics/). The [free short diagnostics](/diagnostics/) show where to start.
 
 ## Questions
 
@@ -190,7 +190,7 @@ Explain why each advantage or drawback happens, such as the profit motive drivin
 
 - Re-read the [study guide](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention/) and [revision notes](/resources/cambridge-o-level-economics-the-mixed-economic-system-and-government-intervention-revision-notes/).
 - Check the [Cambridge O Level Economics hub](/boards/cambridge/o-level/economics/) and the [printable checklist](/checklists/cambridge/o-level/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to see which topics need work.
+- Take the [free short diagnostics](/diagnostics/) to see which topics need work.
 - Ask about a [free trial class](/trial/).
 
 ## Official syllabus

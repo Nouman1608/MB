@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OxfordAQA International AS and A-level Mathematics specification (9660, Version 5.2), section P2.10 (first part). The content belongs to International A-level (A2) Unit P2 and is not examined at International AS. Column vectors are written across the line: (3, −4, 12) means a column of 3, −4, 12. See the [study guide](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector/) and [revision notes](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector-revision-notes/). Other links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [checklist](/checklists/oxfordaqa/a-level/mathematics/) and [free 10-minute diagnostics](/diagnostics/).
+These questions follow the OxfordAQA International AS and A-level Mathematics specification (9660, Version 5.2), section P2.10 (first part). The content belongs to International A-level (A2) Unit P2 and is not examined at International AS. Column vectors are written across the line: (3, −4, 12) means a column of 3, −4, 12. See the [study guide](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector/) and [revision notes](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector-revision-notes/). Other links: [course hub](/boards/oxfordaqa/a-level/mathematics/), [checklist](/checklists/oxfordaqa/a-level/mathematics/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -146,7 +146,7 @@ These questions follow the OxfordAQA International AS and A-level Mathematics sp
 - Revisit the [revision notes](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector-revision-notes/) for the method boxes.
 - Reread the [study guide](/resources/oxfordaqa-a-level-mathematics-vectors-in-two-and-three-dimensions-and-vector/) for any worked example you found hard.
 - Return to the [course hub](/boards/oxfordaqa/a-level/mathematics/) and the [checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

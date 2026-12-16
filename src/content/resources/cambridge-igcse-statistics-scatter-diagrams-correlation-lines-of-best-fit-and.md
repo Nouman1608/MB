@@ -243,7 +243,7 @@ Likewise, the drinks line gives y = 5 × 5 − 30 = −5 at 5 °C. Sales cannot 
 
 ## More on this topic
 
-Condense this unit with the [revision notes](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and-revision-notes/), then try the [practice questions](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and-practice/). To check your overall readiness, take the [free 10-minute diagnostics](/diagnostics/).
+Condense this unit with the [revision notes](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and-revision-notes/), then try the [practice questions](/resources/cambridge-igcse-statistics-scatter-diagrams-correlation-lines-of-best-fit-and-practice/). To check your overall readiness, take the [free short diagnostics](/diagnostics/).
 
 ## Frequently asked questions
 

@@ -181,9 +181,12 @@ Both are affected by real factors examiners expect you to name: **speed**
 (both distances increase — thinking distance because more distance is
 covered in the same reaction time, braking distance because kinetic energy
 increases with the square of speed), **tiredness, alcohol and drugs**
-(increase thinking distance, by slowing reaction time), and **load, tyre
-condition and road conditions** (increase braking distance, by reducing the
-grip available to decelerate the vehicle).
+(increase thinking distance, by slowing reaction time), **tyre condition
+and road conditions** (increase braking distance, by reducing the grip
+available to decelerate the vehicle), and **load** (increases braking
+distance because a loaded vehicle has more mass: it has more kinetic energy
+to remove, and the same braking force gives a smaller deceleration, since
+a = F/m).
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/forces-and-motion--04-terminal-velocity.webp" width="900" height="880" alt="A speed-time graph rises then levels at 50 m/s. Free-body diagrams at A, B and C show weight 800 N with drag 0, about 290 N and about 800 N, so the resultant falls from 800 N to about zero." loading="lazy">
@@ -238,8 +241,9 @@ objects.
 *resultant* force — the driving force and drag are both still acting, just
 equal and opposite.
 - **Confusing thinking distance and braking distance factors.** Reaction-time
-factors (tiredness, alcohol, drugs) affect thinking distance; grip-related
-factors (tyres, road, load) affect braking distance; speed affects both.
+factors (tiredness, alcohol, drugs) affect thinking distance; tyres, road
+and load affect braking distance (tyres and road through grip, load through
+the extra mass); speed affects both.
 - **Trying to use F = mv²/r.** It's explicitly excluded from this syllabus
 — answer circular motion questions with the qualitative relationships only.
 

@@ -32,7 +32,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379). 2
 
 These questions cover **topic 20, Animation** (section 20.1) of the Cambridge International AS & A Level Information Technology 9626 syllabus for examination in 2025, 2026 and 2027 (version 3). This is **A Level only** content. The syllabus bases Paper 3 (Advanced Theory) questions on sections 12–21 and Paper 4 (Advanced Practical) tasks on sections 17–21. Every question here can be answered on paper, and the numbers work without a calculator, as calculators are not allowed in Paper 3.
 
-Learn the content first in the [Animation study guide](/resources/a-level-cambridge-ict-animation/) and the [Animation revision notes](/resources/a-level-cambridge-ict-animation-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free 10-minute diagnostic](/diagnostics/).
+Learn the content first in the [Animation study guide](/resources/a-level-cambridge-ict-animation/) and the [Animation revision notes](/resources/a-level-cambridge-ict-animation-revision-notes/). Course hub: [Cambridge A Level ICT](/boards/cambridge/a-level/ict/). Checklist: [9626 checklist](/checklists/cambridge/a-level/ict/). Find your weak spots with a [free short diagnostic](/diagnostics/).
 
 Answers show one acceptable set of points, with a [1] per creditworthy point. This is indicative marking, not an official mark scheme; other valid points also earn credit.
 
@@ -180,7 +180,7 @@ Add the step to the angle each frame [1]; test both limits [1]; reverse the sign
 - Go back to the [Animation study guide](/resources/a-level-cambridge-ict-animation/) for full explanations.
 - Frame rates and aspect ratios also appear in [Video and audio editing](/resources/a-level-cambridge-ict-video-and-audio-editing/).
 - [Cambridge A Level ICT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

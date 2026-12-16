@@ -37,7 +37,7 @@ reviewNote: "2026-11-08: credited to javaid-iqbal-sabri (accountable teacher, D-
 
 These questions cover sections 1.3 Use of technology in accounting and 1.4 Professional ethics of Topic 1, The accounting environment, in the Pearson Edexcel International GCSE in Accounting (4AC1) specification, Issue 1, October 2016. Paper 1 draws exclusively on Topics 1 to 3. Businesses and people are invented; amounts are in dollars.
 
-Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free 10-minute diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics/) and [revision notes](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-revision-notes/).
+Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printable checklist](/checklists/edexcel/igcse/accounting/), [free short diagnostics](/diagnostics/), [study guide](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics/) and [revision notes](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-revision-notes/).
 
 ## Questions
 
@@ -184,7 +184,7 @@ Justified conclusion, for example: software for a business with many daily trans
 - Condense the unit with the [revision notes](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics-revision-notes/).
 - Go back to the [study guide](/resources/edexcel-igcse-accounting-technology-in-accounting-and-professional-ethics/) for explanations.
 - Check coverage on the [4AC1 course hub](/boards/edexcel/igcse/accounting/) and tick off the [printable checklist](/checklists/edexcel/igcse/accounting/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

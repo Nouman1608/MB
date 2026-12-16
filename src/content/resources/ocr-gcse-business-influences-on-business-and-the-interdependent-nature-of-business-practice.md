@@ -150,7 +150,7 @@ Use the figures given, such as forecast profit, ARR or break-even, to compare th
 
 - Re-read the [study guide](/resources/ocr-gcse-business-influences-on-business-and-the-interdependent-nature-of-business/) and the [revision notes](/resources/ocr-gcse-business-influences-on-business-and-the-interdependent-nature-of-business-revision-notes/).
 - Return to the [OCR GCSE Business hub](/boards/ocr/gcse/business/) and tick off topics on the [checklist](/checklists/ocr/gcse/business/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -25,7 +25,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 ---
 These revision notes condense section 5.01, Calculations with ratio, from the OCR GCSE (9-1) Mathematics (J560) specification, Version 2.1 (August 2026), first assessment 2017. The content is Foundation and Higher: no statement in this unit is Higher tier only. The [study guide](/resources/ocr-gcse-mathematics-ratio-simplifying-dividing-ratios-and-fractions-and/) has the full explanations and longer worked solutions. Then try the [practice questions](/resources/ocr-gcse-mathematics-ratio-simplifying-dividing-ratios-and-fractions-and-practice/).
 
-Links: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [printable checklist](/checklists/ocr/gcse/mathematics/), [free 10-minute diagnostics](/diagnostics/), and the related page on [fractions, decimals and percentages](/resources/ocr-gcse-mathematics-fractions-decimals-percentages-revision-notes/).
+Links: [OCR GCSE Mathematics hub](/boards/ocr/gcse/mathematics/), [printable checklist](/checklists/ocr/gcse/mathematics/), [free short diagnostics](/diagnostics/), and the related page on [fractions, decimals and percentages](/resources/ocr-gcse-mathematics-fractions-decimals-percentages-revision-notes/).
 
 ## Key ideas at a glance
 

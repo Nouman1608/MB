@@ -29,7 +29,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions follow the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), first assessment 2018, sections 1.02l, 1.02s, 1.02u, 1.02v, 1.02w and 1.02x. Single transformations (1.02w) are Stage 1, common with AS (H230). Everything else here is Stage 2, A Level only. Teaching is in the [study guide](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph/); a condensed version is in the [revision notes](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-revision-notes/). Course pages: [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/). Try the [free 10-minute diagnostics](/diagnostics/) to find weak spots first.
+These questions follow the OCR A Level Mathematics A (H240) specification, Version 3.1 (August 2026), first assessment 2018, sections 1.02l, 1.02s, 1.02u, 1.02v, 1.02w and 1.02x. Single transformations (1.02w) are Stage 1, common with AS (H230). Everything else here is Stage 2, A Level only. Teaching is in the [study guide](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph/); a condensed version is in the [revision notes](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-revision-notes/). Course pages: [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/). Try the [free short diagnostics](/diagnostics/) to find weak spots first.
 
 ## Questions
 
@@ -163,7 +163,7 @@ Give its full name with the details: "translation by the vector", or "stretch, s
 - Read the [study guide](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph/) for the full method.
 - Condense with the [revision notes](/resources/ocr-a-level-mathematics-modulus-functions-inverses-composites-and-graph-revision-notes/).
 - Tick off progress on the [printable checklist](/checklists/ocr/a-level/mathematics/) and see the [OCR A Level Mathematics hub](/boards/ocr/a-level/mathematics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - Want help in person or online? [Book a free trial class](/trial/).
 
 ## Official syllabus

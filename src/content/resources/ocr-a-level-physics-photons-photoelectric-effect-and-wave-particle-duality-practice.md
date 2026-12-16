@@ -156,7 +156,7 @@ Name diffraction of the electrons by the regularly spaced atoms in the graphite 
 
 - Read the [revision notes](/resources/ocr-a-level-physics-photons-photoelectric-effect-and-wave-particle-duality-revision-notes/) and the [study guide](/resources/ocr-a-level-physics-photons-photoelectric-effect-and-wave-particle-duality/).
 - Return to the [OCR A Level Physics hub](/boards/ocr/a-level/physics/) and tick items off the [checklist](/checklists/ocr/a-level/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

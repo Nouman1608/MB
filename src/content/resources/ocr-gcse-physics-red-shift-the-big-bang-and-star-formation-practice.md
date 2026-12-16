@@ -150,7 +150,7 @@ Statement 2: Microwaves arrive at Earth from all directions with almost the same
 - [Study guide](/resources/ocr-gcse-physics-red-shift-the-big-bang-and-star-formation/)
 - [OCR GCSE Physics hub](/boards/ocr/gcse/physics/)
 - [Printable checklist](/checklists/ocr/gcse/physics/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

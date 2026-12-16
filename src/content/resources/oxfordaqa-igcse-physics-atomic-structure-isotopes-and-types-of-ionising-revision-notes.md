@@ -28,7 +28,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 ---
 These notes condense sections 3.7.1 a to f and 3.7.2 a to g of the OxfordAQA International GCSE Physics (9203) specification, for exams May/June 2018 onwards. The qualification is untiered. For full explanations read the [study guide](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising/), then test yourself with the [practice questions](/resources/oxfordaqa-igcse-physics-atomic-structure-isotopes-and-types-of-ionising-practice/).
 
-Other useful pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [10-minute diagnostics](/diagnostics/) and the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
+Other useful pages: the [course hub](/boards/oxfordaqa/igcse/physics/), the [printable checklist](/checklists/oxfordaqa/igcse/physics/), the [short diagnostics](/diagnostics/) and the [exam preparation page](/resources/oxfordaqa-igcse-physics-exam-preparation/).
 
 ## Definitions to learn word for word
 

@@ -35,7 +35,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions practise IB Diploma Programme Biology A1.1 (Water) and A1.2 (Nucleic acids) from the IB *Biology guide*, first assessment 2025. Questions 10 to 12 are marked "HL only" because they test additional higher level statements (A1.1.7, A1.1.8 and A1.2.11 to A1.2.15).
 
-Revise with the [study guide](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/) and the [revision notes](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free 10-minute diagnostics](/diagnostics/).
+Revise with the [study guide](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/) and the [revision notes](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-revision-notes/). Course pages: [IB DP Biology hub](/boards/ib/ib-dp/biology/), [printable checklist](/checklists/ib/ib-dp/biology/) and [free short diagnostics](/diagnostics/).
 
 ## Questions
 
@@ -149,7 +149,7 @@ Two species gave these base percentages: species W had A 31.2, T 31.0, G 18.9, C
 - Reread the [study guide](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and/) for any question you missed.
 - Use the [revision notes](/resources/ib-dp-biology-water-and-nucleic-acids-properties-of-water-dna-and-revision-notes/) for a final recap.
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

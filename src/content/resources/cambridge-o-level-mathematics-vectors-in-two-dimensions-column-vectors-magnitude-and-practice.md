@@ -191,7 +191,7 @@ Usually not. Add the vectors first and then find the magnitude of the result.
 - Return to the [revision notes](/resources/cambridge-o-level-mathematics-vectors-in-two-dimensions-column-vectors-magnitude-and-revision-notes/) for quick recall.
 - Re-read the [study guide](/resources/cambridge-o-level-mathematics-vectors-in-two-dimensions-column-vectors-magnitude-and/) for any question you could not start.
 - Visit the [course hub](/boards/cambridge/o-level/mathematics/) and tick items off the [checklist](/checklists/cambridge/o-level/mathematics/).
-- Take one of our [free 10-minute diagnostics](/diagnostics/) to find your next weak area.
+- Take one of our [free short diagnostics](/diagnostics/) to find your next weak area.
 - [Book a free trial class](/trial/) if you would like help from a teacher.
 
 ## Official syllabus

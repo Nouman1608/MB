@@ -172,7 +172,7 @@ Calculate the interest for the year, then divide by 12. Forgetting to convert an
 
 - Re-read the [revision notes](/resources/ocr-gcse-economics-the-labour-market-and-wages-gross-and-net-pay-money-revision-notes/) and the [study guide](/resources/ocr-gcse-economics-the-labour-market-and-wages-gross-and-net-pay-money/).
 - Go to the [OCR GCSE Economics hub](/boards/ocr/gcse/economics/) and tick off the [checklist](/checklists/ocr/gcse/economics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -164,7 +164,7 @@ In a problem with two unknowns, rounding z-values to two decimal places can shif
 - Recap the ideas in the [revision notes](/resources/ocr-a-level-mathematics-the-normal-distribution-and-choosing-an-appropriate-revision-notes/).
 - Read the full explanations in the [study guide](/resources/ocr-a-level-mathematics-the-normal-distribution-and-choosing-an-appropriate/).
 - See the [OCR Mathematics A hub](/boards/ocr/a-level/mathematics/) and the [printable checklist](/checklists/ocr/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find gaps.
+- Take one of the [free short diagnostics](/diagnostics/) to find gaps.
 - Book a free trial class: [/trial/](/trial/).
 
 ## Official syllabus

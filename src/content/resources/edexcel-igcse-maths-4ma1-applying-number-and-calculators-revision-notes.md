@@ -33,7 +33,7 @@ For full explanations and worked examples, use the [Applying number and electron
 
 These notes cover sections 1.10 (Applying number) and 1.11 (Electronic calculators) of topic 1 in the Pearson Edexcel International GCSE Mathematics A (4MA1) specification, Issue 2 (November 2017), first assessed in June 2018 with papers in January and June. Both sections are Foundation Tier content, and the Higher Tier lists them as "See Foundation Tier", so they apply in full to both tiers. Nothing here is Higher tier only. A calculator may be used on all four papers (1F, 2F, 1H, 2H).
 
-Links: [practice questions](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-practice/) · [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/) · [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) · [free 10-minute diagnostics](/diagnostics/) · topic-level [Numbers and the number system revision notes](/resources/edexcel-igcse-mathematics-number-revision-notes/) (percentages, ratio, bounds, standard form).
+Links: [practice questions](/resources/edexcel-igcse-maths-4ma1-applying-number-and-calculators-practice/) · [Edexcel IGCSE Mathematics hub](/boards/edexcel/igcse/mathematics/) · [printable 4MA1 checklist](/checklists/edexcel/igcse/mathematics/) · [free short diagnostics](/diagnostics/) · topic-level [Numbers and the number system revision notes](/resources/edexcel-igcse-mathematics-number-revision-notes/) (percentages, ratio, bounds, standard form).
 
 ## The specification in four lines
 

@@ -142,7 +142,7 @@ No. Raising aggregate demand suits cyclical unemployment; structural and frictio
 
 - Review the [revision notes](/resources/aqa-a-level-economics-employment-and-unemployment-revision-notes/) and the [study guide](/resources/aqa-a-level-economics-employment-and-unemployment/).
 - Visit the [course hub](/boards/aqa/a-level/economics/) and the [checklist](/checklists/aqa/a-level/economics/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

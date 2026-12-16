@@ -150,7 +150,7 @@ These questions cover section 3.3 Marketing mix of the Cambridge IGCSE Business 
 
 - Re-read the [revision notes](/resources/igcse-business-0264-marketing-mix-revision-notes/) and the [study guide](/resources/igcse-business-0264-marketing-mix/).
 - Return to the [IGCSE Business hub](/boards/cambridge/igcse/business/) or tick off the [checklist](/checklists/cambridge/igcse/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

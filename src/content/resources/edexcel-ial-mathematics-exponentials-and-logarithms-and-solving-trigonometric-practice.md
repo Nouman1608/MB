@@ -163,7 +163,7 @@ It covers Unit P2 topics 5.1 to 5.3 on exponentials and logarithms and 6.1 to 6.
 - Revise with the [revision notes](/resources/edexcel-ial-mathematics-exponentials-and-logarithms-and-solving-trigonometric-revision-notes/).
 - Re-read the [study guide](/resources/edexcel-ial-mathematics-exponentials-and-logarithms-and-solving-trigonometric/).
 - Return to the [Pearson Edexcel International A Level Mathematics hub](/boards/edexcel/a-level/mathematics/) or the [printable checklist](/checklists/edexcel/a-level/mathematics/).
-- Try the [free 10-minute diagnostics](/diagnostics/).
+- Try the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

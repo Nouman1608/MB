@@ -174,7 +174,7 @@ Say whether the error makes Mr too high or too low, and explain why. Stating onl
 - [Organic analysis practice](/resources/aqa-a-level-chemistry-organic-analysis-practice/)
 - Course pages: [AQA A-Level Chemistry hub](/boards/aqa/a-level/chemistry/)
 - Progress tracker: [printable checklist](/checklists/aqa/a-level/chemistry/)
-- Other gaps: [all free 10-minute diagnostics](/diagnostics/)
+- Other gaps: [all free short diagnostics](/diagnostics/)
 - Prefer live teaching? [Book a free trial class](/trial/)
 
 ## Official syllabus

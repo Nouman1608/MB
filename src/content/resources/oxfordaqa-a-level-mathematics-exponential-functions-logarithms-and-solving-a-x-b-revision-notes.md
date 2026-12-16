@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 
 These notes condense section PP1.3 (Exponential and logarithms) of the *OxfordAQA International AS and A-level Mathematics (9660) specification, Version 5.2*. The specification places this content in International AS, Unit PSM1 (3.2, PP1), for International AS exams from May/June 2018 and International A-level exams from May/June 2019. For full explanations and longer worked examples, read the [study guide](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b/).
 
-Also useful: the [practice questions](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b-practice/), the [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free 10-minute diagnostics](/diagnostics/).
+Also useful: the [practice questions](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b-practice/), the [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/), the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/) and the [free short diagnostics](/diagnostics/).
 
 ## Key facts at a glance
 

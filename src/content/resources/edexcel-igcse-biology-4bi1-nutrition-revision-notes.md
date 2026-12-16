@@ -30,7 +30,7 @@ For full explanations and worked examples, use the [nutrition study guide](/reso
 
 They cover sub-topic 2(e) Nutrition of the Pearson Edexcel International GCSE Biology (4BI1) specification, Issue 3 (September 2024): statements 2.18–2.33B. The qualification is untiered. Only 2.33B, the food energy practical, is in bold with a B reference, so it is **Paper 2 only**; the rest can appear on either paper.
 
-Course links: [4BI1 Biology hub](/boards/edexcel/igcse/biology/), [printable checklist](/checklists/edexcel/igcse/biology/), [nutrition practice questions](/resources/edexcel-igcse-biology-4bi1-nutrition-practice/) and [all free 10-minute diagnostics](/diagnostics/). Enzyme action, temperature and pH are in the [cell structure revision notes](/resources/edexcel-igcse-biology-cell-structure-revision-notes/).
+Course links: [4BI1 Biology hub](/boards/edexcel/igcse/biology/), [printable checklist](/checklists/edexcel/igcse/biology/), [nutrition practice questions](/resources/edexcel-igcse-biology-4bi1-nutrition-practice/) and [all free short diagnostics](/diagnostics/). Enzyme action, temperature and pH are in the [cell structure revision notes](/resources/edexcel-igcse-biology-cell-structure-revision-notes/).
 
 ## Flowering plants
 

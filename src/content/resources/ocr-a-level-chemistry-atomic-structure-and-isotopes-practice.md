@@ -181,7 +181,7 @@ nitrate, hydroxide, zinc, ammonium
 - Review the [revision notes](/resources/ocr-a-level-chemistry-atomic-structure-and-isotopes-revision-notes/) for anything you missed.
 - Reread the study guides for [2.1.1](/resources/ocr-a-level-chemistry-atomic-structure-and-isotopes/) and [2.1.2](/resources/ocr-a-level-chemistry-compounds-formulae-and-equations/).
 - Go to the [OCR A Level chemistry hub](/boards/ocr/a-level/chemistry/) and tick off the [printable checklist](/checklists/ocr/a-level/chemistry/).
-- Try the [free 10-minute diagnostics](/diagnostics/) to find your next gap.
+- Try the [free short diagnostics](/diagnostics/) to find your next gap.
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

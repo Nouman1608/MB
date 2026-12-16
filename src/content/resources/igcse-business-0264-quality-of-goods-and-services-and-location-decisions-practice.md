@@ -157,7 +157,7 @@ Subtract the cost of the programme from the savings it creates, and show each st
 
 - Review the [study guide](/resources/igcse-business-0264-quality-of-goods-and-services-and-location-decisions/) and the [revision notes](/resources/igcse-business-0264-quality-of-goods-and-services-and-location-decisions-revision-notes/).
 - Return to the [course hub](/boards/cambridge/igcse/business/) and the [printable checklist](/checklists/cambridge/igcse/business/).
-- Try [all free 10-minute diagnostics](/diagnostics/).
+- Try [all free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

@@ -204,7 +204,7 @@ Ions move through the electrolyte, not electrons. Also remember that in aqueous 
 - [Chemical changes study guide](/resources/aqa-gcse-chemistry-8462-chemical-changes/)
 - [AQA GCSE Chemistry course hub](/boards/aqa/gcse/chemistry/)
 - [Printable AQA GCSE Chemistry checklist](/checklists/aqa/gcse/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

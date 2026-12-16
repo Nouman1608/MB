@@ -177,7 +177,7 @@ Electronegativities are Pauling values given in each question. For masses, take 
 - Review weak points in the [unit revision notes](/resources/ib-dp-chemistry-from-models-to-materials-revision-notes/)
 - Reread explanations in the [unit study guide](/resources/ib-dp-chemistry-from-models-to-materials/)
 - [Course page](/boards/ib/ib-dp/chemistry/) and [syllabus checklist](/checklists/ib/ib-dp/chemistry/)
-- Check other units with [all free 10-minute diagnostics](/diagnostics/)
+- Check other units with [all free short diagnostics](/diagnostics/)
 - Learn with a Marlbridge teacher: [book a free trial class](/trial/)
 
 ## Frequently asked questions

@@ -26,7 +26,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 
 This study guide follows the IB *Biology guide*, first assessment 2025, and covers section A3.2 (Classification and cladistics) in Theme A, Unity and diversity. All of A3.2 is additional higher level content, so it is **HL only**: there is no SL content in this section. It applies to you if you sit the Diploma Programme Biology examinations from the first assessment in 2025.
 
-Related pages: [revision notes](/resources/ib-dp-biology-classification-and-cladistics-clades-cladograms-and-revision-notes/), [practice questions](/resources/ib-dp-biology-classification-and-cladistics-clades-cladograms-and-practice/), the [IB Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [Theme A overview](/resources/ib-dp-biology-theme-a-unity-diversity/). To find your weak spots first, try the [free 10-minute diagnostics](/diagnostics/).
+Related pages: [revision notes](/resources/ib-dp-biology-classification-and-cladistics-clades-cladograms-and-revision-notes/), [practice questions](/resources/ib-dp-biology-classification-and-cladistics-clades-cladograms-and-practice/), the [IB Biology hub](/boards/ib/ib-dp/biology/), the [printable checklist](/checklists/ib/ib-dp/biology/) and the [Theme A overview](/resources/ib-dp-biology-theme-a-unity-diversity/). To find your weak spots first, try the [free short diagnostics](/diagnostics/).
 
 ## What this unit covers
 

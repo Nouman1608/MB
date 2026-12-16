@@ -39,7 +39,7 @@ Learn the methods first in the
 [Probability revision notes](/resources/aqa-a-level-mathematics-probability-revision-notes/).
 The [7357 course hub](/boards/aqa/a-level/mathematics/) and the
 [printable checklist](/checklists/aqa/a-level/mathematics/) show where this topic fits, and the
-free [10-minute diagnostics](/diagnostics/) help you find weak spots.
+free [short diagnostics](/diagnostics/) help you find weak spots.
 
 ## Questions
 
@@ -234,7 +234,7 @@ Use 1 − P(none). For example, if each of three jars is rejected with probabili
 - Recap with the [Probability revision notes](/resources/aqa-a-level-mathematics-probability-revision-notes/).
 - Re-read the [Probability study guide](/resources/aqa-a-level-mathematics-probability/).
 - See all 7357 topics on the [course hub](/boards/aqa/a-level/mathematics/) and tick them off on the [printable checklist](/checklists/aqa/a-level/mathematics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/).
+- Take one of the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

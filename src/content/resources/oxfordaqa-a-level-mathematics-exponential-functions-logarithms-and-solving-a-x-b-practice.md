@@ -151,7 +151,7 @@ Related pages: the [study guide](/resources/oxfordaqa-a-level-mathematics-expone
 - Reread the [revision notes](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b-revision-notes/) for the methods behind any question you lost marks on.
 - Go back to the [study guide](/resources/oxfordaqa-a-level-mathematics-exponential-functions-logarithms-and-solving-a-x-b/) for full explanations.
 - Open the [OxfordAQA A-level Mathematics course page](/boards/oxfordaqa/a-level/mathematics/) and tick off topics on the [printable checklist](/checklists/oxfordaqa/a-level/mathematics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - Book a free trial class at [/trial/](/trial/).
 
 ## Frequently asked questions

@@ -158,7 +158,7 @@ These questions follow the Pearson Edexcel International Advanced Subsidiary/Adv
 - Review the [revision notes](/resources/edexcel-ial-biology-plant-cell-structure-starch-cellulose-and-plant-fibres-revision-notes/) and [study guide](/resources/edexcel-ial-biology-plant-cell-structure-starch-cellulose-and-plant-fibres/).
 - Course hub: [Edexcel A Level Biology](/boards/edexcel/a-level/biology/).
 - Tick off statements on the [checklist](/checklists/edexcel/a-level/biology/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

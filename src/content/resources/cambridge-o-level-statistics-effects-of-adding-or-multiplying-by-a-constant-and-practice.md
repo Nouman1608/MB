@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379).
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover sections 6.1 and 6.2 of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: the effect on the mean and standard deviation of adding a constant and of multiplying by a constant, and linear transformation of data to a given mean and standard deviation. Standard deviations use the population form, dividing by n. Use the [study guide](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and/) or the [revision notes](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and-revision-notes/) if you need to recall a method. See also the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the [free 10-minute diagnostics](/diagnostics/). Show your working. Give answers to 3 significant figures unless a question says otherwise.
+These questions cover sections 6.1 and 6.2 of the Cambridge O Level Statistics (4040) syllabus for examination in 2025, 2026 and 2027: the effect on the mean and standard deviation of adding a constant and of multiplying by a constant, and linear transformation of data to a given mean and standard deviation. Standard deviations use the population form, dividing by n. Use the [study guide](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and/) or the [revision notes](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and-revision-notes/) if you need to recall a method. See also the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the [free short diagnostics](/diagnostics/). Show your working. Give answers to 3 significant figures unless a question says otherwise.
 
 ## Questions
 
@@ -164,7 +164,7 @@ These questions cover sections 6.1 and 6.2 of the Cambridge O Level Statistics (
 
 - Review the [revision notes](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and-revision-notes/) and the [study guide](/resources/cambridge-o-level-statistics-effects-of-adding-or-multiplying-by-a-constant-and/).
 - Go to the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/statistics/) and tick off topics on the [printable checklist](/checklists/cambridge/o-level/statistics/).
-- Take one of the [free 10-minute diagnostics](/diagnostics/) to find your next weak topic.
+- Take one of the [free short diagnostics](/diagnostics/) to find your next weak topic.
 - [Book a free trial class](/trial/) if you would like help with this topic.
 
 ## Frequently asked questions

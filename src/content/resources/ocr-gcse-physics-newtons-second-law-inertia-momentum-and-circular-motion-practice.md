@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to iftikhar-azeemi (accountable teacher, D-379
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover statements P2.2i, P2.2j, P2.2k, P2.2l and P2.2q of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). Inertial mass (P2.2j), momentum (P2.2k) and circular motion (P2.2q) are printed in bold in the specification, and force and change in momentum (P2.2l) depends on momentum, so Questions 4 to 11 are Higher Tier only. Questions 1 to 3 are for both tiers. Learn the content first in the [study guide](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion/) or the [revision notes](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion-revision-notes/). The [course hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free 10-minute diagnostics](/diagnostics/) are linked for planning.
+These questions cover statements P2.2i, P2.2j, P2.2k, P2.2l and P2.2q of OCR GCSE (9-1) Gateway Science Physics A (J249), Version 5.0 (July 2026). Inertial mass (P2.2j), momentum (P2.2k) and circular motion (P2.2q) are printed in bold in the specification, and force and change in momentum (P2.2l) depends on momentum, so Questions 4 to 11 are Higher Tier only. Questions 1 to 3 are for both tiers. Learn the content first in the [study guide](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion/) or the [revision notes](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion-revision-notes/). The [course hub](/boards/ocr/gcse/physics/), [printable checklist](/checklists/ocr/gcse/physics/) and [free short diagnostics](/diagnostics/) are linked for planning.
 
 ## Questions
 
@@ -141,7 +141,7 @@ These questions cover statements P2.2i, P2.2j, P2.2k, P2.2l and P2.2q of OCR GCS
 - Revise from the [revision notes](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion-revision-notes/).
 - Re-read the [study guide](/resources/ocr-gcse-physics-newtons-second-law-inertia-momentum-and-circular-motion/).
 - Go to the [OCR GCSE Physics hub](/boards/ocr/gcse/physics/) and the [checklist](/checklists/ocr/gcse/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/).
+- Take the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

@@ -30,7 +30,7 @@ featured: false
 > mark tariffs -- examination boards hold copyright in their own papers. Use
 > these alongside the official past papers from your board or school.
 
-These questions cover section **3.3.2.3 Combustion of alkanes** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Combustion of alkanes study guide](/resources/aqa-a-level-chemistry-7405-combustion-of-alkanes/) and the [Combustion of alkanes revision notes](/resources/aqa-a-level-chemistry-7405-combustion-of-alkanes-revision-notes/). Use Mᵣ values propane = 44.0, octane = 114.0, CO₂ = 44.0, SO₂ = 64.1, CaCO₃ = 100.1, and a molar gas volume of 24.0 dm³ mol⁻¹.
+These questions cover section **3.3.2.3 Combustion of alkanes** of the AQA AS and A-level Chemistry specification (7404/7405), for teaching from September 2015. It is AS content, examined on Paper 2. Learn the ideas first in the [Combustion of alkanes study guide](/resources/aqa-a-level-chemistry-7405-combustion-of-alkanes/) and the [Combustion of alkanes revision notes](/resources/aqa-a-level-chemistry-7405-combustion-of-alkanes-revision-notes/). Use Mᵣ values propane = 44.0, octane = 114.0, CO₂ = 44.0, SO₂ = 64.1, CaCO₃ = 100.1, and, for gas volumes, the ideal gas equation pV = nRT with R = 8.31 J K⁻¹ mol⁻¹.
 
 ## Questions
 
@@ -66,7 +66,7 @@ These questions cover section **3.3.2.3 Combustion of alkanes** of the AQA AS an
 
 **(c)** State one commercial use of the product after oxidation. **[1]**
 
-**10.** 20.0 g of propane burns completely in excess oxygen. Calculate the volume of carbon dioxide formed at room temperature and pressure. **[3]**
+**10.** 20.0 g of propane burns completely in excess oxygen. Calculate the volume of carbon dioxide formed at 298 K and 100 kPa. Use pV = nRT (R = 8.31 J K⁻¹ mol⁻¹). **[3]**
 
 **11.** Calculate the mass of carbon dioxide formed when 1.00 kg of octane burns completely. **[3]**
 
@@ -102,7 +102,7 @@ These questions cover section **3.3.2.3 Combustion of alkanes** of the AQA AS an
 
 **(c)** Calcium sulfate (gypsum) is used in plasterboard [1]. **[4]**
 
-**10.** n(C₃H₈) = 20.0 ÷ 44.0 = 0.4545 mol [1]; n(CO₂) = 3 × 0.4545 = 1.364 mol [1]; volume = 1.364 × 24.0 = **32.7 dm³** [1]. **[3]**
+**10.** n(C₃H₈) = 20.0 ÷ 44.0 = 0.4545 mol [1]; n(CO₂) = 3 × 0.4545 = 1.364 mol [1]; V = nRT ÷ p = 1.364 × 8.31 × 298 ÷ 1.00 × 10⁵ = 3.38 × 10⁻² m³ = **33.8 dm³** [1]. **[3]**
 
 **11.** n(C₈H₁₈) = 1000 ÷ 114.0 = 8.77 mol [1]; n(CO₂) = 8 × 8.77 = 70.2 mol [1]; mass = 70.2 × 44.0 = 3090 g = **3.09 kg** [1]. **[3]**
 

@@ -163,7 +163,7 @@ They cover section 3.5 Marketing of OxfordAQA International GCSE Business (9225)
 - Re-read the [study guide](/resources/oxfordaqa-igcse-business-marketing/) for any question you missed.
 - Condense it with the [revision notes](/resources/oxfordaqa-igcse-business-marketing-revision-notes/).
 - Check the [course hub](/boards/oxfordaqa/igcse/business/) and [printable checklist](/checklists/oxfordaqa/igcse/business/).
-- Try all the [free 10-minute diagnostics](/diagnostics/).
+- Try all the [free short diagnostics](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

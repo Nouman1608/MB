@@ -238,7 +238,7 @@ reads as two separate commentaries.
 - [Study guide](/resources/ib-dp-language-a-language-literature-individual-oral-global-issues/)
 - [Language and Literature course hub](/boards/ib/ib-dp/language-a-language-and-literature/)
 - [Printable checklist](/checklists/ib/ib-dp/language-a-language-and-literature/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

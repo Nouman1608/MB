@@ -201,7 +201,7 @@ Compare the two halves of the box. If Q₃ − median is larger than median − 
 - [Probability & Statistics 1 study guide](/resources/a-level-maths-9709-probability-statistics-1/)
 - [Probability & Statistics 1 practice questions](/resources/a-level-mathematics-probability-statistics-1-practice/) for the rest of Paper 5
 - [9709 course hub](/boards/cambridge/a-level/mathematics/) and [printable checklist](/checklists/cambridge/a-level/mathematics/)
-- [9709 AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/) and [all free 10-minute diagnostics](/diagnostics/)
+- [9709 AS diagnostic](/practice/9709/diagnostic/as/), the [9709 self-check bank](/practice/9709/) and [all free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Official syllabus

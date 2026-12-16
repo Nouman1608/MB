@@ -154,7 +154,7 @@ Any data you need, such as densities or boiling points, appears in the question 
 - [Practical endorsement revision notes](/resources/ocr-a-level-chemistry-practical-skills-practical-endorsement-revision-notes/)
 - [OCR A Level Chemistry hub](/boards/ocr/a-level/chemistry/)
 - [Printable checklist](/checklists/ocr/a-level/chemistry/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

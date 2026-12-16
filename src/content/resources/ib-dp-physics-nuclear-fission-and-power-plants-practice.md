@@ -150,7 +150,7 @@ Data used where needed: 1 u = 1.661 × 10⁻²⁷ kg = 931.5 MeV/c²; 1 MeV = 1.
 
 - Re-read the [revision notes](/resources/ib-dp-physics-nuclear-fission-and-power-plants-revision-notes/) and the [study guide](/resources/ib-dp-physics-nuclear-fission-and-power-plants/).
 - Check the [IB DP Physics hub](/boards/ib/ib-dp/physics/) and [printable checklist](/checklists/ib/ib-dp/physics/).
-- Take the [free 10-minute diagnostics](/diagnostics/) to find other weak spots.
+- Take the [free short diagnostics](/diagnostics/) to find other weak spots.
 - [Book a free trial class](/trial/) for help with calculations.
 
 ## Frequently asked questions

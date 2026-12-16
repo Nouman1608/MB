@@ -31,7 +31,7 @@ reviewNote: "2026-11-08: credited to hina-mogul (accountable teacher, D-379). 20
 
 These questions cover Topic 12, Disease and immunity, of the Cambridge O Level Biology 5090 syllabus for examination in 2026, 2027 and 2028: every section, 12.1 Disease, 12.2 Antibiotics and 12.3 Immunity. The syllabus is not tiered, so every question applies to every candidate.
 
-Revise first with the [study guide](/resources/o-level-biology-5090-disease-and-immunity/) and the [revision notes](/resources/o-level-biology-5090-disease-and-immunity-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free 10-minute diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 6, 7, 8 and 10.
+Revise first with the [study guide](/resources/o-level-biology-5090-disease-and-immunity/) and the [revision notes](/resources/o-level-biology-5090-disease-and-immunity-revision-notes/). The [course hub](/boards/cambridge/o-level/biology/) and the [printable checklist](/checklists/cambridge/o-level/biology/) list the other topics, and the [free short diagnostics](/diagnostics/) help you decide what to revise next. A calculator is useful for questions 6, 7, 8 and 10.
 
 ## Questions
 
@@ -192,7 +192,7 @@ Revise first with the [study guide](/resources/o-level-biology-5090-disease-and-
 - [Human gas exchange practice](/resources/o-level-biology-5090-human-gas-exchange-practice/)
 - [Cambridge O Level Biology course hub](/boards/cambridge/o-level/biology/)
 - [Printable checklist](/checklists/cambridge/o-level/biology/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions

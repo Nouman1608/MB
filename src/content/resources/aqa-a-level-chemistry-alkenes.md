@@ -35,7 +35,7 @@ For quick recall, use the [alkenes revision notes](/resources/aqa-a-level-chemis
 To test yourself, try the [alkenes practice questions](/resources/aqa-a-level-chemistry-alkenes-practice/).
 The course hub is [AQA A-Level Chemistry](/boards/aqa/a-level/chemistry/), the
 [printable checklist](/checklists/aqa/a-level/chemistry/) lists every specification point, and the
-[free 10-minute diagnostics](/diagnostics/) show where your gaps are. Van der Waals forces and
+[free short diagnostics](/diagnostics/) show where your gaps are. Van der Waals forces and
 dipole–dipole forces are taught in [bonding](/resources/aqa-a-level-chemistry-bonding/), and moles and
 masses in the [mole revision notes](/resources/aqa-a-level-chemistry-mole-revision-notes/).
 

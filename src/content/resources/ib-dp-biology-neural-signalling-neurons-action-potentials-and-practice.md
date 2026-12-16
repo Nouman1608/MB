@@ -190,7 +190,7 @@ Toxin A blocks voltage-gated sodium channels. Toxin B blocks voltage-gated potas
 
 - Review the [revision notes](/resources/ib-dp-biology-neural-signalling-neurons-action-potentials-and-revision-notes/) and the [study guide](/resources/ib-dp-biology-neural-signalling-neurons-action-potentials-and/).
 - Go to the [IB DP Biology hub](/boards/ib/ib-dp/biology/) and tick off topics on the [printable checklist](/checklists/ib/ib-dp/biology/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Frequently asked questions

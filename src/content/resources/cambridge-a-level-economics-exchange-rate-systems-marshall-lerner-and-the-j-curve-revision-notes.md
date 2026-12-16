@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 
 Condensed notes for syllabus section 11.2 (Exchange rates), outcomes 11.2.1 to 11.2.5, in the Cambridge International AS and A Level Economics 9708 syllabus for examination in 2026, 2027 and 2028. This is A Level content (topic 11), not examined at AS.
 
-For full explanations, read the [study guide](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve/). Then try the [practice set](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/), revisit the AS [floating exchange rates notes](/resources/cambridge-a-level-economics-floating-exchange-rates-revision-notes/) and take a [free 10-minute diagnostic](/diagnostics/).
+For full explanations, read the [study guide](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve/). Then try the [practice set](/resources/cambridge-a-level-economics-exchange-rate-systems-marshall-lerner-and-the-j-curve-practice/), tick off the [checklist](/checklists/cambridge/a-level/economics/), see the [course hub](/boards/cambridge/a-level/economics/), revisit the AS [floating exchange rates notes](/resources/cambridge-a-level-economics-floating-exchange-rates-revision-notes/) and take a [free short diagnostic](/diagnostics/).
 
 All currencies and figures are invented for illustration. Country M uses the mira and Country N uses the nol.
 

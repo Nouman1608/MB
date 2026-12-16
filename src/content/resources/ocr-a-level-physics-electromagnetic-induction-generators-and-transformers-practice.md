@@ -165,7 +165,7 @@ Name the change being opposed, such as the approach of a magnet's north pole, an
 - Revise with the [revision notes](/resources/ocr-a-level-physics-electromagnetic-induction-generators-and-transformers-revision-notes/).
 - Re-read the [study guide](/resources/ocr-a-level-physics-electromagnetic-induction-generators-and-transformers/) for any question that cost you marks.
 - Tick off the topic on the [printable checklist](/checklists/ocr/a-level/physics/) and see the [course hub](/boards/ocr/a-level/physics/).
-- Try all free 10-minute diagnostics at [/diagnostics/](/diagnostics/).
+- Try all free short diagnostics at [/diagnostics/](/diagnostics/).
 - [Book a free trial class](/trial/).
 
 ## Official syllabus

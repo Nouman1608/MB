@@ -140,7 +140,7 @@ Learn the content first with the [study guide](/resources/a-level-cambridge-ict-
 - [IT in society study guide](/resources/a-level-cambridge-ict-it-in-society/)
 - Related: [eSecurity](/resources/a-level-cambridge-ict-esecurity/) and [The digital divide](/resources/a-level-cambridge-ict-the-digital-divide/)
 - [Cambridge A Level IT hub](/boards/cambridge/a-level/ict/) and [9626 checklist](/checklists/cambridge/a-level/ict/)
-- [All free 10-minute diagnostics](/diagnostics/)
+- [All free short diagnostics](/diagnostics/)
 - [Book a free trial class](/trial/)
 
 ## Frequently asked questions
