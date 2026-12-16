@@ -4,7 +4,7 @@ import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import { FALLBACK_EMAIL } from '../../utils/forms/submit';
 const mailto = 'mailto:' + FALLBACK_EMAIL;
-const lastUpdated = '17 November 2026';
+const lastUpdated = '16 December 2026';
 ---
 <PageLayout
   translationKey="legal-cookies"
@@ -111,8 +111,11 @@ const lastUpdated = '17 November 2026';
             and whether the timer was on. "Reset my progress" on the practice page clears the saved answers.
             The 10-minute diagnostics add their questions to the same record.</li>
           <li><code>mb-diagnostic-</code> followed by a syllabus code -- the marks you gave yourself per topic in
-            that syllabus's 10-minute diagnostic, so the revision planner can use them if you ask it to. Your typed
-            answers are never saved.</li>
+            that syllabus's 10-minute diagnostic, so the revision planner can use them if you ask it to.</li>
+          <li><code>mb-diagnostic-run-</code> followed by a syllabus code and the diagnostic's name -- a 10-minute
+            diagnostic you have not finished (the question you are on, the time so far, what you typed in the answer
+            boxes and any marks you have given yourself) and the marks from your last finished attempt, so you can
+            resume it or see your last result. What you typed is deleted when you finish marking or start again.</li>
           <li><code>mb-flashcards-</code> followed by a syllabus code (or <code>adv-</code> and a course name for the
             advanced-course flashcards, for example <code>mb-flashcards-adv-chemistry</code>) -- for each flashcard you mark, whether you last
             marked it "Got it" and on which date, so "Only cards I have not got yet" can leave out the ones you know.

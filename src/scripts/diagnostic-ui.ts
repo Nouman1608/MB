@@ -1,17 +1,27 @@
 /**
  * D-286 -- browser logic for /practice/{code}/diagnostic/{set}/.
  *
- * Three phases: attempt (questions shown one at a time, answers optional and
- * never stored), mark (worked answers shown, the student awards their own
- * marks), results (per-topic summary, recommended resources, next actions).
+ * Three phases: attempt (questions shown one at a time, answers optional),
+ * mark (worked answers shown, the student awards their own marks), results
+ * (per-topic summary, recommended resources, next actions).
  *
- * Storage, in this browser only:
+ * Storage, in this browser only (listed on /legal/cookies/):
  *   mb-practice-{code}   -- the practice page's existing store. Each question
  *                           is recorded as correct only when full marks were
  *                           awarded, so misses reach its weak-topic list and
  *                           error notebook.
  *   mb-diagnostic-{code} -- per-topic marks for the revision planner's
  *                           "Use my diagnostic results".
+ *   mb-diagnostic-run-{code}-{set} -- this diagnostic's attempt in progress
+ *                           (phase, question, time so far, typed answers,
+ *                           marks so far) and the marks of the last finished
+ *                           attempt, so a reload, Back or a closed tab does
+ *                           not lose the attempt and the last result can be
+ *                           opened again ("Resume", "See your last result").
+ *                           Typed answers are deleted when the student
+ *                           finishes marking or starts again; the last result
+ *                           keeps marks only. Discarded if the set's questions
+ *                           change.
  *
  * Analytics: one `diagnostic_start` event when a run begins (the Start
  * button; D-329 -- without it a page view could not be told apart from a
@@ -29,6 +39,14 @@ interface Rec { t: string; u: string; k: 'learn' | 'practice' | 'review' }
 /** B9 -- per sampled topic: the practice bank filtered to it (u) and how many questions that opens (n). */
 interface Retest { u: string; n: number }
 interface Data { code: string; set: string; courseId: string; questions: Q[]; recs: Record<string, Rec[]>; retest?: Record<string, Retest>; minutes: number }
+
+/** Saved per diagnostic (see the header). */
+interface Run {
+  v: 1;
+  qs: string[];
+  attempt?: { phase: 'attempt' | 'mark'; index: number; answers: string[]; awarded: (number | null)[]; elapsedMs: number; savedAt: string };
+  last?: { awarded: number[]; elapsedMs: number; completedAt: string };
+}
 
 const dataEl = document.getElementById('diag-data');
 if (dataEl) init(JSON.parse(dataEl.textContent ?? '{}') as Data);
@@ -61,9 +79,72 @@ function init(d: Data): void {
   let tick: number | undefined;
   let completedOnce = false;
   let startedOnce = false;
+  let phase: 'intro' | 'attempt' | 'mark' | 'results' = 'intro';
 
   const show = (which: HTMLElement) => {
     for (const p of [intro, attempt, mark, results]) p.hidden = p !== which;
+    phase = which === attempt ? 'attempt' : which === mark ? 'mark' : which === results ? 'results' : 'intro';
+  };
+
+  /* ---------- the saved attempt and last result (this browser only) ---------- */
+
+  const runKey = `mb-diagnostic-run-${d.code}-${d.set}`;
+  const ids = d.questions.map((q) => q.id);
+  const sameSet = (qs: unknown) => Array.isArray(qs) && qs.length === ids.length && qs.every((x, i) => x === ids[i]);
+  const isMark = (m: unknown, i: number) => Number.isInteger(m) && (m as number) >= 0 && (m as number) <= d.questions[i].marks;
+  const loadRun = (): Run => {
+    const empty: Run = { v: 1, qs: ids };
+    try {
+      const r = JSON.parse(localStorage.getItem(runKey) ?? 'null') as Run | null;
+      if (!r || r.v !== 1 || !sameSet(r.qs)) return empty;
+      const a = r.attempt;
+      const okAttempt = a && (a.phase === 'attempt' || a.phase === 'mark') && Number.isInteger(a.index) && a.index >= 0 && a.index < ids.length
+        && Array.isArray(a.answers) && a.answers.length === ids.length && a.answers.every((x) => typeof x === 'string')
+        && Array.isArray(a.awarded) && a.awarded.length === ids.length && a.awarded.every((m, i) => m === null || isMark(m, i))
+        && typeof a.elapsedMs === 'number' && a.elapsedMs >= 0;
+      const l = r.last;
+      const okLast = l && Array.isArray(l.awarded) && l.awarded.length === ids.length && l.awarded.every(isMark) && typeof l.completedAt === 'string';
+      return { v: 1, qs: ids, ...(okAttempt ? { attempt: a } : {}), ...(okLast ? { last: l } : {}) };
+    } catch {
+      return empty;
+    }
+  };
+  let run = loadRun();
+  const writeRun = () => {
+    try {
+      if (run.attempt || run.last) localStorage.setItem(runKey, JSON.stringify(run));
+      else localStorage.removeItem(runKey);
+    } catch { /* storage blocked: the attempt simply is not kept */ }
+  };
+  const elapsed = () => (startedAt ? Date.now() - startedAt : 0);
+  /** Keep the attempt in progress; called on every change. */
+  const saveAttempt = () => {
+    if (phase !== 'attempt' && phase !== 'mark') return;
+    run.attempt = { phase, index, answers: answers.slice(), awarded: awarded.slice(), elapsedMs: elapsed(), savedAt: new Date().toISOString() };
+    writeRun();
+  };
+  // A phone may close the tab without warning: save the time so far on the way out.
+  window.addEventListener('pagehide', saveAttempt);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveAttempt(); });
+
+  const savedBox = $('diag-saved');
+  const savedText = $('diag-saved-text');
+  const resumeBtn = $('diag-resume') as HTMLButtonElement;
+  const lastBtn = $('diag-last') as HTMLButtonElement;
+  const startBtn = $('diag-start') as HTMLButtonElement;
+  const day = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
+  const totalMarks = d.questions.reduce((n, q) => n + q.marks, 0);
+  const renderSaved = () => {
+    const a = run.attempt;
+    const l = run.last;
+    savedBox.hidden = !a && !l;
+    resumeBtn.hidden = !a;
+    lastBtn.hidden = !l;
+    const parts: string[] = [];
+    if (a) parts.push(`You have an attempt in progress in this browser, saved ${day(a.savedAt)}: ${a.phase === 'mark' ? 'marking your answers' : `question ${a.index + 1} of ${d.questions.length}`}.`);
+    if (l) parts.push(`Your last result, from ${day(l.completedAt)}: ${l.awarded.reduce((n, m) => n + m, 0)} of ${totalMarks} marks (self-assessed).`);
+    savedText.textContent = parts.join(' ');
+    startBtn.textContent = a ? 'Start again' : 'Start the diagnostic';
   };
 
   const fmtTime = (ms: number) => {
@@ -81,28 +162,74 @@ function init(d: Data): void {
     $('diag-next').textContent = index === d.questions.length - 1 ? 'Finish and see the answers' : 'Next question →';
   };
 
+  const startTimer = () => {
+    window.clearInterval(tick);
+    timer.textContent = fmtTime(elapsed());
+    tick = window.setInterval(() => { timer.textContent = fmtTime(elapsed()); }, 1000);
+  };
+
   $('diag-start').addEventListener('click', () => {
+    // A fresh start replaces any attempt in progress (and deletes what was typed in it).
+    answers.fill('');
+    awarded.fill(null);
     index = 0;
     startedAt = Date.now();
     if (!startedOnce) {
       track('diagnostic_start', { course_code: d.code, diagnostic_set: d.set, question_count: d.questions.length });
       startedOnce = true;
     }
+    startTimer();
+    show(attempt);
+    renderQuestion();
+    saveAttempt();
+    ($('diag-question') as HTMLElement).focus?.();
+    attempt.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+  });
+  answerBox.addEventListener('input', () => { answers[index] = answerBox.value; saveAttempt(); });
+  $('diag-prev').addEventListener('click', () => { if (index > 0) { index--; renderQuestion(); saveAttempt(); } });
+  $('diag-next').addEventListener('click', () => {
+    if (index < d.questions.length - 1) { index++; renderQuestion(); saveAttempt(); return; }
+    toMarking();
+  });
+  const toMarking = () => {
     window.clearInterval(tick);
-    tick = window.setInterval(() => { timer.textContent = fmtTime(Date.now() - startedAt); }, 1000);
+    renderMarking();
+    show(mark);
+    saveAttempt();
+    ($('diag-mark-heading') as HTMLElement).focus();
+  };
+
+  resumeBtn.addEventListener('click', () => {
+    const a = run.attempt;
+    if (!a) return;
+    a.answers.forEach((x, i) => { answers[i] = x; });
+    a.awarded.forEach((m, i) => { awarded[i] = m; });
+    index = a.index;
+    startedAt = Date.now() - a.elapsedMs;
+    startedOnce = true; // the start was counted when the attempt began
+    if (a.phase === 'mark') {
+      renderMarking();
+      show(mark);
+      ($('diag-mark-heading') as HTMLElement).focus();
+      mark.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      return;
+    }
+    startTimer();
     show(attempt);
     renderQuestion();
     ($('diag-question') as HTMLElement).focus?.();
     attempt.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
-  answerBox.addEventListener('input', () => { answers[index] = answerBox.value; });
-  $('diag-prev').addEventListener('click', () => { if (index > 0) { index--; renderQuestion(); } });
-  $('diag-next').addEventListener('click', () => {
-    if (index < d.questions.length - 1) { index++; renderQuestion(); return; }
+  lastBtn.addEventListener('click', () => {
+    const l = run.last;
+    if (!l) return;
     window.clearInterval(tick);
-    renderMarking();
-    show(mark);
-    ($('diag-mark-heading') as HTMLElement).focus();
+    answers.fill('');
+    l.awarded.forEach((m, i) => { awarded[i] = m; });
+    renderResults(false);
+    show(results);
+    ($('diag-results-heading') as HTMLElement).focus();
+    results.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
 
   function renderMarking(): void {
@@ -134,7 +261,7 @@ function init(d: Data): void {
         r.name = `diag-m-${i}`;
         r.value = String(m);
         r.checked = awarded[i] === m;
-        r.addEventListener('change', () => { awarded[i] = m; });
+        r.addEventListener('change', () => { awarded[i] = m; saveAttempt(); });
         lab.append(r, document.createTextNode(`${m}`));
         row.append(lab);
       }
@@ -155,16 +282,19 @@ function init(d: Data): void {
       return;
     }
     err.classList.add('hidden');
-    renderResults();
+    renderResults(true);
     show(results);
     ($('diag-results-heading') as HTMLElement).focus();
     results.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
 
-  function renderResults(): void {
+  /** `fresh`: a run just finished (save it, count it). Otherwise the last result, opened again. */
+  function renderResults(fresh: boolean): void {
     const total = d.questions.reduce((n, q) => n + q.marks, 0);
     const got = awarded.reduce<number>((n, a) => n + (a ?? 0), 0);
-    $('diag-total').textContent = `You awarded yourself ${got} of ${total} marks.`;
+    $('diag-total').textContent = fresh || !run.last
+      ? `You awarded yourself ${got} of ${total} marks.`
+      : `Your last result, from ${day(run.last.completedAt)}: you awarded yourself ${got} of ${total} marks.`;
 
     // Per topic (one question each in these sets, but grouped in case a set ever samples a topic twice).
     const topics = new Map<string, { name: string; awarded: number; max: number }>();
@@ -268,6 +398,12 @@ function init(d: Data): void {
       review.append(li);
     });
 
+    if (!fresh) return;
+
+    // Keep this result to open again, and delete the typed answers.
+    run = { v: 1, qs: ids, last: { awarded: awarded.map((a) => a ?? 0), elapsedMs: elapsed(), completedAt: new Date().toISOString() } };
+    writeRun();
+
     // Save for the practice page and the planner -- this browser only.
     try {
       const key = `mb-practice-${d.code}`;
@@ -299,8 +435,12 @@ function init(d: Data): void {
     awarded.fill(null);
     completedOnce = false;
     startedOnce = false;
+    startedAt = 0;
     timer.textContent = '0:00';
     show(intro);
+    renderSaved();
     intro.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
+
+  renderSaved();
 }
