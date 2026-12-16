@@ -4,8 +4,13 @@
  * pages. Server-renders every card as a plain list (works without JavaScript,
  * prints, and is what search engines read); src/scripts/flashcard-ui.ts adds
  * the one-card-at-a-time study mode on top.
+ *
+ * December 2026: with `cardsUrl` (a course's flashcard hub) the cards are
+ * neither listed nor embedded: the script loads them from that file, and the
+ * page lists the topics instead, each linking to its own page of cards.
  */
 import { TIER_LABELS, type Flashcard, type FlashcardDeck, type TierScheme } from '../../data/flashcards/types';
+import { clientCards } from '../../utils/flashcards/client-cards';
 
 interface Group { key: string; label: string }
 interface Props {
@@ -21,13 +26,15 @@ interface Props {
   cards: (Pick<Flashcard, 'id' | 'front' | 'back' | 'tier'> & { group: string })[];
   /** The deck's card-id migration (D-505), applied to saved progress once per browser. */
   idMigration?: FlashcardDeck['idMigration'];
+  /** Load the cards from this file instead of embedding and listing them (course hub). */
+  cardsUrl?: string;
 }
-const { code, scope, tierScheme, groupNoun, groups, cards, idMigration } = Astro.props;
+const { code, scope, tierScheme, groupNoun, groups, cards, idMigration, cardsUrl } = Astro.props;
 const tl = tierScheme ? TIER_LABELS[tierScheme] : undefined;
 const hasUpper = !!tl && cards.some((c) => c.tier === 'upper');
 const payload = JSON.stringify({
   code, scope, groupNoun, groups, badge: tl?.badge ?? '',
-  cards: cards.map((c) => ({ id: c.id, f: c.front, b: c.back, g: c.group, sup: !!tl && c.tier === 'upper' })),
+  ...(cardsUrl ? { cards: [], cardsUrl } : { cards: clientCards(cards, tl ? tierScheme : undefined) }),
   ...(idMigration ? { idMigration } : {}),
 }).replace(/</g, '\\u003c');
 const btn = 'inline-flex min-h-11 items-center justify-center rounded-sm px-5 text-small font-medium transition-colors';
@@ -37,7 +44,9 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
 ---
 <script type="application/json" id="fc-data" set:html={payload} />
 
-<p id="fc-nojs" class="m-0 mb-6 text-small text-ink-mute">Study mode needs JavaScript. Every card is listed below, so you can still cover the answers and test yourself.</p>
+<p id="fc-nojs" class="m-0 mb-6 text-small text-ink-mute">{cardsUrl
+  ? 'Study mode needs JavaScript. Each topic page lists its own cards, so you can still cover the answers and test yourself there.'
+  : 'Study mode needs JavaScript. Every card is listed below, so you can still cover the answers and test yourself.'}</p>
 
 <div id="fc-setup" hidden class="grid gap-8 lg:grid-cols-[1.3fr_1fr]">
   <div class="rounded-sm border border-rule bg-ivory p-[clamp(18px,2.4vw,28px)]">
@@ -119,7 +128,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
   </div>
 </div>
 
-<section class="mt-12" aria-labelledby="fc-all-heading">
+{!cardsUrl && <section class="mt-12" aria-labelledby="fc-all-heading">
   <h2 id="fc-all-heading" class="m-0 text-[length:var(--text-h3)] font-semibold text-navy-800">All {cards.length} cards</h2>
   <p class="m-0 mt-1 text-small text-ink-mute">For a quick read-through or printing. Cover the right-hand side to test yourself.{hasUpper && ` Cards marked ${tl!.badge} are ${tl!.upper} content only.`}</p>
   {listed.map((g) => (
@@ -135,7 +144,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
       </dl>
     </div>
   ))}
-</section>
+</section>}
 
 <script>
   import '../../scripts/flashcard-ui';
