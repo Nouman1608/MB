@@ -301,7 +301,7 @@
   @page { margin: 15mm 14mm; }
   html { scroll-behavior: auto; }
   body { background: #fff !important; color: #000; font-size: 11pt; line-height: 1.5; }
-  body > header, body > footer, a[href="#main"], nav, button, form,
+  body > header, body > footer, a[href="#main"], nav, button, form, [data-button],
   [data-consent-banner], [data-whatsapp-button], [data-tutoring-prompt], [data-subscribe-box],
   [data-print-hide], video, audio, iframe { display: none !important; }
   [data-print-source] { display: block !important; }
