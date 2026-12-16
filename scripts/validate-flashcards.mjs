@@ -75,7 +75,9 @@ for (const deck of FLASHCARD_DECKS) {
   const pinned = DECK_EXEMPTIONS.some((e) => e.code === deck.syllabusCode && e.qualificationSlug === deck.qualificationSlug);
   const version = current && pinned ? versionForSeries(deck.boardSlug, deck.qualificationSlug, deck.subjectSlug, deck.syllabusSeries) : current;
   if (!version) { problems.push(`${at}: no CURRENT syllabus version in syllabus-topics.ts for this course`); continue; }
-  if (version.syllabusCode !== deck.syllabusCode) problems.push(`${at}: syllabusCode ${deck.syllabusCode} does not match the current version's ${version.syllabusCode}`);
+  // A record that names two syllabuses ("7712 / 7717") may have a deck for one of them.
+  const versionCodes = version.syllabusCode.split(/\s*\/\s*/);
+  if (version.syllabusCode !== deck.syllabusCode && !(versionCodes.length > 1 && versionCodes.includes(deck.syllabusCode))) problems.push(`${at}: syllabusCode ${deck.syllabusCode} does not match the current version's ${version.syllabusCode}`);
   if (version.syllabusSeries !== deck.syllabusSeries) problems.push(`${at}: series '${deck.syllabusSeries}' is not the current series '${version.syllabusSeries}' — a deck must not silently span series`);
 
   if (deck.tierScheme !== undefined) {

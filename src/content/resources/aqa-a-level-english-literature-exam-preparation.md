@@ -8,7 +8,7 @@ topic: "Exam preparation -- Papers 1 and 2 and the non-exam assessment"
 boards: ["aqa"]
 qualifications: ["a-level"]
 syllabusCodes: ["7712 / 7717"]
-syllabusSeries: "English Literature B, for first teaching 2025 (AS 7716; code matches this site's overview record)"
+syllabusSeries: "English Literature B, for first teaching 2025"
 order: 3
 description: "How to prepare for AQA A-Level English Literature B 7717: two closed- and open-book papers, the non-exam assessment, timing per mark and a worked essay plan."
 author: "marlbridge-academic-team"
