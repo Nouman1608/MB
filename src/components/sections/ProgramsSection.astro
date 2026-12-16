@@ -14,12 +14,12 @@ const programs = (await getPrograms()).filter((p) => p.data.marlbridgeTeaches ==
   <Container>
     <div class="mb-[clamp(36px,5vw,56px)] flex flex-wrap items-end justify-between gap-6">
       <div>
-        <SectionHeading id="programs-heading" eyebrow="Programs" scale="lg">Explore Our Programs</SectionHeading>
+        <SectionHeading id="programs-heading" eyebrow="Programmes" scale="lg">Explore Our Programmes</SectionHeading>
         <p class="m-0 mt-4 max-w-[56ch] text-body text-ink-mute">
           Qualification-focused programs and academic support, with study resources published for the subjects we cover.
         </p>
       </div>
-      <Button href={routes.programs} variant="quiet">All programs</Button>
+      <Button href={routes.programs} variant="quiet">All programmes</Button>
     </div>
 
     {/* D-438: two columns on phones too, with the description shown from sm up. */}
@@ -34,7 +34,7 @@ const programs = (await getPrograms()).filter((p) => p.data.marlbridgeTeaches ==
               <h3 class="m-0 text-[clamp(1.0625rem,0.95rem+0.6vw,1.5rem)] font-semibold leading-[1.15] tracking-[-0.02em] text-navy-800">{program.data.title}</h3>
             </span>
             <p class="m-0 text-small leading-relaxed text-ink-mute max-sm:hidden">{program.data.shortDescription}</p>
-            <span aria-hidden="true" class="mt-auto pt-1 mb-label text-teal-700 sm:pt-3">View program</span>
+            <span aria-hidden="true" class="mt-auto pt-1 mb-label text-teal-700 sm:pt-3">View programme</span>
           </a>
         </li>
       ))}

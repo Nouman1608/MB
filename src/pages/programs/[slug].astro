@@ -166,12 +166,12 @@ const jsonLd = [
   title={d.seoTitle ?? d.title}
   description={d.seoDescription ?? d.description}
   path={path}
-  eyebrow="Program"
+  eyebrow="Programme"
   heading={d.heading ?? d.title}
   lead={d.description}
   breadcrumbs={[
     { label: 'Home', href: routes.home },
-    { label: 'Programs', href: routes.programs },
+    { label: 'Programmes', href: routes.programs },
     { label: d.title, href: path },
   ]}
   jsonLd={jsonLd}
@@ -201,7 +201,7 @@ const jsonLd = [
   <Section surface="white">
     <Container>
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(280px,0.8fr)_1.6fr] lg:gap-[clamp(32px,5vw,88px)]">
-        <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Program overview</h2>
+        <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Programme overview</h2>
         <div class="max-w-[68ch] text-body leading-[1.7] [&>h2]:mt-8 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:list-disc [&>ul]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
           <p class="m-0 mb-5 border-s-2 border-gold-500 ps-4 text-body text-ink-mute">{availabilityCopy}</p>
           <Content />
