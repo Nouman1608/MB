@@ -94,3 +94,34 @@ test('H060 deck: a full old-id store lands on 135 distinct real cards', () => {
   assert.equal(Object.keys(out.cards).length, 135);
   for (const id of Object.keys(out.cards)) assert.ok(ids.has(id), id);
 });
+
+// End-of-session tally (flashcard-session.ts). Kept in this file because it is
+// the flashcard test file that `npm run test:tools` runs.
+import { tallySession, sessionSummary } from '../flashcard-session.ts';
+
+const ids = Array.from({ length: 20 }, (_, i) => `c${i}`);
+
+test('a session ended before any mark counts every card as not answered', () => {
+  const t = tallySession(ids, new Map());
+  assert.equal(t.answered, 0);
+  assert.equal(t.firstTime.length, 0);
+  assert.equal(t.notAnswered.length, 20);
+  assert.doesNotMatch(sessionSummary(t), /got first time/);
+  assert.match(sessionSummary(t), /none of the 20 cards were answered/);
+});
+
+test('a session ended part-way counts only the cards marked', () => {
+  const t = tallySession(ids, new Map([['c0', true], ['c1', false], ['c2', true]]));
+  assert.deepEqual(t.firstTime, ['c0', 'c2']);
+  assert.deepEqual(t.missed, ['c1']);
+  assert.equal(t.notAnswered.length, 17);
+  assert.equal(sessionSummary(t), 'You marked 3 of 20 cards: 2 got first time, 1 needed another go. 17 not answered.');
+});
+
+test('a finished session reports first-time and missed cards', () => {
+  const marks = new Map(ids.map((id, i) => [id, i % 4 !== 0]));
+  const t = tallySession(ids, marks);
+  assert.equal(t.notAnswered.length, 0);
+  assert.equal(sessionSummary(t), '20 cards: 15 got first time, 5 needed another go.');
+  assert.equal(sessionSummary(tallySession(['a'], new Map([['a', true]]))), '1 card: 1 got first time.');
+});
