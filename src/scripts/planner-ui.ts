@@ -444,7 +444,7 @@ function init(): void {
       input.maxLength = 140;
       input.value = s.note ?? s.title;
       input.setAttribute('aria-label', 'Session description');
-      const ok = el('button', 'min-h-11 rounded-sm bg-navy-800 px-4 text-small text-ivory', 'Save');
+      const ok = el('button', 'min-h-11 rounded-sm bg-teal-700 px-4 text-small font-semibold text-white hover:bg-teal-800', 'Save');
       ok.type = 'button';
       const finish = () => { const v = input.value.trim(); s.note = v && v !== s.title ? v : undefined; persist(); renderPlan(); };
       ok.addEventListener('click', finish);

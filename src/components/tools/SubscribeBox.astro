@@ -20,6 +20,7 @@
  * appears once a qualification is chosen.
  */
 import { NEWSLETTER } from '../../data/newsletter';
+import Button from '../ui/Button.astro';
 import { QUALIFICATIONS } from '../../data/academic/qualifications';
 import { site } from '../../data/site';
 import LazyTurnstile from '../forms/LazyTurnstile.astro';
@@ -61,7 +62,7 @@ const uid = `sub-${source}`;
       <p id={`${uid}-c-err`} class="m-0 -mt-2 text-label text-error sm:col-span-2" hidden data-err="consent"></p>
       {site.turnstile.siteKey && <div class="sm:col-span-2"><div class="cf-turnstile" data-sitekey={site.turnstile.siteKey}></div></div>}
       <div class="sm:col-span-2">
-        <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-small font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Send me a confirmation email</button>
+        <Button type="submit" variant="primary" class="disabled:opacity-60">Send me a confirmation email</Button>
       </div>
       <p role="status" aria-live="polite" class="m-0 text-small sm:col-span-2" data-subscribe-status></p>
     </form>

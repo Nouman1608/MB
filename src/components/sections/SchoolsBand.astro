@@ -1,5 +1,6 @@
 ---
 import Container from '../layout/Container.astro';
+import Button from '../ui/Button.astro';
 // D-551 (owner, 29 Nov 2026): a short pitch and a link to the register-interest
 // form on /schools/. No partnership, school count or other claim.
 ---
@@ -10,7 +11,7 @@ import Container from '../layout/Container.astro';
       <p class="m-0 max-w-measure flex-1 basis-[30ch] text-body leading-[1.6] text-ink-mute">
         Need exam-year revision classes, cover for a subject, online classes for a cohort or a licence to adapt our study resources? Tell us what your school needs and we'll get back to you within two working days.
       </p>
-      <a href="/schools/#register-interest" class="inline-flex min-h-11 shrink-0 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors hover:bg-navy-700">Register your school's interest</a>
+      <Button href="/schools/#register-interest" variant="primary" class="shrink-0">Register your school's interest</Button>
     </div>
   </Container>
 </section>

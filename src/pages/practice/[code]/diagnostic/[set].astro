@@ -19,6 +19,7 @@
  * no marks, answers or topics (see docs/growth/measurement-guide.md).
  */
 import PageLayout from '../../../../layouts/PageLayout.astro';
+import Button from '../../../../components/ui/Button.astro';
 import Section from '../../../../components/layout/Section.astro';
 import Container from '../../../../components/layout/Container.astro';
 import SubscribeBox from '../../../../components/tools/SubscribeBox.astro';
@@ -142,7 +143,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
             <div><dt class="mb-label text-teal-700">Length</dt><dd class="m-0 mt-1">{diagnosticSizeLabel(questions.map((q) => q.topicSlug))}, {totalMarks} marks, about {set.minutes} minutes</dd></div>
             <div class="sm:col-span-2"><dt class="mb-label text-teal-700">Who it is for</dt><dd class="m-0 mt-1">{set.audience}</dd></div>
           </dl>
-          <button type="button" id="diag-start" class="mt-6 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700">Start the diagnostic</button>
+          <Button id="diag-start" variant="primary" class="mt-6">Start the diagnostic</Button>
           <noscript><p class="m-0 mt-4 text-small text-ink-mute">This diagnostic needs JavaScript. The same questions are in the <a href={`/practice/${set.code}/`} class="underline decoration-teal-500 underline-offset-2">practice questions for {set.code}</a>.</p></noscript>
           {otherSets.length > 0 && (
             <p class="m-0 mt-4 text-small text-ink-mute">Also available: {otherSets.map((o, i) => <>{i > 0 && ', '}<a href={diagnosticPath(o)} class="underline decoration-teal-500 underline-offset-2">{o.scopeLabel}</a></>)}.</p>
@@ -180,7 +181,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
           <textarea id="diag-answer" rows="4" class="mt-1.5 w-full rounded-sm border border-field px-3 py-2 text-small"></textarea>
           <div class="mt-5 flex flex-wrap gap-3">
             <button type="button" id="diag-prev" class="min-h-11 rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">← Previous</button>
-            <button type="button" id="diag-next" class="min-h-11 rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700">Next question →</button>
+            <Button id="diag-next" variant="primary">Next question →</Button>
           </div>
         </article>
       </div>
@@ -190,7 +191,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <p class="m-0 mb-6 max-w-measure text-small text-ink-mute">Compare each answer with the worked answer and choose the marks you would honestly award. <strong class="text-ink">These marks are self-assessed.</strong> Each mark point is shown in square brackets, like [1].</p>
         <ol id="diag-mark-list" class="m-0 grid list-none gap-5 p-0"></ol>
         <div id="diag-mark-error" role="alert" class="mt-4 hidden rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error"></div>
-        <button type="button" id="diag-finish" class="mt-6 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory hover:bg-navy-700">See my results</button>
+        <Button id="diag-finish" variant="primary" class="mt-6">See my results</Button>
       </div>
 
       <div id="diag-results" hidden>
@@ -207,7 +208,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
               <h3 class="m-0 mb-2 text-body font-semibold text-navy-800">Your next study session</h3>
               <p id="diag-next-session" class="m-0 text-small text-ink"></p>
               <div class="mt-4 flex flex-wrap gap-2.5">
-                <a id="diag-plan-link" href={`/revision-planner/?course=${encodeURIComponent(courseId)}&from=diagnostic`} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700">Make my revision plan</a>
+                <Button id="diag-plan-link" href={`/revision-planner/?course=${encodeURIComponent(courseId)}&from=diagnostic`} variant="primary">Make my revision plan</Button>
                 <a href={`/practice/${set.code}/`} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">Practise more {set.code} questions</a>
               </div>
             </div>

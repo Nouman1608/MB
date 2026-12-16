@@ -22,6 +22,7 @@
  * title now names the qualifications and the description the real count.
  */
 import PageLayout from '../../layouts/PageLayout.astro';
+import Button from '../../components/ui/Button.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import CourseFinder from '../../components/tools/CourseFinder.astro';
@@ -75,7 +76,7 @@ const rows = subjects
             <p id="library-search-hint" class="m-0 mb-2.5 text-small text-ink-mute">Searches every course. To search one course only, choose it above and use the search box on its page.</p>
             <div class="flex gap-2">
               <input id="library-search" name="q" type="search" autocomplete="off" aria-describedby="library-search-hint" placeholder="e.g. electrolysis, 9709, supply and demand" class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small text-ink placeholder:text-ink-mute" />
-              <button type="submit" class="min-h-11 shrink-0 rounded-sm bg-navy-800 px-5 text-small font-semibold text-white hover:bg-navy-700">Search</button>
+              <Button type="submit" variant="primary" class="shrink-0">Search</Button>
             </div>
           </form>
         </div>

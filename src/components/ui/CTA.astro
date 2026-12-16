@@ -15,6 +15,9 @@ interface Props {
   buttonCta?: string;
 }
 const { heading, buttonLabel, buttonHref, surface = 'navy', linkLabel, linkHref, buttonCta } = Astro.props;
+// The free trial is the gold button wherever it appears; any other action keeps
+// the surface's own button (white on navy, teal outline on mist).
+const isTrial = buttonHref.startsWith('/trial');
 ---
 {surface === 'navy' ? (
   <Section surface="navy" spacing="md" searchIgnore>
@@ -22,7 +25,7 @@ const { heading, buttonLabel, buttonHref, surface = 'navy', linkLabel, linkHref,
       <h2 class="m-0 max-w-[26ch] font-display text-[length:var(--text-serif-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-white">
         {heading}
       </h2>
-      <Button href={buttonHref} variant="onDark" size="lg" data-cta={buttonCta}>{buttonLabel}</Button>
+      <Button href={buttonHref} variant={isTrial ? 'highlight' : 'onDark'} size="lg" data-cta={buttonCta}>{buttonLabel}</Button>
       {linkLabel && linkHref && (
         <a href={linkHref} class="text-small text-white underline decoration-teal-300 underline-offset-4 hover:text-teal-300">{linkLabel}</a>
       )}
@@ -32,7 +35,7 @@ const { heading, buttonLabel, buttonHref, surface = 'navy', linkLabel, linkHref,
   <Section surface="ivory" spacing="md" searchIgnore border>
     <Container class="flex flex-wrap items-baseline justify-between gap-x-10 gap-y-4">
       <p class="m-0 max-w-measure text-body leading-[1.6] text-ink-mute">{heading}</p>
-      <Button href={buttonHref} variant="secondary" data-cta={buttonCta}>{buttonLabel}</Button>
+      <Button href={buttonHref} variant={isTrial ? 'highlight' : 'secondary'} data-cta={buttonCta}>{buttonLabel}</Button>
       {linkLabel && linkHref && (
         <a href={linkHref} class="basis-full text-small text-navy-800 underline decoration-teal-500 underline-offset-4 hover:text-teal-700">{linkLabel}</a>
       )}

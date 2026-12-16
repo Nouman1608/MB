@@ -50,7 +50,7 @@ const { surface = 'ivory', mobileHideTrialRow = false } = Astro.props;
 
     <div class="mt-[clamp(28px,3.5vw,44px)] flex flex-wrap items-center gap-4">
       <Button href={routes.pricing} variant="secondary">See fees for your region</Button>
-      <Button href={routes.trial} variant="quiet" data-cta="tuition-options-trial">Request a free trial</Button>
+      <Button href={routes.trial} variant="highlight" data-cta="tuition-options-trial">Request a free trial</Button>
     </div>
     <p class="m-0 mt-5 text-label text-ink-mute">{PRICING_TERMS.notPermanentNote} Last confirmed {PRICING_VERIFIED_DATE}.</p>
   </Container>

@@ -14,6 +14,7 @@
  * statement of entry or timetable; it never guesses a date.
  */
 import PageLayout from '../../layouts/PageLayout.astro';
+import Button from '../../components/ui/Button.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
 import CTA from '../../components/ui/CTA.astro';
@@ -72,7 +73,7 @@ const faqs = [
               <label for="pl-s" class="text-label font-medium">Subject and syllabus code</label>
               <select id="pl-s" disabled class="min-h-11 w-full rounded-sm border border-field bg-white px-3 text-small disabled:bg-ivory disabled:text-ink-mute"><option value="">Choose a board first</option></select>
             </div>
-            <button type="button" id="pl-add" disabled class="min-h-11 rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-50">Add subject</button>
+            <Button id="pl-add" disabled variant="primary" class="disabled:opacity-50">Add subject</Button>
           </div>
           <p id="pl-add-status" role="status" aria-live="polite" class="m-0 mt-2 text-small text-ink-mute"></p>
 
@@ -129,7 +130,7 @@ const faqs = [
 
         <div>
           <div id="pl-errors" role="alert" tabindex="-1" class="mb-4 hidden rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error"></div>
-          <button type="submit" id="pl-generate" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700">Make my plan</button>
+          <Button type="submit" id="pl-generate" variant="primary">Make my plan</Button>
           <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">Your plan is made on this device and saved only in this browser. It is not sent to Marlbridge and is never put in a link.</p>
         </div>
       </form>

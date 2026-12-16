@@ -49,6 +49,7 @@
  * Works without JavaScript: the form posts natively to /api/enquiry.
  */
 import { activeOnly, offersClasses } from '../../utils/academic';
+import Button from '../ui/Button.astro';
 import { syllabusFor } from '../../data/academic/syllabuses';
 import { getAuthors } from '../../utils/content/collections';
 import { FALLBACK_EMAIL } from '../../utils/forms/submit';
@@ -251,7 +252,7 @@ const labelCls = 'text-small font-medium text-ink';
   <div class="grid gap-3">
     <p class="m-0 text-small text-ink-mute">We match you with a specialist teacher and confirm a time with you. We set the time in the time zone of the country you enter above; if your country has more than one time zone, tell us which in the message. By sending, you agree to our <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>; we use your details only to respond.</p>
     <div class="flex flex-wrap items-center gap-4">
-      <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
+      <Button type="submit" variant="highlight" class="disabled:opacity-60">Request my free trial class</Button>
       <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-small font-medium text-navy-800 underline decoration-whatsapp underline-offset-4">Prefer WhatsApp? Message us</a>
     </div>
     <p class="m-0 text-label text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>

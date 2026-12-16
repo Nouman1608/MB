@@ -6,6 +6,7 @@
  * the one-card-at-a-time study mode on top.
  */
 import { TIER_LABELS, type Flashcard, type FlashcardDeck, type TierScheme } from '../../data/flashcards/types';
+import Button from '../ui/Button.astro';
 
 interface Group { key: string; label: string }
 interface Props {
@@ -30,9 +31,6 @@ const payload = JSON.stringify({
   cards: cards.map((c) => ({ id: c.id, f: c.front, b: c.back, g: c.group, sup: !!tl && c.tier === 'upper' })),
   ...(idMigration ? { idMigration } : {}),
 }).replace(/</g, '\\u003c');
-const btn = 'inline-flex min-h-11 items-center justify-center rounded-sm px-5 text-small font-medium transition-colors';
-const primary = `${btn} bg-navy-800 text-ivory hover:bg-navy-700 disabled:cursor-not-allowed disabled:opacity-50`;
-const secondary = `${btn} border border-rule bg-white hover:border-teal-500`;
 const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group === g.key) })).filter((g) => g.cards.length > 0);
 ---
 <script type="application/json" id="fc-data" set:html={payload} />
@@ -67,7 +65,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     <p id="fc-count" class="m-0 mt-4 text-small font-medium text-navy-800" role="status" aria-live="polite"></p>
     <p id="fc-known" class="m-0 mt-1 text-small text-ink-mute"></p>
     <div class="mt-5 flex flex-wrap items-center gap-3">
-      <button type="button" id="fc-start" class={primary}>Start studying</button>
+      <Button id="fc-start" variant="primary" class="disabled:cursor-not-allowed disabled:opacity-50">Start studying</Button>
       <button type="button" id="fc-reset" hidden class="min-h-11 px-2 text-small text-ink-mute underline decoration-rule underline-offset-2 hover:text-ink">Reset my progress</button>
     </div>
   </div>
@@ -96,10 +94,10 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
       <p id="fc-back" class="fc-text m-0 text-body leading-[1.6] text-ink" aria-live="polite"></p>
     </div>
     <div class="mt-6 flex flex-wrap gap-3">
-      <button type="button" id="fc-reveal" class={primary}>Show answer</button>
+      <Button id="fc-reveal" variant="primary">Show answer</Button>
       <div id="fc-grade" hidden class="flex flex-wrap gap-3">
-        <button type="button" id="fc-again" class={secondary}>Again <span class="ms-2 text-label text-ink-mute">1</span></button>
-        <button type="button" id="fc-got" class={primary}>Got it <span class="ms-2 text-label opacity-70">2</span></button>
+        <Button id="fc-again" variant="secondary">Again <span class="ms-2 text-label text-ink-mute">1</span></Button>
+        <Button id="fc-got" variant="primary">Got it <span class="ms-2 text-label opacity-70">2</span></Button>
       </div>
     </div>
   </article>
@@ -114,8 +112,8 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
     <ul id="fc-done-missed" class="m-0 mt-2 grid gap-1 pl-5 text-small text-ink-mute"></ul>
   </div>
   <div class="mt-5 flex flex-wrap gap-3">
-    <button type="button" id="fc-again-missed" class={primary}>Study those again</button>
-    <button type="button" id="fc-restart" class={secondary}>Choose other cards</button>
+    <Button id="fc-again-missed" variant="primary">Study those again</Button>
+    <Button id="fc-restart" variant="secondary">Choose other cards</Button>
   </div>
 </div>
 

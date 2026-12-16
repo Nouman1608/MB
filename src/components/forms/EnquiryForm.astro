@@ -1,5 +1,6 @@
 ---
 import FormField from './FormField.astro';
+import Button from '../ui/Button.astro';
 import Input from './Input.astro';
 import Select from './Select.astro';
 import Textarea from './Textarea.astro';
@@ -227,7 +228,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
   </p>
 
   <div class="sm:col-span-2">
-    <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">{kind === 'trial' && t.submitTrial ? t.submitTrial : isSchools ? 'Register interest' : t.submit}</button>
+    <Button type="submit" variant={kind === 'trial' ? 'highlight' : 'primary'} class="disabled:opacity-60">{kind === 'trial' && t.submitTrial ? t.submitTrial : isSchools ? 'Register interest' : t.submit}</Button>
     <p class="m-0 mt-3 text-label text-ink-mute">
       {t.preferEmail} <a href={mailto} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>.
     </p>

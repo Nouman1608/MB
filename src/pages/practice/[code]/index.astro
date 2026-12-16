@@ -20,6 +20,7 @@
  * gets the real content, just not the interactive self-check flow.
  */
 import PageLayout from '../../../layouts/PageLayout.astro';
+import Button from '../../../components/ui/Button.astro';
 import Section from '../../../components/layout/Section.astro';
 import Container from '../../../components/layout/Container.astro';
 import { flagshipSpecs, academicHubPath } from '../../../utils/academic/index.ts';
@@ -144,7 +145,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a 10-minute diagnostic first. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
           <div class="flex flex-wrap gap-2">
             {diagnosticSets.map((d) => (
-              <a href={diagnosticPath(d)} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-4 text-small font-medium text-ivory hover:bg-navy-700">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</a>
+              <Button href={diagnosticPath(d)} variant="primary">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</Button>
             ))}
           </div>
         </div>
@@ -188,9 +189,9 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Which tier are you preparing for?</h2>
             <p class="m-0 mb-5 text-small text-ink-mute">{subjectTitle} is tiered: {tierNames?.upper} candidates cover {tierNames?.lower} content plus more. This decides which questions you'll be asked.</p>
             <div class="flex flex-wrap gap-3">
-              <button type="button" data-tier-choice="core" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.lower}</button>
-              <button type="button" data-tier-choice="extended" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.upper}</button>
-              <button type="button" data-tier-choice="unsure" class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Not sure</button>
+              <Button data-tier-choice="core" variant="primary">{tierNames?.lower}</Button>
+              <Button data-tier-choice="extended" variant="primary">{tierNames?.upper}</Button>
+              <Button data-tier-choice="unsure" variant="secondary">Not sure</Button>
             </div>
             <p class="m-0 mt-4 text-label text-ink-mute">Not sure includes some {tierNames?.upper}-only content — skip anything your course doesn't cover.</p>
           </div>
@@ -209,7 +210,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             {trialHref && <a id="practice-topic-trial" href={trialHref} data-cta="practice-answer-trial" class="mt-4 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-4">Need help with this question? Request a free trial class.</a>}
           </div>
           <div class="mt-6 flex flex-wrap items-center gap-3">
-            <button id="mb-practice-reveal" type="button" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Reveal answer</button>
+            <Button id="mb-practice-reveal" variant="primary">Reveal answer</Button>
             <button id="mb-practice-right" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this right</button>
             <button id="mb-practice-wrong" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this wrong</button>
             <button id="mb-practice-next" type="button" hidden class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Next question →</button>
@@ -233,7 +234,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           <p class="m-0 mt-6 text-label text-ink-mute">A simple, deterministic check based on the questions you were just given, spread across the syllabus topics this bank covers — not a validated diagnostic assessment, and not a prediction of exam performance.</p>
           <div class="mt-5 flex flex-wrap items-center gap-3">
             <a href={hubPath} class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Review the syllabus hub</a>
-            {trialHref && <a href={trialHref} data-cta="practice-summary-trial" id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Request a free trial class</a>}
+            {trialHref && <Button href={trialHref} variant="highlight" data-cta="practice-summary-trial" id="mb-practice-teacher-support">Request a free trial class</Button>}
             <button type="button" id="mb-practice-diag-restart" class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Back to standard practice</button>
           </div>
         </div>

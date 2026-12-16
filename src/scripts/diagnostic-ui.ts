@@ -229,7 +229,8 @@ function init(d: Data): void {
       const low = total > 0 && got / total < 0.6;
       trialBox.className = low ? 'rounded-sm border-2 border-gold-500 bg-ivory p-5' : 'rounded-sm border border-rule bg-white p-5';
       trialLink.className = low
-        ? 'mt-3 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700'
+        // The gold trial style of the Button component (src/components/ui/Button.astro).
+        ? 'mt-3 inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-gold-500 px-6 py-3 text-small font-semibold text-navy-800 transition-colors duration-150 hover:bg-gold-400 hover:text-navy-800 active:brightness-90'
         : 'mt-3 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
       // D-338 -- only name one topic when it really is the weakest. If every
       // topic scored the same (e.g. all 0 after skipping), "the weakest" would
