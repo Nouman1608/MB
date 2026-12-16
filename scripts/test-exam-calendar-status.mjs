@@ -48,3 +48,27 @@ const june = data.EXAM_SERIES_KEY_DATES.find((s) => s.seriesSlug === 'june-2027'
 assert.ok(june.finalEntriesDeadline && june.resultsReleased.length === 2 && !june.partialNote, 'june-2027 key dates filled');
 assert.deepEqual(deadlineWarnings('2027-02-15', june).map((x) => x.text.includes('21 February 2027')), [true]);
 console.log('exam-calendar data compiles; all series valid');
+
+// Search title and description: generated from the records on the build day.
+const seoAt = (d) => data.examCalendarSeo(d, data.EXAM_SERIES_KEY_DATES);
+for (const d of ['2026-08-01', '2026-11-23', '2026-12-16', '2027-02-10', '2027-05-01', '2027-08-01', '2027-12-20', '2028-03-01']) {
+  const r = seoAt(d);
+  assert.ok(r.title.length <= 60, `${d}: title over 60 (${r.title})`);
+  assert.ok(r.description.length > 60 && r.description.length <= 155, `${d}: description length ${r.description.length}`);
+  assert.ok(r.title.startsWith('Cambridge '), r.title);
+}
+const dec = seoAt('2026-12-16');
+assert.equal(dec.title, 'Cambridge March & June 2027 Exam Dates, Entries & Results');
+assert.match(dec.description, /^March 2027 series: exams 3 February to 4 March 2027/);
+assert.match(dec.description, /November 2026 results from 7 January 2027/);
+assert.match(seoAt('2027-03-20').title, /June & November 2027/);
+assert.match(seoAt('2027-03-20').description, /^June 2027 series: exams 26 April to 11 June 2027/);
+assert.match(seoAt('2027-08-01').description, /^November 2027 series: exams late September to mid-November 2027/);
+// Every date in the description is copied from a record.
+const allText = JSON.stringify(data.EXAM_SERIES_KEY_DATES);
+for (const d of ['2026-12-16', '2027-03-20', '2027-08-01']) {
+  for (const m of seoAt(d).description.matchAll(/\d{1,2} [A-Z][a-z]+(?: \d{4})?/g)) {
+    assert.ok(allText.includes(m[0]), `${d}: "${m[0]}" is not in the records`);
+  }
+}
+console.log('exam-calendar search title and description tests passed');

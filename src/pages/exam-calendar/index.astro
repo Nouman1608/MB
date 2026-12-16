@@ -14,7 +14,7 @@
 import PageLayout from '../../layouts/PageLayout.astro';
 import Section from '../../components/layout/Section.astro';
 import Container from '../../components/layout/Container.astro';
-import { CAMBRIDGE_EXAM_SERIES, EXAM_SERIES_KEY_DATES, examSeriesProblems } from '../../data/academic/exam-calendar.ts';
+import { CAMBRIDGE_EXAM_SERIES, EXAM_SERIES_KEY_DATES, examSeriesProblems, examCalendarSeo } from '../../data/academic/exam-calendar.ts';
 import { routes } from '../../utils/urls/routes';
 import CTA from '../../components/ui/CTA.astro';
 
@@ -23,14 +23,17 @@ const path = '/exam-calendar/';
 // instead of going live (see the comment above EXAM_SERIES_KEY_DATES).
 const calendarProblems = examSeriesProblems();
 if (calendarProblems.length > 0) throw new Error(`exam-calendar.ts: ${calendarProblems.join('; ')}`);
+// Title and description name the next series and its dates, worked out from
+// the records on the day of the build, so each build moves them on.
+const seo = examCalendarSeo(new Date().toISOString().slice(0, 10));
 ---
 <PageLayout
-  title="Cambridge Exam Dates 2026–2027: Entries, Exams & Results"
-  description="Cambridge exam dates for November 2026, February/March 2027, May/June 2027 and October/November 2027: entry deadlines, exam windows and results days, taken from Cambridge's own key-dates PDFs and exam timetables."
+  title={seo.title}
+  description={seo.description}
   path={path}
   eyebrow="Free tool"
   heading="Exam calendar"
-  lead="How Cambridge's three exam series work, and verified entry deadlines, exam window and results dates for the next two series — sourced directly from Cambridge's own documents, not estimated."
+  lead="How Cambridge's three exam series work, and verified entry deadlines, exam window and results dates for each series below — sourced directly from Cambridge's own documents, not estimated."
   breadcrumbs={[
     { label: 'Home', href: routes.home },
     { label: 'Exam calendar', href: path },
