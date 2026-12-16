@@ -676,3 +676,20 @@ test('renderEmailBody: enquiry ID and attribution lead the trial email; unknown 
   assert.match(renderEmailBody('trial', plain.data), /Attribution: unknown/);
   assert.doesNotMatch(renderEmailBody('tutoring', { name: 'A', email: 'a@b.co', country: 'UK', message: 'hi' }), /Attribution/);
 });
+
+test('validateEnquiry: name and country are capped at 100 characters, email at 254', () => {
+  const result = validateEnquiry('trial', {
+    name: 'N'.repeat(2000), country: 'C'.repeat(2000), email: `${'e'.repeat(300)}@example.com`,
+    phoneCountry: 'PK', phone: '0300 1234567', subject: 'Chemistry',
+  });
+  // The long email is cut to 254 characters, which leaves no "@": it is refused, not sent on
+  assert.equal(result.ok, false);
+  if (!result.ok) assert.ok(result.errors.email);
+  const ok = validateEnquiry('trial', { name: 'N'.repeat(2000), country: 'C'.repeat(2000), phoneCountry: 'PK', phone: '0300 1234567', subject: 'Chemistry' });
+  if (ok.ok) {
+    assert.equal(ok.data.name.length, 100);
+    assert.equal(ok.data.country.length, 100);
+  } else {
+    assert.fail(`a long name should be cut, not refused: ${JSON.stringify(ok.errors)}`);
+  }
+});

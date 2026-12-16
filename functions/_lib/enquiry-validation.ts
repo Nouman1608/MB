@@ -200,6 +200,15 @@ const TRIAL_RULES: Record<string, (v: string) => boolean> = {
 const SHORT_FIELDS = new Set(['phone', 'phoneCountry', 'programme', 'timezone', 'availability', 'course', 'teacher', 'source', 'resourceId', 'placement', 'role', 'needs']);
 const SHORT_FIELD_LENGTH = 200;
 
+/**
+ * A person's name, a country and an email address are short, and the name and country are
+ * repeated in the acknowledgement email the visitor receives, so they are capped tightly (16
+ * December 2026; they used to share the general 2,000-character limit).
+ */
+const NAME_FIELDS = new Set(['name', 'country']);
+export const NAME_FIELD_LENGTH = 100;
+const EMAIL_FIELD_LENGTH = 254;
+
 const MAX_FIELD_LENGTH = 2000;
 const MAX_MESSAGE_LENGTH = 5000;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -298,7 +307,10 @@ export function validateEnquiry(
   const data: Record<string, string> = {};
 
   for (const field of [...spec.required, ...spec.optional]) {
-    const maxLength = field === 'message' ? MAX_MESSAGE_LENGTH : SHORT_FIELDS.has(field) ? SHORT_FIELD_LENGTH : MAX_FIELD_LENGTH;
+    const maxLength = field === 'message' ? MAX_MESSAGE_LENGTH
+      : NAME_FIELDS.has(field) ? NAME_FIELD_LENGTH
+        : field === 'email' ? EMAIL_FIELD_LENGTH
+          : SHORT_FIELDS.has(field) ? SHORT_FIELD_LENGTH : MAX_FIELD_LENGTH;
     const clean = sanitizeField(raw[field], maxLength, MULTILINE_FIELDS.has(field));
     if (spec.required.includes(field) && clean.length === 0) {
       errors[field] = 'This field is required.';
