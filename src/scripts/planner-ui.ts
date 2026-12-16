@@ -439,7 +439,7 @@ function init(): void {
     edit.type = 'button';
     edit.setAttribute('aria-label', `Edit session: ${s.note ?? s.title}`);
     edit.addEventListener('click', () => {
-      const input = el('input', 'min-h-11 w-full rounded-sm border border-rule px-3 text-small');
+      const input = el('input', 'min-h-11 w-full rounded-sm border border-field px-3 text-small');
       input.type = 'text';
       input.maxLength = 140;
       input.value = s.note ?? s.title;
