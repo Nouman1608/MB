@@ -7,35 +7,59 @@
  * against 1.1-2.1 s on pages without Turnstile; the script's main-thread
  * work delayed the first render. Turnstile renders every `.cf-turnstile`
  * element as soon as api.js arrives (implicit rendering), so loading it
- * later changes nothing about how the widget works:
- *   - on the visitor's first interaction with any form (focus, tap, key), or
- *   - 4 seconds after the page has finished loading,
+ * later changes nothing about how the widget works. It loads:
+ *   - on the visitor's first interaction with any form (focus, tap, key), and
+ *   - `when="soon"` (the default, for pages whose main content is the form:
+ *     trial, contact, corrections, workshops): 4 seconds after the page has
+ *     finished loading;
+ *   - `when="visible"` (the optional revision-email box at the foot of notes,
+ *     checklists, flashcards and diagnostics): only once a widget scrolls to
+ *     within 200 px of the screen. A reader who never reaches the box never
+ *     downloads Turnstile.
  * whichever comes first. A visitor filling in a form has the token long
- * before they press submit. Safe to include more than once per page.
+ * before they press submit. Safe to include more than once per page, with
+ * either setting; "soon" wins if both are on one page.
  */
+interface Props { when?: 'soon' | 'visible' }
+const { when = 'soon' } = Astro.props;
 ---
-<script is:inline>
+<script is:inline define:vars={{ when }}>
   (function () {
-    if (window.__mbTurnstileLoader) return;
-    window.__mbTurnstileLoader = true;
-    var loaded = false;
-    function load() {
-      if (loaded) return;
-      loaded = true;
-      var s = document.createElement('script');
-      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-      s.async = true;
-      s.defer = true;
-      document.head.appendChild(s);
+    var t = window.__mbTurnstile;
+    if (!t) {
+      var loaded = false;
+      t = window.__mbTurnstile = {
+        load: function () {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+          s.async = true;
+          s.defer = true;
+          document.head.appendChild(s);
+        },
+      };
+      var onInteract = function (e) {
+        var el = e.target;
+        if (el && el.closest && el.closest('form')) t.load();
+      };
+      ['focusin', 'pointerdown', 'keydown'].forEach(function (type) {
+        document.addEventListener(type, onInteract, { passive: true });
+      });
     }
-    function onInteract(e) {
-      var t = e.target;
-      if (t && t.closest && t.closest('form')) load();
+    if (when === 'visible' && 'IntersectionObserver' in window) {
+      var watch = function () {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries.some(function (en) { return en.isIntersecting; })) { io.disconnect(); t.load(); }
+        }, { rootMargin: '200px 0px' });
+        document.querySelectorAll('.cf-turnstile').forEach(function (el) { io.observe(el); });
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch);
+      else watch();
+    } else {
+      var later = function () { setTimeout(t.load, 4000); };
+      if (document.readyState === 'complete') later();
+      else window.addEventListener('load', later);
     }
-    ['focusin', 'pointerdown', 'keydown'].forEach(function (type) {
-      document.addEventListener(type, onInteract, { passive: true });
-    });
-    if (document.readyState === 'complete') setTimeout(load, 4000);
-    else window.addEventListener('load', function () { setTimeout(load, 4000); });
   })();
 </script>

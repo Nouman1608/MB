@@ -67,7 +67,7 @@ const uid = `sub-${source}`;
     </form>
   </section>
 )}
-{NEWSLETTER.enabled && site.turnstile.siteKey && <LazyTurnstile />}
+{NEWSLETTER.enabled && site.turnstile.siteKey && <LazyTurnstile when="visible" />}
 {NEWSLETTER.enabled && (
   <script>
     import { loadCatalogue, courseLabel } from '../../scripts/catalogue-client';
