@@ -6,6 +6,15 @@
  * fixed unique content to index (see src/pages/search/index.astro's own
  * rationale). No translationKey/hreflang is set here for the same reason
  * -- hreflang on a noindexed utility page adds no value.
+ *
+ * Whole library (16 Dec 2026). Pagefind builds one index per page language
+ * (from <html lang>) and a search page loads only the index of its own
+ * language, so /ar/, /ur/ and /bn/search/ used to search only the 19
+ * translated pages of their language. They now also merge the English index,
+ * where the study resources are. The merged bundle path is written
+ * '/pagefind/./' on purpose: Pagefind skips a merge whose path begins like
+ * the page's own index path ('/pagefind/'), even when the merge asks for a
+ * different language; the browser resolves '/pagefind/./' to the same files.
  */
 import LocaleLayout from '../../../layouts/LocaleLayout.astro';
 import { NAV_COPY, type LocaleCode } from '../../../i18n/nav';
@@ -24,6 +33,11 @@ const SEARCH_DESC: Record<LocaleCode, string> = {
   ur: 'مارل برج میں بورڈز، کوالیفکیشنز، مضامین، وسائل اور مضامین تلاش کریں۔',
   bn: 'বোর্ড, কোয়ালিফিকেশন, বিষয়, উপকরণ এবং নিবন্ধের জন্য মার্লব্রিজ অনুসন্ধান করুন।',
 };
+const SCOPE: Record<LocaleCode, string> = {
+  ar: 'يبحث في كل صفحات مارلبريدج. معظم المواد الدراسية باللغة الإنجليزية، لذا ابحث بالإنجليزية للعثور عليها.',
+  ur: 'یہ مارل برج کے تمام صفحات میں تلاش کرتا ہے۔ زیادہ تر مطالعاتی مواد انگریزی میں ہے، اس لیے اسے تلاش کرنے کے لیے انگریزی میں لکھیں۔',
+  bn: 'এটি মার্লব্রিজের সব পৃষ্ঠায় অনুসন্ধান করে। বেশিরভাগ পড়ার উপকরণ ইংরেজিতে, তাই সেগুলো খুঁজতে ইংরেজিতে লিখুন।',
+};
 const NOSCRIPT: Record<LocaleCode, string> = {
   ar: 'يتطلب البحث JavaScript. يُرجى استخدام تنقل الموقع بدلًا من ذلك.',
   ur: 'تلاش کے لیے JavaScript درکار ہے۔ براہ کرم اس کی بجائے سائٹ نیویگیشن استعمال کریں۔',
@@ -32,7 +46,8 @@ const NOSCRIPT: Record<LocaleCode, string> = {
 ---
 <LocaleLayout locale={locale} translationKey="search" title={SEARCH_TITLE[locale]} description={SEARCH_DESC[locale]} noindex={true}>
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h1 class="m-0 mb-6 text-headline font-semibold text-navy-900">{SEARCH_TITLE[locale]}</h1>
+    <h1 class="m-0 mb-2 text-headline font-semibold text-navy-900">{SEARCH_TITLE[locale]}</h1>
+    <p class="m-0 mb-6 text-small text-ink-mute">{SCOPE[locale]}</p>
     <div id="pagefind-search"></div>
     <noscript><p>{NOSCRIPT[locale]}</p></noscript>
   </div>
@@ -43,7 +58,12 @@ const NOSCRIPT: Record<LocaleCode, string> = {
 <script is:inline define:vars={{ locale }}>
   window.addEventListener('DOMContentLoaded', function () {
     if (typeof PagefindUI === 'undefined') return;
-    new PagefindUI({ element: '#pagefind-search', showSubResults: true, showImages: false, pageSize: 10 });
+    // This page's own language index plus the English one: the whole library
+    // (see the note at the top of this file for the './').
+    new PagefindUI({
+      element: '#pagefind-search', showSubResults: true, showImages: false, pageSize: 10,
+      mergeIndex: [{ bundlePath: '/pagefind/./', language: 'en' }],
+    });
     // Name the search input (the page title, already translated)
     // and announce the result count, as on the English search page.
     var host = document.getElementById('pagefind-search');
