@@ -55,7 +55,7 @@ const deck = deckFor(c.boardSlug, c.qualificationSlug, c.subjectSlug);
 const practiceHref = isFlagshipCode(code) && practiceQuestionsForCode(code).length > 0 ? `/practice/${code}/` : undefined;
 const checklistHref = version ? `/checklists/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` : undefined;
 const pastPapers = hubLibraryLink(c);
-const links = [
+const links: { href: string; label: string; primary?: boolean }[] = [
   { href: hubPath, label: `${code} course page: topics, notes and practice`, primary: true },
   ...(checklistHref ? [{ href: checklistHref, label: `Printable ${code} topic checklist` }] : []),
   ...(deck ? [{ href: flashcardsPath(deck), label: `${code} flashcards by topic` }] : []),
