@@ -13,8 +13,11 @@
  *     in that page's weak-topic list and error notebook.
  *
  * The result is described as a limited study diagnostic, never a predicted
- * grade. Nothing the student types is saved or sent: typed answers live
- * only in the page until it is closed. Analytics receives a completion
+ * grade. Nothing the student types is sent anywhere. The attempt in
+ * progress, typed answers included, is kept in this browser so a reload, Back
+ * or a closed tab does not lose it, and is deleted when the student finishes
+ * marking or starts again; the last result (marks only) can be opened again
+ * (src/scripts/diagnostic-ui.ts). Analytics receives a completion
  * event with the course code, set, question count and a duration bucket --
  * no marks, answers or topics (see docs/growth/measurement-guide.md).
  */
@@ -143,6 +146,13 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
             <div><dt class="mb-label text-teal-700">Length</dt><dd class="m-0 mt-1">{diagnosticSizeLabel(questions.map((q) => q.topicSlug))}, {totalMarks} marks, about {set.minutes} minutes</dd></div>
             <div class="sm:col-span-2"><dt class="mb-label text-teal-700">Who it is for</dt><dd class="m-0 mt-1">{set.audience}</dd></div>
           </dl>
+          <div id="diag-saved" hidden class="mt-6 rounded-sm border border-gold-500 bg-white p-4 text-small">
+            <p id="diag-saved-text" class="m-0 text-ink"></p>
+            <div class="mt-3 flex flex-wrap gap-3">
+              <Button id="diag-resume" variant="primary" hidden>Resume</Button>
+              <Button id="diag-last" variant="secondary" hidden>See your last result</Button>
+            </div>
+          </div>
           <Button id="diag-start" variant="primary" class="mt-6">Start the diagnostic</Button>
           <noscript><p class="m-0 mt-4 text-small text-ink-mute">This diagnostic needs JavaScript. The same questions are in the <a href={`/practice/${set.code}/`} class="underline decoration-teal-500 underline-offset-2">practice questions for {set.code}</a>.</p></noscript>
           {otherSets.length > 0 && (
@@ -152,14 +162,14 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <aside class="text-small leading-[1.6] text-ink-mute">
           <h2 class="m-0 mb-2 text-body font-semibold text-navy-800">How this works</h2>
           <ol class="m-0 grid gap-2 pl-5">
-            <li>Answer each question on paper or in the box. Your typed answers stay on this page only: they are not saved and not sent anywhere.</li>
+            <li>Answer each question on paper or in the box. What you type is never sent anywhere. It is kept in this browser until you finish marking, so you can come back to the diagnostic if the page closes.</li>
             <li>Then see the worked answers and <strong class="text-ink">mark yourself</strong>. These questions are self-assessed: nothing is marked automatically.</li>
             <li>Get a list of topics to practise, with links to the notes and questions for each one.</li>
           </ol>
           {set.modelledOn && (
             <p class="m-0 mt-4">The questions are original, written to test the skills and the mistakes examiners reported in {set.modelledOn}. No exam-board questions are reproduced. {everyAnswerHasPointer ? 'Each worked answer names the real past-paper question to try next.' : 'Most worked answers name the real past-paper question to try next.'}</p>
           )}
-          <p class="m-0 mt-4"><strong class="text-ink">Your answers are not sent or saved.</strong> The marks you award yourself are kept only in this browser, so the practice page and revision planner can use them, and are never sent to Marlbridge. Our analytics records only that a diagnostic was started or finished (course, set, number of questions and a rough time band), never your marks, answers or topics.</p>
+          <p class="m-0 mt-4"><strong class="text-ink">Your answers are never sent anywhere.</strong> While you work, the diagnostic keeps your place, your time and what you type in this browser only, and deletes what you typed when you finish marking. The marks you award yourself are kept only in this browser, so you can see your last result again and the practice page and revision planner can use them, and are never sent to Marlbridge. Our analytics records only that a diagnostic was started or finished (course, set, number of questions and a rough time band), never your marks, answers or topics.</p>
           <p class="m-0 mt-4"><strong class="text-ink">This is a short study check, not a predicted grade.</strong> One or two questions per topic show where to look first. It cannot measure a whole topic or forecast an exam result.</p>
           <p class="m-0 mt-4">The questions come from Marlbridge's published <a href={`/practice/${set.code}/`} class="underline decoration-teal-500 underline-offset-2">{set.code} practice questions</a>, written by {authors.map((a, i) => <>{i > 0 && (i === authors.length - 1 ? ' and ' : ', ')}<a href={routes.author(a!.id)} class="underline decoration-teal-500 underline-offset-2">{a!.data.name}</a></>)}.
             {reviewer
@@ -177,7 +187,7 @@ const trialHref = baseTrial && topicRecord?.tiered && ['core', 'extended'].inclu
         <article class="rounded-sm border border-rule bg-white p-[clamp(20px,3vw,34px)]" aria-labelledby="diag-qlabel">
           <p id="diag-qlabel" class="m-0 mb-3 mb-label text-teal-700"></p>
           <div id="diag-question" class="diag-prose text-body leading-[1.65] text-ink"></div>
-          <label for="diag-answer" class="mt-5 block text-small font-medium">Your answer <span class="font-normal text-ink-mute">(optional — or write on paper; not saved)</span></label>
+          <label for="diag-answer" class="mt-5 block text-small font-medium">Your answer <span class="font-normal text-ink-mute">(optional — or write on paper; never sent anywhere)</span></label>
           <textarea id="diag-answer" rows="4" class="mt-1.5 w-full rounded-sm border border-field px-3 py-2 text-small"></textarea>
           <div class="mt-5 flex flex-wrap gap-3">
             <button type="button" id="diag-prev" class="min-h-11 rounded-sm border border-rule bg-white px-5 text-small font-medium hover:border-teal-500">← Previous</button>

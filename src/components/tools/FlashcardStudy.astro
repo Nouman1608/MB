@@ -113,6 +113,7 @@ const listed = groups.map((g) => ({ ...g, cards: cards.filter((c) => c.group ===
   </div>
   <div class="mt-5 flex flex-wrap gap-3">
     <Button id="fc-again-missed" variant="primary">Study those again</Button>
+    <Button id="fc-continue" variant="secondary" hidden>Go through the cards not answered</Button>
     <Button id="fc-restart" variant="secondary">Choose other cards</Button>
   </div>
 </div>
