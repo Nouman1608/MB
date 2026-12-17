@@ -19,8 +19,8 @@
       "STALE": 2
     },
     "withCompleteCurrentScore": 2,
-    "meanScore": 94.3,
-    "medianScore": 94.25,
+    "meanScore": 94.8,
+    "medianScore": 94.75,
     "scoreDistribution": {
       "90-100": 2,
       "75-89.9": 0,
@@ -35,7 +35,7 @@
       "automatedStructuralWarn": 620,
       "automatedStructuralFail": 0,
       "repositorySpecificationCheck": 784,
-      "accountableTeacherCredited": 18322,
+      "accountableTeacherCredited": 18321,
       "aiAssistedAssessmentCurrent": 2,
       "humanAssessmentCurrent": 0,
       "documentedTeacherVerification": 4,
@@ -46,21 +46,20 @@
       "REPO_PARTIAL_UNVERIFIABLE": 154,
       "REPO_VERIFIED": 587,
       "REPO_VERIFIED_AFTER_CORRECTION": 43,
-      "TEACHER_CREDITED": 17542,
-      "UNVERIFIED": 42
+      "TEACHER_CREDITED": 17541,
+      "UNVERIFIED": 43
     },
     "findingsOpenBySeverity": {
-      "advisory": 2
+      "advisory": 1
     },
     "findingsOpenByCheck": {
-      "5 source-traceability": 1,
-      "6 clarity-accessibility": 1
+      "5 source-traceability": 1
     },
     "riskTier": {
       "2": 2,
-      "3": 42,
+      "3": 43,
       "4": 154,
-      "5": 218,
+      "5": 217,
       "6": 6006,
       "7": 5532,
       "8": 6437

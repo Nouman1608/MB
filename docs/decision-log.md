@@ -17298,3 +17298,11 @@ Each course also has one hub and one checklist. Total: 1,485 distinct resource p
 **Changes on this site.** Both campuses on /about/, /contact/, /pakistan/, /international-tutoring/, the country pages and the Lahore O Level article. /pakistan/ and that article retitled so they no longer compete with Learners Academy's Lahore page, with links to it; one line for Pakistani families on /gulf/, /uk/, /uae/, /qatar/, /oman/ and /europe/. Sibling wording, the price validator and the fee calculator note follow the cap. "Live, not recorded" removed. The five translated pages in each language corrected from the audit's lists; form failure messages and country names now follow the page language. No price changed and no URL was removed or redirected.
 
 **Not done.** No native speaker has reviewed any translation, and the pages still say so. The translated legal pages were not rewritten. No Bengali web font was added.
+
+## D-573 - No signed copy needed for a teacher verification; second check of the 0620 atomic structure guide (8 Dec 2026)
+
+Source: the owner, project working session of 8 Dec 2026 (9 Dec, Pakistan time): "no need for signed copies, change the rule that says signed copies are required, she has reviewed and approved".
+
+- **Rule.** A documented teacher verification needs no signed form or signed copy. The owner's report in a project working session that a named, eligible teacher reviewed and approved a page is enough evidence, as are the teacher's own note or an email; the record says which it is. Changed in `docs/academic-qa/framework.md` (section 6), the `evidence` and `humanEvidence` field definitions, and the review-pack template (`scripts/academic-qa-review-pack.mjs`). The validator never required a signature and is unchanged: evidence must still be non-empty and not a placeholder.
+- **Second check.** Farhat ul Ain Sehgal reviewed and approved `igcse-chemistry-0620-elements-atomic-structure-and-isotopes` (whole page, approved), recorded on its current hash `1e0a36a5…`, beside the credited teacher's own verification of 22 Nov (D-518).
+- **Figure.** The boron/magnesium figure redrawn in D-523 (A with a subscript r) was uploaded over the live image and its CDN copy purged with the owner's approval; QA-0020 closes QA-0018 F9. Clarity 10 and editorial completeness 5 in QA-0020 (total 97).
